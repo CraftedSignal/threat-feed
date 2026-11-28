@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--72473e36-7b40-5d3f-bf3c-33375e4783b3",
+  "id": "bundle--b0104eff-fef9-5c4f-9a3e-4046661f5a52",
   "objects": [
     {
       "type": "attack-pattern",
@@ -23202,6 +23202,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--15ab46b3-f6bf-588f-b4cb-204b6992d4df",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c022c036-f571-527e-914a-ae40739e46ef",
+      "target_ref": "vulnerability--83effa23-7868-5024-b8d3-cea1c34a02b5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--15b1522a-e442-5597-ac56-8a4819e65578",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -32383,6 +32394,17 @@
       "relationship_type": "uses",
       "source_ref": "report--b1e65036-2b9e-505d-9a38-7fbc5090ad93",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2360b904-985c-5328-ab48-36c30f87cdb7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-28T23:29:22.000Z",
+      "modified": "2026-11-28T23:29:22.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--cf5bd22c-79c4-5b61-9050-53d9ca7b50f6",
+      "target_ref": "attack-pattern--f0d59d2a-1a46-508a-afde-4e90b0f822b3"
     },
     {
       "type": "relationship",
@@ -170624,6 +170646,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--f1006b11-ed63-5dec-896c-871a8b1d78cd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-28T23:28:59.000Z",
+      "modified": "2026-11-28T23:28:59.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e2fdc388-9cb8-5635-8a7b-00e53fe0eb50",
+      "target_ref": "attack-pattern--c29bff81-a408-5684-8e30-56be5debd839"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--f1019764-21cd-5931-8bc8-9c4b8dce9514",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -179981,6 +180014,17 @@
       "relationship_type": "has",
       "source_ref": "software--02091b8b-3d48-54f2-b361-0d74a2675a99",
       "target_ref": "vulnerability--81c23cb9-07c3-53d2-bee6-2963c3910b09"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ff3af2de-b000-5bea-adb4-f10c75498771",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--6363bb22-690c-5f55-a997-852167bb0696",
+      "target_ref": "vulnerability--a28d4a4a-08ed-5af7-9519-dfedf45e28b6"
     },
     {
       "type": "relationship",
@@ -336714,6 +336758,53 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--cf5bd22c-79c4-5b61-9050-53d9ca7b50f6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-28T23:29:22.000Z",
+      "modified": "2026-11-28T23:29:22.000Z",
+      "name": "linhaojun857 aurora: Hard-coded cryptographic key in JWT Token Service (CVE-2026-138087)",
+      "description": "## Overview\n\nA vulnerability exists in the linhaojun857 aurora project, specifically within the generalKey function of the JWT Token Service defined in aurora-springboot/src/main/resources/application-prod.yml. The software utilizes a hard-coded cryptographic key for the secret argument, which may be exploited by remote attackers. The project follows a rolling release model, and no official fix is currently available. Public exploit code for this vulnerability has been released.\n\n## Impact\n\nSuccessful exploitation may allow a remote attacker to compromise JWT tokens, potentially leading to unauthorized access or authentication bypass within systems utilizing the affected aurora component.\n\n## Recommendation\n\nImmediate review of the aurora source code is required to identify and rotate any hard-coded secrets. As no official patch exists, organizations should manually remediate the vulnerability by moving secrets to secure, externalized configuration management providers (e.g., environment variables, HashiCorp Vault, or cloud-native secret stores) rather than keeping them within application-prod.yml.",
+      "published": "2026-11-28T23:29:22.000Z",
+      "labels": [
+        "CVE-2026-138087"
+      ],
+      "object_refs": [
+        "attack-pattern--f0d59d2a-1a46-508a-afde-4e90b0f822b3",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c022c036-f571-527e-914a-ae40739e46ef",
+        "vulnerability--83effa23-7868-5024-b8d3-cea1c34a02b5"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-28-aurora-hardcoded-secret-cve-2026-138087",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-aurora-hardcoded-secret-cve-2026-138087/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138087"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138087"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-28-aurora-hardcoded-secret-cve-2026-138087",
+      "x_craftedsignal_event_id": "brief-2026-11-28-aurora-hardcoded-secret-cve-2026-138087",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-aurora-hardcoded-secret-cve-2026-138087/",
+      "x_craftedsignal_activity_at": "2026-11-28T23:29:22.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--cf6ce98f-0123-54b8-8fbb-cb0d263be673",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-16T23:57:12.000Z",
@@ -351621,6 +351712,50 @@
       },
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_epss_max": 0.03515,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e2fdc388-9cb8-5635-8a7b-00e53fe0eb50",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-28T23:28:59.000Z",
+      "modified": "2026-11-28T23:28:59.000Z",
+      "name": "Tenda AC10U: Missing Authentication in TendaTelnet Function (CVE-2026-138091)",
+      "description": "## Overview\nA vulnerability was identified in Tenda AC10U firmware version 15.03.06.48. The issue exists within the TendaTelnet function located in the /goform/telnet file of the Web UI component. The manipulation leads to missing authentication, and the attack can be performed remotely.\n\n## Impact\nThe vulnerability allows for missing authentication. CVSS metrics classify the vulnerability as critical.\n\n## Recommendation\nInformation regarding a fixed version is currently unknown. Users are advised to monitor for official vendor guidance or security updates.",
+      "published": "2026-11-28T23:28:59.000Z",
+      "object_refs": [
+        "attack-pattern--c29bff81-a408-5684-8e30-56be5debd839",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--6363bb22-690c-5f55-a997-852167bb0696",
+        "vulnerability--a28d4a4a-08ed-5af7-9519-dfedf45e28b6"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-28-tenda-ac10u-telnet-auth-cve-2026-138091",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-tenda-ac10u-telnet-auth-cve-2026-138091/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138091"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138091"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-11-28-tenda-ac10u-telnet-auth-cve-2026-138091",
+      "x_craftedsignal_event_id": "brief-2026-11-28-tenda-ac10u-telnet-auth-cve-2026-138091",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-tenda-ac10u-telnet-auth-cve-2026-138091/",
+      "x_craftedsignal_activity_at": "2026-11-28T23:28:59.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -384394,6 +384529,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--6363bb22-690c-5f55-a997-852167bb0696",
+      "name": "AC10U (15.03.06.48)",
+      "vendor": "Tenda"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--63710217-4dd5-5421-904e-835189e3eacb",
       "name": "AWS Advanced Go Wrapper (awssql/v2.0.0 to \u003c v2.0.3)",
       "vendor": "Amazon"
@@ -395197,6 +395339,13 @@
       "id": "software--c01b5cce-6001-510f-b891-9e166383216f",
       "name": "@fastify/middie (\u003c= 9.3.6)",
       "vendor": "Fastify"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--c022c036-f571-527e-914a-ae40739e46ef",
+      "name": "aurora (\u003c= 07e9524caacf6ceb021f3408e73f900f230d05f2)",
+      "vendor": "linhaojun857"
     },
     {
       "type": "software",
@@ -445365,6 +445514,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--83effa23-7868-5024-b8d3-cea1c34a02b5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138087",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138087",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138087"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--83f27ed7-8dc9-5b03-82f9-d17b8b4ab2e4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -456127,6 +456292,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-137702",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137702"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--a28d4a4a-08ed-5af7-9519-dfedf45e28b6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138091",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138091",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138091"
         }
       ]
     },
