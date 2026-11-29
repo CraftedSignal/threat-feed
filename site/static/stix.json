@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--731851e9-78d3-52fd-90f8-add587031cd6",
+  "id": "bundle--f1e1d73f-d7d2-55e3-9daa-a34e26b8575d",
   "objects": [
     {
       "type": "attack-pattern",
@@ -148908,6 +148908,17 @@
       "relationship_type": "has",
       "source_ref": "software--02091b8b-3d48-54f2-b361-0d74a2675a99",
       "target_ref": "vulnerability--d59ccd94-d66d-5256-a0cc-827c3714371f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c9f8a464-1a1e-5808-83ce-358642508bda",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:51:09.000Z",
+      "modified": "2026-11-29T02:51:09.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--b6e07af6-e0ca-57d5-92f1-c34c470f0ff6",
+      "target_ref": "attack-pattern--f0b4ce4d-59d8-5ca5-a4da-451d516694cc"
     },
     {
       "type": "relationship",
@@ -329092,6 +329103,65 @@
       },
       "x_craftedsignal_cvss_max": 7.1,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b6e07af6-e0ca-57d5-92f1-c34c470f0ff6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:51:09.000Z",
+      "modified": "2026-11-29T02:51:09.000Z",
+      "name": "Windows NTFS Alternate Data Stream Process Execution",
+      "description": "## Overview\n\nThreat actors may use NTFS Alternate Data Streams (ADS) to conceal malicious payloads and execute code while bypassing standard file-based security visibility. This detection analytic identifies instances where specific native Windows processes, often abused for file execution, are launched using a file path that references an ADS. \n\n## Impact\n\nIf confirmed, this activity indicates an attacker successfully executing hidden code, potentially facilitating lateral movement, persistence, or further system compromise.\n\n## Recommendation\n\nDetection engineers should ingest process execution logs (Sysmon Event ID 1 or Windows Security Event ID 4688) into their SIEM. Monitor for the specified execution processes (e.g., powershell.exe, rundll32.exe, mshta.exe) when their command line or execution path matches the regular expression for ADS syntax: `(\\b)\\w+(\\.\\w+)?:\\w+(\\.\\w{2,4})(?!\\.)(\\b|\\s|\u0026)`.",
+      "published": "2026-11-29T02:51:09.000Z",
+      "labels": [
+        "defense-evasion",
+        "endpoint",
+        "windows"
+      ],
+      "object_refs": [
+        "attack-pattern--f0b4ce4d-59d8-5ca5-a4da-451d516694cc",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-29-windows-ads-execution",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-windows-ads-execution/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://blog.netwrix.com/2022/12/16/alternate_data_stream/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://blogs.juniper.net/en-us/threat-research/bitpaymer-ransomware-hides-behind-windows-alternate-data-streams"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://car.mitre.org/analytics/CAR-2020-08-001/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://gist.github.com/api0cradle/cdd2d0d0ec9abb686f0e89306e277b8f"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_alternate_datastream___process_execution.yml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-29-windows-ads-execution",
+      "x_craftedsignal_event_id": "brief-2026-11-29-windows-ads-execution",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-windows-ads-execution/",
+      "x_craftedsignal_activity_at": "2026-11-29T02:51:09.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
