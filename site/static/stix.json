@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--1676b30d-b73a-5700-93bf-e9f72f619b38",
+  "id": "bundle--311d09aa-62e3-5cca-af3d-2538f69687bc",
   "objects": [
     {
       "type": "attack-pattern",
@@ -54573,6 +54573,17 @@
       "relationship_type": "has",
       "source_ref": "software--d5afe796-a0f6-5615-8be2-774b4409c7cc",
       "target_ref": "vulnerability--9cb62468-e871-52c8-aa8d-74440eef6581"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4317f40e-4e8f-5377-98ef-d2574ec90916",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8eeb1346-1b35-5eb9-bc7d-e2649ec86dac",
+      "target_ref": "vulnerability--7bd2c036-cbda-56b4-a613-2e5b6aab81ac"
     },
     {
       "type": "relationship",
@@ -128640,6 +128651,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--ad05ac8c-8705-513a-a6d8-a329a9ff4ce8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d58de4bc-6853-51d2-b5dc-4fe3ff9dbcfc",
+      "target_ref": "vulnerability--7bd2c036-cbda-56b4-a613-2e5b6aab81ac"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--ad074a94-9067-5895-94d4-88fa940de254",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -137414,6 +137436,17 @@
       "relationship_type": "has",
       "source_ref": "software--282c6d80-bb61-5366-808b-c99675c6fe8c",
       "target_ref": "vulnerability--04bbb8e5-8f62-51dd-996b-9eea8a315c4a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b96e4d01-f2c5-5382-9b5a-d9d2ae38e92b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--4730c809-a6a9-5f4f-8e5d-7ea839ef56af",
+      "target_ref": "vulnerability--7bd2c036-cbda-56b4-a613-2e5b6aab81ac"
     },
     {
       "type": "relationship",
@@ -158479,6 +158512,17 @@
       "relationship_type": "has",
       "source_ref": "software--f0564b35-6c3d-526b-b618-2ccf048d0a24",
       "target_ref": "vulnerability--363331f9-6312-5d11-b3cb-e06432446a35"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d8c15e7b-83e9-5b95-87fb-5ddc8c4485e9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e6506a0c-a332-513a-af56-580b4f65167a",
+      "target_ref": "vulnerability--7bd2c036-cbda-56b4-a613-2e5b6aab81ac"
     },
     {
       "type": "relationship",
@@ -294097,6 +294141,59 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--8ad74072-8e4b-59ee-91a7-aacdf50953f7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T00:10:05.000Z",
+      "modified": "2026-11-29T00:10:05.000Z",
+      "name": "Temporal: Authentication bypass in frontend gRPC streaming (CVE-2026-5724)",
+      "description": "## Overview\nThe Temporal frontend gRPC server's streaming interceptor chain omits the authorization interceptor. While unary RPCs enforce authentication and authorization, the AdminService/StreamWorkflowReplicationMessages endpoint accepts requests without credentials. This endpoint is registered on the same port as the WorkflowService and cannot be disabled independently.\n\n## Impact\nAn attacker with network access to the frontend port can access the replication stream without authentication. Data exfiltration is possible if a replication target is configured and the attacker has knowledge of the cluster configuration, as the history service validates cluster IDs and peer membership before returning data. The attacker may also interfere with cross-datacenter replication by sending SyncReplicationState messages. Temporal Cloud is not affected.\n\n## Recommendation\nUpgrade to the fixed release for the corresponding branch: upgrade to 1.28.4 or later, 1.29.6 or later, 1.30.4 or later, 1.31.2 or later, or 1.32.0 or later.",
+      "published": "2026-11-29T00:10:05.000Z",
+      "labels": [
+        "authentication-bypass",
+        "cve",
+        "grpc",
+        "temporal"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--4730c809-a6a9-5f4f-8e5d-7ea839ef56af",
+        "software--8eeb1346-1b35-5eb9-bc7d-e2649ec86dac",
+        "software--d58de4bc-6853-51d2-b5dc-4fe3ff9dbcfc",
+        "software--e6506a0c-a332-513a-af56-580b4f65167a",
+        "vulnerability--7bd2c036-cbda-56b4-a613-2e5b6aab81ac"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-29-temporal-auth-bypass-cve-2026-5724",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-temporal-auth-bypass-cve-2026-5724/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-5724"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-TIBRN-CVE-2026-5724\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-29-temporal-auth-bypass-cve-2026-5724",
+      "x_craftedsignal_event_id": "brief-2026-11-29-temporal-auth-bypass-cve-2026-5724",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-temporal-auth-bypass-cve-2026-5724/",
+      "x_craftedsignal_activity_at": "2026-11-29T00:10:05.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_epss_max": 0.00853,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--8adc2870-3e60-5956-8cc2-c24060dd85da",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T01:03:12.000Z",
@@ -393671,6 +393768,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--4730c809-a6a9-5f4f-8e5d-7ea839ef56af",
+      "name": "temporal (\u003e= 1.31.0, \u003c 1.31.2)",
+      "vendor": "Temporal Technologies, Inc."
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--47403446-b76c-5de8-aa99-5f1d656682d4",
       "name": "FortiManager Cloud 7.6.0 through 7.6.7",
       "vendor": "Fortinet"
@@ -402356,6 +402460,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--8eeb1346-1b35-5eb9-bc7d-e2649ec86dac",
+      "name": "temporal (\u003e= 1.24.0, \u003c 1.28.4)",
+      "vendor": "Temporal Technologies, Inc."
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--8eee4d6f-0f14-50b8-a1fa-911331bc6a7a",
       "name": "Opera Neon",
       "vendor": "Opera"
@@ -410844,6 +410955,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--d58de4bc-6853-51d2-b5dc-4fe3ff9dbcfc",
+      "name": "temporal (\u003e= 1.29.0, \u003c 1.29.6)",
+      "vendor": "Temporal Technologies, Inc."
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--d592dbeb-88f9-5f87-a115-a24656cf0df1",
       "name": "Network UPS Tools (2.8.3-2.8.5)",
       "vendor": "Network UPS Tools"
@@ -412724,6 +412842,13 @@
       "id": "software--e633ef1f-b2ad-56fd-8d27-90a7738d99ad",
       "name": "JasperReports IO Professional (\u003c= 4.0.0)",
       "vendor": "Jaspersoft"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--e6506a0c-a332-513a-af56-580b4f65167a",
+      "name": "temporal (\u003e= 1.30.0, \u003c 1.30.4)",
+      "vendor": "Temporal Technologies, Inc."
     },
     {
       "type": "software",
@@ -456895,6 +457020,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-129545",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129545"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--7bd2c036-cbda-56b4-a613-2e5b6aab81ac",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-5724",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-5724",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-5724"
         }
       ]
     },
