@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--9215c555-8095-56cd-a0d1-306d8ea00783",
+  "id": "bundle--824e6a6c-f0f6-5b80-a157-80913baf107a",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1647,6 +1647,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1580",
           "url": "https://attack.mitre.org/techniques/T1580"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--6e401219-aa89-591e-9244-dfe5e4e83612",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Compile After Delivery",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1027.004",
+          "url": "https://attack.mitre.org/techniques/T1027/004"
         }
       ]
     },
@@ -48985,6 +49001,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3c3b2bd8-d50d-56a4-a0a8-2ebae4aebed6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:47:39.000Z",
+      "modified": "2026-11-29T02:47:39.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--db3c9880-9628-585b-b91f-5e566497915e",
+      "target_ref": "attack-pattern--0b5a06d8-2ebe-5c42-977b-a3ff46588fd2"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--3c3e808c-73a4-52f9-b2c2-559d0e514a17",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -54353,6 +54380,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--445039e7-a81f-501f-a034-a2d8e1472af6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:45:58.000Z",
+      "modified": "2026-11-29T02:45:58.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--8bf356d6-1101-5b63-9f14-b48a295a54bd",
+      "target_ref": "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--445509ca-d852-5997-8f54-32f532973e99",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -56292,7 +56330,7 @@
       "id": "relationship--474dafa4-54ee-56b5-99af-643bf9a9490a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-28T20:52:22.000Z",
-      "modified": "2026-11-28T20:52:22.000Z",
+      "modified": "2026-11-29T02:48:24.000Z",
       "relationship_type": "uses",
       "source_ref": "report--134a04ac-d087-51e0-824c-a960a1c537bc",
       "target_ref": "attack-pattern--34bdac9c-9765-5c06-9482-d6dc2db4d84d"
@@ -65323,7 +65361,7 @@
       "id": "relationship--545e4913-b03e-57d9-9e16-3baac6f46d0e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-28T20:52:34.000Z",
-      "modified": "2026-11-28T20:52:34.000Z",
+      "modified": "2026-11-29T02:48:24.000Z",
       "relationship_type": "uses",
       "source_ref": "report--c392132c-c254-51ad-ac50-f649b294113e",
       "target_ref": "attack-pattern--34bdac9c-9765-5c06-9482-d6dc2db4d84d"
@@ -100322,6 +100360,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--86d137d7-f39e-5c41-a6e2-510e570cd069",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:47:10.000Z",
+      "modified": "2026-11-29T02:47:10.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--4f5c51b3-6ae9-58c2-960d-67b7633ace76",
+      "target_ref": "attack-pattern--6e401219-aa89-591e-9244-dfe5e4e83612"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--86d1a5fe-db7a-51bb-8c3e-152bfd877cb6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -118732,6 +118781,17 @@
       "relationship_type": "has",
       "source_ref": "software--02091b8b-3d48-54f2-b361-0d74a2675a99",
       "target_ref": "vulnerability--3b46b28a-db68-5ff0-ab75-ea4a89a60125"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a32ddb03-3b9c-5e5b-809c-b6bc00b36bae",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--fc80bab5-43c4-55b3-9a28-276ecb2120cd",
+      "target_ref": "vulnerability--d0859958-206d-537e-8fbc-d5e3728ce22c"
     },
     {
       "type": "relationship",
@@ -137516,7 +137576,7 @@
       "id": "relationship--be27b0e4-c236-5d93-84c4-a9ea53b21c69",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-28T20:43:20.000Z",
-      "modified": "2026-11-28T20:43:20.000Z",
+      "modified": "2026-11-29T02:48:24.000Z",
       "relationship_type": "uses",
       "source_ref": "report--2fc1a992-9800-5817-b0f3-3d6830593d4e",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -144556,7 +144616,7 @@
       "id": "relationship--c86b71f2-5bda-573c-bad5-45c735257538",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-28T20:52:34.000Z",
-      "modified": "2026-11-28T20:52:34.000Z",
+      "modified": "2026-11-29T02:48:24.000Z",
       "relationship_type": "uses",
       "source_ref": "report--c392132c-c254-51ad-ac50-f649b294113e",
       "target_ref": "attack-pattern--465a38e0-65ed-5b24-b51b-228c2afdc195"
@@ -194520,14 +194580,14 @@
       "id": "report--134a04ac-d087-51e0-824c-a960a1c537bc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-28T20:52:22.000Z",
-      "modified": "2026-11-28T20:52:22.000Z",
+      "modified": "2026-11-29T02:48:24.000Z",
       "name": "O365 Compliance Content Search Exported",
       "description": "## Overview\n\nThe O365 Compliance Content Search Exported analytic identifies when the results of a content search within the Office 365 Security and Compliance Center are exported. This detection uses the SearchExported operation from the SecurityComplianceCenter workload in the o365_management_activity data source.\n\n## Attack Chain\n\n- The attacker initiates an export of search results from the Office 365 Security and Compliance Center.\n- The operation is recorded as 'SearchExported' in the o365_management_activity logs.\n\n## Impact\n\nIf confirmed malicious, an attacker could gain access to and exfiltrate sensitive information, posing a severe risk to the organization's data security and compliance posture.\n\n## Recommendation\n\nInstall the Splunk Microsoft Office 365 Add-on and ingest Office 365 management activity events. Note that compliance content search exports may be executed for legitimate purposes; filter as needed.",
       "published": "2026-11-28T20:52:22.000Z",
       "object_refs": [
         "attack-pattern--34bdac9c-9765-5c06-9482-d6dc2db4d84d",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--908d683e-3f13-544f-8368-9ac4a227f653"
+        "software--7e2cf5c1-8957-5339-bb03-d9bd632382a3"
       ],
       "external_references": [
         {
@@ -194559,9 +194619,9 @@
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-11-28-o365-compliance-search-export",
       "x_craftedsignal_event_id": "brief-2026-11-28-o365-compliance-search-export",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-o365-compliance-search-export/",
-      "x_craftedsignal_activity_at": "2026-11-28T20:52:22.000Z",
+      "x_craftedsignal_activity_at": "2026-11-29T02:48:24.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -216445,7 +216505,7 @@
       "id": "report--2fc1a992-9800-5817-b0f3-3d6830593d4e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-28T20:43:20.000Z",
-      "modified": "2026-11-28T20:43:20.000Z",
+      "modified": "2026-11-29T02:48:24.000Z",
       "name": "Progress MOVEit Transfer: Authentication bypass (CVE-2024-5806)",
       "description": "## Overview\n\nProgress MOVEit Transfer is affected by an improper authentication vulnerability (CVE-2024-5806) within its SFTP module. This flaw allows for authentication bypass when the application processes specific SFTP requests. Exploitation attempts may manifest as errors in the application logs related to certificate store access.\n\n## Impact\n\nSuccessful exploitation allows an unauthenticated, remote attacker to bypass authentication mechanisms and impersonate valid users, potentially leading to unauthorized access to the environment.\n\n## Recommendation\n\nUpgrade to the patched versions of MOVEit Transfer to remediate this vulnerability:\n- For the 2023.0.x branch, upgrade to 2023.0.11 or later.\n- For the 2023.1.x branch, upgrade to 2023.1.6 or later.\n- For the 2024.0.x branch, upgrade to 2024.0.2 or later.\n\nMonitor SFTP logs for recurring instances of \"IpWorksKeyService: Caught exception of type IPWorksSSHException: The certificate store could not be opened\" to identify potential exploitation attempts.",
       "published": "2026-11-28T20:43:20.000Z",
@@ -216453,6 +216513,7 @@
         "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--2460058b-d2ae-55ae-8758-94e567a3bdd1",
+        "software--fc80bab5-43c4-55b3-9a28-276ecb2120cd",
         "vulnerability--d0859958-206d-537e-8fbc-d5e3728ce22c"
       ],
       "external_references": [
@@ -216477,9 +216538,9 @@
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-11-28-moveit-auth-bypass-cve-2024-5806",
       "x_craftedsignal_event_id": "brief-2026-11-28-moveit-auth-bypass-cve-2024-5806",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-moveit-auth-bypass-cve-2024-5806/",
-      "x_craftedsignal_activity_at": "2026-11-28T20:43:20.000Z",
+      "x_craftedsignal_activity_at": "2026-11-29T02:48:24.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -242632,6 +242693,56 @@
       },
       "x_craftedsignal_epss_max": 0.0054,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4f5c51b3-6ae9-58c2-960d-67b7633ace76",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:47:10.000Z",
+      "modified": "2026-11-29T02:47:10.000Z",
+      "name": "Detecting .NET csc.exe Runtime Compilation",
+      "description": "## Overview\n\nThe .NET compiler (csc.exe) is used by adversaries to perform on-the-fly compilation of potentially malicious .NET code. This technique allows attackers to compile malicious code at runtime to evade static detection controls.\n\n## Attack Chain\n\nAdversaries and malware utilize csc.exe to compile malicious source code directly on the target endpoint at runtime.\n\n## Impact\n\nIf confirmed malicious, this activity could allow attackers to execute arbitrary code, potentially leading to system compromise, data exfiltration, or further lateral movement within the network.\n\n## Recommendation\n\n- Deploy the detection analytic targeting csc.exe executions containing the parameters /noconfig, /fullpaths, and @.\n- Ensure Endpoint Detection and Response (EDR) agents capture process GUID, process name, parent process metadata, and complete command-line executions.\n- Map logs to the Endpoint data model using the Splunk Common Information Model (CIM) to support detection.",
+      "published": "2026-11-29T02:47:10.000Z",
+      "labels": [
+        "defense-evasion",
+        "endpoint"
+      ],
+      "object_refs": [
+        "attack-pattern--6e401219-aa89-591e-9244-dfe5e4e83612",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-29-csc-compilation",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-csc-compilation/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://app.any.run/tasks/ad4c3cda-41f2-4401-8dba-56cc2d245488/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/csc_net_on_the_fly_compilation.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://tccontre.blogspot.com/2019/06/maicious-macro-that-compile-c-code-as.html"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-29-csc-compilation",
+      "x_craftedsignal_event_id": "brief-2026-11-29-csc-compilation",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-csc-compilation/",
+      "x_craftedsignal_activity_at": "2026-11-29T02:47:10.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -286121,6 +286232,56 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--8a63d53e-59e0-537f-a65f-5d1b73f56b5d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:48:01.000Z",
+      "modified": "2026-11-29T02:48:01.000Z",
+      "name": "Microsoft Defender XDR Incident Alert Integration for Splunk",
+      "description": "## Overview\nThis analytic, part of the Splunk Enterprise Security Content Update (ESCU), serves as a framework to ingest and process Microsoft Defender XDR incident alerts. It is designed to bridge the gap between Microsoft-generated security alerts and internal security orchestration. \n\nThe rule performs the following functions:\n- Filters out alerts with a 'Clean' verdict.\n- Parses and extracts key entities, including file paths, process command lines, IP addresses, registry keys, and URLs.\n- Dynamically maps MITRE ATT\u0026CK techniques provided in the alert metadata.\n- Assigns a weighted risk score based on the alert severity (e.g., 'high' maps to 50, 'medium' to 25).\n\nThis is a detection-wrapper for vendor-provided telemetry and does not detect malicious behavior itself, but rather correlates existing alerts into a risk-based model.\n\n## Recommendation\n- Ingest Microsoft Defender alerts into Splunk using the Splunk Add-on for Microsoft Security.\n- Configure the `ms365_defender_incident_alerts` macro to point to the correct index.\n- Review the dynamically mapped MITRE annotations to confirm alignment with your internal threat intelligence sources.\n- Fine-tune alert ingestion to suppress false positives based on specific environmental context or Defender configurations.",
+      "published": "2026-11-29T02:48:01.000Z",
+      "labels": [
+        "cloud",
+        "product-news"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--8953ed26-8e7a-5843-8ffe-5bfbf2505759"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-29-defender-incident-alerts",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-defender-incident-alerts/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/microsoft_defender_incident_alerts.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://learn.microsoft.com/en-us/defender-xdr/api-list-incidents?view=o365-worldwide"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://splunkbase.splunk.com/app/6207"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-29-defender-incident-alerts",
+      "x_craftedsignal_event_id": "brief-2026-11-29-defender-incident-alerts",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-defender-incident-alerts/",
+      "x_craftedsignal_activity_at": "2026-11-29T02:48:01.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--8aaaac1d-e8f9-52e9-a949-1226fa85eb87",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-14T22:05:01.000Z",
@@ -287099,6 +287260,49 @@
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_epss_max": 0.00176,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8bf356d6-1101-5b63-9f14-b48a295a54bd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:45:58.000Z",
+      "modified": "2026-11-29T02:45:58.000Z",
+      "name": "Google Drive: Suspicious file sharing activity detection",
+      "description": "## Overview\n\nThis hunting analytic, published by Splunk, monitors GSuite Drive activity to identify anomalous file-sharing patterns. It specifically flags instances where an internal user account shares documents with more than 50 distinct external email addresses, which may indicate data exfiltration or unauthorized access to sensitive information following an account compromise.\n\n## Attack Chain\n\n- T1566: Phishing\n\n## Impact\n\nIf confirmed, this activity could lead to unauthorized access to sensitive information, data leaks, and potential compliance violations.\n\n## Recommendation\n\n1. Implement GSuite Drive activity logging to ensure the necessary data is ingested into your SIEM.\n2. Configure the analytic by updating the `yourdomain.com` placeholder in the query to match your organization's environment.\n3. Investigate alerts by reviewing the source IP address, document titles, and the specific list of external recipients to differentiate between legitimate mass-sharing workflows and malicious activity.",
+      "published": "2026-11-29T02:45:58.000Z",
+      "object_refs": [
+        "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--aeb8c14b-1e53-5dbd-96f3-ad12a8f9fa56"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-29-gdrive-suspicious-sharing",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-gdrive-suspicious-sharing/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/cloud/gdrive_suspicious_file_sharing.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.splunk.com/en_us/blog/security/investigating-gsuite-phishing-attacks-with-splunk.html"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-29-gdrive-suspicious-sharing",
+      "x_craftedsignal_event_id": "brief-2026-11-29-gdrive-suspicious-sharing",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-gdrive-suspicious-sharing/",
+      "x_craftedsignal_activity_at": "2026-11-29T02:45:58.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -328314,7 +328518,7 @@
       "id": "report--c392132c-c254-51ad-ac50-f649b294113e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-28T20:52:34.000Z",
-      "modified": "2026-11-28T20:52:34.000Z",
+      "modified": "2026-11-29T02:48:24.000Z",
       "name": "Microsoft 365: Detection of privileged email access via security features",
       "description": "## Overview\n\nThe detection identifies when a user with sufficient access to the Microsoft 365 Security \u0026 Compliance portal uses premium investigation features, specifically Threat Explorer, to directly view email content. Adversaries may exploit privileged access with this feature to enumerate or exfiltrate sensitive data.\n\n## Attack Chain\n\nAdversaries with compromised or unauthorized high-privilege access utilize the \"AdminMailAccess\" operation within the Security \u0026 Compliance Center. This action allows direct visibility into user mailboxes.\n\n## Impact\n\nDirect access to email content can lead to the unauthorized collection and potential exfiltration of sensitive information.\n\n## Recommendation\n\nInstall the Splunk Microsoft Office 365 Add-on and ingest Office 365 management activity events. Note that Threat Explorer is a premium feature, and logging availability depends on your license.",
       "published": "2026-11-28T20:52:34.000Z",
@@ -328322,7 +328526,7 @@
         "attack-pattern--34bdac9c-9765-5c06-9482-d6dc2db4d84d",
         "attack-pattern--465a38e0-65ed-5b24-b51b-228c2afdc195",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--c93f6b03-bd5c-53b2-bfd8-e36e4b1f97f8"
+        "software--d93c17d5-7ee7-5ebf-88c3-3a3e36bc31fd"
       ],
       "external_references": [
         {
@@ -328342,9 +328546,9 @@
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-11-28-o365-admin-mail-access",
       "x_craftedsignal_event_id": "brief-2026-11-28-o365-admin-mail-access",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-o365-admin-mail-access/",
-      "x_craftedsignal_activity_at": "2026-11-28T20:52:34.000Z",
+      "x_craftedsignal_activity_at": "2026-11-29T02:48:24.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -346535,6 +346739,45 @@
       "x_craftedsignal_cvss_max": 9.8,
       "x_craftedsignal_epss_max": 0.01011,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--db3c9880-9628-585b-b91f-5e566497915e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:47:39.000Z",
+      "modified": "2026-11-29T02:47:39.000Z",
+      "name": "Active Directory Kerberoasting via RC4 Encryption",
+      "description": "## Overview\n\nKerberoasting is an attack technique that allows an adversary to request service tickets for domain-joined service accounts. By identifying requests for tickets encrypted with RC4 (TicketEncryptionType 0x17), security teams can detect potential attempts to harvest these tickets for offline password cracking. This activity, tracked as T1558.003, is a common precursor to privilege escalation and unauthorized lateral movement within Active Directory environments.\n\n## Impact\n\nIf successful, Kerberoasting allows attackers to obtain service account credentials, which may be cracked offline to gain elevated privileges or maintain persistent access within the domain.\n\n## Recommendation\n\n- Enable the 'Audit Kerberos Authentication Service' policy under 'Account Logon' on Domain Controllers.\n- Monitor Windows Event ID 4769 for ticket requests with TicketEncryptionType 0x17.\n- Investigate accounts or service IDs that exhibit a high volume of these requests within short timeframes.\n- Filter known benign activity from older legacy systems, such as NetApp, which may use RC4 by default.",
+      "published": "2026-11-29T02:47:39.000Z",
+      "object_refs": [
+        "attack-pattern--0b5a06d8-2ebe-5c42-977b-a3ff46588fd2",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--bda1cdc3-a1a4-5e19-9e1e-287222833719"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-29-kerberoasting-rc4",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-kerberoasting-rc4/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/kerberoasting_spn_request_with_rc4_encryption.yml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-29-kerberoasting-rc4",
+      "x_craftedsignal_event_id": "brief-2026-11-29-kerberoasting-rc4",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-kerberoasting-rc4/",
+      "x_craftedsignal_activity_at": "2026-11-29T02:47:39.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -389811,6 +390054,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--8953ed26-8e7a-5843-8ffe-5bfbf2505759",
+      "name": "Microsoft Defender XDR",
+      "vendor": "Microsoft"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--896bc07e-2370-5932-9c63-5efb6f6ac565",
       "name": "ps_checkout (\u003e= 1.3.0, \u003c 4.4.1)",
       "vendor": "PrestaShopCorp"
@@ -390749,12 +390999,6 @@
       "id": "software--907a5d03-1c62-5c0e-96ba-71f52918f6b4",
       "name": "FortiMail 8.0.0 through 8.0.1",
       "vendor": "Fortinet"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--908d683e-3f13-544f-8368-9ac4a227f653",
-      "name": "Office 365"
     },
     {
       "type": "software",
@@ -394147,6 +394391,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--aeb8c14b-1e53-5dbd-96f3-ad12a8f9fa56",
+      "name": "Google Drive",
+      "vendor": "Google"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--aeb9820b-2ade-59ce-b0a6-f5d8cf86b518",
       "name": "Wish (\u003c 2.0.5)",
       "vendor": "Charmbracelet"
@@ -395980,6 +396231,12 @@
       "id": "software--bd9f2255-aaed-5c04-976a-2468bb34aaa9",
       "name": "OpenCTI (\u003c 7.260513.0)",
       "vendor": "OpenCTI"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--bda1cdc3-a1a4-5e19-9e1e-287222833719",
+      "name": "Active Directory"
     },
     {
       "type": "software",
@@ -403196,6 +403453,13 @@
       "id": "software--fc6a9940-a175-515b-bb82-9900fb969484",
       "name": "Unbounce Landing Pages (\u003c= 1.1.6)",
       "vendor": "unbouncewordpress"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--fc80bab5-43c4-55b3-9a28-276ecb2120cd",
+      "name": "MOVEit Transfer",
+      "vendor": "Progress"
     },
     {
       "type": "software",

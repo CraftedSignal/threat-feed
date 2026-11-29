@@ -1,12 +1,24 @@
 ---
 brief_id: brief-2026-11-28-o365-compliance-search-export
 event_id: brief-2026-11-28-o365-compliance-search-export
-revision: 1
-activity_at: "2026-11-28T20:52:22Z"
+revision: 2
+activity_at: "2026-11-29T02:48:24Z"
+revision_history:
+  - revision: 2
+    at: "2026-11-29T02:48:24Z"
+    checksum: sha256:fa983a9058db0c83fe49888cf01e744724965702e72a5a19b43535d29125ca2f
+    summary: new vendor
+    changed_fields:
+      - affected_vendors
+      - lastmod
+      - updates
+    source_urls:
+      - https://github.com/splunk/security_content/blob/main/detections/cloud/o365_compliance_content_search_exported.yml
 title: O365 Compliance Content Search Exported
 slug: 2026-11-o365-compliance-search-export
 description: This detection monitors for the 'SearchExported' operation within the Office 365 Security and Compliance Center to identify potential data exfiltration.
 date: "2026-11-28T20:52:22Z"
+lastmod: "2026-11-29T02:46:47Z"
 type: advisory
 types:
   - advisory
@@ -19,6 +31,8 @@ source_assessment:
   credibility: "2"
   rating: B2
   likelihood: roughly even chance
+vendors:
+  - Microsoft
 products:
   - Office 365
 mitre_ttps:
@@ -45,6 +59,14 @@ rules:
     data_sources:
       - cloud
 rules_count: 1
+updates:
+  - at: "2026-11-29T02:46:47Z"
+    level: L1
+    summary: new vendor
+    sources:
+      - splunk-escu
+    source_urls:
+      - https://github.com/splunk/security_content/blob/main/detections/cloud/o365_compliance_content_search_exported.yml
 ---
 
 ## Overview
