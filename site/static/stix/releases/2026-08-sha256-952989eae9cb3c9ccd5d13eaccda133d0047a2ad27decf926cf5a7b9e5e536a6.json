@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b1854b34-ab41-5a30-ae9d-29c628c5fafc",
+  "id": "bundle--2ce6ea08-9e5b-58c4-955e-0be9aae99a62",
   "objects": [
     {
       "type": "attack-pattern",
@@ -928,17 +928,6 @@
       "relationship_type": "has",
       "source_ref": "software--efc2965a-a205-5e22-b4e2-c2e4235f2640",
       "target_ref": "vulnerability--0be90caf-5d47-52b7-b320-69a7d8504bf9"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--173f0ae1-9286-573d-b28c-801100b88046",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--46f78743-5012-5040-8f35-201955a0bc92",
-      "target_ref": "vulnerability--eb81f0cb-fb3b-5175-8979-fd6a28d6d4c9"
     },
     {
       "type": "relationship",
@@ -2259,17 +2248,6 @@
       "relationship_type": "uses",
       "source_ref": "report--36eb64f8-7a15-59f7-8e6b-de63b67f1c1b",
       "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--e870f5b6-ecdc-5790-a6b8-440598d4178a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--2da7f253-054f-5376-9ddb-434c8182e7b9",
-      "target_ref": "vulnerability--eb81f0cb-fb3b-5175-8979-fd6a28d6d4c9"
     },
     {
       "type": "relationship",
@@ -4191,52 +4169,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--a9685cc1-da87-5f6f-b1dd-29781072fc41",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T07:15:39.000Z",
-      "modified": "2026-08-31T07:15:39.000Z",
-      "name": "Authorization Bypass in Soarkey StudentManagement",
-      "description": "## Overview\n\nA critical authorization bypass vulnerability has been identified in Soarkey StudentManagement and the Student Information Management System (学生信息管理系统), specifically impacting all versions up to commit e08f7f1d5015af407aa4cca0ada3dea189b4937e. The flaw is located in the AdminDao.doGet function within the Administrative Servlet component (code/src/service/AdminDao.java). An attacker can perform remote exploitation by sending a crafted HTTP request that manipulates the 'action' argument, effectively circumventing authentication and authorization controls to access restricted administrative functions. This vulnerability is particularly concerning as functional exploit code is publicly available, allowing for ease of exploitation by unauthorized actors. The vendor has been notified of the issue but has not yet provided a patch. Defenders should monitor for anomalous HTTP requests targeting administrative endpoints that utilize the 'action' parameter.\n\n## Impact\n\nSuccessful exploitation of this vulnerability allows unauthenticated remote attackers to gain unauthorized access to administrative functionality within the student management platform. This could lead to the unauthorized modification, deletion, or exfiltration of sensitive student data, potentially impacting the entire user base of the affected academic or administrative institution.\n\n## Recommendation\n\n- Monitor web server access logs for anomalous requests containing the 'action' parameter directed toward the AdminDao servlet, specifically looking for attempts to bypass login or gain unauthorized privileges.\n- Implement strict ingress filtering for the application's administrative web interface to limit access to known, trusted IP ranges until a vendor patch is available.\n- Audit existing deployments of Soarkey StudentManagement to confirm if the current version is vulnerable (up to commit e08f7f1d5015af407aa4cca0ada3dea189b4937e).\n- Given the public availability of the exploit, initiate a review of logs associated with the application to identify any signs of historical unauthorized administrative access.\n",
-      "published": "2026-08-31T07:15:39.000Z",
-      "labels": [
-        "authentication-bypass",
-        "vulnerability",
-        "web-application"
-      ],
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--2da7f253-054f-5376-9ddb-434c8182e7b9",
-        "software--46f78743-5012-5040-8f35-201955a0bc92",
-        "vulnerability--eb81f0cb-fb3b-5175-8979-fd6a28d6d4c9"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-soarkey-auth-bypass",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-soarkey-auth-bypass/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82621"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-08-soarkey-auth-bypass",
-      "x_craftedsignal_event_id": "brief-2026-08-soarkey-auth-bypass",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-soarkey-auth-bypass/",
-      "x_craftedsignal_activity_at": "2026-08-31T07:15:39.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.3,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--ab4c95e9-4a1d-5deb-86d6-62b185a960fd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T17:52:54.000Z",
@@ -5283,13 +5215,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--2da7f253-054f-5376-9ddb-434c8182e7b9",
-      "name": "StudentManagement (\u003c= e08f7f1d5015af407aa4cca0ada3dea189b4937e)",
-      "vendor": "Soarkey"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--2f56af4a-296a-5498-bd71-ea57249607e4",
       "name": "Simple Email Service (SES)",
       "vendor": "Amazon"
@@ -5335,13 +5260,6 @@
       "id": "software--40b305f6-a1c9-5d8e-ad11-909469690829",
       "name": "Site Management Panel (\u003c= 15062026)",
       "vendor": "Ankara Hosting"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--46f78743-5012-5040-8f35-201955a0bc92",
-      "name": "学生信息管理系统 (\u003c= e08f7f1d5015af407aa4cca0ada3dea189b4937e)",
-      "vendor": "Soarkey"
     },
     {
       "type": "software",
@@ -6296,22 +6214,6 @@
           "source_name": "cve",
           "external_id": "CVE-2024-22939",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-22939"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--eb81f0cb-fb3b-5175-8979-fd6a28d6d4c9",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-82621",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-82621",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82621"
         }
       ]
     },
