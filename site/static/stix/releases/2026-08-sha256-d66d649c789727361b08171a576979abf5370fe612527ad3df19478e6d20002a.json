@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--fefb4b6b-b2ea-5ca2-b678-5538d8ffd0b8",
+  "id": "bundle--be38ce4a-176d-5273-8c8a-9a6b48cba107",
   "objects": [
     {
       "type": "attack-pattern",
@@ -63,22 +63,6 @@
           "source_name": "mitre-attack",
           "external_id": "T1070",
           "url": "https://attack.mitre.org/techniques/T1070"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Endpoint Denial of Service",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1499",
-          "url": "https://attack.mitre.org/techniques/T1499"
         }
       ]
     },
@@ -159,22 +143,6 @@
           "source_name": "mitre-attack",
           "external_id": "T1098",
           "url": "https://attack.mitre.org/techniques/T1098"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--745c9492-77e4-5572-9132-308959464536",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Windows Command Shell",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1059.003",
-          "url": "https://attack.mitre.org/techniques/T1059/003"
         }
       ]
     },
@@ -416,28 +384,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--0c182e7e-fe7a-5be3-a5d7-0be2373c025d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T15:58:11.000Z",
-      "modified": "2026-08-31T15:58:11.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--c27f62dc-7c11-5132-985d-a7b1e195246a",
-      "target_ref": "attack-pattern--745c9492-77e4-5572-9132-308959464536"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--0d9ae1e3-02a6-54a7-81ac-d5f1472be4ff",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--15d7ac41-a0e0-54ea-adc4-99a5377b1609",
-      "target_ref": "vulnerability--03bb3463-e65d-5ab3-937a-dbe21e5c871b"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--153e7c0f-846f-5fc2-84b8-a0f456fcc535",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -471,17 +417,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--2b3530ac-6598-5233-9293-936e854f6221",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T15:58:11.000Z",
-      "modified": "2026-08-31T15:58:11.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--c27f62dc-7c11-5132-985d-a7b1e195246a",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--2cd19d1d-b751-536a-a1a2-f459ca4a5a26",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -511,17 +446,6 @@
       "relationship_type": "uses",
       "source_ref": "report--9944fc1d-5cf6-56b4-aedc-4fd9d25ba98f",
       "target_ref": "attack-pattern--1c2f2ef4-96d1-5f02-86f0-bf0721251ef2"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--3ad0d972-3dba-52fb-a978-9c399ec6a410",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--8b8918e0-4885-5e37-8a09-64fa5fab8b3c",
-      "target_ref": "vulnerability--e582b450-b789-50e4-9cbb-d0bbed6dc6d6"
     },
     {
       "type": "relationship",
@@ -603,17 +527,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--61ac0daa-2249-5af8-9f97-4ac542a476cf",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--f9c5ea0e-9e58-5f01-a2ad-77ec83f3bb83",
-      "target_ref": "vulnerability--8e65f0aa-65b9-52c1-97fe-b7a00e4fe3c3"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--6491a8ec-c1b8-5465-805e-e2779337a1e3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T23:58:45.000Z",
@@ -680,28 +593,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--7b13427c-af47-5ec4-8d3e-a44fcb7d19c5",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T15:58:02.000Z",
-      "modified": "2026-08-31T15:58:02.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--f08ce54d-98d6-583a-8cbb-3389462421a7",
-      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--7bd8df88-9ee2-5c40-a5b3-c14ae9b70310",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:05:03.000Z",
-      "modified": "2026-08-31T17:05:03.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--ff834917-9a33-5b52-9fe6-28eb0e49f7e7",
-      "target_ref": "attack-pattern--745c9492-77e4-5572-9132-308959464536"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--7e20b6a9-cbf8-5117-9cad-9b541edfa67f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -720,17 +611,6 @@
       "relationship_type": "uses",
       "source_ref": "report--0d2f44a3-d293-5406-a1a6-27401e98f980",
       "target_ref": "attack-pattern--c2e6b7a7-4d3e-5088-b103-b0a679e94ab5"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--8d340a88-6d76-542e-b301-85f0ec432ad1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:05:03.000Z",
-      "modified": "2026-08-31T17:05:03.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--ff834917-9a33-5b52-9fe6-28eb0e49f7e7",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -775,17 +655,6 @@
       "relationship_type": "uses",
       "source_ref": "report--9b940703-d154-5119-a491-543c26e5f392",
       "target_ref": "attack-pattern--003dd11e-6b72-5943-8a73-a2bc6954b663"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--abd0567d-8641-5b9c-b9ee-3347422439db",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T15:58:20.000Z",
-      "modified": "2026-08-31T15:58:20.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--847bf8a9-52c4-5042-ade5-21a38ba0b2af",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -856,17 +725,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--c68ac285-691d-5630-bfcf-8898cb0e7ae7",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--d86a10a0-f32e-5038-b9a8-58d139506c9c",
-      "target_ref": "vulnerability--93a12f50-4dde-523f-a8f5-d9e10ccf2b04"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--c8980480-0a97-5e2b-9cc1-fd2395b8b1b1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T17:52:25.000Z",
@@ -874,17 +732,6 @@
       "relationship_type": "uses",
       "source_ref": "report--0d2f44a3-d293-5406-a1a6-27401e98f980",
       "target_ref": "attack-pattern--78e9680c-6237-58ae-9fbc-cc54d6a2ebad"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--d9ae9b21-5530-53e6-8d3e-98878e64a452",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T15:58:28.000Z",
-      "modified": "2026-08-31T15:58:28.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--3bddbc5d-88a1-5aac-baf0-a4842c3c457e",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -929,17 +776,6 @@
       "relationship_type": "uses",
       "source_ref": "report--23b60593-2024-5db8-b23f-29325223062f",
       "target_ref": "attack-pattern--d8100894-0062-563c-a81b-7f4820e4cb88"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--ea5d4521-0acd-5955-bffc-e4ae6707c88c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--0946a35b-5033-5c06-a43c-1a209824eed3",
-      "target_ref": "vulnerability--403d2ac0-53f6-5b87-adc4-d58e20f19604"
     },
     {
       "type": "relationship",
@@ -1186,47 +1022,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--3bddbc5d-88a1-5aac-baf0-a4842c3c457e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T15:58:28.000Z",
-      "modified": "2026-08-31T15:58:28.000Z",
-      "name": "SSRF Vulnerability in NASA earthdata-search",
-      "description": "## Overview\n\nNASA earthdata-search version 1.0.0 contains a Server-Side Request Forgery (SSRF) vulnerability. The flaw exists within the scaleImage function located in the file serverless/src/scaleImage/handler.js, which is part of the application's scale Endpoint component. This vulnerability allows an unauthenticated remote attacker to manipulate inputs to the function, forcing the server to perform unauthorized HTTP requests to arbitrary destinations. This could potentially be leveraged to access internal metadata services, cloud infrastructure resources, or internal network services not intended for public access. The vulnerability is publicly disclosed, and no official patch has been provided by the vendor, as they did not respond to initial disclosure efforts.\n\n## Attack Chain\n\n1. Attacker identifies the publicly accessible scale Endpoint in the NASA earthdata-search application.\n2. Attacker crafts a malicious request targeting the scaleImage handler function.\n3. Attacker injects a target URL into the input parameter processed by the scaleImage function.\n4. The server-side application fails to validate or sanitize the attacker-provided URL.\n5. The application performs a backend HTTP GET or POST request to the attacker-specified target.\n6. Attacker observes the response or network impact to exfiltrate data or probe internal network architecture.\n\n## Impact\n\nSuccessful exploitation of this vulnerability allows remote attackers to bypass network perimeters, potentially leading to the unauthorized disclosure of internal data, sensitive information from internal cloud metadata services, or the ability to interact with other internal-only API endpoints within the environment.\n\n## Recommendation\n\nPrioritize the identification of internet-facing instances of NASA earthdata-search 1.0.0 within the environment. If the software is deployed, implement egress filtering at the network level to prevent the server from reaching internal resources or unauthorized external domains. Monitor web server logs for suspicious requests containing URL parameters that deviate from expected patterns within the scaleImage handler endpoint.\n",
-      "published": "2026-08-31T15:58:28.000Z",
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--0946a35b-5033-5c06-a43c-1a209824eed3",
-        "vulnerability--403d2ac0-53f6-5b87-adc4-d58e20f19604"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-nasa-ssrf",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-nasa-ssrf/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82801"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-08-nasa-ssrf",
-      "x_craftedsignal_event_id": "brief-2026-08-nasa-ssrf",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-nasa-ssrf/",
-      "x_craftedsignal_activity_at": "2026-08-31T15:58:28.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.3,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--69c1f5a9-5807-5616-8eb5-67c0735b3f5f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T20:06:37.000Z",
@@ -1356,52 +1151,6 @@
       "x_craftedsignal_revision": 1,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-activeinbox-hardcoded-credentials/",
       "x_craftedsignal_activity_at": "2026-08-31T17:58:47.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.3,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--847bf8a9-52c4-5042-ade5-21a38ba0b2af",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T15:58:20.000Z",
-      "modified": "2026-08-31T15:58:20.000Z",
-      "name": "SQL Injection Vulnerability in Online Shopping System",
-      "description": "## Overview\n\nA critical SQL injection vulnerability has been identified in the code-projects Online Shopping System version 1.0. The vulnerability resides within the Search Functionality component, specifically in the /action.php file. Attackers can exploit this by manipulating the 'keyword' argument, which lacks sufficient input sanitization before being processed by the underlying database engine. This flaw allows for remote, unauthenticated execution of arbitrary SQL commands, potentially leading to unauthorized data extraction, modification, or deletion. The vulnerability has been publicly disclosed, increasing the risk of exploitation by automated scanners and opportunistic threat actors. Organizations utilizing this software should restrict access to the application or implement robust input validation and parameterized queries to mitigate the risk until a vendor patch is released.\n\n## Impact\n\nSuccessful exploitation of this SQL injection vulnerability allows an unauthenticated remote attacker to gain unauthorized access to the application's database. Potential impacts include full database compromise, exfiltration of sensitive user or transaction data, and in some configurations, the ability to modify application data or gain elevated privileges. Given the nature of an Online Shopping System, the stored data likely includes PII and payment-related information, making this a high-risk security flaw.\n\n## Recommendation\n\n* Monitor web application logs for HTTP POST/GET requests to /action.php containing common SQL injection payloads such as 'UNION SELECT', 'OR 1=1', or characters like quotes and comment markers.\n* Implement strict input validation or use parameterized SQL queries for the 'keyword' parameter in all search functions.\n* Block or restrict public access to the vulnerable /action.php endpoint if it is not business-critical, or until the vulnerability is remediated.\n",
-      "published": "2026-08-31T15:58:20.000Z",
-      "labels": [
-        "sqli",
-        "vulnerability",
-        "web-application"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--d86a10a0-f32e-5038-b9a8-58d139506c9c",
-        "vulnerability--93a12f50-4dde-523f-a8f5-d9e10ccf2b04"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-online-shopping-sql-injection",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-online-shopping-sql-injection/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82701"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-08-online-shopping-sql-injection",
-      "x_craftedsignal_event_id": "brief-2026-08-online-shopping-sql-injection",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-online-shopping-sql-injection/",
-      "x_craftedsignal_activity_at": "2026-08-31T15:58:20.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -1866,48 +1615,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--c27f62dc-7c11-5132-985d-a7b1e195246a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T15:58:11.000Z",
-      "modified": "2026-08-31T15:58:11.000Z",
-      "name": "Unauthenticated Remote Code Execution in ProfilePress WordPress Plugin",
-      "description": "## Overview\n\nThe ProfilePress WordPress plugin (formerly wp-user-avatar) versions prior to 4.17.2 are vulnerable to an unauthenticated remote code execution exploit identified as CVE-2026-66047. The vulnerability exists within the ppress_connect_process AJAX handler, which utilizes a weak 32-bit connect token for authentication. Attackers can brute-force this token to bypass authorization and interface with the handler. Once the token is discovered, an attacker can supply a malicious URL via the file request parameter, instructing the server to download and activate a ZIP file containing a WordPress plugin of the attacker's choosing. This process results in arbitrary PHP code execution within the context of the web-server user. This vulnerability is critical for WordPress administrators as it provides a trivial path to full site compromise without requiring any prior authentication.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated attackers to achieve arbitrary code execution on the underlying server. This can lead to full site takeover, unauthorized access to sensitive database information, exfiltration of user data, and potential lateral movement within the hosting environment. All WordPress sites running versions of ProfilePress prior to 4.17.2 are at risk.\n\n## Recommendation\n\n* Update the ProfilePress WordPress plugin to version 4.17.2 or later immediately.\n* Monitor webserver access logs for high-frequency POST requests to the 'admin-ajax.php' endpoint, specifically targeting the 'ppress_connect_process' action, which may indicate a brute-force attempt against the 32-bit connect token.\n* Review installed WordPress plugins for unauthorized additions or suspicious activity originating from the plugin directory.\n",
-      "published": "2026-08-31T15:58:11.000Z",
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "attack-pattern--745c9492-77e4-5572-9132-308959464536",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--8b8918e0-4885-5e37-8a09-64fa5fab8b3c",
-        "vulnerability--e582b450-b789-50e4-9cbb-d0bbed6dc6d6"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-31-profilepress-rce",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-profilepress-rce/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66047"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-08-31-profilepress-rce",
-      "x_craftedsignal_event_id": "brief-2026-08-31-profilepress-rce",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-profilepress-rce/",
-      "x_craftedsignal_activity_at": "2026-08-31T15:58:11.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 8.1,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--d218504c-28ed-5d45-a798-23628e365d20",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T23:52:50.000Z",
@@ -1989,52 +1696,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.3,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--f08ce54d-98d6-583a-8cbb-3389462421a7",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T15:58:02.000Z",
-      "modified": "2026-08-31T15:58:02.000Z",
-      "name": "Denial of Service Vulnerability in SmallRye GraphQL",
-      "description": "## Overview\n\nA high-severity vulnerability (CVE-2026-76763) has been identified in the SmallRye GraphQL implementation. The flaw exists within the number scalar coercion logic for BigInteger objects, which fails to adequately validate the magnitude of float or string inputs provided during query processing. An unauthenticated remote attacker can exploit this weakness by crafting a malicious GraphQL query containing an exceptionally large exponent float literal. When processed by the application, this input forces the system to allocate massive BigInteger objects, leading to uncontrolled CPU consumption or an OutOfMemoryError (OOME). This exploitation effectively crashes the service or degrades performance to the point of a denial of service, impacting availability for all users of the affected GraphQL endpoint.\n\n## Impact\n\nSuccessful exploitation of this vulnerability results in a denial of service for any application utilizing the vulnerable SmallRye GraphQL library. This can lead to service outages and instability, potentially affecting all sectors that rely on this library for GraphQL API operations. Given the ease of delivery via a standard GraphQL query, the impact on availability is significant for internet-facing APIs.\n\n## Recommendation\n\nPrioritized actions for security and operations teams:\n\n- Identify all internal and external-facing applications utilizing the SmallRye GraphQL library.\n- Monitor application logs and infrastructure metrics for spikes in CPU usage or frequent OutOfMemoryError exceptions following incoming GraphQL requests.\n- Review vendor release notes for the patched version of SmallRye GraphQL and perform a rolling update across the environment.\n- Implement request-size validation and rate limiting on GraphQL endpoints to prevent the processing of abnormally large or malformed query payloads.\n",
-      "published": "2026-08-31T15:58:02.000Z",
-      "labels": [
-        "denial-of-service",
-        "graphql",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--15d7ac41-a0e0-54ea-adc4-99a5377b1609",
-        "vulnerability--03bb3463-e65d-5ab3-937a-dbe21e5c871b"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-smallrye-graphql-dos",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-smallrye-graphql-dos/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76763"
-        }
-      ],
-      "confidence": 40,
-      "x_craftedsignal_brief_id": "brief-2026-08-smallrye-graphql-dos",
-      "x_craftedsignal_event_id": "brief-2026-08-smallrye-graphql-dos",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-smallrye-graphql-dos/",
-      "x_craftedsignal_activity_at": "2026-08-31T15:58:02.000Z",
-      "x_craftedsignal_severity": "low",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -2150,56 +1811,6 @@
       "x_craftedsignal_kev_status": "unknown"
     },
     {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--ff834917-9a33-5b52-9fe6-28eb0e49f7e7",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:05:03.000Z",
-      "modified": "2026-08-31T17:05:03.000Z",
-      "name": "Public Exploit Released for ISPConfig PHP Code Injection (CVE-2023-46818)",
-      "description": "## Overview\n\nCVE-2023-46818 is a PHP code injection vulnerability impacting ISPConfig versions 3.2.11 and earlier. The vulnerability exists within the 'language_edit.php' script, which fails to properly sanitize the 'records[]' form field input. By leveraging high-privileged administrative credentials, an attacker can submit malicious PHP code through this parameter, leading to arbitrary code execution on the underlying server. \n\nAs of August 2026, proof-of-concept exploit code has been published and is actively circulating, significantly lowering the barrier for exploitation. The released exploit automates the authentication process, performs the code injection to drop a persistent 'sh.php' web shell, and establishes an interactive interface for remote command execution. Defenders should prioritize patching ISPConfig installations to versions beyond 3.2.11 and auditing administrative access logs for suspicious activity targeting language management endpoints.\n\n## Attack Chain\n\n1. Attacker obtains or possesses valid administrative credentials for the ISPConfig management panel.\n2. Attacker authenticates to the ISPConfig interface using the compromised high-privileged account.\n3. Attacker navigates to the language management functionality, specifically interacting with 'language_edit.php'.\n4. Attacker submits a POST request to 'language_edit.php' containing the malicious payload within the 'records[]' form field.\n5. The server-side PHP script evaluates the injected payload, causing the creation of a malicious file, typically 'sh.php', on the file system.\n6. The attacker interacts with the newly created 'sh.php' web shell to issue OS-level commands.\n7. The web shell executes the commands and returns the output to the attacker, often delimited by custom markers.\n\n## Impact\n\nSuccessful exploitation results in full Remote Code Execution (RCE) on the ISPConfig host. An attacker can use this access to exfiltrate sensitive data, manipulate server configurations, or pivot to internal network segments. Given the nature of ISPConfig as a hosting control panel, a compromise likely impacts all hosted websites, databases, and mail services managed by the application.\n\n## Recommendation\n\n* Patch all ISPConfig instances to a version later than 3.2.11 immediately.\n* Deploy the provided Sigma rule to detect POST requests to 'language_edit.php' containing suspicious characters associated with injection.\n* Audit web server access logs for requests to 'sh.php' or other unexpected script files within the web root.\n* Restrict access to the ISPConfig administrative panel to known-safe IP addresses using network-layer controls.\n",
-      "published": "2026-08-31T17:05:03.000Z",
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "attack-pattern--745c9492-77e4-5572-9132-308959464536",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--f9c5ea0e-9e58-5f01-a2ad-77ec83f3bb83",
-        "vulnerability--8e65f0aa-65b9-52c1-97fe-b7a00e4fe3c3"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-cve-2023-46818-exploit",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-cve-2023-46818-exploit/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-BLINDMA1DEN-CVE-2023-46818-EXPLOIT"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-08-cve-2023-46818-exploit",
-      "x_craftedsignal_event_id": "brief-2026-08-cve-2023-46818-exploit",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-cve-2023-46818-exploit/",
-      "x_craftedsignal_activity_at": "2026-08-31T17:05:03.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.2,
-      "x_craftedsignal_epss_max": 0.31867,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--0946a35b-5033-5c06-a43c-1a209824eed3",
-      "name": "earthdata-search (1.0.0)",
-      "vendor": "NASA"
-    },
-    {
       "type": "software",
       "spec_version": "2.1",
       "id": "software--0a5fc606-5a9e-578a-bcd5-961d5d82118a",
@@ -2212,13 +1823,6 @@
       "id": "software--10d92f73-8f68-5d0c-81db-df1f19e85e2d",
       "name": "Windows",
       "vendor": "Microsoft"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--15d7ac41-a0e0-54ea-adc4-99a5377b1609",
-      "name": "GraphQL",
-      "vendor": "SmallRye"
     },
     {
       "type": "software",
@@ -2314,13 +1918,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--8b8918e0-4885-5e37-8a09-64fa5fab8b3c",
-      "name": "ProfilePress (\u003c 4.17.2)",
-      "vendor": "ProfilePress"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--8e079996-1592-5944-ad6a-32ed1a850f53",
       "name": "AWS SES",
       "vendor": "Amazon"
@@ -2363,13 +1960,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--d86a10a0-f32e-5038-b9a8-58d139506c9c",
-      "name": "Online Shopping System (1.0)",
-      "vendor": "code-projects"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--efc2965a-a205-5e22-b4e2-c2e4235f2640",
       "name": "engine.io (\u003e= 6.5.0 \u003c 6.6.7)",
       "vendor": "Socket.IO"
@@ -2380,29 +1970,6 @@
       "id": "software--f4df6aab-ee63-5409-b4dc-a801ac463078",
       "name": "Dragon Center (\u003c= 2.0.155.0)",
       "vendor": "MSI"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--f9c5ea0e-9e58-5f01-a2ad-77ec83f3bb83",
-      "name": "ISPConfig (\u003c 3.2.11)",
-      "vendor": "ISPConfig"
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--03bb3463-e65d-5ab3-937a-dbe21e5c871b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-76763",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-76763",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76763"
-        }
-      ]
     },
     {
       "type": "vulnerability",
@@ -2465,22 +2032,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-82914",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82914"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--403d2ac0-53f6-5b87-adc4-d58e20f19604",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-82801",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-82801",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82801"
         }
       ]
     },
@@ -2551,38 +2102,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--8e65f0aa-65b9-52c1-97fe-b7a00e4fe3c3",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2023-46818",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2023-46818",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-46818"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--93a12f50-4dde-523f-a8f5-d9e10ccf2b04",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-82701",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-82701",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82701"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--ac8e9e8f-3380-5ce1-b897-d981fe7cff5f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2609,22 +2128,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-71415",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71415"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--e582b450-b789-50e4-9cbb-d0bbed6dc6d6",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-66047",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-66047",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66047"
         }
       ]
     },
