@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--9427dc2a-a270-5af5-a5f9-3d5657724676",
+  "id": "bundle--46ce867b-4628-527b-8d6c-d50d14c648e0",
   "objects": [
     {
       "type": "attack-pattern",
@@ -19544,6 +19544,17 @@
       "relationship_type": "has",
       "source_ref": "software--02091b8b-3d48-54f2-b361-0d74a2675a99",
       "target_ref": "vulnerability--9a3b5042-36ab-543f-9029-53051d5f6a66"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0fd4f90f-2aaf-5b2d-8c2f-d94f5e26f385",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0d5c9603-2286-5816-a276-bb92c53f4f63",
+      "target_ref": "vulnerability--a419a1d7-df99-59e1-be10-eee02818b4ad"
     },
     {
       "type": "relationship",
@@ -51939,6 +51950,17 @@
       "relationship_type": "has",
       "source_ref": "software--10d5fe65-0fe6-5da5-8b9e-f86e108b3bb1",
       "target_ref": "vulnerability--985431cd-9b15-518e-8654-794c31ad7b24"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--40d48906-94b3-5c91-a207-9086de517872",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T03:30:06.000Z",
+      "modified": "2026-11-29T03:30:06.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--29aa8042-1619-5dcc-a983-b74bb1d5b32d",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -108329,6 +108351,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--933c9c5a-1971-5a1d-8e89-fc77be04c358",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T03:29:45.000Z",
+      "modified": "2026-11-29T03:29:45.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--53469241-21bd-594c-9686-ea4ec4f6cb4c",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--933e5329-75bb-5f01-bc9f-d30604f68438",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -118368,6 +118401,17 @@
       "relationship_type": "has",
       "source_ref": "software--424be2e8-6663-552f-863c-d816313be0c1",
       "target_ref": "vulnerability--407d6714-e47d-5c88-a8fe-b0d476c2d856"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a27afefc-5bdf-59ca-bcbc-4f2ef92af803",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3c8f8a24-beee-52b8-abcb-2723831b63b1",
+      "target_ref": "vulnerability--9b87a76b-60ce-5612-acde-588ab8ad0e60"
     },
     {
       "type": "relationship",
@@ -154283,6 +154327,17 @@
       "relationship_type": "uses",
       "source_ref": "report--1a2823e7-c9c5-528a-86bc-96491a418bde",
       "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d76ea6ee-81f2-5e6c-8483-6d37b5c38183",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T03:30:06.000Z",
+      "modified": "2026-11-29T03:30:06.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--29aa8042-1619-5dcc-a983-b74bb1d5b32d",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -211198,6 +211253,56 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--29aa8042-1619-5dcc-a983-b74bb1d5b32d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T03:30:06.000Z",
+      "modified": "2026-11-29T03:30:06.000Z",
+      "name": "ssssssss-team magic-api: Code injection in Datasource JDBC Test endpoint (CVE-2026-138105)",
+      "description": "## Overview\nssssssss-team magic-api version 2.2.2 contains a code injection vulnerability within the Datasource JDBC Test Endpoint. The issue is located in the /magic/web/datasource/jdbc/test file, where improper handling of the driverClassName argument allows remote, unauthenticated attackers to execute arbitrary code. The maintainers have been notified, but no patch is currently available.\n\n## Impact\nSuccessful exploitation allows a remote attacker to achieve arbitrary code execution within the context of the application. The vulnerability has been publicly disclosed and is considered exploitable.\n\n## Recommendation\n- Identify and audit any publicly exposed instances of magic-api.\n- Restrict network access to the /magic/web/datasource/jdbc/test endpoint to prevent unauthorized access.\n- Monitor for updates from the ssssssss-team project and apply patches immediately upon release.\n- Hunt for unauthorized requests targeting the vulnerable JDBC test endpoint.",
+      "published": "2026-11-29T03:30:06.000Z",
+      "labels": [
+        "code-injection",
+        "cve-2026-138105"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0d5c9603-2286-5816-a276-bb92c53f4f63",
+        "vulnerability--a419a1d7-df99-59e1-be10-eee02818b4ad"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-29-magic-api-code-injection-cve-2026-138105",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-magic-api-code-injection-cve-2026-138105/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138105"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138105"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-29-magic-api-code-injection-cve-2026-138105",
+      "x_craftedsignal_event_id": "brief-2026-11-29-magic-api-code-injection-cve-2026-138105",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-magic-api-code-injection-cve-2026-138105/",
+      "x_craftedsignal_activity_at": "2026-11-29T03:30:06.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--29ca098d-24f4-5d30-abd7-bcdca4dfbb1a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-11T22:07:24.000Z",
@@ -246318,6 +246423,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--53469241-21bd-594c-9686-ea4ec4f6cb4c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T03:29:45.000Z",
+      "modified": "2026-11-29T03:29:45.000Z",
+      "name": "D-Link DIR-620S OS command injection (CVE-2026-138102)",
+      "description": "## Overview\n\nA security vulnerability (CVE-2026-138102) has been identified in the D-Link DIR-620S router, specifically in the Diagnostic Handler component. An attacker can exploit this via the /usr/sbin/anweb file by manipulating the 'I' argument to achieve OS command injection. The vulnerability can be exploited remotely, and public exploit code exists.\n\n## Impact\n\nThe vulnerability allows for remote OS command injection with high impacts on confidentiality, integrity, and availability (CVSS v3.1 score 9.9).\n\n## Recommendation\n\nNo fixed release has been documented by the vendor for CVE-2026-138102. Organizations using D-Link DIR-620S version 4.0.2 should monitor vendor security portals for upcoming patches and restrict administrative and diagnostic access to the affected devices to trusted IP addresses until a vendor-supplied remediation is applied.",
+      "published": "2026-11-29T03:29:45.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--3c8f8a24-beee-52b8-abcb-2723831b63b1",
+        "vulnerability--9b87a76b-60ce-5612-acde-588ab8ad0e60"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-29-dlink-dir620s-cve-2026-138102",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-dlink-dir620s-cve-2026-138102/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138102"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138102"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-11-29-dlink-dir620s-cve-2026-138102",
+      "x_craftedsignal_event_id": "brief-2026-11-29-dlink-dir620s-cve-2026-138102",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-dlink-dir620s-cve-2026-138102/",
+      "x_craftedsignal_activity_at": "2026-11-29T03:29:45.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.9,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -376061,6 +376211,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0d5c9603-2286-5816-a276-bb92c53f4f63",
+      "name": "magic-api (2.2.2)",
+      "vendor": "ssssssss-team"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--0d85f9c4-22ba-5210-ab17-313e30a41e07",
       "name": "Product Import Export for WooCommerce (\u003c 2.6.8)",
       "vendor": "WebToffee"
@@ -381399,6 +381556,13 @@
       "id": "software--3c8a4494-6117-5486-a2f4-cee6de737948",
       "name": "Red Hat Enterprise Linux 10",
       "vendor": "X.org"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--3c8f8a24-beee-52b8-abcb-2723831b63b1",
+      "name": "DIR-620S (4.0.2)",
+      "vendor": "D-Link"
     },
     {
       "type": "software",
@@ -455329,6 +455493,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--9b87a76b-60ce-5612-acde-588ab8ad0e60",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138102",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138102",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138102"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--9b8ebe9a-0cd0-57f8-bed0-9c375c1a0463",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -458363,6 +458543,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-124013",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124013"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--a419a1d7-df99-59e1-be10-eee02818b4ad",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138105",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138105",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138105"
         }
       ]
     },

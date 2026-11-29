@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--587fd23e-1673-5906-9761-c4e2ea437880",
+  "id": "bundle--a886e064-5910-5b4c-8bdb-e69931d1c1e9",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1097,17 +1097,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--325f4cb4-d9b5-535f-9ff4-5ec624851705",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T03:13:38.000Z",
-      "modified": "2026-09-03T17:22:28.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--2d00ea0a-8f97-5653-a381-a868f87becf1",
-      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--389921fe-ed02-5845-aa3a-0263a8e7bf3d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T11:54:52.000Z",
@@ -1372,17 +1361,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--61550e86-2dbb-5452-ac62-c311c65b879f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T03:13:32.000Z",
-      "modified": "2026-08-31T03:13:32.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--c21871ca-b395-585c-bbd0-810ed40c88de",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--61ac0daa-2249-5af8-9f97-4ac542a476cf",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -1566,17 +1544,6 @@
       "relationship_type": "has",
       "source_ref": "software--c882536f-7b2a-5e14-8b63-614676b3c783",
       "target_ref": "vulnerability--fe2cfaef-b2cf-56f1-8f03-77d394b3bd13"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--7a9263a6-4a8c-5d8f-9bfa-95755146d20e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--5334166f-a031-508f-b2e8-d3868db3903b",
-      "target_ref": "vulnerability--8943a46f-cbe0-5a00-982b-162b10ae1036"
     },
     {
       "type": "relationship",
@@ -2186,17 +2153,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--d05220c5-5ef5-5f1b-a35d-359d4383f1a9",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T03:13:38.000Z",
-      "modified": "2026-09-03T17:22:28.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--2d00ea0a-8f97-5653-a381-a868f87becf1",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--d082853b-7aa1-5ef0-bb7a-f94d634c4602",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T12:00:38.000Z",
@@ -2336,17 +2292,6 @@
       "relationship_type": "uses",
       "source_ref": "report--fc7f3fad-40c8-5410-b17e-2a3bd9404800",
       "target_ref": "attack-pattern--bba68a35-6a0b-5d9c-befe-54dd678156a1"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--e5213642-f82c-517c-94a9-1eb6b5224779",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--4ba86a2e-2477-5606-82fc-e80693f7378a",
-      "target_ref": "vulnerability--896cf75a-ed4a-5f23-8b0f-a715264fd5a1"
     },
     {
       "type": "relationship",
@@ -2996,64 +2941,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.8,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--2d00ea0a-8f97-5653-a381-a868f87becf1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T03:13:38.000Z",
-      "modified": "2026-09-03T17:22:28.000Z",
-      "name": "Remote Code Injection in SeaCMS Template Engine",
-      "description": "## Overview\n\nSeaCMS versions up to 13.6 are vulnerable to a remote code injection vulnerability located within the Template Engine component. The flaw resides in the 'parseIf' function within the 'search.php' file. An unauthenticated remote attacker can exploit this by sending a crafted HTTP request that manipulates the 'searchtype' argument. Successful exploitation allows for the execution of arbitrary code on the underlying web server, potentially leading to full system compromise. This vulnerability has been publicly disclosed and is considered actively exploitable, posing a high risk to organizations utilizing this content management system. \n\n## Impact\n\nSuccessful exploitation of CVE-2026-82598 allows an attacker to achieve remote code execution (RCE) on the host web server. This can lead to unauthorized data access, system disruption, modification of web content, or further movement into the internal network. Given the prevalence of CMS vulnerabilities, this flaw is likely to be targeted by automated scanners and automated exploit scripts.\n\n## Recommendation\n\nPrioritize the immediate remediation of all SeaCMS installations. If an official patch is available from the vendor, apply it immediately. If no patch is available, ensure the web application is behind a Web Application Firewall (WAF) configured to inspect HTTP parameters for malicious payloads.\n\n* Identify and audit all web servers running SeaCMS 13.6 or earlier.\n* Configure WAF rules to sanitize or block input to the 'searchtype' parameter in 'search.php' that contains suspicious characters or script tags.\n* Monitor web server logs for suspicious POST requests targeting 'search.php' with unusual 'searchtype' parameters.\n",
-      "published": "2026-08-31T03:13:38.000Z",
-      "labels": [
-        "cve-2026-82600",
-        "rce",
-        "sql-injection",
-        "web-application-vulnerability",
-        "web-vulnerability",
-        "webserver"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--5334166f-a031-508f-b2e8-d3868db3903b",
-        "vulnerability--8943a46f-cbe0-5a00-982b-162b10ae1036"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-31-seacms-code-injection",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-seacms-code-injection/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82598"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82600"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85137"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-08-31-seacms-code-injection",
-      "x_craftedsignal_event_id": "brief-2026-08-31-seacms-code-injection",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-seacms-code-injection/",
-      "x_craftedsignal_activity_at": "2026-09-03T17:22:28.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -4785,53 +4672,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--c21871ca-b395-585c-bbd0-810ed40c88de",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T03:13:32.000Z",
-      "modified": "2026-08-31T03:13:32.000Z",
-      "name": "Remote Command Injection in TOTOLINK NR1800X",
-      "description": "A command injection vulnerability, tracked as CVE-2026-82597, exists in the TOTOLINK NR1800X router running firmware version 9.1.0u.6681_B20230703. The vulnerability originates within the setUssd function of the /cgi-bin/cstecgi.cgi script. An unauthenticated remote attacker can exploit this flaw by sending a crafted HTTP request with a malicious payload injected into the ussd parameter. \n\nSuccessful exploitation allows the attacker to execute arbitrary commands with the privileges of the web server process on the affected router. Given the availability of public exploit code, the risk of exploitation by opportunistic actors is elevated. This vulnerability is critical for network perimeter security, as routers are common gateways. Defenders should note that this vulnerability does not require prior authentication, making it particularly dangerous for internet-facing devices.\n",
-      "published": "2026-08-31T03:13:32.000Z",
-      "labels": [
-        "command-injection",
-        "network-infrastructure",
-        "remote-code-execution"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--4ba86a2e-2477-5606-82fc-e80693f7378a",
-        "vulnerability--896cf75a-ed4a-5f23-8b0f-a715264fd5a1"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-totolink-command-injection",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-totolink-command-injection/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82597"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-08-totolink-command-injection",
-      "x_craftedsignal_event_id": "brief-2026-08-totolink-command-injection",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-totolink-command-injection/",
-      "x_craftedsignal_activity_at": "2026-08-31T03:13:32.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.4,
-      "x_craftedsignal_epss_max": 0.01131,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--c27f62dc-7c11-5132-985d-a7b1e195246a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T15:58:11.000Z",
@@ -5710,13 +5550,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--4ba86a2e-2477-5606-82fc-e80693f7378a",
-      "name": "NR1800X (9.1.0u.6681_B20230703)",
-      "vendor": "TOTOLINK"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--4ceed688-eb80-50e6-810f-94595ef19dcd",
       "name": "Enterprise Linux",
       "vendor": "Red Hat"
@@ -5727,13 +5560,6 @@
       "id": "software--4d9d9102-14ac-5ff2-9f05-486635d7469c",
       "name": "AC1206 (15.03.06.23)",
       "vendor": "Tenda"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--5334166f-a031-508f-b2e8-d3868db3903b",
-      "name": "SeaCMS (\u003c= 13.6)",
-      "vendor": "SeaCMS"
     },
     {
       "type": "software",
@@ -6400,38 +6226,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-82919",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82919"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--8943a46f-cbe0-5a00-982b-162b10ae1036",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-82598",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-82598",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82598"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--896cf75a-ed4a-5f23-8b0f-a715264fd5a1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-82597",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-82597",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82597"
         }
       ]
     },

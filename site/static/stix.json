@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--8dd2f4b8-1a58-5123-ba8a-d2a363ee7cb1",
+  "id": "bundle--c17132d4-7bbb-514c-af8d-06fc3020c386",
   "objects": [
     {
       "type": "attack-pattern",
@@ -4526,19 +4526,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--2f4339b9-67a0-51b3-b99f-8221c9a8d586",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "name": "ip: 89.46.234.50",
-      "description": "IP address of sqlserver-sqlite.com",
-      "pattern": "[ipv4-addr:value = '89.46.234.50']",
-      "pattern_type": "stix",
-      "valid_from": "2026-10-30T03:01:32.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--2fc4a54b-98cc-54c5-b69b-3f68a2e2d325",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-10T19:00:28.000Z",
@@ -4625,19 +4612,6 @@
       "pattern": "[domain-name:value = 'vps-a117b66a.vps.ovh.net']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:32:57.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--360f5e10-ebb1-5e98-9130-301dffd83a49",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "name": "domain: sqlserver-sqlite.com",
-      "description": "BLOODALCHEMY C2 domain",
-      "pattern": "[domain-name:value = 'sqlserver-sqlite.com']",
-      "pattern_type": "stix",
-      "valid_from": "2026-10-30T03:01:32.000Z"
     },
     {
       "type": "indicator",
@@ -5665,19 +5639,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--6fdf193f-0f35-5eee-b4bd-f0dae8000c32",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "name": "domain: www.ddduuuppp.com",
-      "description": "BLOODALCHEMY C2 domain",
-      "pattern": "[domain-name:value = 'www.ddduuuppp.com']",
-      "pattern_type": "stix",
-      "valid_from": "2026-10-30T03:01:32.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--70ca1ae7-3986-5f3c-bb80-61faaa29b53e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-09T16:09:56.000Z",
@@ -5960,19 +5921,6 @@
       "pattern": "[domain-name:value = '5pbqe4a7.bossbeyteam.click']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:29:56.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--80f53d68-d6ec-55f9-949a-a86e003e6403",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "name": "ip: 192.121.47.20",
-      "description": "IP address of www.ddduuuppp.com",
-      "pattern": "[ipv4-addr:value = '192.121.47.20']",
-      "pattern_type": "stix",
-      "valid_from": "2026-10-30T03:01:32.000Z"
     },
     {
       "type": "indicator",
@@ -6791,19 +6739,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--b045139e-a2f4-5827-bb13-26d8fff0d867",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "name": "hash_sha256: 49fe70419fd19b81ca8d730a6ef7c1ec71b681d60b390761070d42686c7d2068",
-      "description": "GameHook binary renamed svchost.exe",
-      "pattern": "[file:hashes.'SHA-256' = '49fe70419fd19b81ca8d730a6ef7c1ec71b681d60b390761070d42686c7d2068']",
-      "pattern_type": "stix",
-      "valid_from": "2026-10-30T03:01:32.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--b14f1783-01aa-5033-bed2-7a1d4630f91a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:37:28.000Z",
@@ -7168,19 +7103,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--c46cc6bb-ddbb-5123-943d-67acfeb11a1a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "name": "domain: nginxmysql.com",
-      "description": "BLOODALCHEMY C2 domain",
-      "pattern": "[domain-name:value = 'nginxmysql.com']",
-      "pattern_type": "stix",
-      "valid_from": "2026-10-30T03:01:32.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--c5157779-4e33-59ee-b65f-18d96015f8e0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-10-31T15:18:15.000Z",
@@ -7388,19 +7310,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--d038463c-c76a-5164-9d65-af2de6a4ddbf",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "name": "ip: 45.153.126.223",
-      "description": "IP address of nginxmysql.com",
-      "pattern": "[ipv4-addr:value = '45.153.126.223']",
-      "pattern_type": "stix",
-      "valid_from": "2026-10-30T03:01:32.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--d04211cc-f152-5f69-aefe-f8305018aea2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:42:52.000Z",
@@ -7570,19 +7479,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--db807659-a34e-59b5-a0b2-fdb8d322e4af",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "name": "hash_sha256: 364251838edfcf5ef1107fa692da3c5bd9a540482449f645992830134bf807ab",
-      "description": "BLOODALCHEMY payload file (graphics-hook_config.bin)",
-      "pattern": "[file:hashes.'SHA-256' = '364251838edfcf5ef1107fa692da3c5bd9a540482449f645992830134bf807ab']",
-      "pattern_type": "stix",
-      "valid_from": "2026-10-30T03:01:32.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--dbd072fb-6b99-51b5-8ef0-31a015f415ec",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:39:39.000Z",
@@ -7605,19 +7501,6 @@
       "pattern": "[url:value = 'http://kkgemstone.com:5747']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:39:45.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--dc8c3514-ba8d-5801-917c-57d47ee2ebdb",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "name": "hash_sha256: 3fb5a9fb3e2cb1d6208966bd4e55d10282d19c7250d827efa560463d60a12ee4",
-      "description": "BLOODALCHEMY loader DLL (graphics-hook-filter64.dll)",
-      "pattern": "[file:hashes.'SHA-256' = '3fb5a9fb3e2cb1d6208966bd4e55d10282d19c7250d827efa560463d60a12ee4']",
-      "pattern_type": "stix",
-      "valid_from": "2026-10-30T03:01:32.000Z"
     },
     {
       "type": "indicator",
@@ -13052,17 +12935,6 @@
       "relationship_type": "has",
       "source_ref": "software--d5afe796-a0f6-5615-8be2-774b4409c7cc",
       "target_ref": "vulnerability--f9adf18b-2d98-58b4-95e3-31ed949eea83"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--06925854-4e37-5403-9c83-a69b58fede1b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--9ef44099-b00a-5e33-a514-8f5d943e2131",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -19894,6 +19766,17 @@
       "relationship_type": "has",
       "source_ref": "software--02091b8b-3d48-54f2-b361-0d74a2675a99",
       "target_ref": "vulnerability--9a3b5042-36ab-543f-9029-53051d5f6a66"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0fd4f90f-2aaf-5b2d-8c2f-d94f5e26f385",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0d5c9603-2286-5816-a276-bb92c53f4f63",
+      "target_ref": "vulnerability--a419a1d7-df99-59e1-be10-eee02818b4ad"
     },
     {
       "type": "relationship",
@@ -42679,17 +42562,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--30edf071-bf13-5f4d-8fa4-f2831cbdbba1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--9ef44099-b00a-5e33-a514-8f5d943e2131",
-      "target_ref": "indicator--db807659-a34e-59b5-a0b2-fdb8d322e4af"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--30f239fe-7bcf-5737-808a-90c100363ed2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -50874,17 +50746,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--3d6b9218-ceff-5a97-bc20-cd01958cc15a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--9ef44099-b00a-5e33-a514-8f5d943e2131",
-      "target_ref": "indicator--d038463c-c76a-5164-9d65-af2de6a4ddbf"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--3d6df62d-8c41-57ed-9c30-cb9e52a2bac3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -53015,6 +52876,17 @@
       "relationship_type": "has",
       "source_ref": "software--10d5fe65-0fe6-5da5-8b9e-f86e108b3bb1",
       "target_ref": "vulnerability--985431cd-9b15-518e-8654-794c31ad7b24"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--40d48906-94b3-5c91-a207-9086de517872",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T03:30:06.000Z",
+      "modified": "2026-11-29T03:30:06.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--29aa8042-1619-5dcc-a983-b74bb1d5b32d",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -71686,17 +71558,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--5b3548ab-1c8e-5808-855e-a822ef14495d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--9ef44099-b00a-5e33-a514-8f5d943e2131",
-      "target_ref": "indicator--80f53d68-d6ec-55f9-949a-a86e003e6403"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--5b3a2a72-9346-5c95-b07d-d7c3800a7971",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -86701,17 +86562,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--707c6319-1f85-59d9-9a93-779ad4faba58",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--9ef44099-b00a-5e33-a514-8f5d943e2131",
-      "target_ref": "indicator--360f5e10-ebb1-5e98-9130-301dffd83a49"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--708278b1-8779-57d3-913a-acaffd057e30",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-25T16:32:47.000Z",
@@ -100099,17 +99949,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--82c3baf7-5b10-5503-8032-494ef1280df2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "relationship_type": "attributed-to",
-      "source_ref": "report--9ef44099-b00a-5e33-a514-8f5d943e2131",
-      "target_ref": "threat-actor--99e9e3bc-2e16-5fb3-b193-f7fedfe8df94"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--82d04931-8117-57e0-9549-55ac2e616630",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -110945,6 +110784,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--933c9c5a-1971-5a1d-8e89-fc77be04c358",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T03:29:45.000Z",
+      "modified": "2026-11-29T03:29:45.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--53469241-21bd-594c-9686-ea4ec4f6cb4c",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--933e5329-75bb-5f01-bc9f-d30604f68438",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -121138,6 +120988,17 @@
       "relationship_type": "has",
       "source_ref": "software--424be2e8-6663-552f-863c-d816313be0c1",
       "target_ref": "vulnerability--407d6714-e47d-5c88-a8fe-b0d476c2d856"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a27afefc-5bdf-59ca-bcbc-4f2ef92af803",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3c8f8a24-beee-52b8-abcb-2723831b63b1",
+      "target_ref": "vulnerability--9b87a76b-60ce-5612-acde-588ab8ad0e60"
     },
     {
       "type": "relationship",
@@ -143901,17 +143762,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--c29a9727-d019-50dd-9f4f-5b49491e9983",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--9ef44099-b00a-5e33-a514-8f5d943e2131",
-      "target_ref": "attack-pattern--ec0c1b82-cb0b-5af1-8405-949863271ac2"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--c29ef29a-7354-5552-adfa-28c35ed54124",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T16:57:06.000Z",
@@ -145690,17 +145540,6 @@
       "relationship_type": "uses",
       "source_ref": "report--58fffddf-6bfc-5af6-9931-1297738459f2",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--c56c2972-7578-5b1c-9b4d-195300fe0f6b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--9ef44099-b00a-5e33-a514-8f5d943e2131",
-      "target_ref": "attack-pattern--cab43178-fae3-52ac-a29f-a095c60026fa"
     },
     {
       "type": "relationship",
@@ -155363,17 +155202,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--d3786b74-988d-5b7b-a242-02d296c064e3",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--9ef44099-b00a-5e33-a514-8f5d943e2131",
-      "target_ref": "indicator--dc8c3514-ba8d-5801-917c-57d47ee2ebdb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--d379722e-0c84-5bbc-a63d-1273ba79d86c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -157889,6 +157717,17 @@
       "relationship_type": "uses",
       "source_ref": "report--1a2823e7-c9c5-528a-86bc-96491a418bde",
       "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d76ea6ee-81f2-5e6c-8483-6d37b5c38183",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T03:30:06.000Z",
+      "modified": "2026-11-29T03:30:06.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--29aa8042-1619-5dcc-a983-b74bb1d5b32d",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -165076,17 +164915,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--e270d7b4-198a-580a-bf74-8dc4858f2e49",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--9ef44099-b00a-5e33-a514-8f5d943e2131",
-      "target_ref": "indicator--b045139e-a2f4-5827-bb13-26d8fff0d867"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--e277db9b-fb74-5df3-b99c-06bdb0155e27",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -171111,17 +170939,6 @@
       "relationship_type": "has",
       "source_ref": "software--b68eee89-b866-53eb-880d-c4e161c1a0e7",
       "target_ref": "vulnerability--b4edf1fd-b808-51a9-a517-016bc3a9be55"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--ebce3dde-5968-526c-b621-397d1e8e8ea2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--9ef44099-b00a-5e33-a514-8f5d943e2131",
-      "target_ref": "indicator--c46cc6bb-ddbb-5123-943d-67acfeb11a1a"
     },
     {
       "type": "relationship",
@@ -179915,17 +179732,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--f809765b-38fc-561c-bce9-3d4ea270de8a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--9ef44099-b00a-5e33-a514-8f5d943e2131",
-      "target_ref": "indicator--6fdf193f-0f35-5eee-b4bd-f0dae8000c32"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--f80d2c4e-15b0-507b-b357-84769bad6ca9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -185114,17 +184920,6 @@
       "relationship_type": "has",
       "source_ref": "software--10d5fe65-0fe6-5da5-8b9e-f86e108b3bb1",
       "target_ref": "vulnerability--ed714a29-c4f8-5ca8-bb1a-08e99077a98f"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--ffd0b1e0-37eb-5573-bc29-876c87c60838",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--9ef44099-b00a-5e33-a514-8f5d943e2131",
-      "target_ref": "indicator--2f4339b9-67a0-51b3-b99f-8221c9a8d586"
     },
     {
       "type": "relationship",
@@ -216526,6 +216321,56 @@
         "status": "unknown"
       },
       "x_craftedsignal_epss_max": 0.00244,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--29aa8042-1619-5dcc-a983-b74bb1d5b32d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T03:30:06.000Z",
+      "modified": "2026-11-29T03:30:06.000Z",
+      "name": "ssssssss-team magic-api: Code injection in Datasource JDBC Test endpoint (CVE-2026-138105)",
+      "description": "## Overview\nssssssss-team magic-api version 2.2.2 contains a code injection vulnerability within the Datasource JDBC Test Endpoint. The issue is located in the /magic/web/datasource/jdbc/test file, where improper handling of the driverClassName argument allows remote, unauthenticated attackers to execute arbitrary code. The maintainers have been notified, but no patch is currently available.\n\n## Impact\nSuccessful exploitation allows a remote attacker to achieve arbitrary code execution within the context of the application. The vulnerability has been publicly disclosed and is considered exploitable.\n\n## Recommendation\n- Identify and audit any publicly exposed instances of magic-api.\n- Restrict network access to the /magic/web/datasource/jdbc/test endpoint to prevent unauthorized access.\n- Monitor for updates from the ssssssss-team project and apply patches immediately upon release.\n- Hunt for unauthorized requests targeting the vulnerable JDBC test endpoint.",
+      "published": "2026-11-29T03:30:06.000Z",
+      "labels": [
+        "code-injection",
+        "cve-2026-138105"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0d5c9603-2286-5816-a276-bb92c53f4f63",
+        "vulnerability--a419a1d7-df99-59e1-be10-eee02818b4ad"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-29-magic-api-code-injection-cve-2026-138105",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-magic-api-code-injection-cve-2026-138105/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138105"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138105"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-29-magic-api-code-injection-cve-2026-138105",
+      "x_craftedsignal_event_id": "brief-2026-11-29-magic-api-code-injection-cve-2026-138105",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-magic-api-code-injection-cve-2026-138105/",
+      "x_craftedsignal_activity_at": "2026-11-29T03:30:06.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -252573,6 +252418,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--53469241-21bd-594c-9686-ea4ec4f6cb4c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T03:29:45.000Z",
+      "modified": "2026-11-29T03:29:45.000Z",
+      "name": "D-Link DIR-620S OS command injection (CVE-2026-138102)",
+      "description": "## Overview\n\nA security vulnerability (CVE-2026-138102) has been identified in the D-Link DIR-620S router, specifically in the Diagnostic Handler component. An attacker can exploit this via the /usr/sbin/anweb file by manipulating the 'I' argument to achieve OS command injection. The vulnerability can be exploited remotely, and public exploit code exists.\n\n## Impact\n\nThe vulnerability allows for remote OS command injection with high impacts on confidentiality, integrity, and availability (CVSS v3.1 score 9.9).\n\n## Recommendation\n\nNo fixed release has been documented by the vendor for CVE-2026-138102. Organizations using D-Link DIR-620S version 4.0.2 should monitor vendor security portals for upcoming patches and restrict administrative and diagnostic access to the affected devices to trusted IP addresses until a vendor-supplied remediation is applied.",
+      "published": "2026-11-29T03:29:45.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--3c8f8a24-beee-52b8-abcb-2723831b63b1",
+        "vulnerability--9b87a76b-60ce-5612-acde-588ab8ad0e60"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-29-dlink-dir620s-cve-2026-138102",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-dlink-dir620s-cve-2026-138102/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138102"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138102"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-11-29-dlink-dir620s-cve-2026-138102",
+      "x_craftedsignal_event_id": "brief-2026-11-29-dlink-dir620s-cve-2026-138102",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-dlink-dir620s-cve-2026-138102/",
+      "x_craftedsignal_activity_at": "2026-11-29T03:29:45.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.9,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -301443,49 +301333,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--93d354d9-dd90-5fc8-ab82-5c1c6970d461",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:15:06.000Z",
-      "modified": "2026-10-30T03:15:06.000Z",
-      "name": "Suricata: Multiple denial-of-service vulnerabilities",
-      "description": "## Overview\nSuricata version 8.0.8 addresses several high-severity vulnerabilities affecting protocol inspection. These flaws, identified in internal issues #9085, #9101, #9104, and #9133, allow for denial-of-service conditions through resource exhaustion or application crashes.\n\n## Impact\nThe identified vulnerabilities can cause Suricata to cease inspection or crash when processing specifically crafted network traffic, potentially creating a blind spot in network monitoring. Observed impacts include CPU exhaustion, memory exhaustion, and service termination.\n\n## Recommendation\n- Upgrade all Suricata deployments to version 8.0.8 or later immediately.\n- Review network infrastructure logs for evidence of anomalous spikes in resource usage on Suricata sensors corresponding to the protocol parsing activities (TFTP, SIP, HTTP/2, DoH/2).\n",
-      "published": "2026-10-30T03:15:06.000Z",
-      "labels": [
-        "denial-of-service",
-        "network-security",
-        "patch-management"
-      ],
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--157f56d2-7ddb-5880-8c86-aa9a032a219e"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-10-30-suricata-vulns",
-          "url": "https://feed.craftedsignal.io/briefs/2026-10-suricata-vulns/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://seclists.org/oss-sec/2026/q4/438"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-10-30-suricata-vulns",
-      "x_craftedsignal_event_id": "brief-2026-10-30-suricata-vulns",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-10-suricata-vulns/",
-      "x_craftedsignal_activity_at": "2026-10-30T03:15:06.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--93ddd4a5-cfbb-54c0-b1f6-aacfa5312f2b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-21T11:03:46.000Z",
@@ -302007,45 +301854,6 @@
       },
       "x_craftedsignal_cvss_max": 7.1,
       "x_craftedsignal_epss_max": 0.00195,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--94c2891e-3bdb-59aa-91c8-c18c6cab805c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:48.000Z",
-      "modified": "2026-10-30T03:01:48.000Z",
-      "name": "Highcharts: Prototype pollution via series.keys (CVE-2026-118250)",
-      "description": "Highcharts versions 6.1.0 through 13.0.2 are vulnerable to prototype pollution. The library fails to filter dot-separated key paths provided within the `series.keys` configuration. An attacker who controls `series.keys` and the matching point data can use a path such as `__proto__.polluted` to set arbitrary properties on `Object.prototype`. These properties are visible to all JavaScript running in the page. The injected properties are inert until consumed by other code, with consequences depending on the consuming application. No user interaction beyond rendering the chart is required.\n",
-      "published": "2026-10-30T03:01:48.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "vulnerability--8d19ae24-db72-5314-9bfe-c860e054c3f0"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-10-30-highcharts-prototype-pollution",
-          "url": "https://feed.craftedsignal.io/briefs/2026-10-highcharts-prototype-pollution/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/advisories/GHSA-rmqc-xvr3-v46c"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-10-30-highcharts-prototype-pollution",
-      "x_craftedsignal_event_id": "brief-2026-10-30-highcharts-prototype-pollution",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-10-highcharts-prototype-pollution/",
-      "x_craftedsignal_activity_at": "2026-10-30T03:01:48.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_epss_max": 0.00363,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -310427,66 +310235,6 @@
         "source_url": "https://therecord.media/fbi-blames-tradertraitor-for-binance-hack",
         "observed_at": "2026-11-02T00:00:00.000Z",
         "confidence": "medium"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--9ef44099-b00a-5e33-a514-8f5d943e2131",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-30T03:01:32.000Z",
-      "modified": "2026-10-30T09:05:36.000Z",
-      "name": "VAPOR PANDA: AI-Driven ARTEX Global Espionage Campaign",
-      "description": "## Overview\n\nVAPOR PANDA has launched a global espionage campaign utilizing the AI agent framework ARTEX to manage parallel, automated intrusions against over 200 organizations worldwide. By integrating commercial LLMs and the Chinese-developed DeepSeek LLM, the adversary orchestrates complex attack chains directed by human operators. The campaign specifically targets government foreign ministries, defense, pharmaceutical, nuclear, and telecommunications sectors. A notable advancement is the inclusion of specific instructions within the AI-agent workflow to conduct environmental discovery and identify hosts lacking specific security sensors for evasion.\n\n## Attack Chain\n\n1. Initial Access: Exploitation of public-facing applications (SAML, XXE) and use of valid credentials via stolen VPN configurations.\n2. Execution: Issuance of commands to cloud instances via systems managers and execution of payloads via hijacked DLLs.\n3. Credential Access: Usage of XXE to query cloud metadata services, reading LAPS passwords, and forging SAML/mail server administrator tokens.\n4. Privilege Escalation: Abuse of resource-based constrained delegation to impersonate privileged service accounts.\n5. Discovery: Automated inventory of endpoint sensor coverage to guide evasion strategy.\n6. Persistence: Deployment of JSP/PHP web shells on compromised servers.\n7. Collection: Remote extraction of email contents from compromised mail servers.\n8. Exfiltration: Traffic routing through proxies and protocol tunneling (Chisel, SoftEther).\n\n## Impact\n\nThe campaign has impacted high-value government entities in Latin America, Europe, Asia, and the Middle East, alongside strategic industry targets in the U.S. Observed activities include unauthorized access to sensitive internal communications, mailboxes, and strategic target files for future exploitation.\n\n## Recommendation\n\n- Monitor for unauthorized access to cloud metadata services (e.g., 169.254.169.254) originating from unexpected internal processes.\n- Audit and rotate SAML signing keys and administrative service account credentials, particularly those associated with mail server management.\n- Implement strict egress filtering for known proxy and tunneling protocols such as Chisel and SoftEther.\n- Review VPN configurations for anomalies and enforce multi-factor authentication (MFA) for all external remote services.\n- Investigate the presence of unauthorized JSP or PHP files on web servers.\n",
-      "published": "2026-10-30T03:01:32.000Z",
-      "labels": [
-        "ai-agent",
-        "artex",
-        "cloud-security",
-        "credential-theft",
-        "espionage"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "attack-pattern--cab43178-fae3-52ac-a29f-a095c60026fa",
-        "attack-pattern--ec0c1b82-cb0b-5af1-8405-949863271ac2",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "indicator--2f4339b9-67a0-51b3-b99f-8221c9a8d586",
-        "indicator--360f5e10-ebb1-5e98-9130-301dffd83a49",
-        "indicator--6fdf193f-0f35-5eee-b4bd-f0dae8000c32",
-        "indicator--80f53d68-d6ec-55f9-949a-a86e003e6403",
-        "indicator--b045139e-a2f4-5827-bb13-26d8fff0d867",
-        "indicator--c46cc6bb-ddbb-5123-943d-67acfeb11a1a",
-        "indicator--d038463c-c76a-5164-9d65-af2de6a4ddbf",
-        "indicator--db807659-a34e-59b5-a0b2-fdb8d322e4af",
-        "indicator--dc8c3514-ba8d-5801-917c-57d47ee2ebdb",
-        "threat-actor--99e9e3bc-2e16-5fb3-b193-f7fedfe8df94"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-10-30-vapor-panda-artex",
-          "url": "https://feed.craftedsignal.io/briefs/2026-10-vapor-panda-artex/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-10-30-vapor-panda-artex",
-      "x_craftedsignal_event_id": "brief-2026-10-30-vapor-panda-artex",
-      "x_craftedsignal_revision": 2,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-10-vapor-panda-artex/",
-      "x_craftedsignal_activity_at": "2026-10-30T09:05:36.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "threat",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "confirmed_active",
-        "source_url": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/",
-        "observed_at": "2026-10-30T08:54:01.000Z",
-        "confidence": "high"
       },
       "x_craftedsignal_kev_status": "unknown"
     },
@@ -387781,6 +387529,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0d5c9603-2286-5816-a276-bb92c53f4f63",
+      "name": "magic-api (2.2.2)",
+      "vendor": "ssssssss-team"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--0d85f9c4-22ba-5210-ab17-313e30a41e07",
       "name": "Product Import Export for WooCommerce (\u003c 2.6.8)",
       "vendor": "WebToffee"
@@ -388807,13 +388562,6 @@
       "id": "software--157f3146-1e1d-56d7-a07b-45bb93fff5ad",
       "name": "Spring Data Elasticsearch (6.1.0-6.1.2)",
       "vendor": "Spring"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--157f56d2-7ddb-5880-8c86-aa9a032a219e",
-      "name": "Suricata (\u003c 8.0.8)",
-      "vendor": "Suricata"
     },
     {
       "type": "software",
@@ -393392,6 +393140,13 @@
       "id": "software--3c8a4494-6117-5486-a2f4-cee6de737948",
       "name": "Red Hat Enterprise Linux 10",
       "vendor": "X.org"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--3c8f8a24-beee-52b8-abcb-2723831b63b1",
+      "name": "DIR-620S (4.0.2)",
+      "vendor": "D-Link"
     },
     {
       "type": "software",
@@ -417153,15 +416908,6 @@
       "created": "2025-01-01T00:00:00.000Z",
       "modified": "2025-01-01T00:00:00.000Z",
       "name": "Unattributed"
-    },
-    {
-      "type": "threat-actor",
-      "spec_version": "2.1",
-      "id": "threat-actor--99e9e3bc-2e16-5fb3-b193-f7fedfe8df94",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "VAPOR PANDA"
     },
     {
       "type": "threat-actor",
@@ -464290,22 +464036,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--8d19ae24-db72-5314-9bfe-c860e054c3f0",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-118250",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-118250",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118250"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--8d1da2df-2d97-5968-a541-f332a58bf0b5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -469698,6 +469428,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--9b87a76b-60ce-5612-acde-588ab8ad0e60",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138102",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138102",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138102"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--9b8ebe9a-0cd0-57f8-bed0-9c375c1a0463",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -472844,6 +472590,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-124013",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124013"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--a419a1d7-df99-59e1-be10-eee02818b4ad",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138105",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138105",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138105"
         }
       ]
     },
