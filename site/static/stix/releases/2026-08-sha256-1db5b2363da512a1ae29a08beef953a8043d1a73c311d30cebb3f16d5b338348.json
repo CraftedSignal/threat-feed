@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--a886e064-5910-5b4c-8bdb-e69931d1c1e9",
+  "id": "bundle--b1854b34-ab41-5a30-ae9d-29c628c5fafc",
   "objects": [
     {
       "type": "attack-pattern",
@@ -833,17 +833,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--06bc474b-a61f-514a-bdbd-7f83c636837a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--fedd2b5c-7d45-5edb-b864-2fca77047385",
-      "target_ref": "vulnerability--a3cd7587-bc6f-5163-a424-e8c457f54e05"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--06ec1165-67cf-516c-900c-d7a6ace61a21",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -851,17 +840,6 @@
       "relationship_type": "has",
       "source_ref": "software--bcde2333-185c-5ae1-b2c0-dbbce69192a8",
       "target_ref": "vulnerability--ffc0a88f-fa9c-59f0-bcac-4cf14f4ac79f"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--0779a3ae-c93a-551f-a138-f7578a204060",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T05:14:23.000Z",
-      "modified": "2026-08-31T05:14:23.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--9a79a400-2998-54cc-945d-fe7806659341",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -1170,17 +1148,6 @@
       "relationship_type": "uses",
       "source_ref": "report--2e8bcf5f-22bc-55b1-9a2a-8b3387055e72",
       "target_ref": "indicator--74de0ebf-6be8-5f84-aa7e-b1d59ee2c300"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--42c94ea9-0600-54eb-8b43-42bd47511cde",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T05:14:38.000Z",
-      "modified": "2026-08-31T07:15:32.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--aa4cd8ed-9014-5236-ad51-bbe14a9652c7",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -1801,17 +1768,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--a33bb2fe-5de6-5352-8043-732b5d400518",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--c1e63a5b-fcbc-5924-9ad5-c38c1502b0cd",
-      "target_ref": "vulnerability--fc74a84e-60e2-5141-96b6-6e99177c5bf3"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--a4048153-070b-55f6-8a30-e56f0668a572",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T13:58:58.000Z",
@@ -1973,17 +1929,6 @@
       "relationship_type": "uses",
       "source_ref": "report--66e2551b-7a46-5c2c-84a8-585e5f26b392",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--c148d5e3-f484-56ff-ab27-4b52b5c2e63c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--ee84ea98-a826-5b45-89ae-cb9c25c0d9ca",
-      "target_ref": "vulnerability--5c593566-da93-5ce7-8cd2-6d912f89eeb8"
     },
     {
       "type": "relationship",
@@ -3139,46 +3084,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--3c2ca433-af3e-5653-b793-e017e8fba4fa",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T05:14:29.000Z",
-      "modified": "2026-08-31T05:14:29.000Z",
-      "name": "Out-of-Bounds Read Vulnerability in Kamailio AVP Handler",
-      "description": "## Overview\n\nKamailio versions up to 5.5.0 and 6.0.7 are vulnerable to an out-of-bounds read flaw within the get_4bytes function in the ims_registrar_scscf module (file: src/modules/ims_registrar_scscf/cxdx_avp.c). The AVP Handler component fails to properly validate input during processing, which can be exploited by a remote attacker to induce a crash or potentially leak sensitive memory contents. Publicly available exploit code exists, increasing the risk for environments using unpatched versions of the SIP server. The vendor has highlighted that version 5.5.0 is end-of-life and no longer receives security maintenance, necessitating an upgrade to supported versions for organizations currently relying on these legacy releases.\n\n## Impact\n\nThe vulnerability poses a significant risk to SIP-based infrastructure relying on affected versions of Kamailio. Successful exploitation may result in service disruption through denial-of-service or the exposure of sensitive memory data, potentially facilitating further exploitation of the host system.\n\n## Recommendation\n\n- Upgrade Kamailio to a supported version (6.0.8 or later) immediately, as version 5.5.0 is no longer maintained.\n- Apply the vendor-provided patch (commit hash: abb5d60af6eefbd367bf6588c5589566b090e272) to custom builds if an immediate upgrade is not feasible.\n- Monitor logs for repeated crash events or process restarts in the Kamailio service, which may indicate attempts to trigger memory instability via this vulnerability.\n",
-      "published": "2026-08-31T05:14:29.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--fedd2b5c-7d45-5edb-b864-2fca77047385",
-        "vulnerability--a3cd7587-bc6f-5163-a424-e8c457f54e05"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-31-kamailio-oob-read",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-kamailio-oob-read/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82608"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-08-31-kamailio-oob-read",
-      "x_craftedsignal_event_id": "brief-2026-08-31-kamailio-oob-read",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-kamailio-oob-read/",
-      "x_craftedsignal_activity_at": "2026-08-31T05:14:29.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.4,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--45be3a9b-2e1a-56b5-8e38-8868b943a749",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T13:58:19.000Z",
@@ -4055,53 +3960,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--9a79a400-2998-54cc-945d-fe7806659341",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T05:14:23.000Z",
-      "modified": "2026-08-31T05:14:23.000Z",
-      "name": "Unrestricted File Upload in Cozmoslabs Profile Builder Plugin",
-      "description": "## Overview\n\nThe Cozmoslabs Profile Builder plugin for WordPress, in versions up to and including 3.16.1, contains an unrestricted file upload vulnerability. This flaw resides in the 'wppb_ajax_simple_avatar' function within the 'admin-ajax.php' component, which handles simple avatar uploads. Because the handler fails to properly validate the type or content of uploaded files, a remote, unauthenticated attacker can upload arbitrary files to the web server. If the target server is configured to execute files within the upload directory, this vulnerability can be leveraged to achieve remote code execution (RCE). The vulnerability has been publicly disclosed with functional exploit code available. Administrators are advised to update the Profile Builder plugin to version 3.16.2 or later to remediate this issue.\n\n## Attack Chain\n\n1. Attacker performs reconnaissance to identify WordPress sites running vulnerable versions of the Profile Builder plugin.\n2. Attacker crafts a multipart/form-data HTTP POST request targeting /wp-admin/admin-ajax.php.\n3. Attacker includes the action parameter set to trigger the 'wppb_ajax_simple_avatar' handler.\n4. Attacker embeds a malicious script (e.g., a PHP webshell) within the file upload field of the request.\n5. The server-side code fails to validate the extension or MIME type of the uploaded file.\n6. The malicious file is stored on the server's filesystem, typically within the WordPress uploads directory or a subdirectory utilized by the plugin.\n7. Attacker triggers execution of the uploaded file by navigating to its direct URL path.\n8. Attacker gains arbitrary command execution in the context of the web server user.\n\n## Impact\n\nSuccessful exploitation allows for full remote code execution on the underlying web server. This leads to complete compromise of the WordPress site, potential exfiltration of database contents, persistent backdoors, and possible lateral movement into the hosting environment. This vulnerability affects any organization running the vulnerable plugin version on a publicly accessible WordPress instance.\n\n## Recommendation\n\nPrioritized actions for defense:\n- Upgrade the Profile Builder plugin to version 3.16.2 or later immediately.\n- Audit existing files in the WordPress uploads directory for suspicious PHP files if compromise is suspected.\n- Implement web application firewall (WAF) rules to inspect and block anomalous POST requests targeting /wp-admin/admin-ajax.php with suspicious file extensions in the payload.\n- Deploy the provided Sigma rule to detect attempts to invoke the vulnerable AJAX handler.\n",
-      "published": "2026-08-31T05:14:23.000Z",
-      "labels": [
-        "file-upload",
-        "rce",
-        "web-application",
-        "wordpress"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--c1e63a5b-fcbc-5924-9ad5-c38c1502b0cd",
-        "vulnerability--fc74a84e-60e2-5141-96b6-6e99177c5bf3"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-31-profile-builder-rce",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-profile-builder-rce/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82607"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-08-31-profile-builder-rce",
-      "x_craftedsignal_event_id": "brief-2026-08-31-profile-builder-rce",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-profile-builder-rce/",
-      "x_craftedsignal_activity_at": "2026-08-31T05:14:23.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.3,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--9adb513a-cefc-569a-932d-d068caef46da",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T21:59:40.000Z",
@@ -4368,61 +4226,6 @@
       "x_craftedsignal_revision": 1,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-soarkey-auth-bypass/",
       "x_craftedsignal_activity_at": "2026-08-31T07:15:39.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.3,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--aa4cd8ed-9014-5236-ad51-bbe14a9652c7",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T05:14:38.000Z",
-      "modified": "2026-08-31T07:15:32.000Z",
-      "name": "SQL Injection in Online Medicine Delivery System",
-      "description": "## Overview\n\nA SQL injection vulnerability exists in the Online Medicine Delivery System version 1.0, specifically within the Employee::employeeAuthentication function located in the /rider/login.php file. The vulnerability is triggered by the improper sanitization of the emp_email argument during the authentication process. An unauthenticated attacker can supply crafted SQL statements via the emp_email parameter to manipulate database queries. Given that a public exploit exists for this vulnerability, the risk of exploitation by opportunistic threat actors is elevated. Successful exploitation allows for unauthorized authentication bypass, potential data exfiltration, or modification of administrative records within the backend database. Defenders should monitor web access logs for anomalous character sequences within the specified login parameter.\n\n## Impact\n\nThe vulnerability allows for full bypass of the rider authentication mechanism. If exploited, attackers can gain unauthorized access to the system, potentially exposing sensitive medical delivery records, employee information, and platform credentials. The impact is significant given the application's domain, potentially leading to unauthorized disclosure of personal health information (PHI) and PII.\n\n## Recommendation\n\n- Implement input validation and parameterized queries in the /rider/login.php script to neutralize SQL injection vectors.\n- Deploy WAF rules to detect and block SQL injection payloads targeting the emp_email parameter in HTTP POST requests.\n- Review web server logs for high volumes of 4xx or 5xx errors directed at /rider/login.php, which may indicate automated exploitation attempts.\n- Upgrade to a patched version of the Online Medicine Delivery System if available, or isolate the login interface from the public internet.\n",
-      "published": "2026-08-31T05:14:38.000Z",
-      "labels": [
-        "sql-injection",
-        "vulnerability",
-        "web-application",
-        "web-vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--ee84ea98-a826-5b45-89ae-cb9c25c0d9ca",
-        "vulnerability--5c593566-da93-5ce7-8cd2-6d912f89eeb8"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-online-medicine-delivery-sql-injection",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-online-medicine-delivery-sql-injection/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82610"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82613"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82615"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-08-online-medicine-delivery-sql-injection",
-      "x_craftedsignal_event_id": "brief-2026-08-online-medicine-delivery-sql-injection",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-online-medicine-delivery-sql-injection/",
-      "x_craftedsignal_activity_at": "2026-08-31T07:15:32.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -5767,13 +5570,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--c1e63a5b-fcbc-5924-9ad5-c38c1502b0cd",
-      "name": "Profile Builder Plugin (\u003c= 3.16.1)",
-      "vendor": "Cozmoslabs"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--c882536f-7b2a-5e14-8b63-614676b3c783",
       "name": "Ultra RAMDisk Pro (1.82)",
       "vendor": "ieungSoft"
@@ -5811,13 +5607,6 @@
       "spec_version": "2.1",
       "id": "software--e995cc80-eb8d-5b29-b87c-f66aa2b7d7da",
       "name": "nodemailer (\u003c 9.0.1)"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--ee84ea98-a826-5b45-89ae-cb9c25c0d9ca",
-      "name": "Online Medicine Delivery System (1.0)",
-      "vendor": "itsourcecode"
     },
     {
       "type": "software",
@@ -5860,13 +5649,6 @@
       "id": "software--faa34a0a-6ef1-5748-a894-9f65599de714",
       "name": "policies (\u003c 1.3.2)",
       "vendor": "hulumi"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--fedd2b5c-7d45-5edb-b864-2fca77047385",
-      "name": "Kamailio (\u003c= 5.5.0, 6.0.7)",
-      "vendor": "Kamailio"
     },
     {
       "type": "threat-actor",
@@ -6104,22 +5886,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--5c593566-da93-5ce7-8cd2-6d912f89eeb8",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-82610",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-82610",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82610"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--61b6aacf-d095-582d-9eda-f96748469b21",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -6306,22 +6072,6 @@
           "source_name": "cve",
           "external_id": "CVE-2024-5223",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-5223"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--a3cd7587-bc6f-5163-a424-e8c457f54e05",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-82608",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-82608",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82608"
         }
       ]
     },
@@ -6610,22 +6360,6 @@
           "source_name": "cve",
           "external_id": "CVE-2024-1512",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-1512"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--fc74a84e-60e2-5141-96b6-6e99177c5bf3",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-82607",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-82607",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82607"
         }
       ]
     },
