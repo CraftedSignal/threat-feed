@@ -1,39 +1,7 @@
 {
   "type": "bundle",
-  "id": "bundle--ad0cc610-e6ac-5ccd-a0a9-ebf2b296bfdf",
+  "id": "bundle--ab7c6b23-18ef-56f5-8e7f-8a28782da777",
   "objects": [
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Exploitation for Privilege Escalation",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1068",
-          "url": "https://attack.mitre.org/techniques/T1068"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Exploitation for Client Execution",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1203",
-          "url": "https://attack.mitre.org/techniques/T1203"
-        }
-      ]
-    },
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
@@ -191,17 +159,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--1a9d5808-0c5b-5f6a-846f-fbb89d6e6f9f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T21:59:33.000Z",
-      "modified": "2026-08-31T21:59:33.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--250bfaad-577d-5032-8440-699926d23c75",
-      "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--22d6b5ec-8157-5c46-b552-f57781f71de0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -213,17 +170,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--2cd19d1d-b751-536a-a1a2-f459ca4a5a26",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--0a5fc606-5a9e-578a-bcd5-961d5d82118a",
-      "target_ref": "vulnerability--329a6f2c-5be1-5a97-9a4b-60e9ebdb9524"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--4b35cd7a-41ff-588e-8362-1acfcde9c8ad",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -231,17 +177,6 @@
       "relationship_type": "has",
       "source_ref": "software--28506bfd-677a-5f5b-a759-daf52e910ef8",
       "target_ref": "vulnerability--70d5d2f4-115e-5fe9-802d-8c7c801ff0ab"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--521903f2-e270-581e-8f6b-49fbf5ac58cf",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T21:59:40.000Z",
-      "modified": "2026-08-31T21:59:40.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--9adb513a-cefc-569a-932d-d068caef46da",
-      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -279,39 +214,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--9d5304f4-d187-51db-a133-49bfbc7c0d79",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--f4df6aab-ee63-5409-b4dc-a801ac463078",
-      "target_ref": "vulnerability--fd58dbf1-9913-5337-b88c-d36f05c92b58"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--b5330acf-3884-54c0-8692-4a9d3f7b580a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T21:59:47.000Z",
-      "modified": "2026-08-31T21:59:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--b10ed790-5142-52f9-83a2-cbe79f4aec05",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--c3d36b5c-4cd2-5770-a9af-14e8d2f17758",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--bfc91299-5e0e-5d19-ac6f-7002de45331a",
-      "target_ref": "vulnerability--17a41f2e-411f-59d7-b2ea-cce8424c9e2d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--e0ca7faa-23c4-5afe-b15e-c405f9b23f9d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T23:58:45.000Z",
@@ -341,17 +243,6 @@
       "relationship_type": "uses",
       "source_ref": "report--23b60593-2024-5db8-b23f-29325223062f",
       "target_ref": "attack-pattern--d8100894-0062-563c-a81b-7f4820e4cb88"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--ebe98d0e-f67f-5cbc-a7a8-c751afb44de4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--23766c97-04de-5815-ab7f-0502a1f3423e",
-      "target_ref": "vulnerability--89354467-5cd6-52a3-8dfe-4908d2debb6b"
     },
     {
       "type": "relationship",
@@ -426,88 +317,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--250bfaad-577d-5032-8440-699926d23c75",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T21:59:33.000Z",
-      "modified": "2026-08-31T21:59:33.000Z",
-      "name": "Remote Code Execution in GNU Debugger (GDB) via Malicious STABS Debug Data",
-      "description": "## Overview\n\nA memory corruption vulnerability (CVE-2026-13732) exists in the GNU Debugger (GDB) within the STABS debug format parser. The flaw originates in the `read_member_functions()` function located in `gdb/stabsread.c`, where a linked list removal error occurs during the separation of destructor and non-destructor member functions of C++ classes. This error causes destructor entries to persist in the function list while the list length counter is decremented, leading to an out-of-bounds write when the list is copied to its final array. An attacker can weaponize this by crafting an ELF binary with malicious `.stab` and `.stabstr` sections. Triggering the vulnerability requires only that a user open the malicious file in GDB and perform basic symbol inspection, such as setting a breakpoint; execution of the binary itself is not required. This allows for arbitrary command execution within the context of the GDB process, presenting a significant risk to developers and security researchers who handle untrusted binaries.\n\n## Attack Chain\n\n1. Attacker generates a malicious ELF binary with specially crafted `.stab` and `.stabstr` sections.\n2. The malicious ELF binary is distributed to a target developer or security researcher.\n3. The victim opens the malicious ELF binary using GDB.\n4. The victim performs a standard symbol-inspection operation, such as listing symbols or setting a breakpoint.\n5. GDB invokes the `read_member_functions()` function to parse the malformed STABS debug data.\n6. The logic error causes an out-of-bounds write during the management of the C++ member function linked list.\n7. The out-of-bounds write corrupts heap memory to overwrite function pointers or control structures.\n8. GDB executes arbitrary attacker-supplied shellcode within the security context of the user running the debugger.\n\n## Impact\n\nSuccessful exploitation leads to arbitrary command execution within the context of the GDB process. This could allow an attacker to compromise the development environment, exfiltrate sensitive source code, or install persistent backdoors on the analyst's machine. The threat is particularly relevant to developers, reverse engineers, and malware analysts who frequently interact with untrusted binaries.\n\n## Recommendation\n\n1. Update GDB to the latest version that includes the patch for CVE-2026-13732 as soon as it is made available by the GNU project.\n2. Exercise caution when opening binary files with GDB if the source or integrity of the binary cannot be verified.\n3. Run GDB within a sandboxed environment, such as a container or virtual machine, when analyzing unknown or untrusted ELF files to limit the potential impact of a successful exploit.\n",
-      "published": "2026-08-31T21:59:33.000Z",
-      "object_refs": [
-        "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--bfc91299-5e0e-5d19-ac6f-7002de45331a",
-        "vulnerability--17a41f2e-411f-59d7-b2ea-cce8424c9e2d"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-31-gdb-stabs-oob",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-gdb-stabs-oob/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13732"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-08-31-gdb-stabs-oob",
-      "x_craftedsignal_event_id": "brief-2026-08-31-gdb-stabs-oob",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-gdb-stabs-oob/",
-      "x_craftedsignal_activity_at": "2026-08-31T21:59:33.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.8,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--9adb513a-cefc-569a-932d-d068caef46da",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T21:59:40.000Z",
-      "modified": "2026-08-31T21:59:40.000Z",
-      "name": "Integer Overflow Vulnerability in MSI Dragon Center NTIOLib_X64.sys",
-      "description": "## Overview\n\nMSI Dragon Center versions up to and including 2.0.155.0 contain a critical security flaw residing within the NTIOLib_X64.sys kernel-mode driver. Specifically, the MmioWritePath function is susceptible to an integer overflow when processing manipulated input parameters for argument count or element size. Because this component runs with kernel privileges, an attacker with local access to the affected system can exploit this vulnerability to achieve privilege escalation or gain unauthorized control over the operating system. Despite early notification, the vendor has not responded to the disclosure. Proof-of-concept exploit code for this vulnerability has been made public, significantly lowering the barrier for exploitation by local threat actors.\n\n## Impact\n\nThe vulnerability carries a CVSS v3.1 base score of 8.8, reflecting the high potential for system-wide compromise. If exploited, a local attacker can bypass standard security controls to execute arbitrary code with kernel-level permissions. This poses a significant threat to systems where MSI Dragon Center is installed, particularly in multi-user environments or systems where limited-privilege users could potentially leverage the driver to escalate their access.\n\n## Recommendation\n\n1. Identify all systems within the environment running MSI Dragon Center version 2.0.155.0 or earlier.\n2. Until a patch is provided by the vendor, restrict access to the NTIOLib_X64.sys driver or uninstall MSI Dragon Center on systems where it is not business-critical.\n3. Monitor endpoint security logs for unexpected execution of binaries or scripts that interact with kernel-mode drivers, specifically targeting NTIOLib_X64.sys.\n4. Implement strict control over local user accounts to prevent unauthorized users from executing code that could interact with vulnerable drivers.\n",
-      "published": "2026-08-31T21:59:40.000Z",
-      "object_refs": [
-        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--f4df6aab-ee63-5409-b4dc-a801ac463078",
-        "vulnerability--fd58dbf1-9913-5337-b88c-d36f05c92b58"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-msi-dragon-center-integer-overflow",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-msi-dragon-center-integer-overflow/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82908"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-08-msi-dragon-center-integer-overflow",
-      "x_craftedsignal_event_id": "brief-2026-08-msi-dragon-center-integer-overflow",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-msi-dragon-center-integer-overflow/",
-      "x_craftedsignal_activity_at": "2026-08-31T21:59:40.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--a26f3dd4-d1cc-5236-b301-16b2182384d2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T23:58:36.000Z",
@@ -557,47 +366,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--b10ed790-5142-52f9-83a2-cbe79f4aec05",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T21:59:47.000Z",
-      "modified": "2026-08-31T21:59:47.000Z",
-      "name": "SQL Injection Vulnerability in Hospital-Management-System",
-      "description": "## Overview\n\nA SQL injection vulnerability has been identified in version 1.0 of the Hospital-Management-System developed by kishan0725. The flaw resides in the handling of the 'Contact' argument within the '/search.php' script, which fails to properly sanitize user-supplied input before incorporating it into database queries. This vulnerability allows an unauthenticated, remote attacker to execute arbitrary SQL commands against the backend database. A public exploit is available, increasing the risk of exploitation. Given that the vendor is unresponsive and no patch exists, defenders should treat this as a high-priority risk for internet-facing instances of this software.\n\n## Impact\n\nSuccessful exploitation of this vulnerability allows unauthorized access to sensitive healthcare data stored in the application database. An attacker could potentially extract, modify, or delete administrative and patient records, leading to a significant data breach or compromise of system integrity.\n\n## Recommendation\n\nDeploy web application firewall (WAF) rules to inspect and filter suspicious SQL injection patterns in the 'Contact' parameter of requests directed to '/search.php'. If the system is not critical, restrict access to the application via network-level controls until the vendor releases a security update.\n",
-      "published": "2026-08-31T21:59:47.000Z",
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--0a5fc606-5a9e-578a-bcd5-961d5d82118a",
-        "vulnerability--329a6f2c-5be1-5a97-9a4b-60e9ebdb9524"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-hospital-management-sql-injection",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-hospital-management-sql-injection/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82914"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-08-hospital-management-sql-injection",
-      "x_craftedsignal_event_id": "brief-2026-08-hospital-management-sql-injection",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-hospital-management-sql-injection/",
-      "x_craftedsignal_activity_at": "2026-08-31T21:59:47.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.3,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--d218504c-28ed-5d45-a798-23628e365d20",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T23:52:50.000Z",
@@ -634,51 +402,6 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--e55daca1-9bb1-550d-9133-f0f171fe62fa",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T21:59:54.000Z",
-      "modified": "2026-08-31T21:59:54.000Z",
-      "name": "Authentication Bypass in cu silicon",
-      "description": "## Overview\n\nCVE-2026-82919 describes a critical authentication bypass vulnerability affecting the 'cu silicon' package in versions up to and including 0.1.5. The vulnerability is located within the create_app function inside the views.py file, specifically impacting the edit endpoint. Because the endpoint fails to verify user credentials or authorization tokens, a remote, unauthenticated attacker can interact with the component to manipulate application states or data. The vulnerability has been confirmed with a public exploit, making it accessible for threat actors to target vulnerable implementations. Despite prior notification, the vendor has not provided a security update or remediation guidance, leaving current deployments exposed to unauthorized remote manipulation.\n\n## Impact\n\nSuccessful exploitation allows remote, unauthenticated attackers to bypass security controls in deployments using cu silicon. This could result in unauthorized data access, system manipulation, or further escalation depending on the specific integration of the library within the host environment. The impact is assessed as high due to the lack of required authentication and the availability of public exploits.\n\n## Recommendation\n\nPrioritized actions for security teams:\n- Inventory all services or applications utilizing cu silicon version 0.1.5 or earlier.\n- Implement network-level restrictions or Web Application Firewall (WAF) rules to restrict access to endpoints mapped to the vulnerable create_app functionality until a patch is available.\n- Monitor application logs for unauthorized POST or PUT requests targeting edit endpoints associated with the cu silicon package.\n- If a patch is unavailable, consider migrating away from the affected package or implementing a wrapper proxy that enforces authentication before requests reach the vulnerable function.\n",
-      "published": "2026-08-31T21:59:54.000Z",
-      "labels": [
-        "authentication-bypass",
-        "cve-2026-82919",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--23766c97-04de-5815-ab7f-0502a1f3423e",
-        "vulnerability--89354467-5cd6-52a3-8dfe-4908d2debb6b"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-31-cve-2026-82919",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-cve-2026-82919/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82919"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-08-31-cve-2026-82919",
-      "x_craftedsignal_event_id": "brief-2026-08-31-cve-2026-82919",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-cve-2026-82919/",
-      "x_craftedsignal_activity_at": "2026-08-31T21:59:54.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -749,20 +472,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--0a5fc606-5a9e-578a-bcd5-961d5d82118a",
-      "name": "Hospital-Management-System (1.0)",
-      "vendor": "kishan0725"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--23766c97-04de-5815-ab7f-0502a1f3423e",
-      "name": "silicon (\u003c= 0.1.5)",
-      "vendor": "cu"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--2701a070-76f4-55b4-8bce-560aa39024fb",
       "name": "Kirby CMS (\u003c 4.9.5, 5.0.0-5.5.1)",
       "vendor": "Kirby"
@@ -791,23 +500,9 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--bfc91299-5e0e-5d19-ac6f-7002de45331a",
-      "name": "GDB",
-      "vendor": "GNU"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--efc2965a-a205-5e22-b4e2-c2e4235f2640",
       "name": "engine.io (\u003e= 6.5.0 \u003c 6.6.7)",
       "vendor": "Socket.IO"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--f4df6aab-ee63-5409-b4dc-a801ac463078",
-      "name": "Dragon Center (\u003c= 2.0.155.0)",
-      "vendor": "MSI"
     },
     {
       "type": "vulnerability",
@@ -822,38 +517,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-59724",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59724"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--17a41f2e-411f-59d7-b2ea-cce8424c9e2d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-13732",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-13732",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13732"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--329a6f2c-5be1-5a97-9a4b-60e9ebdb9524",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-82914",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-82914",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82914"
         }
       ]
     },
@@ -876,22 +539,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--89354467-5cd6-52a3-8dfe-4908d2debb6b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-82919",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-82919",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82919"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--d31f77f8-386d-5ea4-b028-0473e5c3f16a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -902,22 +549,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-71415",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71415"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--fd58dbf1-9913-5337-b88c-d36f05c92b58",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-82908",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-82908",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82908"
         }
       ]
     }

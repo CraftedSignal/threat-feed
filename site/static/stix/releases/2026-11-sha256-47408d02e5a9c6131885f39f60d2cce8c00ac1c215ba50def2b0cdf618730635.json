@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--0738868c-7833-586d-b7c1-47fd6d1e6b5d",
+  "id": "bundle--14119b9d-ea22-545b-8ddf-c5d043923a77",
   "objects": [
     {
       "type": "attack-pattern",
@@ -88639,6 +88639,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--75c9aa3a-e520-588a-9488-7577af6ba517",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T23:12:35.000Z",
+      "modified": "2026-11-29T23:12:35.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--3ac35cf6-4315-5435-bea9-be908a26d675",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--75ca9040-653e-57e0-852b-f9250352eb4d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-14T14:35:19.000Z",
@@ -169346,6 +169357,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--ed66840c-9633-5221-afdd-617890e6dc2e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a670c986-e60c-50bf-8723-1981a7c05896",
+      "target_ref": "vulnerability--22d8f219-801e-5200-925d-c8c50737b619"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--ed67695b-cacf-5ae9-a749-e3f9f745f9ac",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -227448,6 +227470,47 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3ac35cf6-4315-5435-bea9-be908a26d675",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T23:12:35.000Z",
+      "modified": "2026-11-29T23:12:35.000Z",
+      "name": "Zephyr Project: Out-of-bounds write in Espressif MCPWM driver (CVE-2026-105415)",
+      "description": "## Overview\n\nThe Espressif MCPWM PWM driver in the Zephyr RTOS (drivers/pwm/pwm_mc_esp32.c) fails to perform bounds checking on the channel_idx parameter within the mcpwm_esp32_set_cycles() function. An unprivileged user-mode thread on systems with CONFIG_USERSPACE enabled can supply an arbitrary channel number, leading to an out-of-bounds write in kernel RAM and potential corruption of MCPWM hardware register values.\n\n## Impact\n\nThis vulnerability allows an unprivileged user-mode thread that has been granted access to the MCPWM device to trigger an out-of-bounds write in kernel memory. This can lead to system crashes or potential privilege escalation. Systems not configured with CONFIG_USERSPACE are not affected, as the driver is only accessible to trusted code.\n\n## Recommendation\n\n- Upgrade to Zephyr version 4.5.0 or later to include the mandatory channel bounds check.\n- For environments where an upgrade is not immediately possible, evaluate the necessity of CONFIG_USERSPACE and restrict access to the MCPWM device at the kernel level.\n- Verify if your deployment uses the affected ESP32-C5 or ESP32-C6 SoCs with the vulnerable MCPWM driver configuration.",
+      "published": "2026-11-29T23:12:35.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a670c986-e60c-50bf-8723-1981a7c05896",
+        "vulnerability--22d8f219-801e-5200-925d-c8c50737b619"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-29-zephyr-mcpwm-oob-write-cve-2026-105415",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-zephyr-mcpwm-oob-write-cve-2026-105415/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105415"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-29-zephyr-mcpwm-oob-write-cve-2026-105415",
+      "x_craftedsignal_event_id": "brief-2026-11-29-zephyr-mcpwm-oob-write-cve-2026-105415",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-zephyr-mcpwm-oob-write-cve-2026-105415/",
+      "x_craftedsignal_activity_at": "2026-11-29T23:12:35.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -396517,6 +396580,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--a670c986-e60c-50bf-8723-1981a7c05896",
+      "name": "zephyr (4.4.0 \u003c 4.5.0)",
+      "vendor": "zephyrproject"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--a677d853-c2e2-5848-9b63-3fedc42a77cd",
       "name": "SUSE Manager Proxy (4.3)",
       "vendor": "SUSE"
@@ -419303,6 +419373,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-129128",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129128"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--22d8f219-801e-5200-925d-c8c50737b619",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-105415",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-105415",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105415"
         }
       ]
     },
