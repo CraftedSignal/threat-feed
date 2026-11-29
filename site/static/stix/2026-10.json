@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--1a0e28b2-8d01-553e-a089-56c48255591e",
+  "id": "bundle--4f84a254-04d6-51f3-aa72-61add3c8b9e3",
   "objects": [
     {
       "type": "attack-pattern",
@@ -18472,6 +18472,17 @@
       "relationship_type": "has",
       "source_ref": "software--50ddcd62-214e-554b-a863-d774d673ea7a",
       "target_ref": "vulnerability--a8aca54f-4281-52a1-892c-40271f821db5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--288d0e53-3f56-5d9c-bbf8-84e2e3fd70d6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-10-05T18:02:33.000Z",
+      "modified": "2026-11-29T02:44:10.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d1f1e43a-91b9-569e-ab08-a4e6191d0518",
+      "target_ref": "attack-pattern--2a0eb82d-9673-5f53-b588-4a05cef9a7de"
     },
     {
       "type": "relationship",
@@ -86584,17 +86595,6 @@
       "relationship_type": "has",
       "source_ref": "software--0bda244d-48f9-569c-b0cb-a8c3f371b6ed",
       "target_ref": "vulnerability--c1f365bf-ca5b-51ab-be58-1708ef8998c2"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--fd8e70f8-12e2-5248-abd4-c02d775735d1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-05T18:02:33.000Z",
-      "modified": "2026-10-05T18:02:33.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--d1f1e43a-91b9-569e-ab08-a4e6191d0518",
-      "target_ref": "attack-pattern--ef5045e6-d78f-5963-9f19-c068d08d2597"
     },
     {
       "type": "relationship",
@@ -178164,7 +178164,7 @@
       "id": "report--d1f1e43a-91b9-569e-ab08-a4e6191d0518",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-10-05T18:02:33.000Z",
-      "modified": "2026-10-05T18:02:33.000Z",
+      "modified": "2026-11-29T02:44:10.000Z",
       "name": "Detection of Known Abused DLLs in Suspicious Locations",
       "description": "## Overview\n\nThis brief addresses the detection of DLL sideloading and search order hijacking, common techniques employed by threat actors to execute arbitrary code, maintain persistence, or escalate privileges within a Windows environment. By monitoring for the creation of DLLs known to be vulnerable to hijacking when placed in atypical, user-writable directories such as `\\Users\\`, `\\Windows\\Temp\\`, or `\\ProgramData\\`, security teams can identify malicious activity that attempts to blend in with legitimate system operations. This detection logic relies on EDR telemetry, specifically filesystem events, and cross-references file names against known databases of hijackable libraries. Effective implementation requires the ingestion of detailed process and filesystem telemetry, typically via Sysmon or native EDR sensors, and necessitates careful tuning to account for legitimate software behaviors that may generate false positives in these paths.\n\n## Impact\n\nSuccessful exploitation of DLL sideloading can allow an attacker to achieve code execution under the context of a legitimate process, potentially bypassing security controls, gaining persistence, or elevating privileges to SYSTEM. This technique is frequently observed in post-exploitation phases to maintain long-term access and facilitate lateral movement across the network.\n\n## Recommendation\n\n- Deploy the provided Sigma rule to detect the creation of known vulnerable DLLs in common abuse locations.\n- Integrate endpoint filesystem telemetry (Sysmon Event ID 11) into your SIEM, ensuring complete mapping to the Endpoint data model.\n- Establish a baseline of known-good software installation directories and whitelist legitimate application-specific DLLs to reduce the false positive rate.\n- Prioritize investigation of alerts that show a suspicious parent process associated with the file creation event.\n",
       "published": "2026-10-05T18:02:33.000Z",
@@ -178175,7 +178175,7 @@
         "windows"
       ],
       "object_refs": [
-        "attack-pattern--ef5045e6-d78f-5963-9f19-c068d08d2597",
+        "attack-pattern--2a0eb82d-9673-5f53-b588-4a05cef9a7de",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
       ],
       "external_references": [
@@ -178183,14 +178183,18 @@
           "source_name": "craftedsignal",
           "external_id": "brief-2026-10-windows-dll-sideloading",
           "url": "https://feed.craftedsignal.io/briefs/2026-10-windows-dll-sideloading/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_known_abused_dll_created.yml"
         }
       ],
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-10-windows-dll-sideloading",
       "x_craftedsignal_event_id": "brief-2026-10-windows-dll-sideloading",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-10-windows-dll-sideloading/",
-      "x_craftedsignal_activity_at": "2026-10-05T18:02:33.000Z",
+      "x_craftedsignal_activity_at": "2026-11-29T02:44:10.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {

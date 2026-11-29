@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--9a6812ae-fa5c-5519-9d99-a57c01533a62",
+  "id": "bundle--9215c555-8095-56cd-a0d1-306d8ea00783",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2869,6 +2869,22 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
+      "id": "attack-pattern--d42758d5-65b8-50c0-82f4-156bc950519c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Modify Cloud Compute Configurations",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1578.005",
+          "url": "https://attack.mitre.org/techniques/T1578/005"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
       "id": "attack-pattern--d6650335-6cb1-5456-be61-6a333c34789d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -3039,6 +3055,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1110",
           "url": "https://attack.mitre.org/techniques/T1110"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--dfc383a0-731c-591b-a2e7-3d9690632cf0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Cloud Groups",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1069.003",
+          "url": "https://attack.mitre.org/techniques/T1069/003"
         }
       ]
     },
@@ -41517,6 +41549,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--309bce68-4238-5073-b6e5-72c0b46fb3ed",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:42:49.000Z",
+      "modified": "2026-11-29T02:43:17.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--672c1731-5cf2-51b4-a0d3-723bb38f90c9",
+      "target_ref": "attack-pattern--dfc383a0-731c-591b-a2e7-3d9690632cf0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--309d79c9-2ce0-5fed-b64a-d53cd3c19cf2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -73725,6 +73768,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--60afa7e0-8412-56a2-b676-ef4b1023a3c7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-28T20:47:45.000Z",
+      "modified": "2026-11-29T02:44:10.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--a862480c-d1e0-5f0c-8d3f-094832b69dfc",
+      "target_ref": "attack-pattern--dfc383a0-731c-591b-a2e7-3d9690632cf0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--60affb48-977d-578a-98f0-71d7a4b95d36",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -90397,6 +90451,17 @@
       "relationship_type": "has",
       "source_ref": "software--525c6c24-d723-5c21-b7b0-cb6ea6aae53e",
       "target_ref": "vulnerability--34ccdc8b-f825-57c9-845f-4c1e03e3c05d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--78df8370-c496-51be-9ea7-d9550d5949de",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:41:40.000Z",
+      "modified": "2026-11-29T02:41:40.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--8c99e438-d89e-5c0f-9c80-3da1ed315402",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -108173,6 +108238,17 @@
       "relationship_type": "has",
       "source_ref": "software--7d80d01c-06b9-5959-9c89-a20f90c56aab",
       "target_ref": "vulnerability--1dd3a268-58bf-5c18-a740-33fe6dd9c62a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--93425ba3-6870-5b9a-a853-71c907529e6b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:42:49.000Z",
+      "modified": "2026-11-29T02:43:17.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--672c1731-5cf2-51b4-a0d3-723bb38f90c9",
+      "target_ref": "attack-pattern--5ee3ab13-ad3c-534b-b2c1-7213321a2238"
     },
     {
       "type": "relationship",
@@ -158425,6 +158501,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--de5c9078-2df3-5673-9ede-c2fec231f960",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:43:49.000Z",
+      "modified": "2026-11-29T02:43:49.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--5032fc2a-5aaa-5c89-ba93-90b544c3e949",
+      "target_ref": "attack-pattern--d42758d5-65b8-50c0-82f4-156bc950519c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--de5f0e0d-bf33-5988-a836-6a1e55dcc6c9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -176215,7 +176302,7 @@
       "id": "relationship--f92a5fe0-2dfc-5b1e-8382-c994c382ab67",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-28T20:47:45.000Z",
-      "modified": "2026-11-28T20:47:45.000Z",
+      "modified": "2026-11-29T02:44:10.000Z",
       "relationship_type": "uses",
       "source_ref": "report--a862480c-d1e0-5f0c-8d3f-094832b69dfc",
       "target_ref": "attack-pattern--5ee3ab13-ad3c-534b-b2c1-7213321a2238"
@@ -243389,6 +243476,54 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--5032fc2a-5aaa-5c89-ba93-90b544c3e949",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:43:49.000Z",
+      "modified": "2026-11-29T02:43:49.000Z",
+      "name": "Cloud Security Group Modifications by User Anomalies",
+      "description": "## Overview\nThis detection identifies unusual modifications, creations, or deletions of security groups within cloud environments. By monitoring activities in 30-minute intervals and applying the 3-sigma rule to user behavior, it detects deviations from established baselines. This activity may signal account compromise or insider threats attempting to disrupt services or expose sensitive resources. The methodology is aligned with MITRE ATT\u0026CK technique T1578.005.\n\n## Impact\nConfirmed malicious activity could result in unauthorized modification of network security configurations, potentially exposing sensitive resources or causing service disruptions.\n\n## Recommendation\n- Deploy the provided statistical analytic to cloud infrastructure logs (e.g., AWS CloudTrail).\n- Calibrate the detection by adjusting the time span and outlier thresholds to match environment-specific baseline activity.\n- Investigate users identified as outliers for potential unauthorized account activity or configuration drift.",
+      "published": "2026-11-29T02:43:49.000Z",
+      "labels": [
+        "anomaly-detection",
+        "cloud",
+        "network-security"
+      ],
+      "object_refs": [
+        "attack-pattern--d42758d5-65b8-50c0-82f4-156bc950519c",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--26e7b9e3-8756-5d11-b6a3-7c079bd72032"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-29-cloud-security-group-anomalies",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-cloud-security-group-anomalies/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://attack.mitre.org/techniques/T1578/005/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/cloud/cloud_security_groups_modifications_by_user.yml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-29-cloud-security-group-anomalies",
+      "x_craftedsignal_event_id": "brief-2026-11-29-cloud-security-group-anomalies",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-cloud-security-group-anomalies/",
+      "x_craftedsignal_activity_at": "2026-11-29T02:43:49.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--504d0560-83c7-5c09-b969-cc0d2b0a89cc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T23:13:08.000Z",
@@ -260293,6 +260428,65 @@
       },
       "x_craftedsignal_cvss_max": 7.1,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--672c1731-5cf2-51b4-a0d3-723bb38f90c9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:42:49.000Z",
+      "modified": "2026-11-29T02:43:17.000Z",
+      "name": "AWS IAM: Successful group deletion detection",
+      "description": "## Overview\nThe provided analytic monitors AWS CloudTrail IAM events via Amazon Security Lake to identify successful `DeleteGroup` operations. While not inherently malicious, group deletion can serve as a preparatory step for unauthorized access or privilege escalation.\n\n## Attack Chain\nSuccessful deletion of IAM groups may be a component of broader efforts to manipulate access controls, disrupt administrative operations, or escalate privileges within an AWS environment.\n\n## Impact\nThis activity can result in unauthorized access to sensitive resources or the disruption of AWS environment operations.\n\n## Recommendation\nInstall the Data Lake Federated Analytics App and ingest relevant logs into Splunk. Tune the detection based on source addresses such as corporate offices or VPN terminations and restrict permissions to delete groups to ensure adherence to the principle of least privilege.",
+      "published": "2026-11-29T02:42:49.000Z",
+      "labels": [
+        "access",
+        "aws",
+        "cloud",
+        "iam",
+        "privilege-escalation"
+      ],
+      "object_refs": [
+        "attack-pattern--5ee3ab13-ad3c-534b-b2c1-7213321a2238",
+        "attack-pattern--dfc383a0-731c-591b-a2e7-3d9690632cf0",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--34c1fe94-3bd5-5cc2-9d79-c6beae7a2439"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-29-asl-aws-iam-group-deletion",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-asl-aws-iam-group-deletion/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://awscli.amazonaws.com/v2/documentation/api/latest/reference/iam/delete-group.html"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://docs.aws.amazon.com/IAM/latest/APIReference/API_DeleteGroup.html"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/cloud/asl_aws_iam_successful_group_deletion.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/cloud/aws_iam_failure_group_deletion.yml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-29-asl-aws-iam-group-deletion",
+      "x_craftedsignal_event_id": "brief-2026-11-29-asl-aws-iam-group-deletion",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-asl-aws-iam-group-deletion/",
+      "x_craftedsignal_activity_at": "2026-11-29T02:43:17.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -287475,6 +287669,58 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--8c99e438-d89e-5c0f-9c80-3da1ed315402",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:41:40.000Z",
+      "modified": "2026-11-29T02:41:40.000Z",
+      "name": "Windows Defender: ShieldBreak exploit privilege escalation",
+      "description": "## Overview\n\nThe ShieldBreak exploit leverages a race condition within the Windows Defender platform. By manually loading the Windows Defender client API library (mpclient.dll) from an unauthorized process, the exploit invokes Defender's scanning APIs (IOAV, MpScan) against an object-manager path. This action is part of an exploit targeting the placeholder-hydration behavior of Windows Defender, ultimately leading to local privilege escalation.\n\n## Impact\n\nSuccessful exploitation allows an attacker to achieve local privilege escalation by weaponizing the Windows Defender scanning pipeline against attacker-controlled content.\n\n## Recommendation\n\nDetection engineers should monitor for unauthorized loading of mpclient.dll, specifically when the loading process originates from user-writable or temporary directories.\n\n- Deploy the provided detection logic to identify processes loading mpclient.dll from suspicious paths such as AppData, Temp, and ProgramData.\n- Verify the behavior of legitimate security or third-party monitoring tools that may rely on the Windows Defender client API, as these may trigger false positives.\n- Ensure endpoints are configured to log image-load events (e.g., Sysmon Event ID 7) targeting mpclient.dll.",
+      "published": "2026-11-29T02:41:40.000Z",
+      "labels": [
+        "endpoint",
+        "privilege-escalation",
+        "windows"
+      ],
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--8859c469-b134-5553-b3f5-00823098aee0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-29-shieldbreak-defender",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-shieldbreak-defender/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_defender_mpclient_dll_loaded_by_non_defender_process.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.cyderes.com/howler-cell/rogueplanet-windows-zero-day"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.threatlocker.com/blog/nightmareeclipse-releases-new-poc-shieldbreak-exploits-same-weakness-as-rogueplanet"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-29-shieldbreak-defender",
+      "x_craftedsignal_event_id": "brief-2026-11-29-shieldbreak-defender",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-shieldbreak-defender/",
+      "x_craftedsignal_activity_at": "2026-11-29T02:41:40.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--8cacc451-83d9-5e33-9f8d-c2d336ee9611",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-17T23:04:30.000Z",
@@ -308873,17 +309119,19 @@
       "id": "report--a862480c-d1e0-5f0c-8d3f-094832b69dfc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-28T20:47:45.000Z",
-      "modified": "2026-11-28T20:47:45.000Z",
+      "modified": "2026-11-29T02:44:10.000Z",
       "name": "AWS IAM Delete Policy Monitoring",
       "description": "## Overview\n\nThe following analytic detects the deletion of an IAM policy in AWS by leveraging AWS CloudTrail logs to identify 'DeletePolicy' events, excluding those from AWS internal services. Monitoring this behavior ensures that only authorized changes are made to IAM policies.\n\n## Attack Chain\n\nUnauthorized policy deletions can disrupt access controls and weaken security postures. If confirmed malicious, an attacker could remove critical security policies, potentially leading to privilege escalation, unauthorized access, or data exfiltration.\n\n## Impact\n\nUnauthorized policy deletion can lead to the removal of critical security policies, privilege escalation, unauthorized access, or data exfiltration.\n\n## Recommendation\n\nThis detection requires tuning to provide high fidelity. It should be tuned based on source addresses (corporate offices, VPN terminations) or by groups of users, as not every user with AWS access should have permission to delete policies. Implementation requires the Splunk AWS Add-on and Splunk App for AWS to process AWS CloudTrail logs.",
       "published": "2026-11-28T20:47:45.000Z",
       "labels": [
+        "access-control",
         "aws",
         "cloud",
         "iam"
       ],
       "object_refs": [
         "attack-pattern--5ee3ab13-ad3c-534b-b2c1-7213321a2238",
+        "attack-pattern--dfc383a0-731c-591b-a2e7-3d9690632cf0",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--d0f82a22-9f10-5693-a772-70cfa40bc4a4"
       ],
@@ -308895,6 +309143,14 @@
         },
         {
           "source_name": "reference",
+          "url": "https://awscli.amazonaws.com/v2/documentation/api/latest/reference/iam/delete-group.html"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://docs.aws.amazon.com/IAM/latest/APIReference/API_DeleteGroup.html"
+        },
+        {
+          "source_name": "reference",
           "url": "https://docs.aws.amazon.com/IAM/latest/APIReference/API_DeletePolicy.html"
         },
         {
@@ -308903,15 +309159,23 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/cloud/asl_aws_iam_delete_policy.yml"
+        },
+        {
+          "source_name": "reference",
           "url": "https://github.com/splunk/security_content/blob/main/detections/cloud/aws_iam_delete_policy.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/cloud/aws_iam_successful_group_deletion.yml"
         }
       ],
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-11-28-aws-iam-delete-policy",
       "x_craftedsignal_event_id": "brief-2026-11-28-aws-iam-delete-policy",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-aws-iam-delete-policy/",
-      "x_craftedsignal_activity_at": "2026-11-28T20:47:45.000Z",
+      "x_craftedsignal_activity_at": "2026-11-29T02:44:10.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -378073,6 +378337,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--26e7b9e3-8756-5d11-b6a3-7c079bd72032",
+      "name": "AWS CloudTrail",
+      "vendor": "Amazon"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--26e9f981-5f26-5efa-abb1-6f37a91ea63d",
       "name": "Getwid (\u003c= 3.0.3)",
       "vendor": "MotoPress"
@@ -379658,6 +379929,13 @@
       "id": "software--34baf15c-23f0-5ba9-a44e-d7bce9e7b120",
       "name": "Authoritative (5.1.0-5.1.5)",
       "vendor": "PowerDNS"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--34c1fe94-3bd5-5cc2-9d79-c6beae7a2439",
+      "name": "AWS IAM",
+      "vendor": "Amazon"
     },
     {
       "type": "software",
