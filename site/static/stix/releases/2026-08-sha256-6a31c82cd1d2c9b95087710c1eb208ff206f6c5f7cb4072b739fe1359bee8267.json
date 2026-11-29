@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--8fd6f93e-3cf1-5b4e-8d25-663927c55a76",
+  "id": "bundle--587fd23e-1673-5906-9761-c4e2ea437880",
   "objects": [
     {
       "type": "attack-pattern",
@@ -143,22 +143,6 @@
           "source_name": "mitre-attack",
           "external_id": "T1190",
           "url": "https://attack.mitre.org/techniques/T1190"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--2e82cf82-b6ce-54dc-ac5a-e6771db65c01",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Exploitation for Defense Evasion",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1211",
-          "url": "https://attack.mitre.org/techniques/T1211"
         }
       ]
     },
@@ -959,17 +943,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--139ebe4f-fb6f-5cfd-9b77-05cda2ffe4c0",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T01:12:58.000Z",
-      "modified": "2026-09-01T13:31:06.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--26639dae-3c71-5461-95d2-a9a07447b700",
-      "target_ref": "attack-pattern--2e82cf82-b6ce-54dc-ac5a-e6771db65c01"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--153e7c0f-846f-5fc2-84b8-a0f456fcc535",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -1131,17 +1104,6 @@
       "relationship_type": "uses",
       "source_ref": "report--2d00ea0a-8f97-5653-a381-a868f87becf1",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--343c480d-f174-553f-8866-f98fff592986",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--94573a8c-27e7-5999-9c62-8092d7472868",
-      "target_ref": "vulnerability--9175cf4a-42dd-569d-9ab1-bdc579cb0c9e"
     },
     {
       "type": "relationship",
@@ -2048,17 +2010,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--c0d6a320-407f-53fa-9b59-f26ac179b5ef",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--542bd69a-822a-57ff-b0cb-89bef40218f7",
-      "target_ref": "vulnerability--d9449560-2657-536a-a2fc-fc01c2eadc33"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--c148d5e3-f484-56ff-ab27-4b52b5c2e63c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2422,17 +2373,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--e7ea3bb0-77bb-54da-825f-1e66ceb2612e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--94573a8c-27e7-5999-9c62-8092d7472868",
-      "target_ref": "vulnerability--a7e6330c-9a29-58ba-865a-d5c01562bde6"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--e870f5b6-ecdc-5790-a6b8-440598d4178a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2605,28 +2545,6 @@
       "relationship_type": "uses",
       "source_ref": "report--6740340d-330d-5e73-8067-5a3a1c502cb8",
       "target_ref": "indicator--ac9f3cf3-6ee0-56ac-981c-d997690627a4"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--fd60808c-65d9-522a-8e71-b46a57606168",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T01:18:37.000Z",
-      "modified": "2026-08-31T01:18:37.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--3c394a2c-97d2-5a9c-8d7e-7f1158856b46",
-      "target_ref": "attack-pattern--fe1e140b-0e35-5f0d-a990-f0c9146cacb3"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--fe0dd31c-014d-53ea-b65e-02d80e6ec2c2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T01:12:58.000Z",
-      "modified": "2026-09-01T13:31:06.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--26639dae-3c71-5461-95d2-a9a07447b700",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -3083,63 +3001,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--26639dae-3c71-5461-95d2-a9a07447b700",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T01:12:58.000Z",
-      "modified": "2026-09-01T13:31:06.000Z",
-      "name": "Remote Stack-Based Buffer Overflow in D-Link DIR-825M",
-      "description": "## Overview\n\nD-Link DIR-825M firmware version 1.1.8 contains a critical stack-based buffer overflow vulnerability identified as CVE-2026-82592. The vulnerability is located within the sub_46725C function of the Disk Formatting Handler component, specifically triggered through the /boafrm/formDiskFormat endpoint. By sending a maliciously crafted HTTP request containing an overly long 'partition' argument, an unauthenticated remote attacker can corrupt the stack, potentially leading to arbitrary code execution on the affected router. The exploit is currently public, significantly increasing the risk of exploitation by threat actors targeting small office/home office (SOHO) network infrastructure.\n\n## Impact\n\nSuccessful exploitation of this vulnerability allows unauthenticated remote attackers to gain full control over the affected D-Link DIR-825M router. This can lead to complete device compromise, unauthorized network access, interception of traffic, and persistence within the victim's network. Given that these devices are typically internet-facing, the risk of widespread automated exploitation is high.\n\n## Recommendation\n\n* Immediately restrict access to the web management interface of the D-Link DIR-825M to trusted internal IP addresses only.\n* Disable remote management features on all exposed D-Link devices to prevent unauthenticated access to the /boafrm/formDiskFormat endpoint.\n* Monitor network traffic for HTTP POST requests directed at the /boafrm/formDiskFormat path, particularly those containing suspicious strings or excessive length in the 'partition' parameter.\n* Check for firmware updates from the vendor; if no patch is available, replace the device or isolate it from the public internet.\n",
-      "published": "2026-08-31T01:12:58.000Z",
-      "labels": [
-        "buffer-overflow",
-        "network-security",
-        "remote-code-execution"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "attack-pattern--2e82cf82-b6ce-54dc-ac5a-e6771db65c01",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--94573a8c-27e7-5999-9c62-8092d7472868",
-        "vulnerability--9175cf4a-42dd-569d-9ab1-bdc579cb0c9e",
-        "vulnerability--a7e6330c-9a29-58ba-865a-d5c01562bde6"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-30-dlink-buffer-overflow",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-dlink-buffer-overflow/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82592"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82593"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=AE38148F-C00C-5A5C-87F5-DA9FEA8D6FD9\u0026utm_source=rss\u0026utm_medium=rss"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-08-30-dlink-buffer-overflow",
-      "x_craftedsignal_event_id": "brief-2026-08-30-dlink-buffer-overflow",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-dlink-buffer-overflow/",
-      "x_craftedsignal_activity_at": "2026-09-01T13:31:06.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.9,
-      "x_craftedsignal_epss_max": 0.00767,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--2d00ea0a-8f97-5653-a381-a868f87becf1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T03:13:38.000Z",
@@ -3426,54 +3287,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.4,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--3c394a2c-97d2-5a9c-8d7e-7f1158856b46",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T01:18:37.000Z",
-      "modified": "2026-08-31T01:18:37.000Z",
-      "name": "Concrete CMS IDOR Vulnerability in Conversation Rating Endpoint",
-      "description": "## Overview\n\nConcrete CMS versions 9.5.0 and earlier are affected by an Insecure Direct Object Reference (IDOR) vulnerability, tracked as CVE-2026-8239. The vulnerability exists within the '/ccm/frontend/conversations/get_rating' endpoint. This endpoint accepts a 'message_id' parameter via a GET request and returns the rating score of the corresponding message. Crucially, the application fails to perform any authorization checks to verify if the requester has permission to access the requested message object.\n\nBy supplying sequential or arbitrary numeric identifiers in the 'message_id' parameter, an unauthenticated attacker can determine the existence of private messages and retrieve their associated rating scores. This information disclosure flaw allows for the enumeration of messages within the system. The issue is remediated in Concrete CMS version 9.5.1, which introduces authorization checks to ensure users can only access information for which they have explicit permissions.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated attackers to conduct reconnaissance on system messaging activity. By iterating through message IDs, an attacker can confirm the existence of private conversations and extract rating data, leading to the exposure of information that should otherwise be restricted. While the impact is limited to metadata (ratings) and existence confirmation, it poses a privacy risk in environments where message interactions are intended to be confidential.\n\n## Recommendation\n\nPrioritize the upgrade of all instances of Concrete CMS to version 9.5.1 or later to remediate CVE-2026-8239. For defenders, monitor web server logs for high-frequency or anomalous access to the '/ccm/frontend/conversations/get_rating' endpoint, particularly those involving sequential or rapid incrementation of the 'messageId' or 'message_id' query parameters.\n",
-      "published": "2026-08-31T01:18:37.000Z",
-      "labels": [
-        "idor",
-        "information-disclosure",
-        "reconnaissance",
-        "web-application"
-      ],
-      "object_refs": [
-        "attack-pattern--fe1e140b-0e35-5f0d-a990-f0c9146cacb3",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--542bd69a-822a-57ff-b0cb-89bef40218f7",
-        "vulnerability--d9449560-2657-536a-a2fc-fc01c2eadc33"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-concrete-cms-idor",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-concrete-cms-idor/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-AJ2108-CVE-2026-8239"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-08-concrete-cms-idor",
-      "x_craftedsignal_event_id": "brief-2026-08-concrete-cms-idor",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-concrete-cms-idor/",
-      "x_craftedsignal_activity_at": "2026-08-31T01:18:37.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 5.3,
-      "x_craftedsignal_epss_max": 0.00195,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -5925,13 +5738,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--542bd69a-822a-57ff-b0cb-89bef40218f7",
-      "name": "Concrete Cms (\u003c 9.5.1)",
-      "vendor": "Concretecms"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--57eba30b-1f3a-5ced-950f-e572cf2a836b",
       "name": "@hulumi/drift (\u003c 1.3.2)",
       "vendor": "hulumi"
@@ -6054,13 +5860,6 @@
       "id": "software--913473c0-a898-5a78-91c5-3b99b72d4ca5",
       "name": "ToolJet (\u003c 3.16.208)",
       "vendor": "ToolJet"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--94573a8c-27e7-5999-9c62-8092d7472868",
-      "name": "DIR-825M (1.1.8)",
-      "vendor": "D-Link"
     },
     {
       "type": "software",
@@ -6671,22 +6470,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--9175cf4a-42dd-569d-9ab1-bdc579cb0c9e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-82593",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-82593",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82593"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--93a12f50-4dde-523f-a8f5-d9e10ccf2b04",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -6745,22 +6528,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-82608",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82608"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--a7e6330c-9a29-58ba-865a-d5c01562bde6",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-82592",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-82592",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82592"
         }
       ]
     },
@@ -6905,22 +6672,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-71415",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71415"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--d9449560-2657-536a-a2fc-fc01c2eadc33",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-8239",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-8239",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-8239"
         }
       ]
     },
