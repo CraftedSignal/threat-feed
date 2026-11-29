@@ -1,23 +1,7 @@
 {
   "type": "bundle",
-  "id": "bundle--be38ce4a-176d-5273-8c8a-9a6b48cba107",
+  "id": "bundle--b73b972e-58f0-53f5-a993-e26e58afb91b",
   "objects": [
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--003dd11e-6b72-5943-8a73-a2bc6954b663",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Transfer Data to Cloud Account",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1537",
-          "url": "https://attack.mitre.org/techniques/T1537"
-        }
-      ]
-    },
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
@@ -47,38 +31,6 @@
           "source_name": "mitre-attack",
           "external_id": "T1203",
           "url": "https://attack.mitre.org/techniques/T1203"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--0856bd82-6dcb-584e-bbac-9f484aa79d34",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Indicator Removal",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1070",
-          "url": "https://attack.mitre.org/techniques/T1070"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--1c2f2ef4-96d1-5f02-86f0-bf0721251ef2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Event Triggered Execution",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1546",
-          "url": "https://attack.mitre.org/techniques/T1546"
         }
       ]
     },
@@ -117,54 +69,6 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--5817493e-ef12-5a84-adbd-e6ff66112ecd",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Valid Accounts",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1078",
-          "url": "https://attack.mitre.org/techniques/T1078"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--5ee3ab13-ad3c-534b-b2c1-7213321a2238",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Account Manipulation",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1098",
-          "url": "https://attack.mitre.org/techniques/T1098"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--78e9680c-6237-58ae-9fbc-cc54d6a2ebad",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Acquire Infrastructure",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1583",
-          "url": "https://attack.mitre.org/techniques/T1583"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
       "id": "attack-pattern--942c509a-a6cb-5ec1-bdbc-488dbadf021d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -175,22 +79,6 @@
           "source_name": "mitre-attack",
           "external_id": "T1105",
           "url": "https://attack.mitre.org/techniques/T1105"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--aa4a3022-19bc-57a4-b7ca-78b6316d10ac",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Stage Capabilities",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1608",
-          "url": "https://attack.mitre.org/techniques/T1608"
         }
       ]
     },
@@ -229,22 +117,6 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--c2e6b7a7-4d3e-5088-b103-b0a679e94ab5",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Cloud Service Discovery",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1526",
-          "url": "https://attack.mitre.org/techniques/T1526"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
       "id": "attack-pattern--c70a2e65-c065-55f2-9e9e-0ff6d591826b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -271,22 +143,6 @@
           "source_name": "mitre-attack",
           "external_id": "T1204",
           "url": "https://attack.mitre.org/techniques/T1204"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Unsecured Credentials",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1552",
-          "url": "https://attack.mitre.org/techniques/T1552"
         }
       ]
     },
@@ -329,28 +185,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--05fef037-03ed-5110-b6c9-3ded9921c0c0",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:58:40.000Z",
-      "modified": "2026-08-31T17:58:40.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--9fa81e5d-de1f-584f-a124-46682933892f",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--064fdf46-5d55-506f-9cac-45e33bdf3853",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:58:26.000Z",
-      "modified": "2026-08-31T17:58:26.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--9b940703-d154-5119-a491-543c26e5f392",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--06ec1165-67cf-516c-900c-d7a6ace61a21",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -369,17 +203,6 @@
       "relationship_type": "uses",
       "source_ref": "report--d218504c-28ed-5d45-a798-23628e365d20",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--0b60be8b-a5c7-5df4-9b43-253d460fd6ff",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:52:54.000Z",
-      "modified": "2026-08-31T17:52:54.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--ab4c95e9-4a1d-5deb-86d6-62b185a960fd",
-      "target_ref": "attack-pattern--5ee3ab13-ad3c-534b-b2c1-7213321a2238"
     },
     {
       "type": "relationship",
@@ -439,28 +262,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--2f80e8c2-722c-5e43-866f-2220a721dec2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:52:43.000Z",
-      "modified": "2026-08-31T17:52:43.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--9944fc1d-5cf6-56b4-aedc-4fd9d25ba98f",
-      "target_ref": "attack-pattern--1c2f2ef4-96d1-5f02-86f0-bf0721251ef2"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--3c1e06cd-80ef-50be-b51f-8960785f1485",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:52:25.000Z",
-      "modified": "2026-09-07T10:42:51.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--0d2f44a3-d293-5406-a1a6-27401e98f980",
-      "target_ref": "attack-pattern--0856bd82-6dcb-584e-bbac-9f484aa79d34"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--430d3731-18ce-53cd-9e7f-454ac2027866",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -483,17 +284,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--5207fcff-6ac6-564f-8dc1-a0a6abd995c2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:58:47.000Z",
-      "modified": "2026-08-31T17:58:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--769e79c7-af6e-55d9-8a71-3a56dab01c85",
-      "target_ref": "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--521903f2-e270-581e-8f6b-49fbf5ac58cf",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T21:59:40.000Z",
@@ -512,17 +302,6 @@
       "relationship_type": "has",
       "source_ref": "software--80b19b37-5961-5e08-bab4-908f263ece64",
       "target_ref": "vulnerability--80312503-41db-50bd-9cf6-4aa16d72aa67"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--59db4a42-981b-5819-a6bb-3d4ce7aae6fd",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--a74f2ca5-1fb2-5ae1-9eef-0c732d25bb5a",
-      "target_ref": "vulnerability--6235399d-1e19-5fb5-90f1-fda36591cc4e"
     },
     {
       "type": "relationship",
@@ -582,17 +361,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--7a43473a-3375-5200-a54f-9c830f8190af",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--c882536f-7b2a-5e14-8b63-614676b3c783",
-      "target_ref": "vulnerability--fe2cfaef-b2cf-56f1-8f03-77d394b3bd13"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--7e20b6a9-cbf8-5117-9cad-9b541edfa67f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -604,28 +372,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--850ef945-4de2-588b-aa8d-e78bf342ce56",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:52:25.000Z",
-      "modified": "2026-09-07T10:42:51.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--0d2f44a3-d293-5406-a1a6-27401e98f980",
-      "target_ref": "attack-pattern--c2e6b7a7-4d3e-5088-b103-b0a679e94ab5"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--928a2a2e-249f-58f4-8d8e-57f04108840a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:58:33.000Z",
-      "modified": "2026-08-31T17:58:33.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--6a3024d2-1878-599f-8b77-f928a01df441",
-      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--9d5304f4-d187-51db-a133-49bfbc7c0d79",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -633,39 +379,6 @@
       "relationship_type": "has",
       "source_ref": "software--f4df6aab-ee63-5409-b4dc-a801ac463078",
       "target_ref": "vulnerability--fd58dbf1-9913-5337-b88c-d36f05c92b58"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--a30dbca4-c19f-5d3d-8472-066cc6df013d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--29a6b6cb-e025-529a-a93f-f0dda7ce8b60",
-      "target_ref": "vulnerability--ac8e9e8f-3380-5ce1-b897-d981fe7cff5f"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--a32b4275-77c2-5947-b4de-b78def44c312",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:58:26.000Z",
-      "modified": "2026-08-31T17:58:26.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--9b940703-d154-5119-a491-543c26e5f392",
-      "target_ref": "attack-pattern--003dd11e-6b72-5943-8a73-a2bc6954b663"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--b4e44118-6d18-5e62-921f-f5667665b09b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:53:03.000Z",
-      "modified": "2026-08-31T17:53:03.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--03fa139c-902e-5300-b07a-e97e6cfc267f",
-      "target_ref": "attack-pattern--5ee3ab13-ad3c-534b-b2c1-7213321a2238"
     },
     {
       "type": "relationship",
@@ -692,28 +405,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--c1b9e7be-7b37-5de9-a214-e040aec02921",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:52:33.000Z",
-      "modified": "2026-08-31T17:52:33.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--f405899c-aa4a-5c4d-9f43-140a36b23fb1",
-      "target_ref": "attack-pattern--1c2f2ef4-96d1-5f02-86f0-bf0721251ef2"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--c246a4a6-5421-582f-8881-c398f92d06d2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--58e2ae4b-b406-5700-8beb-88c31a36706c",
-      "target_ref": "vulnerability--167c6009-a105-59a0-bca1-84f1715acd2f"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--c3d36b5c-4cd2-5770-a9af-14e8d2f17758",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -721,17 +412,6 @@
       "relationship_type": "has",
       "source_ref": "software--bfc91299-5e0e-5d19-ac6f-7002de45331a",
       "target_ref": "vulnerability--17a41f2e-411f-59d7-b2ea-cce8424c9e2d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--c8980480-0a97-5e2b-9cc1-fd2395b8b1b1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:52:25.000Z",
-      "modified": "2026-09-07T10:42:51.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--0d2f44a3-d293-5406-a1a6-27401e98f980",
-      "target_ref": "attack-pattern--78e9680c-6237-58ae-9fbc-cc54d6a2ebad"
     },
     {
       "type": "relationship",
@@ -758,17 +438,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--e9815b77-b6b0-51d5-a3c7-053f3f58ba3d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:53:03.000Z",
-      "modified": "2026-08-31T17:53:03.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--03fa139c-902e-5300-b07a-e97e6cfc267f",
-      "target_ref": "attack-pattern--5817493e-ef12-5a84-adbd-e6ff66112ecd"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--e9b0b4ff-7cdc-5daf-baec-7f5d9559432e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T23:58:45.000Z",
@@ -791,17 +460,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--ef01af1b-5cd0-5162-a337-7f6f8931d261",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:52:54.000Z",
-      "modified": "2026-08-31T17:52:54.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--ab4c95e9-4a1d-5deb-86d6-62b185a960fd",
-      "target_ref": "attack-pattern--aa4a3022-19bc-57a4-b7ca-78b6316d10ac"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--f44bb7f0-35d5-5d98-9f01-926af2e508e9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T23:58:45.000Z",
@@ -809,115 +467,6 @@
       "relationship_type": "uses",
       "source_ref": "report--23b60593-2024-5db8-b23f-29325223062f",
       "target_ref": "attack-pattern--c70a2e65-c065-55f2-9e9e-0ff6d591826b"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--03fa139c-902e-5300-b07a-e97e6cfc267f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:53:03.000Z",
-      "modified": "2026-08-31T17:53:03.000Z",
-      "name": "AWS Bedrock AgentCore Privilege Escalation via IAM Role Assumption",
-      "description": "## Overview\n\nAWS Bedrock AgentCore services, including code interpreters, agent runtimes, browser sessions, and harnesses, execute user-defined workloads within isolated MicroVM environments. A privilege escalation vector exists where an attacker possessing both `iam:PassRole` and `bedrock-agentcore:Create*` permissions can create these resources and explicitly attach a privileged IAM execution role. Once the resource is initialized, any code or session initiated within that environment assumes the identity of the attached role. This allows attackers to bypass their original permission boundaries, effectively inheriting the permissions of roles that trust `bedrock-agentcore.amazonaws.com`. Because standard CloudTrail management events do not capture the subsequent data-plane operations (e.g., code execution or session invocation), this activity often remains invisible to organizations that have not enabled specific data-plane logging.\n\n## Impact\n\nSuccessful exploitation allows an attacker to escalate privileges to match the scope of an assigned IAM role. This can result in unauthorized access to sensitive data, modification of cloud infrastructure, or further lateral movement within an AWS environment. The technique affects organizations utilizing AWS Bedrock for AI/ML workloads where IAM roles are insufficiently scoped or where identity-based access controls are not strictly enforced on the provisioning of AgentCore resources.\n\n## Recommendation\n\n- Enable data-plane logging for Bedrock AgentCore to ensure that post-creation session invocations are captured in logs.\n- Implement strict IAM policies for `iam:PassRole`, ensuring that callers are restricted using `iam:PassedToService` conditions specifically limiting the roles that can be passed to Bedrock.\n- Audit all `CreateCodeInterpreter`, `CreateAgentRuntime`, `CreateBrowser`, and `CreateHarness` events in CloudTrail to identify provisioning by non-standard users or roles.\n- Revoke `iam:PassRole` permissions from non-privileged identities and rotate credentials for any roles that may have been compromised through unauthorized resource association.\n",
-      "published": "2026-08-31T17:53:03.000Z",
-      "labels": [
-        "aws",
-        "cloud",
-        "persistence",
-        "privilege-escalation"
-      ],
-      "object_refs": [
-        "attack-pattern--5817493e-ef12-5a84-adbd-e6ff66112ecd",
-        "attack-pattern--5ee3ab13-ad3c-534b-b2c1-7213321a2238",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--9868739b-8720-5ae3-986e-608e7a2391ca"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-aws-bedrock-privilege-escalation",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-aws-bedrock-privilege-escalation/"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-08-aws-bedrock-privilege-escalation",
-      "x_craftedsignal_event_id": "brief-2026-08-aws-bedrock-privilege-escalation",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-aws-bedrock-privilege-escalation/",
-      "x_craftedsignal_activity_at": "2026-08-31T17:53:03.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--0d2f44a3-d293-5406-a1a6-27401e98f980",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:52:25.000Z",
-      "modified": "2026-09-07T10:42:51.000Z",
-      "name": "Detection of AWS SES Identity Verify-Use-Delete Abusive Pattern",
-      "description": "## Overview\n\nAdversaries who obtain unauthorized AWS credentials with SES permissions often abuse the service to send bulk unsolicited email using the victim account's reputation and sending quota. To minimize the forensic footprint, attackers employ a specific 'verify-use-delete' technique. This involves programmatically verifying a domain or email identity they control, utilizing the account to send malicious traffic, and subsequently deleting the identity within a short timeframe (typically under 30 minutes). This deletion removes the evidence from the account's verified identity list, complicating post-incident forensic review and attribution. Defenders must monitor CloudTrail management events to identify this rapid lifecycle of SES identities.\n\n## Attack Chain\n\n1. Attacker gains unauthorized access to AWS credentials with SES write permissions (e.g., via leaked access keys or compromised IAM roles).\n2. Attacker calls `VerifyDomainIdentity` or `VerifyEmailIdentity` to register an attacker-controlled domain or email address within the victim's AWS environment.\n3. Attacker completes the domain verification process (e.g., via DNS record validation).\n4. Attacker uses the `SendEmail` or `SendRawEmail` API actions to dispatch phishing or spam campaigns using the victim's reputation.\n5. Attacker calls `DeleteIdentity` to remove the domain or email address from the account.\n6. Victim's list of verified SES identities no longer shows the attacker's domain, effectively hiding the configuration used for the malicious campaign.\n\n## Impact\n\nSuccessful abuse of AWS SES results in the degradation of the victim account's email sender reputation, potential blacklisting by major email providers, and utilization of the organization's email sending quotas for malicious activities. Furthermore, the rapid deletion of identities hinders security teams' ability to perform root cause analysis and attribute the campaign to a specific domain or sender, potentially leading to persistent or recurring abuse.\n\n## Recommendation\n\n- Implement the detection logic provided in this brief to alert on the verify-then-delete pattern observed in CloudTrail logs.\n- Restrict the `ses:VerifyEmailIdentity`, `ses:VerifyDomainIdentity`, and `ses:DeleteIdentity` IAM actions to a dedicated SES-management role using Least Privilege principles.\n- Enable SES sending quotas and configured alerts to identify anomalous traffic spikes in real time.\n- Review all SES management events if a sudden drop in account sender reputation or an abuse complaint from an external provider is identified.\n",
-      "published": "2026-08-31T17:52:25.000Z",
-      "labels": [
-        "aws",
-        "cloud",
-        "credential-abuse",
-        "defense-evasion",
-        "discovery",
-        "resource-development",
-        "ses"
-      ],
-      "object_refs": [
-        "attack-pattern--0856bd82-6dcb-584e-bbac-9f484aa79d34",
-        "attack-pattern--78e9680c-6237-58ae-9fbc-cc54d6a2ebad",
-        "attack-pattern--c2e6b7a7-4d3e-5088-b103-b0a679e94ab5",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--2f56af4a-296a-5498-bd71-ea57249607e4",
-        "software--5920e99d-11e9-538e-8434-994fd6e3c916"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-aws-ses-abuse",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-aws-ses-abuse/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://docs.aws.amazon.com/ses/latest/APIReference/API_DeleteIdentity.html"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://docs.aws.amazon.com/ses/latest/APIReference/API_ListIdentities.html"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://docs.aws.amazon.com/ses/latest/APIReference/API_VerifyEmailIdentity.html"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://permiso.io/blog/s/aws-ses-pionage-detecting-ses-abuse/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://stratus-red-team.cloud/attack-techniques/AWS/aws.discovery.ses-enumerate/"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-08-aws-ses-abuse",
-      "x_craftedsignal_event_id": "brief-2026-08-aws-ses-abuse",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-aws-ses-abuse/",
-      "x_craftedsignal_activity_at": "2026-09-07T10:42:51.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -1069,99 +618,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--6a3024d2-1878-599f-8b77-f928a01df441",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:58:33.000Z",
-      "modified": "2026-08-31T17:58:33.000Z",
-      "name": "Local Privilege Escalation in ieungSoft Ultra RAMDisk Pro URDSCSI.sys",
-      "description": "## Overview\n\nA local privilege escalation vulnerability exists within the URDSCSI.sys kernel driver included in ieungSoft Ultra RAMDisk Pro version 1.82. The vulnerability stems from improper privilege management within the driver component, allowing an unprivileged local attacker to execute arbitrary code with kernel-level permissions. Publicly available exploit code exists, increasing the risk of exploitation for users of the affected software version. The vendor has not responded to disclosure attempts, and no security patches are currently available to remediate this flaw. Defenders should prioritize monitoring for the loading of this specific driver or suspicious interactions with the device object associated with URDSCSI.sys to identify potential exploitation attempts on host endpoints.\n\n## Impact\n\nSuccessful exploitation of CVE-2026-82807 allows a local user to gain unauthorized elevated privileges, potentially leading to full system compromise, data theft, or persistence within the environment. All organizations utilizing version 1.82 of Ultra RAMDisk Pro are vulnerable to local attack vectors.\n\n## Recommendation\n\n1. Inventory all endpoints running Ultra RAMDisk Pro version 1.82 and assess the business requirement for maintaining this software.\n2. If the product is not critical, uninstall Ultra RAMDisk Pro version 1.82 until a vendor-supplied patch is available.\n3. Restrict access to the system to prevent unauthorized local user sessions, as the attack requires local access to the target machine.\n4. Implement endpoint monitoring to detect unusual interactions with kernel drivers or attempts to load unsigned/unauthorized modules.\n",
-      "published": "2026-08-31T17:58:33.000Z",
-      "labels": [
-        "kernel-driver",
-        "privilege-escalation",
-        "windows"
-      ],
-      "object_refs": [
-        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--c882536f-7b2a-5e14-8b63-614676b3c783",
-        "vulnerability--fe2cfaef-b2cf-56f1-8f03-77d394b3bd13"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-31-ultra-ramdisk-privesc",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-ultra-ramdisk-privesc/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82807"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-08-31-ultra-ramdisk-privesc",
-      "x_craftedsignal_event_id": "brief-2026-08-31-ultra-ramdisk-privesc",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-ultra-ramdisk-privesc/",
-      "x_craftedsignal_activity_at": "2026-08-31T17:58:33.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--769e79c7-af6e-55d9-8a71-3a56dab01c85",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:58:47.000Z",
-      "modified": "2026-08-31T17:58:47.000Z",
-      "name": "ActiveInbox Extension Hard-coded Google OAuth Client Secret",
-      "description": "## Overview\n\nA vulnerability identified as CVE-2026-82808 affects the Inbox Foundry ActiveInbox extension for Chrome, versions 7.10.24 and earlier. The issue lies within the dist/service-worker.production-esm.js file, which contains a hard-coded Google OAuth Client Secret. This security oversight allows for the extraction of sensitive credentials used to identify the application during OAuth authentication flows. \n\nRemote attackers can leverage this hard-coded secret to perform unauthorized API requests or interfere with OAuth authentication processes for users of the extension. The vulnerability has been publicly disclosed, and proof-of-concept exploitation material is available, increasing the risk of abuse. Although the vendor was notified, they have noted that their bug bounty program is currently on hold, leaving the exposure present in legacy versions until an update is applied.\n\n## Impact\n\nThe exposure of the Google OAuth Client Secret permits attackers to masquerade as the legitimate ActiveInbox application during OAuth handshake processes. This can lead to unauthorized access to user data connected via the extension or potential API manipulation, impacting the confidentiality and integrity of the integration between the user's email client and the ActiveInbox service.\n\n## Recommendation\n\n- Audit internal software supply chains for instances of the ActiveInbox Chrome extension, version 7.10.24 or older.\n- Implement browser-based security policies to restrict or monitor the installation of extensions that have known hard-coded credential vulnerabilities.\n- Require users to rotate credentials or re-authenticate through updated service versions once a patch is provided by Inbox Foundry to invalidate the compromised client secret.\n",
-      "published": "2026-08-31T17:58:47.000Z",
-      "labels": [
-        "chrome-extension",
-        "credential-exposure",
-        "cve-2026-82808",
-        "oauth"
-      ],
-      "object_refs": [
-        "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--29a6b6cb-e025-529a-a93f-f0dda7ce8b60",
-        "vulnerability--ac8e9e8f-3380-5ce1-b897-d981fe7cff5f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-activeinbox-hardcoded-credentials",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-activeinbox-hardcoded-credentials/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82808"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-08-activeinbox-hardcoded-credentials",
-      "x_craftedsignal_event_id": "brief-2026-08-activeinbox-hardcoded-credentials",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-activeinbox-hardcoded-credentials/",
-      "x_craftedsignal_activity_at": "2026-08-31T17:58:47.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.3,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--8571a8e6-dfef-567e-bd34-369e49baa647",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T19:58:46.000Z",
@@ -1259,41 +715,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--9944fc1d-5cf6-56b4-aedc-4fd9d25ba98f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:52:43.000Z",
-      "modified": "2026-08-31T17:52:43.000Z",
-      "name": "Detection of Potential Application Shimming via Sdbinst",
-      "description": "## Overview\n\nThe Windows Application Shim infrastructure is designed to provide backward compatibility for legacy software as the operating system evolves. This mechanism allows developers to apply patches to applications without modifying the original source code. Adversaries exploit this functionality for persistence and privilege escalation by using the native `sdbinst.exe` utility to install malicious compatibility databases (`.sdb` files). \n\nWhen a shim database is installed, the Windows Shim Engine intercepts calls made by target applications, allowing for the injection of malicious DLLs or the modification of application behavior. By using `sdbinst.exe`, attackers can force legitimate, high-privilege system processes to load malicious code whenever the target application starts. Because shims operate at the OS level, this technique is highly stealthy and can persist across reboots. Defenders should monitor for `sdbinst.exe` executions that deviate from established administrative baselines or expected software update patterns.\n\n## Attack Chain\n\n1. Attacker crafts a malicious Application Compatibility Database (`.sdb` file) containing hooks to redirect execution.\n2. Attacker gains elevated (Administrator or SYSTEM) privileges on the target Windows host.\n3. Attacker executes `sdbinst.exe` with command-line arguments to install the malicious `.sdb` file.\n4. The Windows Shim Engine registers the database, associating the malicious shim with a legitimate target application.\n5. The target application is executed by a user or system process.\n6. The Shim Engine intercepting the application process runtime loads the attacker-defined shim.\n7. Malicious code contained within the shim executes within the context of the target application.\n8. Persistence is established; the malicious code runs automatically every time the target application is invoked.\n\n## Impact\n\nSuccessful exploitation allows for stealthy persistence and arbitrary code execution within the context of legitimate processes. This technique can be used to bypass security controls, maintain long-term access, or escalate privileges if a shim is applied to a process running with higher integrity than the attacker's initial entry point.\n\n## Recommendation\n\nDetection engineering teams should implement monitoring for suspicious `sdbinst.exe` activity:\n\n* Deploy the Sigma rules below to identify non-standard usage of the `sdbinst.exe` utility.\n* Establish a baseline for legitimate `sdbinst.exe` usage, including enterprise software installers and standard OS maintenance tasks.\n* Enable process creation logging (Sysmon Event ID 1) to capture the command-line arguments used during `sdbinst.exe` execution.\n* Regularly audit the System for unauthorized or unexpected `.sdb` files, particularly those in non-standard application paths.\n",
-      "published": "2026-08-31T17:52:43.000Z",
-      "object_refs": [
-        "attack-pattern--1c2f2ef4-96d1-5f02-86f0-bf0721251ef2",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--10d92f73-8f68-5d0c-81db-df1f19e85e2d"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-application-shimming",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-application-shimming/"
-        }
-      ],
-      "confidence": 40,
-      "x_craftedsignal_brief_id": "brief-2026-08-application-shimming",
-      "x_craftedsignal_event_id": "brief-2026-08-application-shimming",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-application-shimming/",
-      "x_craftedsignal_activity_at": "2026-08-31T17:52:43.000Z",
-      "x_craftedsignal_severity": "low",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--9adb513a-cefc-569a-932d-d068caef46da",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T21:59:40.000Z",
@@ -1331,101 +752,6 @@
       },
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--9b940703-d154-5119-a491-543c26e5f392",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:58:26.000Z",
-      "modified": "2026-08-31T17:58:26.000Z",
-      "name": "Information Exposure in Keep Backup Daily WordPress Plugin",
-      "description": "## Overview\n\nThe Keep Backup Daily plugin for WordPress (versions prior to 2.1.4) is vulnerable to a sensitive information exposure flaw. This vulnerability allows an unauthenticated attacker to initiate a full MySQL database dump by invoking the `kbd_cron_process` parameter. The plugin generates backup files in the site's publicly accessible `uploads` directory. Because the naming convention for these backup files is partially predictable - based on the database name, a limited randomization factor, and the current Unix timestamp - attackers can enumerate and download these sensitive backups. This exposes the entire site database, including user credentials, configuration secrets, and other sensitive content. This vulnerability is critical for environments where the plugin is enabled, as it provides an automated pathway for total data exfiltration without requiring privileged access.\n\n## Attack Chain\n\n1. Attacker performs reconnaissance to identify WordPress sites running the Keep Backup Daily plugin.\n2. Attacker sends an unauthenticated HTTP GET/POST request to the target site using the `kbd_cron_process` parameter to trigger the backup generation script.\n3. The plugin executes the backup routine, dumping the MySQL database into a file within the `/wp-content/uploads/` directory.\n4. Attacker monitors the request or estimates the Unix timestamp at the time of execution.\n5. Attacker iterates through possible filenames based on the database name and the predictable timestamp and random range.\n6. Attacker attempts to download the generated backup file directly via standard web request.\n7. Attacker successfully exfiltrates the complete database contents.\n\n## Impact\n\nSuccessful exploitation leads to the complete exfiltration of the WordPress database. This includes sensitive data such as site administrator credentials, hashed user passwords, configuration files, and PII of registered users. The breach of this data provides an attacker with the necessary information to perform full account takeover or further compromise the hosting environment.\n\n## Recommendation\n\n* Patch the Keep Backup Daily plugin to version 2.1.4 or later immediately across all WordPress installations.\n* Deploy the provided Sigma rule to detect attempts to invoke the `kbd_cron_process` parameter from unauthenticated sources.\n* Audit web server logs for suspicious access patterns targeting the `/wp-content/uploads/` directory with file extensions indicative of database backups (e.g., .sql, .zip, .sql.gz).\n* Implement restrictions on the web server to prevent direct access to sensitive file types within the uploads directory.\n",
-      "published": "2026-08-31T17:58:26.000Z",
-      "labels": [
-        "data-exfiltration",
-        "vulnerability",
-        "web-application",
-        "wordpress"
-      ],
-      "object_refs": [
-        "attack-pattern--003dd11e-6b72-5943-8a73-a2bc6954b663",
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--a74f2ca5-1fb2-5ae1-9eef-0c732d25bb5a",
-        "vulnerability--6235399d-1e19-5fb5-90f1-fda36591cc4e"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-31-keep-backup-daily-exposure",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-keep-backup-daily-exposure/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75133"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-08-31-keep-backup-daily-exposure",
-      "x_craftedsignal_event_id": "brief-2026-08-31-keep-backup-daily-exposure",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-keep-backup-daily-exposure/",
-      "x_craftedsignal_activity_at": "2026-08-31T17:58:26.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--9fa81e5d-de1f-584f-a124-46682933892f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:58:40.000Z",
-      "modified": "2026-08-31T17:58:40.000Z",
-      "name": "RESTEasy XML External Entity Vulnerability in SourceProvider",
-      "description": "## Overview\n\nA vulnerability exists in the RESTEasy framework within the SourceProvider component, specifically affecting the writeTo() method. This flaw arises from the improper configuration of the SAXParser, which fails to disable the resolution of external entities when processing XML input. An unauthenticated attacker can exploit this by sending a specially crafted HTTP request containing an XML body with a malicious DOCTYPE declaration. \n\nWhen the application endpoint is designed to accept application/xml and processes the input using Source or StreamSource, the underlying SAXParser resolves the external entity defined in the malicious XML. This action forces the server to access and return the contents of local files on the system to the attacker in the HTTP response. Given that this requires no prior authentication, it poses a significant risk for unauthorized data exposure across any application utilizing the affected RESTEasy versions.\n\n## Impact\n\nSuccessful exploitation results in the unauthorized disclosure of sensitive local file contents from the host server. This vulnerability affects applications built using the RESTEasy framework, potentially leading to the compromise of configuration files, credentials, or other system-level data.\n\n## Recommendation\n\nDetection engineering teams should monitor web traffic for XML payloads containing DOCTYPE declarations directed at application endpoints. \n\n- Implement request body inspection on web application firewalls to identify and block incoming POST requests containing \"DOCTYPE\" or \"ENTITY\" keywords in the XML structure.\n- Review application codebase to ensure that any use of SAXParser in SourceProvider-related implementations includes explicit configuration to disable DTD and external entity resolution.\n- Update to the latest patched version of the RESTEasy framework as provided by the vendor.\n",
-      "published": "2026-08-31T17:58:40.000Z",
-      "labels": [
-        "vulnerability",
-        "web-application",
-        "xxe"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--58e2ae4b-b406-5700-8beb-88c31a36706c",
-        "vulnerability--167c6009-a105-59a0-bca1-84f1715acd2f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-resteasy-xxe",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-resteasy-xxe/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17615"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-08-resteasy-xxe",
-      "x_craftedsignal_event_id": "brief-2026-08-resteasy-xxe",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-resteasy-xxe/",
-      "x_craftedsignal_activity_at": "2026-08-31T17:58:40.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_epss_max": 0.01171,
-      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -1474,53 +800,6 @@
       },
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_epss_max": 0.00609,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--ab4c95e9-4a1d-5deb-86d6-62b185a960fd",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:52:54.000Z",
-      "modified": "2026-08-31T17:52:54.000Z",
-      "name": "Unusual Attachment of AmazonSESFullAccess Policy in AWS",
-      "description": "## Overview\n\nThreat actors who gain unauthorized access to an AWS environment may attach the AmazonSESFullAccess managed policy to an IAM entity, such as a user, role, or group. This managed policy provides unrestricted permissions to perform sensitive SES actions, including sending emails, verifying new email identities, managing suppression lists, and modifying account-level sending settings. \n\nThis activity is commonly observed as a means for attackers to build phishing infrastructure within a compromised cloud environment. By granting these permissions, an attacker can leverage the victim organization's trusted, verified sending domain to send bulk phishing emails, significantly increasing the probability of successful social engineering campaigns. Defenders should prioritize alerting on first-time or unusual associations of this policy, as routine email automation services may legitimately perform these attachments.\n\n## Attack Chain\n\n1. Attacker gains initial access to an AWS environment via compromised IAM credentials or an insecure identity.\n2. Attacker performs discovery to identify existing IAM users, roles, or groups for potential escalation.\n3. Attacker evaluates the permissions of the current identity to determine if they can attach managed policies (iam:AttachUserPolicy, iam:AttachRolePolicy, or iam:AttachGroupPolicy).\n4. Attacker attaches the AmazonSESFullAccess policy to a controlled IAM entity to gain full SES control.\n5. Attacker verifies SES account sending status via iam:GetAccountSendingEnabled.\n6. Attacker uses ses:VerifyEmailIdentity or ses:SetIdentityMailFromDomain to establish control over malicious sending domains.\n7. Attacker proceeds to execute mass phishing campaigns via ses:SendEmail or ses:SendRawEmail while utilizing the victim's domain reputation.\n\n## Impact\n\nThe primary impact is the unauthorized use of the organization's verified domain reputation to distribute phishing content. This can lead to domain blacklisting, reputational damage, and increased exposure for employees and partners who receive the fraudulent emails. Additionally, if an attacker modifies the account's suppression list or sending settings, they can disrupt legitimate business communications and bypass security controls.\n\n## Recommendation\n\n- Monitor AWS CloudTrail management events for the AmazonSESFullAccess policy attachment to any IAM entity.\n- Establish a baseline of identities authorized to modify IAM policies and SES configurations; investigate any deviations from this baseline.\n- Review SES account sending status and current identity verifications after any unauthorized IAM policy changes.\n- Implement the detection rule below to surface first-time policy attachments by specific calling identities.\n- Rotate credentials for any IAM identity involved in unauthorized policy modification or SES activity.\n",
-      "published": "2026-08-31T17:52:54.000Z",
-      "labels": [
-        "aws",
-        "iam",
-        "persistence",
-        "resource-development"
-      ],
-      "object_refs": [
-        "attack-pattern--5ee3ab13-ad3c-534b-b2c1-7213321a2238",
-        "attack-pattern--aa4a3022-19bc-57a4-b7ca-78b6316d10ac",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--34c1fe94-3bd5-5cc2-9d79-c6beae7a2439",
-        "software--8e079996-1592-5944-ad6a-32ed1a850f53"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-aws-ses-policy-attachment",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-aws-ses-policy-attachment/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://docs.aws.amazon.com/ses/latest/dg/control-user-access.html"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-08-aws-ses-policy-attachment",
-      "x_craftedsignal_event_id": "brief-2026-08-aws-ses-policy-attachment",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-aws-ses-policy-attachment/",
-      "x_craftedsignal_activity_at": "2026-08-31T17:52:54.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -1701,53 +980,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--f405899c-aa4a-5c4d-9f43-140a36b23fb1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T17:52:33.000Z",
-      "modified": "2026-08-31T17:52:33.000Z",
-      "name": "Abuse of Application Compatibility Shim Databases for Persistence",
-      "description": "## Overview\n\nThe Windows Application Compatibility (AppCompat) framework is designed to allow legacy applications to function correctly on newer versions of the Windows operating system. This framework utilizes Shim Database (.sdb) files to apply compatibility fixes or patches to specific processes. Threat actors have been observed abusing this functionality to gain persistence and execute arbitrary code by installing custom, malicious shim databases. Once registered in the Windows Registry, these databases can force the loading of malicious code into legitimate processes whenever they are executed. This technique is particularly effective as it operates at the system level and can be used to achieve stealthy, persistent execution. Defenders should monitor registry modifications within the AppCompatFlags subtree to detect the registration of unauthorized .sdb files.\n\n## Impact\n\nSuccessful abuse of Application Compatibility Shim databases allows attackers to achieve persistent execution with the privileges of the host process, potentially leading to unauthorized access, privilege escalation, or data exfiltration. This technique can be applied across various Windows environments, and its stealthy nature makes it a valuable persistence mechanism for threat actors seeking to maintain long-term access to compromised systems.\n\n## Recommendation\n\n- Deploy the provided Sigma rule to monitor registry modifications within the 'AppCompatFlags\\Custom\\' registry key for the creation or modification of .sdb entries.\n- Establish a baseline of legitimate shim database registrations within the environment to reduce false positives.\n- Investigate any registry modification events originating from unknown or unsigned processes that target 'AppCompatFlags\\Custom\\'.\n- Regularly audit system registry paths associated with 'AppCompatFlags' to identify and remove unauthorized or suspicious .sdb entries.\n",
-      "published": "2026-08-31T17:52:33.000Z",
-      "labels": [
-        "appcompat",
-        "persistence",
-        "windows"
-      ],
-      "object_refs": [
-        "attack-pattern--1c2f2ef4-96d1-5f02-86f0-bf0721251ef2",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-shim-persistence",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-shim-persistence/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://attack.mitre.org/techniques/T1546/011/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/elastic/detection-rules/blob/main/rules/windows/persistence_app_compat_shim.toml"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-08-shim-persistence",
-      "x_craftedsignal_event_id": "brief-2026-08-shim-persistence",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-shim-persistence/",
-      "x_craftedsignal_activity_at": "2026-08-31T17:52:33.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--fc7f3fad-40c8-5410-b17e-2a3bd9404800",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T23:58:20.000Z",
@@ -1820,13 +1052,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--10d92f73-8f68-5d0c-81db-df1f19e85e2d",
-      "name": "Windows",
-      "vendor": "Microsoft"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--23766c97-04de-5815-ab7f-0502a1f3423e",
       "name": "silicon (\u003c= 0.1.5)",
       "vendor": "cu"
@@ -1848,44 +1073,9 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--29a6b6cb-e025-529a-a93f-f0dda7ce8b60",
-      "name": "ActiveInbox Extension (\u003c= 7.10.24)",
-      "vendor": "Inbox Foundry"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--2c0a0750-b575-542f-a6d0-5748beee457d",
       "name": "Kirby CMS (\u003e= 5.0.0, \u003c 5.5.2)",
       "vendor": "Kirby"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--2f56af4a-296a-5498-bd71-ea57249607e4",
-      "name": "Simple Email Service (SES)",
-      "vendor": "Amazon"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--34c1fe94-3bd5-5cc2-9d79-c6beae7a2439",
-      "name": "AWS IAM",
-      "vendor": "Amazon"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--58e2ae4b-b406-5700-8beb-88c31a36706c",
-      "name": "RESTEasy",
-      "vendor": "Red Hat"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--5920e99d-11e9-538e-8434-994fd6e3c916",
-      "name": "Simple Email Service",
-      "vendor": "Amazon"
     },
     {
       "type": "software",
@@ -1918,27 +1108,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--8e079996-1592-5944-ad6a-32ed1a850f53",
-      "name": "AWS SES",
-      "vendor": "Amazon"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--9868739b-8720-5ae3-986e-608e7a2391ca",
-      "name": "AWS Bedrock",
-      "vendor": "Amazon"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--a74f2ca5-1fb2-5ae1-9eef-0c732d25bb5a",
-      "name": "Keep Backup Daily (\u003c 2.1.4)",
-      "vendor": "WordPress"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--bcde2333-185c-5ae1-b2c0-dbbce69192a8",
       "name": "Customer Support System (1.0)",
       "vendor": "oretnom23"
@@ -1949,13 +1118,6 @@
       "id": "software--bfc91299-5e0e-5d19-ac6f-7002de45331a",
       "name": "GDB",
       "vendor": "GNU"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--c882536f-7b2a-5e14-8b63-614676b3c783",
-      "name": "Ultra RAMDisk Pro (1.82)",
-      "vendor": "ieungSoft"
     },
     {
       "type": "software",
@@ -1990,22 +1152,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--167c6009-a105-59a0-bca1-84f1715acd2f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-17615",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-17615",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17615"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--17a41f2e-411f-59d7-b2ea-cce8424c9e2d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2032,22 +1178,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-82914",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82914"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--6235399d-1e19-5fb5-90f1-fda36591cc4e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-75133",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-75133",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75133"
         }
       ]
     },
@@ -2096,22 +1226,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-82919",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82919"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--ac8e9e8f-3380-5ce1-b897-d981fe7cff5f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-82808",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-82808",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82808"
         }
       ]
     },
@@ -2176,22 +1290,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-82908",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82908"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--fe2cfaef-b2cf-56f1-8f03-77d394b3bd13",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-82807",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-82807",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82807"
         }
       ]
     },

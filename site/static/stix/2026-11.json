@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--49167626-28f3-5220-98c2-49a9acc3d9af",
+  "id": "bundle--747aa805-45c9-5b36-bcd7-007dcc48f516",
   "objects": [
     {
       "type": "attack-pattern",
@@ -87883,7 +87883,7 @@
       "id": "relationship--74946ca6-4e27-5ad7-a77a-0550b8498ec6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-28T17:30:11.000Z",
-      "modified": "2026-11-28T17:30:11.000Z",
+      "modified": "2026-11-29T18:08:56.000Z",
       "relationship_type": "uses",
       "source_ref": "report--b014039c-3015-5099-b394-ff12c6978d3c",
       "target_ref": "attack-pattern--dba05e09-3e54-51b6-af3e-58644b62ad7d"
@@ -317257,7 +317257,7 @@
       "id": "report--b014039c-3015-5099-b394-ff12c6978d3c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-28T17:30:11.000Z",
-      "modified": "2026-11-28T17:30:11.000Z",
+      "modified": "2026-11-29T18:08:56.000Z",
       "name": "GPAC: Path traversal in httpout filter (CVE-2026-138294)",
       "description": "## Overview\nGPAC versions prior to 26.07.0 are affected by a path traversal vulnerability located in the httpout filter. This flaw allows unauthenticated remote attackers to bypass the rdirs root directory and access sensitive files readable by the GPAC process, such as configuration files, TLS private keys, and credentials.\n\n## Impact\nSuccessful exploitation allows unauthenticated remote attackers to read arbitrary files on the filesystem. This can lead to the exposure of highly sensitive information, including security credentials and cryptographic keys, significantly compromising the confidentiality of the affected host.\n\n## Recommendation\n- Upgrade to GPAC version 26.07.0 or later to remediate the vulnerability (CVE-2026-138294).\n- Restrict network access to the GPAC httpout service interface to trusted sources until patching is complete.",
       "published": "2026-11-28T17:30:11.000Z",
@@ -317280,14 +317280,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138294"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=DC397CED-6476-5216-9CB2-D3A7E3FFC9E8\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-28-gpac-path-traversal-cve-2026-138294",
       "x_craftedsignal_event_id": "brief-2026-11-28-gpac-path-traversal-cve-2026-138294",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-gpac-path-traversal-cve-2026-138294/",
-      "x_craftedsignal_activity_at": "2026-11-28T17:30:11.000Z",
+      "x_craftedsignal_activity_at": "2026-11-29T18:08:56.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
