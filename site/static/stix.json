@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--dba9db17-06cc-5190-998b-aa31734bbc9d",
+  "id": "bundle--168f72a1-464b-5aa7-850e-e5afb869838b",
   "objects": [
     {
       "type": "attack-pattern",
@@ -23649,6 +23649,17 @@
       "relationship_type": "has",
       "source_ref": "software--3ae1dc15-2c50-5531-bb9c-667138cf89e3",
       "target_ref": "vulnerability--9308e107-0ec5-557f-b100-4cb077bddb91"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--15b9185c-cb28-5180-b716-1ef40cdab02d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T12:54:22.000Z",
+      "modified": "2026-11-29T12:54:22.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--bf3b32da-ceec-556b-a60d-6965271951f0",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -124182,6 +124193,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a6d9c8d8-acd8-5c76-9a38-84604d1d523f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2efe915c-8461-5380-aba5-51e3ed913405",
+      "target_ref": "vulnerability--15ef6e4d-1de0-5b03-95f7-766a8131a391"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a6e02844-4477-5244-a671-c9152a2b8cdb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -160185,6 +160207,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--db0fd3f8-e218-5883-a889-8c6bdde95df6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T12:54:12.000Z",
+      "modified": "2026-11-29T12:54:12.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--2f045063-993d-5371-9233-ff141a5c23f9",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--db110ad1-6280-5c26-9aad-a4f4e7bbbdaf",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:38:48.000Z",
@@ -161336,6 +161369,17 @@
       "relationship_type": "has",
       "source_ref": "software--7d80d01c-06b9-5959-9c89-a20f90c56aab",
       "target_ref": "vulnerability--c480f6f4-ef77-5513-9744-c76f7d717b4d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--dcd92d66-723a-5719-b766-d085155a5eab",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2efe915c-8461-5380-aba5-51e3ed913405",
+      "target_ref": "vulnerability--7d3bd833-e3a0-5691-ad26-8e6bdcffb6f2"
     },
     {
       "type": "relationship",
@@ -220205,6 +220249,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2f045063-993d-5371-9233-ff141a5c23f9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T12:54:12.000Z",
+      "modified": "2026-11-29T12:54:12.000Z",
+      "name": "itsourcecode Stock Management System SQL injection (CVE-2026-138218)",
+      "description": "## Overview\n\nItsourcecode Stock Management System version 1.0 contains a SQL injection vulnerability. An attacker can supply malicious input to the 'i' argument within the '/orders.php?o=editOrd' endpoint to manipulate database queries. Publicly available exploit code exists for this vulnerability.\n\n## Impact\n\nThe vulnerability allows remote, unauthenticated attackers to manipulate database queries, potentially leading to unauthorized data access, modification, or deletion. CVSS v3.1 scores this issue at 7.3 (High).\n\n## Recommendation\n\nThere is currently no known patch or vendor-provided fix for this vulnerability. Organizations using this system should restrict access to the application or implement web application firewall rules to block suspicious traffic directed at the identified PHP file.",
+      "published": "2026-11-29T12:54:12.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2efe915c-8461-5380-aba5-51e3ed913405",
+        "vulnerability--15ef6e4d-1de0-5b03-95f7-766a8131a391"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-29-itsourcecode-stock-management-sql-injection-cve-2026-138218",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-itsourcecode-stock-management-sql-injection-cve-2026-138218/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138218"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138218"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-29-itsourcecode-stock-management-sql-injection-cve-2026-138218",
+      "x_craftedsignal_event_id": "brief-2026-11-29-itsourcecode-stock-management-sql-injection-cve-2026-138218",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-itsourcecode-stock-management-sql-injection-cve-2026-138218/",
+      "x_craftedsignal_activity_at": "2026-11-29T12:54:12.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -335530,6 +335619,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--bf3b32da-ceec-556b-a60d-6965271951f0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T12:54:22.000Z",
+      "modified": "2026-11-29T12:54:22.000Z",
+      "name": "itsourcecode Stock Management System SQL injection (CVE-2026-138219)",
+      "description": "## Overview\n\nA SQL injection vulnerability exists in itsourcecode Stock Management System version 1.0 within the Login Form component. An unauthenticated remote attacker can exploit this by manipulating the 'Username' argument in index.php. The exploit has been publicly disclosed. As of this writing, no vendor-provided remediation is known.\n\n## Impact\n\nSuccessful exploitation allows an unauthenticated remote attacker to perform SQL injection, potentially leading to unauthorized data access, modification, or other database-related impact.\n\n## Recommendation\n\nThere is no known patch for this vulnerability. Security operations teams should identify all instances of Stock Management System 1.0 in their environment and isolate these instances from the network until a vendor-supported security update is available.",
+      "published": "2026-11-29T12:54:22.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2efe915c-8461-5380-aba5-51e3ed913405",
+        "vulnerability--7d3bd833-e3a0-5691-ad26-8e6bdcffb6f2"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-29-stock-management-system-sql-injection-cve-2026-138219",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-stock-management-system-sql-injection-cve-2026-138219/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138219"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138219"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-29-stock-management-system-sql-injection-cve-2026-138219",
+      "x_craftedsignal_event_id": "brief-2026-11-29-stock-management-system-sql-injection-cve-2026-138219",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-stock-management-system-sql-injection-cve-2026-138219/",
+      "x_craftedsignal_activity_at": "2026-11-29T12:54:22.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--bf445a37-c749-5ac2-8b96-32dcf4947ae4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-10T02:04:36.000Z",
@@ -391223,6 +391357,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--2efe915c-8461-5380-aba5-51e3ed913405",
+      "name": "Stock Management System (1.0)",
+      "vendor": "itsourcecode"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--2f00e897-01da-5aa9-98cf-0a9eaed34863",
       "name": "@builder.io/qwik-city (\u003c 1.20.3)",
       "vendor": "QwikDev"
@@ -424582,6 +424723,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-63413",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63413"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--15ef6e4d-1de0-5b03-95f7-766a8131a391",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138218",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138218",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138218"
         }
       ]
     },
@@ -458102,6 +458259,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-122220",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122220"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--7d3bd833-e3a0-5691-ad26-8e6bdcffb6f2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138219",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138219",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138219"
         }
       ]
     },
