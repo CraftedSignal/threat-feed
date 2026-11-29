@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--c2fc935b-4b67-5422-ac1b-9c597d00e7d2",
+  "id": "bundle--9427dc2a-a270-5af5-a5f9-3d5657724676",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1103,6 +1103,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1550.003",
           "url": "https://attack.mitre.org/techniques/T1550/003"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--4230ce8d-554c-5b26-b7eb-d78999320c4f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Steal or Forge Authentication Certificates",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1649",
+          "url": "https://attack.mitre.org/techniques/T1649"
         }
       ]
     },
@@ -30781,6 +30797,17 @@
       "relationship_type": "has",
       "source_ref": "software--d5afe796-a0f6-5615-8be2-774b4409c7cc",
       "target_ref": "vulnerability--78c97cc6-5676-539c-b596-f477681eacf7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--20b6eee6-b39b-517c-9f6f-88b96fe3ff7d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:53:47.000Z",
+      "modified": "2026-11-29T02:53:47.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--8e3d60fd-57dd-5a56-8485-eded8a87a2d1",
+      "target_ref": "attack-pattern--e051365d-4c28-5c94-afb1-0ddd8a074fea"
     },
     {
       "type": "relationship",
@@ -63048,6 +63075,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--50ee3677-d51d-5c2c-b1b3-b97938e261e2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:54:58.000Z",
+      "modified": "2026-11-29T02:54:58.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--7659dd0f-e0bd-5a98-bf0b-eff8c44a419b",
+      "target_ref": "attack-pattern--4230ce8d-554c-5b26-b7eb-d78999320c4f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--50f6bc4f-8cf1-58b8-9065-fcab51ae656f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -84010,6 +84048,17 @@
       "relationship_type": "has",
       "source_ref": "software--a38b8bcb-5858-5c4c-aaf8-44a7f62440d3",
       "target_ref": "vulnerability--87dc3e9b-1b81-50ea-b32a-614b495d994b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6f7b4c78-a5ef-5e61-af14-f7cea4fb5247",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:55:54.000Z",
+      "modified": "2026-11-29T02:55:54.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--4f0046f6-98e8-5aed-ab44-664438ae7b15",
+      "target_ref": "attack-pattern--e051365d-4c28-5c94-afb1-0ddd8a074fea"
     },
     {
       "type": "relationship",
@@ -242432,6 +242481,59 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--4f0046f6-98e8-5aed-ab44-664438ae7b15",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:55:54.000Z",
+      "modified": "2026-11-29T02:55:54.000Z",
+      "name": "Windows Password Spraying Detection via Process-Based Auth Failures",
+      "description": "## Overview\nThis analytic identifies a source process failing to authenticate multiple users, which may indicate a password spraying attack. It leverages Windows Event 4625, which logs failed logon attempts, and uses statistical analysis to detect anomalies. The detection identifies behavior consistent with attackers attempting to gain initial access or escalate privileges within Active Directory environments.\n\n## Impact\nIf confirmed malicious, the attacker could compromise multiple accounts, leading to unauthorized access, data exfiltration, or further lateral movement within the network.\n\n## Recommendation\n- Implement ingestion of Windows Event Logs (specifically Event ID 4625) from domain controllers, member servers, and workstations.\n- Enable the Advanced Security Audit policy setting \"Audit Logon\" within \"Logon/Logoff\" to generate necessary telemetry.\n- Monitor the flagged processes to distinguish between malicious password spraying and legitimate, albeit misconfigured, systems or authorized vulnerability scanners.",
+      "published": "2026-11-29T02:55:54.000Z",
+      "labels": [
+        "active-directory",
+        "credential-access",
+        "password-spraying",
+        "windows"
+      ],
+      "object_refs": [
+        "attack-pattern--e051365d-4c28-5c94-afb1-0ddd8a074fea",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--10d92f73-8f68-5d0c-81db-df1f19e85e2d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-29-windows-password-spraying-detection-f7c7cf8f",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-windows-password-spraying-detection-f7c7cf8f/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://attack.mitre.org/techniques/T1110/003/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4625"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_unusual_count_of_users_failed_to_authenticate_from_process.yml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-29-windows-password-spraying-detection-f7c7cf8f",
+      "x_craftedsignal_event_id": "brief-2026-11-29-windows-password-spraying-detection-f7c7cf8f",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-windows-password-spraying-detection-f7c7cf8f/",
+      "x_craftedsignal_activity_at": "2026-11-29T02:55:54.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--4f03d607-f011-55c0-a332-bff07ee634ac",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-11T20:06:54.000Z",
@@ -270414,6 +270516,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--7659dd0f-e0bd-5a98-bf0b-eff8c44a419b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:54:58.000Z",
+      "modified": "2026-11-29T02:54:58.000Z",
+      "name": "Windows Certificate Store: Unauthorized export-certificate PowerShell usage",
+      "description": "## Overview\n\nThe PowerShell cmdlet 'Export-Certificate' can be misused to extract sensitive authentication certificates from the local Windows Certificate Store. This activity is a potential indicator of credential theft. If confirmed, an attacker could leverage these stolen certificates to impersonate users, gain unauthorized system access, or decrypt sensitive communications via man-in-the-middle attacks.\n\n## Recommendation\n\n- Implement monitoring for PowerShell command-line arguments containing 'export-certificate' using EDR telemetry or process creation logs (Sysmon Event ID 1, Windows Security Event ID 4688).\n- Review automated administrative scripts and third-party software that legitimately perform certificate management to establish a baseline and reduce false positives.\n- Investigate instances where unauthorized processes spawn shell commands containing certificate export parameters on critical endpoints.",
+      "published": "2026-11-29T02:54:58.000Z",
+      "labels": [
+        "credential-access",
+        "endpoint",
+        "windows"
+      ],
+      "object_refs": [
+        "attack-pattern--4230ce8d-554c-5b26-b7eb-d78999320c4f",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--472833c7-d162-5710-bd23-44db6aa070e9"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-29-export-certificate",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-export-certificate/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_steal_authentication_certificates_export_certificate.yml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-29-export-certificate",
+      "x_craftedsignal_event_id": "brief-2026-11-29-export-certificate",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-export-certificate/",
+      "x_craftedsignal_activity_at": "2026-11-29T02:54:58.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--765ee88d-881a-53cd-9def-8ed262e148f1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-04T10:42:08.000Z",
@@ -288876,6 +289022,58 @@
       },
       "x_craftedsignal_cvss_max": 9.8,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8e3d60fd-57dd-5a56-8485-eded8a87a2d1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T02:53:47.000Z",
+      "modified": "2026-11-29T02:53:47.000Z",
+      "name": "Windows Password Spraying Detection via Authentication Failure Analysis",
+      "description": "## Overview\n\nThis detection analytic from Splunk identifies suspicious authentication patterns in Active Directory environments that may indicate password spraying. It monitors Windows Event ID 4625, specifically looking for Logon Type 2 failures where a single process attempts to authenticate against more than 30 unique users within a five-minute window. This behavior is associated with adversaries attempting to gain initial access or escalate privileges.\n\n## Impact\n\nIf confirmed malicious, this activity can represent an adversary attempting to gain unauthorized access to an environment or elevate privileges. It may indicate a successful or ongoing password spraying campaign.\n\n## Recommendation\n\nDetection engineers should deploy this logic within their SIEM environment to monitor domain controllers, member servers, and workstations. Implementation requires that the Windows Advanced Security Audit policy \"Audit Logon\" within \"Logon/Logoff\" is enabled to capture Event ID 4625. Analysts should tune the detection to exclude legitimate activity, such as vulnerability scanners or misconfigured systems, which may trigger false positives.",
+      "published": "2026-11-29T02:53:47.000Z",
+      "labels": [
+        "active-directory",
+        "authentication",
+        "password-spraying",
+        "windows"
+      ],
+      "object_refs": [
+        "attack-pattern--e051365d-4c28-5c94-afb1-0ddd8a074fea",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-29-windows-password-spraying-detection",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-windows-password-spraying-detection/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://attack.mitre.org/techniques/T1110/003/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4625"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_multiple_users_failed_to_authenticate_from_process.yml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-29-windows-password-spraying-detection",
+      "x_craftedsignal_event_id": "brief-2026-11-29-windows-password-spraying-detection",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-windows-password-spraying-detection/",
+      "x_craftedsignal_activity_at": "2026-11-29T02:53:47.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -382426,6 +382624,13 @@
       "id": "software--471d89ae-9865-5bac-af98-81e6bfd4002e",
       "name": "Sustainsys.Saml2 (\u003c 1.0.4, 2.0.0 - 2.11.0)",
       "vendor": "Sustainsys"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--472833c7-d162-5710-bd23-44db6aa070e9",
+      "name": "Windows Certificate Store",
+      "vendor": "Microsoft"
     },
     {
       "type": "software",
