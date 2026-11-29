@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--2ce6ea08-9e5b-58c4-955e-0be9aae99a62",
+  "id": "bundle--f944f9dc-6717-5478-8c4f-2f223a3078fc",
   "objects": [
     {
       "type": "attack-pattern",
@@ -822,17 +822,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--067b8001-1f00-52a2-8b6c-ad849f72a72f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--65a7e64e-142a-59f7-bd29-2fba21cd4f9b",
-      "target_ref": "vulnerability--bd7744bc-0343-5410-990d-f449b4fc6eb8"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--06ec1165-67cf-516c-900c-d7a6ace61a21",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -939,17 +928,6 @@
       "relationship_type": "has",
       "source_ref": "software--d64b41e9-2d05-55a7-8e36-eefa47405624",
       "target_ref": "vulnerability--61b6aacf-d095-582d-9eda-f96748469b21"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--196a1af3-3230-56d5-96d2-b2a3a5d23c84",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--1f783c29-d256-5b48-83d7-5e976755464f",
-      "target_ref": "vulnerability--2723a152-4dbf-5c1e-aa70-c5116add00e4"
     },
     {
       "type": "relationship",
@@ -1191,17 +1169,6 @@
       "modified": "2026-08-31T13:58:40.000Z",
       "relationship_type": "uses",
       "source_ref": "report--0c98c53b-c1cc-5cb7-83e5-ca9444aa3919",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--4e671ef2-bcdc-549c-8c49-7de4036c4b21",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T09:16:28.000Z",
-      "modified": "2026-08-31T09:16:28.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--03e01017-3150-5997-9879-90a0a2154ef4",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
@@ -2197,17 +2164,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--e037b7d7-fb28-504f-9448-6ca4fe6fe959",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T09:16:20.000Z",
-      "modified": "2026-08-31T09:16:20.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--7093d9e4-4136-59fa-bfff-14b4bab24c29",
-      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--e0ca7faa-23c4-5afe-b15e-c405f9b23f9d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-08-31T23:58:45.000Z",
@@ -2471,52 +2427,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--03e01017-3150-5997-9879-90a0a2154ef4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T09:16:28.000Z",
-      "modified": "2026-08-31T09:16:28.000Z",
-      "name": "SSRF Vulnerability in PowerJob Transport Endpoint",
-      "description": "## Overview\n\nA server-side request forgery (SSRF) vulnerability, assigned CVE-2026-82630, exists in PowerJob versions up to and including 5.1.2. The flaw is located in the `MuConnectionManager.getOrCreateConnection` function within the `TestController.java` file of the transport endpoint component. This vulnerability allows an unauthenticated remote attacker to manipulate network connections and force the PowerJob server to perform requests to internal or external network resources. Given the availability of public exploit material, there is a risk of unauthorized data access or interaction with internal services hosted within the same network as the PowerJob instance. The project maintainers have not yet provided a patch or formal response to the reported issue.\n\n## Impact\n\nSuccessful exploitation allows remote attackers to perform SSRF attacks, potentially leading to unauthorized access to internal services, metadata services, or sensitive data within the server's network perimeter. The scope of impact depends on the internal network architecture of the affected organization.\n\n## Recommendation\n\n* Monitor webserver access logs for anomalous requests to the `TestController` endpoint that deviate from baseline traffic patterns.\n* Implement strict network egress filtering on the host running the PowerJob server to prevent unauthorized internal scanning or data exfiltration via SSRF.\n* Evaluate the necessity of exposing the PowerJob instance to untrusted networks; restrict access using VPN or firewall rules until a security update is released.\n* Monitor for any evidence of unauthorized requests sourced from the PowerJob server internal network segment.\n",
-      "published": "2026-08-31T09:16:28.000Z",
-      "labels": [
-        "remote-execution",
-        "ssrf",
-        "web-vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--1f783c29-d256-5b48-83d7-5e976755464f",
-        "vulnerability--2723a152-4dbf-5c1e-aa70-c5116add00e4"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-31-powerjob-ssrf",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-powerjob-ssrf/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82630"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-08-31-powerjob-ssrf",
-      "x_craftedsignal_event_id": "brief-2026-08-31-powerjob-ssrf",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-powerjob-ssrf/",
-      "x_craftedsignal_activity_at": "2026-08-31T09:16:28.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -3519,52 +3429,6 @@
       },
       "x_craftedsignal_cvss_max": 6.4,
       "x_craftedsignal_epss_max": 0.00326,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--7093d9e4-4136-59fa-bfff-14b4bab24c29",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-08-31T09:16:20.000Z",
-      "modified": "2026-08-31T09:16:20.000Z",
-      "name": "Local Privilege Escalation in Colorful iGameCenter WinRing0x64.sys",
-      "description": "## Overview\n\nA high-severity vulnerability (CVE-2026-82628) exists within the Colorful iGameCenter version 2.0.0.81 software suite. The flaw resides in the WinRing0x64.sys kernel-mode driver, specifically within the sub_11504 function responsible for handling IOCTL requests. An attacker with local access to the affected system can provide maliciously crafted arguments - specifically targeting the PhysicalAddress, AlignNumer, or AlignSize parameters - to trigger improper privilege management. Successful exploitation allows a local user to escalate privileges to the level of the kernel, potentially leading to full system compromise. As this vulnerability requires local access and interaction with the device driver interface, it primarily poses a threat to systems where low-privileged users can execute arbitrary code or interact with vulnerable hardware drivers.\n\n## Impact\n\nSuccessful exploitation of this vulnerability results in local privilege escalation, allowing an attacker to execute arbitrary code with kernel-level permissions. This can lead to total system compromise, bypass of security controls, and persistent access that is difficult to detect or remove.\n\n## Recommendation\n\n1. Identify all systems running Colorful iGameCenter 2.0.0.81 in the environment using endpoint inventory tools.\n2. Restrict access to the WinRing0x64.sys driver interface if possible or remove/update the vulnerable version of the iGameCenter software suite.\n3. Monitor for unusual process creation or driver loading activity that may indicate an attempt to interact with third-party hardware drivers for privilege escalation.\n",
-      "published": "2026-08-31T09:16:20.000Z",
-      "labels": [
-        "local-privilege-escalation",
-        "vulnerability",
-        "windows"
-      ],
-      "object_refs": [
-        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--65a7e64e-142a-59f7-bd29-2fba21cd4f9b",
-        "vulnerability--bd7744bc-0343-5410-990d-f449b4fc6eb8"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-08-01-cve-2026-82628",
-          "url": "https://feed.craftedsignal.io/briefs/2026-08-cve-2026-82628/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82628"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-08-01-cve-2026-82628",
-      "x_craftedsignal_event_id": "brief-2026-08-01-cve-2026-82628",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-08-cve-2026-82628/",
-      "x_craftedsignal_activity_at": "2026-08-31T09:16:20.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -5173,13 +5037,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--1f783c29-d256-5b48-83d7-5e976755464f",
-      "name": "PowerJob (\u003c= 5.1.2)",
-      "vendor": "PowerJob"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--23766c97-04de-5815-ab7f-0502a1f3423e",
       "name": "silicon (\u003c= 0.1.5)",
       "vendor": "cu"
@@ -5316,13 +5173,6 @@
       "id": "software--650bb143-ad78-57cb-8bfc-03be450f4c93",
       "name": "EaseProbe (\u003c= 2.3.0)",
       "vendor": "MegaEase"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--65a7e64e-142a-59f7-bd29-2fba21cd4f9b",
-      "name": "iGameCenter (2.0.0.81)",
-      "vendor": "Colorful"
     },
     {
       "type": "software",
@@ -5708,22 +5558,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--2723a152-4dbf-5c1e-aa70-c5116add00e4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-82630",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-82630",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82630"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--329a6f2c-5be1-5a97-9a4b-60e9ebdb9524",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -6086,22 +5920,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-82870",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82870"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--bd7744bc-0343-5410-990d-f449b4fc6eb8",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-82628",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-82628",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82628"
         }
       ]
     },

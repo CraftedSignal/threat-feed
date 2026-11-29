@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--a47a43a0-fadf-578c-aea3-79a3db4e74ec",
+  "id": "bundle--e1ed7820-b234-5451-b78f-1595e8ccdc4c",
   "objects": [
     {
       "type": "attack-pattern",
@@ -70137,6 +70137,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--5ae10924-afbb-5c90-ab1b-77062865ae25",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--346db586-3254-554d-b941-0aa3c88e0da2",
+      "target_ref": "vulnerability--29ce9cc6-496d-54fe-bfd6-411e7e62b362"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5ae10eec-42f2-545f-8515-5b2f531070fb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-10T02:04:30.000Z",
@@ -84191,6 +84202,17 @@
       "relationship_type": "has",
       "source_ref": "software--7d80d01c-06b9-5959-9c89-a20f90c56aab",
       "target_ref": "vulnerability--aeb02806-eda1-5be0-a3d5-bada34dbb7c4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6f549758-4cf8-5858-bcb8-c684a11db046",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2e76faef-3b1e-59fc-85cd-9b4c20f9f137",
+      "target_ref": "vulnerability--29ce9cc6-496d-54fe-bfd6-411e7e62b362"
     },
     {
       "type": "relationship",
@@ -100526,6 +100548,17 @@
       "relationship_type": "has",
       "source_ref": "software--dca4de2c-c0d9-53c5-8c6d-0e13fde3cc4a",
       "target_ref": "vulnerability--a0dc49bb-5247-5842-b609-4e270393c0e9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--86a950ef-178a-506b-9a03-67fc2bbc77ac",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T09:16:25.000Z",
+      "modified": "2026-11-29T09:16:25.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e7f20262-5799-5c79-8d83-d5a02d43822d",
+      "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
     },
     {
       "type": "relationship",
@@ -357690,6 +357723,65 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e7f20262-5799-5c79-8d83-d5a02d43822d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-29T09:16:25.000Z",
+      "modified": "2026-11-29T09:16:25.000Z",
+      "name": "GStreamer gst-plugins-good: Heap-based buffer overflow in rtpL16depayloader (CVE-2026-111183)",
+      "description": "## Overview\nA heap-based buffer overflow exists in the `gst-plugins-good` component of GStreamer, specifically within the `rtpL8depay`, `rtpL16depay`, and `rtpL24depay` elements. The vulnerability is caused by a lack of validation of the channel count specified in an SDP. When an SDP signals a channel count exceeding the fixed 64-entry array used by the depayloader, an out-of-bounds write occurs to heap memory.\n\n## Attack Chain\nAn attacker can trigger this vulnerability by providing a crafted SDP to an application that utilizes these GStreamer plugins to process RTP audio streams. The vulnerability is reached when the channel count is passed to the depayloader's setcaps function. Interaction with the library is required, and attack vectors may vary depending on the implementation.\n\n## Impact\nSuccessful exploitation allows an unauthenticated remote attacker to execute arbitrary code in the context of the process utilizing the library.\n\n## Recommendation\nUpgrade `gst-plugins-good` to version 1.28.6 or later. The fix includes a bounds check that restricts the channel count to the supported array size.",
+      "published": "2026-11-29T09:16:25.000Z",
+      "object_refs": [
+        "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2e76faef-3b1e-59fc-85cd-9b4c20f9f137",
+        "software--346db586-3254-554d-b941-0aa3c88e0da2",
+        "vulnerability--29ce9cc6-496d-54fe-bfd6-411e7e62b362"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-29-gstreamer-rtp-overflow-cve-2026-111183",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-gstreamer-rtp-overflow-cve-2026-111183/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-111183"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://gitlab.freedesktop.org/gstreamer/gstreamer/-/commit/80c184b4c5ee8ba28b2540ba58f40b8d44b61622"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=00A4432B-D2AE-5B12-B0D5-154AF499A366"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=00A4432B-D2AE-5B12-B0D5-154AF499A366\u0026utm_source=rss\u0026utm_medium=rss"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-775"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-11-29-gstreamer-rtp-overflow-cve-2026-111183",
+      "x_craftedsignal_event_id": "brief-2026-11-29-gstreamer-rtp-overflow-cve-2026-111183",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-gstreamer-rtp-overflow-cve-2026-111183/",
+      "x_craftedsignal_activity_at": "2026-11-29T09:16:25.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.00962,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e7fc4544-6b11-5f1b-bc66-d53788a11b22",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-28T01:41:35.000Z",
@@ -380909,6 +381001,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--2e76faef-3b1e-59fc-85cd-9b4c20f9f137",
+      "name": "GStreamer (= 5903987091bb25e4f549331032cd2e3494cf8dae)",
+      "vendor": "GStreamer"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--2e799c44-ca20-5157-b35c-6425ebcc6380",
       "name": "mTower",
       "vendor": "Samsung"
@@ -381634,6 +381733,13 @@
       "id": "software--345966b4-7224-515b-9b92-d01dc817eebd",
       "name": "DJI Avata 360 (\u003c= 01.00.0300)",
       "vendor": "DJI"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--346db586-3254-554d-b941-0aa3c88e0da2",
+      "name": "gst-plugins-good (\u003c 1.28.6)",
+      "vendor": "GStreamer"
     },
     {
       "type": "software",
@@ -419766,6 +419872,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-121079",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121079"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--29ce9cc6-496d-54fe-bfd6-411e7e62b362",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-111183",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-111183",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111183"
         }
       ]
     },
