@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--8e398038-4ff4-5b55-8ef7-d2ab09227f6a",
+  "id": "bundle--823ea871-651f-575e-ab65-c3bb78bf5748",
   "objects": [
     {
       "type": "attack-pattern",
@@ -149461,7 +149461,7 @@
       "id": "relationship--cda9f831-dad5-5c61-ab67-8154c81b08a6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-30T01:06:37.000Z",
-      "modified": "2026-11-30T01:06:37.000Z",
+      "modified": "2026-11-30T06:23:50.000Z",
       "relationship_type": "uses",
       "source_ref": "report--92ce7fa1-b360-53d4-a502-3e9a957275eb",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -150576,6 +150576,17 @@
       "relationship_type": "has",
       "source_ref": "software--4bdccab0-6c4b-5f0d-b546-2fbdf59b795b",
       "target_ref": "vulnerability--c1d5600c-db63-58ca-ac90-87299cbe806b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--cf2ae2ec-88de-5a95-9801-7b4941dfc11f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T06:23:16.000Z",
+      "modified": "2026-11-30T06:23:16.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--cae7c804-76f1-54b2-9cf0-bf4f2b3769fb",
+      "target_ref": "attack-pattern--119922bc-1709-5c39-a91d-5cfccacef48a"
     },
     {
       "type": "relationship",
@@ -152094,6 +152105,17 @@
       "relationship_type": "has",
       "source_ref": "software--10d5fe65-0fe6-5da5-8b9e-f86e108b3bb1",
       "target_ref": "vulnerability--0ccc146c-6db5-5174-b54e-15d17ab55c46"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d19c4fde-07ad-58d3-b06d-713abe708786",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T06:23:16.000Z",
+      "modified": "2026-11-30T06:23:16.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--cae7c804-76f1-54b2-9cf0-bf4f2b3769fb",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -158562,6 +158584,17 @@
       "relationship_type": "has",
       "source_ref": "software--1512bf9d-7e51-52c6-ac3c-be1c2b5681ea",
       "target_ref": "vulnerability--d55142f5-293f-5e15-96a1-1d6fbf5f4b93"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--dbdf4b40-eaf5-5407-b226-23b4140c04b3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T06:23:16.000Z",
+      "modified": "2026-11-30T06:23:16.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--cae7c804-76f1-54b2-9cf0-bf4f2b3769fb",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -170101,6 +170134,17 @@
       "relationship_type": "has",
       "source_ref": "software--a9309f1f-bb30-5efa-b522-c52383a1bbb9",
       "target_ref": "vulnerability--21d8825a-19b9-57c8-8bf7-9e30ff791a4d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--edb27161-7d8c-5349-a588-31455eb281c9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--992887d1-1fbd-5197-bcbc-a54397677884",
+      "target_ref": "vulnerability--ab4d7fcc-27c9-524e-aede-5bc37fa13189"
     },
     {
       "type": "relationship",
@@ -295643,7 +295687,7 @@
       "id": "report--92ce7fa1-b360-53d4-a502-3e9a957275eb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-30T01:06:37.000Z",
-      "modified": "2026-11-30T01:06:37.000Z",
+      "modified": "2026-11-30T06:23:50.000Z",
       "name": "Umami: SQL injection in Reports API (CVE-2026-138445)",
       "description": "## Overview\nUmami through 3.5.0 contains an SQL injection vulnerability in its Reports API. The flaw exists because the application's 'getFilterQuery' function concatenates an unquoted 'prefix' field from object filters directly into PostgreSQL WHERE clauses. This vulnerability is reachable by authenticated users and share token holders.\n\n## Impact\nSuccessful exploitation allows attackers to perform unauthorized data exfiltration or modification of database contents beyond the scope of the requested website.\n\n## Recommendation\n- Restrict access to the Reports API endpoints (under /api/reports/) to trusted users only until a patch is applied.\n- Monitor access logs for anomalous requests to /api/reports/ that contain unexpected characters or SQL syntax in filter parameters.\n- No official fix is documented in the primary evidence as of this writing; maintain monitoring and check the vendor repository for security updates.",
       "published": "2026-11-30T01:06:37.000Z",
@@ -295666,14 +295710,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138445"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=EEC5085B-B815-5945-9303-F811D9F63BC3\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-11-30-umami-sql-injection-cve-2026-138445",
       "x_craftedsignal_event_id": "brief-2026-11-30-umami-sql-injection-cve-2026-138445",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-umami-sql-injection-cve-2026-138445/",
-      "x_craftedsignal_activity_at": "2026-11-30T01:06:37.000Z",
+      "x_craftedsignal_activity_at": "2026-11-30T06:23:50.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -337885,6 +337933,64 @@
         "status": "unknown"
       },
       "x_craftedsignal_epss_max": 0.08833,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--cae7c804-76f1-54b2-9cf0-bf4f2b3769fb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T06:23:16.000Z",
+      "modified": "2026-11-30T06:23:16.000Z",
+      "name": "Termix: Stored Cross-Site Scripting in File Manager (CVE-2026-22804)",
+      "description": "## Overview\nTermix is a web-based server management platform that includes SSH terminal, tunneling, and file editing capabilities. A stored Cross-Site Scripting (XSS) vulnerability exists in the File Manager component of Termix (versions 1.7.0 through 1.9.0) due to improper sanitization of SVG files before rendering.\n\n## Attack Chain\n1. An attacker gains access to a managed SSH server or uses an existing credential to upload a malicious SVG file to the Termix File Manager.\n2. The attacker crafts the SVG file to include a malicious payload using the `\u0026lt;foreignObject\u003e` element.\n3. A victim user opens the Termix File Manager and attempts to preview the uploaded malicious SVG file.\n4. The application renders the SVG content using `dangerouslySetInnerHTML` without sufficient sanitization.\n5. The embedded JavaScript executes in the context of the Electron-based application, bypassing same-origin policy (SOP).\n6. The payload exfiltrates local sensitive data, such as JWT tokens or cookies, or performs unauthorized local file access (LFI).\n\n## Impact\nSuccessful exploitation allows an attacker to achieve arbitrary JavaScript execution in the context of the Termix application. In the provided Electron environment, this impact extends to session hijacking, theft of authentication tokens (JWTs/Cookies), and potential local file inclusion (LFI).\n\n## Recommendation\nUpgrade the Termix installation to version 1.10.0 or later to mitigate CVE-2026-22804. Administrators should audit the File Manager for untrusted or unexpected SVG files uploaded to managed directories.",
+      "published": "2026-11-30T06:23:16.000Z",
+      "labels": [
+        "cve-2026-22804",
+        "server-management",
+        "web-application",
+        "xss"
+      ],
+      "object_refs": [
+        "attack-pattern--119922bc-1709-5c39-a91d-5cfccacef48a",
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--992887d1-1fbd-5197-bcbc-a54397677884",
+        "vulnerability--ab4d7fcc-27c9-524e-aede-5bc37fa13189"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-termix-xss-cve-2026-22804",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-termix-xss-cve-2026-22804/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-22804"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-THEMEHACKERS-CVE-2026-22804"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-THEMEHACKERS-CVE-2026-22804\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-termix-xss-cve-2026-22804",
+      "x_craftedsignal_event_id": "brief-2026-11-30-termix-xss-cve-2026-22804",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-termix-xss-cve-2026-22804/",
+      "x_craftedsignal_activity_at": "2026-11-30T06:23:16.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8,
+      "x_craftedsignal_epss_max": 0.00318,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -396783,6 +396889,13 @@
       "id": "software--991ceaf4-0efb-569c-a5e5-4b0786effa2b",
       "name": "RSS Aggregator by Feedzy (\u003c= 5.2.17)",
       "vendor": "ThemeIsle"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--992887d1-1fbd-5197-bcbc-a54397677884",
+      "name": "Termix (1.7.0 through 1.9.0)",
+      "vendor": "Termix"
     },
     {
       "type": "software",
@@ -466260,6 +466373,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-110046",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110046"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--ab4d7fcc-27c9-524e-aede-5bc37fa13189",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-22804",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-22804",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22804"
         }
       ]
     },
