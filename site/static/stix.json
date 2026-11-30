@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--46c54efe-cbce-5800-a8c1-348b03e8a46a",
+  "id": "bundle--af3a488a-2e24-5872-82ab-97bad6b0c182",
   "objects": [
     {
       "type": "attack-pattern",
@@ -43298,6 +43298,17 @@
       "relationship_type": "has",
       "source_ref": "software--2e2b81a6-bef5-553b-9ebb-a755b76181fe",
       "target_ref": "vulnerability--40ebf0ab-a36d-537d-b199-37eef5f123db"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--310a9a0c-f709-5aa4-b879-beca62c843e2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--32cc858b-2270-55d4-89be-2c79255556f5",
+      "target_ref": "vulnerability--4d72bfd3-c1e3-59b9-90eb-3e9541d4dbe1"
     },
     {
       "type": "relationship",
@@ -221158,6 +221169,57 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2e642fd3-f6d4-5e6e-98cb-bc32ef3f57a1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T19:26:29.000Z",
+      "modified": "2026-11-30T19:26:29.000Z",
+      "name": "Linux kernel: ath6kl driver use-after-free (CVE-2026-68198)",
+      "description": "## Overview\nA use-after-free vulnerability exists in the Linux kernel ath6kl Wi-Fi driver's aggr_reset_state() function. The function uses non-synchronous timer_delete() for an aggregation timer before freeing associated structures, which can lead to a race condition if the aggr_timeout callback is currently executing or re-arms itself via mod_timer().\n\n## Attack Chain\nThe vulnerability is exploitable by an adjacent attacker (radio proximity). An attacker can supply out-of-order aggregated frames to arm the reorder timer, followed by a deauthentication/disassociation or connection/disconnection event that triggers aggr_reset_state(). Because aggr_reset_state() can concurrently run with the timer callback, the callback may access fields (rx_tid[], stat[]) after they are freed, potentially leading to slab corruption, kernel oops, or kernel panic. The race can be repeated indefinitely until triggered.\n\n## Impact\nSuccessful exploitation can result in a kernel oops, kernel panic, or denial-of-service. Furthermore, the freed kernel memory (aggr_info_conn and hold_q) can be reclaimed and overwritten with attacker-influenced data via injected traffic, facilitating kernel memory leaks and potential control-flow hijacking.\n\n## Recommendation\nRemediation for this vulnerability is unknown based on the supplied source. Users are advised to monitor official upstream Linux kernel guidance and distribution-specific security advisories for the status of a fix.",
+      "published": "2026-11-30T19:26:29.000Z",
+      "labels": [
+        "kernel",
+        "linux",
+        "vulnerability",
+        "wifi"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--32cc858b-2270-55d4-89be-2c79255556f5",
+        "vulnerability--4d72bfd3-c1e3-59b9-90eb-3e9541d4dbe1"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-linux-ath6kl-uaf-cve-2026-68198",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-linux-ath6kl-uaf-cve-2026-68198/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-68198"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68198"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-linux-ath6kl-uaf-cve-2026-68198",
+      "x_craftedsignal_event_id": "brief-2026-11-30-linux-ath6kl-uaf-cve-2026-68198",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-linux-ath6kl-uaf-cve-2026-68198/",
+      "x_craftedsignal_activity_at": "2026-11-30T19:26:29.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.004,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -447342,6 +447404,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-134843",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134843"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--4d72bfd3-c1e3-59b9-90eb-3e9541d4dbe1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-68198",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-68198",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68198"
         }
       ]
     },
