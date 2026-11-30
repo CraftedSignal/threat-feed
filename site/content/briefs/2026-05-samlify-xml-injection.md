@@ -1,13 +1,41 @@
 ---
+brief_id: brief-2026-05-samlify-xml-injection
+event_id: brief-2026-05-samlify-xml-injection
+revision: 2
+activity_at: "2026-11-30T12:33:14Z"
+revision_history:
+  - revision: 2
+    at: "2026-11-30T12:33:14Z"
+    checksum: sha256:27f1275b3c592ac4fcea4c93ed0304f71a5c315193ce435113b462fa71fa5a8d
+    summary: poc_available; added CVE-2026-46490
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - has_poc
+      - lastmod
+      - poc_references
+      - references
+      - updates
+    source_urls:
+      - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-BIITTS-CVE-2026-46490-SAMLIFY-SAML-ATTRIBUTE-INJECTION&utm_source=rss&utm_medium=rss
 title: samlify XML Injection Vulnerability Allows Privilege Escalation (CVE-2026-46490)
 slug: 2026-05-samlify-xml-injection
 description: samlify's template substitution only escapes attribute contexts, leaving values inserted into element text (e.g., `<saml:AttributeValue>`) unescaped, allowing a normal user to inject XML markup into an attribute value and add new `<saml:Attribute>` elements inside the signed assertion, leading to privilege escalation when attributes are used for authorization (CVE-2026-46490).
 date: "2026-05-21T17:15:51Z"
+lastmod: "2026-11-30T12:32:47Z"
 type: advisory
 types:
   - advisory
 severities:
   - high
+exploitation_evidence:
+  status: unknown
+cpes:
+  - cpe:2.3:a:samlify_project:samlify:*:*:*:*:*:*:*:*
+has_poc: true
+poc_references:
+  - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-BIITTS-CVE-2026-46490-SAMLIFY-SAML-ATTRIBUTE-INJECTION&utm_source=rss&utm_medium=rss
 tags:
   - xml-injection
   - privilege-escalation
@@ -15,14 +43,28 @@ tags:
 vendors:
   - npm
 products:
-  - samlify (< 2.13.0)
+  - samlify
+product_versions:
+  - product: samlify
+    range: < 2.13.0
 mitre_ttps:
   - tactic_id: TA0004
     tactic_name: Privilege Escalation
     technique_id: T1555.004
-    technique_name: Credentials on Web Servers
+    technique_name: Windows Credential Manager
+cve_verification:
+  CVE-2026-46490:
+    status: verified
+    source: nvd
+    checked_at: 2026-11-30T12:32:47.433508593Z
+cves:
+  - id: CVE-2026-46490
+    cvss: 8.8
+    epss: 0.00565
+    kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-34r5-q4jw-r36m
+  - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-BIITTS-CVE-2026-46490-SAMLIFY-SAML-ATTRIBUTE-INJECTION&utm_source=rss&utm_medium=rss
 rules:
   - title: Detect Samlify XML Injection Attempt in SAML Response
     description: Detects potential XML injection attempts in SAML responses by looking for injected SAML attributes within AttributeValue tags (CVE-2026-46490).
@@ -35,7 +77,7 @@ rules:
     data_sources:
       - webserver
   - title: Detect Samlify XML Injection in AttributeValue via POST Request
-    description: Detects CVE-2026-46490 exploitation - HTTP POST request with XML injection attempt in SAML AttributeValue.
+    description: Detects CVE-2026-46490 exploitation — HTTP POST request with XML injection attempt in SAML AttributeValue.
     platform: sigma
     severity: medium
     tactics:
@@ -45,7 +87,17 @@ rules:
     data_sources:
       - webserver
 rules_count: 2
+updates:
+  - at: "2026-11-30T12:32:47Z"
+    level: L2
+    summary: poc_available; added CVE-2026-46490
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-BIITTS-CVE-2026-46490-SAMLIFY-SAML-ATTRIBUTE-INJECTION&utm_source=rss&utm_medium=rss
 ---
+
+## Overview
 
 A vulnerability in samlify versions prior to 2.13.0 allows for XML injection in SAML attribute values. The `replaceTagsByValue()` function in `src/libsaml.ts` only escapes placeholders when preceded by a quote (attribute context) but does not escape element text. This allows a normal user to inject arbitrary XML markup into an attribute value (e.g., email, name) and add new `<saml:Attribute>` elements inside the signed assertion. The Identity Provider (IdP) then signs the tampered assertion, and the Service Provider (SP) accepts the injected attributes as trusted. This issue, identified as CVE-2026-46490, enables privilege escalation if attributes are used for authorization decisions.
 
