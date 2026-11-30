@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b42ffcb6-fd3f-547d-97c2-698cd7227a67",
+  "id": "bundle--798f5e6d-fb7e-59f8-85cb-66c86d631495",
   "objects": [
     {
       "type": "attack-pattern",
@@ -54152,6 +54152,17 @@
       "relationship_type": "has",
       "source_ref": "software--e26d92a4-3a1c-5433-955e-f8ddd808eb40",
       "target_ref": "vulnerability--a57228dd-99a9-58dc-a3a8-2f4b5a9d9f79"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--42aeea66-86f7-5cf9-a125-35d1a8c1add8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T16:38:42.000Z",
+      "modified": "2026-11-30T16:38:42.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--a84edf9c-4a21-57d5-981f-3b4e058510de",
+      "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
     },
     {
       "type": "relationship",
@@ -174272,6 +174283,17 @@
       "relationship_type": "has",
       "source_ref": "software--4e09a26c-a996-58c3-9c98-6a80e3e6b55d",
       "target_ref": "vulnerability--ec282a10-a3c0-5117-a146-ad5f03b32e3f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f1316ed2-bab4-5cad-b0af-42ec70b67ca1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--59b95763-9929-5be9-aab7-b73cfcbc289c",
+      "target_ref": "vulnerability--56b727ce-a9c9-5ef3-b1a9-44a127f73a3c"
     },
     {
       "type": "relationship",
@@ -315329,6 +315351,59 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--a84edf9c-4a21-57d5-981f-3b4e058510de",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T16:38:42.000Z",
+      "modified": "2026-11-30T16:38:42.000Z",
+      "name": "Cesanta Elk: Garbage collector heap corruption (CVE-2026-30333)",
+      "description": "## Overview\n\nCesanta Elk contains a heap corruption vulnerability in its garbage collector (CVE-2026-30333) affecting the `master` branch from commit `bb9558c` through `71a86fa2f`. The vulnerability arises because the collector is a compacting collector that fails to update pointers held on the C stack (e.g., in `jsval_t` locals) when the heap is compacted during statement evaluation. An attacker providing script input can trigger a collection at a precise moment, causing the caller to retain stale heap offsets. A subsequent assignment operation will then write data to an incorrect heap location, enabling an 8-byte memory corruption primitive. \n\n## Impact\n\nThe vulnerability allows an attacker to perform an 8-byte write at an attacker-influenced heap offset. The proof of concept demonstrates the ability to overwrite data in unrelated objects, such as strings, within the JavaScript heap. Successful exploitation of an application embedding an Elk engine that evaluates attacker-controlled scripts could result in arbitrary code execution or denial of service.\n\n## Recommendation\n\n- Audit applications embedding the Cesanta Elk engine to determine if they evaluate untrusted JavaScript inputs.\n- Monitor GitHub repositories for updates to the Cesanta Elk project, as no official fix has been published as of 2026-11-30.\n- Avoid using the affected master branch commits in production environments where script execution is untrusted.\n- For organizations requiring stability, version 2.2.0 remains unaffected by this specific heap corruption path.",
+      "published": "2026-11-30T16:38:42.000Z",
+      "labels": [
+        "cve-2026-30333",
+        "heap-corruption",
+        "javascript-engine"
+      ],
+      "object_refs": [
+        "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--59b95763-9929-5be9-aab7-b73cfcbc289c",
+        "vulnerability--56b727ce-a9c9-5ef3-b1a9-44a127f73a3c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-elk-heap-corruption-cve-2026-30333",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-elk-heap-corruption-cve-2026-30333/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/cesanta/elk/issues/74"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=0320CE09-8C88-5900-A5E5-BCE49AEE37E6"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=0320CE09-8C88-5900-A5E5-BCE49AEE37E6\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-elk-heap-corruption-cve-2026-30333",
+      "x_craftedsignal_event_id": "brief-2026-11-30-elk-heap-corruption-cve-2026-30333",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-elk-heap-corruption-cve-2026-30333/",
+      "x_craftedsignal_activity_at": "2026-11-30T16:38:42.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--a862480c-d1e0-5f0c-8d3f-094832b69dfc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-28T20:47:45.000Z",
@@ -392922,6 +392997,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--59b95763-9929-5be9-aab7-b73cfcbc289c",
+      "name": "Elk (master branch commits bb9558c through 71a86fa2f)",
+      "vendor": "Cesanta"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--59c0eb0b-4693-517f-9023-0ad46930df89",
       "name": "osCommerce (\u003c= 4.14.63493)"
     },
@@ -441863,6 +441945,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-128129",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128129"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--56b727ce-a9c9-5ef3-b1a9-44a127f73a3c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-30333",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-30333",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-30333"
         }
       ]
     },
