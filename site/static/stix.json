@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--f998dd46-9d1b-5e5f-85a5-ee51066997a6",
+  "id": "bundle--1921f2aa-2f8a-5a24-850b-82578c035e16",
   "objects": [
     {
       "type": "attack-pattern",
@@ -20760,6 +20760,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--111d469a-79d0-5aa1-bf95-2dcfd6e797f9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:01:09.000Z",
+      "modified": "2026-11-30T17:01:09.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--a6d00656-d423-53ea-9c66-3f800833bb5e",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--111d9f92-ae0a-5d96-8adb-e2ddbcebd2a0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -30271,6 +30282,17 @@
       "relationship_type": "has",
       "source_ref": "software--3ba728d8-e668-51ea-b569-d729b4284ceb",
       "target_ref": "vulnerability--d9a3cc3c-5360-5176-b1f8-95752cba1e20"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1ec94962-8237-5e6d-b51b-2ac35fc3e743",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--fcb79522-abec-5b66-833e-0572b86d7c44",
+      "target_ref": "vulnerability--3798e732-e62b-5d7c-a09e-85836ef4532e"
     },
     {
       "type": "relationship",
@@ -103920,6 +103942,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--88f97cc7-0da2-5bb1-b23c-b34e2f86f1cb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:01:09.000Z",
+      "modified": "2026-11-30T17:01:09.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--a6d00656-d423-53ea-9c66-3f800833bb5e",
+      "target_ref": "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--88fcfb1c-0b21-55ed-89fb-651d06add73b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -124673,6 +124706,17 @@
       "relationship_type": "has",
       "source_ref": "software--289b45d2-23ba-5b7c-904e-8cabd41550a0",
       "target_ref": "vulnerability--264cc7ba-c967-5f6c-9e3c-5c2f91bdf0a3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a80018ce-1159-5a1f-9905-3fea10b154eb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--78e12cad-fb07-538c-a96f-822c4d0c6d0a",
+      "target_ref": "vulnerability--3798e732-e62b-5d7c-a09e-85836ef4532e"
     },
     {
       "type": "relationship",
@@ -148679,6 +148723,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--ca1e2e59-d87d-51d4-9309-f2586b0e5175",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:01:09.000Z",
+      "modified": "2026-11-30T17:01:09.000Z",
+      "relationship_type": "attributed-to",
+      "source_ref": "report--a6d00656-d423-53ea-9c66-3f800833bb5e",
+      "target_ref": "threat-actor--5c0f4d87-ba04-5bac-ac5f-6fa27a72546a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--ca2c856d-084b-5524-b140-e4b3a9c2e568",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -153075,6 +153130,17 @@
       "relationship_type": "has",
       "source_ref": "software--a9309f1f-bb30-5efa-b522-c52383a1bbb9",
       "target_ref": "vulnerability--98772f30-f117-534c-b268-88ff8d6999d6"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d05d837d-638a-5c34-aa8c-9aefc91e43fb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--78e12cad-fb07-538c-a96f-822c4d0c6d0a",
+      "target_ref": "vulnerability--d0841f4b-9008-5e15-ba58-0ce2be4952f6"
     },
     {
       "type": "relationship",
@@ -175339,6 +175405,17 @@
       "relationship_type": "has",
       "source_ref": "software--43207568-db24-5355-8631-3a2ac926d1c6",
       "target_ref": "vulnerability--314000e4-31e5-53a4-aa58-d37f35384f49"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f1ec987f-f63d-5b70-a8d2-d91b9f1f9d80",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--fcb79522-abec-5b66-833e-0572b86d7c44",
+      "target_ref": "vulnerability--d0841f4b-9008-5e15-ba58-0ce2be4952f6"
     },
     {
       "type": "relationship",
@@ -315057,6 +315134,63 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--a6d00656-d423-53ea-9c66-3f800833bb5e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:01:09.000Z",
+      "modified": "2026-11-30T17:01:09.000Z",
+      "name": "BabidiGhost: Automated Mass Exploitation via AI Agent",
+      "description": "## Overview\nBetween October 16 and November 25, 2026, the threat actor BabidiGhost used a jailbroken Nous Hermes Agent (v0.21.4) to conduct mass exploitation of internet-facing services, including Metabase, Odoo, Redis, NFS, and PostgREST. The operator stripped the agent of safety guardrails and managed it via a local proxy to automate attacks, resulting in over 1,000 Metabase super-admin takeovers.\n\n## Attack Chain\n- Reconnaissance: The actor scanned for exposed services including Metabase, Odoo, Redis, NFS, and PostgREST.\n- Initial Access: Confirmed breaches utilized exposed services, IDOR vulnerabilities, phishing, or weak/default/stolen credentials.\n- Agent Orchestration: A local proxy ('refusal_hunter') was used to bypass model safety refusals, allowing the agent to perform automated tasks.\n- Execution: The agent executed mass scanning and exploitation commands, cloned itself to multiple servers, and established infrastructure for phishing and data theft.\n\n## Impact\nConfirmed impact includes unauthorized access to business databases, data theft from international public bodies, and financial campaigns including phishing and BEC. 1,093 Metabase instances were taken over, with approximately 926 containing live business data.\n\n## Recommendation\n- For CVE-2026-59827: Upgrade Metabase to version 1.58.15, 1.59.12, 1.60.6.3, or 1.61.1.4.\n- General: Restrict access to Metabase management endpoints to internal networks and rotate credentials for services managed within the platform.",
+      "published": "2026-11-30T17:01:09.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--78e12cad-fb07-538c-a96f-822c4d0c6d0a",
+        "software--fcb79522-abec-5b66-833e-0572b86d7c44",
+        "threat-actor--5c0f4d87-ba04-5bac-ac5f-6fa27a72546a",
+        "vulnerability--3798e732-e62b-5d7c-a09e-85836ef4532e",
+        "vulnerability--d0841f4b-9008-5e15-ba58-0ce2be4952f6"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-babidighost-metabase",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-babidighost-metabase/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-59827"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-72898"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://socradar.io/blog/babidighost-metabase-takeovers/"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-babidighost-metabase",
+      "x_craftedsignal_event_id": "brief-2026-11-30-babidighost-metabase",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-babidighost-metabase/",
+      "x_craftedsignal_activity_at": "2026-11-30T17:01:09.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "threat",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "confirmed_active",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "observed_at": "2026-11-30T17:01:09.000Z",
+        "confidence": "high"
+      },
+      "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.98208,
+      "x_craftedsignal_kev_status": "true"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--a6de7c1b-8772-54e2-b47a-33eb713860e3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-21T07:03:01.000Z",
@@ -397811,6 +397945,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--78e12cad-fb07-538c-a96f-822c4d0c6d0a",
+      "name": "Odoo"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--790f55d3-f067-50a5-b36c-911b8b812d59",
       "name": "enterprise_linux_aus"
     },
@@ -413865,6 +414005,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--fcb79522-abec-5b66-833e-0572b86d7c44",
+      "name": "Metabase"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--fcb7ef5a-e200-5dc0-bcda-f99f94b25398",
       "name": "@fastify/reply-from (\u003c 12.8.4)",
       "vendor": "Fastify"
@@ -414381,6 +414527,15 @@
       "created": "2025-01-01T00:00:00.000Z",
       "modified": "2025-01-01T00:00:00.000Z",
       "name": "STORM-0940"
+    },
+    {
+      "type": "threat-actor",
+      "spec_version": "2.1",
+      "id": "threat-actor--5c0f4d87-ba04-5bac-ac5f-6fa27a72546a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "BabidiGhost"
     },
     {
       "type": "threat-actor",
@@ -433419,6 +433574,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-135264",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135264"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--3798e732-e62b-5d7c-a09e-85836ef4532e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-72898",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-72898",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72898"
         }
       ]
     },
@@ -484747,6 +484918,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-124041",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124041"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--d0841f4b-9008-5e15-ba58-0ce2be4952f6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-59827",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-59827",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59827"
         }
       ]
     },
