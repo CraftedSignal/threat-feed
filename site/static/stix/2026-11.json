@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b4418964-ddd9-543c-9de3-ca707a2c25c6",
+  "id": "bundle--b42ffcb6-fd3f-547d-97c2-698cd7227a67",
   "objects": [
     {
       "type": "attack-pattern",
@@ -88237,7 +88237,7 @@
       "id": "relationship--73544903-6daf-5140-b689-7fa85da0c3fa",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-30T15:05:55.000Z",
-      "modified": "2026-11-30T15:05:55.000Z",
+      "modified": "2026-11-30T15:33:31.000Z",
       "relationship_type": "uses",
       "source_ref": "report--9b5f615a-0efe-5cb4-966e-bbb71feb00ca",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -304503,7 +304503,7 @@
       "id": "report--9b5f615a-0efe-5cb4-966e-bbb71feb00ca",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-30T15:05:55.000Z",
-      "modified": "2026-11-30T15:05:55.000Z",
+      "modified": "2026-11-30T15:33:31.000Z",
       "name": "Apache Camel: WebSocket authorization bypass in camel-undertow (CVE-2026-105966)",
       "description": "## Overview\n\nApache Camel is susceptible to an authorization bypass vulnerability within the camel-undertow component. The component fails to correctly enforce configured security providers and required roles for WebSocket endpoints. This flaw allows unauthenticated or unauthorized users to interact with sensitive WebSocket functionality.\n\n## Impact\n\nThe vulnerability is rated as CVSS 3.1: 7.5 (High) (AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N), indicating potential unauthorized exposure of sensitive information (Confidentiality impact).\n\n## Recommendation\n\nUpgrade the affected Apache Camel camel-undertow component to a patched version to restore security provider enforcement. Users should update to version 4.18.6 or later for the 4.0.0 branch, or version 4.22.2 or later for the 4.19.0 branch.",
       "published": "2026-11-30T15:05:55.000Z",
@@ -304523,14 +304523,18 @@
         {
           "source_name": "reference",
           "url": "https://seclists.org/oss-sec/2026/q4/939"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=1575FEB6-0F70-5CBC-ACC3-4573C865ADD8\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-30-apache-camel-websocket-auth-bypass-cve-2026-105966",
       "x_craftedsignal_event_id": "brief-2026-11-30-apache-camel-websocket-auth-bypass-cve-2026-105966",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-apache-camel-websocket-auth-bypass-cve-2026-105966/",
-      "x_craftedsignal_activity_at": "2026-11-30T15:05:55.000Z",
+      "x_craftedsignal_activity_at": "2026-11-30T15:33:31.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {

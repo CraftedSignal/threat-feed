@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--318bd2bf-2bc9-5381-a0e3-4c694e2001ff",
+  "id": "bundle--0906e266-3a42-5eab-8cdd-a8f5bf803435",
   "objects": [
     {
       "type": "attack-pattern",
@@ -13071,17 +13071,6 @@
       "relationship_type": "uses",
       "source_ref": "report--f7b9e2ff-1524-53c2-afac-04d2538f45fe",
       "target_ref": "attack-pattern--fe1e140b-0e35-5f0d-a990-f0c9146cacb3"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--2c1fb9ba-ea17-5446-88eb-2f87254a8e75",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T15:31:55.000Z",
-      "modified": "2026-10-20T13:19:21.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--15eaf0d8-b0c2-58a7-98d4-61a786ab8d97",
-      "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
     },
     {
       "type": "relationship",
@@ -41422,17 +41411,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--d088abfc-0366-52ae-9658-7316216a1bc4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T15:31:55.000Z",
-      "modified": "2026-10-20T13:19:21.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--15eaf0d8-b0c2-58a7-98d4-61a786ab8d97",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--d0ca7a73-5028-5307-9848-2f4c7f297a21",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -56600,48 +56578,6 @@
       },
       "x_craftedsignal_cvss_max": 9.1,
       "x_craftedsignal_epss_max": 0.00339,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--15eaf0d8-b0c2-58a7-98d4-61a786ab8d97",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T15:31:55.000Z",
-      "modified": "2026-10-20T13:19:21.000Z",
-      "name": "Multiple Vulnerabilities in WatchGuard Fireware OS",
-      "description": "## Overview\n\nThe Netherlands National Cyber Security Centre (NCSC-NL) has issued an alert regarding multiple vulnerabilities identified in WatchGuard Fireware OS, a network security solution designed to protect enterprise environments. The vulnerabilities, which include flaws within the legacy Mobile Security component, permit unauthenticated remote attackers to achieve arbitrary code execution on target systems. By sending specially crafted network traffic, an attacker can bypass authentication mechanisms and compromise the appliance.\n\nSuccessful exploitation grants the attacker extensive control over the security appliance, enabling them to intercept or modify internal network traffic, disrupt business-critical network connections, and potentially access sensitive data. Given the central role these appliances play in perimeter security, the impact of a full system compromise is severe, necessitating prompt patching across all deployed Fireware OS environments.\n\n## Impact\n\nSuccessful exploitation could lead to full system compromise of WatchGuard network appliances. Observed consequences include unauthorized interception or modification of network traffic, disruption of network services, and potential data exfiltration. This poses significant risks to organizational security, potentially resulting in data breaches and the suspension of essential business processes.\n\n## Recommendation\n\n- Immediately identify all deployed instances of WatchGuard Fireware OS within the environment.\n- Coordinate with IT service providers to verify if installed versions are affected by the disclosed vulnerabilities.\n- Apply the latest security updates provided by WatchGuard to all vulnerable appliances as a priority.\n- Monitor network traffic for anomalous patterns originating from external sources directed at WatchGuard management interfaces or network security ports.\n\n## Action Plan\n\n- priority: \"immediate_escalation\"\n- owners:\n - \"IT Operations\"\n - \"SOC\"\n- immediate_actions:\n - action: \"Inventory and patch all WatchGuard Fireware OS appliances to the latest version provided by the vendor.\"\n owner: \"IT Operations\"\n due: \"24h\"\n evidence: \"WatchGuard has released security updates that fix the vulnerabilities. The NCSC advises organizations using this software to install these updates as soon as possible.\"\n- hunt_leads:\n - lead: \"Unauthorized network traffic directed at WatchGuard Fireware OS appliance management services.\"\n technique_id: \"T1190\"\n data_needed:\n - \"Firewall or IDS logs showing external traffic targeting internal security appliances\"\n priority: \"high\"\n confidence: \"medium\"\n disposition: \"hunt_now\"\n evidence: \"An attacker can exploit these vulnerabilities by sending specially crafted network traffic to a vulnerable system.\"\n- mitigation_plan:\n - priority: \"immediate\"\n action: \"Patch Fireware OS to the latest version.\"\n owner: \"IT Operations\"\n addresses: \"Multiple vulnerabilities in Fireware OS and Mobile Security\"\n evidence: \"WatchGuard has released security updates that fix the vulnerabilities.\"\n",
-      "published": "2026-09-01T15:31:55.000Z",
-      "labels": [
-        "network-security",
-        "remote-code-execution",
-        "vulnerability",
-        "watchguard"
-      ],
-      "object_refs": [
-        "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--0006ebae-fdc5-50a5-9957-d3d8450e673f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-01-watchguard-fireware-vulnerabilities",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-01-watchguard-fireware-vulnerabilities/"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-01-watchguard-fireware-vulnerabilities",
-      "x_craftedsignal_event_id": "brief-2026-09-01-watchguard-fireware-vulnerabilities",
-      "x_craftedsignal_revision": 2,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-01-watchguard-fireware-vulnerabilities/",
-      "x_craftedsignal_activity_at": "2026-10-20T13:19:21.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
       "x_craftedsignal_kev_status": "unknown"
     },
     {
