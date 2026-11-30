@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--9010bda5-b2bf-5042-889c-af11ae1ece25",
+  "id": "bundle--574c2f18-71e4-58ec-9cf7-2c62a6ac8b9e",
   "objects": [
     {
       "type": "attack-pattern",
@@ -53363,6 +53363,17 @@
       "relationship_type": "has",
       "source_ref": "software--02091b8b-3d48-54f2-b361-0d74a2675a99",
       "target_ref": "vulnerability--025ac153-5825-5adf-98d5-7e5d807840dd"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--406b4b12-bf9e-5506-ab9a-3023a2d15283",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b0f78f2d-2a1f-5c9f-9468-fe03f9bed335",
+      "target_ref": "vulnerability--44f1463f-6f80-5635-82c9-cc8f54429fe7"
     },
     {
       "type": "relationship",
@@ -313702,6 +313713,56 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--9f448fb5-c851-5c1d-bdef-3b644cf2f557",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T19:45:52.000Z",
+      "modified": "2026-11-30T19:45:52.000Z",
+      "name": "MCUboot: Assert-based security invariant bypass (CVE-2026-16665)",
+      "description": "## Overview\n\nMCUboot relies on C assert() statements to enforce security invariants during boot, image-swap, and validation operations. In standard release builds where NDEBUG is defined, these assertions function as no-ops. Consequently, when an inconsistent or malicious condition is detected, the boot process fails to halt as intended and instead continues execution using invalid metadata. Attackers capable of influencing the flash-write boundary via serial recovery or Device Firmware Upgrade (DFU) mechanisms can leverage this to bypass integrity checks.\n\n## Impact\n\nSuccessful exploitation results in a bypass of the secure boot process, leading to the potential execution of unauthenticated or tampered firmware images. The vulnerability affects the swap-resume path and swap-status trailers, which are directly writable in certain DFU or serial recovery configurations. Impact includes a violation of image authenticity (secure-boot bypass) and potential denial of service regarding boot availability.\n\n## Recommendation\n\nReview the documented security advisory for complete guidance on replacing assert-based security checks with fail-closed logic. Audit production configurations, specifically where primary-slot validation (MCUBOOT_VALIDATE_PRIMARY_SLOT) is disabled, as these are highly susceptible to this vulnerability. Follow upstream patches from the MCUboot maintainers as they become available.",
+      "published": "2026-11-30T19:45:52.000Z",
+      "labels": [
+        "CVE-2026-16665",
+        "firmware-security",
+        "secure-boot"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--b0f78f2d-2a1f-5c9f-9468-fe03f9bed335",
+        "vulnerability--44f1463f-6f80-5635-82c9-cc8f54429fe7"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-mcuboot-assert-bypass-cve-2026-16665",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-mcuboot-assert-bypass-cve-2026-16665/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/mcu-tools/mcuboot/security/advisories/GHSA-cr9j-p626-pwcc"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16665"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-mcuboot-assert-bypass-cve-2026-16665",
+      "x_craftedsignal_event_id": "brief-2026-11-30-mcuboot-assert-bypass-cve-2026-16665",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-mcuboot-assert-bypass-cve-2026-16665/",
+      "x_craftedsignal_activity_at": "2026-11-30T19:45:52.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.4,
+      "x_craftedsignal_epss_max": 0.0056,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--9f452352-8ab5-5827-9469-0849dfc30705",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T12:05:18.000Z",
@@ -411782,6 +411843,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--b0f78f2d-2a1f-5c9f-9468-fe03f9bed335",
+      "name": "mcuboot (1.1.0)",
+      "vendor": "mcu-tools"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--b10d4e22-39c9-5241-9c10-d64f89033ae6",
       "name": "DreameHome (\u003c 2026-11-19)",
       "vendor": "Dreame Innovation Technology (Suzhou) Co., Ltd."
@@ -445211,6 +445279,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-129798",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129798"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--44f1463f-6f80-5635-82c9-cc8f54429fe7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-16665",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-16665",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16665"
         }
       ]
     },
