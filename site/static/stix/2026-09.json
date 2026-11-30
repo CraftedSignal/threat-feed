@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--daa0b1c9-2e62-56bc-b9e4-bd0eb27eb497",
+  "id": "bundle--c82ec187-4dfa-5c02-83f0-426049a671ad",
   "objects": [
     {
       "type": "attack-pattern",
@@ -239,22 +239,6 @@
           "source_name": "mitre-attack",
           "external_id": "T1587",
           "url": "https://attack.mitre.org/techniques/T1587"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--10aef198-9a8f-56ab-83b2-c15a5e1d778d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Defacement",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1491",
-          "url": "https://attack.mitre.org/techniques/T1491"
         }
       ]
     },
@@ -1455,22 +1439,6 @@
           "source_name": "mitre-attack",
           "external_id": "T1580",
           "url": "https://attack.mitre.org/techniques/T1580"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--6dacaef4-e3be-5d8a-8603-3ced05dc26b3",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "System Script Proxy Execution",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1216",
-          "url": "https://attack.mitre.org/techniques/T1216"
         }
       ]
     },
@@ -3788,19 +3756,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--429196a4-403b-51c2-a713-8ad27de3adea",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:06:41.000Z",
-      "modified": "2026-09-01T11:06:41.000Z",
-      "name": "hash_md5: 2DD44C3C29D667F5C0EF5F9D7C7FFB8B",
-      "description": "Known hash of the nimgrab utility",
-      "pattern": "[file:hashes.MD5 = '2DD44C3C29D667F5C0EF5F9D7C7FFB8B']",
-      "pattern_type": "stix",
-      "valid_from": "2026-09-01T11:06:41.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--4682ef48-d7bc-5d4f-a46e-e52c2ec8922b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-13T21:17:50.000Z",
@@ -4629,19 +4584,6 @@
       "pattern": "[domain-name:value = 'noht1ng.top']",
       "pattern_type": "stix",
       "valid_from": "2026-09-11T08:29:40.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--a4ec4970-45df-51c6-a89b-d27acea80f94",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:06:41.000Z",
-      "modified": "2026-09-01T11:06:41.000Z",
-      "name": "hash_sha256: F266609E91985F0FE3E31C5E8FAEEEC4FFA5E0322D8B6F15FE69F4C5165B9559",
-      "description": "Known hash of the nimgrab utility",
-      "pattern": "[file:hashes.'SHA-256' = 'F266609E91985F0FE3E31C5E8FAEEEC4FFA5E0322D8B6F15FE69F4C5165B9559']",
-      "pattern_type": "stix",
-      "valid_from": "2026-09-01T11:06:41.000Z"
     },
     {
       "type": "indicator",
@@ -6873,17 +6815,6 @@
       "relationship_type": "has",
       "source_ref": "software--eccfa65f-294a-59fe-ac6a-9d572faf4b7e",
       "target_ref": "vulnerability--e81ce868-9614-52c2-9ff5-51f0af711ac8"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--06e4bff0-3142-53a2-9efe-a389dd9aeb28",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:05:34.000Z",
-      "modified": "2026-09-01T11:05:34.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--21b8fd71-23cc-560e-87e6-547fc2ba4a66",
-      "target_ref": "attack-pattern--633c0a79-a71b-5eb7-9eca-504796091337"
     },
     {
       "type": "relationship",
@@ -9429,17 +9360,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--15e11267-b637-5f50-b24d-be79916fa004",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:05:58.000Z",
-      "modified": "2026-09-01T11:05:58.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--75b32101-ed08-5aeb-b81a-dc15f3d394d2",
-      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--15e52ff4-aa0d-5119-9005-a88d2b7454e8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -10899,17 +10819,6 @@
       "relationship_type": "uses",
       "source_ref": "report--cb3ee95e-e0ea-586d-b65a-da6b07ddd0f2",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--1e0d873f-227b-5768-ae7d-b18b82f9efef",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:06:41.000Z",
-      "modified": "2026-09-01T11:06:41.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--878bf8ba-4e21-5d98-89a1-ecd300559936",
-      "target_ref": "indicator--a4ec4970-45df-51c6-a89b-d27acea80f94"
     },
     {
       "type": "relationship",
@@ -14225,17 +14134,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--2d586c82-84e1-5c24-9f01-b4ca667cc72b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:06:05.000Z",
-      "modified": "2026-09-01T11:06:05.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--8c32fdd5-c74d-5668-bf83-80ff7766f4e1",
-      "target_ref": "attack-pattern--bba68a35-6a0b-5d9c-befe-54dd678156a1"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--2d67ac71-57cb-5d51-9623-6d7d069daedc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-17T19:14:05.000Z",
@@ -14639,17 +14537,6 @@
       "relationship_type": "uses",
       "source_ref": "report--37923020-9f2b-5334-af2e-e8b1788897d9",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--2f9583bb-c771-5eae-ada3-c40e9cd18ba0",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:07:14.000Z",
-      "modified": "2026-09-01T11:07:14.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--02d63e54-b13a-5000-88fe-68f72ba31ace",
-      "target_ref": "attack-pattern--10aef198-9a8f-56ab-83b2-c15a5e1d778d"
     },
     {
       "type": "relationship",
@@ -18515,17 +18402,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--44fda4ac-688d-50d0-9cf1-e47fc3726f63",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:05:41.000Z",
-      "modified": "2026-09-01T11:05:41.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--0bb3b79d-e5e8-5df4-93b2-a042f403b5b2",
-      "target_ref": "attack-pattern--633c0a79-a71b-5eb7-9eca-504796091337"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--451db403-71ba-599b-850e-f08cd5893a97",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-02T18:24:08.000Z",
@@ -18621,17 +18497,6 @@
       "relationship_type": "has",
       "source_ref": "software--4bcd79d9-1b6c-5a6d-9375-ac4576a6c138",
       "target_ref": "vulnerability--def5c9be-8ac2-5b2c-98f2-fa3f4e96d641"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--45c1e196-b138-5114-a6be-9300f12dee9b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:06:49.000Z",
-      "modified": "2026-09-01T11:06:49.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--d1522e8b-157f-566c-ad2d-ac549ca72831",
-      "target_ref": "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653"
     },
     {
       "type": "relationship",
@@ -20062,17 +19927,6 @@
       "relationship_type": "uses",
       "source_ref": "report--9dd17ff7-1453-57fd-a1e0-0122f520733d",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--4eab6296-0ddc-5044-b945-6f96706ba1e5",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:05:11.000Z",
-      "modified": "2026-09-01T11:13:46.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--90563374-871a-511a-97d9-d3cfba2def6c",
-      "target_ref": "attack-pattern--e45ab8fc-efb0-5498-ad7e-0b8b432b8de2"
     },
     {
       "type": "relationship",
@@ -22442,17 +22296,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--5bc4d69f-6119-5bb2-9aa3-5970a6c4bfc5",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:06:41.000Z",
-      "modified": "2026-09-01T11:06:41.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--878bf8ba-4e21-5d98-89a1-ecd300559936",
-      "target_ref": "attack-pattern--942c509a-a6cb-5ec1-bdbc-488dbadf021d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--5bc9ff63-066b-587e-81a1-13da64ceea4f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -23300,17 +23143,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--604b9f25-8529-5b51-bee8-0312bd2c2a1c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:07:05.000Z",
-      "modified": "2026-09-01T12:09:32.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--d52ff9e5-76e9-5798-afce-621ba0f360df",
-      "target_ref": "attack-pattern--7ae20902-9541-5391-8598-d72c1b1ffdfd"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--6061d722-17e1-574e-93db-34c33a571232",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -23736,17 +23568,6 @@
       "relationship_type": "has",
       "source_ref": "software--b10715df-6652-5b04-860c-9a340ef115bb",
       "target_ref": "vulnerability--c9cc1bd9-7ea0-5add-a6e2-c6ffbf488eb2"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--633872d8-8349-5d02-aede-ed6da634ffc5",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:06:25.000Z",
-      "modified": "2026-09-01T11:06:25.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--94c88b43-21d2-5eaa-8e0e-b0c96504e4bd",
-      "target_ref": "attack-pattern--df700e48-7d2c-59e3-b11f-85d870ac4a51"
     },
     {
       "type": "relationship",
@@ -25056,17 +24877,6 @@
       "relationship_type": "has",
       "source_ref": "software--a5a0bef9-16cd-5530-8cc1-b1c3ad65cff4",
       "target_ref": "vulnerability--52083f22-196e-577e-b8b1-4ed7a648feda"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--6a66677c-fe44-5216-bcd7-fefff717728b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:06:12.000Z",
-      "modified": "2026-09-01T11:06:12.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--a152c9ca-c842-5881-b801-6c2af275012c",
-      "target_ref": "attack-pattern--ce03e15a-3e03-5639-98e6-b790ad78c8fb"
     },
     {
       "type": "relationship",
@@ -27553,17 +27363,6 @@
       "relationship_type": "uses",
       "source_ref": "report--cda93334-d7aa-5eb0-b519-ada29533886d",
       "target_ref": "attack-pattern--54500921-0f86-5a32-bf2e-550a4f6013ef"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--79561313-3775-5935-a6a1-4afbe4cc7405",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--1fd73ef3-3ed3-5aa3-8941-7d290a471eb2",
-      "target_ref": "vulnerability--a7da03e1-f814-56dd-bf3a-c907da8dbbf2"
     },
     {
       "type": "relationship",
@@ -30138,17 +29937,6 @@
       "relationship_type": "has",
       "source_ref": "software--14b089ef-dd9f-5182-8029-ecff466cbe4a",
       "target_ref": "vulnerability--51bf2434-d4a7-599f-809e-7b3959d06004"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--8641d313-d4b6-55b9-9c6c-e4daea3a678d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:06:56.000Z",
-      "modified": "2026-09-01T11:06:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--c1d4a983-f68c-5535-9166-ea6ff8dbb689",
-      "target_ref": "attack-pattern--7ae20902-9541-5391-8598-d72c1b1ffdfd"
     },
     {
       "type": "relationship",
@@ -38590,17 +38378,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--b50dd665-8bae-570d-b1fe-3655409fc145",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:06:32.000Z",
-      "modified": "2026-09-01T11:06:32.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--4ef5825e-e64a-5f5c-9836-c82fcb1c23e2",
-      "target_ref": "attack-pattern--6dacaef4-e3be-5d8a-8603-3ced05dc26b3"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--b50eb0c9-fc09-5b86-a229-b29b97cc54b2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-11T19:14:44.000Z",
@@ -41490,17 +41267,6 @@
       "relationship_type": "uses",
       "source_ref": "report--37bb7e39-8eae-531f-9f46-637caba46095",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--c594bcec-628d-5901-92cc-d5e3c81db7b4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:05:26.000Z",
-      "modified": "2026-09-01T11:05:26.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--303d3b70-db3b-5796-a79e-ed1ccb835497",
-      "target_ref": "attack-pattern--942c509a-a6cb-5ec1-bdbc-488dbadf021d"
     },
     {
       "type": "relationship",
@@ -45047,17 +44813,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--d843c756-af71-5c5f-893f-c697b9ed6214",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:05:19.000Z",
-      "modified": "2026-09-01T11:05:19.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--1f32c9ac-cb6b-5bda-8fde-b0b6a1c50948",
-      "target_ref": "attack-pattern--477183ac-e0ef-567d-be60-d5cbb114344b"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--d8459220-386c-53bb-a70b-a70ae92f1858",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-07T12:56:11.000Z",
@@ -45527,17 +45282,6 @@
       "relationship_type": "uses",
       "source_ref": "report--6526ec52-7d66-5165-ba28-66e2b6b01a44",
       "target_ref": "attack-pattern--c29bff81-a408-5684-8e30-56be5debd839"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--da5be311-c9ce-5ce4-b44d-19cff02a2574",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:05:50.000Z",
-      "modified": "2026-09-01T11:05:50.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--a93f8752-99ed-5feb-b592-51741926e775",
-      "target_ref": "attack-pattern--54500921-0f86-5a32-bf2e-550a4f6013ef"
     },
     {
       "type": "relationship",
@@ -49876,17 +49620,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--f082831e-6aab-5192-bb10-264137596e09",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:06:41.000Z",
-      "modified": "2026-09-01T11:06:41.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--878bf8ba-4e21-5d98-89a1-ecd300559936",
-      "target_ref": "indicator--429196a4-403b-51c2-a713-8ad27de3adea"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--f08660b8-c95c-56fb-8425-5df7e94af261",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -53894,46 +53627,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--02d63e54-b13a-5000-88fe-68f72ba31ace",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:07:14.000Z",
-      "modified": "2026-09-01T11:07:14.000Z",
-      "name": "Suspicious Modification of Windows Legal Notice Registry Keys",
-      "description": "## Overview\n\nAdversaries often target the Windows Registry to influence system behavior at login. By modifying the LegalNoticeCaption and LegalNoticeText registry keys located in HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System, an attacker can force the operating system to display a message box to the user before they can log in. In the context of ransomware or extortion operations, threat actors use this capability to present victims with instructions for data recovery, contact information for extortion negotiations, or proof-of-compromise declarations. This technique provides a persistent, highly visible method of communication that survives system reboots and forces interaction from any user attempting to access the workstation. Detecting unauthorized modifications to these specific registry keys is a high-fidelity indicator of potential system tampering for the purpose of coercion.\n\n## Attack Chain\n\n1. Attacker gains administrative access to the target endpoint.\n2. Attacker identifies the target registry hive (HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System).\n3. Attacker uses command-line utilities like reg.exe or PowerShell to modify registry values.\n4. Attacker updates the LegalNoticeCaption value to a warning header.\n5. Attacker updates the LegalNoticeText value to contain specific ransom-related keywords.\n6. The system configuration is updated to enforce the display of these strings on the next login attempt.\n7. The user is presented with the adversary's message upon the next login process.\n8. Final objective of extortion or psychological pressure on the victim is achieved.\n\n## Impact\n\nSuccessful exploitation of this technique results in the immediate, high-visibility notification of compromised systems to end users and administrators. While the modification itself is not destructive, it is an indicator of an adversary with administrative privileges on the endpoint who is engaged in extortion activity. Failure to detect this can delay incident response during a broader ransomware or data exfiltration event, as the adversary controls the primary interface for system interaction.\n\n## Recommendation\n\nDeploy the provided Sigma rule to monitor for suspicious modifications to LegalNotice registry keys. Filter for legitimate administrative activity (e.g., corporate policy banners) to reduce noise. Investigate any process modifying these keys that is not associated with authorized configuration management software.\n",
-      "published": "2026-09-01T11:07:14.000Z",
-      "labels": [
-        "impact",
-        "ransomware",
-        "registry",
-        "windows"
-      ],
-      "object_refs": [
-        "attack-pattern--10aef198-9a8f-56ab-83b2-c15a5e1d778d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-01-legalnotice-ransomware",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-legalnotice-ransomware/"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-01-legalnotice-ransomware",
-      "x_craftedsignal_event_id": "brief-2026-09-01-legalnotice-ransomware",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-legalnotice-ransomware/",
-      "x_craftedsignal_activity_at": "2026-09-01T11:07:14.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--033cabd2-8c36-5ca2-af83-afc6afa58481",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-03T06:00:49.000Z",
@@ -56203,53 +55896,6 @@
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-google-doc-malware/",
       "x_craftedsignal_activity_at": "2026-09-11T18:53:34.000Z",
       "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--0bb3b79d-e5e8-5df4-93b2-a042f403b5b2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:05:41.000Z",
-      "modified": "2026-09-01T11:05:41.000Z",
-      "name": "Detection of DSInternals Get-ADReplAccount Usage",
-      "description": "## Overview\n\nThe DSInternals PowerShell module is a powerful toolkit designed for Active Directory and Azure Active Directory auditing. While it serves legitimate administrative and security research purposes, it is also highly valued by attackers for its ability to extract credentials, manipulate offline NTDS.dit files, and perform password hash calculations. Specifically, the Get-ADReplAccount cmdlet is often utilized to retrieve account objects and their associated secrets directly from a domain controller. Detection is critical as the use of this cmdlet in a production environment by unauthorized users or non-standard administrative accounts is a strong indicator of credential access activities, particularly during the post-exploitation phase when an actor attempts to harvest domain secrets.\n\n## Impact\n\nSuccessful use of this tool allows an adversary to obtain sensitive account information and password hashes. If exploited, this leads to complete domain compromise, allowing the attacker to perform pass-the-hash attacks, escalate privileges, or maintain persistent access to the enterprise identity infrastructure.\n\n## Recommendation\n\nDetection engineering teams should implement PowerShell Script Block Logging (Event ID 4104) and deploy the provided detection rule to identify the execution of the Get-ADReplAccount command. Because the tool can be used for authorized auditing, alerts should be tuned against known administrative workstations and service accounts performing scheduled domain audits.\n\n- Enable PowerShell Script Block Logging (Event ID 4104) across all Domain Controllers and high-value internal workstations to capture script execution details.\n- Deploy the Sigma rule provided below to SIEM to identify suspicious credential access attempts.\n- Correlate alerts with account authorization logs to determine if the activity is performed by sanctioned administrative staff.\n",
-      "published": "2026-09-01T11:05:41.000Z",
-      "labels": [
-        "credential-access",
-        "powershell",
-        "windows"
-      ],
-      "object_refs": [
-        "attack-pattern--633c0a79-a71b-5eb7-9eca-504796091337",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-01-dsinternals-usage",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-dsinternals-usage/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1003.006/T1003.006.md#atomic-test-2---run-dsinternals-get-adreplaccount"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.powershellgallery.com/packages/DSInternals"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-01-dsinternals-usage",
-      "x_craftedsignal_event_id": "brief-2026-09-01-dsinternals-usage",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-dsinternals-usage/",
-      "x_craftedsignal_activity_at": "2026-09-01T11:05:41.000Z",
-      "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -62590,46 +62236,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--1f32c9ac-cb6b-5bda-8fde-b0b6a1c50948",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:05:19.000Z",
-      "modified": "2026-09-01T11:05:19.000Z",
-      "name": "Suspicious File Extensions in BITS Transfer Jobs",
-      "description": "## Overview\n\nBackground Intelligent Transfer Service (BITS) is a legitimate Windows component designed for asynchronous, prioritized, and throttled file transfers. Adversaries frequently abuse BITS to download malicious payloads or exfiltrate data, leveraging its ability to bypass certain proxy configurations and maintain persistence across system reboots. This detection focuses on identifying BITS transfer jobs that result in the creation of files with extensions commonly associated with script execution or binary deployment, such as .exe, .dll, .bat, or .ps1. By monitoring the BITS service logs for specific file extensions being written to disk, defenders can identify potential stage-one malware delivery or secondary payload acquisition that might otherwise blend in with legitimate update traffic.\n\n## Impact\n\nSuccessful abuse of BITS for payload delivery can lead to remote code execution, persistence establishment, or data exfiltration. Attackers exploit the trusted nature of the BITS service to download malicious files to sensitive directories, potentially bypassing standard application whitelisting or endpoint protection heuristics that prioritize the BITS process over the underlying payload content.\n\n## Recommendation\n\nDeploy the following detection logic to monitor BITS-client event logs for suspicious file write operations. Prior to enabling, tune the exclusions (filters) based on local baselines to account for authorized software update processes, specifically those utilizing standard paths like AppData.\n\n- Deploy the Sigma rule below to track BITS-client Event ID 16403.\n- Establish a baseline of legitimate BITS transfers in the environment to refine filtering and reduce false positives.\n- Investigate any hits against this rule to confirm if the source (RemoteName) and destination (LocalName) are consistent with expected business operations.\n",
-      "published": "2026-09-01T11:05:19.000Z",
-      "labels": [
-        "bits",
-        "execution",
-        "persistence",
-        "windows"
-      ],
-      "object_refs": [
-        "attack-pattern--477183ac-e0ef-567d-be60-d5cbb114344b",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-01-bits-suspicious-extension",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-bits-suspicious-extension/"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-01-bits-suspicious-extension",
-      "x_craftedsignal_event_id": "brief-2026-09-01-bits-suspicious-extension",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-bits-suspicious-extension/",
-      "x_craftedsignal_activity_at": "2026-09-01T11:05:19.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--1f3d6156-efff-5a8b-9d52-35453541bed4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-12T09:18:42.000Z",
@@ -63709,45 +63315,6 @@
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-registry-hidden-ext/",
       "x_craftedsignal_activity_at": "2026-09-01T12:11:36.000Z",
       "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--21b8fd71-23cc-560e-87e6-547fc2ba4a66",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:05:34.000Z",
-      "modified": "2026-09-01T11:05:34.000Z",
-      "name": "Credential Access via Volume Shadow Copy Creation",
-      "description": "## Overview\n\nAdversaries often attempt to bypass file system locks to access sensitive system files that are otherwise protected by the Windows operating system. By programmatically creating a Volume Shadow Copy (VSS) via PowerShell using the Win32_ShadowCopy WMI class, an attacker can create a point-in-time snapshot of the volume. This snapshot provides access to a consistent, offline copy of files such as the Active Directory database (ntds.dit) and security hive (SAM), which contain credentials. This technique is a frequent component of post-exploitation phases aimed at credential harvesting and offline cracking. Defenders must monitor PowerShell Script Block logs for the specific WMI class method calls associated with VSS creation to detect unauthorized snapshots of system volumes.\n\n## Attack Chain\n\n1. Attacker establishes interactive shell access to a Windows host.\n2. Attacker enumerates system volumes to identify the drive containing the NTDS database.\n3. Attacker executes a PowerShell script to invoke the Win32_ShadowCopy WMI class.\n4. Script execution triggers the Create method on the Win32_ShadowCopy class with ClientAccessible parameters.\n5. The Windows VSS service generates a shadow copy of the specified volume.\n6. Attacker maps the shadow copy using 'mklink' or 'vssadmin' to expose the file contents.\n7. Attacker copies the sensitive ntds.dit file from the shadow copy location to a staging folder.\n8. Attacker exfiltrates the database for offline credential recovery.\n\n## Impact\n\nSuccessful execution of this technique allows unauthorized access to domain credentials, potentially leading to full domain compromise, lateral movement, and persistent access to the enterprise environment.\n\n## Recommendation\n\nDeploy the provided Sigma rule to detect suspicious PowerShell script blocks invoking the Win32_ShadowCopy WMI class. Enable PowerShell Script Block Logging (Event ID 4104) across all Windows endpoints to ensure visibility into the script execution. Regularly audit and limit the use of administrative PowerShell privileges to authorized service accounts and administrators.\n",
-      "published": "2026-09-01T11:05:34.000Z",
-      "labels": [
-        "credential-access",
-        "powershell",
-        "wmi"
-      ],
-      "object_refs": [
-        "attack-pattern--633c0a79-a71b-5eb7-9eca-504796091337",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-01-vss-powershell",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-01-vss-powershell/"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-01-vss-powershell",
-      "x_craftedsignal_event_id": "brief-2026-09-01-vss-powershell",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-01-vss-powershell/",
-      "x_craftedsignal_activity_at": "2026-09-01T11:05:34.000Z",
-      "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -66866,53 +66433,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--303d3b70-db3b-5796-a79e-ed1ccb835497",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:05:26.000Z",
-      "modified": "2026-09-01T11:05:26.000Z",
-      "name": "Suspicious Outbound Network Connections Initiated by Script Interpreters",
-      "description": "## Overview\n\nWindows Script Host (WSH) engines, specifically wscript.exe and cscript.exe, are frequently leveraged by adversaries to facilitate malicious operations within compromised environments. Because these binaries are signed, trusted, and built-in components of the Windows operating system, they are commonly used to execute scripts that retrieve secondary payloads from remote servers or establish command and control (C2) channels. This activity is a common indicator of the staging or delivery phase of an attack. Defenders should prioritize visibility into network connections initiated by these processes, as benign use of VBScript or JScript for external network communication is increasingly uncommon in modern enterprise environments. Monitoring these processes for non-local network traffic can help identify initial access or persistence mechanisms attempting to beacon out or pull down further tooling.\n\n## Impact\n\nSuccessful abuse of script interpreters allows attackers to bypass application execution restrictions, evade basic security controls, and establish persistent access. If left undetected, this activity leads to the deployment of follow-on malware, data exfiltration, or lateral movement within the network.\n\n## Recommendation\n\nDeploy detection rules to identify and investigate outbound network connections originating from wscript.exe or cscript.exe processes. Ensure that network telemetry (e.g., Sysmon Event ID 3 or equivalent firewall logs) is integrated into your SIEM and that local/private IP ranges are excluded from alerts to reduce noise. Investigate any instances where these interpreters attempt to contact external IP addresses, particularly those not associated with known update services or enterprise-approved infrastructure.\n",
-      "published": "2026-09-01T11:05:26.000Z",
-      "labels": [
-        "c2",
-        "living-off-the-land",
-        "windows"
-      ],
-      "object_refs": [
-        "attack-pattern--942c509a-a6cb-5ec1-bdbc-488dbadf021d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-wscript-cscript-outbound",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-wscript-cscript-outbound/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/SigmaHQ/sigma/blob/main/rules/windows/network_connection/net_connection_win_wscript_cscript_outbound_connection.yml"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/redcanaryco/atomic-red-team/blob/28d190330fe44de6ff4767fc400cc10fa7cd6540/atomics/T1105/T1105.md"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-wscript-cscript-outbound",
-      "x_craftedsignal_event_id": "brief-2026-09-wscript-cscript-outbound",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-wscript-cscript-outbound/",
-      "x_craftedsignal_activity_at": "2026-09-01T11:05:26.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -75308,48 +74828,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--4ef5825e-e64a-5f5c-9836-c82fcb1c23e2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:06:32.000Z",
-      "modified": "2026-09-01T11:06:32.000Z",
-      "name": "Pubprn.vbs Proxy Execution via LOLBAS",
-      "description": "## Overview\n\n'Pubprn.vbs' is a built-in, digitally signed Windows script located in the System32 directory, intended for printer administration. Threat actors abuse this living-off-the-land binary (LOLBAS) to bypass application control policies and execution restrictions. By invoking the script with specific arguments, an attacker can point the script to a remote or local malicious .sct (Script Component) file, causing 'Pubprn.vbs' to load and execute the code within that file. Because 'Pubprn.vbs' is a trusted, signed Microsoft component, its usage to launch malicious payloads can often bypass signature-based detection mechanisms that rely on process reputation. Defenders must monitor for command-line arguments that utilize 'Pubprn.vbs' to load external scripts, as this is a known technique for proxying execution and maintaining stealth during the post-exploitation phase.\n\n## Impact\n\nSuccessful exploitation allows attackers to execute arbitrary code with the privileges of the user running the script. This facilitates defense evasion, persistence, and potential escalation if the script is invoked by a process with elevated permissions. This technique is observed in various campaigns involving fileless malware, credential harvesting, and staged payload delivery.\n\n## Recommendation\n\n* Deploy the provided Sigma rule to detect the specific command-line usage of 'Pubprn.vbs' for proxy execution.\n* Establish a baseline for legitimate printer management activities in your environment to minimize false positives related to administrative scripts.\n* Utilize EDR telemetry to audit all child processes spawned by 'cscript.exe' or 'wscript.exe' when 'Pubprn.vbs' is present in the parent process path.\n",
-      "published": "2026-09-01T11:06:32.000Z",
-      "object_refs": [
-        "attack-pattern--6dacaef4-e3be-5d8a-8603-3ced05dc26b3",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-01-pubprn-proxy",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-pubprn-proxy/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/SigmaHQ/sigma/blob/main/rules/windows/process_creation/proc_creation_win_lolbin_pubprn.yml"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://lolbas-project.github.io/lolbas/Scripts/Pubprn/"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-01-pubprn-proxy",
-      "x_craftedsignal_event_id": "brief-2026-09-01-pubprn-proxy",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-pubprn-proxy/",
-      "x_craftedsignal_activity_at": "2026-09-01T11:06:32.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -86507,52 +85985,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--75b32101-ed08-5aeb-b81a-dc15f3d394d2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:05:58.000Z",
-      "modified": "2026-09-01T11:05:58.000Z",
-      "name": "Detection of PowerShell Execution Policy Weakening",
-      "description": "## Overview\n\nAttackers frequently attempt to bypass PowerShell's built-in security features, specifically the Execution Policy, to facilitate the execution of malicious scripts or payloads. The Set-ExecutionPolicy cmdlet is a common target for modification to lower security standards, specifically moving from default constrained settings to 'Unrestricted' or 'Bypass' states. This behavior is a common precursor to deploying lateral movement tools, credential harvesters, or secondary backdoors within a compromised Windows environment. Defensive teams should be aware that while some legitimate administrative tasks or automated installers (such as Chocolatey) may require such modifications, unauthorized execution of these commands by user-level processes or unexpected service accounts represents a significant indicator of malicious activity during the post-exploitation phase.\n\n## Attack Chain\n\n1. Initial access is established through phishing or exploit delivery to a workstation.\n2. The attacker executes a primary stager or drops a malicious script to disk.\n3. The attacker determines that the current PowerShell execution policy prevents the execution of the unsigned or remote-origin script.\n4. The attacker executes \"Set-ExecutionPolicy -ExecutionPolicy Bypass\" or \"Unrestricted\" via an interactive shell or automated script block.\n5. The system policy is downgraded, allowing the subsequent execution of the malicious script or payload without further prompt.\n6. The malicious payload executes, performing objectives such as credential dumping, discovery, or C2 beaconing.\n\n## Impact\n\nSuccessful execution policy downgrades enable attackers to bypass security restrictions designed to prevent unauthorized script execution. This facilitates the deployment of malware, administrative tools, or weaponized scripts that would otherwise be blocked, increasing the likelihood of successful lateral movement and data exfiltration.\n\n## Recommendation\n\n- Enable PowerShell Script Block Logging (Event ID 4104) across the environment to capture the command line content necessary to identify this activity.\n- Deploy the Sigma rule below to monitor for unauthorized execution policy modifications.\n- Audit administrative usage of execution policy changes and establish a baseline of legitimate deployment processes to reduce noise from installers like Chocolatey.\n",
-      "published": "2026-09-01T11:05:58.000Z",
-      "object_refs": [
-        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-01-powershell-policy-weakening",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-powershell-policy-weakening/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://adsecurity.org/?p=2604"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.4"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy?view=powershell-7.4"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-01-powershell-policy-weakening",
-      "x_craftedsignal_event_id": "brief-2026-09-01-powershell-policy-weakening",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-powershell-policy-weakening/",
-      "x_craftedsignal_activity_at": "2026-09-01T11:05:58.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--75c83a9b-572b-5b0b-b82a-a19487835797",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-07T11:55:13.000Z",
@@ -91842,47 +91274,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--878bf8ba-4e21-5d98-89a1-ecd300559936",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:06:41.000Z",
-      "modified": "2026-09-01T11:06:41.000Z",
-      "name": "Detection of Nimgrab Utility Usage",
-      "description": "## Overview\n\nNimgrab is a command-line utility associated with the Nim programming language ecosystem. While it serves legitimate functions for developers within the Nim framework, it has been identified as a Potentially Unwanted Application (PUA) due to its capability to perform remote file downloads. Defenders should be aware that threat actors may leverage this legitimate, standalone binary to download secondary payloads or additional tooling during an intrusion. Its ability to facilitate arbitrary file retrieval makes it a potential indicator of unauthorized post-exploitation activity when observed outside of authorized development environments.\n\n## Attack Chain\n\n1. An attacker gains initial access to a target system.\n2. The attacker stages or uploads the nimgrab.exe binary to the target filesystem.\n3. The attacker executes nimgrab.exe via a command-line interface.\n4. The tool initiates a network connection to an attacker-controlled remote server.\n5. The remote server hosts a malicious payload or additional script.\n6. Nimgrab retrieves the remote resource and saves it to a specified local directory.\n7. The attacker executes the downloaded payload to further their objective (exfiltration or persistence).\n\n## Impact\n\nSuccessful abuse of the Nimgrab utility allows an attacker to fetch malicious payloads, tools, or scripts from remote infrastructure. This behavior facilitates lateral movement, privilege escalation, or the establishment of persistent backdoors within the victim's environment, potentially leading to data exfiltration or ransomware deployment.\n\n## Recommendation\n\n- Deploy the provided Sigma rule to monitor for the execution of nimgrab.exe on all Windows endpoints.\n- Investigate any occurrences of nimgrab.exe execution outside of verified software development directories.\n- Utilize the provided file hashes and import hash (IMPHASH) to identify pre-existing instances of this utility across the environment.\n- Review network logs for traffic patterns associated with the execution of this utility if suspicious file activity is noted.\n",
-      "published": "2026-09-01T11:06:41.000Z",
-      "labels": [
-        "command-and-control",
-        "download-utility",
-        "pua"
-      ],
-      "object_refs": [
-        "attack-pattern--942c509a-a6cb-5ec1-bdbc-488dbadf021d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "indicator--429196a4-403b-51c2-a713-8ad27de3adea",
-        "indicator--a4ec4970-45df-51c6-a89b-d27acea80f94"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-01-nimgrab-execution",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-nimgrab-execution/"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-01-nimgrab-execution",
-      "x_craftedsignal_event_id": "brief-2026-09-01-nimgrab-execution",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-nimgrab-execution/",
-      "x_craftedsignal_activity_at": "2026-09-01T11:06:41.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--8798205e-f492-5e33-9623-68ed8707259d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-30T14:35:04.000Z",
@@ -92828,53 +92219,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.2,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--8c32fdd5-c74d-5668-bf83-80ff7766f4e1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:06:05.000Z",
-      "modified": "2026-09-01T11:06:05.000Z",
-      "name": "Detection of Direct Volume Access via PowerShell IO.FileStream",
-      "description": "## Overview\n\nThis brief addresses the risk of unauthorized direct disk volume access initiated through PowerShell. Attackers leverage the .NET IO.FileStream class to interact with volume objects using the Windows DOS device path syntax (starting with '\\\\\\\\.\\\\'). By accessing the raw volume handle, threat actors can bypass standard Windows API restrictions, potentially reading sensitive data or examining raw file system structures. This technique is often associated with efforts to circumvent file-level security, perform stealthy data exfiltration, or inspect disk sectors for forensic artifacts. Defenders must monitor PowerShell Script Block Logging for the instantiation of IO.FileStream objects targeting raw device paths to identify potential administrative abuse or malicious post-exploitation activity.\n\n## Impact\n\nSuccessful exploitation allows an adversary to read raw data from disk volumes, potentially bypassing file system permissions, auditing, and access control lists (ACLs). This can lead to the exposure of sensitive files, configuration data, or security logs that are otherwise protected from standard user-mode access.\n\n## Recommendation\n\n* Enable PowerShell Script Block Logging (Event ID 4104) across all endpoints to capture the full command syntax necessary for detection.\n* Deploy the provided Sigma rule to identify instances where the IO.FileStream class is used in conjunction with device path identifiers.\n* Investigate detected activity to determine if it stems from administrative scripts or unauthorized post-exploitation tools.\n",
-      "published": "2026-09-01T11:06:05.000Z",
-      "labels": [
-        "file-access",
-        "powershell",
-        "stealth"
-      ],
-      "object_refs": [
-        "attack-pattern--bba68a35-6a0b-5d9c-befe-54dd678156a1",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-01-suspicious-io-filestream",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-suspicious-io-filestream/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/SigmaHQ/sigma/blob/main/rules/windows/powershell/powershell_script/posh_ps_susp_iofilestream.yml"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1006/T1006.md"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-01-suspicious-io-filestream",
-      "x_craftedsignal_event_id": "brief-2026-09-01-suspicious-io-filestream",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-suspicious-io-filestream/",
-      "x_craftedsignal_activity_at": "2026-09-01T11:06:05.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -94311,57 +93655,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--90563374-871a-511a-97d9-d3cfba2def6c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:05:11.000Z",
-      "modified": "2026-09-01T11:13:46.000Z",
-      "name": "Stored Cross-Site Scripting in Welcart e-Commerce Plugin",
-      "description": "## Overview\n\nThe Welcart e-Commerce plugin for WordPress contains a Stored Cross-Site Scripting (XSS) vulnerability, tracked as CVE-2026-19914. The flaw exists in the 'custom_order' parameter, which fails to properly sanitize input or escape output during the guest checkout process. Versions up to and including 2.12.1 are affected. An unauthenticated attacker can supply a crafted script within the checkout form fields. When a site administrator navigates to the WordPress dashboard to review the processed order, the malicious script executes in their browser session. This can be leveraged to perform unauthorized administrative actions, steal session tokens, or redirect users to malicious domains, posing a significant risk to the integrity of the WordPress environment.\n\n## Impact\n\nThe vulnerability poses a high risk to WordPress installations using the Welcart plugin, specifically impacting administrative accounts. Successful exploitation allows for the execution of arbitrary scripts, potentially leading to full site compromise if an administrator session is hijacked. Given the nature of e-commerce plugins, this could result in unauthorized order modifications or the theft of sensitive administrative or customer data.\n\n## Recommendation\n\nPrioritized actions for security and IT teams:\n- Update the Welcart e-Commerce plugin to the latest version beyond 2.12.1 immediately to patch CVE-2026-19914.\n- Implement a Web Application Firewall (WAF) to inspect POST requests to the guest checkout endpoint for common XSS patterns, specifically targeting the 'custom_order' parameter.\n- Audit administrative access logs for unusual activity originating from the plugin's order management pages.\n- Review the WordPress admin panel for any injected malicious scripts in order descriptions or custom order fields.\n",
-      "published": "2026-09-01T11:05:11.000Z",
-      "labels": [
-        "cve-2026-19914",
-        "web-vulnerability",
-        "wordpress",
-        "xss"
-      ],
-      "object_refs": [
-        "attack-pattern--e45ab8fc-efb0-5498-ad7e-0b8b432b8de2",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--1fd73ef3-3ed3-5aa3-8941-7d290a471eb2",
-        "vulnerability--a7da03e1-f814-56dd-bf3a-c907da8dbbf2"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-01-welcart-xss",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-welcart-xss/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19914"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=CVE-2026-19914\u0026utm_source=rss\u0026utm_medium=rss"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-01-welcart-xss",
-      "x_craftedsignal_event_id": "brief-2026-09-01-welcart-xss",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-welcart-xss/",
-      "x_craftedsignal_activity_at": "2026-09-01T11:13:46.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.2,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--9083d60f-c25e-5b03-97bd-d7a8dc5759d9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-05T07:30:06.000Z",
@@ -95636,46 +94929,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--94c88b43-21d2-5eaa-8e0e-b0c96504e4bd",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:06:25.000Z",
-      "modified": "2026-09-01T11:06:25.000Z",
-      "name": "Detection of Hashcat Password Cracker Execution",
-      "description": "## Overview\n\nHashcat is a widely used advanced password recovery tool that supports various hashing algorithms. In offensive operations, adversaries utilize Hashcat to crack password hashes extracted from compromised systems, such as SAM database exports or NTDS.dit files. Defenders must monitor for the execution of hashcat.exe, particularly when used in conjunction with command-line arguments specifying attack modes (-a), hash types (-m), or rule-based cracking files (-r). While legitimate security assessments and authorized penetration tests employ this tool, its presence on endpoints often signals active credential access or post-exploitation activity where an attacker has already successfully bypassed system-level protections to obtain credentials.\n\n## Impact\n\nSuccessful execution of Hashcat by unauthorized actors leads to the recovery of plaintext passwords, facilitating lateral movement, privilege escalation, and persistent access to the organization's network.\n\n## Recommendation\n\n- Deploy the provided Sigma rule to detect unauthorized Hashcat process creation events.\n- Investigate any detected execution of hashcat.exe to determine if it aligns with authorized penetration testing or security assessment activity.\n- Proactively secure sensitive credential stores such as the SAM registry hive and NTDS.dit file by implementing strict access control lists and monitoring for unauthorized file access.\n",
-      "published": "2026-09-01T11:06:25.000Z",
-      "labels": [
-        "credential-access",
-        "security-tooling",
-        "tool",
-        "windows"
-      ],
-      "object_refs": [
-        "attack-pattern--df700e48-7d2c-59e3-b11f-85d870ac4a51",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-hashcat-execution",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-hashcat-execution/"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-hashcat-execution",
-      "x_craftedsignal_event_id": "brief-2026-09-hashcat-execution",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-hashcat-execution/",
-      "x_craftedsignal_activity_at": "2026-09-01T11:06:25.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -98604,45 +97857,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--a152c9ca-c842-5881-b801-6c2af275012c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:06:12.000Z",
-      "modified": "2026-09-01T11:06:12.000Z",
-      "name": "Suspicious Usage of Unblock-File PowerShell Cmdlet",
-      "description": "## Overview\n\nThe Unblock-File PowerShell cmdlet is a legitimate administrative tool used to remove the Zone.Identifier alternate data stream (ADS) from files downloaded from the internet. When a file is downloaded on Windows, the operating system attaches this stream to flag the file as potentially untrusted, which subsequently triggers security prompts or blocks execution of macros and scripts. Attackers frequently abuse this cmdlet to programmatically remove these protections from malicious payloads, such as droppers or scripts, to ensure they execute without user intervention or security warnings. Defenders should monitor for the use of this command in scripts, as its execution on non-standard files or in suspicious contexts is a common indicator of defense evasion.\n\n## Attack Chain\n\n1. Attacker delivers a malicious payload (e.g., LNK file or script) to the target host via phishing or web drive-by.\n2. The file is saved to the disk and receives a 'Zone.Identifier' alternate data stream identifying it as untrusted.\n3. The attacker executes a secondary script or payload wrapper on the host.\n4. The script identifies the downloaded file path.\n5. The attacker invokes the Unblock-File cmdlet targeting the malicious file.\n6. The PowerShell engine removes the Zone.Identifier ADS from the file system.\n7. The operating system no longer treats the file as originating from the internet.\n8. The attacker executes the now-trusted payload to achieve persistent access or secondary stage download.\n\n## Impact\n\nSuccessful abuse of this cmdlet allows attackers to bypass Windows security features designed to prevent the execution of untrusted code. This leads to the silent execution of malware, increased probability of successful macro-based attacks, and the evasion of host-based security warnings, potentially resulting in full system compromise.\n\n## Recommendation\n\n1. Enable PowerShell Script Block Logging (Event ID 4104) across the environment to capture full command execution strings.\n2. Deploy the provided Sigma rule to detect the execution of Unblock-File.\n3. Baseline the usage of Unblock-File in your environment to identify legitimate automated deployment scripts and suppress them in the detection logic.\n4. Implement strict AppLocker or Windows Defender Application Control (WDAC) policies to restrict the execution of scripts that have been unblocked in unauthorized locations.\n",
-      "published": "2026-09-01T11:06:12.000Z",
-      "labels": [
-        "defense-evasion",
-        "powershell",
-        "windows"
-      ],
-      "object_refs": [
-        "attack-pattern--ce03e15a-3e03-5639-98e6-b790ad78c8fb",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-suspicious-unblock-file",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-suspicious-unblock-file/"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-suspicious-unblock-file",
-      "x_craftedsignal_event_id": "brief-2026-09-suspicious-unblock-file",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-suspicious-unblock-file/",
-      "x_craftedsignal_activity_at": "2026-09-01T11:06:12.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--a156fb14-70ea-5cef-a618-716839417c93",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-02T17:16:10.000Z",
@@ -101107,46 +100321,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.4,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--a93f8752-99ed-5feb-b592-51741926e775",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:05:50.000Z",
-      "modified": "2026-09-01T11:05:50.000Z",
-      "name": "Security Software Discovery via PowerShell",
-      "description": "## Overview\n\nAdversaries often perform reconnaissance on compromised systems to identify installed security controls, such as antivirus, EDR agents, and firewall configurations. A common technique for this discovery phase is the use of PowerShell to query the current running process list and filter the output for specific keywords associated with defensive vendors or products. By leveraging native cmdlets like 'Get-Process' (or the alias 'gps') in conjunction with 'Where-Object', attackers can programmatically determine which security sensors are active on a host. This information allows the attacker to tailor their subsequent actions, such as bypassing specific security product features, terminating processes, or avoiding specific file paths. The activity is observable through PowerShell Script Block Logging (Event ID 4104), which captures the full script content executed in a session.\n\n## Attack Chain\n\n1. An attacker gains initial access to a Windows host through a secondary vector.\n2. The attacker initiates a PowerShell session to execute discovery commands.\n3. The attacker executes a 'Get-Process' or 'gps' cmdlet to retrieve a list of all active system processes.\n4. The output is piped to a 'Where-Object' (or '?') filter to parse the process list.\n5. The script block evaluates process attributes such as 'Company', 'Description', 'Name', 'Path', or 'Product' against known security-related strings.\n6. The script uses wildcards to match variants of security software names like 'defender', 'sentinel', or 'carbonblack'.\n7. The attacker parses the filtered output to confirm which specific security agents are running.\n8. Based on the findings, the attacker proceeds to tailor their post-exploitation behavior or evasion tactics.\n\n## Impact\n\nSuccessful discovery allows attackers to map the defensive landscape of an organization. By identifying the specific EDR or antivirus solution, an attacker can look up known bypasses, disable sensor features, or identify areas where security telemetry is lacking. This information gathering is a precursor to more severe impact, such as lateral movement, persistent access, or data exfiltration.\n\n## Recommendation\n\n1. Enable PowerShell Script Block Logging (Event ID 4104) via Group Policy to ensure visibility into script execution.\n2. Deploy the provided Sigma rule to monitor for suspicious process enumeration patterns targeting security software.\n3. Analyze telemetry for PowerShell scripts containing frequent usage of 'Get-Process' piped to 'Where-Object' filters looking for process attributes.\n4. Establish a baseline of administrative scripts that utilize process enumeration to reduce false positives.\n",
-      "published": "2026-09-01T11:05:50.000Z",
-      "labels": [
-        "discovery",
-        "powershell",
-        "reconnaissance",
-        "windows"
-      ],
-      "object_refs": [
-        "attack-pattern--54500921-0f86-5a32-bf2e-550a4f6013ef",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-01-security-software-discovery",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-security-software-discovery/"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-01-security-software-discovery",
-      "x_craftedsignal_event_id": "brief-2026-09-01-security-software-discovery",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-security-software-discovery/",
-      "x_craftedsignal_activity_at": "2026-09-01T11:05:50.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -109373,46 +108547,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--c1d4a983-f68c-5535-9166-ea6ff8dbb689",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:06:56.000Z",
-      "modified": "2026-09-01T11:06:56.000Z",
-      "name": "Detection of Windows Service Binaries in Suspicious Directories",
-      "description": "## Overview\n\nPersistence mechanisms on Windows often involve the registration of new services that execute arbitrary binaries. To avoid detection, attackers frequently place these malicious service binaries in directories that are commonly writeable by users or are used for temporary storage, such as \\Users\\Public\\, \\Perflogs\\, or \\Temp\\. This technique allows for the execution of malicious payloads with high privileges once the service is started. Security teams should monitor modifications to the HKLM\\System\\CurrentControlSet\\Services registry hive, specifically focusing on the ImagePath and Start values, to identify when services are configured to execute binaries from non-standard or suspicious file paths.\n\n## Impact\n\nSuccessful exploitation of this technique allows attackers to gain persistence, execute arbitrary code with SYSTEM privileges, and potentially impair security controls. This is a common TTP observed across various intrusion campaigns targeting Windows endpoints.\n\n## Recommendation\n\nDetection engineering teams should monitor registry modifications to identify unauthorized service creation.\n- Deploy the Sigma rule below to detect service registration pointing to suspicious directories.\n- Review registry events for modifications to HKLM\\System\\CurrentControlSet\\Services.\n- Investigate any service binary path that resides outside of standard system directories like C:\\Windows\\System32 or C:\\Program Files.\n",
-      "published": "2026-09-01T11:06:56.000Z",
-      "labels": [
-        "defense-impairment",
-        "detection-engineering",
-        "persistence",
-        "windows-registry"
-      ],
-      "object_refs": [
-        "attack-pattern--7ae20902-9541-5391-8598-d72c1b1ffdfd",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-01-service-binary-suspicious-folder",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-service-binary-suspicious-folder/"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-01-service-binary-suspicious-folder",
-      "x_craftedsignal_event_id": "brief-2026-09-01-service-binary-suspicious-folder",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-service-binary-suspicious-folder/",
-      "x_craftedsignal_activity_at": "2026-09-01T11:06:56.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--c2d6dbd3-97df-5956-bb1b-3a148b8e12bf",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-01T12:08:42.000Z",
@@ -113728,44 +112862,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--d1522e8b-157f-566c-ad2d-ac549ca72831",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:06:49.000Z",
-      "modified": "2026-09-01T11:06:49.000Z",
-      "name": "Private Keys Reconnaissance Via Command Line Tools",
-      "description": "## Overview\n\nAdversaries frequently perform reconnaissance on compromised endpoints to identify sensitive cryptographic material stored in insecure locations. By leveraging standard command line interfaces and built-in Windows utilities, attackers can recursively search for common file extensions associated with private keys, PGP/GPG configurations, and certificates. This activity is a common precursor to credential theft and lateral movement, as these files may grant unauthorized access to remote services, encrypted data, or developer environments. Detecting this behavior is essential, as the tools used (cmd, PowerShell, findstr) are native to the operating system and often blend into normal administrative activity.\n\n## Attack Chain\n\n1. Attacker gains interactive command execution access on a Windows endpoint.\n2. Attacker identifies potential directory paths of interest (e.g., user profiles, SSH configs, or development folders).\n3. Attacker initiates a search for specific file extensions using `dir`, `Get-ChildItem`, or `findstr` /s.\n4. The search targets extensions including .key, .pgp, .gpg, .ppk, .p12, .pem, .pfx, .cer, .p7b, or .asc.\n5. Attacker observes command output to verify the presence of keys on the local disk.\n6. Attacker exfiltrates or directly utilizes discovered private keys for persistence or unauthorized access.\n\n## Impact\n\nSuccessful reconnaissance of private keys leads to the compromise of identity-based assets, potential exfiltration of encrypted communications, and the bypass of multi-factor authentication systems that rely on certificate-based authentication. If attackers secure these keys, they can establish long-term persistence within development or infrastructure environments, leading to potential supply chain or data integrity breaches.\n\n## Recommendation\n\nDeploy detection rules to monitor for recursive file listing operations that target sensitive cryptographic file extensions.\n- Implement the provided Sigma rule to alert on suspicious combinations of file search commands and key-related extensions.\n- Review baseline administrative scripts in the environment to identify legitimate automated key management tasks and tune out noise.\n- Use endpoint detection and response (EDR) telemetry to correlate the reconnaissance activity with subsequent suspicious file access or egress traffic.\n",
-      "published": "2026-09-01T11:06:49.000Z",
-      "labels": [
-        "credential-access",
-        "reconnaissance"
-      ],
-      "object_refs": [
-        "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-01-private-keys-recon",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-private-keys-recon/"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-01-private-keys-recon",
-      "x_craftedsignal_event_id": "brief-2026-09-01-private-keys-recon",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-private-keys-recon/",
-      "x_craftedsignal_activity_at": "2026-09-01T11:06:49.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--d189cada-d6bb-5d60-8fb1-dab8b61f2491",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-01T14:31:59.000Z",
@@ -115196,63 +114292,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--d52ff9e5-76e9-5798-afce-621ba0f360df",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T11:07:05.000Z",
-      "modified": "2026-09-01T12:09:32.000Z",
-      "name": "Detection of Windows Registry Modifications to Disable System Features",
-      "description": "## Overview\n\nAdversaries frequently target the Windows Registry to disable critical system features, a technique used by various malware families such as Agent Tesla and Batloader to impair defensive capabilities and maintain persistence. By modifying specific registry keys under the HKEY_LOCAL_MACHINE or HKEY_CURRENT_USER hives, an attacker can prevent the execution of administrative tools like the Command Prompt, Task Manager, or the Control Panel. This behavior is often observed during the post-compromise stage of an attack, where the objective is to reduce the visibility of the attacker's activities and limit the ability of a user or administrator to remediate the infection. Detecting these specific registry modifications provides high-fidelity signals for identifying active defense impairment attempts.\n\n## Attack Chain\n\n1. Initial payload delivery via spearphishing or malicious drive-by downloads.\n2. Execution of a downloader or dropper on the target endpoint.\n3. Escalation of privileges, if necessary, to access sensitive registry hives.\n4. Modification of registry keys under `SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\` to disable tools like `Taskmgr`, `CMD`, or `DisableRegistryTools`.\n5. Setting specific DWORD values to '1' to enforce the restriction of the targeted system feature.\n6. Final stage of the attack, such as data exfiltration or the deployment of secondary ransomware modules, while administrative response tools remain disabled.\n\n## Impact\n\nSuccessful exploitation of this technique prevents users and administrators from performing routine system maintenance, terminating malicious processes, or modifying system settings. This impact is significant in incident response, as it forces defenders to rely on external forensic tools or offline analysis when local recovery tools have been incapacitated by the malware.\n\n## Recommendation\n\nDeploy the provided Sigma rule to your SIEM to monitor for unauthorized modifications to security-critical registry keys. Enable Sysmon Event ID 13 (RegistryEvent) to capture these events effectively. Focus hunting efforts on changes made by non-system accounts or unexpected parent processes.\n",
-      "published": "2026-09-01T11:07:05.000Z",
-      "labels": [
-        "defense-impairment",
-        "persistence",
-        "registry",
-        "windows"
-      ],
-      "object_refs": [
-        "attack-pattern--7ae20902-9541-5391-8598-d72c1b1ffdfd",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--10d92f73-8f68-5d0c-81db-df1f19e85e2d"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-registry-feature-disable",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-registry-feature-disable/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://blogs.vmware.com/security/2022/11/batloader-the-evasive-downloader-malware.html"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/SigmaHQ/sigma/blob/main/rules/windows/registry/registry_set/registry_set_disable_function_user.yml"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1112/T1112.md"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.mandiant.com/resources/unc2165-shifts-to-evade-sanctions"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-registry-feature-disable",
-      "x_craftedsignal_event_id": "brief-2026-09-registry-feature-disable",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-registry-feature-disable/",
-      "x_craftedsignal_activity_at": "2026-09-01T12:09:32.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -123658,7 +122697,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.46717,
+      "x_craftedsignal_epss_max": 0.48167,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -130348,13 +129387,6 @@
       "spec_version": "2.1",
       "id": "software--1f52dcca-c510-5381-85e9-9a647cbaf79d",
       "name": "GitHub Copilot"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--1fd73ef3-3ed3-5aa3-8941-7d290a471eb2",
-      "name": "Welcart e-Commerce (\u003c= 2.12.1)",
-      "vendor": "Welcart"
     },
     {
       "type": "software",
@@ -155842,22 +154874,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-94003",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94003"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--a7da03e1-f814-56dd-bf3a-c907da8dbbf2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-19914",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-19914",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19914"
         }
       ]
     },
