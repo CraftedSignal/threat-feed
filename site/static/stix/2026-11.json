@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--d6317a90-d052-5376-83ec-49773bb9992a",
+  "id": "bundle--bf6acf11-6cc5-53ef-b579-ba57dce78a0b",
   "objects": [
     {
       "type": "attack-pattern",
@@ -703,6 +703,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1218",
           "url": "https://attack.mitre.org/techniques/T1218"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--28d03a61-6721-5e78-9180-8568afb94860",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Remote System Discovery",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1018",
+          "url": "https://attack.mitre.org/techniques/T1018"
         }
       ]
     },
@@ -1925,6 +1941,22 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
+      "id": "attack-pattern--7f1e27ee-838b-5b42-b189-1044c4aa488c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Domain Groups",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1069.002",
+          "url": "https://attack.mitre.org/techniques/T1069/002"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
       "id": "attack-pattern--7fbd6d58-7528-54d9-a63e-ba73ac098f89",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2847,6 +2879,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1556.006",
           "url": "https://attack.mitre.org/techniques/T1556/006"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--d0244b2b-f5e2-57ad-b3c6-8822b9d0a3d4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Domain Account",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1087.002",
+          "url": "https://attack.mitre.org/techniques/T1087/002"
         }
       ]
     },
@@ -33668,6 +33716,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--2452da76-d36f-51a9-a982-2eac74159987",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:11:46.000Z",
+      "modified": "2026-11-30T17:11:46.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--5c43cb3c-b1f0-5de5-a3bf-ea5e21048d05",
+      "target_ref": "attack-pattern--28d03a61-6721-5e78-9180-8568afb94860"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--2454d67f-1dd8-5006-b46a-79a89715bba5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -35028,6 +35087,17 @@
       "relationship_type": "has",
       "source_ref": "software--4978289b-c43a-5a08-9b63-d6e7d7e8c417",
       "target_ref": "vulnerability--51cc114e-3536-57b5-9a7d-4f9cf02a7044"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2648ba0e-e36f-58fb-a5b8-31ca2824fa56",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:11:17.000Z",
+      "modified": "2026-11-30T17:11:17.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--32f1f4e0-57a2-5bd8-8824-0e503a8db3b2",
+      "target_ref": "attack-pattern--d0244b2b-f5e2-57ad-b3c6-8822b9d0a3d4"
     },
     {
       "type": "relationship",
@@ -62594,6 +62664,17 @@
       "relationship_type": "has",
       "source_ref": "software--6cf22863-5903-5c64-8d4a-299d610e7264",
       "target_ref": "vulnerability--4276dfd1-b009-5dd5-9fc7-c9efc246dbf9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4e829256-db4d-53f3-a0b5-561148275f53",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:12:05.000Z",
+      "modified": "2026-11-30T17:12:05.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--5c2f90de-5e4a-59c6-8316-e51b1200ebb4",
+      "target_ref": "attack-pattern--7f1e27ee-838b-5b42-b189-1044c4aa488c"
     },
     {
       "type": "relationship",
@@ -136943,6 +137024,17 @@
       "relationship_type": "has",
       "source_ref": "software--1a75703b-4612-5613-9590-b1945cde1190",
       "target_ref": "vulnerability--d39d2ac8-ba8a-5bae-b6ca-7d347ed5e4ab"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b95e6931-8ab9-56fe-b9c4-692c86a39aac",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:12:46.000Z",
+      "modified": "2026-11-30T17:12:46.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d3f334e5-c0d7-5a5b-9301-0f7984b0da31",
+      "target_ref": "attack-pattern--31b484db-820b-5e34-a103-4f66f84ec243"
     },
     {
       "type": "relationship",
@@ -223850,6 +223942,57 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--32f1f4e0-57a2-5bd8-8824-0e503a8db3b2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:11:17.000Z",
+      "modified": "2026-11-30T17:11:17.000Z",
+      "name": "Endpoint Domain Account Discovery via Dsquery",
+      "description": "## Overview\n\nThis detection analytic identifies the use of the native Windows utility dsquery.exe to perform domain account enumeration. Adversaries commonly leverage this tool during the discovery phase to map out domain users, which serves as a precursor to lateral movement, privilege escalation, or further reconnaissance within an Active Directory environment. The detection focuses on command-line arguments that explicitly target user objects.\n\n## Recommendation\n\n- Deploy the provided Splunk search to monitor process creation events for dsquery.exe executions containing the 'user' argument.\n- Tune the detection to exclude authorized administrative or troubleshooting activity.\n- Ensure EDR telemetry, specifically process names, command-line arguments, and parent process information, is ingested and mapped to the Endpoint data model in Splunk.",
+      "published": "2026-11-30T17:11:17.000Z",
+      "labels": [
+        "active-directory",
+        "discovery",
+        "endpoint"
+      ],
+      "object_refs": [
+        "attack-pattern--d0244b2b-f5e2-57ad-b3c6-8822b9d0a3d4",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-domain-account-discovery",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-domain-account-discovery/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://attack.mitre.org/techniques/T1087/002/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/domain_account_discovery_with_dsquery.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://jpcertcc.github.io/ToolAnalysisResultSheet/details/dsquery.htm"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-domain-account-discovery",
+      "x_craftedsignal_event_id": "brief-2026-11-30-domain-account-discovery",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-domain-account-discovery/",
+      "x_craftedsignal_activity_at": "2026-11-30T17:11:17.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--32f59c1d-0f4b-53f8-9617-1cc8ba9c5053",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-18T02:11:43.000Z",
@@ -257335,6 +257478,54 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--5c2f90de-5e4a-59c6-8316-e51b1200ebb4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:12:05.000Z",
+      "modified": "2026-11-30T17:12:05.000Z",
+      "name": "Detecting Active Directory Domain Group Discovery using WMIC",
+      "description": "## Overview\n\nThe identified detection logic monitors for the execution of `wmic.exe` with specific command-line arguments to query the Active Directory LDAP namespace for domain group information. This behavior is used by attackers for reconnaissance to map network structures, a precursor to potential privilege escalation or lateral movement.\n\n## Impact\n\nSuccessful discovery allows an adversary to identify and target specific domain groups, aiding in the reconnaissance phase of an attack chain. This increases the likelihood of subsequent lateral movement or privilege escalation attempts.\n\n## Recommendation\n\nImplement the provided hunting analytic in your security information and event management (SIEM) system using the `Endpoint` data model. Configure EDR agents to log complete command-line arguments to ensure visibility into `wmic` namespace queries. For detected events, verify if the account performing the discovery is authorized to perform network troubleshooting or administrative tasks to filter out legitimate activity.",
+      "published": "2026-11-30T17:12:05.000Z",
+      "labels": [
+        "active-directory",
+        "discovery",
+        "reconnaissance",
+        "windows"
+      ],
+      "object_refs": [
+        "attack-pattern--7f1e27ee-838b-5b42-b189-1044c4aa488c",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-domain-group-discovery-wmic",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-domain-group-discovery-wmic/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://attack.mitre.org/techniques/T1069/002/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/domain_group_discovery_with_wmic.yml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-domain-group-discovery-wmic",
+      "x_craftedsignal_event_id": "brief-2026-11-30-domain-group-discovery-wmic",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-domain-group-discovery-wmic/",
+      "x_craftedsignal_activity_at": "2026-11-30T17:12:05.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--5c3a3e4c-1a20-58bb-b787-f0b8fb742259",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-13T16:31:05.000Z",
@@ -257370,6 +257561,52 @@
       },
       "x_craftedsignal_cvss_max": 8,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5c43cb3c-b1f0-5de5-a3bf-ea5e21048d05",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:11:46.000Z",
+      "modified": "2026-11-30T17:11:46.000Z",
+      "name": "Endpoint: Wmic domain controller discovery monitoring",
+      "description": "## Overview\n\nThe Splunk ES Content Update (ESCU) team has released an updated analytic designed to identify domain controller discovery activity on Windows endpoints. Adversaries and Red Teams utilize the Windows Management Instrumentation Command-line (WMIC) to query for domain controllers as part of their situational awareness and Active Directory reconnaissance phase. Identifying this behavior allows security teams to detect unauthorized mapping of critical network infrastructure, which is often a precursor to lateral movement or data exfiltration.\n\n## Impact\n\nSuccessful discovery of domain controllers allows an adversary to map the Active Directory infrastructure, identify high-value targets, and plan subsequent malicious actions.\n\n## Recommendation\n\nImplement the provided detection logic to monitor for process execution of wmic.exe with command-line arguments specifying domain controller address lookups. Ensure EDR telemetry is ingested and mapped to the CIM Endpoint data model, specifically focusing on process names, command-line arguments, and parent process relationships.",
+      "published": "2026-11-30T17:11:46.000Z",
+      "labels": [
+        "active-directory",
+        "discovery"
+      ],
+      "object_refs": [
+        "attack-pattern--28d03a61-6721-5e78-9180-8568afb94860",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-wmic-dc-discovery",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-wmic-dc-discovery/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://attack.mitre.org/techniques/T1018/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/domain_controller_discovery_with_wmic.yml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-wmic-dc-discovery",
+      "x_craftedsignal_event_id": "brief-2026-11-30-wmic-dc-discovery",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-wmic-dc-discovery/",
+      "x_craftedsignal_activity_at": "2026-11-30T17:11:46.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -348317,6 +348554,49 @@
       },
       "x_craftedsignal_cvss_max": 9.4,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d3f334e5-c0d7-5a5b-9301-0f7984b0da31",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:12:46.000Z",
+      "modified": "2026-11-30T17:12:46.000Z",
+      "name": "Microsoft Windows: Credential dumping via esentutl.exe",
+      "description": "## Overview\nThe analytic detects the use of esentutl.exe to access credentials stored in the ntds.dit or SAM file. This activity is significant as it may indicate an attempt to extract sensitive credential information, a common tactic in lateral movement and privilege escalation.\n\n## Attack Chain\n- Technique: T1003.002 (OS Credential Dumping: Security Account Manager)\n\n## Impact\nIf confirmed malicious, this could allow an attacker to gain unauthorized access to user credentials, potentially compromising the entire network.\n\n## Recommendation\nEnsure EDR agents are configured to provide process execution logs that include command-line details. The detection requires logs containing the process GUID, process name, and parent process, mapped to the Processes node of the Endpoint data model.",
+      "published": "2026-11-30T17:12:46.000Z",
+      "labels": [
+        "credential-access",
+        "living-off-the-land"
+      ],
+      "object_refs": [
+        "attack-pattern--31b484db-820b-5e34-a103-4f66f84ec243",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--10d92f73-8f68-5d0c-81db-df1f19e85e2d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-esentutl-sam-copy",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-esentutl-sam-copy/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/esentutl_sam_copy.yml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-esentutl-sam-copy",
+      "x_craftedsignal_event_id": "brief-2026-11-30-esentutl-sam-copy",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-esentutl-sam-copy/",
+      "x_craftedsignal_activity_at": "2026-11-30T17:12:46.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
