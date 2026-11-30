@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--7b9bec49-a885-5c9a-b086-76d8b6f3bc6e",
+  "id": "bundle--8e398038-4ff4-5b55-8ef7-d2ab09227f6a",
   "objects": [
     {
       "type": "attack-pattern",
@@ -16420,6 +16420,17 @@
       "relationship_type": "uses",
       "source_ref": "report--39d4878d-209b-512e-8e98-05c43fde9f74",
       "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0bc3727c-970f-5ace-9cb1-eafa06a103d9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b8a56c52-f73c-5990-b52f-539e24cb4c9d",
+      "target_ref": "vulnerability--3cc30708-116c-5a2a-a09e-d6eed0264bc8"
     },
     {
       "type": "relationship",
@@ -35252,6 +35263,17 @@
       "relationship_type": "has",
       "source_ref": "software--02091b8b-3d48-54f2-b361-0d74a2675a99",
       "target_ref": "vulnerability--28d6c861-86a6-597a-a5bb-7e63ea70c0f5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--271549e8-a387-5efa-93e3-ec59962c6a2b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T05:10:23.000Z",
+      "modified": "2026-11-30T05:10:23.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--14e0038a-c26c-5122-9501-58ca5270a6d3",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -64571,6 +64593,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--52873ffd-c36a-5f89-81ed-25ae23a2e86d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--00cea79b-8186-5f8d-8505-725bcf262732",
+      "target_ref": "vulnerability--57ab7502-2478-596a-ad05-18df275a8568"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5287dc8c-ca29-528f-b6b0-c30e1fa2982d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -68582,6 +68615,17 @@
       "relationship_type": "has",
       "source_ref": "software--039ae0f2-5191-544a-b00d-bfefdb6d1d46",
       "target_ref": "vulnerability--1e5a566f-8dfb-543d-b972-607b9727ad04"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5801faad-c492-5b20-a7f7-3a4aed27fcef",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--00cea79b-8186-5f8d-8505-725bcf262732",
+      "target_ref": "vulnerability--97207d16-1523-57f0-911a-18cdef3e2566"
     },
     {
       "type": "relationship",
@@ -76634,6 +76678,17 @@
       "relationship_type": "uses",
       "source_ref": "report--c316fb55-0f80-557a-bae0-77046b415d62",
       "target_ref": "indicator--5afb9be1-14c7-5833-b96b-43d770cd7feb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--64280139-f717-5489-bdd9-b5a08a83cad3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T05:10:14.000Z",
+      "modified": "2026-11-30T05:10:14.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--b488f718-ad47-52bd-a8a6-00a9d7743ed2",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -110573,6 +110628,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--955a9141-7b54-5516-944c-a4d284387943",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f8b48952-7c36-500f-bc8a-b37019058979",
+      "target_ref": "vulnerability--75f276fc-fd51-55ba-86ae-1ce2579477a0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--956538d3-70eb-54c0-85e3-7f29e3e9374b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -125903,6 +125969,17 @@
       "relationship_type": "uses",
       "source_ref": "report--b7fe3a35-b4aa-5229-9c40-26174963a310",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ab9a7343-bf41-5ec6-8697-1e0332828fa7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--00cea79b-8186-5f8d-8505-725bcf262732",
+      "target_ref": "vulnerability--972cb74e-20e3-509e-a53a-bd0554d60133"
     },
     {
       "type": "relationship",
@@ -157246,6 +157323,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--d9d0c266-0ce3-571b-bea7-855e15082a80",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T05:10:05.000Z",
+      "modified": "2026-11-30T05:10:05.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--ee439ec7-5e89-5e54-959b-3aa273f4ac03",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--d9d1973b-cac7-5afa-941b-07b231e95076",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -177459,6 +177547,17 @@
       "modified": "2026-11-26T19:03:56.000Z",
       "relationship_type": "uses",
       "source_ref": "report--c54487a8-bddc-5e86-924f-9fa98c822a32",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f8448288-220f-5106-b2ed-de3b3cc11f41",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T05:10:32.000Z",
+      "modified": "2026-11-30T05:10:32.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--a7c18214-d42a-5a2d-9640-62eef5d94a93",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
@@ -197840,6 +197939,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--14e0038a-c26c-5122-9501-58ca5270a6d3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T05:10:23.000Z",
+      "modified": "2026-11-30T05:10:23.000Z",
+      "name": "D-Link R18: Stack-based buffer overflow in httpd (CVE-2026-138365)",
+      "description": "## Overview\n\nA stack-based buffer overflow vulnerability was identified in D-Link R18 A1 firmware version 1.20.B01. The vulnerability exists within the is_session_valid function in the /bin/httpd binary. A remote attacker can exploit this flaw by sending a specially crafted request, potentially leading to arbitrary code execution or a denial of service.\n\n## Impact\n\nSuccessful exploitation allows a remote, unauthenticated attacker to trigger a stack-based buffer overflow, which can result in system instability or full control over the affected device. Public exploit code exists for this vulnerability.\n\n## Recommendation\n\nAs of the time of writing, no fixed firmware release has been publicly disclosed by the vendor. \n- Inventory all D-Link R18 A1 devices in the environment. \n- Implement network-level segmentation to restrict access to the web management interface of these devices to trusted management networks only.\n- Monitor network traffic for unusual or oversized HTTP requests directed at the device web management port.",
+      "published": "2026-11-30T05:10:23.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--00cea79b-8186-5f8d-8505-725bcf262732",
+        "vulnerability--97207d16-1523-57f0-911a-18cdef3e2566"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-dlink-r18-buffer-overflow-cve-2026-138365",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-dlink-r18-buffer-overflow-cve-2026-138365/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138365"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138365"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-dlink-r18-buffer-overflow-cve-2026-138365",
+      "x_craftedsignal_event_id": "brief-2026-11-30-dlink-r18-buffer-overflow-cve-2026-138365",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-dlink-r18-buffer-overflow-cve-2026-138365/",
+      "x_craftedsignal_activity_at": "2026-11-30T05:10:23.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--14ec04c4-cf3d-5dfa-accc-37c0cca5bd45",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-12T18:45:56.000Z",
@@ -208252,6 +208396,46 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.6,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2258cb07-ee7b-550d-9ae3-be223dc48032",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T05:10:52.000Z",
+      "modified": "2026-11-30T05:10:52.000Z",
+      "name": "PteroCA pterodactyl-addon: API key generation privilege escalation (CVE-2026-138600)",
+      "description": "## Overview\n\nA privilege escalation vulnerability exists in the PteroCA pterodactyl-addon Composer package, which is used with the Pterodactyl panel. The vulnerability, identified as CVE-2026-138600, allows authenticated users with low privileges to mint new API keys for arbitrary accounts. This unauthorized access can lead to full compromise of resources managed by the Pterodactyl panel.\n\n## Impact\n\nSuccessful exploitation allows an authenticated non-admin user to generate API keys for any account on the system, granting the attacker the same permissions as the targeted account holder.\n\n## Recommendation\n\n- Update the pteroca-com/pterodactyl-addon package to version 0.1.4 or later.\n- As a temporary workaround, apply the \"application-api\" middleware to the /api/application route group within the routes/web.php file to ensure only administrative users can access these endpoints.",
+      "published": "2026-11-30T05:10:52.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f8b48952-7c36-500f-bc8a-b37019058979",
+        "vulnerability--75f276fc-fd51-55ba-86ae-1ce2579477a0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-pteroca-pterodactyl-addon-privilege-escalation-cve-2026-138600",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-pteroca-pterodactyl-addon-privilege-escalation-cve-2026-138600/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138600"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-pteroca-pterodactyl-addon-privilege-escalation-cve-2026-138600",
+      "x_craftedsignal_event_id": "brief-2026-11-30-pteroca-pterodactyl-addon-privilege-escalation-cve-2026-138600",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-pteroca-pterodactyl-addon-privilege-escalation-cve-2026-138600/",
+      "x_craftedsignal_activity_at": "2026-11-30T05:10:52.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.1,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -312279,6 +312463,47 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--a7c18214-d42a-5a2d-9640-62eef5d94a93",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T05:10:32.000Z",
+      "modified": "2026-11-30T05:10:32.000Z",
+      "name": "D-Link R18: Stack-based buffer overflow (CVE-2026-138366)",
+      "description": "## Overview\n\nA stack-based buffer overflow vulnerability exists in the D-Link R18 router (firmware version 1.20.B01). The vulnerability resides in the GetDeviceSettings_put function within the httpd component. An unauthenticated remote attacker can exploit this flaw by manipulating the Target argument, potentially leading to arbitrary code execution.\n\n## Impact\n\nSuccessful exploitation allows an unauthenticated remote attacker to cause a stack-based buffer overflow, which can result in full system compromise. The vulnerability is rated with a CVSS v3.1 base score of 10.0.\n\n## Recommendation\n\nCheck for vendor firmware updates addressing CVE-2026-138366. As of the current reporting, no specific remediation or patched firmware version has been documented in the primary evidence. Monitor the official D-Link support portal for security advisories and firmware updates.",
+      "published": "2026-11-30T05:10:32.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--00cea79b-8186-5f8d-8505-725bcf262732",
+        "vulnerability--972cb74e-20e3-509e-a53a-bd0554d60133"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-dlink-r18-overflow-cve-2026-138366",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-dlink-r18-overflow-cve-2026-138366/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138366"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-dlink-r18-overflow-cve-2026-138366",
+      "x_craftedsignal_event_id": "brief-2026-11-30-dlink-r18-overflow-cve-2026-138366",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-dlink-r18-overflow-cve-2026-138366/",
+      "x_craftedsignal_activity_at": "2026-11-30T05:10:32.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--a7dcc469-ff97-566d-b465-cbed03018a5e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T13:06:14.000Z",
@@ -321188,6 +321413,47 @@
       },
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_epss_max": 0.0017,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b488f718-ad47-52bd-a8a6-00a9d7743ed2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T05:10:14.000Z",
+      "modified": "2026-11-30T05:10:14.000Z",
+      "name": "D-Link R18: HTTPd stack-based buffer overflow (CVE-2026-138362)",
+      "description": "## Overview\nA stack-based buffer overflow vulnerability was discovered in the httpd component of D-Link R18 A1 firmware version 1.20.B01. The vulnerability exists within the GetDeviceSettings function and can be triggered remotely. Public exploit code is available for this vulnerability.\n\n## Impact\nSuccessful exploitation allows for a remote, unauthenticated attacker to achieve critical impact, including potential arbitrary code execution and system compromise. The vulnerability is rated with a CVSS v3.1 base score of 10.0.\n\n## Recommendation\n- Inventory all D-Link R18 A1 devices in the network.\n- Monitor network perimeter logs for suspicious HTTP requests targeting the /GetDeviceSettings endpoint or similar management interface patterns.\n- Contact D-Link support for guidance on firmware patches or mitigation, as a fixed release is currently not public.",
+      "published": "2026-11-30T05:10:14.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--00cea79b-8186-5f8d-8505-725bcf262732",
+        "vulnerability--57ab7502-2478-596a-ad05-18df275a8568"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-dlink-r18-buffer-overflow-cve-2026-138362",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-dlink-r18-buffer-overflow-cve-2026-138362/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138362"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-dlink-r18-buffer-overflow-cve-2026-138362",
+      "x_craftedsignal_event_id": "brief-2026-11-30-dlink-r18-buffer-overflow-cve-2026-138362",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-dlink-r18-buffer-overflow-cve-2026-138362/",
+      "x_craftedsignal_activity_at": "2026-11-30T05:10:14.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -364620,6 +364886,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--ee439ec7-5e89-5e54-959b-3aa273f4ac03",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T05:10:05.000Z",
+      "modified": "2026-11-30T05:10:05.000Z",
+      "name": "D-Link R18: Stack-based buffer overflow (CVE-2026-138361)",
+      "description": "## Overview\n\nA security vulnerability exists in D-Link R18 firmware version 1.20.B01. The issue resides in the is_session_valid function within the /bin/httpd binary of the DHMAPI component. An unauthenticated attacker can manipulate the API-AUTH argument to cause a stack-based buffer overflow. This vulnerability can be exploited remotely. Publicly available exploit code exists for this issue.\n\n## Impact\n\nThe vulnerability is rated with a CVSS base score of 10.0, indicating the potential for complete compromise of the affected device, including remote code execution, system integrity loss, and availability disruption.\n\n## Recommendation\n\n- No official patch or fixed version is documented in current vendor or CNA evidence. Monitor D-Link security advisories for firmware updates.\n- Restrict access to the router's management interface to trusted networks only, as the vulnerability is remotely exploitable.\n- If possible, isolate the device from the public internet to mitigate the risk of unauthorized access via the DHMAPI component.",
+      "published": "2026-11-30T05:10:05.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--b8a56c52-f73c-5990-b52f-539e24cb4c9d",
+        "vulnerability--3cc30708-116c-5a2a-a09e-d6eed0264bc8"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-dlink-r18-overflow-cve-2026-138361",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-dlink-r18-overflow-cve-2026-138361/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138361"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138361"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-dlink-r18-overflow-cve-2026-138361",
+      "x_craftedsignal_event_id": "brief-2026-11-30-dlink-r18-overflow-cve-2026-138361",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-dlink-r18-overflow-cve-2026-138361/",
+      "x_craftedsignal_activity_at": "2026-11-30T05:10:05.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--ee4756df-fd4f-5844-b5f5-80d34b3dd74e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T13:44:15.000Z",
@@ -378434,6 +378745,13 @@
       "id": "software--00b076b5-0deb-5369-ad54-de54514533b1",
       "name": "Menubar (\u003c= 5.9.4)",
       "vendor": "Andrea Tarantini"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--00cea79b-8186-5f8d-8505-725bcf262732",
+      "name": "R18 A1 (1.20.B01)",
+      "vendor": "D-Link"
     },
     {
       "type": "software",
@@ -400310,6 +400628,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--b8a56c52-f73c-5990-b52f-539e24cb4c9d",
+      "name": "R18 (1.20.B01)",
+      "vendor": "D-Link"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--b8a8e0d7-b911-5797-80a8-e977476f5ff4",
       "name": "WP BASE Booking of Appointments, Services and Events (\u003c= 4.9.2)",
       "vendor": "puckrobin"
@@ -407784,6 +408109,13 @@
       "id": "software--f8aa7737-c725-595d-935c-6d6de3c27e2c",
       "name": "VMware vCenter Server 9.1.x.x",
       "vendor": "VMware"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--f8b48952-7c36-500f-bc8a-b37019058979",
+      "name": "pterodactyl-addon (\u003c 0.1.4)",
+      "vendor": "PteroCA-Org"
     },
     {
       "type": "software",
@@ -429182,6 +429514,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--3cc30708-116c-5a2a-a09e-d6eed0264bc8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138361",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138361",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138361"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--3cc9c04d-e63c-5c5c-8200-f9fa6cab827d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -437336,6 +437684,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-119937",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119937"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--57ab7502-2478-596a-ad05-18df275a8568",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138362",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138362",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138362"
         }
       ]
     },
@@ -446904,6 +447268,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-104373",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104373"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--75f276fc-fd51-55ba-86ae-1ce2579477a0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138600",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138600",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138600"
         }
       ]
     },
@@ -458808,6 +459188,38 @@
           "source_name": "cve",
           "external_id": "CVE-2026-109495",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109495"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--97207d16-1523-57f0-911a-18cdef3e2566",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138365",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138365",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138365"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--972cb74e-20e3-509e-a53a-bd0554d60133",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138366",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138366",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138366"
         }
       ]
     },
