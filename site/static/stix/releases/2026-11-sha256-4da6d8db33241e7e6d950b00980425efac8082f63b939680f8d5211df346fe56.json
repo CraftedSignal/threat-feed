@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--05d66fc0-8899-5471-8e0c-0c76d81214a2",
+  "id": "bundle--c6ea0aea-ddc3-5442-9aca-acd95464e8e1",
   "objects": [
     {
       "type": "attack-pattern",
@@ -20074,6 +20074,17 @@
       "relationship_type": "has",
       "source_ref": "software--a9309f1f-bb30-5efa-b522-c52383a1bbb9",
       "target_ref": "vulnerability--cff20178-7fb3-5528-99e4-967e3e5c3a13"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--104810a1-dcb1-56cd-a809-f34843d6e802",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f50fb3f1-d826-53f9-8674-2477b584daeb",
+      "target_ref": "vulnerability--0d1cb238-bb21-5cc3-a2f7-6baec1471fdf"
     },
     {
       "type": "relationship",
@@ -115712,6 +115723,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--9c833623-56d8-562f-8c9d-7ea371e5cab4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T11:24:27.000Z",
+      "modified": "2026-11-30T11:24:27.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e767d9fa-6c66-57dc-b516-889618adf0ec",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--9c860740-053c-5861-bc75-6c3ddd8a8655",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -134408,6 +134430,17 @@
       "relationship_type": "has",
       "source_ref": "software--33510a40-9f3e-5a09-b3ef-86e93d2d37ac",
       "target_ref": "vulnerability--51e3f2c5-7988-5fc2-965d-fc2ee292ac7d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b6b39fa7-0b77-5abd-8472-12def2d150dc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--fd9bcb60-c6a0-5762-bd7a-619200353ce7",
+      "target_ref": "vulnerability--526450de-962e-5c23-8cc4-fc29692dde2b"
     },
     {
       "type": "relationship",
@@ -331046,6 +331079,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--bee3c2fe-8291-549a-8734-9989b8c52256",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T11:24:44.000Z",
+      "modified": "2026-11-30T11:24:44.000Z",
+      "name": "Dell Secure Connect Gateway: Improper privilege management (CVE-2026-81057)",
+      "description": "## Overview\nDell Secure Connect Gateway - Virtual Edition, in versions prior to 5.36.00.16, contains an Improper Privilege Management vulnerability.\n\n## Impact\nA low privileged local attacker could potentially exploit this vulnerability, leading to an elevation of privileges.\n\n## Recommendation\nThe vendor has identified affected versions. Monitor official vendor advisories for remediation guidance as no fixed release is currently stated by the source.",
+      "published": "2026-11-30T11:24:44.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f50fb3f1-d826-53f9-8674-2477b584daeb",
+        "vulnerability--0d1cb238-bb21-5cc3-a2f7-6baec1471fdf"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-dell-secure-connect-gateway-privilege-escalation-cve-2026-81057",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-dell-secure-connect-gateway-privilege-escalation-cve-2026-81057/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81057"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81057"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-dell-secure-connect-gateway-privilege-escalation-cve-2026-81057",
+      "x_craftedsignal_event_id": "brief-2026-11-30-dell-secure-connect-gateway-privilege-escalation-cve-2026-81057",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-dell-secure-connect-gateway-privilege-escalation-cve-2026-81057/",
+      "x_craftedsignal_activity_at": "2026-11-30T11:24:44.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--bf3b32da-ceec-556b-a60d-6965271951f0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-29T12:54:22.000Z",
@@ -361556,6 +361633,47 @@
       },
       "x_craftedsignal_cvss_max": 8,
       "x_craftedsignal_epss_max": 0.03275,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e767d9fa-6c66-57dc-b516-889618adf0ec",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T11:24:27.000Z",
+      "modified": "2026-11-30T11:24:27.000Z",
+      "name": "0957822 reserve-system SQL injection (CVE-2026-138412)",
+      "description": "## Overview\nA SQL injection vulnerability has been identified in the 0957822 reserve-system project, specifically within the includes/reserve.inc.php file. Attackers can reach this vulnerability remotely by manipulating the first argument. The product follows a rolling release model, and no fix is currently available as the project has not yet responded to the vulnerability report.\n\n## Impact\nSuccessful exploitation allows for arbitrary SQL command execution, which could result in unauthorized data access, modification, or deletion within the database associated with the application.\n\n## Recommendation\nSince the project uses a rolling release model and no fix is currently confirmed, prioritize identifying instances of this software in your environment and restricting public access to the affected web interface. Monitor web server logs for suspicious activity targeting the includes/reserve.inc.php file, particularly patterns consistent with SQL injection attempts.",
+      "published": "2026-11-30T11:24:27.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--fd9bcb60-c6a0-5762-bd7a-619200353ce7",
+        "vulnerability--526450de-962e-5c23-8cc4-fc29692dde2b"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-reserve-system-sqli-cve-2026-138412",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-reserve-system-sqli-cve-2026-138412/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138412"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-reserve-system-sqli-cve-2026-138412",
+      "x_craftedsignal_event_id": "brief-2026-11-30-reserve-system-sqli-cve-2026-138412",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-reserve-system-sqli-cve-2026-138412/",
+      "x_craftedsignal_activity_at": "2026-11-30T11:24:27.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -410834,6 +410952,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--fd9bcb60-c6a0-5762-bd7a-619200353ce7",
+      "name": "reserve-system (ad5e485ad450fdf51485ff4753fbd63e40699152)",
+      "vendor": "0957822"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--fd9c9f49-9a5e-5873-92fc-2788d4688cd2",
       "name": "PowerStore 5200T (\u003c 5.1.0.0-2798105)",
       "vendor": "Dell"
@@ -416229,6 +416354,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-124059",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124059"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--0d1cb238-bb21-5cc3-a2f7-6baec1471fdf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-81057",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-81057",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81057"
         }
       ]
     },
@@ -438325,6 +438466,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-130682",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130682"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--526450de-962e-5c23-8cc4-fc29692dde2b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138412",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138412",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138412"
         }
       ]
     },
