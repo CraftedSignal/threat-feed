@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--83ef23cd-58c9-5081-a49c-2f854186d3fe",
+  "id": "bundle--01c77dad-92ad-5014-9921-e65b3f18f4be",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2735,6 +2735,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1609",
           "url": "https://attack.mitre.org/techniques/T1609"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--bdac887a-047f-51cd-ac19-b994a6bdb903",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Group Policy Preferences",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1552.006",
+          "url": "https://attack.mitre.org/techniques/T1552/006"
         }
       ]
     },
@@ -25165,6 +25181,17 @@
       "relationship_type": "has",
       "source_ref": "software--853011f6-3d7e-56ee-8513-4843727023d9",
       "target_ref": "vulnerability--f57b2bfb-b58b-5398-b311-88342c71f914"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1734a65f-f19a-5740-856e-93f6965d3d92",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:14:45.000Z",
+      "modified": "2026-11-30T18:14:45.000Z",
+      "relationship_type": "attributed-to",
+      "source_ref": "report--f76f76a4-da37-5cb9-a91c-97b0d053fd37",
+      "target_ref": "threat-actor--04713873-a7a2-5ae8-b1d0-d25c6721366e"
     },
     {
       "type": "relationship",
@@ -55371,6 +55398,17 @@
       "relationship_type": "has",
       "source_ref": "software--85475315-041c-542e-bcae-560f82ce7f95",
       "target_ref": "vulnerability--d3c2382f-6a94-5d59-8fe8-c08b9dc13359"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--43d7e12c-7dcc-530e-887f-7bf1c8d8b388",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:14:08.000Z",
+      "modified": "2026-11-30T18:14:08.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--8f21a6dc-1f82-599b-8127-2fda15070cfe",
+      "target_ref": "attack-pattern--bdac887a-047f-51cd-ac19-b994a6bdb903"
     },
     {
       "type": "relationship",
@@ -107031,6 +107069,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--8d856eaa-7bf2-5df1-a0b5-41fcf574d027",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:12:45.000Z",
+      "modified": "2026-11-30T18:12:45.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--22235ebc-8e72-5466-97a3-3eca40e46763",
+      "target_ref": "attack-pattern--5bde6e90-9a0c-53ef-9a0d-783e05fc570d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--8d863ea3-329a-5a9d-8a88-a6b874471c59",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -127399,6 +127448,17 @@
       "relationship_type": "has",
       "source_ref": "software--2f50e802-8d45-55b4-afce-721f0d38effb",
       "target_ref": "vulnerability--e34194c3-3e15-5d7c-bbf9-fd2387df2c52"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ab020767-982d-5364-b29d-01411d200033",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:14:45.000Z",
+      "modified": "2026-11-30T18:14:45.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--f76f76a4-da37-5cb9-a91c-97b0d053fd37",
+      "target_ref": "attack-pattern--1b354cca-70a8-5684-87d3-e639cf9524a5"
     },
     {
       "type": "relationship",
@@ -159413,6 +159473,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--d9b4bccb-5ad6-5f1a-a70c-e0b727bd54fd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:13:42.000Z",
+      "modified": "2026-11-30T18:13:42.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--83470bbb-6a3c-5835-9554-32187b704302",
+      "target_ref": "attack-pattern--942c509a-a6cb-5ec1-bdbc-488dbadf021d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--d9b679d3-5c65-5ad8-a447-4521b236600e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -165316,6 +165387,17 @@
       "relationship_type": "uses",
       "source_ref": "report--e15eae1f-4f8f-5f77-9998-3726b9be2ea6",
       "target_ref": "attack-pattern--4daa36ae-f6d7-546b-98c9-55b5226d9e40"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e2c0b1c1-53b0-5f47-92e9-0755ee4b5b5b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:13:14.000Z",
+      "modified": "2026-11-30T18:13:14.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--58e9cbd4-ff15-536e-8f9b-aeb814bdd478",
+      "target_ref": "attack-pattern--745c9492-77e4-5572-9132-308959464536"
     },
     {
       "type": "relationship",
@@ -180672,6 +180754,17 @@
       "relationship_type": "has",
       "source_ref": "software--3ecd9221-33c8-5952-882f-58e62a66ef43",
       "target_ref": "vulnerability--d538177c-33a8-519c-ba13-28d711b50813"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f9549304-add8-58aa-9c5a-c2a735da5f9e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:12:54.000Z",
+      "modified": "2026-11-30T18:12:54.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--718cb633-f2b6-5ba5-afa0-ec41c76f4dd3",
+      "target_ref": "attack-pattern--5bde6e90-9a0c-53ef-9a0d-783e05fc570d"
     },
     {
       "type": "relationship",
@@ -211088,6 +211181,53 @@
       "x_craftedsignal_cvss_max": 9.3,
       "x_craftedsignal_epss_max": 0.00216,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--22235ebc-8e72-5466-97a3-3eca40e46763",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:12:45.000Z",
+      "modified": "2026-11-30T18:12:45.000Z",
+      "name": "Windows File and Directory Permissions Modification Detection",
+      "description": "## Overview\n\nThe detection identifies instances where Windows utilities `icacls.exe`, `cacls.exe`, or `xcacls.exe` are used to modify filesystem access control lists (ACLs) to grant read-only access. By monitoring command-line executions that assign read permissions while explicitly omitting write or execute attributes, defenders can track potential tampering with security configurations.\n\n## Impact\n\nAdversaries may use this technique to restrict access to malicious files, preventing security software or administrators from modifying or deleting them, or to weaken existing system security controls.\n\n## Recommendation\n\nDeploy the provided Sigma rule to your SIEM to monitor for unauthorized modification of file permissions. Tune the detection to account for legitimate administrative activity or deployment scripts that configure restricted access to specific folders.",
+      "published": "2026-11-30T18:12:45.000Z",
+      "labels": [
+        "defense-evasion",
+        "endpoint",
+        "permissions-modification"
+      ],
+      "object_refs": [
+        "attack-pattern--5bde6e90-9a0c-53ef-9a0d-783e05fc570d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-windows-readonly-permissions",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-windows-readonly-permissions/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_file_and_directory_enable_readonly_permissions.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.splunk.com/en_us/blog/security/-applocker-rules-as-defense-evasion-complete-analysis.html"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-windows-readonly-permissions",
+      "x_craftedsignal_event_id": "brief-2026-11-30-windows-readonly-permissions",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-windows-readonly-permissions/",
+      "x_craftedsignal_activity_at": "2026-11-30T18:12:45.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -256160,6 +256300,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--58e9cbd4-ff15-536e-8f9b-aeb814bdd478",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:13:14.000Z",
+      "modified": "2026-11-30T18:13:14.000Z",
+      "name": "Windows File Association Modification via Ftype",
+      "description": "## Overview\nThe ftype command is a built-in Windows utility used to display or modify file type associations. Adversaries can abuse this functionality to change how specific file types are handled, potentially redirecting legitimate file execution to malicious payloads.\n\n## Attack Chain\nAttackers utilize the ftype command to alter associations for file types. This modification can lead to the execution of unauthorized code when the associated file is opened, or provide a mechanism for persistence or evasion of security controls.\n\n## Impact\nSuccessful abuse may enable persistence, the execution of unauthorized code, or the evasion of security controls.\n\n## Recommendation\nMonitor process creation logs for the execution of ftype. Ensure EDR telemetry captures the process GUID, process name, parent process, and full command-line strings. Filter alerts for known authorized administrative maintenance activities.",
+      "published": "2026-11-30T18:13:14.000Z",
+      "labels": [
+        "execution",
+        "persistence",
+        "windows"
+      ],
+      "object_refs": [
+        "attack-pattern--745c9492-77e4-5572-9132-308959464536",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--10d92f73-8f68-5d0c-81db-df1f19e85e2d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-ftype-abuse",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-ftype-abuse/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_file_association_modification_via_ftype.yml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-ftype-abuse",
+      "x_craftedsignal_event_id": "brief-2026-11-30-ftype-abuse",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-ftype-abuse/",
+      "x_craftedsignal_activity_at": "2026-11-30T18:13:14.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--58fffddf-6bfc-5af6-9931-1297738459f2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-19T07:14:00.000Z",
@@ -273842,6 +274026,53 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--718cb633-f2b6-5ba5-afa0-ec41c76f4dd3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:12:54.000Z",
+      "modified": "2026-11-30T18:12:54.000Z",
+      "name": "Detecting ICACLS Permission Inheritance Re-enablement",
+      "description": "## Overview\n\nSecurity teams can monitor for the enabling of permission inheritance using the ICACLS utility, a behavior associated with potential defense evasion. The command flag /inheritance:e is used to restore inherited permissions from a parent directory. While commonly used for legitimate administrative purposes or software maintenance, this capability may be leveraged by attackers to remove custom access controls that protect sensitive files.\n\n## Impact\n\nAdversaries may use this technique to reset file system permissions, potentially exposing protected directories or files to unauthorized users or processes. This behavior has been linked to activity involving crypto stealers and unauthorized RMM tool abuse.\n\n## Recommendation\n\n- Deploy the detection logic to monitor command-line executions of 'icacls.exe', 'cacls.exe', and 'xcacls.exe' using the '/inheritance:e' flag.\n- Review alerts for the user and process context to distinguish between legitimate administrative task automation and unauthorized activity.\n- Establish baselines for administrative accounts and scripts that frequently modify file permissions to reduce false positives.",
+      "published": "2026-11-30T18:12:54.000Z",
+      "labels": [
+        "defense-evasion",
+        "endpoint",
+        "windows"
+      ],
+      "object_refs": [
+        "attack-pattern--5bde6e90-9a0c-53ef-9a0d-783e05fc570d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-windows-inheritance-abuse",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-windows-inheritance-abuse/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_file_and_directory_permissions_enable_inheritance.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.splunk.com/en_us/blog/security/-applocker-rules-as-defense-evasion-complete-analysis.html"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-windows-inheritance-abuse",
+      "x_craftedsignal_event_id": "brief-2026-11-30-windows-inheritance-abuse",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-windows-inheritance-abuse/",
+      "x_craftedsignal_activity_at": "2026-11-30T18:12:54.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--719b49a0-0573-55a3-8fe7-4ff7c8aea58d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-02T11:28:47.000Z",
@@ -288247,6 +288478,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--83470bbb-6a3c-5835-9554-32187b704302",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:13:42.000Z",
+      "modified": "2026-11-30T18:13:42.000Z",
+      "name": "Microsoft Windows: Abuse of Certutil for Remote File Downloads",
+      "description": "## Overview\n\nCertUtil.exe is a legitimate Windows binary used for managing certificates, but it is frequently abused by attackers as a LOLBin (Living Off the Land Binary) to download and execute malicious payloads. This detection identifies command-line execution patterns using the -URL, -urlcache, or -verifyctl arguments, which are key indicators of unauthorized file retrieval.\n\n## Impact\n\nIf successful, an attacker can download and execute arbitrary files on a compromised host, potentially leading to code execution, data exfiltration, or further system compromise.\n\n## Recommendation\n\nDeploy the provided detection rule to monitor for suspicious command-line usage of certutil.exe. Tuning should focus on parent-child process relationships to differentiate between legitimate administrative certificate management and unauthorized activity.",
+      "published": "2026-11-30T18:13:42.000Z",
+      "labels": [
+        "endpoint",
+        "lolbin",
+        "windows"
+      ],
+      "object_refs": [
+        "attack-pattern--942c509a-a6cb-5ec1-bdbc-488dbadf021d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--10d92f73-8f68-5d0c-81db-df1f19e85e2d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-certutil-download",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-certutil-download/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_file_download_via_certutil.yml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-certutil-download",
+      "x_craftedsignal_event_id": "brief-2026-11-30-certutil-download",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-certutil-download/",
+      "x_craftedsignal_activity_at": "2026-11-30T18:13:42.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--83542cc4-6655-5158-9307-abcf511bc425",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-18T18:10:31.000Z",
@@ -296580,6 +296855,59 @@
       "x_craftedsignal_cvss_max": 4.3,
       "x_craftedsignal_epss_max": 0.00333,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8f21a6dc-1f82-599b-8127-2fda15070cfe",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:14:08.000Z",
+      "modified": "2026-11-30T18:14:08.000Z",
+      "name": "Windows Findstr GPP credential discovery",
+      "description": "## Overview\n\nThe findstr utility is used by attackers to search for unsecured credentials within Group Policy Preferences (GPP) stored in the SYSVOL directory. By searching for the string cpassword, attackers can recover plaintext credentials previously stored by Group Policy, potentially leading to unauthorized access and privilege escalation within Active Directory environments.\n\n## Impact\n\nSuccessful discovery of GPP credentials allows an attacker to retrieve embedded account passwords. This significantly increases the risk of lateral movement and privilege escalation within the domain.\n\n## Recommendation\n\nDetection engineers should deploy monitoring for findstr.exe execution with command-line arguments referencing SYSVOL and cpassword. Because administrators may use this utility for legitimate credential audits, SOC teams should establish an allowlist for authorized administrative scripts and tools.\n\n### Detection Engineering\n- Enable process creation logging (e.g., Sysmon Event ID 1) across all domain endpoints.\n- Normalize endpoint telemetry using the CIM 'Processes' data model to ensure detection coverage.\n- Monitor for findstr.exe usage targeting the SYSVOL path and containing the 'cpassword' string.",
+      "published": "2026-11-30T18:14:08.000Z",
+      "labels": [
+        "ad-security",
+        "credential-access",
+        "discovery",
+        "windows"
+      ],
+      "object_refs": [
+        "attack-pattern--bdac887a-047f-51cd-ac19-b994a6bdb903",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--df852a12-b3d6-5164-9824-96f33a184fbd"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-findstr-gpp-discovery",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-findstr-gpp-discovery/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://attack.mitre.org/techniques/T1552/006/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_findstr_gpp_discovery.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://support.microsoft.com/en-us/topic/ms14-025-vulnerability-in-group-policy-preferences-could-allow-elevation-of-privilege-may-13-2014-60734e15-af79-26ca-ea53-8cd617073c30"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-findstr-gpp-discovery",
+      "x_craftedsignal_event_id": "brief-2026-11-30-findstr-gpp-discovery",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-findstr-gpp-discovery/",
+      "x_craftedsignal_activity_at": "2026-11-30T18:14:08.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -378468,6 +378796,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--f76f76a4-da37-5cb9-a91c-97b0d053fd37",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:14:45.000Z",
+      "modified": "2026-11-30T18:14:45.000Z",
+      "name": "Windows Hijacking of Get-Variable Cmdlet via WindowsApps",
+      "description": "## Overview\n\nAdversaries can obtain persistence by hijacking the PowerShell cmdlet 'Get-Variable' by placing a malicious Get-Variable.exe in the WindowsApps folder, which is part of the PowerShell path. Whenever a PowerShell window is opened, such as via a scheduled task, the malicious Get-Variable.exe will be run.\n\n## Impact\n\nSuccessful placement and subsequent execution of the malicious Get-Variable.exe within the WindowsApps directory allows an adversary to achieve persistence by ensuring the binary runs whenever a PowerShell window is opened.\n\n## Recommendation\n\nMonitor for the execution of Get-Variable.exe originating from the WindowsApps directory. Verify the origin and digital signature of the executable. This detection requires ingestion of logs containing process GUIDs, process names, parent processes, and complete command-line executions, normalized to the Endpoint data model.",
+      "published": "2026-11-30T18:14:45.000Z",
+      "labels": [
+        "persistence"
+      ],
+      "object_refs": [
+        "attack-pattern--1b354cca-70a8-5684-87d3-e639cf9524a5",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "threat-actor--04713873-a7a2-5ae8-b1d0-d25c6721366e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-windows-get-variable-hijack",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-windows-get-variable-hijack/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_get_variable_exe_execution_from_windowsapps_folder.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://thehackernews.com/2022/04/researchers-uncover-how-colibri-malware.html"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-windows-get-variable-hijack",
+      "x_craftedsignal_event_id": "brief-2026-11-30-windows-get-variable-hijack",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-windows-get-variable-hijack/",
+      "x_craftedsignal_activity_at": "2026-11-30T18:14:45.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "threat",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--f78a8b30-0653-5386-a984-56c4990364d7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-17T03:43:14.000Z",
@@ -411727,6 +412101,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--df852a12-b3d6-5164-9824-96f33a184fbd",
+      "name": "Group Policy Preferences",
+      "vendor": "Microsoft"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--df8aa669-2252-5fe8-94e1-6641e1e791eb",
       "name": "R15 (= 1.22)",
       "vendor": "D-Link"
@@ -415801,6 +416182,15 @@
       "created": "2025-01-01T00:00:00.000Z",
       "modified": "2025-01-01T00:00:00.000Z",
       "name": "Red Heron"
+    },
+    {
+      "type": "threat-actor",
+      "spec_version": "2.1",
+      "id": "threat-actor--04713873-a7a2-5ae8-b1d0-d25c6721366e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Colibri"
     },
     {
       "type": "threat-actor",
