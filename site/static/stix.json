@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--7715e1f1-acc3-549e-aeae-60f627962f38",
+  "id": "bundle--2ba89f55-3938-5f04-83d0-8b395ed25b3e",
   "objects": [
     {
       "type": "attack-pattern",
@@ -48590,6 +48590,17 @@
       "relationship_type": "has",
       "source_ref": "software--386e1056-5ac8-56c9-a3ec-bd4688902b66",
       "target_ref": "vulnerability--c15b5603-94d0-5629-aa37-ab60b9042687"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--399be4aa-59e5-54c5-9d11-65fe89ccfbc4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:58:49.000Z",
+      "modified": "2026-11-30T17:58:49.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e4f8213a-a691-5d9f-b2e9-2a08dd819f8c",
+      "target_ref": "attack-pattern--477183ac-e0ef-567d-be60-d5cbb114344b"
     },
     {
       "type": "relationship",
@@ -100774,6 +100785,17 @@
       "relationship_type": "has",
       "source_ref": "software--7d80d01c-06b9-5959-9c89-a20f90c56aab",
       "target_ref": "vulnerability--8f956aa4-ca37-5204-bd02-dfbb12411462"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--83c80815-df56-5efb-b500-286dc99b7d2d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:58:49.000Z",
+      "modified": "2026-11-30T17:58:49.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e4f8213a-a691-5d9f-b2e9-2a08dd819f8c",
+      "target_ref": "attack-pattern--6ef3c5ca-94f5-57f2-924a-8c2f91b71d40"
     },
     {
       "type": "relationship",
@@ -364285,6 +364307,67 @@
       "x_craftedsignal_revision": 1,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-macos-shell-eval-curl/",
       "x_craftedsignal_activity_at": "2026-11-17T14:58:01.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e4f8213a-a691-5d9f-b2e9-2a08dd819f8c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:58:49.000Z",
+      "modified": "2026-11-30T17:58:49.000Z",
+      "name": "Microsoft Windows: BITS Upload Activity Detection",
+      "description": "## Overview\n\nThe Background Intelligent Transfer Service (BITS) is a Windows service used to transfer files. Adversaries can abuse this service to send collected files to remote infrastructure. This analytic detects explicit BITS upload configuration through BITSAdmin (/Create or /Transfer with /Upload or /Upload-Reply) or PowerShell Start-BitsTransfer (with -TransferType Upload or UploadReply).\n\n## Attack Chain\n\n- The attacker configures a BITS job to upload data to a remote destination using built-in Windows utilities.\n- Telemetry from EDR agents monitoring process creation is analyzed for the specified command-line flags.\n\n## Impact\n\nAdversaries can abuse BITS to send collected files to remote infrastructure, potentially masquerading as legitimate administrative activity.\n\n## Recommendation\n\n- Implement detection by ingesting logs containing process GUIDs, process names, parent processes, and full command-line executions into an EDR or security platform.\n- Map logs to the 'Processes' node of the 'Endpoint' data model using the Splunk Common Information Model (CIM).\n- Investigate flagged activity to differentiate malicious exfiltration from legitimate administrative tasks such as diagnostics or file publishing.",
+      "published": "2026-11-30T17:58:49.000Z",
+      "labels": [
+        "bits",
+        "endpoint",
+        "exfiltration",
+        "living-off-the-land"
+      ],
+      "object_refs": [
+        "attack-pattern--477183ac-e0ef-567d-be60-d5cbb114344b",
+        "attack-pattern--6ef3c5ca-94f5-57f2-924a-8c2f91b71d40",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-bits-upload-activity",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-bits-upload-activity/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_bits_upload_activity.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://learn.microsoft.com/en-us/powershell/module/bitstransfer/start-bitstransfer"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/bitsadmin-create"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/bitsadmin-transfer"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://securelist.com/chafer-used-remexi-malware/89538/"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-bits-upload-activity",
+      "x_craftedsignal_event_id": "brief-2026-11-30-bits-upload-activity",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-bits-upload-activity/",
+      "x_craftedsignal_activity_at": "2026-11-30T17:58:49.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
