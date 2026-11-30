@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--a6015419-5a40-5912-a230-031edc030d0c",
+  "id": "bundle--f747a921-233a-5218-89dc-4cc9c8429d71",
   "objects": [
     {
       "type": "attack-pattern",
@@ -156008,6 +156008,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--d37ef07a-7e20-5875-8096-eb005ea9234e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:33:29.000Z",
+      "modified": "2026-11-30T18:33:29.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--c4d3ec8d-c3c9-5864-a46f-02308b7ba97a",
+      "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--d384babb-e85c-5523-b269-3eb796492fdd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -209808,6 +209819,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--1f835100-5582-5ad5-b6cd-460ea4070d92",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:35:21.000Z",
+      "modified": "2026-11-30T18:35:21.000Z",
+      "name": "Red Hat OpenShift Enterprise: Multiple vulnerabilities",
+      "description": "## Overview\n\nRed Hat has released a security advisory addressing multiple vulnerabilities in Red Hat OpenShift Enterprise. The vulnerabilities allow for various attack vectors, including remote, authenticated, or local exploitation. Successful exploitation may enable an attacker to execute arbitrary code with the privileges of the affected service or disclose sensitive system information.\n\n## Recommendation\n\n- Review the official Red Hat security advisory (WID-SEC-2026-4851) to identify affected versions within your environment.\n- Monitor the Red Hat product security portal for subsequent patch releases addressing these vulnerabilities and apply them according to organizational patching policy.\n- Audit current OpenShift deployments for unusual administrative activity or unauthorized access attempts to service accounts.",
+      "published": "2026-11-30T18:35:21.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--e6e65f59-88c9-55ff-8ae2-cce39ca50d36"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-openshift-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-openshift-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4851"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-openshift-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-11-30-openshift-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-openshift-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-11-30T18:35:21.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--1f84c78e-a784-5d5f-9336-e89258e37544",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T11:18:56.000Z",
@@ -236583,6 +236632,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--4014a11a-4830-5707-abdd-3740dfca3ad3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:33:55.000Z",
+      "modified": "2026-11-30T18:33:55.000Z",
+      "name": "Red Hat Single Sign On: Multiple vulnerabilities",
+      "description": "## Overview\n\nThe BSI has published a security advisory regarding multiple vulnerabilities in Red Hat Single Sign On. An unauthenticated remote attacker can exploit these flaws to trigger Denial of Service conditions, access sensitive information, or bypass established security controls. Specific CVEs and affected version details remain undisclosed in the current notice.\n\n## Recommendation\n\n- Identify all instances of Red Hat Single Sign On within the organization and ensure they are tracked in the vulnerability management system.\n- Review the Red Hat Product Security portal for forthcoming patches and advisory updates regarding these vulnerabilities.\n- Monitor authentication and session logs for anomalous access patterns or unexpected service interruptions associated with the SSO platform.",
+      "published": "2026-11-30T18:33:55.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c05e13fe-8ccb-55d9-a33c-791e9c11617f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-red-hat-sso-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-red-hat-sso-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-1193"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-red-hat-sso-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-11-30-red-hat-sso-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-red-hat-sso-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-11-30T18:33:55.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--406c59ad-5377-5c10-9749-d965c6bd86e9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-24T01:36:06.000Z",
@@ -250298,6 +250385,45 @@
       },
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4ff86dc1-61db-50c2-8ea7-6794c1cd0aa4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:34:44.000Z",
+      "modified": "2026-11-30T18:34:44.000Z",
+      "name": "Red Hat JBoss BPM Suite and BRMS: Denial of service vulnerability",
+      "description": "## Overview\n\nA vulnerability exists in Red Hat JBoss BPM Suite and Red Hat JBoss Enterprise BRMS Platform that can be exploited by a remote, unauthenticated attacker to cause a denial-of-service (DoS) condition. The BSI advisory notes that the attacker does not require prior authentication to trigger the impact.\n\n## Impact\n\nSuccessful exploitation results in a denial-of-service, impacting the availability of the affected JBoss services.\n\n## Recommendation\n\nInventory systems running JBoss BPM Suite and JBoss Enterprise BRMS Platform. Monitor official Red Hat security advisories for the release of patches or specific mitigation configurations. Until patches are available, ensure that these services are not exposed to untrusted networks.",
+      "published": "2026-11-30T18:34:44.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--779b9925-9e31-53b8-98db-2c2511621cd1",
+        "software--8de057ee-4e72-56c8-a1af-4ed6faeda501"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-redhat-jboss-dos",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-redhat-jboss-dos/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4855"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-redhat-jboss-dos",
+      "x_craftedsignal_event_id": "brief-2026-11-30-redhat-jboss-dos",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-redhat-jboss-dos/",
+      "x_craftedsignal_activity_at": "2026-11-30T18:34:44.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -269193,6 +269319,44 @@
       },
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--694522e0-2e5a-5e0f-b38e-404034d512f6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:33:44.000Z",
+      "modified": "2026-11-30T18:33:44.000Z",
+      "name": "VMware Tanzu Spring Framework: Data manipulation and information disclosure",
+      "description": "## Overview\n\nA vulnerability in the VMware Tanzu Spring Framework has been identified that permits a remote, unauthenticated attacker to manipulate data or disclose sensitive information. No specific CVE identifier or technical details regarding the vulnerability mechanism are currently provided by the BSI advisory.\n\n## Recommendation\n\n- Inventory all instances of the VMware Tanzu Spring Framework within your environment.\n- Monitor official VMware security advisories for the release of patches or specific mitigation guidance.\n- Given the potential for data manipulation and information disclosure, review access logs for anomalous, unauthenticated requests to your Spring-based applications.",
+      "published": "2026-11-30T18:33:44.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--440631c6-6851-5289-9282-648130fb4b61"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-vmware-tanzu-spring",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-vmware-tanzu-spring/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-0854"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-vmware-tanzu-spring",
+      "x_craftedsignal_event_id": "brief-2026-11-30-vmware-tanzu-spring",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-vmware-tanzu-spring/",
+      "x_craftedsignal_activity_at": "2026-11-30T18:33:44.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -322004,6 +322168,45 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--ac370cfa-848e-5dfd-9185-7e2451caa675",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:35:10.000Z",
+      "modified": "2026-11-30T18:35:10.000Z",
+      "name": "Red Hat JBoss A-MQ and JBoss Fuse: Multiple Vulnerabilities",
+      "description": "## Overview\n\nRed Hat JBoss A-MQ and JBoss Fuse contain multiple vulnerabilities that can be exploited by an unauthenticated remote attacker. Successful exploitation may allow attackers to bypass security features, cause denial-of-service, perform cross-site scripting (XSS) attacks, disclose sensitive information, or perform unauthorized manipulations.\n\n## Recommendation\n\nInventory systems running Red Hat JBoss A-MQ and JBoss Fuse. Monitor vendor security announcements for patch availability and apply updates according to Red Hat guidance as soon as they become available.",
+      "published": "2026-11-30T18:35:10.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--54ce9773-1739-5633-a787-6356b16ad29b",
+        "software--a7787e7a-e697-58a7-b467-e0971160f5a7"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-red-hat-jboss",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-red-hat-jboss/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4852"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-red-hat-jboss",
+      "x_craftedsignal_event_id": "brief-2026-11-30-red-hat-jboss",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-red-hat-jboss/",
+      "x_craftedsignal_activity_at": "2026-11-30T18:35:10.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--ac3fb186-ccde-5357-ad5d-b0b87b0a791a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T19:04:21.000Z",
@@ -339705,6 +339908,45 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--c4d3ec8d-c3c9-5864-a46f-02308b7ba97a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:33:29.000Z",
+      "modified": "2026-11-30T18:33:29.000Z",
+      "name": "vLLM: Denial of Service vulnerabilities",
+      "description": "## Overview\n\nAccording to the BSI security advisory WID-SEC-2026-4861, the vLLM framework contains multiple vulnerabilities that enable a Denial of Service (DoS) condition. A remote, unauthenticated attacker can exploit these flaws to disrupt the availability of the affected service. No further technical details regarding the specific vulnerability vectors or affected versions were disclosed at the time of this publication.\n\n## Impact\n\nSuccessful exploitation results in a Denial of Service, rendering the vLLM service unavailable to users.\n\n## Recommendation\n\nMonitor official vLLM project communications for specific patch announcements and security advisories. Ensure that instances of vLLM are not exposed to untrusted networks until updates are applied.",
+      "published": "2026-11-30T18:33:29.000Z",
+      "object_refs": [
+        "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--6c14605b-9b04-59c0-8a8f-d33ac8ec5abd"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-vllm-dos",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-vllm-dos/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4861"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-vllm-dos",
+      "x_craftedsignal_event_id": "brief-2026-11-30-vllm-dos",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-vllm-dos/",
+      "x_craftedsignal_activity_at": "2026-11-30T18:33:29.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--c4d80c69-6eae-5e42-a9e3-fc6639d4956d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-13T21:36:23.000Z",
@@ -347588,6 +347830,44 @@
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-dell-advisories/",
       "x_craftedsignal_activity_at": "2026-11-09T21:45:11.000Z",
       "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ceb53f1f-6b71-50b3-b099-34887415363d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:32:39.000Z",
+      "modified": "2026-11-30T18:32:39.000Z",
+      "name": "OpenCTI: Information disclosure vulnerability",
+      "description": "## Overview\n\nThe German Federal Office for Information Security (BSI) reports an information disclosure vulnerability in OpenCTI. A remote, authenticated attacker can exploit this flaw to access sensitive information. No CVE identifier is provided in the source documentation.\n\n## Recommendation\n\n- Review OpenCTI security documentation and BSI advisory WID-SEC-2026-4869 for official patch release information.\n- Monitor the OpenCTI vendor security notifications for updates to address this information disclosure flaw.",
+      "published": "2026-11-30T18:32:39.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1027964c-80b6-5c94-8dcf-d807f3fe61d0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-opencti-info-disclosure",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-opencti-info-disclosure/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4869"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-opencti-info-disclosure",
+      "x_craftedsignal_event_id": "brief-2026-11-30-opencti-info-disclosure",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-opencti-info-disclosure/",
+      "x_craftedsignal_activity_at": "2026-11-30T18:32:39.000Z",
+      "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -394432,6 +394712,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--440631c6-6851-5289-9282-648130fb4b61",
+      "name": "Tanzu Spring Framework",
+      "vendor": "VMware"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--4421e66b-0b6e-548d-834a-c50165a5a99f",
       "name": "Ruby on Rails (\u003c 8.0.5.2)",
       "vendor": "Ruby on Rails"
@@ -396597,6 +396884,13 @@
       "id": "software--54bdacb0-27fd-5325-a911-0df81d6548b9",
       "name": "Mang Board (\u003c= 2.4.9)",
       "vendor": "kitae-park"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--54ce9773-1739-5633-a787-6356b16ad29b",
+      "name": "JBoss A-MQ",
+      "vendor": "Red Hat"
     },
     {
       "type": "software",
@@ -399395,6 +399689,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--6c14605b-9b04-59c0-8a8f-d33ac8ec5abd",
+      "name": "vLLM",
+      "vendor": "vLLM"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--6c16983f-62c0-5ee5-97aa-17f40cdb7ccd",
       "name": "JetFormBuilder (\u003c= 3.6.8)",
       "vendor": "Crocoblock"
@@ -400787,6 +401088,13 @@
       "id": "software--7775513c-d24c-55b8-b009-f5bcd1ae91ec",
       "name": "VMware vCenter",
       "vendor": "VMware"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--779b9925-9e31-53b8-98db-2c2511621cd1",
+      "name": "JBoss BPM Suite",
+      "vendor": "Red Hat"
     },
     {
       "type": "software",
@@ -403591,6 +403899,13 @@
       "id": "software--8dcf6354-11bf-5329-aac4-8a84ed0d201d",
       "name": "DNS-325 (= 20241028)",
       "vendor": "D-Link"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--8de057ee-4e72-56c8-a1af-4ed6faeda501",
+      "name": "JBoss Enterprise BRMS Platform",
+      "vendor": "Red Hat"
     },
     {
       "type": "software",
@@ -406608,6 +406923,13 @@
       "id": "software--a77770f0-4df4-509f-8ac4-9558e283c17e",
       "name": "vtenext (\u003c 25.02.2)",
       "vendor": "vtenext"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--a7787e7a-e697-58a7-b467-e0971160f5a7",
+      "name": "JBoss Fuse",
+      "vendor": "Red Hat"
     },
     {
       "type": "software",
@@ -409740,6 +410062,13 @@
       "id": "software--c05bff1d-8a04-50b5-921d-fe236433b613",
       "name": "SIMATIC BATCH V9.1 (All versions)",
       "vendor": "Siemens"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--c05e13fe-8ccb-55d9-a33c-791e9c11617f",
+      "name": "Single Sign On",
+      "vendor": "Red Hat"
     },
     {
       "type": "software",
@@ -414330,6 +414659,13 @@
       "id": "software--e6cb2a76-8a88-50a2-b96f-bc0a5386bd03",
       "name": "Moodle (5.0.0 - 5.1.0)",
       "vendor": "Moodle"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--e6e65f59-88c9-55ff-8ae2-cce39ca50d36",
+      "name": "OpenShift Enterprise",
+      "vendor": "Red Hat"
     },
     {
       "type": "software",
