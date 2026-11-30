@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--0f8ed1c5-9dad-59cc-b8a5-528e5b6ce7da",
+  "id": "bundle--963b18d2-d015-546d-8d03-b94d3d30d866",
   "objects": [
     {
       "type": "attack-pattern",
@@ -144601,7 +144601,7 @@
       "id": "relationship--c695a061-1d59-5fdb-a82a-9771abb694c4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-29T14:58:10.000Z",
-      "modified": "2026-11-29T14:58:10.000Z",
+      "modified": "2026-11-30T09:26:17.000Z",
       "relationship_type": "uses",
       "source_ref": "report--24592764-c720-5739-a750-539f096ddbef",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -210416,7 +210416,7 @@
       "id": "report--24592764-c720-5739-a750-539f096ddbef",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-29T14:58:10.000Z",
-      "modified": "2026-11-29T14:58:10.000Z",
+      "modified": "2026-11-30T09:26:17.000Z",
       "name": "David-Crty Databasement Template Engine Injection (CVE-2026-138223)",
       "description": "## Overview\n\nA critical vulnerability exists in the Toast Notification Helper component of David-Crty Databasement in versions up to 1.7.12. The issue resides in the toast function within app/Traits/Toast.php. Attackers can remotely manipulate the 'icon' argument to perform improper neutralization of special elements, potentially leading to template engine injection.\n\n## Impact\n\nSuccessful exploitation allows remote, unauthenticated attackers to achieve complete system compromise. The vulnerability is assigned a CVSS score of 10.0.\n\n## Recommendation\n\nUpgrade David-Crty Databasement to version 1.7.13 or later immediately to address this vulnerability. The vendor-provided patch identifier for this fix is 713f71f5336663493e8c4dc07e7f3e96a291775b.",
       "published": "2026-11-29T14:58:10.000Z",
@@ -210439,14 +210439,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=49808086-D207-5390-BB3A-8F2145890BCE\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-11-29-cve-2026-138223",
       "x_craftedsignal_event_id": "brief-2026-11-29-cve-2026-138223",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-cve-2026-138223/",
-      "x_craftedsignal_activity_at": "2026-11-29T14:58:10.000Z",
+      "x_craftedsignal_activity_at": "2026-11-30T09:26:17.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -359442,7 +359446,7 @@
       "id": "report--e5912b8d-ecfc-5b10-b7be-89146fdab62f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-29T18:57:33.000Z",
-      "modified": "2026-11-29T18:57:33.000Z",
+      "modified": "2026-11-30T09:26:17.000Z",
       "name": "ComputerUseAgent AutoCua: Improper authentication in Telegram service (CVE-2026-138286)",
       "description": "## Overview\n\nComputerUseAgent AutoCua versions 0.1.9 and earlier contain an improper authentication vulnerability within the `_is_owner_chat` function located in `AutoCua/mac/remote_connection/telegram/service.py`. This component is part of the Telegram Remote-Control Service. A remote, unauthenticated attacker can exploit this flaw to bypass authentication mechanisms. The vulnerability has been addressed in version 0.2.0.\n\n## Impact\n\nThe vulnerability is rated as critical (CVSS 10.0), allowing remote, unauthenticated exploitation that impacts confidentiality, integrity, and availability. Successful exploitation may result in unauthorized access or control over the remote Telegram service.\n\n## Recommendation\n\n- Immediately upgrade AutoCua to version 0.2.0 or later to address the vulnerability.\n- If an upgrade is not immediately possible, restrict access to the affected Telegram service component to trusted networks or disable it until a patch can be applied.",
       "published": "2026-11-29T18:57:33.000Z",
@@ -359464,14 +359468,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138286"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=F881E533-DD98-5AA1-90F8-00E5DDDDF6FD\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-11-29-autocua-auth-bypass-cve-2026-138286",
       "x_craftedsignal_event_id": "brief-2026-11-29-autocua-auth-bypass-cve-2026-138286",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-autocua-auth-bypass-cve-2026-138286/",
-      "x_craftedsignal_activity_at": "2026-11-29T18:57:33.000Z",
+      "x_craftedsignal_activity_at": "2026-11-30T09:26:17.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
