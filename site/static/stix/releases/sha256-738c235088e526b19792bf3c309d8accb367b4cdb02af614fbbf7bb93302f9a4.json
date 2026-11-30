@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--c776ea4e-d425-5d87-adb4-93f189c3c9ce",
+  "id": "bundle--a6015419-5a40-5912-a230-031edc030d0c",
   "objects": [
     {
       "type": "attack-pattern",
@@ -135947,7 +135947,7 @@
       "id": "relationship--b65c3068-f3a1-500d-b482-f67c4855a26b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-25T23:44:33.000Z",
-      "modified": "2026-11-25T23:44:33.000Z",
+      "modified": "2026-11-30T18:31:35.000Z",
       "relationship_type": "uses",
       "source_ref": "report--39533b22-4908-57cd-87d6-001c9bd4d8ec",
       "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
@@ -179467,6 +179467,17 @@
       "relationship_type": "has",
       "source_ref": "software--a9a0fff1-2ca1-505f-b970-e6187309e783",
       "target_ref": "vulnerability--3b0cef75-980e-5529-a3fb-f5e2792ac19d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f65ce856-06c5-58b0-bbdf-86e31b167a83",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--bac7e2b3-70bc-5bd7-bc3a-6ebc4f5ed7c4",
+      "target_ref": "vulnerability--bfb27042-1fda-5795-89a0-8420439806ce"
     },
     {
       "type": "relationship",
@@ -231186,7 +231197,7 @@
       "id": "report--39533b22-4908-57cd-87d6-001c9bd4d8ec",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-25T23:44:33.000Z",
-      "modified": "2026-11-25T23:44:33.000Z",
+      "modified": "2026-11-30T18:31:35.000Z",
       "name": "Nmap: Infinite Loop Denial-of-Service in NSE ospf.lua (CVE-2026-81419)",
       "description": "## Overview\nNmap versions before 7.992 contain an infinite loop vulnerability in the LSUpdate.parse function of the NSE ospf.lua library. The issue occurs when the library fails to advance while processing an LSA header with a zero length.\n\n## Attack Chain\nAn attacker on the same layer 2 segment can send a single spoofed, unauthenticated OSPF LS Update packet. As soon as the broadcast-ospf2-discover.nse script captures this packet, the Nmap process encounters a permanent 100% CPU hang. Additionally, the Nmap Scripting Engine (NSE) infrastructure (nse_main.cc) in affected versions lacks a per-thread execution deadline, allowing non-returning script threads to monopolize system resources.\n\n## Impact\nSuccessful exploitation results in a persistent denial-of-service condition for the Nmap scanning process.\n\n## Recommendation\nUpgrade Nmap to version 7.992 or later, which implements a per-thread timer and execution deadline in nse_main.cc to mitigate hung threads.",
       "published": "2026-11-25T23:44:33.000Z",
@@ -231197,6 +231208,7 @@
       "object_refs": [
         "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--bac7e2b3-70bc-5bd7-bc3a-6ebc4f5ed7c4",
         "software--f52636e6-230c-5ff3-b19f-34dc8d7469be",
         "vulnerability--bfb27042-1fda-5795-89a0-8420439806ce"
       ],
@@ -231221,15 +231233,19 @@
         {
           "source_name": "reference",
           "url": "https://sploitus.com/exploit?id=81F2978D-6313-5467-BC2C-AD9E711ACD3D\u0026utm_source=rss\u0026utm_medium=rss"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4878"
         }
       ],
-      "confidence": 40,
+      "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-11-25-nmap-nse-dos-cve-2026-81419",
       "x_craftedsignal_event_id": "brief-2026-11-25-nmap-nse-dos-cve-2026-81419",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-nmap-nse-dos-cve-2026-81419/",
-      "x_craftedsignal_activity_at": "2026-11-25T23:44:33.000Z",
-      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_activity_at": "2026-11-30T18:31:35.000Z",
+      "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -281710,6 +281726,44 @@
       },
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7a7e9bb0-da12-5545-b79b-489574708231",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:30:49.000Z",
+      "modified": "2026-11-30T18:30:49.000Z",
+      "name": "Homebrew: Multiple vulnerabilities",
+      "description": "## Overview\n\nThe BSI has issued an advisory regarding multiple vulnerabilities in Homebrew. Successful exploitation may allow an attacker to execute arbitrary code with user privileges, bypass security controls, and perform unauthorized data manipulation or disclosure.\n\n## Recommendation\n\n- Audit and update all installations of Homebrew to the latest available version provided by the maintainers.\n- Monitor logs for unusual process execution patterns initiated by the Homebrew package manager or its child processes.\n- Restrict local access to systems where Homebrew is installed to authorized users, as exploitation requires local user privileges.",
+      "published": "2026-11-30T18:30:49.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--9a618326-d16a-5303-ad5c-296e26b93c91"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-homebrew-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-homebrew-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4874"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-homebrew-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-11-30-homebrew-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-homebrew-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-11-30T18:30:49.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -404961,6 +405015,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--9a618326-d16a-5303-ad5c-296e26b93c91",
+      "name": "Homebrew",
+      "vendor": "Homebrew"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--9a7b6adf-ce45-5fe7-876a-6b1b1c3d8ccd",
       "name": "repomanager",
       "vendor": "lbr38"
@@ -409017,6 +409078,13 @@
       "id": "software--baab01da-175c-530d-8e90-b18ac0a8ca2a",
       "name": "MQ (9.4.0.0-9.4.0.26 LTS)",
       "vendor": "IBM"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--bac7e2b3-70bc-5bd7-bc3a-6ebc4f5ed7c4",
+      "name": "Nmap",
+      "vendor": "Nmap"
     },
     {
       "type": "software",
