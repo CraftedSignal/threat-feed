@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--823ea871-651f-575e-ab65-c3bb78bf5748",
+  "id": "bundle--a7ac0f5e-8d73-59fc-a307-2e81023dce24",
   "objects": [
     {
       "type": "attack-pattern",
@@ -25840,6 +25840,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--18e387d9-d886-5b0a-9079-a193c90f2af7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d393caf3-1d8d-5bed-9d7e-9b685d57166a",
+      "target_ref": "vulnerability--ea6b1448-6430-5db0-818b-cc7c864aadc9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--18e7b43c-ab4a-5a1e-9650-9fb043564e6f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -45020,6 +45031,17 @@
       "relationship_type": "has",
       "source_ref": "software--a31f41f6-3f50-5e0a-9191-256d10db3a13",
       "target_ref": "vulnerability--f3d57fd4-23dc-5094-87e3-e21bdc8e64d7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--35c62564-8569-5264-b2ea-1d7d280969fc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T07:10:43.000Z",
+      "modified": "2026-11-30T07:10:43.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--3817f0cd-a1ef-5b3a-95e4-105816ab03c2",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -143716,6 +143738,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c5937a4c-2c4f-5849-b7d5-93b10ce544c8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d23e2824-037a-57f6-9415-10b0475d7954",
+      "target_ref": "vulnerability--0a5d1952-2879-5d07-8681-e750f19f5ef4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c59b2bbf-7cfa-5265-921a-e649d1015259",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -226252,6 +226285,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--3817f0cd-a1ef-5b3a-95e4-105816ab03c2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T07:10:43.000Z",
+      "modified": "2026-11-30T07:10:43.000Z",
+      "name": "D-Link DI-8100 heap-based buffer overflow (CVE-2026-138391)",
+      "description": "## Overview\nA vulnerability has been identified in the D-Link DI-8100 router, firmware version 16.07.26A1. The issue resides in the httpd_do_recv function within the /usr/sbin/jhttpd binary. This heap-based buffer overflow can be triggered remotely. Publicly disclosed exploit code is available for this vulnerability.\n\n## Impact\nThe vulnerability involves a heap-based buffer overflow that may be initiated remotely. The exploit has been disclosed to the public and may be used.\n\n## Recommendation\nNo fixed version or vendor remediation is documented in the primary evidence. Users should monitor for security updates for the D-Link DI-8100.",
+      "published": "2026-11-30T07:10:43.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--d393caf3-1d8d-5bed-9d7e-9b685d57166a",
+        "vulnerability--ea6b1448-6430-5db0-818b-cc7c864aadc9"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-dlink-di8100-overflow-cve-2026-138391",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-dlink-di8100-overflow-cve-2026-138391/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138391"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138391"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-dlink-di8100-overflow-cve-2026-138391",
+      "x_craftedsignal_event_id": "brief-2026-11-30-dlink-di8100-overflow-cve-2026-138391",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-dlink-di8100-overflow-cve-2026-138391/",
+      "x_craftedsignal_activity_at": "2026-11-30T07:10:43.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--3836d269-85bf-50e0-aa92-f26d2b5bdcac",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-04T03:53:59.000Z",
@@ -266285,6 +266363,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6c3840f7-26b8-5f5e-a6a7-fa64df4f3dea",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T07:10:56.000Z",
+      "modified": "2026-11-30T07:10:56.000Z",
+      "name": "agent0ai agent-zero missing authentication (CVE-2026-138389)",
+      "description": "## Overview\nA vulnerability exists in agent0ai agent-zero up to version 2.16, involving the 'requires_auth' function within 'helpers/api.py'. This flaw in the authentication middleware results in missing authentication, which can be exploited remotely. Proof-of-concept exploit code is public. As of the reported date, no official fix has been released; a pull request to address the issue is pending acceptance.\n\n## Impact\nSuccessful exploitation of CVE-2026-138389 allows remote, unauthenticated attackers to bypass authentication checks, potentially gaining unauthorized access to the application.\n\n## Recommendation\n- Monitor for any signs of exploitation of this vulnerability as public exploit code is currently available.\n- Maintain an inventory of all instances of agent-zero in the environment.\n- Monitor the project repository for the release of a patch and upgrade immediately upon availability.",
+      "published": "2026-11-30T07:10:56.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--d23e2824-037a-57f6-9415-10b0475d7954",
+        "vulnerability--0a5d1952-2879-5d07-8681-e750f19f5ef4"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-agent-zero-auth-bypass-cve-2026-138389",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-agent-zero-auth-bypass-cve-2026-138389/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138389"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138389"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-agent-zero-auth-bypass-cve-2026-138389",
+      "x_craftedsignal_event_id": "brief-2026-11-30-agent-zero-auth-bypass-cve-2026-138389",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-agent-zero-auth-bypass-cve-2026-138389/",
+      "x_craftedsignal_activity_at": "2026-11-30T07:10:56.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -403787,6 +403909,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--d23e2824-037a-57f6-9415-10b0475d7954",
+      "name": "agent-zero (\u003c= 2.16)",
+      "vendor": "agent0ai"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--d24ab6a0-3f40-57a8-af20-925e51bf4766",
       "name": "AeroScope Mobile (TP703) firmware 03.00.00.26",
       "vendor": "DJI"
@@ -403879,6 +404008,13 @@
       "id": "software--d36c9145-1787-5eeb-a56e-598cd5a331d1",
       "name": "Splunk Enterprise Security (\u003c 8.7.0)",
       "vendor": "Splunk"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--d393caf3-1d8d-5bed-9d7e-9b685d57166a",
+      "name": "DI-8100 (= 16.07.26A1)",
+      "vendor": "D-Link"
     },
     {
       "type": "software",
@@ -413285,6 +413421,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-105565",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105565"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--0a5d1952-2879-5d07-8681-e750f19f5ef4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138389",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138389",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138389"
         }
       ]
     },
@@ -487925,6 +488077,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-129176",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129176"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--ea6b1448-6430-5db0-818b-cc7c864aadc9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138391",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138391",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138391"
         }
       ]
     },
