@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--51c51ef9-92f0-5eaf-a9e3-ca56a8fc8140",
+  "id": "bundle--a301903d-2393-5dfb-bcb5-e66477406357",
   "objects": [
     {
       "type": "attack-pattern",
@@ -33868,17 +33868,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--248a255e-91bf-50ec-af89-7572aa621f69",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--5c5f71f5-7b51-57a8-b530-f3e4465aea92",
-      "target_ref": "vulnerability--2f1f6e31-f956-5bd1-b95a-f1cdcea4676a"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--249fa007-41eb-58b4-8dd9-423653cabb4b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-18T14:35:06.000Z",
@@ -64422,6 +64411,17 @@
       "relationship_type": "has",
       "source_ref": "software--02091b8b-3d48-54f2-b361-0d74a2675a99",
       "target_ref": "vulnerability--744ee2c5-cd83-5f59-96ff-b7f8ed4e9824"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5138d946-8e08-5776-a382-5fa2b39ebd1c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--abd03e26-07f5-5493-9099-0c84d9ed7c70",
+      "target_ref": "vulnerability--ceb0c37b-b839-522c-a0f4-21cbe49583d4"
     },
     {
       "type": "relationship",
@@ -118608,6 +118608,17 @@
       "relationship_type": "has",
       "source_ref": "software--45dbed18-d281-5253-ade4-028608e520b6",
       "target_ref": "vulnerability--70fe1d81-a953-50fc-b1af-79a28ebcffb0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9fc3456e-3347-540b-b63e-895e097d3cc2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T14:35:44.000Z",
+      "modified": "2026-11-30T14:35:44.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e2acb4e8-ee08-5242-8701-612a34a3280f",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -339480,45 +339491,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--c844f835-35bd-52a2-b7d5-373d61bf03f2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-31T13:55:24.000Z",
-      "modified": "2026-10-31T13:55:24.000Z",
-      "name": "Debug Log Manager: Stored Cross-Site Scripting via message parameter (CVE-2026-120114)",
-      "description": "The Debug Log Manager - Conveniently Monitor and Inspect Errors plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'message' and 'pageUrl' parameters in all versions up to, and including, 2.5.2. \n\nUnauthenticated attackers can inject arbitrary web scripts that execute when a user accesses an injected page. Successful exploitation requires that the site administrator has debug logging enabled with JS error logging active, and that the attacker obtains the publicly emitted 'dlmVars.jsErrorLogging' nonce to pass the nonce check on the unauthenticated endpoint.\n",
-      "published": "2026-10-31T13:55:24.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "vulnerability--ddb7c941-2d15-57e9-9537-b6db59e8cd2c"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-10-31-debug-log-manager-xss",
-          "url": "https://feed.craftedsignal.io/briefs/2026-10-debug-log-manager-xss/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120114"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-10-31-debug-log-manager-xss",
-      "x_craftedsignal_event_id": "brief-2026-10-31-debug-log-manager-xss",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-10-debug-log-manager-xss/",
-      "x_craftedsignal_activity_at": "2026-10-31T13:55:24.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.2,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--c85c5504-262e-55e9-b52e-05b4e256fec5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-01T12:01:05.000Z",
@@ -344017,52 +343989,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--ce458b04-3b8d-5ed7-8762-47a10b0591b3",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-31T13:55:16.000Z",
-      "modified": "2026-10-31T13:55:16.000Z",
-      "name": "Acadlix LMS: Arbitrary file deletion (CVE-2026-103882)",
-      "description": "## Overview\nThe Acadlix LMS - AI Quiz Maker, Online Exam \u0026 Course Plugin for WordPress (all versions up to and including 1.1.9) contains an arbitrary file deletion vulnerability in the post_delete_assessment_file_by_id function. The plugin's REST API permission callback only verifies a generic wp_rest nonce emitted in the public acadlixOptions JavaScript object, which effectively allows unauthenticated access. This vulnerability may lead to remote code execution by deleting critical files such as wp-config.php.\n",
-      "published": "2026-10-31T13:55:16.000Z",
-      "labels": [
-        "arbitrary-file-deletion",
-        "rce",
-        "wordpress"
-      ],
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--5c5f71f5-7b51-57a8-b530-f3e4465aea92",
-        "vulnerability--2f1f6e31-f956-5bd1-b95a-f1cdcea4676a"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-10-31-acadlix-lms-file-deletion",
-          "url": "https://feed.craftedsignal.io/briefs/2026-10-acadlix-lms-file-deletion/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103882"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-10-31-acadlix-lms-file-deletion",
-      "x_craftedsignal_event_id": "brief-2026-10-31-acadlix-lms-file-deletion",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-10-acadlix-lms-file-deletion/",
-      "x_craftedsignal_activity_at": "2026-10-31T13:55:16.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.1,
-      "x_craftedsignal_epss_max": 0.01266,
-      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -360104,6 +360030,64 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e2acb4e8-ee08-5242-8701-612a34a3280f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T14:35:44.000Z",
+      "modified": "2026-11-30T14:35:44.000Z",
+      "name": "Angular-Base64-Upload: Unauthenticated Remote Code Execution (CVE-2024-42640)",
+      "description": "## Overview\n\nThe `angular-base64-upload` library contains a critical unauthenticated remote code execution (RCE) vulnerability, tracked as CVE-2024-42640. The vulnerability resides in the library's `demo/server.php` endpoint, which fails to properly validate file uploads. An attacker can upload arbitrary files to the server, which are subsequently accessible and executable through the `demo/uploads` directory. This flaw enables full remote code execution on affected servers. The maintainer has explicitly noted that this vulnerability only affects software that is no longer supported.\n\n## Impact\n\nSuccessful exploitation allows an unauthenticated attacker to execute arbitrary code on the underlying server, resulting in full compromise of confidentiality, integrity, and availability.\n\n## Recommendation\n\n- Update the `angular-base64-upload` library to version 0.1.21 or later immediately.\n- Remove the `demo` folder from the `angular-base64-upload` installation directory if present, as it contains the vulnerable endpoint.\n- Review server logs for requests directed at `/bower_components/angular-base64-upload/demo/server.php` or unusual files created within the `/demo/uploads` directory.\n- Use the provided `fix.sh` script from the vendor-linked GitHub repository as a guidance to verify and remediate the installation.",
+      "published": "2026-11-30T14:35:44.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--abd03e26-07f5-5493-9099-0c84d9ed7c70",
+        "vulnerability--ceb0c37b-b839-522c-a0f4-21cbe49583d4"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-cve-2024-42640",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-cve-2024-42640/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2024-42640"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/adonespitogo/angular-base64-upload"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/rvizx/CVE-2024-42640"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-RVZSEC-CVE-2024-42640\u0026utm_source=rss\u0026utm_medium=rss"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.zyenra.com/blog/unauthenticated-rce-in-angular-base64-upload.html"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-cve-2024-42640",
+      "x_craftedsignal_event_id": "brief-2026-11-30-cve-2024-42640",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-cve-2024-42640/",
+      "x_craftedsignal_activity_at": "2026-11-30T14:35:44.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.20159,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -393850,12 +393834,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--5c5f71f5-7b51-57a8-b530-f3e4465aea92",
-      "name": "Acadlix LMS – AI Quiz Maker, Online Exam \u0026 Course Plugin (\u003c= 1.1.9)"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--5c64d0e8-0de6-5c07-b208-53b9b85ee963",
       "name": "WPBot – AI ChatBot for WordPress \u0026 Growth Suite: SEO, AI Writer, Email Marketing, Social Media (\u003c= 9.1)",
       "vendor": "quantumcloud"
@@ -403528,6 +403506,12 @@
       "id": "software--abc8e0e3-5ca2-5fa1-b682-c45b9911e446",
       "name": "FortiSASE 25.4 all versions",
       "vendor": "Fortinet"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--abd03e26-07f5-5493-9099-0c84d9ed7c70",
+      "name": "angular-base64-upload (\u003c 0.1.21)"
     },
     {
       "type": "software",
@@ -429833,22 +429817,6 @@
           "source_name": "cve",
           "external_id": "CVE-2025-70962",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-70962"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--2f1f6e31-f956-5bd1-b95a-f1cdcea4676a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-103882",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-103882",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103882"
         }
       ]
     },
@@ -483535,6 +483503,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--ceb0c37b-b839-522c-a0f4-21cbe49583d4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2024-42640",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2024-42640",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-42640"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--cec7c3e6-a9e1-5724-a409-d56c09698774",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -488697,22 +488681,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-120387",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120387"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--ddb7c941-2d15-57e9-9537-b6db59e8cd2c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-120114",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-120114",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120114"
         }
       ]
     },

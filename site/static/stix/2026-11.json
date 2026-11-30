@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--611eb970-089e-540a-854f-45fba6b96c6f",
+  "id": "bundle--9ecdae91-58f0-52ad-a1c2-1351c5ec26ad",
   "objects": [
     {
       "type": "attack-pattern",
@@ -64254,6 +64254,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--5138d946-8e08-5776-a382-5fa2b39ebd1c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--abd03e26-07f5-5493-9099-0c84d9ed7c70",
+      "target_ref": "vulnerability--ceb0c37b-b839-522c-a0f4-21cbe49583d4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--51406b8e-c591-5dfa-9d23-0a634bc41c79",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -118194,6 +118205,17 @@
       "relationship_type": "has",
       "source_ref": "software--45dbed18-d281-5253-ade4-028608e520b6",
       "target_ref": "vulnerability--70fe1d81-a953-50fc-b1af-79a28ebcffb0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9fc3456e-3347-540b-b63e-895e097d3cc2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T14:35:44.000Z",
+      "modified": "2026-11-30T14:35:44.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e2acb4e8-ee08-5242-8701-612a34a3280f",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -359061,6 +359083,64 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e2acb4e8-ee08-5242-8701-612a34a3280f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T14:35:44.000Z",
+      "modified": "2026-11-30T14:35:44.000Z",
+      "name": "Angular-Base64-Upload: Unauthenticated Remote Code Execution (CVE-2024-42640)",
+      "description": "## Overview\n\nThe `angular-base64-upload` library contains a critical unauthenticated remote code execution (RCE) vulnerability, tracked as CVE-2024-42640. The vulnerability resides in the library's `demo/server.php` endpoint, which fails to properly validate file uploads. An attacker can upload arbitrary files to the server, which are subsequently accessible and executable through the `demo/uploads` directory. This flaw enables full remote code execution on affected servers. The maintainer has explicitly noted that this vulnerability only affects software that is no longer supported.\n\n## Impact\n\nSuccessful exploitation allows an unauthenticated attacker to execute arbitrary code on the underlying server, resulting in full compromise of confidentiality, integrity, and availability.\n\n## Recommendation\n\n- Update the `angular-base64-upload` library to version 0.1.21 or later immediately.\n- Remove the `demo` folder from the `angular-base64-upload` installation directory if present, as it contains the vulnerable endpoint.\n- Review server logs for requests directed at `/bower_components/angular-base64-upload/demo/server.php` or unusual files created within the `/demo/uploads` directory.\n- Use the provided `fix.sh` script from the vendor-linked GitHub repository as a guidance to verify and remediate the installation.",
+      "published": "2026-11-30T14:35:44.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--abd03e26-07f5-5493-9099-0c84d9ed7c70",
+        "vulnerability--ceb0c37b-b839-522c-a0f4-21cbe49583d4"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-cve-2024-42640",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-cve-2024-42640/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2024-42640"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/adonespitogo/angular-base64-upload"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/rvizx/CVE-2024-42640"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-RVZSEC-CVE-2024-42640\u0026utm_source=rss\u0026utm_medium=rss"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.zyenra.com/blog/unauthenticated-rce-in-angular-base64-upload.html"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-cve-2024-42640",
+      "x_craftedsignal_event_id": "brief-2026-11-30-cve-2024-42640",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-cve-2024-42640/",
+      "x_craftedsignal_activity_at": "2026-11-30T14:35:44.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.20159,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e2b53906-39f3-5558-8747-39e7e9a10e72",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-18T14:47:08.000Z",
@@ -402269,6 +402349,12 @@
       "id": "software--abc8e0e3-5ca2-5fa1-b682-c45b9911e446",
       "name": "FortiSASE 25.4 all versions",
       "vendor": "Fortinet"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--abd03e26-07f5-5493-9099-0c84d9ed7c70",
+      "name": "angular-base64-upload (\u003c 0.1.21)"
     },
     {
       "type": "software",
@@ -481970,6 +482056,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-119392",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119392"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--ceb0c37b-b839-522c-a0f4-21cbe49583d4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2024-42640",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2024-42640",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-42640"
         }
       ]
     },

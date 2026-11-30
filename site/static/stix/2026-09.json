@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--1535da2d-b454-5bd3-9adf-50a0e6b3c487",
+  "id": "bundle--19e7f500-2153-5e68-a959-c601c0a88161",
   "objects": [
     {
       "type": "attack-pattern",
@@ -3035,19 +3035,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--0326ca21-9032-5f69-b732-970730cd3bb3",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T14:10:08.000Z",
-      "modified": "2026-09-01T14:10:08.000Z",
-      "name": "domain: wslwebui.azurewebsites.net",
-      "description": "C2 server for NodeRabbit malware",
-      "pattern": "[domain-name:value = 'wslwebui.azurewebsites.net']",
-      "pattern_type": "stix",
-      "valid_from": "2026-09-01T14:10:08.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--05d93f2b-9aaa-5120-88df-1ab533ef2057",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-01T15:09:46.000Z",
@@ -3620,19 +3607,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--4e1261ad-a434-53d3-b32b-127cb16de978",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T14:10:08.000Z",
-      "modified": "2026-09-01T14:10:08.000Z",
-      "name": "domain: rgbteller.azurewebsites.net",
-      "description": "C2 server for NodeRabbit malware",
-      "pattern": "[domain-name:value = 'rgbteller.azurewebsites.net']",
-      "pattern_type": "stix",
-      "valid_from": "2026-09-01T14:10:08.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--52f6752b-1698-527f-96a8-c87f14f94ff3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-02T18:24:08.000Z",
@@ -3798,19 +3772,6 @@
       "pattern": "[file:hashes.'SHA-256' = '13d7237d7289e67c2d806a65d52580b453ce4987acbe2c4c4d04833f55ebccfa']",
       "pattern_type": "stix",
       "valid_from": "2026-09-06T10:42:50.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--652639b8-7042-5b2f-9d69-9f7f57471d7d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T14:10:08.000Z",
-      "modified": "2026-09-01T14:10:08.000Z",
-      "name": "domain: plugplay.azurewebsites.net",
-      "description": "C2 server for NodeRabbit malware",
-      "pattern": "[domain-name:value = 'plugplay.azurewebsites.net']",
-      "pattern_type": "stix",
-      "valid_from": "2026-09-01T14:10:08.000Z"
     },
     {
       "type": "indicator",
@@ -11851,17 +11812,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--24da3afd-b7c6-59d2-b690-00642c7dc797",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T14:31:32.000Z",
-      "modified": "2026-09-01T14:31:32.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--df38b109-5bb6-5682-9f1f-fc95f5c2374b",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--24e13adf-83b2-5384-b338-3c3c928a00b2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -16207,17 +16157,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--3c7579f4-6758-5aa4-858f-a9a3f715890d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T14:31:59.000Z",
-      "modified": "2026-09-01T14:31:59.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--d189cada-d6bb-5d60-8fb1-dab8b61f2491",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--3c7dab66-b2ed-52ce-ada4-8b5321c83364",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -16313,17 +16252,6 @@
       "relationship_type": "has",
       "source_ref": "software--c16d8811-e895-5f5c-8bf2-7a7a27b6ab7b",
       "target_ref": "vulnerability--2ce6935f-0e40-5aaf-9c9c-cde9a3ba6da0"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--3cca52f0-ce68-5463-9174-a31c6bd44fb6",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T14:10:08.000Z",
-      "modified": "2026-09-01T14:10:08.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--a797d51b-3916-5ca2-aef7-d9bbb9be330b",
-      "target_ref": "indicator--0326ca21-9032-5f69-b732-970730cd3bb3"
     },
     {
       "type": "relationship",
@@ -22796,17 +22724,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--6367a14c-1c9c-5b79-83e0-8f9de18ac919",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--8aaf5721-aced-5cee-a8a6-1dea5d0d583e",
-      "target_ref": "vulnerability--f325eff4-9cde-5c45-adee-78afa42c95ce"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--636d5e41-4dff-5c8f-beff-c7076693e6df",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -24728,17 +24645,6 @@
       "relationship_type": "uses",
       "source_ref": "report--a54f6c8f-6a8f-50bd-b421-b62bab9afbb8",
       "target_ref": "attack-pattern--01b0e09b-1506-5d2d-8ffa-f7854bbc1154"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--6eb40006-4257-5821-baf2-4fb713124a0d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T14:10:08.000Z",
-      "modified": "2026-09-01T14:10:08.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--a797d51b-3916-5ca2-aef7-d9bbb9be330b",
-      "target_ref": "indicator--652639b8-7042-5b2f-9d69-9f7f57471d7d"
     },
     {
       "type": "relationship",
@@ -27328,17 +27234,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--7e00b391-bee5-57e1-9683-617e2f2619e2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T14:31:44.000Z",
-      "modified": "2026-09-02T15:43:46.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--b2ae2ce5-b1cc-515c-b6d8-0bada11533e3",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--7e221565-e390-5c8e-8234-834b4a59d2e4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-02T18:24:08.000Z",
@@ -29539,17 +29434,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--89a0bf65-91e7-5cac-a71c-c3792bdcb497",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T14:31:44.000Z",
-      "modified": "2026-09-02T15:43:46.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--b2ae2ce5-b1cc-515c-b6d8-0bada11533e3",
-      "target_ref": "attack-pattern--e45ab8fc-efb0-5498-ad7e-0b8b432b8de2"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--89b0dda2-39f1-5b5b-a3f5-9f2e0d843ec8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-04T13:25:50.000Z",
@@ -30657,17 +30541,6 @@
       "relationship_type": "uses",
       "source_ref": "report--26958fbc-49db-57b0-834b-029a009db897",
       "target_ref": "attack-pattern--5c7b2996-04b0-587c-b2de-8b20afcc2de6"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--90a65b30-b9d4-50a5-ae12-349ea514cd25",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--e6b0bcc5-326a-5385-93fc-5fe9eb5e6994",
-      "target_ref": "vulnerability--a725bc88-041c-5292-a1c8-e371861d15ca"
     },
     {
       "type": "relationship",
@@ -39681,17 +39554,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--c4275517-1cbc-5a38-b363-9466b636e2cc",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T14:31:44.000Z",
-      "modified": "2026-09-02T15:43:46.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--b2ae2ce5-b1cc-515c-b6d8-0bada11533e3",
-      "target_ref": "attack-pattern--a5bc0f33-ef58-5323-a61c-2016fbebf975"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--c439b5fc-9119-51e0-8d98-80b6933dc2ef",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-22T08:34:39.000Z",
@@ -40469,17 +40331,6 @@
       "relationship_type": "uses",
       "source_ref": "report--f5dbd613-51d1-5dc0-a42e-7e7ce4b93b74",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--c94fe826-f4df-54ec-b271-e54abbaa2e81",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T14:10:08.000Z",
-      "modified": "2026-09-01T14:10:08.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--a797d51b-3916-5ca2-aef7-d9bbb9be330b",
-      "target_ref": "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c"
     },
     {
       "type": "relationship",
@@ -41569,17 +41420,6 @@
       "relationship_type": "has",
       "source_ref": "software--d6e3aeea-8c65-57be-9380-6c8bfacc4cd6",
       "target_ref": "vulnerability--15ebf0b8-7b27-56f1-b97b-a23ac8f36e97"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--cf8ae672-0ed1-55b9-a4af-50e8b1c27a41",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T14:10:08.000Z",
-      "modified": "2026-09-01T14:10:08.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--a797d51b-3916-5ca2-aef7-d9bbb9be330b",
-      "target_ref": "attack-pattern--dba05e09-3e54-51b6-af3e-58644b62ad7d"
     },
     {
       "type": "relationship",
@@ -44851,17 +44691,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--dfa9f523-924a-5866-a97a-a9fe57320e42",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T14:31:44.000Z",
-      "modified": "2026-09-02T15:43:46.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--b2ae2ce5-b1cc-515c-b6d8-0bada11533e3",
-      "target_ref": "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--dfad0cc2-846e-5660-a48d-464c94510805",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-30T10:33:58.000Z",
@@ -47084,17 +46913,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--ea9debde-39dc-54db-80fe-31b584d9f0f1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T14:10:08.000Z",
-      "modified": "2026-09-01T14:10:08.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--a797d51b-3916-5ca2-aef7-d9bbb9be330b",
-      "target_ref": "indicator--4e1261ad-a434-53d3-b32b-127cb16de978"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--eaa93951-42b8-569f-aa2a-1277cff72595",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T19:15:53.000Z",
@@ -48635,17 +48453,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--f3588454-1a95-5595-a134-fe1725904323",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T14:10:08.000Z",
-      "modified": "2026-09-01T14:10:08.000Z",
-      "relationship_type": "attributed-to",
-      "source_ref": "report--a797d51b-3916-5ca2-aef7-d9bbb9be330b",
-      "target_ref": "threat-actor--02eb80fd-4c89-5f0b-89f2-ac3c26a718a8"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--f36be224-73c2-5495-bdcb-672c842dbd3a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -49093,17 +48900,6 @@
       "relationship_type": "uses",
       "source_ref": "report--675afb59-5544-5a9c-92a5-3b478c4419b9",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--f656840b-d979-5d21-a80b-8aa4fc683adb",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T14:10:08.000Z",
-      "modified": "2026-09-01T14:10:08.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--a797d51b-3916-5ca2-aef7-d9bbb9be330b",
-      "target_ref": "attack-pattern--d1ec9446-7c7c-5d3e-a3f5-88355568dcdf"
     },
     {
       "type": "relationship",
@@ -94921,59 +94717,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--a797d51b-3916-5ca2-aef7-d9bbb9be330b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T14:10:08.000Z",
-      "modified": "2026-09-01T14:10:08.000Z",
-      "name": "Nimbus Manticore Targets Developers with Node.js-based Cross-Platform RATs",
-      "description": "## Overview\n\nThe Iranian threat actor Nimbus Manticore (also known as Iranian Dream Job) has expanded its arsenal with two new Node.js-based remote access trojans (RATs), NodeRabbit and PollCat. These tools are delivered via spear-phishing campaigns on platforms like LinkedIn, where attackers pose as recruiters. Victims are lured into downloading trojanized coding challenge archives containing a project management application. Malicious code is embedded within the project's 'server.js' file, which imports a trojanized npm package ('colorized_terminal' or 'pretty-log') to silently launch an implant. These RATs are cross-platform, affecting Windows, Linux, and macOS, and are used for cyber espionage. The group has historically used C, C++, and Go, but the shift to Node.js indicates an effort to blend into developer environments and simplify cross-platform deployment.\n\n## Attack Chain\n\n1. Attacker establishes contact with a software engineer on LinkedIn, posing as a talent acquisition specialist.\n2. Victim downloads a ZIP archive (e.g., 'Front-Technical-Challenge.zip') containing a project management tool.\n3. Victim runs the 'server.js' component, which triggers the import of a trojanized npm package ('colorized_terminal' or 'pretty-log').\n4. The malicious package executes an index.js file from 'node_modules/.cache/' as a detached background process.\n5. The NodeRabbit/PollCat implant establishes C2 communication with Azure-hosted infrastructure via hardcoded API endpoints.\n6. Malware ensures persistence using OS-specific methods (Windows Registry Run keys, Linux cron jobs, or macOS launch agents).\n7. Attacker executes commands to harvest system data, steal browser/Outlook credentials, or inject persistence mechanisms into local Git repositories.\n\n## Impact\n\nThe campaign targets software engineers in critical sectors across the Middle East and Africa. Successful exploitation allows for complete remote control of the host, enabling data exfiltration, credential harvesting (including Outlook OST/PST files), and deep reconnaissance of the victim's development environment.\n\n## Recommendation\n\n1. Block the C2 domains listed in the IOC table at the DNS resolver level to disrupt command-and-control communications.\n2. Implement detection logic to monitor for unexpected npm package imports from non-registry locations or obscure paths within project 'node_modules' directories.\n3. Prohibit the execution of untrusted coding challenges on systems with access to production environments or sensitive source code.\n4. Hunt for the presence of the identified malicious npm package names ('colorized_terminal' v2.1.0, 'pretty-log' v2.1.0) in local node_modules folders.\n",
-      "published": "2026-09-01T14:10:08.000Z",
-      "labels": [
-        "cross-platform",
-        "espionage",
-        "phishing",
-        "rat",
-        "recruitment"
-      ],
-      "object_refs": [
-        "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c",
-        "attack-pattern--d1ec9446-7c7c-5d3e-a3f5-88355568dcdf",
-        "attack-pattern--dba05e09-3e54-51b6-af3e-58644b62ad7d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "indicator--0326ca21-9032-5f69-b732-970730cd3bb3",
-        "indicator--4e1261ad-a434-53d3-b32b-127cb16de978",
-        "indicator--652639b8-7042-5b2f-9d69-9f7f57471d7d",
-        "software--0f00329f-21f4-59b0-802c-f16666ea6f9b",
-        "software--7424ef9a-80b1-52c4-9eae-25c470dbd763",
-        "threat-actor--02eb80fd-4c89-5f0b-89f2-ac3c26a718a8"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-nimbus-manticore-recruitment",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-nimbus-manticore-recruitment/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://thehackernews.com/2026/09/iranian-hackers-pose-as-recruiters-to.html"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-nimbus-manticore-recruitment",
-      "x_craftedsignal_event_id": "brief-2026-09-nimbus-manticore-recruitment",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-nimbus-manticore-recruitment/",
-      "x_craftedsignal_activity_at": "2026-09-01T14:10:08.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "threat",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--a798b23f-ec95-5547-aa97-e6dcceb6440d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-08T09:40:10.000Z",
@@ -98725,62 +98468,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--b2ae2ce5-b1cc-515c-b6d8-0bada11533e3",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T14:31:44.000Z",
-      "modified": "2026-09-02T15:43:46.000Z",
-      "name": "Stored XSS Vulnerability in Bludit CMS",
-      "description": "## Overview\n\nBludit CMS version 3.22.0 is susceptible to a stored Cross-Site Scripting (XSS) vulnerability due to incomplete sanitization of SVG files. The application's `sanitizeSVG()` function fails to remove XML processing instructions, specifically the `\u003c?xml-stylesheet?\u003e` directive. An attacker can craft a malicious SVG file containing an XSLT transformation that points to a local or remote stylesheet. When this file is uploaded through the administrative interface and subsequently viewed by a user, the XSLT processor executes the embedded JavaScript. This allows an attacker to achieve unauthorized script execution in the context of the user's browser, which can lead to session hijacking, administrative credential theft, or further actions performed on behalf of the victim.\n\n## Attack Chain\n\n1. Attacker authenticates as an administrative user or gains access to the image upload endpoint.\n2. Attacker crafts a malicious SVG file containing an `\u003c?xml-stylesheet?\u003e` XML processing instruction.\n3. Attacker embeds an XSLT transformation within the SVG that includes a `\u0026lt;script\u003e` block containing the desired JavaScript payload.\n4. Attacker sends a `POST` request to `/admin/ajax/upload-images` with the malicious SVG file as a multipart/form-data payload.\n5. The application fails to strip the XML processing instructions in `sanitizeSVG()` and stores the file in `/bl-content/uploads/`.\n6. The attacker or a victim navigates to the URL of the uploaded SVG file.\n7. The browser renders the SVG, triggers the XSLT stylesheet, and executes the embedded JavaScript payload.\n\n## Impact\n\nSuccessful exploitation allows for arbitrary code execution in the victim's browser session. If an administrator is tricked into viewing the malicious file, the attacker can perform unauthorized administrative actions, modify site content, or steal session cookies, potentially leading to full site compromise.\n\n## Recommendation\n\nPrioritized actions for security teams:\n- Verify your Bludit CMS version and upgrade to a patched release if available.\n- Implement strict server-side content-type validation and disable the execution of XML processing instructions for user-uploaded SVG files.\n- Use Content Security Policy (CSP) headers to restrict script execution for content hosted on the site's media storage domain.\n- Deploy the suggested web server detection rule to monitor for suspicious file uploads containing XML stylesheet references.\n",
-      "published": "2026-09-01T14:31:44.000Z",
-      "labels": [
-        "injection",
-        "webapps",
-        "xss"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "attack-pattern--a5bc0f33-ef58-5323-a61c-2016fbebf975",
-        "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a",
-        "attack-pattern--e45ab8fc-efb0-5498-ad7e-0b8b432b8de2",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--3c719d98-8853-560f-a3d7-a443448d9ca5",
-        "software--c1983b81-dfda-52f8-95ac-eec3773d6cec"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-bludit-xss",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-bludit-xss/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41456"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.exploit-db.com/exploits/52670"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.exploit-db.com/exploits/52678"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-bludit-xss",
-      "x_craftedsignal_event_id": "brief-2026-09-bludit-xss",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-bludit-xss/",
-      "x_craftedsignal_activity_at": "2026-09-02T15:43:46.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -107086,61 +106773,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--d189cada-d6bb-5d60-8fb1-dab8b61f2491",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T14:31:59.000Z",
-      "modified": "2026-09-01T14:31:59.000Z",
-      "name": "Blind SQL Injection in EasyAppointments",
-      "description": "## Overview\n\nEasyAppointments versions 1.5.1 and earlier are affected by a blind SQL injection vulnerability (CVE-2025-50455) within the 'order_by' parameter processed by the application's search endpoints, including '/index.php/customers/search', '/index.php/admins/search', and others. The vulnerability exists because the CodeIgniter 3 framework's Query Builder 'order_by' function fails to adequately sanitize input, specifically allowing parenthesized subqueries to bypass identifier protection mechanisms. An authenticated attacker can leverage this flaw to perform both boolean-based and time-based data exfiltration. Successful exploitation allows an attacker to enumerate database tables, columns, user email addresses, and account password hashes. The vulnerability was disclosed alongside a functional Proof of Concept (PoC) script, significantly increasing the risk of exploitation for unpatched instances.\n\n## Attack Chain\n\n1. Attacker navigates to the application login page at /index.php/login to obtain a CSRF token.\n2. Attacker authenticates as a user by sending a POST request to /index.php/login/validate with valid credentials and a valid CSRF token.\n3. Attacker identifies a vulnerable search endpoint, such as /index.php/customers/search, which accepts the 'order_by' parameter.\n4. Attacker crafts a malicious 'order_by' parameter containing a SQL subquery (e.g., using 'SLEEP()' for time-based or 'IF' for boolean-based inference).\n5. The application backend processes the unsanitized 'order_by' parameter through the CodeIgniter 3 Query Builder.\n6. The database executes the injected SQL, causing the application to return different responses or introduce time delays based on the boolean result of the subquery.\n7. Attacker systematically iterates through bits or characters of target database fields to exfiltrate sensitive data.\n\n## Impact\n\nSuccessful exploitation allows for the full extraction of database contents. Targeted data includes administrator credentials, system configuration details, and user personally identifiable information (PII). In environments with misconfigured 'secure_file_priv' settings, the vulnerability could potentially be escalated to local file read or arbitrary file write, posing a severe risk of unauthorized access to the underlying Linux host.\n\n## Recommendation\n\n1. Upgrade to a version of EasyAppointments where CVE-2025-50455 is addressed.\n2. Implement strict input validation on all application parameters that influence SQL query construction.\n3. Deploy web application firewall (WAF) rules to detect and block HTTP POST requests containing SQL syntax keywords (e.g., SELECT, SLEEP, IF, ORDER BY) in the 'order_by' parameter.\n4. Monitor web server access logs for anomalous time-delayed responses (e.g., latency exceeding 5 seconds) to requests directed at the identified search endpoints.\n5. Audit database user permissions to ensure the application user follows the principle of least privilege, specifically restricting access to 'information_schema' and file system operations.\n",
-      "published": "2026-09-01T14:31:59.000Z",
-      "labels": [
-        "cve-2025-50455",
-        "sqli",
-        "webapps"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--8aaf5721-aced-5cee-a8a6-1dea5d0d583e",
-        "vulnerability--f325eff4-9cde-5c45-adee-78afa42c95ce"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-easyappointments-sqli",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-easyappointments-sqli/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/alextselegidis/easyappointments/commit/0f0d71cfe0692daed9aee59bc424ce2a084fd59e"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/alextselegidis/easyappointments/security/advisories/GHSA-w45h-26pc-4gr9"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.exploit-db.com/exploits/52667"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-easyappointments-sqli",
-      "x_craftedsignal_event_id": "brief-2026-09-easyappointments-sqli",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-easyappointments-sqli/",
-      "x_craftedsignal_activity_at": "2026-09-01T14:31:59.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.1,
-      "x_craftedsignal_epss_max": 0.00552,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--d18d72c0-45df-59a4-b02e-61bb31f38795",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-21T22:30:30.000Z",
@@ -111847,53 +111479,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--df38b109-5bb6-5682-9f1f-fc95f5c2374b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T14:31:32.000Z",
-      "modified": "2026-09-01T14:31:32.000Z",
-      "name": "Blind SQL Injection Vulnerability in Payload CMS",
-      "description": "## Overview\n\nPayload CMS versions prior to 3.73.0 contain a critical Blind SQL Injection vulnerability, identified as CVE-2026-25544. The vulnerability occurs during the processing of 'where' filters in API requests, specifically when the application interacts with JSON or RichText fields utilizing the Drizzle database adapter. An attacker can supply a crafted JSON payload within the 'where' filter parameter to manipulate generated JSONPath expressions, potentially allowing for unauthorized data exfiltration or database state inference. Given that a functional proof-of-concept exploit is publicly available, organizations running impacted versions are at an elevated risk of exploitation.\n\n## Attack Chain\n\n1. Attacker identifies an internet-facing endpoint running Payload CMS, such as /api/posts.\n2. Attacker probes the 'where' query parameter to determine if it accepts complex JSON structures.\n3. Attacker crafts a malicious JSON payload containing SQL injection characters (e.g., '|| @ == @ || @ == ') to target specific database fields.\n4. The application receives the request and passes the attacker-supplied 'where' filter to the Drizzle database adapter.\n5. The Drizzle adapter fails to sanitize the input, incorporating the malicious SQL syntax into the query executed against the backend PostgreSQL database.\n6. The backend database processes the injected query and returns a modified result set, indicating successful blind SQL injection through time-based or boolean-based inference.\n7. Attacker iteratively exfiltrates data from the database by observing the application's responses to varying injected conditions.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated attackers to infer sensitive information from the underlying PostgreSQL database. This can lead to unauthorized data disclosure, including user credentials, metadata, or other proprietary application data stored within the CMS.\n\n## Recommendation\n\nPrioritize the following actions to mitigate this threat:\n- Upgrade all instances of Payload CMS to version 3.73.0 or later to patch CVE-2026-25544.\n- Implement strict input validation on the API gateway level to block requests containing anomalous characters or SQL operators within 'where' filter parameters if an immediate upgrade is not feasible.\n- Monitor web server logs for suspicious requests to API endpoints that contain high concentrations of special characters in the 'where' query parameter.\n",
-      "published": "2026-09-01T14:31:32.000Z",
-      "labels": [
-        "sqli",
-        "vulnerability",
-        "webapps"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--e6b0bcc5-326a-5385-93fc-5fe9eb5e6994",
-        "vulnerability--a725bc88-041c-5292-a1c8-e371861d15ca"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-payload-cms-sqli",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-payload-cms-sqli/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.exploit-db.com/exploits/52671"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-payload-cms-sqli",
-      "x_craftedsignal_event_id": "brief-2026-09-payload-cms-sqli",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-payload-cms-sqli/",
-      "x_craftedsignal_activity_at": "2026-09-01T14:31:32.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "threat",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.00453,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -124236,13 +123821,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--3c719d98-8853-560f-a3d7-a443448d9ca5",
-      "name": "Bludit CMS (3.0.0 through 3.20.0)",
-      "vendor": "Bludit"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--3cc0a06a-4f6a-5f9b-9b63-94c171afdc69",
       "name": "exifreader (\u003c= 4.41.0)",
       "vendor": "exifreader"
@@ -126895,13 +126473,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--7424ef9a-80b1-52c4-9eae-25c470dbd763",
-      "name": "Outlook",
-      "vendor": "Microsoft"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--745d40c2-4467-519c-996e-ba94d5c33def",
       "name": "gvfs",
       "vendor": "GNOME"
@@ -128013,13 +127584,6 @@
       "id": "software--8a8bd726-05c0-59c5-9651-6aa11e47dcb7",
       "name": "MB Frontend Submission (\u003c= 4.5.6)",
       "vendor": "Meta Box"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--8aaf5721-aced-5cee-a8a6-1dea5d0d583e",
-      "name": "EasyAppointments (\u003c= 1.5.1)",
-      "vendor": "EasyAppointments"
     },
     {
       "type": "software",
@@ -130723,13 +130287,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--c1983b81-dfda-52f8-95ac-eec3773d6cec",
-      "name": "Bludit CMS (3.22.0)",
-      "vendor": "Bludit"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--c1c01a78-a826-57c7-a402-b6a00c253083",
       "name": "Claude for Enterprise",
       "vendor": "Anthropic"
@@ -132359,13 +131916,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--e6b0bcc5-326a-5385-93fc-5fe9eb5e6994",
-      "name": "Payload CMS (\u003c 3.73.0)",
-      "vendor": "Payload CMS"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--e6fdb37f-52f5-5593-b53b-9d5e42eec293",
       "name": "mcp-atlassian (\u003c 0.22.0)",
       "vendor": "sooperset"
@@ -133563,15 +133113,6 @@
       "id": "software--fff78675-b9b7-5762-b4a2-859861d176a6",
       "name": "Casdoor (\u003c= 4.0.0)",
       "vendor": "Casdoor"
-    },
-    {
-      "type": "threat-actor",
-      "spec_version": "2.1",
-      "id": "threat-actor--02eb80fd-4c89-5f0b-89f2-ac3c26a718a8",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Nimbus Manticore"
     },
     {
       "type": "threat-actor",
@@ -148180,22 +147721,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--a725bc88-041c-5292-a1c8-e371861d15ca",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-25544",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-25544",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25544"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--a775757d-5850-5c19-b9e5-80c65a8bcd5e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -154910,22 +154435,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-90553",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90553"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--f325eff4-9cde-5c45-adee-78afa42c95ce",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2025-50455",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2025-50455",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-50455"
         }
       ]
     },
