@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--19e7f500-2153-5e68-a959-c601c0a88161",
+  "id": "bundle--318bd2bf-2bc9-5381-a0e3-4c694e2001ff",
   "objects": [
     {
       "type": "attack-pattern",
@@ -3031,19 +3031,6 @@
       "pattern": "[domain-name:value = 'gehie246.com']",
       "pattern_type": "stix",
       "valid_from": "2026-09-02T05:58:36.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--05d93f2b-9aaa-5120-88df-1ab533ef2057",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T15:09:46.000Z",
-      "modified": "2026-09-01T15:09:46.000Z",
-      "name": "domain: cloudfareintcdn.com",
-      "description": "Command and control infrastructure used for reporting exploitation progress",
-      "pattern": "[domain-name:value = 'cloudfareintcdn.com']",
-      "pattern_type": "stix",
-      "valid_from": "2026-09-01T15:09:46.000Z"
     },
     {
       "type": "indicator",
@@ -7753,17 +7740,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--0fb56083-4994-5388-b71b-cfbec0b3397e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--f2c92985-888e-5857-9431-45417c5dae6b",
-      "target_ref": "vulnerability--9d248b34-cb91-5e06-95dc-56d5f0dd8b83"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--0fc39aed-0266-5908-98fe-6f65e6f72cc0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -10239,17 +10215,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--1d1b0e2c-38c3-5059-bdd6-9c43a882dace",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T15:09:46.000Z",
-      "modified": "2026-09-01T15:09:46.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--0a65fb44-9e26-579c-90cc-ddffb7035b7f",
-      "target_ref": "indicator--05d93f2b-9aaa-5120-88df-1ab533ef2057"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--1d2a578e-b614-55a2-8ffb-a57e31e3c96b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -10697,17 +10662,6 @@
       "relationship_type": "has",
       "source_ref": "software--b78d907e-20f8-5190-8c00-4cf117d8654b",
       "target_ref": "vulnerability--cfdb08dd-50e9-53d6-9eca-1188e1a8d4b6"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--1fa30876-5386-51bd-a90f-b940562029ef",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--f2c92985-888e-5857-9431-45417c5dae6b",
-      "target_ref": "vulnerability--05d54100-2ac8-592a-8c83-885c35edd861"
     },
     {
       "type": "relationship",
@@ -12138,17 +12092,6 @@
       "relationship_type": "uses",
       "source_ref": "report--ec447d2c-00e9-5c34-8c84-15a7392b2323",
       "target_ref": "attack-pattern--a22493f4-a6a9-597f-b1fe-78e2c4e61694"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--26e2e601-8b4b-5d10-ac38-9ac11b2cb637",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--85a66c8f-651d-5c43-980c-aa812fd7b068",
-      "target_ref": "vulnerability--08fc6fb8-64e3-5e42-8e0a-59c93ef92027"
     },
     {
       "type": "relationship",
@@ -15189,17 +15132,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--367b9a56-0325-544e-ad04-3a3b5b6fc3e1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T15:09:46.000Z",
-      "modified": "2026-09-01T15:09:46.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--0a65fb44-9e26-579c-90cc-ddffb7035b7f",
-      "target_ref": "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--3692d9a6-0446-5080-b4b1-7f4f23a876f7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-17T14:09:24.000Z",
@@ -15878,17 +15810,6 @@
       "relationship_type": "uses",
       "source_ref": "report--3170310c-42ce-5a35-bd48-6219a0ee1e9e",
       "target_ref": "attack-pattern--a6d0b65b-28e6-578a-b0e2-b9aadccba528"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--3afa3aad-8f9c-545f-8de8-3805ae35af0e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T15:07:06.000Z",
-      "modified": "2026-09-05T07:30:24.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--6313790c-d2e5-56bc-ba28-4197001c92be",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -17066,17 +16987,6 @@
       "relationship_type": "uses",
       "source_ref": "report--f015f49e-dfcd-58c7-b71a-134bba7eb125",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--41d7f900-33c3-5adf-b2cd-b84e56fcb9fe",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--de0a08d6-b0e7-5d89-8e7c-c42898dde732",
-      "target_ref": "vulnerability--05d54100-2ac8-592a-8c83-885c35edd861"
     },
     {
       "type": "relationship",
@@ -26486,17 +26396,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--79e88ae4-198d-5b6b-909d-5ec50e6141da",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T15:09:46.000Z",
-      "modified": "2026-09-01T15:09:46.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--0a65fb44-9e26-579c-90cc-ddffb7035b7f",
-      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--79ec92ca-5190-555f-bddf-602a0de5a69b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-05T07:30:16.000Z",
@@ -29331,17 +29230,6 @@
       "relationship_type": "has",
       "source_ref": "software--99e56fab-9514-5f43-b05c-c9f15c7bb72e",
       "target_ref": "vulnerability--613be64d-8a64-59ee-85b5-b48c4155f6f7"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--88f252e5-d3cf-5951-b618-e904056b0400",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--9c525116-1b60-5114-8f2b-305b49ca4692",
-      "target_ref": "vulnerability--08fc6fb8-64e3-5e42-8e0a-59c93ef92027"
     },
     {
       "type": "relationship",
@@ -36584,17 +36472,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--b2d64d02-4170-58d6-ac23-646115a2de49",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T15:09:46.000Z",
-      "modified": "2026-09-01T15:09:46.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--0a65fb44-9e26-579c-90cc-ddffb7035b7f",
-      "target_ref": "attack-pattern--d14a8d82-ce61-5344-abe4-5d71bb25404b"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--b2e94ba1-cd7a-57a2-bb1f-e78cb68267ad",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-26T14:59:10.000Z",
@@ -41094,17 +40971,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--cdaab2fd-5ee5-5a08-8c00-709f8df43ea2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T15:09:46.000Z",
-      "modified": "2026-09-01T15:09:46.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--0a65fb44-9e26-579c-90cc-ddffb7035b7f",
-      "target_ref": "attack-pattern--5d4f3482-da19-5c2a-9f5c-b4aebcbb7c04"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--cdc400b4-a906-5f07-8e3c-a9db12a44654",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T01:11:17.000Z",
@@ -42817,17 +42683,6 @@
       "relationship_type": "has",
       "source_ref": "software--96cd8259-eba0-5589-b0ad-f7474b09633e",
       "target_ref": "vulnerability--53112053-fb6b-503b-bdb1-211b60c8bc66"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--d6f21db4-3961-5d24-aecf-0176e940ddb2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T15:07:06.000Z",
-      "modified": "2026-09-05T07:30:24.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--6313790c-d2e5-56bc-ba28-4197001c92be",
-      "target_ref": "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a"
     },
     {
       "type": "relationship",
@@ -47089,17 +46944,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--eb30dc88-10bd-5eb4-a4fe-0db56c61b2b3",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T15:07:06.000Z",
-      "modified": "2026-09-05T07:30:24.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--6313790c-d2e5-56bc-ba28-4197001c92be",
-      "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--eb3daa74-4592-5522-af53-8580d5803b75",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -49285,17 +49129,6 @@
       "relationship_type": "uses",
       "source_ref": "report--94104810-0ec2-5486-80f7-1750fa50ccf6",
       "target_ref": "attack-pattern--745c9492-77e4-5572-9132-308959464536"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--f887610a-5e42-512b-88ec-98e3247c81ce",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--de0a08d6-b0e7-5d89-8e7c-c42898dde732",
-      "target_ref": "vulnerability--9d248b34-cb91-5e06-95dc-56d5f0dd8b83"
     },
     {
       "type": "relationship",
@@ -53272,62 +53105,6 @@
       },
       "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--0a65fb44-9e26-579c-90cc-ddffb7035b7f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T15:09:46.000Z",
-      "modified": "2026-09-01T15:09:46.000Z",
-      "name": "Malicious Packagist Composer Themes Deploying iOS Spyware",
-      "description": "## Overview\n\nResearchers have identified 13 malicious Composer theme packages hosted on Packagist that target Vietnamese movie and comic streaming sites. These packages are part of a broader campaign involving at least five vendor namespaces (vsmov, vsphim, haiau009, chilltvcms, ophimcms) that inject malicious JavaScript into websites. When a user visits an infected site on an unpatched iOS device (specifically iOS versions 18.4 through 18.6.x), the script triggers a multi-stage exploit chain. This campaign leverages infrastructure previously linked to the Funnull entity to facilitate browser-based exploitation. The final payload achieves kernel-level access on the target iPhone, enabling the exfiltration of sensitive databases, including SMS, browser cookies, Photos, and cryptocurrency wallet seeds from applications like Bitget, Phantom, and Trust Wallet. This threat is particularly notable for its use of supply chain compromise to reach end-users and the automation of financial theft via mobile browser exploitation.\n\n## Attack Chain\n\n1. Site administrators unknowingly install a trojanized Composer theme package from the Packagist repository.\n2. The theme injects malicious JavaScript into every page served to website visitors.\n3. The JavaScript performs browser-side environment fingerprinting to identify the visitor's iOS version.\n4. The script retrieves a platform-specific exploit payload hosted on external infrastructure (Funnull).\n5. The browser executes an exploit chain weaponizing CVE-2025-31277 and CVE-2025-43529 to escape the WebContent sandbox.\n6. The exploit pivots to the GPU process and triggers a kernel vulnerability (AppleM2ScalerCSCDriver) to gain read/write privileges.\n7. The final spyware payload extracts the iOS Keychain, SMS, Photos, and wallet seeds, then encrypts them using AES.\n8. The stolen data is exfiltrated via HTTPS POST to a rotating pool of command-and-control domains.\n\n## Impact\n\nThe campaign affects users of mobile Safari on iOS devices running vulnerable firmware (iOS 18.4 through 18.6.x). If successful, attackers gain complete access to the device's personal data, including Wi-Fi passwords, call history, location, and cryptocurrency assets. The use of infrastructure associated with previously sanctioned entities indicates a high-stakes financial motivation. While the exact number of victims is not publicly quantified, the campaign targets high-traffic streaming sites, suggesting a broad scope of potential compromise.\n\n## Recommendation\n\n1. Site operators using OphimCMS or KKPhim must audit dependencies for the identified vendor namespaces (vsmov, vsphim, haiau009, chilltvcms, ophimcms) and remove all unauthorized themes immediately.\n2. Block the identified C2 domain \"cloudfareintcdn.com\" at the network perimeter and DNS resolver level.\n3. Enforce OS updates for all mobile devices; prioritize patching iOS to 18.7.3 or later and macOS to 26.1 or later to mitigate CVE-2025-31277 and CVE-2025-43529.\n4. Users should review permissions for cryptocurrency wallet applications and rotate credentials for affected accounts if their devices were running vulnerable iOS versions during the period of exposure.\n",
-      "published": "2026-09-01T15:09:46.000Z",
-      "labels": [
-        "cryptocurrency-theft",
-        "ios",
-        "mobile-malware",
-        "spyware",
-        "supply-chain",
-        "web-security"
-      ],
-      "object_refs": [
-        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
-        "attack-pattern--5d4f3482-da19-5c2a-9f5c-b4aebcbb7c04",
-        "attack-pattern--d14a8d82-ce61-5344-abe4-5d71bb25404b",
-        "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "indicator--05d93f2b-9aaa-5120-88df-1ab533ef2057",
-        "software--de0a08d6-b0e7-5d89-8e7c-c42898dde732",
-        "software--f2c92985-888e-5857-9431-45417c5dae6b",
-        "vulnerability--05d54100-2ac8-592a-8c83-885c35edd861",
-        "vulnerability--9d248b34-cb91-5e06-95dc-56d5f0dd8b83"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-packagist-ios-spyware",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-packagist-ios-spyware/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://thehackernews.com/2026/09/13-malicious-packagist-packages-target.html"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-packagist-ios-spyware",
-      "x_craftedsignal_event_id": "brief-2026-09-packagist-ios-spyware",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-packagist-ios-spyware/",
-      "x_craftedsignal_activity_at": "2026-09-01T15:09:46.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "threat",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.01678,
-      "x_craftedsignal_kev_status": "true"
     },
     {
       "type": "report",
@@ -75755,61 +75532,6 @@
       "x_craftedsignal_revision": 1,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-zot-unauthorized-deletion/",
       "x_craftedsignal_activity_at": "2026-09-18T19:51:25.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 8.1,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--6313790c-d2e5-56bc-ba28-4197001c92be",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T15:07:06.000Z",
-      "modified": "2026-09-05T07:30:24.000Z",
-      "name": "Arbitrary File Upload Vulnerability in Gravity Forms",
-      "description": "## Overview\n\nGravity Forms versions up to and including 3.0.2 contain a critical vulnerability in the `GFAsyncUpload::upload()` function. The flaw stems from insufficient validation of multi-file upload chunk state, allowing the reuse of public form state URL hashes as chunk continuation hashes. Attackers can leverage this to influence the temporary filename used during the upload process. \n\nWhen a public-facing form includes a File Upload field with the \"Multiple Files\" option enabled, an unauthenticated attacker can upload files to the plugin's temporary storage directory. On web servers that do not honor `.htaccess` files (e.g., NGINX), this allows for the upload of executable PHP code, resulting in remote code execution. In environments where the plugin successfully places a `.htaccess` file to block PHP execution, the vulnerability still allows for stored cross-site scripting (XSS) if an attacker uploads malicious HTML files that are subsequently accessed by users.\n\n## Attack Chain\n\n1. Attacker identifies a WordPress site running a vulnerable version of Gravity Forms (\u003c= 3.0.2).\n2. Attacker discovers a public form containing a File Upload field with \"Multiple Files\" enabled.\n3. Attacker crafts a malicious payload (e.g., PHP polyglot or malicious HTML).\n4. Attacker performs a multipart file upload request to the `GFAsyncUpload::upload()` endpoint.\n5. Attacker manipulates the chunk continuation hash to control the destination filename in the temporary upload directory.\n6. Server processes the request and writes the malicious file to the storage directory.\n7. Attacker navigates to the file URL to trigger execution (RCE) or XSS.\n\n## Impact\n\nSuccessful exploitation can lead to full remote code execution on the underlying server if it does not properly restrict execution in the temporary directory. In secondary scenarios, attackers can achieve stored XSS, allowing for session hijacking or further compromise of authenticated administrative users.\n\n## Recommendation\n\nPrioritized actions for the detection engineering and security operations teams:\n\n- Upgrade the Gravity Forms plugin to the latest patched version immediately.\n- Implement a web application firewall (WAF) rule to block POST requests to Gravity Forms upload endpoints that contain suspicious filename extensions (e.g., .php, .html, .js) if upgrading is delayed.\n- Audit the temporary upload directory for unauthorized files, particularly those with executable extensions.\n- Ensure the web server configuration explicitly denies execution of files in the Gravity Forms temporary upload directory.\n",
-      "published": "2026-09-01T15:07:06.000Z",
-      "labels": [
-        "application-security",
-        "rce",
-        "vulnerability",
-        "wordpress",
-        "xss"
-      ],
-      "object_refs": [
-        "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--85a66c8f-651d-5c43-980c-aa812fd7b068",
-        "software--9c525116-1b60-5114-8f2b-305b49ca4692",
-        "vulnerability--08fc6fb8-64e3-5e42-8e0a-59c93ef92027"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-gravity-forms-arbitrary-upload",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-gravity-forms-arbitrary-upload/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16649"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19513"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-gravity-forms-arbitrary-upload",
-      "x_craftedsignal_event_id": "brief-2026-09-gravity-forms-arbitrary-upload",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-gravity-forms-arbitrary-upload/",
-      "x_craftedsignal_activity_at": "2026-09-05T07:30:24.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -127370,13 +127092,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--85a66c8f-651d-5c43-980c-aa812fd7b068",
-      "name": "Gravity Forms (\u003c= 2.10.5)",
-      "vendor": "Gravity Forms"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--8616387a-7ef9-597c-bb1a-01b6dafaab99",
       "name": "cluster-gateway (\u003c 1.0.3, 1.1.0-1.1.2, 1.2.0-rc.1)",
       "vendor": "OpenChoreo"
@@ -128366,13 +128081,6 @@
       "id": "software--9bbc70f0-788f-5df5-b65a-2a390e39c242",
       "name": "computer-server (\u003c 0.3.42)",
       "vendor": "Cua"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--9c525116-1b60-5114-8f2b-305b49ca4692",
-      "name": "Gravity Forms (\u003c= 3.0.2)",
-      "vendor": "Gravity Forms"
     },
     {
       "type": "software",
@@ -131516,13 +131224,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--de0a08d6-b0e7-5d89-8e7c-c42898dde732",
-      "name": "iOS (\u003c 18.7.3)",
-      "vendor": "Apple"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--de68d830-6a32-5ad9-bcb1-36c3971cf3f1",
       "name": "Activiti (\u003c= 7.1.0.M6)",
       "vendor": "Alfresco"
@@ -132466,13 +132167,6 @@
       "id": "software--f2b2afb0-6a7d-52d7-9642-3b294def7441",
       "name": "DiskStation Manager (\u003c 7.2.2-72806-7)",
       "vendor": "Synology"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--f2c92985-888e-5857-9431-45417c5dae6b",
-      "name": "macOS (\u003c 26.1)",
-      "vendor": "Apple"
     },
     {
       "type": "software",
@@ -133961,22 +133655,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--05d54100-2ac8-592a-8c83-885c35edd861",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2025-31277",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2025-31277",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-31277"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--0627bf98-f26a-549e-9af4-69da7955a865",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -134131,22 +133809,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-95655",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95655"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--08fc6fb8-64e3-5e42-8e0a-59c93ef92027",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-19513",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-19513",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19513"
         }
       ]
     },
@@ -146707,22 +146369,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-77891",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77891"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--9d248b34-cb91-5e06-95dc-56d5f0dd8b83",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2025-43529",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2025-43529",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-43529"
         }
       ]
     },
