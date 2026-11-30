@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-11-26-cacti-rce
 event_id: brief-2026-11-26-cacti-rce
-revision: 2
-activity_at: "2026-11-27T14:56:12Z"
+revision: 3
+activity_at: "2026-11-30T20:05:06Z"
 revision_history:
   - revision: 2
     at: "2026-11-27T14:56:12Z"
@@ -17,18 +17,35 @@ revision_history:
       - updates
     source_urls:
       - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4845
+  - revision: 3
+    at: "2026-11-30T20:05:06Z"
+    checksum: sha256:3ff209adf1d3a3bad9b27e4d4a4e028d05aa150dd4aa0fca172f5851bbda9797
+    summary: exploited:true; poc_available
+    changed_fields:
+      - affected_products
+      - exploitation_evidence
+      - has_poc
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/
 title: 'Cacti: Unauthenticated remote code execution (4HTTP2ROOT)'
 slug: 2026-11-cacti-rce
 description: Cacti Core 1.2.31 contains an unauthenticated remote code execution vulnerability that allows attackers to execute arbitrary shell commands via database query manipulation.
 date: "2026-11-26T20:51:07Z"
-lastmod: "2026-11-27T14:53:38Z"
+lastmod: "2026-11-30T20:04:00Z"
 type: advisory
 types:
   - advisory
 severities:
   - critical
+exploited: true
 exploitation_evidence:
-  status: unknown
+  status: confirmed_active
+  source_url: https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/
+  observed_at: "2026-11-30T18:38:45Z"
+  confidence: medium
 source_assessment:
   reliability: B
   credibility: "2"
@@ -37,12 +54,16 @@ source_assessment:
 qa_status:
   verdict: pass
   validation_status: Content verified against provided watchTowr brief.
+has_poc: true
 vendors:
   - Cacti
 products:
+  - Cacti
   - Cacti (unpatched)
   - Cacti Core
 product_versions:
+  - product: Cacti
+    range: 1.2.31
   - product: Cacti Core
     range: 1.2.31
 mitre_ttps:
@@ -62,6 +83,7 @@ references:
   - https://watchtowr.com/intelligence/4http2root-cacti-zero-day-faq/
   - https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4845
+  - https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/
 rules:
   - title: Detect Cacti 4HTTP2ROOT Exploitation Attempt
     description: Detects potential exploitation of 4HTTP2ROOT by monitoring Cacti logs for application-level warning messages regarding non-numeric values being written to display settings.
@@ -122,6 +144,13 @@ updates:
       - bsi
     source_urls:
       - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4845
+  - at: "2026-11-30T20:04:00Z"
+    level: L3
+    summary: exploited:true; poc_available
+    sources:
+      - securityweek
+    source_urls:
+      - https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/
 ---
 
 ## Overview
