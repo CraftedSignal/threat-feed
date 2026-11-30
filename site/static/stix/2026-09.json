@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--1d7fcf07-21a2-563f-ac08-6cc147070f94",
+  "id": "bundle--4a11d003-1dc4-5afc-a0fc-1418094ee55f",
   "objects": [
     {
       "type": "attack-pattern",
@@ -16447,17 +16447,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--3906e8a7-dfc9-522b-913e-b128beb97329",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T01:09:30.000Z",
-      "modified": "2026-09-01T01:09:30.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--80305a6e-e5c9-5d96-9852-5e8c6e866a6e",
-      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--3912ef43-7246-5ac4-b028-a50d4c4349ad",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -17675,17 +17664,6 @@
       "relationship_type": "has",
       "source_ref": "software--275e0a4d-fe4d-5e52-a30f-fa963cae7f18",
       "target_ref": "vulnerability--d958d21d-789c-5bdb-93a6-2f7f5f284e04"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--3f814251-a38f-52c5-9c4d-96957b44f3bb",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T01:09:10.000Z",
-      "modified": "2026-09-01T01:09:10.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--47642b23-a472-5a6c-9c96-d8f0f17c6933",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -26805,17 +26783,6 @@
       "relationship_type": "has",
       "source_ref": "software--f6edb23e-02c0-5c80-9196-e3b179269f38",
       "target_ref": "vulnerability--9305351a-3c31-5979-af3b-78fed89f0949"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--7393d3db-c9ba-541f-b934-9783b93aa6ec",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--930bf37f-e7af-532f-9a69-7af17ae9bbca",
-      "target_ref": "vulnerability--76889f78-0550-58b2-a55b-af4f0273f213"
     },
     {
       "type": "relationship",
@@ -43129,17 +43096,6 @@
       "relationship_type": "uses",
       "source_ref": "report--c7e16a3f-e5af-535a-b0ac-c34ebd84b9d4",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--cd3f0914-915d-586c-a692-423782b5c268",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--981cec2e-ef1c-5ee1-ab51-50ddb8ea9c3d",
-      "target_ref": "vulnerability--5200bcd5-4cbe-5972-852b-8c5b478464ed"
     },
     {
       "type": "relationship",
@@ -73507,52 +73463,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--47642b23-a472-5a6c-9c96-d8f0f17c6933",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T01:09:10.000Z",
-      "modified": "2026-09-01T01:09:10.000Z",
-      "name": "Critical SQL Injection in Quiz Maker WordPress Plugin",
-      "description": "## Overview\n\nCVE-2024-6028 is a high-severity time-based SQL injection vulnerability affecting the Ays-pro Quiz Maker WordPress plugin, versions 6.5.8.3 and lower. The vulnerability resides within the 'ays_questions' parameter processed by the 'ays_finish_quiz' action in the 'Quiz_Maker_Public' class. An unauthenticated attacker can exploit this flaw by sending a specially crafted HTTP POST request to the WordPress 'admin-ajax.php' endpoint. Due to the lack of sufficient input sanitization and parameter escaping, the attacker can inject malicious SQL commands that the application executes against the underlying WordPress database. Successful exploitation allows an attacker to infer sensitive information through time-based inferencing (e.g., using the MySQL SLEEP function). The vulnerability has a CVSS 9.8 rating, and a publicly available proof-of-concept exploit increases the risk of immediate exploitation by malicious actors.\n\n## Impact\n\nSuccessful exploitation of this vulnerability allows unauthenticated attackers to gain unauthorized access to the application database. This can result in the full compromise of sensitive data stored within the WordPress environment, including user accounts, site configurations, and potentially other plugins' data. Given the widespread use of WordPress plugins, this vulnerability presents a significant risk to the confidentiality and integrity of affected sites.\n\n## Recommendation\n\nPrioritized, concrete actions for detection engineering teams:\n- Update the Ays-pro Quiz Maker plugin to version 6.5.8.4 or later immediately.\n- Deploy the provided Sigma rule to monitor for suspicious POST requests targeting 'admin-ajax.php' containing SQL injection syntax in the 'ays_questions' parameter.\n- Review web server access logs for anomalous spikes in response times coupled with POST requests to 'admin-ajax.php', which may indicate active time-based SQL injection attempts.\n",
-      "published": "2026-09-01T01:09:10.000Z",
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--981cec2e-ef1c-5ee1-ab51-50ddb8ea9c3d",
-        "vulnerability--5200bcd5-4cbe-5972-852b-8c5b478464ed"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-cve-2024-6028-quiz-maker-sqli",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2024-6028-quiz-maker-sqli/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GMH5225-CVE-2024-6028-POC"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/quiz-maker/quiz-maker-6583-unauthenticated-sql-injection-via-ays-questions-parameter"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-cve-2024-6028-quiz-maker-sqli",
-      "x_craftedsignal_event_id": "brief-2026-09-cve-2024-6028-quiz-maker-sqli",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2024-6028-quiz-maker-sqli/",
-      "x_craftedsignal_activity_at": "2026-09-01T01:09:10.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "threat",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.16506,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--477828b5-2732-5113-8e19-8bd2e42fae58",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-22T14:01:44.000Z",
@@ -90258,44 +90168,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--80305a6e-e5c9-5d96-9852-5e8c6e866a6e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T01:09:30.000Z",
-      "modified": "2026-09-01T01:09:30.000Z",
-      "name": "Local Privilege Escalation in Facebook Below (CVE-2025-27591)",
-      "description": "## Overview\n\nCVE-2025-27591 is a local privilege escalation vulnerability affecting the Facebook 'below' system monitoring tool, specifically versions prior to 0.9.0. The vulnerability originates from the insecure management of log files when the application is executed with elevated privileges, specifically using the 'below record' command. An attacker with local access to the system can leverage a symlink attack to redirect the application's error logging to critical system files, such as /etc/passwd. By exploiting this behavior, an attacker can append a malicious user entry to the password file, effectively granting them unauthorized root-level access. The proof-of-concept exploit is publicly available, increasing the risk for environments where 'below' is installed and used with sudo permissions.\n\n## Attack Chain\n\n1. The attacker ensures the application's target log file, typically located at /var/log/below/error_root.log, does not already exist.\n2. The attacker creates a symbolic link at /var/log/below/error_root.log that points to the system's /etc/passwd file.\n3. The attacker executes the 'below' binary with elevated privileges using the 'sudo /usr/bin/below record' command.\n4. The application, running as root, attempts to write error logs to the path redirected by the attacker.\n5. The attacker provides crafted input designed to trigger an error, causing the application to write data into the target /etc/passwd file.\n6. The attacker verifies that a new, unauthorized user has been successfully appended to the /etc/passwd configuration.\n7. The attacker uses the newly created credentials to authenticate and obtain a root shell on the system.\n\n## Impact\n\nSuccessful exploitation of CVE-2025-27591 results in full system compromise. An unprivileged attacker can escalate to root privileges, gaining complete control over the affected host. This vulnerability impacts systems where 'below' is installed and invoked via sudo, common in development, testing, or infrastructure monitoring environments.\n\n## Recommendation\n\nPrioritize the immediate upgrade of the Facebook 'below' monitoring tool to version 0.9.0 or later to remediate the insecure log file handling. If patching cannot be performed immediately, monitor for unauthorized symbolic link creation within the /var/log/below/ directory.\n\n## Tags\n- privilege-escalation\n- linux\n",
-      "published": "2026-09-01T01:09:30.000Z",
-      "object_refs": [
-        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--930bf37f-e7af-532f-9a69-7af17ae9bbca",
-        "vulnerability--76889f78-0550-58b2-a55b-af4f0273f213"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-cve-2025-27591-below",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2025-27591-below/"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-cve-2025-27591-below",
-      "x_craftedsignal_event_id": "brief-2026-09-cve-2025-27591-below",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2025-27591-below/",
-      "x_craftedsignal_activity_at": "2026-09-01T01:09:30.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 6.8,
-      "x_craftedsignal_epss_max": 0.00364,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -136790,13 +136662,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--930bf37f-e7af-532f-9a69-7af17ae9bbca",
-      "name": "Below (\u003c 0.9.0)",
-      "vendor": "Facebook"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--93177c59-d089-5c39-8977-f8626290c3cf",
       "name": "request-filtering-agent (\u003c= 3.2.0)",
       "vendor": "request-filtering-agent"
@@ -137005,13 +136870,6 @@
       "id": "software--980cde11-520e-5e1a-887e-890c421585a2",
       "name": "DiskStation Manager (\u003c 7.2.1-69057-12, \u003c 7.2.2-72806-9, \u003c 7.3.2-86009-4, \u003c 7.4-90075)",
       "vendor": "Synology"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--981cec2e-ef1c-5ee1-ab51-50ddb8ea9c3d",
-      "name": "Quiz Maker (\u003c= 6.5.8.3)",
-      "vendor": "Ays-pro"
     },
     {
       "type": "software",
@@ -149460,22 +149318,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--5200bcd5-4cbe-5972-852b-8c5b478464ed",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2024-6028",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2024-6028",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-6028"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--52083f22-196e-577e-b8b1-4ed7a648feda",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -152462,22 +152304,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-100670",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100670"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--76889f78-0550-58b2-a55b-af4f0273f213",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2025-27591",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2025-27591",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27591"
         }
       ]
     },
