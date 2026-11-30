@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--1921f2aa-2f8a-5a24-850b-82578c035e16",
+  "id": "bundle--40d0c285-baf2-5ef4-a879-61a1bcb8aa01",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1391,6 +1391,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1053.002",
           "url": "https://attack.mitre.org/techniques/T1053/002"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--5b9d80e5-afd6-519f-9999-75d784ede15e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Regsvcs/Regasm",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1218.009",
+          "url": "https://attack.mitre.org/techniques/T1218/009"
         }
       ]
     },
@@ -23407,6 +23423,17 @@
       "relationship_type": "has",
       "source_ref": "software--db11c769-bed6-557d-a8d7-0685263e8143",
       "target_ref": "vulnerability--92f50888-b1f9-564c-8e61-f4f134869072"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--154e9b8e-d9d7-53b5-9b5f-541da900a02d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:07:22.000Z",
+      "modified": "2026-11-30T17:07:22.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--9bd419f2-122a-5087-82e5-f6b25f5a0148",
+      "target_ref": "attack-pattern--745c9492-77e4-5572-9132-308959464536"
     },
     {
       "type": "relationship",
@@ -126591,6 +126618,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--aa655309-c703-5b2f-9049-0e9ee3cced3b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:08:00.000Z",
+      "modified": "2026-11-30T17:08:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--564b17ef-7454-5d30-95ce-af1351748288",
+      "target_ref": "attack-pattern--5b9d80e5-afd6-519f-9999-75d784ede15e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--aa69dca8-d92b-53dc-8320-5a26292805cc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -167507,6 +167545,17 @@
       "relationship_type": "uses",
       "source_ref": "report--060f08ea-d318-54a3-9777-06cc8951c8d5",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e6aa58b4-fbf6-5dda-abd2-b7956ad52bd6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:07:07.000Z",
+      "modified": "2026-11-30T17:07:07.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--32262b5b-debc-53ac-81a1-5b4922729193",
+      "target_ref": "attack-pattern--3202a087-165c-549e-9553-730e9c5c423b"
     },
     {
       "type": "relationship",
@@ -223559,6 +223608,58 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--32262b5b-debc-53ac-81a1-5b4922729193",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:07:07.000Z",
+      "modified": "2026-11-30T17:07:07.000Z",
+      "name": "Microsoft HTML Help: Detection of remote CHM file execution",
+      "description": "## Overview\nThis detection identifies the execution of the Microsoft HTML Help executable (hh.exe) when used to retrieve and load a Compiled HTML Help (CHM) file from a remote URL. This technique is often used by attackers to bypass security controls by leveraging a legitimate, signed Windows binary to host and execute malicious scripts, such as JScript or VBScript, facilitating unauthorized code execution or system compromise.\n\n## Impact\nSuccessful exploitation allows an attacker to run arbitrary scripts on the target system, potentially leading to full system compromise, data exfiltration, or further post-exploitation activity.\n\n## Recommendation\nDeploy the provided detection logic to monitor process-creation events for hh.exe executing with command-line arguments containing network protocols or remote paths. Ensure EDR logs include the process GUID, process name, parent process information, and full command-line strings, mapped to the Endpoint data model.",
+      "published": "2026-11-30T17:07:07.000Z",
+      "labels": [
+        "defense-evasion",
+        "lolbas",
+        "windows"
+      ],
+      "object_refs": [
+        "attack-pattern--3202a087-165c-549e-9553-730e9c5c423b",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--8325fb14-c6db-5592-a3c2-27a997762386"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-detect-html-help-url",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-detect-html-help-url/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://attack.mitre.org/techniques/T1218/001/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/detect_html_help_url_in_command_line.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://lolbas-project.github.io/lolbas/Binaries/Hh/"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-detect-html-help-url",
+      "x_craftedsignal_event_id": "brief-2026-11-30-detect-html-help-url",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-detect-html-help-url/",
+      "x_craftedsignal_activity_at": "2026-11-30T17:07:07.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--322ca337-c997-5531-9581-3260c189dd94",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T14:28:02.000Z",
@@ -253889,6 +253990,60 @@
       },
       "x_craftedsignal_cvss_max": 7.1,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--564b17ef-7454-5d30-95ce-af1351748288",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:08:00.000Z",
+      "modified": "2026-11-30T17:08:00.000Z",
+      "name": "Microsoft Windows: Regasm.exe execution without command-line arguments",
+      "description": "## Overview\nRegasm.exe is a utility used to register .NET assemblies. This detection identifies instances of regasm.exe running without command-line arguments, which typically indicates process injection where another process manipulates regasm.exe. This activity is significant as it may signal an attempt to evade detection or execute malicious code.\n\n## Attack Chain\nAdversaries may use regasm.exe to execute arbitrary code or load malicious payloads, often referred to as Living off the Land (LotL). The detection focuses on identifying the process name and command-line execution patterns associated with this abuse.\n\n## Impact\nIf confirmed malicious, attackers could achieve code execution, potentially leading to privilege escalation, persistence, or access to sensitive information.\n\n## Recommendation\nTo implement this detection, you must ingest EDR logs that include process GUID, process name, parent process, and complete command-line executions (e.g., Sysmon Event ID 1, Windows Event Log Security 4688, CrowdStrike ProcessRollup2, or Cisco Endpoint Visibility Module Process Activity). Logs must be mapped to the 'Processes' node of the 'Endpoint' data model using the Splunk Common Information Model (CIM). Investigate network connections, parallel processes, and suspicious module loads for further context. Filter false positives based on endpoint usage or process lineage.",
+      "published": "2026-11-30T17:08:00.000Z",
+      "labels": [
+        "defense-evasion",
+        "living-off-the-land"
+      ],
+      "object_refs": [
+        "attack-pattern--5b9d80e5-afd6-519f-9999-75d784ede15e",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-regasm-no-args",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-regasm-no-args/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://attack.mitre.org/techniques/T1218/009/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1218.009/T1218.009.md"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/detect_regasm_with_no_command_line_arguments.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://lolbas-project.github.io/lolbas/Binaries/Regasm/"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-regasm-no-args",
+      "x_craftedsignal_event_id": "brief-2026-11-30-regasm-no-args",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-regasm-no-args/",
+      "x_craftedsignal_activity_at": "2026-11-30T17:08:00.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -305993,6 +306148,50 @@
       },
       "x_craftedsignal_cvss_max": 8.1,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9bd419f2-122a-5087-82e5-f6b25f5a0148",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:07:22.000Z",
+      "modified": "2026-11-30T17:07:22.000Z",
+      "name": "Endpoint detection of unauthorized cmd.exe execution",
+      "description": "## Overview\n\nThe detection rule identifies when cmd.exe is launched by processes that are commonly abused by attackers and do not typically interact with the Windows command-line interface. This behavior is a frequent indicator of command execution abuse and may be a precursor to unauthorized code execution, persistence, or privilege escalation. The analytic leverages endpoint telemetry to correlate process parentage, focusing on process GUIDs, names, and command-line arguments.\n\n## Impact\n\nIf the spawned cmd.exe execution is confirmed malicious, the activity may lead to unauthorized code execution, privilege escalation, or persistence within the environment.\n\n## Recommendation\n\n- Deploy the hunting analytic to monitor for cmd.exe spawning from known prohibited applications defined in your environment lookup file.\n- Ensure EDR agents are correctly configured to ingest process GUID, parent process, and full command-line execution telemetry into your SIEM.\n- Investigate instances where suspicious parent processes spawn cmd.exe to determine if the behavior is legitimate software interaction or unauthorized activity.\n- Update the prohibited applications lookup file based on environment-specific baselines to minimize false positives.",
+      "published": "2026-11-30T17:07:22.000Z",
+      "labels": [
+        "cmd.exe",
+        "endpoint",
+        "execution",
+        "hunting"
+      ],
+      "object_refs": [
+        "attack-pattern--745c9492-77e4-5572-9132-308959464536",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-prohibited-cmd-spawn",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-prohibited-cmd-spawn/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/detect_prohibited_applications_spawning_cmd_exe.yml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-prohibited-cmd-spawn",
+      "x_craftedsignal_event_id": "brief-2026-11-30-prohibited-cmd-spawn",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-prohibited-cmd-spawn/",
+      "x_craftedsignal_activity_at": "2026-11-30T17:07:22.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -399215,6 +399414,13 @@
       "spec_version": "2.1",
       "id": "software--82f1cf45-fe5d-5f35-9ddd-b44e96979fea",
       "name": "Filebeat"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--8325fb14-c6db-5592-a3c2-27a997762386",
+      "name": "HTML Help",
+      "vendor": "Microsoft"
     },
     {
       "type": "software",
