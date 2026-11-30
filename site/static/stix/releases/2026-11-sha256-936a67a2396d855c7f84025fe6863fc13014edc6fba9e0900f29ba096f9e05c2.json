@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--bf6acf11-6cc5-53ef-b579-ba57dce78a0b",
+  "id": "bundle--f7e79501-a146-5fcc-832e-69c0e84b6bb9",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1119,6 +1119,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1550.003",
           "url": "https://attack.mitre.org/techniques/T1550/003"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--4086de84-39a5-5e27-92a1-f3847ac6751e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "System Owner/User Discovery",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1033",
+          "url": "https://attack.mitre.org/techniques/T1033"
         }
       ]
     },
@@ -2485,6 +2501,22 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
+      "id": "attack-pattern--ab08b055-48d2-5a64-8054-cfdafce97011",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Domain Trust Discovery",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1482",
+          "url": "https://attack.mitre.org/techniques/T1482"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
       "id": "attack-pattern--abc33c38-86c8-5fbc-8644-480ee3045f9b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2575,6 +2607,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1613",
           "url": "https://attack.mitre.org/techniques/T1613"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--bac156b6-bc91-5ec1-bed6-f4b925686559",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "System Network Connections Discovery",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1049",
+          "url": "https://attack.mitre.org/techniques/T1049"
         }
       ]
     },
@@ -29081,6 +29129,17 @@
       "relationship_type": "has",
       "source_ref": "software--10d5fe65-0fe6-5da5-8b9e-f86e108b3bb1",
       "target_ref": "vulnerability--9031fd93-388f-5436-ae68-5228df510100"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1d23da6b-ac7c-5df0-8898-47156561d807",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:16:25.000Z",
+      "modified": "2026-11-30T17:16:25.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--26cf4b43-bff6-5446-a81b-8b465cd38bcb",
+      "target_ref": "attack-pattern--f99cc3db-ed05-5a99-8555-1e5a41f27aad"
     },
     {
       "type": "relationship",
@@ -90520,6 +90579,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--768e6fb8-1981-5752-a655-0ba3565231eb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:16:51.000Z",
+      "modified": "2026-11-30T17:16:51.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--f9b04157-64cf-5175-9464-68a26871c680",
+      "target_ref": "attack-pattern--ab08b055-48d2-5a64-8054-cfdafce97011"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--769092d1-41e3-5ab3-a46d-6d88b0ae501e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:42:33.000Z",
@@ -99250,6 +99320,17 @@
       "relationship_type": "has",
       "source_ref": "software--d5afe796-a0f6-5615-8be2-774b4409c7cc",
       "target_ref": "vulnerability--d0f6ee5c-e1cb-5f82-ad4e-5a94da9f4fb3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8243eac9-60cc-5df8-93d1-36645f9df97c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:15:46.000Z",
+      "modified": "2026-11-30T17:15:46.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--b9d81c28-fddd-528a-8bd4-f3f62084787c",
+      "target_ref": "attack-pattern--0856bd82-6dcb-584e-bbac-9f484aa79d34"
     },
     {
       "type": "relationship",
@@ -141208,6 +141289,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--bf9c3e1e-39d4-572e-a3a4-34c71a03fc57",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:15:46.000Z",
+      "modified": "2026-11-30T17:15:46.000Z",
+      "relationship_type": "attributed-to",
+      "source_ref": "report--b9d81c28-fddd-528a-8bd4-f3f62084787c",
+      "target_ref": "threat-actor--b23fad01-b25a-5627-9487-9f6e4e961825"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--bfa0cf2e-fe31-53da-9275-1cc0c76038f8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -173482,6 +173574,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--efb1d117-ddeb-5c1b-8ee7-f1dcc8d9aeb8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:17:32.000Z",
+      "modified": "2026-11-30T17:17:32.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--0f8fa233-3f5a-5637-b072-57c70641a5e3",
+      "target_ref": "attack-pattern--4086de84-39a5-5e27-92a1-f3847ac6751e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--efb2176d-a4a5-58cf-8ed7-9279ea046f73",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -178399,6 +178502,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--f6cd6a64-5c9c-5d54-93f4-85f62c8f12f4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:17:40.000Z",
+      "modified": "2026-11-30T17:17:40.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--65b8df96-ed8f-5b27-87dc-3cf6e0a5967b",
+      "target_ref": "attack-pattern--28d03a61-6721-5e78-9180-8568afb94860"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--f6cdff93-3866-5936-92db-c855cce943a1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -181277,6 +181391,17 @@
       "relationship_type": "uses",
       "source_ref": "report--e2ea2044-a545-597d-8e18-68b36d8bd7f9",
       "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--fb35aa6c-347a-5bf1-b54b-e8bc5770b5d2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:18:04.000Z",
+      "modified": "2026-11-30T17:18:04.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d50a7141-b476-5ed4-a03d-da108b5625c9",
+      "target_ref": "attack-pattern--bac156b6-bc91-5ec1-bed6-f4b925686559"
     },
     {
       "type": "relationship",
@@ -195499,6 +195624,48 @@
       },
       "x_craftedsignal_cvss_max": 7.4,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0f8fa233-3f5a-5637-b072-57c70641a5e3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:17:32.000Z",
+      "modified": "2026-11-30T17:17:32.000Z",
+      "name": "PowerShell usage of System.Security.Principal.WindowsIdentity.GetCurrent method for user discovery",
+      "description": "## Overview\n\nAdversaries may use the .NET System.Security.Principal.WindowsIdentity.GetCurrent() method via PowerShell to identify the current user context on a compromised endpoint. This activity is a common step in system and network discovery to aid in further exploitation or lateral movement.\n\n## Impact\n\nSuccessful execution allows an attacker to gain insights into the logged-in user, facilitating situational awareness and the targeting of specific accounts for privilege escalation or lateral movement within Active Directory environments.\n\n## Recommendation\n\nDetection engineers should implement telemetry gathering to monitor PowerShell command-line arguments for patterns matching 'System.Security.Principal.WindowsIdentity' or 'GetCurrent()'. Integrate these detections into your SIEM using EDR logs mapped to the Endpoint data model.",
+      "published": "2026-11-30T17:17:32.000Z",
+      "labels": [
+        "discovery",
+        "powershell"
+      ],
+      "object_refs": [
+        "attack-pattern--4086de84-39a5-5e27-92a1-f3847ac6751e",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-getcurrent-powershell-discovery",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-getcurrent-powershell-discovery/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/getcurrent_user_with_powershell.yml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-getcurrent-powershell-discovery",
+      "x_craftedsignal_event_id": "brief-2026-11-30-getcurrent-powershell-discovery",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-getcurrent-powershell-discovery/",
+      "x_craftedsignal_activity_at": "2026-11-30T17:17:32.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -213845,6 +214012,57 @@
       },
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--26cf4b43-bff6-5446-a81b-8b465cd38bcb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:16:25.000Z",
+      "modified": "2026-11-30T17:16:25.000Z",
+      "name": "Detection of Active Directory Password Policy Discovery via PowerShell",
+      "description": "## Overview\n\nThe `Get-ADUserResultantPasswordPolicy` PowerShell cmdlet can be used to obtain the password policy in a Windows domain. Adversaries leverage this to perform situational awareness and Active Directory discovery.\n\n## Attack Chain\n\nAdversaries execute `powershell.exe` or `cmd.exe` containing the `Get-ADUserResultantPasswordPolicy` command-line argument to enumerate domain password policies.\n\n## Impact\n\nDiscovery of domain password policies may assist adversaries in further attacks such as password spraying or brute force attempts by identifying the specific requirements to compromise user accounts.\n\n## Recommendation\n\nDeploy the provided detection rule to your SIEM. Ensure that EDR or logging solutions capture the process GUID, process name, parent process, and complete command-line arguments. Investigate findings to differentiate between legitimate administrative troubleshooting and potential discovery activity.",
+      "published": "2026-11-30T17:16:25.000Z",
+      "labels": [
+        "active-directory",
+        "discovery",
+        "powershell"
+      ],
+      "object_refs": [
+        "attack-pattern--f99cc3db-ed05-5a99-8555-1e5a41f27aad",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-get-aduser-resultant-password-policy",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-get-aduser-resultant-password-policy/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://attack.mitre.org/techniques/T1201/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://docs.microsoft.com/en-us/powershell/module/activedirectory/get-aduserresultantpasswordpolicy?view=windowsserver2019-ps"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/get_aduserresultantpasswordpolicy_with_powershell.yml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-get-aduser-resultant-password-policy",
+      "x_craftedsignal_event_id": "brief-2026-11-30-get-aduser-resultant-password-policy",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-get-aduser-resultant-password-policy/",
+      "x_craftedsignal_activity_at": "2026-11-30T17:16:25.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -264989,6 +265207,53 @@
       "x_craftedsignal_cvss_max": 9.8,
       "x_craftedsignal_epss_max": 0.00162,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--65b8df96-ed8f-5b27-87dc-3cf6e0a5967b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:17:40.000Z",
+      "modified": "2026-11-30T17:17:40.000Z",
+      "name": "PowerShell domain enumeration via PowerView",
+      "description": "## Overview\nThe 'Get-DomainComputer' cmdlet is part of PowerView and is used for domain enumeration and situational awareness. This activity allows attackers to map out the network and identify critical systems.\n\n## Attack Chain\nAdversaries execute 'powershell.exe' with arguments containing 'Get-DomainComputer' to facilitate remote system discovery (MITRE ATT\u0026CK T1018).\n\n## Impact\nIf confirmed malicious, this activity could allow attackers to map out the network, identify critical systems, and plan further attacks, potentially leading to unauthorized access and data exfiltration.\n\n## Recommendation\nTo implement the detection, ingest logs that contain process GUID, process name, parent process, and full command-line executions. Map these logs to the 'Processes' node of the 'Endpoint' data model using the Splunk Common Information Model (CIM) and appropriate Splunk Technology Add-ons. Administrators or power users may trigger false positives when using PowerView for troubleshooting.",
+      "published": "2026-11-30T17:17:40.000Z",
+      "labels": [
+        "active-directory",
+        "discovery",
+        "powershell"
+      ],
+      "object_refs": [
+        "attack-pattern--28d03a61-6721-5e78-9180-8568afb94860",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-getdomaincomputer",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-getdomaincomputer/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://attack.mitre.org/techniques/T1018/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/getdomaincomputer_with_powershell.yml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-getdomaincomputer",
+      "x_craftedsignal_event_id": "brief-2026-11-30-getdomaincomputer",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-getdomaincomputer/",
+      "x_craftedsignal_activity_at": "2026-11-30T17:17:40.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -329293,6 +329558,58 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--b9d81c28-fddd-528a-8bd4-f3f62084787c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:15:46.000Z",
+      "modified": "2026-11-30T17:15:46.000Z",
+      "name": "Endpoint Detection: FSUTIL File Zeroing Activity",
+      "description": "## Overview\nThe 'fsutil' command-line utility can be abused to zero out data within a specific file using the 'setzerodata' parameter. This technique is observed in post-encryption ransomware activity, where actors attempt to cover their tracks by destroying evidence of the malware's path and operations. This action impedes forensic analysis and complicates incident response efforts by removing data.\n\n## Attack Chain\nThis technique is utilized post-encryption to evade detection by erasing the malware's path after the host is encrypted.\n\n## Impact\nIf confirmed malicious, this action hinders forensic investigations and allows attackers to cover their tracks, complicating incident response efforts.\n\n## Recommendation\nMonitor endpoint process execution telemetry for the invocation of 'fsutil.exe' with the 'setzerodata' argument. Implement detection by ingesting logs containing process GUIDs, process names, parent processes, and complete command-line executions. Use the Splunk Common Information Model (CIM) to map logs to the `Processes` node of the `Endpoint` data model.",
+      "published": "2026-11-30T17:15:46.000Z",
+      "labels": [
+        "defense-evasion",
+        "ransomware"
+      ],
+      "object_refs": [
+        "attack-pattern--0856bd82-6dcb-584e-bbac-9f484aa79d34",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--10d92f73-8f68-5d0c-81db-df1f19e85e2d",
+        "threat-actor--b23fad01-b25a-5627-9487-9f6e4e961825"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-fsutil-zeroing",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-fsutil-zeroing/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://app.any.run/tasks/e0ac072d-58c9-4f53-8a3b-3e491c7ac5db/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/fsutil_zeroing_file.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://news.sophos.com/en-us/2020/04/24/lockbit-ransomware-borrows-tricks-to-keep-up-with-revil-and-maze/"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-fsutil-zeroing",
+      "x_craftedsignal_event_id": "brief-2026-11-30-fsutil-zeroing",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-fsutil-zeroing/",
+      "x_craftedsignal_activity_at": "2026-11-30T17:15:46.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "threat",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--ba0d1fba-9f72-5768-9012-479c43380ecb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-10T03:04:17.000Z",
@@ -349377,6 +349694,57 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d50a7141-b476-5ed4-a03d-da108b5625c9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:18:04.000Z",
+      "modified": "2026-11-30T17:18:04.000Z",
+      "name": "Detect PowerShell Get-NetTcpConnection execution",
+      "description": "## Overview\n\nThe `Get-NetTcpConnection` PowerShell cmdlet lists active TCP connections on a system. This analytic detects the execution of `powershell.exe` with the `Get-NetTcpConnection` command using EDR telemetry. \n\n## Attack Chain\n\nAdversaries or Red Teams may use this command to perform network reconnaissance and situational awareness. This activity facilitates the mapping of network connections to aid in lateral movement or further exploitation.\n\n## Impact\n\nIf confirmed malicious, this activity allows attackers to map network connections within a compromised network environment.\n\n## Recommendation\n\nMonitor EDR telemetry for `powershell.exe` command-line arguments containing `Get-NetTcpConnection`. Security teams should review these events, noting that administrators or power users may occasionally perform this action for legitimate system troubleshooting.",
+      "published": "2026-11-30T17:18:04.000Z",
+      "labels": [
+        "discovery",
+        "network-reconnaissance",
+        "powershell"
+      ],
+      "object_refs": [
+        "attack-pattern--bac156b6-bc91-5ec1-bed6-f4b925686559",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-getnettcpconnection-powershell",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-getnettcpconnection-powershell/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://attack.mitre.org/techniques/T1049/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://docs.microsoft.com/en-us/powershell/module/nettcpip/get-nettcpconnection?view=windowsserver2019-ps"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/getnettcpconnection_with_powershell.yml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-getnettcpconnection-powershell",
+      "x_craftedsignal_event_id": "brief-2026-11-30-getnettcpconnection-powershell",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-getnettcpconnection-powershell/",
+      "x_craftedsignal_activity_at": "2026-11-30T17:18:04.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -377824,6 +378192,57 @@
       "x_craftedsignal_revision": 1,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-tttracer-utility/",
       "x_craftedsignal_activity_at": "2026-11-10T02:46:18.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f9b04157-64cf-5175-9464-68a26871c680",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:16:51.000Z",
+      "modified": "2026-11-30T17:16:51.000Z",
+      "name": "Active Directory Domain Trust Reconnaissance via Get-ForestTrust",
+      "description": "## Overview\n\nThe Get-ForestTrust PowerShell cmdlet is a known tool used by adversaries to enumerate Active Directory domain trust information. This activity is a hallmark of internal network reconnaissance, intended to map trust relationships between domains. Mapping these trusts can enable an attacker to identify potential paths for lateral movement and privilege escalation. While often used by administrators, execution by non-administrative users or through suspicious process chains should be scrutinized.\n\n## Impact\n\nSuccessful execution allows an adversary to map the Active Directory environment, identifying trust boundaries that may be exploited to move laterally between domains or elevate privileges. This activity typically precedes broader compromise efforts.\n\n## Recommendation\n\nDetection teams should monitor process execution for command lines containing 'get-foresttrust' initiated via powershell.exe or cmd.exe. Ensure that endpoint logs (such as Sysmon Event ID 1 or Windows Security Event ID 4688) are ingested into the SIEM and mapped to the Endpoint data model. Investigations should prioritize alerts where this command is executed by non-privileged accounts or in unusual user contexts.",
+      "published": "2026-11-30T17:16:51.000Z",
+      "labels": [
+        "active-directory",
+        "powershell",
+        "reconnaissance"
+      ],
+      "object_refs": [
+        "attack-pattern--ab08b055-48d2-5a64-8054-cfdafce97011",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-get-foresttrust",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-get-foresttrust/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/redcanaryco/atomic-red-team/blob/388942adbd9641f4dfdcf079d7efe9a75ec0ac43/atomics/T1482/T1482.yaml#L130"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/get_foresttrust_with_powershell.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://powersploit.readthedocs.io/en/latest/Recon/Get-ForestTrust/"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-get-foresttrust",
+      "x_craftedsignal_event_id": "brief-2026-11-30-get-foresttrust",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-get-foresttrust/",
+      "x_craftedsignal_activity_at": "2026-11-30T17:16:51.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
