@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-11-02-netpbm-heap-overflow
 event_id: brief-2026-11-02-netpbm-heap-overflow
-revision: 3
-activity_at: "2026-11-30T13:35:12Z"
+revision: 4
+activity_at: "2026-11-30T21:04:42Z"
 revision_history:
   - revision: 2
     at: "2026-11-02T15:52:01Z"
@@ -31,11 +31,23 @@ revision_history:
       - updates
     source_urls:
       - https://sploitus.com/exploit?id=07F76C29-1B06-5B2E-A94F-85BE7575509D&utm_source=rss&utm_medium=rss
+  - revision: 4
+    at: "2026-11-30T21:04:42Z"
+    checksum: sha256:7f423ac517d58266369ffc0584cb2c36e90db022303ce3b3157ea46b0947ed4d
+    summary: new product
+    changed_fields:
+      - affected_products
+      - lastmod
+      - poc_references
+      - references
+      - updates
+    source_urls:
+      - https://sploitus.com/exploit?id=D2A2FBC7-D38C-5CC6-9D7A-9B27C36F726D&utm_source=rss&utm_medium=rss
 title: 'Netpbm: Heap-based buffer overflow in sgitopnm (CVE-2026-120431)'
 slug: 2026-11-netpbm-heap-overflow
 description: Netpbm is vulnerable to a heap-based buffer overflow in the sgitopnm utility via crafted SGI image files, potentially allowing for arbitrary code execution.
 date: "2026-11-02T15:48:38Z"
-lastmod: "2026-11-30T13:34:56Z"
+lastmod: "2026-11-30T21:04:03Z"
 type: advisory
 types:
   - advisory
@@ -56,6 +68,7 @@ cpes:
 has_poc: true
 poc_references:
   - https://sploitus.com/exploit?id=07F76C29-1B06-5B2E-A94F-85BE7575509D&utm_source=rss&utm_medium=rss
+  - https://sploitus.com/exploit?id=D2A2FBC7-D38C-5CC6-9D7A-9B27C36F726D&utm_source=rss&utm_medium=rss
 tags:
   - vulnerability
   - remote-code-execution
@@ -133,6 +146,7 @@ references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-120435
   - https://nvd.nist.gov/vuln/detail/CVE-2026-120436
   - https://sploitus.com/exploit?id=07F76C29-1B06-5B2E-A94F-85BE7575509D&utm_source=rss&utm_medium=rss
+  - https://sploitus.com/exploit?id=D2A2FBC7-D38C-5CC6-9D7A-9B27C36F726D&utm_source=rss&utm_medium=rss
 action_plan:
   priority: elevated
   owners:
@@ -193,13 +207,6 @@ action_plan:
       addresses: CVE-2026-120434
       evidence: NVD vulnerability details regarding patched versions
 updates:
-  - at: "2026-11-02T15:48:44Z"
-    level: L2
-    summary: added coverage for Netpbm (< 10.86.51, < 11.02.30, < 11.15.08)
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-120432
   - at: "2026-11-02T15:48:49Z"
     level: L2
     summary: added coverage for Netpbm (< 10.86.51, 11.02.30, 11.15.08)
@@ -228,6 +235,13 @@ updates:
       - sploitus
     source_urls:
       - https://sploitus.com/exploit?id=07F76C29-1B06-5B2E-A94F-85BE7575509D&utm_source=rss&utm_medium=rss
+  - at: "2026-11-30T21:04:03Z"
+    level: L1
+    summary: new product
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=D2A2FBC7-D38C-5CC6-9D7A-9B27C36F726D&utm_source=rss&utm_medium=rss
 ---
 
 ## Overview

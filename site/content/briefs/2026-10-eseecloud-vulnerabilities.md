@@ -1,18 +1,38 @@
 ---
+brief_id: brief-2026-10-eseecloud-vulnerabilities
+event_id: brief-2026-10-eseecloud-vulnerabilities
+revision: 1
+activity_at: "2026-10-15T17:00:33Z"
 title: Critical Vulnerabilities in Guangzhou Juan IoT Technology EseeCloud
 slug: 2026-10-eseecloud-vulnerabilities
 description: Multiple critical vulnerabilities in EseeCloud App and firmware allow remote, unauthenticated attackers to gain device control, perform unauthorized device rebinding, and perform bulk enumeration of registered IoT cameras.
 date: "2026-10-15T17:00:33Z"
+lastmod: "2026-11-30T21:04:26Z"
 type: advisory
 types:
   - advisory
 severities:
   - medium
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: A
+  credibility: "1"
+  rating: A1
+  likelihood: likely
+qa_status:
+  verdict: pass
+  validation_status: Source validated; patch currently unavailable.
 vendors:
   - Guangzhou Juan IoT Technology Co., Ltd.
 products:
-  - EseeCloud App (<=4.9.6)
-  - EseeCloud Firmware (<=4.9.86.0)
+  - EseeCloud App
+  - EseeCloud Firmware
+product_versions:
+  - product: EseeCloud App
+    range: <=4.9.6
+  - product: EseeCloud Firmware
+    range: <=4.9.86.0
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -23,9 +43,37 @@ mitre_ttps:
   - tactic_id: TA0007
     tactic_name: Discovery
     technique_id: T1592
-    technique_name: Gather Victim Org Information
+    technique_name: Gather Victim Host Information
+    subtechnique_id: T1592.001
+    subtechnique_name: Hardware
     evidence: this discrepancy constitutes an enumeration oracle, enabling an attacker to discover registered devices at scale.
     confidence_band: high
+cve_verification:
+  CVE-2026-97858:
+    status: verified
+    source: nvd
+    checked_at: 2026-11-30T21:04:26.487537748Z
+  CVE-2026-105664:
+    status: verified
+    source: nvd
+    checked_at: 2026-11-30T21:04:26.010582778Z
+  CVE-2026-107617:
+    status: verified
+    source: nvd
+    checked_at: 2026-11-30T21:04:26.244751753Z
+cves:
+  - id: CVE-2026-107617
+    cvss: 9.8
+    epss: 0.00601
+    kev_status: "false"
+  - id: CVE-2026-97858
+    cvss: 5.3
+    epss: 0.00438
+    kev_status: "false"
+  - id: CVE-2026-105664
+    cvss: 5.3
+    epss: 0.00468
+    kev_status: "false"
 references:
   - https://www.cisa.gov/news-events/ics-advisories/icsa-26-288-02
   - https://www.cve.org/CVERecord?id=CVE-2026-107617
@@ -56,7 +104,17 @@ action_plan:
       owner: IT Operations
       addresses: CVE-2026-107617, CVE-2026-97858, CVE-2026-105664
       evidence: CISA advisory instruction for unpatched product
+updates:
+  - at: "2026-11-30T21:04:26Z"
+    level: L2
+    summary: added CVE-2026-105664 +2
+    sources:
+      - cisa
+    source_urls:
+      - https://www.cisa.gov/news-events/ics-advisories/icsa-26-288-02
 ---
+
+## Overview
 
 Guangzhou Juan IoT Technology EseeCloud products, including the EseeCloud App (versions <=4.9.6) and EseeCloud Firmware (versions <=4.9.86.0), are affected by three severe vulnerabilities (CVE-2026-107617, CVE-2026-97858, CVE-2026-105664). These flaws expose IP cameras to complete remote compromise. The vulnerabilities include the use of hard-coded credentials, a flaw allowing unauthorized modification of object attributes that enables device rebinding, and an enumeration oracle created by observable response discrepancies. Because the vendor has not responded to CISA coordination attempts, no official patches are currently available. These devices are widely deployed across energy, communications, transportation, financial, and government sectors, presenting a significant risk of large-scale IoT botnet recruitment or unauthorized surveillance.
 
