@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--94ebd358-b62f-500b-8b4e-38e975ab2af1",
+  "id": "bundle--9682613e-f2f8-5d90-8d61-6caf87f9f163",
   "objects": [
     {
       "type": "attack-pattern",
@@ -19174,6 +19174,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--0f52eaa3-64fb-5211-a061-e69c54d1cf11",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--44736004-d275-5b51-bc97-8c2486b3e69c",
+      "target_ref": "vulnerability--6bc8bd93-2dac-5fd7-b7fc-a44baf22447b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--0f574f9f-92d5-5aaf-bfa4-571e303a8913",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -21638,6 +21649,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--12cf7675-f5a3-5f71-9634-a4ab4510c459",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--7a5f0943-ee7e-5a63-aecb-959e19d69a4b",
+      "target_ref": "vulnerability--2bffedf2-a582-5ec9-9db0-38bd1a989391"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--12d02f2c-e3a0-5467-9a2e-1a905d56f5f2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:29:56.000Z",
@@ -23185,6 +23207,17 @@
       "relationship_type": "has",
       "source_ref": "software--85475315-041c-542e-bcae-560f82ce7f95",
       "target_ref": "vulnerability--1361bad9-4bc3-5a05-b376-582f38dd8313"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1564118f-1263-5cb2-83df-f16bd548955e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--54123cd9-2362-5874-adc7-0e4e0ec0a577",
+      "target_ref": "vulnerability--a11f1866-2af8-5be4-bb3a-d4b65d607dec"
     },
     {
       "type": "relationship",
@@ -133893,6 +133926,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--b77d001d-2453-588e-a218-d02040a9e22d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T01:06:46.000Z",
+      "modified": "2026-11-30T01:06:46.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--df26d45d-0ccb-54df-97d1-cbc0754bd0f5",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--b780123b-c291-5559-b639-bf5aad8672c7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -144277,6 +144321,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c6e018c9-cabc-556e-a07b-42d5d94be6b1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T01:07:07.000Z",
+      "modified": "2026-11-30T01:07:07.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--ebfd8b74-d0d3-5884-acbf-71432966873e",
+      "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c6e282a6-0784-56e2-9812-2a618999d2ad",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -149091,6 +149146,17 @@
       "relationship_type": "has",
       "source_ref": "software--7f9281f5-3561-55b4-98ae-0b03926cb885",
       "target_ref": "vulnerability--584b350c-d90f-5cea-ad89-2486bcd4296c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--cda9f831-dad5-5c61-ab67-8154c81b08a6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T01:06:37.000Z",
+      "modified": "2026-11-30T01:06:37.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--92ce7fa1-b360-53d4-a502-3e9a957275eb",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -166860,6 +166926,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--e98333ea-a700-50a9-b516-bd66ab05c767",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--6b78fa5a-5475-5d85-afd0-a6f71e0693a6",
+      "target_ref": "vulnerability--f7d0383b-18fb-5d79-9da8-0db70253bd77"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--e98fcfb4-0790-57fc-95ab-70deee89c5eb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -177097,6 +177174,17 @@
       "relationship_type": "has",
       "source_ref": "software--c8725618-49f3-5ff5-a930-15518d9712fd",
       "target_ref": "vulnerability--c80bd195-2bc5-559b-a71a-9ac2859e9a48"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f83772ad-c089-5d15-adb3-2f0a12018c91",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T01:07:17.000Z",
+      "modified": "2026-11-30T01:07:17.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e0a2bbac-76ea-5698-b3b0-ee40c128a198",
+      "target_ref": "attack-pattern--a22493f4-a6a9-597f-b1fe-78e2c4e61694"
     },
     {
       "type": "relationship",
@@ -294847,6 +294935,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--92ce7fa1-b360-53d4-a502-3e9a957275eb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T01:06:37.000Z",
+      "modified": "2026-11-30T01:06:37.000Z",
+      "name": "Umami: SQL injection in Reports API (CVE-2026-138445)",
+      "description": "## Overview\nUmami through 3.5.0 contains an SQL injection vulnerability in its Reports API. The flaw exists because the application's 'getFilterQuery' function concatenates an unquoted 'prefix' field from object filters directly into PostgreSQL WHERE clauses. This vulnerability is reachable by authenticated users and share token holders.\n\n## Impact\nSuccessful exploitation allows attackers to perform unauthorized data exfiltration or modification of database contents beyond the scope of the requested website.\n\n## Recommendation\n- Restrict access to the Reports API endpoints (under /api/reports/) to trusted users only until a patch is applied.\n- Monitor access logs for anomalous requests to /api/reports/ that contain unexpected characters or SQL syntax in filter parameters.\n- No official fix is documented in the primary evidence as of this writing; maintain monitoring and check the vendor repository for security updates.",
+      "published": "2026-11-30T01:06:37.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--44736004-d275-5b51-bc97-8c2486b3e69c",
+        "vulnerability--6bc8bd93-2dac-5fd7-b7fc-a44baf22447b"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-umami-sql-injection-cve-2026-138445",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-umami-sql-injection-cve-2026-138445/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138445"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138445"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-umami-sql-injection-cve-2026-138445",
+      "x_craftedsignal_event_id": "brief-2026-11-30-umami-sql-injection-cve-2026-138445",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-umami-sql-injection-cve-2026-138445/",
+      "x_craftedsignal_activity_at": "2026-11-30T01:06:37.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--92faba5f-2b10-5812-9840-89896de459bc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-13T14:00:28.000Z",
@@ -353119,6 +353252,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--df26d45d-0ccb-54df-97d1-cbc0754bd0f5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T01:06:46.000Z",
+      "modified": "2026-11-30T01:06:46.000Z",
+      "name": "GopeedLab Gopeed: Server-side request forgery (CVE-2026-138331)",
+      "description": "## Overview\nA server-side request forgery (SSRF) vulnerability exists in the Web Proxy Endpoint component of GopeedLab Gopeed. The issue originates in the DoProxy function located in pkg/rest/api.go. By manipulating the X-Target-Uri argument, a remote attacker can influence the application to perform requests to unintended destinations.\n\n## Impact\nSuccessful exploitation allows a remote attacker to conduct server-side request forgery. This can potentially lead to unauthorized access to internal resources or services otherwise inaccessible to the attacker.\n\n## Recommendation\nUpgrade Gopeed to version 2.0.0-beta.4 or later. The vendor has provided a patch referenced by commit hash 4214765d3966e72e1315b8d78eca23d47fe36a27 to address this vulnerability.",
+      "published": "2026-11-30T01:06:46.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--6b78fa5a-5475-5d85-afd0-a6f71e0693a6",
+        "vulnerability--f7d0383b-18fb-5d79-9da8-0db70253bd77"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-gopeed-ssrf-cve-2026-138331",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-gopeed-ssrf-cve-2026-138331/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138331"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138331"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-gopeed-ssrf-cve-2026-138331",
+      "x_craftedsignal_event_id": "brief-2026-11-30-gopeed-ssrf-cve-2026-138331",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-gopeed-ssrf-cve-2026-138331/",
+      "x_craftedsignal_activity_at": "2026-11-30T01:06:46.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--df343505-e01f-599d-853c-96bf81e8a787",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-06T15:40:08.000Z",
@@ -354249,6 +354427,51 @@
       },
       "x_craftedsignal_cvss_max": 8.5,
       "x_craftedsignal_epss_max": 0.003,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e0a2bbac-76ea-5698-b3b0-ee40c128a198",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T01:07:17.000Z",
+      "modified": "2026-11-30T01:07:17.000Z",
+      "name": "cshum imagor path traversal (CVE-2026-138335)",
+      "description": "## Overview\nA path traversal vulnerability has been identified in cshum imagor, specifically within the Path function of the storage/filestorage/filestorage.go file. This vulnerability affects all versions up to and including 1.9.12. The flaw enables a remote attacker to manipulate file paths, potentially leading to unauthorized access to files on the host system. The issue is resolved in version 1.9.13.\n\n## Impact\nSuccessful exploitation allows remote attackers to perform path traversal to access files outside the intended storage directory, potentially exposing sensitive data.\n\n## Recommendation\n- Upgrade imagor to version 1.9.13 or later immediately to address the identified flaw.\n- Review access logs and monitor for directory traversal patterns targeting the storage component.",
+      "published": "2026-11-30T01:07:17.000Z",
+      "object_refs": [
+        "attack-pattern--a22493f4-a6a9-597f-b1fe-78e2c4e61694",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--7a5f0943-ee7e-5a63-aecb-959e19d69a4b",
+        "vulnerability--2bffedf2-a582-5ec9-9db0-38bd1a989391"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-imagor-path-traversal-cve-2026-138335",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-imagor-path-traversal-cve-2026-138335/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138335"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138335"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-imagor-path-traversal-cve-2026-138335",
+      "x_craftedsignal_event_id": "brief-2026-11-30-imagor-path-traversal-cve-2026-138335",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-imagor-path-traversal-cve-2026-138335/",
+      "x_craftedsignal_activity_at": "2026-11-30T01:07:17.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -362336,6 +362559,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ebfd8b74-d0d3-5884-acbf-71432966873e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T01:07:07.000Z",
+      "modified": "2026-11-30T01:07:07.000Z",
+      "name": "CederGroupHub CHGNet: Insecure deserialization arbitrary code execution (CVE-2026-138444)",
+      "description": "## Overview\nCHGNet versions through 0.4.2 contain an insecure deserialization vulnerability in the CHGNet.from_file() method. The function calls torch.load() with weights_only=False, which allows an attacker to execute arbitrary code by supplying a crafted .pth.tar model file containing a pickle __reduce__ gadget. The code executes with the privileges of the user running the application.\n\n## Impact\nSuccessful exploitation allows for arbitrary code execution on the system where the CHGNet model file is loaded. This vulnerability requires user interaction, specifically the loading of a malicious model file.\n\n## Recommendation\nThere is currently no known fixed release for this vulnerability. Security teams should prioritize identifying systems using CHGNet in versions 0.4.2 and earlier. Avoid loading untrusted .pth.tar model files from external or unverified sources until a vendor patch is released. Monitor file access logs for interactions with .pth.tar files by applications utilizing the CHGNet library.",
+      "published": "2026-11-30T01:07:07.000Z",
+      "object_refs": [
+        "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--54123cd9-2362-5874-adc7-0e4e0ec0a577",
+        "vulnerability--a11f1866-2af8-5be4-bb3a-d4b65d607dec"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-chgnet-deserialization-cve-2026-138444",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-chgnet-deserialization-cve-2026-138444/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138444"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138444"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-chgnet-deserialization-cve-2026-138444",
+      "x_craftedsignal_event_id": "brief-2026-11-30-chgnet-deserialization-cve-2026-138444",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-chgnet-deserialization-cve-2026-138444/",
+      "x_craftedsignal_activity_at": "2026-11-30T01:07:07.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -385416,6 +385684,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--44736004-d275-5b51-bc97-8c2486b3e69c",
+      "name": "umami (\u003c= 3.5.0)",
+      "vendor": "umami-software"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--4481c3fe-76ea-5a83-99e3-a8f4f78b2d6a",
       "name": "Relion Protection Relays RBX615 (1.0, 2.0)",
       "vendor": "ABB"
@@ -387422,6 +387697,13 @@
       "spec_version": "2.1",
       "id": "software--540aaf2e-7d84-50a7-b5c5-896afa335563",
       "name": "@ohif/extension-dicom-pdf (vulnerable: \u003e= 3.13.0-beta.0, \u003c 3.13.10)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--54123cd9-2362-5874-adc7-0e4e0ec0a577",
+      "name": "chgnet (\u003c= 0.4.2)",
+      "vendor": "CederGroupHub"
     },
     {
       "type": "software",
@@ -390132,6 +390414,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--6b78fa5a-5475-5d85-afd0-a6f71e0693a6",
+      "name": "Gopeed (\u003c= 2.0.0-beta.3)",
+      "vendor": "GopeedLab"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--6b83f809-777b-5b81-89a1-cc744edc4e92",
       "name": "FortiSandbox Cloud (5.0.4-5.0.5)",
       "vendor": "Fortinet"
@@ -391806,6 +392095,13 @@
       "id": "software--7a3f2c4a-33f4-52ab-802a-c434c7ce7d52",
       "name": "Media Server (\u003e= 2.2.0-3324, \u003c 2.2.0-3325)",
       "vendor": "Synology"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--7a5f0943-ee7e-5a63-aecb-959e19d69a4b",
+      "name": "imagor (\u003c= 1.9.12)",
+      "vendor": "cshum"
     },
     {
       "type": "software",
@@ -422741,6 +423037,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--2bffedf2-a582-5ec9-9db0-38bd1a989391",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138335",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138335",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138335"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--2c0799b4-7b88-5a19-b0ef-6668d7afa2a1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -442677,6 +442989,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--6bc8bd93-2dac-5fd7-b7fc-a44baf22447b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138445",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138445",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138445"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--6bcc8e59-b5cd-554a-b38b-e705dba43028",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -461151,6 +461479,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-96571",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96571"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--a11f1866-2af8-5be4-bb3a-d4b65d607dec",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138444",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138444",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138444"
         }
       ]
     },
@@ -490671,6 +491015,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-126243",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126243"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f7d0383b-18fb-5d79-9da8-0db70253bd77",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138331",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138331",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138331"
         }
       ]
     },
