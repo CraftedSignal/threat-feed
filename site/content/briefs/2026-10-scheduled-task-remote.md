@@ -1,18 +1,51 @@
 ---
+brief_id: brief-2026-10-scheduled-task-remote
+event_id: brief-2026-10-scheduled-task-remote
+revision: 2
+activity_at: "2026-11-30T17:42:59Z"
+revision_history:
+  - revision: 2
+    at: "2026-11-30T17:42:59Z"
+    checksum: sha256:eb9fad4876eaa066c7a9d04971e8fa8ecddb30a83d4aeaa5066e1febf8bb9c57
+    summary: new product
+    changed_fields:
+      - affected_products
+      - affected_vendors
+      - lastmod
+      - references
+      - ttps
+      - updates
+    source_urls:
+      - https://github.com/splunk/security_content/blob/main/detections/endpoint/scheduled_task_initiation_on_remote_endpoint.yml
 title: Detection of Remote Scheduled Task Initiation via Schtasks
 slug: 2026-10-scheduled-task-remote
 description: This brief describes the detection of adversaries abusing 'schtasks.exe' for lateral movement and remote code execution by triggering scheduled tasks on remote Windows endpoints.
 date: "2026-10-12T17:58:14Z"
+lastmod: "2026-11-30T17:39:54Z"
 type: advisory
 types:
   - advisory
 severities:
   - medium
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: A
+  credibility: "1"
+  rating: A1
+  likelihood: likely
+qa_status:
+  verdict: pass
+  validation_status: Test defined, requires environment validation.
 tags:
   - lateral-movement
   - execution
   - living-off-the-land
   - windows
+vendors:
+  - Microsoft
+products:
+  - Windows
 affected_os:
   - Windows
 mitre_ttps:
@@ -20,8 +53,12 @@ mitre_ttps:
     tactic_name: Lateral Movement
     technique_id: T1053
     technique_name: Scheduled Task/Job
+    subtechnique_id: T1053.005
+    subtechnique_name: Scheduled Task
     evidence: Adversaries often abuse Task Scheduler for lateral movement and remote code execution.
     confidence_band: high
+references:
+  - https://github.com/splunk/security_content/blob/main/detections/endpoint/scheduled_task_initiation_on_remote_endpoint.yml
 rules:
   - title: Detect Remote Scheduled Task Initiation via Schtasks
     description: Detects the use of 'schtasks.exe' with the /S and /run flags to trigger a scheduled task on a remote endpoint, often used for lateral movement.
@@ -60,7 +97,17 @@ action_plan:
       owner: IT Operations
       addresses: T1053.005
       evidence: Restricting administrative execution is a standard hardening practice.
+updates:
+  - at: "2026-11-30T17:39:54Z"
+    level: L1
+    summary: new product
+    sources:
+      - splunk-escu
+    source_urls:
+      - https://github.com/splunk/security_content/blob/main/detections/endpoint/scheduled_task_initiation_on_remote_endpoint.yml
 ---
+
+## Overview
 
 Adversaries frequently abuse the Windows Task Scheduler as a living-off-the-land technique to facilitate lateral movement and achieve remote code execution within a compromised network. By leveraging the built-in 'schtasks.exe' utility, threat actors can trigger existing scheduled tasks on remote systems, often bypassing traditional perimeter defenses. This activity is a hallmark of post-exploitation operations, including those attributed to ransomware groups and state-sponsored actors who prioritize stealthy, built-in system administration tools to maintain access and execute malicious payloads across an enterprise environment. Detection engineering teams must focus on monitoring process execution telemetry for command lines that indicate remote task interaction to identify and contain such movement early in the attack lifecycle.
 

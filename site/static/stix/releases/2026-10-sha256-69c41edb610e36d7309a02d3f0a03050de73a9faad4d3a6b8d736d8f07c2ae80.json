@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--965f478d-acae-575b-8ff0-791c67dd306a",
+  "id": "bundle--cc9eb96a-dc7f-5af1-9b0d-f5fbc26aa7a8",
   "objects": [
     {
       "type": "attack-pattern",
@@ -25450,6 +25450,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3ff4b88c-75b4-5e63-ae45-d55c73267d53",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-10-12T17:58:14.000Z",
+      "modified": "2026-11-30T17:42:59.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--6796a816-9e2e-5b5c-873e-d0a3b51e73fc",
+      "target_ref": "attack-pattern--a2f453e0-8216-50b7-a1a2-5a6d2469e9e1"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--400fb06d-1c46-5713-98a3-ace68e453c66",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -39977,17 +39988,6 @@
       "relationship_type": "has",
       "source_ref": "software--3599a35d-c908-5fae-89ce-fdbaf8656e98",
       "target_ref": "vulnerability--405baa7b-f78d-52ac-bb6b-472edd5e43ef"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--6d49a44e-8fcb-54a9-b9f0-8e70c6573e00",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-12T17:58:14.000Z",
-      "modified": "2026-10-12T17:58:14.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--6796a816-9e2e-5b5c-873e-d0a3b51e73fc",
-      "target_ref": "attack-pattern--5e05d029-d159-5289-9f03-3641066e4011"
     },
     {
       "type": "relationship",
@@ -132095,7 +132095,7 @@
       "id": "report--6796a816-9e2e-5b5c-873e-d0a3b51e73fc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-10-12T17:58:14.000Z",
-      "modified": "2026-10-12T17:58:14.000Z",
+      "modified": "2026-11-30T17:42:59.000Z",
       "name": "Detection of Remote Scheduled Task Initiation via Schtasks",
       "description": "## Overview\n\nAdversaries frequently abuse the Windows Task Scheduler as a living-off-the-land technique to facilitate lateral movement and achieve remote code execution within a compromised network. By leveraging the built-in 'schtasks.exe' utility, threat actors can trigger existing scheduled tasks on remote systems, often bypassing traditional perimeter defenses. This activity is a hallmark of post-exploitation operations, including those attributed to ransomware groups and state-sponsored actors who prioritize stealthy, built-in system administration tools to maintain access and execute malicious payloads across an enterprise environment. Detection engineering teams must focus on monitoring process execution telemetry for command lines that indicate remote task interaction to identify and contain such movement early in the attack lifecycle.\n\n## Attack Chain\n\n1. Attacker gains initial access to a workstation or server via phishing, exploit, or credential theft.\n2. Attacker performs internal reconnaissance to identify high-value targets or domain-joined workstations.\n3. Attacker uses compromised credentials to authenticate to a remote system over SMB or WinRM.\n4. Attacker identifies a persistent scheduled task on the remote system to abuse or creates a new one.\n5. Attacker executes 'schtasks.exe /S \u0026lt;remote_host\u003e /run /TN \u0026lt;task_name\u003e' to invoke the task remotely.\n6. The remote host executes the command defined in the task, resulting in remote code execution (RCE).\n7. Attacker leverages this RCE to deploy secondary payloads, exfiltrate data, or move laterally to further systems.\n\n## Impact\n\nSuccessful abuse of remote scheduled tasks allows an attacker to execute arbitrary code with the privileges associated with the task. This facilitates lateral movement, privilege escalation, and persistence across the Windows domain. If left undetected, this technique can lead to full domain compromise, large-scale ransomware deployment, or long-term covert data exfiltration.\n\n## Recommendation\n\n* Deploy the Sigma rule provided in this brief to detect remote task initiation attempts across your Windows server and workstation fleet.\n* Enable Sysmon Event ID 1 or Windows Event ID 4688 to capture comprehensive process creation command-line logs.\n* Map all process execution logs to the CIM 'Processes' data model to ensure detection logic functions correctly.\n* Investigate occurrences of 'schtasks.exe' connecting to remote endpoints; tune alerts to identify deviations from known administrative service accounts.\n",
       "published": "2026-10-12T17:58:14.000Z",
@@ -132106,22 +132106,27 @@
         "windows"
       ],
       "object_refs": [
-        "attack-pattern--5e05d029-d159-5289-9f03-3641066e4011",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+        "attack-pattern--a2f453e0-8216-50b7-a1a2-5a6d2469e9e1",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--10d92f73-8f68-5d0c-81db-df1f19e85e2d"
       ],
       "external_references": [
         {
           "source_name": "craftedsignal",
           "external_id": "brief-2026-10-scheduled-task-remote",
           "url": "https://feed.craftedsignal.io/briefs/2026-10-scheduled-task-remote/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/scheduled_task_initiation_on_remote_endpoint.yml"
         }
       ],
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-10-scheduled-task-remote",
       "x_craftedsignal_event_id": "brief-2026-10-scheduled-task-remote",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-10-scheduled-task-remote/",
-      "x_craftedsignal_activity_at": "2026-10-12T17:58:14.000Z",
+      "x_craftedsignal_activity_at": "2026-11-30T17:42:59.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
