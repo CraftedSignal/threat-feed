@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--834d9c88-efb4-5c0c-84bf-d55f6bbbc38c",
+  "id": "bundle--83ef23cd-58c9-5081-a49c-2f854186d3fe",
   "objects": [
     {
       "type": "attack-pattern",
@@ -12101,6 +12101,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--0568eb5c-0ae4-582e-a8d3-6d3806f541b5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:09:42.000Z",
+      "modified": "2026-11-30T18:09:42.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--eb313940-d96c-55d0-95a6-446ea3920b4d",
+      "target_ref": "attack-pattern--a2f453e0-8216-50b7-a1a2-5a6d2469e9e1"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--056b4299-785d-55af-b5e6-c2688cdb589b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -14286,6 +14297,17 @@
       "relationship_type": "has",
       "source_ref": "software--d013920f-a14a-58d4-92a3-b6eded24550b",
       "target_ref": "vulnerability--46f69ca9-67e1-5ed0-a944-3fd253e002d4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--080eb219-ec69-547a-800b-122d5f7746b2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:08:54.000Z",
+      "modified": "2026-11-30T18:08:54.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e19f6ff9-056d-5de8-947b-cd2655a0c2cd",
+      "target_ref": "attack-pattern--2738ae9d-0b9b-504f-83cc-489247954b8f"
     },
     {
       "type": "relationship",
@@ -24263,6 +24285,17 @@
       "relationship_type": "has",
       "source_ref": "software--265d06bb-dd04-59eb-89a6-9d90ce87c30a",
       "target_ref": "vulnerability--9a0d64c7-cce4-53db-8d22-27e96e90803a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1618b1c8-6229-5f53-86bc-f041de308fae",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:09:13.000Z",
+      "modified": "2026-11-30T18:09:13.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--aaa1e42f-97df-59fa-9e65-ca4ff211a2ec",
+      "target_ref": "attack-pattern--3f9163d1-482c-5aeb-b396-d70a5cf9d27b"
     },
     {
       "type": "relationship",
@@ -101428,6 +101461,17 @@
       "relationship_type": "has",
       "source_ref": "software--d5afe796-a0f6-5615-8be2-774b4409c7cc",
       "target_ref": "vulnerability--476ed0af-1d14-5177-a800-252f218cc66d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--85046adc-70a9-511e-a073-083e55e9bd91",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:08:17.000Z",
+      "modified": "2026-11-30T18:08:17.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--34145ce8-cce2-5e82-b4e2-a5b2d6571a0c",
+      "target_ref": "attack-pattern--af8a173c-24c5-549d-93d6-e942357a5af7"
     },
     {
       "type": "relationship",
@@ -225442,6 +225486,53 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--34145ce8-cce2-5e82-b4e2-a5b2d6571a0c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:08:17.000Z",
+      "modified": "2026-11-30T18:08:17.000Z",
+      "name": "Windows Devtunnels Execution",
+      "description": "## Overview\nMicrosoft Devtunnels is a feature within Visual Studio that allows developers to expose their local development environment to the internet via secure, temporary tunnels, enabling external access for testing webhooks, APIs, and other services. While designed for legitimate development purposes, an attacker could exploit this feature to expose a compromised system or service to the internet, creating a covert communication channel that bypasses network security measures.\n\n## Attack Chain\nBy using Dev Tunnels, the attacker can establish a remote connection to the compromised environment, facilitate data exfiltration, or maintain command-and-control communications while avoiding detection by blending their activities with legitimate development traffic.\n\n## Impact\nMisuse of this feature may enable attackers to maintain remote access to a compromised environment, facilitate data exfiltration, or maintain command-and-control communications.\n\n## Recommendation\nDetection teams should monitor for the execution of Microsoft devtunnels.exe or the loading of devtunnel.dll. As some legitimate developers may use Microsoft Devtunnels for testing and debugging, it is recommended to filter alerts for approved development environments and users.",
+      "published": "2026-11-30T18:08:17.000Z",
+      "labels": [
+        "command-and-control",
+        "endpoint"
+      ],
+      "object_refs": [
+        "attack-pattern--af8a173c-24c5-549d-93d6-e942357a5af7",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--9bbc2c45-7a03-5df3-83cc-2f3385491959"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-devtunnels-execution",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-devtunnels-execution/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://blueteamops.medium.com/detecting-dev-tunnels-16f0994dc3e2"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_devtunnels_execution.yml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-devtunnels-execution",
+      "x_craftedsignal_event_id": "brief-2026-11-30-devtunnels-execution",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-devtunnels-execution/",
+      "x_craftedsignal_activity_at": "2026-11-30T18:08:17.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--34244950-baec-5719-9bb1-4ef51e81a141",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-10T18:28:11.000Z",
@@ -319228,6 +319319,49 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--aaa1e42f-97df-59fa-9e65-ca4ff211a2ec",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:09:13.000Z",
+      "modified": "2026-11-30T18:09:13.000Z",
+      "name": "Windows DISM: PowerShell Web Access Feature Enablement",
+      "description": "## Overview\n\nThe Deployment Image Servicing and Management (DISM) tool can be abused to enable the 'WindowsPowerShellWebAccess' feature. Enabling this feature via the command line can facilitate remote PowerShell command execution, potentially providing attackers with unauthorized access to a system. This detection monitors for process execution of 'dism.exe' using specific arguments to enable this feature.\n\n## Impact\n\nIf confirmed malicious, enabling PowerShell Web Access provides an attacker with a remote access vector, which can lead to further exploitation, system compromise, or network lateral movement.\n\n## Recommendation\n\nMonitor process creation logs for 'dism.exe' execution with arguments enabling the 'WindowsPowerShellWebAccess' feature. Ensure EDR logs include process command-line arguments and parent process metadata for investigation. Filter legitimate administrative activity where DISM is used for authorized system feature management.",
+      "published": "2026-11-30T18:09:13.000Z",
+      "object_refs": [
+        "attack-pattern--3f9163d1-482c-5aeb-b396-d70a5cf9d27b",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--10d92f73-8f68-5d0c-81db-df1f19e85e2d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-dism-powershell-web-access",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-dism-powershell-web-access/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_dism_install_powershell_web_access.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-241a"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-dism-powershell-web-access",
+      "x_craftedsignal_event_id": "brief-2026-11-30-dism-powershell-web-access",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-dism-powershell-web-access/",
+      "x_craftedsignal_activity_at": "2026-11-30T18:09:13.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--aab15319-ed29-59fb-b755-70a0e4133c4b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-12T18:45:08.000Z",
@@ -361143,6 +361277,54 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e19f6ff9-056d-5de8-947b-cd2655a0c2cd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:08:54.000Z",
+      "modified": "2026-11-30T18:08:54.000Z",
+      "name": "Microsoft Windows DiskShadow proxy execution",
+      "description": "## Overview\n\nDiskShadow.exe is a legitimate Windows utility intended for volume shadow copy operations. Adversaries can misuse its scripting mode, invoked via '-s' or '/s' flags, to execute arbitrary unsigned code. As a signed system binary, its use for proxy execution allows for potential detection evasion.\n\n## Attack Chain\n\nAdversaries invoke DiskShadow.exe with the scripting flag ('-s' or '/s') to execute scripts containing arbitrary commands.\n\n## Impact\n\nMisuse of DiskShadow for proxy execution can lead to unauthorized code execution, potentially compromising the system and enabling further malicious activities.\n\n## Recommendation\n\nMonitor command-line executions for DiskShadow.exe in scripting mode. Administrators using DiskShadow for legitimate backup operations should establish baselines to filter false positives.",
+      "published": "2026-11-30T18:08:54.000Z",
+      "labels": [
+        "endpoint",
+        "living-off-the-land",
+        "proxy-execution"
+      ],
+      "object_refs": [
+        "attack-pattern--2738ae9d-0b9b-504f-83cc-489247954b8f",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--10d92f73-8f68-5d0c-81db-df1f19e85e2d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-diskshadow-proxy",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-diskshadow-proxy/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://bohops.com/2018/03/26/diskshadow-the-return-of-vss-evasion-persistence-and-active-directory-database-extraction/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_diskshadow_proxy_execution.yml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-diskshadow-proxy",
+      "x_craftedsignal_event_id": "brief-2026-11-30-diskshadow-proxy",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-diskshadow-proxy/",
+      "x_craftedsignal_activity_at": "2026-11-30T18:08:54.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e1bc3e80-2ef9-54aa-964e-7518ba15951f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-19T01:27:06.000Z",
@@ -368483,6 +368665,61 @@
       },
       "x_craftedsignal_epss_max": 0.01459,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--eb313940-d96c-55d0-95a6-446ea3920b4d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:09:42.000Z",
+      "modified": "2026-11-30T18:09:42.000Z",
+      "name": "Microsoft Windows: EnableAt registry modification for scheduled task persistence",
+      "description": "## Overview\n\nSecurity teams should monitor for the creation of a new DWORD value named \"EnableAt\" in the registry path \"HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\Configuration\". This modification enables the use of at.exe or WMI Win32_ScheduledJob commands to add scheduled tasks on a Windows endpoint. This activity is significant because it may indicate that an attacker is enabling the ability to schedule tasks.\n\n## Attack Chain\n\n- T1053.005 (Scheduled Task/Job): The registry modification enables the use of at.exe or WMI Win32_ScheduledJob commands to add scheduled tasks.\n\n## Impact\n\nIf confirmed malicious, this could allow persistent code execution on the system.\n\n## Recommendation\n\n- Deploy the provided detection logic to monitor registry events for the EnableAt value creation. \n- Ensure the latest CIM App 4.20 or higher is installed and the latest TA for the endpoint product is configured to ingest registry event data.",
+      "published": "2026-11-30T18:09:42.000Z",
+      "labels": [
+        "execution",
+        "persistence",
+        "registry",
+        "windows"
+      ],
+      "object_refs": [
+        "attack-pattern--a2f453e0-8216-50b7-a1a2-5a6d2469e9e1",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1edfeb55-27e1-5902-b73a-a579755e07c3",
+        "software--9387fe0f-6725-5207-9634-e0b85646932a",
+        "software--e2b5646e-b488-50fe-bd79-8ffd4e160216"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-windows-scheduledjob-registry",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-windows-scheduledjob-registry/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_enable_win32_scheduledjob_via_registry.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://learn.microsoft.com/en-us/windows/win32/cimwin32prov/win32-scheduledjob"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://securityonline.info/wmiexec-regout-get-outputdata-response-from-registry/"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-windows-scheduledjob-registry",
+      "x_craftedsignal_event_id": "brief-2026-11-30-windows-scheduledjob-registry",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-windows-scheduledjob-registry/",
+      "x_craftedsignal_activity_at": "2026-11-30T18:09:42.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -403314,6 +403551,12 @@
       "id": "software--9bb3d7ca-01a1-530c-a555-b999731d5812",
       "name": "cmd/go (\u003e= 1.27.0-0, \u003c 1.27.4)",
       "vendor": "Go toolchain"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--9bbc2c45-7a03-5df3-83cc-2f3385491959",
+      "name": "Microsoft Devtunnels"
     },
     {
       "type": "software",

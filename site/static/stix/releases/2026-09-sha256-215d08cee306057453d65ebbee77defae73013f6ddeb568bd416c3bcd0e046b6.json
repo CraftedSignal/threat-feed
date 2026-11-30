@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--82ec1b23-107b-5d13-8dc2-12577ac68ada",
+  "id": "bundle--28d5c338-bd3d-5974-8d75-cb7d547d76ab",
   "objects": [
     {
       "type": "attack-pattern",
@@ -3347,19 +3347,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--2f7e8391-2841-56ff-892d-b5f41afe71a7",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T18:11:12.000Z",
-      "modified": "2026-09-01T18:11:12.000Z",
-      "name": "domain: dontpad.com",
-      "description": "Exfiltration point for stolen cloud secrets",
-      "pattern": "[domain-name:value = 'dontpad.com']",
-      "pattern_type": "stix",
-      "valid_from": "2026-09-01T18:11:12.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--303ecc04-16a5-5894-9897-b2f33730be54",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-02T18:24:08.000Z",
@@ -5514,17 +5501,6 @@
       "relationship_type": "uses",
       "source_ref": "report--0f71e488-36be-54ed-918e-5d8a7499aa41",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--01cbaa3e-6a4f-5bf9-be8e-b3c65606a23e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T18:11:12.000Z",
-      "modified": "2026-09-01T18:11:12.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--7b2172fc-3dbc-54fb-b9fd-e0827f5ca6d0",
-      "target_ref": "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c"
     },
     {
       "type": "relationship",
@@ -8400,17 +8376,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--1394f2b4-7e1f-5866-b03f-1011dc88a036",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T18:11:12.000Z",
-      "modified": "2026-09-01T18:11:12.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--7b2172fc-3dbc-54fb-b9fd-e0827f5ca6d0",
-      "target_ref": "indicator--2f7e8391-2841-56ff-892d-b5f41afe71a7"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--139866af-af12-5ca9-ac64-21a6282b22d3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -9540,17 +9505,6 @@
       "relationship_type": "has",
       "source_ref": "software--594b5448-2178-509f-96bb-ee877a9f7297",
       "target_ref": "vulnerability--27234894-0a89-54a6-a224-066a7f66df06"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--1a032e99-6d5f-5175-86f4-a031fd9eb626",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T18:11:12.000Z",
-      "modified": "2026-09-01T18:11:12.000Z",
-      "relationship_type": "attributed-to",
-      "source_ref": "report--7b2172fc-3dbc-54fb-b9fd-e0827f5ca6d0",
-      "target_ref": "threat-actor--6a9a675c-118c-54e3-8dcb-71de7a02ffd0"
     },
     {
       "type": "relationship",
@@ -35636,17 +35590,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--afc1f1f8-9e73-590a-8ed0-e8a7dafed390",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T18:11:12.000Z",
-      "modified": "2026-09-01T18:11:12.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--7b2172fc-3dbc-54fb-b9fd-e0827f5ca6d0",
-      "target_ref": "attack-pattern--d1ec9446-7c7c-5d3e-a3f5-88355568dcdf"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--afdbbb70-3d7c-5906-ac8a-e7ed5c00e5a3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -42727,17 +42670,6 @@
       "relationship_type": "has",
       "source_ref": "software--7e7aae68-38f2-5baa-a509-40dbaa5e41e3",
       "target_ref": "vulnerability--237bf291-ee4b-584a-afe9-18a0998918ec"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--d867be60-a9fd-53d6-8c17-84c759646876",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T18:11:12.000Z",
-      "modified": "2026-09-01T18:11:12.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--7b2172fc-3dbc-54fb-b9fd-e0827f5ca6d0",
-      "target_ref": "attack-pattern--c70a2e65-c065-55f2-9e9e-0ff6d591826b"
     },
     {
       "type": "relationship",
@@ -82547,54 +82479,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--7b2172fc-3dbc-54fb-b9fd-e0827f5ca6d0",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-01T18:11:12.000Z",
-      "modified": "2026-09-01T18:11:12.000Z",
-      "name": "Breeze Comet Targeting Brazilian Financial Systems",
-      "description": "## Overview\n\nBreeze Comet (formerly tracked as UNC5669) is a financially motivated threat actor that has been targeting Brazilian financial services, retail, and e-commerce organizations since 2024. The group specializes in gaining unauthorized access to internal payment systems, including Pix, STR, and Boleto, to conduct fraudulent transfers. By leveraging a custom malware suite and LLM-assisted development, they maintain persistent access to core financial API infrastructure. Their operation requires compromising mTLS credentials and Active Directory environments to manipulate transactional flows. The group's toolkit includes backdoors such as LIGHTPAINT, MILDFROST, KICKPLATE, and BOATBEAM, alongside the COBALTSPIN routing malware. The actor's capability to move laterally through boundary firewalls and their focus on core payment switches represents a significant escalation in regional cybercrime maturity.\n\n## Attack Chain\n\n1. Initial access via password spraying or social engineering (voice calls/WhatsApp) to trick users into installing RMM tools like AnyDesk.\n2. Exploitation of vulnerable JBoss AS servers to upload web shells for secondary payload delivery.\n3. Internal reconnaissance using tools such as ADRecon, ADVipscan, and the custom REALBREEZE LDAP brute-forcing utility.\n4. Lateral movement initiated via unauthorized RDP sessions and execution of commands via SMB network shares.\n5. Deployment of the Rust-based COBALTSPIN malware to establish a reverse SOCKS5 proxy over WebSocket connections for secure C2 communication.\n6. Persistence establishment using malicious Kubernetes pods, SoftEther VPN, or custom backdoors like KICKPLATE (impersonating Windows Update Health Tools).\n7. Execution of fraudulent transactions using compromised mTLS credentials and privileged access to financial APIs.\n8. Anti-forensics activity involving clearing event logs and deleting temporary directories.\n\n## Impact\n\nBreeze Comet has successfully conducted heists of assets worth tens of thousands of U.S. dollars. By directly targeting core financial infrastructure and payment switches, the actor poses a systemic risk to the operational integrity of Brazilian payment systems. The compromise of privileged financial API access allows for the execution of large-scale fraudulent transactions, which can result in significant financial loss, regulatory penalties, and reputational damage to affected fintech and banking entities.\n\n## Recommendation\n\n* Deploy detection for COBALTSPIN network patterns (reverse SOCKS5 proxies over WebSockets) at the network egress.\n* Audit and restrict administrative access to internal payment APIs and mTLS credentials, ensuring robust monitoring of authenticated transactional orders.\n* Implement strict control over the use of RMM tools like AnyDesk; block associated outbound connections if not explicitly required by business functions.\n* Monitor for suspicious use of LDAP/Active Directory enumeration tools (ADRecon, ADVipscan) within the corporate environment.\n* Harden JBoss AS servers against web shell deployment and maintain rigorous patching cycles for all internet-facing infrastructure.\n",
-      "published": "2026-09-01T18:11:12.000Z",
-      "labels": [
-        "financial-fraud",
-        "lateral-movement",
-        "malware"
-      ],
-      "object_refs": [
-        "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c",
-        "attack-pattern--c70a2e65-c065-55f2-9e9e-0ff6d591826b",
-        "attack-pattern--d1ec9446-7c7c-5d3e-a3f5-88355568dcdf",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "indicator--2f7e8391-2841-56ff-892d-b5f41afe71a7",
-        "software--5a15504e-039f-54b0-90c9-5b51a0d0341b",
-        "threat-actor--6a9a675c-118c-54e3-8dcb-71de7a02ffd0"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-breeze-comet",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-breeze-comet/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://thehackernews.com/2026/09/breeze-comet-executes-hundreds-of.html"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-breeze-comet",
-      "x_craftedsignal_event_id": "brief-2026-09-breeze-comet",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-breeze-comet/",
-      "x_craftedsignal_activity_at": "2026-09-01T18:11:12.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "threat",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -123921,13 +123805,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--5a15504e-039f-54b0-90c9-5b51a0d0341b",
-      "name": "JBoss AS",
-      "vendor": "Red Hat"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--5a1a56da-b126-5d2a-a59f-77d2c0ff389c",
       "name": "Chromium V8"
     },
@@ -131740,15 +131617,6 @@
       "created": "2025-01-01T00:00:00.000Z",
       "modified": "2025-01-01T00:00:00.000Z",
       "name": "Star Blizzard"
-    },
-    {
-      "type": "threat-actor",
-      "spec_version": "2.1",
-      "id": "threat-actor--6a9a675c-118c-54e3-8dcb-71de7a02ffd0",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Breeze Comet"
     },
     {
       "type": "threat-actor",
