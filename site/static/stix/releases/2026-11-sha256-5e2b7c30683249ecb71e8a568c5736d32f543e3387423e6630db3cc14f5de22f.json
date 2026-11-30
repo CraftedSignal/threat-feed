@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--768d88a7-d359-5e06-a199-14953469e62c",
+  "id": "bundle--841574a0-29e9-5cf7-90ec-1f2c16560c05",
   "objects": [
     {
       "type": "attack-pattern",
@@ -111131,6 +111131,17 @@
       "relationship_type": "has",
       "source_ref": "software--2c575d62-b530-5662-9bff-d844e68dd9e1",
       "target_ref": "vulnerability--73ae1953-5e6d-50d8-a061-84d3019747a7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9405eb65-3598-5ab3-93d9-1d730e0a565c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:34:11.000Z",
+      "modified": "2026-11-30T17:34:11.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--93ff2a6c-3077-59a5-94ba-28644cda338a",
+      "target_ref": "attack-pattern--c4eac0b5-7f75-5208-a560-6d98b706ea49"
     },
     {
       "type": "relationship",
@@ -300355,6 +300366,53 @@
       },
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--93ff2a6c-3077-59a5-94ba-28644cda338a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T17:34:11.000Z",
+      "modified": "2026-11-30T17:34:11.000Z",
+      "name": "Windows: Bcdedit command used to disable automatic repair mode",
+      "description": "## Overview\n\nThe detection identifies the use of 'bcdedit.exe' to set the 'bootstatuspolicy' parameter to 'ignoreallfailures'. This activity is commonly employed by ransomware actors to disable the Windows Automatic Repair mode. By preventing the operating system from booting into repair mode after a failure, adversaries hinder recovery efforts and maintain control over the compromised system.\n\n## Impact\n\nSuccessful execution of this command prevents the system from triggering automated repair processes, complicating incident response and recovery, and potentially ensuring that an infected machine remains unusable for the victim.\n\n## Recommendation\n\nDetection teams should implement telemetry ingestion for command-line arguments to monitor for suspicious 'bcdedit' usage. The provided Sigma rule should be deployed and tuned to exclude legitimate administrative activity related to system testing and debugging.\n\n- Deploy the provided Sigma rule to your SIEM to detect attempts to disable boot repair mechanisms.\n- Investigate 'bcdedit.exe' process executions that utilize the 'bootstatuspolicy' and 'ignoreallfailures' arguments.\n- Ensure EDR agents are capturing full command-line strings for all processes.",
+      "published": "2026-11-30T17:34:11.000Z",
+      "labels": [
+        "endpoint",
+        "impact",
+        "ransomware"
+      ],
+      "object_refs": [
+        "attack-pattern--c4eac0b5-7f75-5208-a560-6d98b706ea49",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-bcdedit-repair-mode",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-bcdedit-repair-mode/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/prevent_automatic_repair_mode_using_bcdedit.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://jsac.jpcert.or.jp/archive/2020/pdf/JSAC2020_1_tamada-yamazaki-nakatsuru_en.pdf"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-bcdedit-repair-mode",
+      "x_craftedsignal_event_id": "brief-2026-11-30-bcdedit-repair-mode",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-bcdedit-repair-mode/",
+      "x_craftedsignal_activity_at": "2026-11-30T17:34:11.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
