@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--655b94f8-37ab-50a0-85ef-3875714c237a",
+  "id": "bundle--80cdd92d-1edf-5434-ba5a-f7716f80442f",
   "objects": [
     {
       "type": "attack-pattern",
@@ -117723,6 +117723,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a0a9ec7c-1181-556e-87a1-169ab099af74",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T02:23:21.000Z",
+      "modified": "2026-11-30T02:23:21.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--5904040d-402a-5bfa-8eec-5f2cd2a71188",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a0ad594d-00e2-5cb1-a72c-66a054823fd0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-11T14:04:09.000Z",
@@ -178505,6 +178516,17 @@
       "relationship_type": "has",
       "source_ref": "software--10d5fe65-0fe6-5da5-8b9e-f86e108b3bb1",
       "target_ref": "vulnerability--d386bf82-2b20-56c4-b550-80aca98e8273"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--fa461aa0-9bc9-579e-961e-1c9b376a87a6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5d91f75c-e440-5548-90f7-d3f58ecb7ff6",
+      "target_ref": "vulnerability--3fea09f3-3472-5a5c-b4fa-de1ba001f976"
     },
     {
       "type": "relationship",
@@ -252227,6 +252249,56 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5904040d-402a-5bfa-8eec-5f2cd2a71188",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T02:23:21.000Z",
+      "modified": "2026-11-30T02:23:21.000Z",
+      "name": "InvoicePlane: Unauthenticated path traversal in Guest controller (CVE-2026-23491)",
+      "description": "## Overview\n\nInvoicePlane versions prior to 1.6.4 are affected by a path traversal vulnerability in the `get_file` method of the `Guest` module's `Get` controller. The vulnerability arises because the `get_file` function accepts a user-controlled `$filename` parameter and fails to sanitize directory traversal sequences before passing it to `readfile()`. An unauthenticated attacker can exploit this by providing a crafted URL to read sensitive files on the server, including `ipconfig.php`, which may contain database credentials and encryption keys.\n\n## Impact\n\nSuccessful exploitation allows an unauthenticated attacker to read arbitrary files on the server that are readable by the web server process, leading to the disclosure of application configuration and environment variables.\n\n## Recommendation\n\nUpdate to InvoicePlane version 1.6.4 or later immediately. Access control and input validation should be reviewed for all controllers handling file access.",
+      "published": "2026-11-30T02:23:21.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--5d91f75c-e440-5548-90f7-d3f58ecb7ff6",
+        "vulnerability--3fea09f3-3472-5a5c-b4fa-de1ba001f976"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-invoiceplane-path-traversal-cve-2026-23491",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-invoiceplane-path-traversal-cve-2026-23491/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/InvoicePlane/InvoicePlane/commit/add8bb798dde621f886823065ef1841986543c69"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/InvoicePlane/InvoicePlane/security/advisories/GHSA-88gq-mv54-v3fc"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-LUKASZ-RYBAK-CVE-2026-23491\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-invoiceplane-path-traversal-cve-2026-23491",
+      "x_craftedsignal_event_id": "brief-2026-11-30-invoiceplane-path-traversal-cve-2026-23491",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-invoiceplane-path-traversal-cve-2026-23491/",
+      "x_craftedsignal_activity_at": "2026-11-30T02:23:21.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.03583,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -388776,6 +388848,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--5d91f75c-e440-5548-90f7-d3f58ecb7ff6",
+      "name": "InvoicePlane (\u003c 1.6.4)",
+      "vendor": "InvoicePlane"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--5d9624c7-c896-5986-8b59-b9983788591f",
       "name": "Online Scheduling and Appointment Booking System – Bookly (\u003c= 27.2)",
       "vendor": "ladela"
@@ -429403,6 +429482,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-125053",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125053"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--3fea09f3-3472-5a5c-b4fa-de1ba001f976",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-23491",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-23491",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23491"
         }
       ]
     },
