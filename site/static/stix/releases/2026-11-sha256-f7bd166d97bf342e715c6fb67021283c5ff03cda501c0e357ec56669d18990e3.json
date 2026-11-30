@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--80cdd92d-1edf-5434-ba5a-f7716f80442f",
+  "id": "bundle--c7716fcc-807b-5a4c-a27a-0e510048ac4f",
   "objects": [
     {
       "type": "attack-pattern",
@@ -14352,6 +14352,17 @@
       "relationship_type": "has",
       "source_ref": "software--56ebea6a-04c8-5fff-ba51-16bb05eb6ec0",
       "target_ref": "vulnerability--807e7b12-e09f-5d82-9a1c-c345ef6c6a18"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0895574c-0139-52fd-a3be-2f685dbd2720",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2ff1a749-fdd4-5220-b49f-6bb19c7ea0aa",
+      "target_ref": "vulnerability--89c23108-f7af-5045-bea3-d12da13e7f12"
     },
     {
       "type": "relationship",
@@ -56442,6 +56453,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--46f1b945-1bd9-522d-95e2-3c4ea7a2ab8e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2ff1a749-fdd4-5220-b49f-6bb19c7ea0aa",
+      "target_ref": "vulnerability--343f0f7d-0976-5d16-b350-3e9227aafa2c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--46f82012-555b-5c9b-8fa1-93782f854e10",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-13T23:52:42.000Z",
@@ -64670,6 +64692,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--52e7b956-85d5-5135-9588-030f26ad2c20",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T02:56:55.000Z",
+      "modified": "2026-11-30T02:56:55.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e584b473-48f5-5ef3-a761-ac7f1522f004",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--52ea657c-72f4-51c4-9bd2-ce1d79a83acf",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-11T16:44:41.000Z",
@@ -67427,6 +67460,17 @@
       "relationship_type": "has",
       "source_ref": "software--10d5fe65-0fe6-5da5-8b9e-f86e108b3bb1",
       "target_ref": "vulnerability--45de5788-53ee-5a95-94d9-68ddd884c1e3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5686e294-5b59-5b6b-9fa8-56e28cbb7c26",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2bb3220a-c5b4-5f07-824e-b618b4e6c9a4",
+      "target_ref": "vulnerability--89c23108-f7af-5045-bea3-d12da13e7f12"
     },
     {
       "type": "relationship",
@@ -106004,6 +106048,17 @@
       "relationship_type": "has",
       "source_ref": "software--bed54562-04f0-570f-a4b8-4823351de1a9",
       "target_ref": "vulnerability--1ba09c33-8de6-505d-9b5d-3f3b8b3381ea"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8e98c1d7-c591-5f06-a0f1-05bea5cf59f6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2bb3220a-c5b4-5f07-824e-b618b4e6c9a4",
+      "target_ref": "vulnerability--343f0f7d-0976-5d16-b350-3e9227aafa2c"
     },
     {
       "type": "relationship",
@@ -357875,6 +357930,56 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e584b473-48f5-5ef3-a761-ac7f1522f004",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T02:56:55.000Z",
+      "modified": "2026-11-30T02:56:55.000Z",
+      "name": "Vulnerabilities in Perl FindBin-libs and FindBin-Bin Modules",
+      "description": "## Overview\nTwo vulnerabilities have been identified in Perl modules associated with FindBin-libs, which are used in environments running Perl 5.40 and later.\n\n### CVE-2026-120359\nFindBin::libs versions 4.1.0 before 5.4.0 improperly configure the LD_LIBRARY_PATH environment variable via the ld_lib option. When LD_LIBRARY_PATH is unset, the module sets a trailing colon, which the dynamic linker interprets as the current directory. A local attacker with write access to the working directory can plant a shared library that executes with the privileges of the user running the script.\n\n### CVE-2026-120361\nFindBin::Bin versions 4.0.1 before 5.4.0 are vulnerable to arbitrary code execution due to improper handling of script directory paths within a string eval. By using a directory name containing a single quote, an attacker can escape the string literal and force the compilation of arbitrary Perl code. This allows code execution as the user running the script.\n\n## Impact\nSuccessful exploitation of these vulnerabilities allows a local attacker to execute arbitrary code or plant malicious shared libraries under the context of the user executing affected scripts.\n\n## Recommendation\nUsers are advised to upgrade to FindBin-libs version 5.4.0 or later.",
+      "published": "2026-11-30T02:56:55.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2bb3220a-c5b4-5f07-824e-b618b4e6c9a4",
+        "software--2ff1a749-fdd4-5220-b49f-6bb19c7ea0aa",
+        "vulnerability--343f0f7d-0976-5d16-b350-3e9227aafa2c",
+        "vulnerability--89c23108-f7af-5045-bea3-d12da13e7f12"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-findbin-libs",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-findbin-libs/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120359"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120361"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/925"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-findbin-libs",
+      "x_craftedsignal_event_id": "brief-2026-11-30-findbin-libs",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-findbin-libs/",
+      "x_craftedsignal_activity_at": "2026-11-30T02:56:55.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e58eb32a-53fb-5cbb-9786-e0e107618321",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T10:16:55.000Z",
@@ -382880,6 +382985,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--2bb3220a-c5b4-5f07-824e-b618b4e6c9a4",
+      "name": "FindBin-libs (versions 4.1.0 before 5.4.0)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--2bb61265-065a-5487-a6af-8427c4ba8be5",
       "name": "Smart Online Order for Clover",
       "vendor": "Zaytech"
@@ -383341,6 +383452,12 @@
       "spec_version": "2.1",
       "id": "software--2feba948-286a-51c8-a9cc-6938181a4cdf",
       "name": "Scriban \u003c 7.5.2 (\u003c 7.5.2)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--2ff1a749-fdd4-5220-b49f-6bb19c7ea0aa",
+      "name": "FindBin-Bin (versions 4.0.1 before 5.4.0)"
     },
     {
       "type": "software",
@@ -425776,6 +425893,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--343f0f7d-0976-5d16-b350-3e9227aafa2c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-120359",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-120359",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120359"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--344f9101-0edf-5d62-81d3-4b5de696fc10",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -453322,6 +453455,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-119972",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119972"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--89c23108-f7af-5045-bea3-d12da13e7f12",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-120361",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-120361",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120361"
         }
       ]
     },
