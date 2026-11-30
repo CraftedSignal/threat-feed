@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--574c2f18-71e4-58ec-9cf7-2c62a6ac8b9e",
+  "id": "bundle--14e8e7aa-939c-5a92-9ec4-c04bf99af0a5",
   "objects": [
     {
       "type": "attack-pattern",
@@ -140626,6 +140626,17 @@
       "relationship_type": "uses",
       "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
       "target_ref": "indicator--983324a6-fe14-5c71-a08d-87ab80a160dd"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--bca3121e-55ba-59fb-9749-7a6986f28e61",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--661f4193-f864-581f-afc9-6a1650b9a69a",
+      "target_ref": "vulnerability--1e284b9b-778d-55b3-ad4d-93ec61a94a7b"
     },
     {
       "type": "relationship",
@@ -336983,6 +336994,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--bd1f6508-1ce9-588c-a2ca-553d7fb3681d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T19:47:38.000Z",
+      "modified": "2026-11-30T19:47:38.000Z",
+      "name": "TXOne Networks StellarOne: Arbitrary file write (CVE-2026-123687)",
+      "description": "## Overview\n\nStellarOne contains an arbitrary file write vulnerability in its patch upload functionality caused by improper validation of file paths. An authenticated attacker with administrative access to the web interface can upload a crafted patch package to write arbitrary files on the system. The file write occurs with the privileges of the endpoint service.\n\n## Impact\n\nSuccessful exploitation allows an authenticated administrative user to write arbitrary files on the system with the privileges of the endpoint service, potentially leading to unauthorized code execution or system compromise.\n\n## Recommendation\n\n- Upgrade to StellarOne version 5.0.3232 or later to address this vulnerability.",
+      "published": "2026-11-30T19:47:38.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--661f4193-f864-581f-afc9-6a1650b9a69a",
+        "vulnerability--1e284b9b-778d-55b3-ad4d-93ec61a94a7b"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-stellarone-file-write-cve-2026-123687",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-stellarone-file-write-cve-2026-123687/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123687"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123687"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-stellarone-file-write-cve-2026-123687",
+      "x_craftedsignal_event_id": "brief-2026-11-30-stellarone-file-write-cve-2026-123687",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-stellarone-file-write-cve-2026-123687/",
+      "x_craftedsignal_activity_at": "2026-11-30T19:47:38.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.00488,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--bd3340c1-f9b5-59ae-b864-c108808f4228",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T17:53:36.000Z",
@@ -432543,6 +432599,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-91878",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91878"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--1e284b9b-778d-55b3-ad4d-93ec61a94a7b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-123687",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-123687",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123687"
         }
       ]
     },
