@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-11-02-netpbm-heap-overflow
 event_id: brief-2026-11-02-netpbm-heap-overflow
-revision: 2
-activity_at: "2026-11-02T15:52:01Z"
+revision: 3
+activity_at: "2026-11-30T13:35:12Z"
 revision_history:
   - revision: 2
     at: "2026-11-02T15:52:01Z"
@@ -16,13 +16,27 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-120435
+  - revision: 3
+    at: "2026-11-30T13:35:12Z"
+    checksum: sha256:37b55c65465e7c1f4d1927a1a11325e7a1d2bc7ffcd38d8da50990c3a7c01e59
+    summary: poc_available
+    changed_fields:
+      - claim_state
+      - cve_verification
+      - cves
+      - has_poc
+      - lastmod
+      - poc_references
+      - references
+      - updates
+    source_urls:
+      - https://sploitus.com/exploit?id=07F76C29-1B06-5B2E-A94F-85BE7575509D&utm_source=rss&utm_medium=rss
 title: 'Netpbm: Heap-based buffer overflow in sgitopnm (CVE-2026-120431)'
 slug: 2026-11-netpbm-heap-overflow
 description: Netpbm is vulnerable to a heap-based buffer overflow in the sgitopnm utility via crafted SGI image files, potentially allowing for arbitrary code execution.
 date: "2026-11-02T15:48:38Z"
-lastmod: "2026-11-02T15:50:35Z"
+lastmod: "2026-11-30T13:34:56Z"
 type: advisory
-claim_state: <nil>
 types:
   - advisory
 severities:
@@ -39,6 +53,9 @@ qa_status:
   validation_status: Standard vulnerability brief based on NVD data.
 cpes:
   - cpe:2.3:a:netpbm:netpbm:*:*:*:*:*:*:*:*
+has_poc: true
+poc_references:
+  - https://sploitus.com/exploit?id=07F76C29-1B06-5B2E-A94F-85BE7575509D&utm_source=rss&utm_medium=rss
 tags:
   - vulnerability
   - remote-code-execution
@@ -46,10 +63,13 @@ tags:
 vendors:
   - Netpbm
 products:
-  - Netpbm (< 10.86.51, 11.x < 11.02.29, 11.03 < 11.15.07)
-  - Netpbm (< 10.86.51, < 11.02.30, < 11.15.08)
+  - Netpbm
   - Netpbm (< 10.86.51, 11.02.30, 11.15.08)
+  - Netpbm (< 10.86.51, 11.x < 11.02.29, 11.03 < 11.15.07)
   - Netpbm (< 10.86.51, 11.x < 11.02.30, 11.03 < 11.15.08)
+product_versions:
+  - product: Netpbm
+    range: < 10.86.51, < 11.02.30, < 11.15.08
 mitre_ttps:
   - tactic_id: TA0002
     tactic_name: Execution
@@ -57,28 +77,62 @@ mitre_ttps:
     technique_name: Exploitation for Client Execution
     evidence: Attackers can supply crafted SGI files with oversized offset table lengths to write controlled data past the heap buffer, causing crashes or potential code execution.
     confidence_band: high
+cve_verification:
+  CVE-2026-120431:
+    status: verified
+    source: nvd
+    checked_at: 2026-11-30T13:34:38.656701498Z
+  CVE-2026-120432:
+    status: verified
+    source: nvd
+    checked_at: 2026-11-30T13:34:42.233451545Z
+  CVE-2026-120433:
+    status: verified
+    source: nvd
+    checked_at: 2026-11-30T13:34:45.586547273Z
+  CVE-2026-120434:
+    status: verified
+    source: nvd
+    checked_at: 2026-11-30T13:34:49.318088015Z
+  CVE-2026-120435:
+    status: verified
+    source: nvd
+    checked_at: 2026-11-30T13:34:52.91030506Z
+  CVE-2026-120436:
+    status: verified
+    source: nvd
+    checked_at: 2026-11-30T13:34:56.129190223Z
 cves:
   - id: CVE-2026-120431
     cvss: 7.8
+    epss: 0.00212
     kev_status: "false"
   - id: CVE-2026-120432
     cvss: 7.8
+    epss: 0.00167
     kev_status: "false"
   - id: CVE-2026-120433
     cvss: 7.8
+    epss: 0.0018
     kev_status: "false"
   - id: CVE-2026-120434
     cvss: 7.8
+    epss: 0.00212
     kev_status: "false"
   - id: CVE-2026-120435
     cvss: 7.8
+    epss: 0.00212
     kev_status: "false"
+  - id: CVE-2026-120436
+    kev_status: unknown
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-120431
   - https://nvd.nist.gov/vuln/detail/CVE-2026-120432
   - https://nvd.nist.gov/vuln/detail/CVE-2026-120433
   - https://nvd.nist.gov/vuln/detail/CVE-2026-120434
   - https://nvd.nist.gov/vuln/detail/CVE-2026-120435
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-120436
+  - https://sploitus.com/exploit?id=07F76C29-1B06-5B2E-A94F-85BE7575509D&utm_source=rss&utm_medium=rss
 action_plan:
   priority: elevated
   owners:
@@ -167,8 +221,16 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-120435
+  - at: "2026-11-30T13:34:56Z"
+    level: L2
+    summary: poc_available
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=07F76C29-1B06-5B2E-A94F-85BE7575509D&utm_source=rss&utm_medium=rss
 ---
 
+## Overview
 Netpbm versions before 10.86.51, 11.x before 11.02.29, and 11.03 before 11.15.07 are affected by a heap-based buffer overflow vulnerability in the `sgitopnm` utility. The flaw exists within the `readChannels()` function and is triggered when processing RLE-compressed SGI images containing an oversized offset table. Successful exploitation can result in application crashes or arbitrary code execution.
 
 ## Impact

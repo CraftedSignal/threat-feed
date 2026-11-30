@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--20e943f4-de46-5b0c-81cf-9664971650ab",
+  "id": "bundle--51c51ef9-92f0-5eaf-a9e3-ca56a8fc8140",
   "objects": [
     {
       "type": "attack-pattern",
@@ -47632,7 +47632,7 @@
       "id": "relationship--38d97c37-1c34-5355-9063-0cce578267f0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-02T15:48:38.000Z",
-      "modified": "2026-11-02T15:52:01.000Z",
+      "modified": "2026-11-30T13:35:12.000Z",
       "relationship_type": "uses",
       "source_ref": "report--a74a379e-674b-536f-a394-2b5e2326e587",
       "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
@@ -183658,7 +183658,7 @@
       "id": "relationship--fe51e482-a0ff-5c78-9b10-aec2ef083c0b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-02T15:50:38.000Z",
-      "modified": "2026-11-02T15:50:45.000Z",
+      "modified": "2026-11-30T13:35:12.000Z",
       "relationship_type": "uses",
       "source_ref": "report--45784e07-655a-5023-8da5-c7bd5fa96408",
       "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
@@ -240056,7 +240056,7 @@
       "id": "report--45784e07-655a-5023-8da5-c7bd5fa96408",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-02T15:50:38.000Z",
-      "modified": "2026-11-02T15:50:45.000Z",
+      "modified": "2026-11-30T13:35:12.000Z",
       "name": "QuickJS-NG: Heap buffer overflow in js_proxy_get_own_property_names (CVE-2026-120438)",
       "description": "## Overview\nQuickJS-NG versions prior to 0.16.0 contain an integer overflow vulnerability in the `js_proxy_get_own_property_names()` function within `quickjs.c`. The vulnerability is triggered when a JavaScript Proxy object defines an `ownKeys` trap that returns a large array-like object. On 32-bit architectures, this leads to an integer overflow during memory allocation calculations, resulting in a heap buffer overflow. This can be leveraged to cause application crashes or arbitrary code execution.\n\n## Impact\nSuccessful exploitation may allow for denial of service (application crashes) or arbitrary code execution in the context of the QuickJS-NG engine. The vulnerability is specifically constrained to 32-bit host environments.\n\n## Recommendation\n- Update QuickJS-NG to version 0.16.0 or later to include the fix for CVE-2026-120438.\n- Inventory environments utilizing QuickJS-NG, prioritizing 32-bit architecture deployments for immediate patching.\n",
       "published": "2026-11-02T15:50:38.000Z",
@@ -240085,20 +240085,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120439"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=0D11EAFC-5322-5D8E-8BD4-B22B0B510FBF\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-02-quickjs-ng-overflow",
       "x_craftedsignal_event_id": "brief-2026-11-02-quickjs-ng-overflow",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-quickjs-ng-overflow/",
-      "x_craftedsignal_activity_at": "2026-11-02T15:50:45.000Z",
+      "x_craftedsignal_activity_at": "2026-11-30T13:35:12.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_epss_max": 0.00604,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -315017,7 +315022,7 @@
       "id": "report--a74a379e-674b-536f-a394-2b5e2326e587",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-02T15:48:38.000Z",
-      "modified": "2026-11-02T15:52:01.000Z",
+      "modified": "2026-11-30T13:35:12.000Z",
       "name": "Netpbm: Heap-based buffer overflow in sgitopnm (CVE-2026-120431)",
       "description": "## Overview\nNetpbm versions before 10.86.51, 11.x before 11.02.29, and 11.03 before 11.15.07 are affected by a heap-based buffer overflow vulnerability in the `sgitopnm` utility. The flaw exists within the `readChannels()` function and is triggered when processing RLE-compressed SGI images containing an oversized offset table. Successful exploitation can result in application crashes or arbitrary code execution.\n\n## Impact\nSuccessful exploitation may lead to a crash of the `sgitopnm` utility (Denial of Service) or arbitrary code execution in the context of the user executing the tool.\n\n## Recommendation\n- Inventory all systems utilizing Netpbm or libraries relying on `sgitopnm`.\n- Update Netpbm to version 10.86.51, 11.02.29, 11.15.07, or later to address the vulnerability.\n- Implement file integrity monitoring for high-risk input processing pipelines that utilize legacy image processing libraries.\n",
       "published": "2026-11-02T15:48:38.000Z",
@@ -315064,20 +315069,29 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120435"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120436"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=07F76C29-1B06-5B2E-A94F-85BE7575509D\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-02-netpbm-heap-overflow",
       "x_craftedsignal_event_id": "brief-2026-11-02-netpbm-heap-overflow",
-      "x_craftedsignal_revision": 2,
+      "x_craftedsignal_revision": 3,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-netpbm-heap-overflow/",
-      "x_craftedsignal_activity_at": "2026-11-02T15:52:01.000Z",
+      "x_craftedsignal_activity_at": "2026-11-30T13:35:12.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_epss_max": 0.00212,
       "x_craftedsignal_kev_status": "false"
     },
     {
