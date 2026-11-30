@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--a301903d-2393-5dfb-bcb5-e66477406357",
+  "id": "bundle--38136883-1dfb-5187-b26f-e5397ea3dcdf",
   "objects": [
     {
       "type": "attack-pattern",
@@ -78847,6 +78847,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--66250bc9-4b54-5190-a6cf-6cbc8e3c7482",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e7c2e7b7-ebb9-5719-ae13-0a85ab03af1d",
+      "target_ref": "vulnerability--1bd9537a-deff-549f-b2e6-8460c72a7755"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--66265463-7de6-50d4-9a19-a48bfd60417b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -88413,6 +88424,17 @@
       "relationship_type": "has",
       "source_ref": "software--5ceb2a66-76a1-5957-9004-fa22db9126cc",
       "target_ref": "vulnerability--e686e769-51e0-5bd5-b4eb-5ce413221000"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--73544903-6daf-5140-b689-7fa85da0c3fa",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T15:05:55.000Z",
+      "modified": "2026-11-30T15:05:55.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--9b5f615a-0efe-5cb4-966e-bbb71feb00ca",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -123591,6 +123613,17 @@
       "relationship_type": "uses",
       "source_ref": "report--452b4a50-110e-5cdb-9e24-54490e8df535",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a6780f8b-8b5c-569c-b90b-a9dc2c9d999d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3e42dff9-6cf6-50ab-8f25-7a7807fca749",
+      "target_ref": "vulnerability--1bd9537a-deff-549f-b2e6-8460c72a7755"
     },
     {
       "type": "relationship",
@@ -305156,6 +305189,47 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--9b5f615a-0efe-5cb4-966e-bbb71feb00ca",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T15:05:55.000Z",
+      "modified": "2026-11-30T15:05:55.000Z",
+      "name": "Apache Camel: WebSocket authorization bypass in camel-undertow (CVE-2026-105966)",
+      "description": "## Overview\n\nApache Camel is susceptible to an authorization bypass vulnerability within the camel-undertow component. The component fails to correctly enforce configured security providers and required roles for WebSocket endpoints. This flaw allows unauthenticated or unauthorized users to interact with sensitive WebSocket functionality.\n\n## Impact\n\nThe vulnerability is rated as CVSS 3.1: 7.5 (High) (AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N), indicating potential unauthorized exposure of sensitive information (Confidentiality impact).\n\n## Recommendation\n\nUpgrade the affected Apache Camel camel-undertow component to a patched version to restore security provider enforcement. Users should update to version 4.18.6 or later for the 4.0.0 branch, or version 4.22.2 or later for the 4.19.0 branch.",
+      "published": "2026-11-30T15:05:55.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--3e42dff9-6cf6-50ab-8f25-7a7807fca749",
+        "software--e7c2e7b7-ebb9-5719-ae13-0a85ab03af1d",
+        "vulnerability--1bd9537a-deff-549f-b2e6-8460c72a7755"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-apache-camel-websocket-auth-bypass-cve-2026-105966",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-apache-camel-websocket-auth-bypass-cve-2026-105966/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/939"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-apache-camel-websocket-auth-bypass-cve-2026-105966",
+      "x_craftedsignal_event_id": "brief-2026-11-30-apache-camel-websocket-auth-bypass-cve-2026-105966",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-apache-camel-websocket-auth-bypass-cve-2026-105966/",
+      "x_craftedsignal_activity_at": "2026-11-30T15:05:55.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--9b6e7890-1595-52d4-b103-4e03bf80e094",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-16T17:21:51.000Z",
@@ -390187,6 +390261,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--3e42dff9-6cf6-50ab-8f25-7a7807fca749",
+      "name": "camel-undertow (4.19.0 before 4.22.2)",
+      "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--3e4b2fd9-22e4-5f07-92f8-0624e4d53df3",
       "name": "Newsletters",
       "vendor": "Tribulant Software"
@@ -410767,6 +410848,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--e7c2e7b7-ebb9-5719-ae13-0a85ab03af1d",
+      "name": "camel-undertow (4.0.0 before 4.18.6)",
+      "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--e7c8993c-5a61-58fa-864b-9408f986495d",
       "name": "IBM MQ 9.4.0.0 through 9.4.5.1 CD"
     },
@@ -423817,6 +423905,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-106475",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106475"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--1bd9537a-deff-549f-b2e6-8460c72a7755",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-105966",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-105966",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105966"
         }
       ]
     },
