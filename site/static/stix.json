@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--887a27ba-a3b8-5995-91c6-ec8dd3400bf4",
+  "id": "bundle--c776ea4e-d425-5d87-adb4-93f189c3c9ce",
   "objects": [
     {
       "type": "attack-pattern",
@@ -13048,6 +13048,17 @@
       "relationship_type": "has",
       "source_ref": "software--7d80d01c-06b9-5959-9c89-a20f90c56aab",
       "target_ref": "vulnerability--f4be124b-8a0c-5308-92fe-daff9cf114a0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--067f8354-f6df-5583-9952-7478a1bf64c7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:28:05.000Z",
+      "modified": "2026-11-30T18:28:05.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--07e5d1ea-ee37-5e16-a078-c010fd3dc293",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
     },
     {
       "type": "relationship",
@@ -39001,6 +39012,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--2b0b55f4-2236-5ed1-a015-eec0b3cfea19",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b4c5f916-d035-57b5-ae25-f2400101f078",
+      "target_ref": "vulnerability--4c461faf-93c5-5e64-a0b7-5c2dac93a1c7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--2b0d8be0-80b7-59a7-b1f0-9edeccb1119d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -59050,6 +59072,17 @@
       "relationship_type": "has",
       "source_ref": "software--d5afe796-a0f6-5615-8be2-774b4409c7cc",
       "target_ref": "vulnerability--9886f181-7b14-5635-b039-9a7ecdd0701b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--48e15798-5936-5e6c-8d12-15edce40a973",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--9552ed7a-0d10-5f9b-8ddc-b80d2be249a0",
+      "target_ref": "vulnerability--5efbc280-ef6c-5521-bc7c-847a36a25f04"
     },
     {
       "type": "relationship",
@@ -144260,6 +144293,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c278d684-9f6b-546f-86c1-557ffaf07289",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8efb8d27-9366-593a-be1a-7fd1967b7697",
+      "target_ref": "vulnerability--5efbc280-ef6c-5521-bc7c-847a36a25f04"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c27aef20-07f8-5dc0-89f2-789546b58f40",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -162978,6 +163022,17 @@
       "relationship_type": "has",
       "source_ref": "software--7d80d01c-06b9-5959-9c89-a20f90c56aab",
       "target_ref": "vulnerability--bb45fe56-70b4-5622-8c9d-4bab1a5af50c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--de913c3c-b27b-50c9-bbf1-7deefe023599",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:28:18.000Z",
+      "modified": "2026-11-30T18:28:18.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--4d976221-4d7b-54df-92cf-7f057b0827ca",
+      "target_ref": "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653"
     },
     {
       "type": "relationship",
@@ -191325,6 +191380,53 @@
       },
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_epss_max": 0.00736,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--07e5d1ea-ee37-5e16-a078-c010fd3dc293",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:28:05.000Z",
+      "modified": "2026-11-30T18:28:05.000Z",
+      "name": "http4s: WebSocket decoder denial of service (CVE-2026-69210)",
+      "description": "## Overview\n\nHttp4s, a Scala interface for HTTP services, contains a vulnerability in the `FrameTranscoder.bodyLength` component that impacts servers using `http4s-ember-server`. The decoder incorrectly permits negative 64-bit payload lengths, which causes the decoder to return an empty frame without advancing the input buffer. This behavior initiates an uninterruptible infinite decode loop, leading to sustained 100% CPU utilization on a worker thread and unbounded growth of an `ArrayBuffer`.\n\n## Impact\n\nSuccessful exploitation results in a denial of service. A single crafted WebSocket frame can cause a worker thread to pin at 100% CPU usage and lead to memory exhaustion via uncontrolled `ArrayBuffer` expansion.\n\n## Recommendation\n\nUpgrade to the fixed versions for your respective branch to mitigate the vulnerability:\n- For the 0.23.x branch: Upgrade `http4s-core` to 0.23.35 or later.\n- For the 1.0.x branch: Upgrade `http4s-core` to 1.0.0-M47 or later.",
+      "published": "2026-11-30T18:28:05.000Z",
+      "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--8efb8d27-9366-593a-be1a-7fd1967b7697",
+        "software--9552ed7a-0d10-5f9b-8ddc-b80d2be249a0",
+        "vulnerability--5efbc280-ef6c-5521-bc7c-847a36a25f04"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-http4s-websocket-dos-ghsa-3j86-pj9g-jchr",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-http4s-websocket-dos-ghsa-3j86-pj9g-jchr/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-69210"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-3j86-pj9g-jchr"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-http4s-websocket-dos-ghsa-3j86-pj9g-jchr",
+      "x_craftedsignal_event_id": "brief-2026-11-30-http4s-websocket-dos-ghsa-3j86-pj9g-jchr",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-http4s-websocket-dos-ghsa-3j86-pj9g-jchr/",
+      "x_craftedsignal_activity_at": "2026-11-30T18:28:05.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.0063,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -247827,6 +247929,56 @@
       },
       "x_craftedsignal_cvss_max": 9.8,
       "x_craftedsignal_epss_max": 0.80498,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4d976221-4d7b-54df-92cf-7f057b0827ca",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:28:18.000Z",
+      "modified": "2026-11-30T18:28:18.000Z",
+      "name": "BeyondCart Connector WordPress Plugin Privilege Escalation",
+      "description": "## Overview\nThe BeyondCart Connector plugin for WordPress is vulnerable to privilege escalation. Versions 1.4.2 through 3.0.1 fail to properly manage JWT secrets and authorization within the 'determine_current_user' filter.\n\n## Impact\nAn unauthenticated attacker can craft valid tokens to impersonate any user, including administrators.\n\n## Recommendation\nRemediation is currently unknown as no fixed version has been identified in the provided sources.",
+      "published": "2026-11-30T18:28:18.000Z",
+      "object_refs": [
+        "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--b4c5f916-d035-57b5-ae25-f2400101f078",
+        "vulnerability--4c461faf-93c5-5e64-a0b7-5c2dac93a1c7"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-beyondcart-jwt-auth-cve-2025-8570",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-beyondcart-jwt-auth-cve-2025-8570/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2025-8570"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-NXPLOITED-CVE-2025-8570"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-NXPLOITED-CVE-2025-8570\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-beyondcart-jwt-auth-cve-2025-8570",
+      "x_craftedsignal_event_id": "brief-2026-11-30-beyondcart-jwt-auth-cve-2025-8570",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-beyondcart-jwt-auth-cve-2025-8570/",
+      "x_craftedsignal_activity_at": "2026-11-30T18:28:18.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.00856,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -403535,6 +403687,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--8efb8d27-9366-593a-be1a-7fd1967b7697",
+      "name": "http4s-ember-server",
+      "vendor": "http4s"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--8f0805e5-81e4-5298-8113-ef9c9329c5cc",
       "name": "Open Journal Systems",
       "vendor": "Public Knowledge Project"
@@ -404214,6 +404373,13 @@
       "id": "software--953cc3ea-a969-5290-87c3-73a436c90d28",
       "name": "mssql-mcp-core (\u003c= 0.5.0)",
       "vendor": "ConnorBritain"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--9552ed7a-0d10-5f9b-8ddc-b80d2be249a0",
+      "name": "http4s-core (v0.23.x before 0.23.35, v1.0.x 1.0.0-M2 to 1.0.0-M46)",
+      "vendor": "http4s"
     },
     {
       "type": "software",
@@ -408094,6 +408260,13 @@
       "id": "software--b4adf783-1436-5172-b64a-4c661deb0f54",
       "name": "Kamailio (v6.1.3, v6.1.4)",
       "vendor": "Kamailio"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--b4c5f916-d035-57b5-ae25-f2400101f078",
+      "name": "BeyondCart Connector (\u003c= 3.0.1)",
+      "vendor": "beyondcart"
     },
     {
       "type": "software",
@@ -442611,6 +442784,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--4c461faf-93c5-5e64-a0b7-5c2dac93a1c7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2025-8570",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2025-8570",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-8570"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--4c46fed2-2ecc-56db-8872-cb5def9889cf",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -448589,6 +448778,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-119504",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119504"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--5efbc280-ef6c-5521-bc7c-847a36a25f04",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-69210",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-69210",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69210"
         }
       ]
     },
