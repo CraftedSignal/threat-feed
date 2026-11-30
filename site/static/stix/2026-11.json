@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--75d1d10f-3aaf-5ca1-a805-e76bc0c66078",
+  "id": "bundle--834d9c88-efb4-5c0c-84bf-d55f6bbbc38c",
   "objects": [
     {
       "type": "attack-pattern",
@@ -3695,6 +3695,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1574.012",
           "url": "https://attack.mitre.org/techniques/T1574/012"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--fc019f54-19d6-522e-badf-e97531e4978f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Virtualization/Sandbox Evasion",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1497",
+          "url": "https://attack.mitre.org/techniques/T1497"
         }
       ]
     },
@@ -15066,6 +15082,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--090f8577-d09b-587d-9949-c622b9d0a979",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:04:41.000Z",
+      "modified": "2026-11-30T18:04:41.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--0c5c84a9-ffb5-5e11-89fb-0020dfd66ac4",
+      "target_ref": "attack-pattern--c9dc1c3a-4712-58e5-845a-d40aba1d5633"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--091265d4-9917-54b1-a8df-cbe58aed3936",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -21442,6 +21469,17 @@
       "relationship_type": "has",
       "source_ref": "software--7d80d01c-06b9-5959-9c89-a20f90c56aab",
       "target_ref": "vulnerability--7e3fbeef-1c67-5f40-ac4c-8269f9b7bd9c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--11c1815b-af68-54e4-bcc2-906b67a2f762",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--1d639e24-bd69-53ee-93de-ea831d5879da",
+      "target_ref": "vulnerability--26544d5d-a417-5486-9f5c-3f1ee66daad9"
     },
     {
       "type": "relationship",
@@ -47670,6 +47708,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--386ea9d8-84e5-54d5-8ea2-bc2c3528e4b4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-24T15:21:54.000Z",
+      "modified": "2026-11-30T18:05:43.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--2ba48f4c-4c6e-50b9-b409-16773d1d72d6",
+      "target_ref": "attack-pattern--fc019f54-19d6-522e-badf-e97531e4978f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--38726a07-24bd-521a-9c55-a4b85f09adea",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-19T21:53:04.000Z",
@@ -59502,6 +59551,17 @@
       "relationship_type": "uses",
       "source_ref": "report--f3ff24bf-e10a-5fcb-b5b2-c024011b7c2a",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--49ec5231-88c8-5574-a391-39a77a718ea4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--4f6ec690-86f8-574d-8d9f-d1a363c8e534",
+      "target_ref": "vulnerability--26544d5d-a417-5486-9f5c-3f1ee66daad9"
     },
     {
       "type": "relationship",
@@ -101713,17 +101773,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--857d4f14-1c04-5ed4-bcfa-c7e0498bbff5",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--8c70a93c-2766-5882-ae54-952fc452a08c",
-      "target_ref": "vulnerability--26544d5d-a417-5486-9f5c-3f1ee66daad9"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--857e6ff9-65a6-5604-986e-36f1cc982115",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -109886,6 +109935,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--920ac82e-e8c1-5983-b67d-a130f9fa265d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--dca4de2c-c0d9-53c5-8c6d-0e13fde3cc4a",
+      "target_ref": "vulnerability--26544d5d-a417-5486-9f5c-3f1ee66daad9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--9220565b-ed37-5bce-8bba-f47349db2e31",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -112533,6 +112593,17 @@
       "relationship_type": "uses",
       "source_ref": "report--8652d1a6-0df9-5836-be1f-5e1cb86ce517",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--96210b36-861f-5bdc-b776-9fdf20feaaf0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--cbe73a80-0e00-5523-bed5-dbbbf92bcd2b",
+      "target_ref": "vulnerability--26544d5d-a417-5486-9f5c-3f1ee66daad9"
     },
     {
       "type": "relationship",
@@ -124754,6 +124825,17 @@
       "relationship_type": "has",
       "source_ref": "software--d5afe796-a0f6-5615-8be2-774b4409c7cc",
       "target_ref": "vulnerability--fdaa174c-6d7d-5de0-82e8-4fc851e619fc"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a7d11bb9-d847-574c-a2a7-26c2d010a0aa",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2d170122-1442-5d14-8e17-00ab6d8f1320",
+      "target_ref": "vulnerability--26544d5d-a417-5486-9f5c-3f1ee66daad9"
     },
     {
       "type": "relationship",
@@ -148012,6 +148094,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c8a76217-84fd-5872-a09f-c93bd43dc3d4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0ed7c950-9f65-54e5-9fe0-89700e50c1bb",
+      "target_ref": "vulnerability--26544d5d-a417-5486-9f5c-3f1ee66daad9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c8ab35be-a339-5220-b153-2b619b2fa88f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -148536,6 +148629,17 @@
       "relationship_type": "has",
       "source_ref": "software--3ba728d8-e668-51ea-b569-d729b4284ceb",
       "target_ref": "vulnerability--8e3cbe22-11e0-5ae5-aff2-d3875418ee2b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c9938e41-74a5-5f71-8d92-afc285d0d425",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8999d6e6-8d60-5b5e-830d-28f55474eb59",
+      "target_ref": "vulnerability--26544d5d-a417-5486-9f5c-3f1ee66daad9"
     },
     {
       "type": "relationship",
@@ -168527,17 +168631,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--e8302009-c4d9-5030-8d25-51941e999f01",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--a90ad8d8-b549-53f7-a97a-04ceafcb4b1a",
-      "target_ref": "vulnerability--26544d5d-a417-5486-9f5c-3f1ee66daad9"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--e8374537-4000-5480-8f79-6fe791dea1f0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -172127,7 +172220,7 @@
       "id": "relationship--ed6896da-d0a1-5c36-8b72-9acd916bcd50",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-24T15:21:54.000Z",
-      "modified": "2026-11-24T15:21:54.000Z",
+      "modified": "2026-11-30T18:05:43.000Z",
       "relationship_type": "uses",
       "source_ref": "report--2ba48f4c-4c6e-50b9-b409-16773d1d72d6",
       "target_ref": "attack-pattern--aafc6e56-00f6-56b2-8fd2-cc0e966553df"
@@ -194199,6 +194292,48 @@
       "x_craftedsignal_cvss_max": 7.8,
       "x_craftedsignal_epss_max": 0.00176,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0c5c84a9-ffb5-5e11-89fb-0020dfd66ac4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:04:41.000Z",
+      "modified": "2026-11-30T18:04:41.000Z",
+      "name": "Windows Command Obfuscation via Environment Variable Substrings",
+      "description": "## Overview\n\nCommand obfuscation is a technique used by various malware families, including Cobalt Strike and Meterpreter, to evade signature-based detection. By using the Windows command prompt :~ syntax, attackers can extract substrings from environment variable values to construct commands on the fly. This behavior hides the true intent of the command from simple static analysis.\n\n## Impact\n\nObfuscated commands allow adversaries to execute malicious payloads or secondary stages while bypassing basic security controls that monitor for specific process-creation command-line arguments.\n\n## Recommendation\n\n- Deploy EDR telemetry ingestion to capture process-creation logs including the full command-line arguments.\n- Monitor for process executions containing the character sequence :~, which is indicative of environment variable substring expansion in Windows.\n- Baseline common administrative and maintenance scripts to identify and whitelist legitimate uses of environment variable manipulation to reduce false positives.",
+      "published": "2026-11-30T18:04:41.000Z",
+      "labels": [
+        "defense-evasion",
+        "obfuscation"
+      ],
+      "object_refs": [
+        "attack-pattern--c9dc1c3a-4712-58e5-845a-d40aba1d5633",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-windows-command-obfuscation",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-windows-command-obfuscation/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_command_obfuscation_with_environment_variable_substrings.yml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-windows-command-obfuscation",
+      "x_craftedsignal_event_id": "brief-2026-11-30-windows-command-obfuscation",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-windows-command-obfuscation/",
+      "x_craftedsignal_activity_at": "2026-11-30T18:04:41.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -217026,21 +217161,31 @@
       "id": "report--2ba48f4c-4c6e-50b9-b409-16773d1d72d6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-24T15:21:54.000Z",
-      "modified": "2026-11-24T15:21:54.000Z",
+      "modified": "2026-11-30T18:05:43.000Z",
       "name": "Google Chrome: VariationsService insecure HTTP fallback (CVE-2026-134401)",
       "description": "## Overview\nGoogle Chrome versions before 158.0.8127.88 contain a flaw in the VariationsService where a failed HTTPS fetch for A/B testing configuration (variations seed) triggers an automatic fallback to unencrypted HTTP. An attacker positioned to disrupt the HTTPS connection, such as via a hostile Wi-Fi network, can force this fallback and provide malicious configuration data. This data is processed by the browser process outside of the sandbox. Google has rated this vulnerability as critical. Proof-of-concept code has been published that demonstrates the transport fallback and the ability to persist an attacker-supplied seed in the browser profile.\n\n## Impact\nA successful exploitation allows an attacker to inject arbitrary configuration data into the browser process. While researchers have not published an RCE payload, the vulnerability facilitates the configuration of the browser in ways that could be combined with other vectors to achieve arbitrary code execution outside the sandbox.\n\n## Recommendation\n- Patch all Chrome installations to version 158.0.8127.88 or later (156.0.8078.114 for Extended Stable) immediately.\n- Monitor network traffic for unencrypted HTTP requests targeting known Google variations configuration endpoints, specifically following periods of connectivity issues or failures to reach Google update services.",
       "published": "2026-11-24T15:21:54.000Z",
       "labels": [
         "active-exploitation-potential",
         "browser",
+        "browser-hijacking",
         "cve-2026-134401",
+        "defense-evasion",
+        "endpoint",
+        "endpoint-security",
         "vulnerability"
       ],
       "object_refs": [
         "attack-pattern--aafc6e56-00f6-56b2-8fd2-cc0e966553df",
+        "attack-pattern--fc019f54-19d6-522e-badf-e97531e4978f",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--8c70a93c-2766-5882-ae54-952fc452a08c",
-        "software--a90ad8d8-b549-53f7-a97a-04ceafcb4b1a",
+        "software--0ed7c950-9f65-54e5-9fe0-89700e50c1bb",
+        "software--1d639e24-bd69-53ee-93de-ea831d5879da",
+        "software--2d170122-1442-5d14-8e17-00ab6d8f1320",
+        "software--4f6ec690-86f8-574d-8d9f-d1a363c8e534",
+        "software--8999d6e6-8d60-5b5e-830d-28f55474eb59",
+        "software--cbe73a80-0e00-5523-bed5-dbbbf92bcd2b",
+        "software--dca4de2c-c0d9-53c5-8c6d-0e13fde3cc4a",
         "vulnerability--26544d5d-a417-5486-9f5c-3f1ee66daad9"
       ],
       "external_references": [
@@ -217059,25 +217204,44 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_chromium_browser_launched_with_small_window_size.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_chromium_browser_no_security_sandbox_process.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_chromium_process_launched_with_logging_disabled.yml"
+        },
+        {
+          "source_name": "reference",
           "url": "https://issues.chromium.org/issues/554051967"
         },
         {
           "source_name": "reference",
+          "url": "https://peter.sh/experiments/chromium-command-line-switches/"
+        },
+        {
+          "source_name": "reference",
           "url": "https://sploitus.com/exploit?id=746B3AFC-CD05-5445-929B-6E037BEDB9A2\u0026utm_source=rss\u0026utm_medium=rss"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.trendmicro.com/en_us/research/26/a/analysis-of-the-evelyn-stealer-campaign.html"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-24-chrome-variations-fallback-cve-2026-134401",
       "x_craftedsignal_event_id": "brief-2026-11-24-chrome-variations-fallback-cve-2026-134401",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-chrome-variations-fallback-cve-2026-134401/",
-      "x_craftedsignal_activity_at": "2026-11-24T15:21:54.000Z",
+      "x_craftedsignal_activity_at": "2026-11-30T18:05:43.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_epss_max": 0.01133,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -386141,6 +386305,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0ed7c950-9f65-54e5-9fe0-89700e50c1bb",
+      "name": "Chrome (\u003c 158.0.8127.88)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--0eda27f0-dceb-5380-8a4f-e7d8e9820cd4",
       "name": "Apache TomEE (org.apache.tomee:openejb-http: 11.0.0-M1)",
       "vendor": "Apache Software Foundation"
@@ -389550,6 +389720,12 @@
       "id": "software--2d0b259b-a1f4-52ae-9f69-1ced85f80125",
       "name": "Windows 11",
       "vendor": "Microsoft"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--2d170122-1442-5d14-8e17-00ab6d8f1320",
+      "name": "Brave"
     },
     {
       "type": "software",
@@ -393949,6 +394125,12 @@
       "id": "software--4f62b8f9-d7c5-564d-aebb-193d6e31e93c",
       "name": "FortiSASE 22 all versions",
       "vendor": "Fortinet"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--4f6ec690-86f8-574d-8d9f-d1a363c8e534",
+      "name": "Opera"
     },
     {
       "type": "software",
@@ -400954,6 +401136,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--8999d6e6-8d60-5b5e-830d-28f55474eb59",
+      "name": "Chrome Extended Stable (\u003c 156.0.8078.114)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--89b20386-8a04-55c6-a97b-ab3ac15c3216",
       "name": "Windows Server 2019 (\u003e= 10.0.17763.0, \u003c 10.0.17763.7922)",
       "vendor": "Microsoft"
@@ -401320,13 +401508,6 @@
       "id": "software--8c57a52e-8833-5c55-9e9a-4a95f719bf02",
       "name": "Ruby on Rails (\u003c 8.1.4.1)",
       "vendor": "Ruby on Rails"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--8c70a93c-2766-5882-ae54-952fc452a08c",
-      "name": "Chrome Extended Stable (\u003c 156.0.8078.114)",
-      "vendor": "Google"
     },
     {
       "type": "software",
@@ -404727,13 +404908,6 @@
       "spec_version": "2.1",
       "id": "software--a9070fdc-c3a7-5ce0-b100-031ade6c6089",
       "name": "Linux Kernel (\u003e= 4.4, \u003c 4.9.316)"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--a90ad8d8-b549-53f7-a97a-04ceafcb4b1a",
-      "name": "Chrome (\u003c 158.0.8127.88)",
-      "vendor": "Google"
     },
     {
       "type": "software",
@@ -409083,6 +409257,12 @@
       "id": "software--cbe644c8-1707-50bd-bdc2-1414f13257d5",
       "name": "Fider (\u003c 0.34.0)",
       "vendor": "Fider"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--cbe73a80-0e00-5523-bed5-dbbbf92bcd2b",
+      "name": "Vivaldi"
     },
     {
       "type": "software",
