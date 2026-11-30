@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--a857855d-f40e-5e2a-8de9-4b8042e1962d",
+  "id": "bundle--52572e8b-35fb-5853-bf2e-45defc652868",
   "objects": [
     {
       "type": "attack-pattern",
@@ -3979,6 +3979,19 @@
       "pattern": "[ipv4-addr:value = '168.144.176.164']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:29:13.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14233ee2-1d8f-50fa-a99b-69d293ad364a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T08:24:55.000Z",
+      "modified": "2026-11-30T08:24:55.000Z",
+      "name": "url: https://pub-d19c0c8b20f742b7abe6b358019ec3be.r2.dev/ghostpelsec.gif.php",
+      "description": "URL associated with the public proof-of-concept exploit code",
+      "pattern": "[url:value = 'https://pub-d19c0c8b20f742b7abe6b358019ec3be.r2.dev/ghostpelsec.gif.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-30T08:24:55.000Z"
     },
     {
       "type": "indicator",
@@ -9699,6 +9712,17 @@
       "relationship_type": "has",
       "source_ref": "software--02091b8b-3d48-54f2-b361-0d74a2675a99",
       "target_ref": "vulnerability--16cf8d63-e45c-5dbb-9b84-98e9b88724c5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--02af455b-f50b-5e57-9f57-9a87c3713b69",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--7a162b8e-d541-5ea4-9e50-7e300e318252",
+      "target_ref": "vulnerability--41127a84-e6dd-5019-ae11-f795e76dc818"
     },
     {
       "type": "relationship",
@@ -124169,6 +124193,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a970f9f4-523d-535d-933a-f3fa0749853f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T08:24:55.000Z",
+      "modified": "2026-11-30T08:24:55.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--a34a68ab-846d-5f82-ad49-f82690063a82",
+      "target_ref": "indicator--14233ee2-1d8f-50fa-a99b-69d293ad364a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a970fe4f-855a-514c-a238-4902fe8bee98",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-22T11:11:34.000Z",
@@ -164161,6 +164196,17 @@
       "relationship_type": "has",
       "source_ref": "software--e600eefe-b517-5fc6-8865-29f2e1f407ba",
       "target_ref": "vulnerability--8d86feca-eccf-5d7f-a086-df10c13907e9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e4b8210b-9a61-5596-8428-91c8d8b503d2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T08:24:55.000Z",
+      "modified": "2026-11-30T08:24:55.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--a34a68ab-846d-5f82-ad49-f82690063a82",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -309261,6 +309307,63 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--a34a68ab-846d-5f82-ad49-f82690063a82",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T08:24:55.000Z",
+      "modified": "2026-11-30T08:24:55.000Z",
+      "name": "Podlove Podcast Publisher: Arbitrary File Upload",
+      "description": "## Overview\nThe Podlove Podcast Publisher plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the 'move_as_original_file' function. This vulnerability affects all versions of the plugin up to and including 4.2.6.\n\n## Attack Chain\nUnauthenticated attackers can leverage this vulnerability to upload arbitrary files to the affected site's server, which may make remote code execution possible.\n\n## Impact\nSuccessful exploitation allows unauthenticated attackers to upload arbitrary files to the server, with potential for remote code execution.\n\n## Recommendation\nCheck the plugin vendor for available updates. The source of this information does not provide a fixed release version; remediation status is unknown.",
+      "published": "2026-11-30T08:24:55.000Z",
+      "labels": [
+        "cve-2025-10147",
+        "file-upload",
+        "rce",
+        "wordpress"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "indicator--14233ee2-1d8f-50fa-a99b-69d293ad364a",
+        "software--7a162b8e-d541-5ea4-9e50-7e300e318252",
+        "vulnerability--41127a84-e6dd-5019-ae11-f795e76dc818"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-30-podlove-file-upload-cve-2025-10147",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-podlove-file-upload-cve-2025-10147/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2025-10147"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GHOSTPEL-SEC-CVE-2025-10147"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GHOSTPEL-SEC-CVE-2025-10147\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-11-30-podlove-file-upload-cve-2025-10147",
+      "x_craftedsignal_event_id": "brief-2026-11-30-podlove-file-upload-cve-2025-10147",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-podlove-file-upload-cve-2025-10147/",
+      "x_craftedsignal_activity_at": "2026-11-30T08:24:55.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01426,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--a358e01b-0f4f-5c42-954e-a952c29e9fb0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T14:44:26.000Z",
@@ -393389,6 +393492,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--7a162b8e-d541-5ea4-9e50-7e300e318252",
+      "name": "Podlove Podcast Publisher (\u003c= 4.2.6)",
+      "vendor": "eteubert"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--7a23affe-7654-53e1-ab11-4042d97e4ad0",
       "name": "c-icap-server (\u003c= 0.5.15, 0.6.0-0.6.5)",
       "vendor": "c-icap"
@@ -431264,6 +431374,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-135279",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135279"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--41127a84-e6dd-5019-ae11-f795e76dc818",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2025-10147",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2025-10147",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-10147"
         }
       ]
     },
