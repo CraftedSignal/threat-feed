@@ -1,12 +1,26 @@
 ---
 brief_id: brief-2026-11-30-devtunnels-execution
 event_id: brief-2026-11-30-devtunnels-execution
-revision: 1
-activity_at: "2026-11-30T18:08:17Z"
+revision: 2
+activity_at: "2026-12-01T21:13:13Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-01T21:13:13Z"
+    checksum: sha256:d957302a7606943ff0e0dd4200a6d23033de75093ec859c906389cd850aa3b2d
+    summary: new IOCs
+    changed_fields:
+      - affected_vendors
+      - iocs
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/command_and_control_devtunnel_host_execution.toml
 title: Windows Devtunnels Execution
 slug: 2026-11-devtunnels-execution
 description: Microsoft Devtunnels, a feature for exposing local development environments to the internet, can be misused by attackers to establish covert communication channels.
 date: "2026-11-30T18:08:17Z"
+lastmod: "2026-12-01T21:12:44Z"
 type: advisory
 types:
   - advisory
@@ -22,6 +36,8 @@ source_assessment:
 tags:
   - endpoint
   - command-and-control
+vendors:
+  - Microsoft
 products:
   - Microsoft Devtunnels
 affected_os:
@@ -35,6 +51,14 @@ mitre_ttps:
 references:
   - https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_devtunnels_execution.yml
   - https://blueteamops.medium.com/detecting-dev-tunnels-16f0994dc3e2
+  - https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/command_and_control_devtunnel_host_execution.toml
+iocs:
+  - type: domain
+    value: '*.devtunnels.ms'
+  - type: domain
+    value: global.rel.tunnels.api.visualstudio.com
+ioc_counts:
+  domain: 2
 rules:
   - title: Windows Devtunnels Execution
     description: Detects the execution of Microsoft devtunnels.exe or the loading of devtunnel.dll.
@@ -44,6 +68,14 @@ rules:
       - process_creation
       - windows
 rules_count: 1
+updates:
+  - at: "2026-12-01T21:12:44Z"
+    level: L1
+    summary: new IOCs
+    sources:
+      - elastic
+    source_urls:
+      - https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/command_and_control_devtunnel_host_execution.toml
 ---
 
 ## Overview

@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--5301ff3d-14ad-5df6-8721-cbafb83d7908",
+  "id": "bundle--318ca706-e026-5f89-bab3-688ac545ff86",
   "objects": [
     {
       "type": "attack-pattern",
@@ -271,22 +271,6 @@
           "source_name": "mitre-attack",
           "external_id": "T1070",
           "url": "https://attack.mitre.org/techniques/T1070"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--09898053-6050-568b-9b47-61c1e3e2e624",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Cloud Secrets Management Stores",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1555.006",
-          "url": "https://attack.mitre.org/techniques/T1555/006"
         }
       ]
     },
@@ -3269,6 +3253,22 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
+      "id": "attack-pattern--ddeae1b6-0e08-50d8-87ed-7f9f3f502e5f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Linux and Mac File and Directory Permissions Modification",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1222.002",
+          "url": "https://attack.mitre.org/techniques/T1222/002"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
       "id": "attack-pattern--de70c912-f2cd-5897-a69b-bd02a5e9fb39",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -5239,6 +5239,19 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--4adc533c-ac49-52d2-8ac9-257e45c7acb7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:08:17.000Z",
+      "modified": "2026-12-01T21:13:13.000Z",
+      "name": "domain: global.rel.tunnels.api.visualstudio.com",
+      "description": "Microsoft API endpoint for Dev Tunnel relay communication.",
+      "pattern": "[domain-name:value = 'global.rel.tunnels.api.visualstudio.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-30T18:08:17.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--4c684611-8d53-55dc-920c-9c90ab37c53d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-21T12:01:21.000Z",
@@ -5597,19 +5610,6 @@
       "pattern": "[ipv4-addr:value = '167.71.75.155']",
       "pattern_type": "stix",
       "valid_from": "2026-11-25T20:41:49.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--5f43dba4-35e4-592e-bd78-bdbed4fb2e0b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:35:48.000Z",
-      "modified": "2026-11-06T05:26:47.000Z",
-      "name": "ip: 199.19.77.18",
-      "description": "Tor exit node used for service principal sign-ins.",
-      "pattern": "[ipv4-addr:value = '199.19.77.18']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-01T20:35:48.000Z"
     },
     {
       "type": "indicator",
@@ -6830,19 +6830,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--a60d9af7-75f8-59a8-a6e2-05363b481d0e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:35:48.000Z",
-      "modified": "2026-11-06T05:26:47.000Z",
-      "name": "ip: 65.87.223.26",
-      "description": "Malicious operation source; involved in vulnerability exploitation and App Service token theft.",
-      "pattern": "[ipv4-addr:value = '65.87.223.26']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-01T20:35:48.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--a6889edf-9c32-5e9f-92bb-15493ce2260c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:32:17.000Z",
@@ -6917,19 +6904,6 @@
       "pattern": "[domain-name:value = 'www.mwanainchi.co.ke']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:42:28.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--abcafd3f-a02e-5ede-9403-38af39949137",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:35:48.000Z",
-      "modified": "2026-11-06T05:26:47.000Z",
-      "name": "ip: 199.19.77.84",
-      "description": "Source of unauthorized service principal sign-ins and cloud resource discovery.",
-      "pattern": "[ipv4-addr:value = '199.19.77.84']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-01T20:35:48.000Z"
     },
     {
       "type": "indicator",
@@ -7112,6 +7086,19 @@
       "pattern": "[ipv4-addr:value = '94.181.203.45']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:38:48.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4a2044d-c5b4-548a-bb3e-9d361287017f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:08:17.000Z",
+      "modified": "2026-12-01T21:13:13.000Z",
+      "name": "domain: *.devtunnels.ms",
+      "description": "Microsoft Dev Tunnels infrastructure used for command and control relays.",
+      "pattern": "[domain-name:value = '*.devtunnels.ms']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-30T18:08:17.000Z"
     },
     {
       "type": "indicator",
@@ -8138,19 +8125,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--f5febe42-2670-5a3c-bc30-31224a9ad066",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:35:48.000Z",
-      "modified": "2026-11-06T05:26:47.000Z",
-      "name": "ip: 157.22.126.128",
-      "description": "Reconnaissance operations targeting Azure AI workloads.",
-      "pattern": "[ipv4-addr:value = '157.22.126.128']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-01T20:35:48.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--f6020d08-1042-5a5a-af37-c4b1371c128f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:39:05.000Z",
@@ -8462,17 +8436,6 @@
       "relationship_type": "has",
       "source_ref": "software--60666e34-670a-54a6-ab50-32898d42f518",
       "target_ref": "vulnerability--dff6173e-2021-5988-835e-354591413b64"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--0021ea23-e684-5e09-9434-fdae44826e79",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--0c0e72d4-6099-59e0-a789-5cadb500f4bc",
-      "target_ref": "vulnerability--114868b6-d40d-591d-b091-569fb4feff5a"
     },
     {
       "type": "relationship",
@@ -48220,17 +48183,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--36fcd63b-5da9-521c-8f68-21ed0e2f196d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:35:48.000Z",
-      "modified": "2026-11-06T05:26:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--73da31d6-aef8-5b5e-9f9b-796f8f5df68a",
-      "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--3702cf0e-0af5-50c3-aac5-5a146ec87aee",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -64962,17 +64914,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--4e88f2b1-4673-5667-9e54-d6e76dcf5619",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:35:48.000Z",
-      "modified": "2026-11-06T05:26:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--73da31d6-aef8-5b5e-9f9b-796f8f5df68a",
-      "target_ref": "attack-pattern--80ecaa80-47dc-56ec-ad93-d8423043f218"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--4e8f6441-8a3d-56db-9664-b891caec0425",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -70198,17 +70139,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--55d851ec-e0c8-5097-afd9-6b34db72f8ec",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:35:48.000Z",
-      "modified": "2026-11-06T05:26:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--73da31d6-aef8-5b5e-9f9b-796f8f5df68a",
-      "target_ref": "indicator--a60d9af7-75f8-59a8-a6e2-05363b481d0e"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--55dc0ba9-f4df-5e55-861c-1a6f5d51e2cf",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T03:04:04.000Z",
@@ -71976,17 +71906,6 @@
       "relationship_type": "has",
       "source_ref": "software--02091b8b-3d48-54f2-b361-0d74a2675a99",
       "target_ref": "vulnerability--c34094cc-0d56-5831-982d-4c5f6e4cdd15"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--58445548-7790-5680-8580-1368796a38b9",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:48:33.000Z",
-      "modified": "2026-11-01T20:48:33.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--2e65b3a4-323c-5d59-9397-40ca761e165f",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -76156,17 +76075,6 @@
       "relationship_type": "has",
       "source_ref": "software--10d5fe65-0fe6-5da5-8b9e-f86e108b3bb1",
       "target_ref": "vulnerability--ac6aeb1b-1fad-5542-a2a5-ba905dc53336"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--5e1d0ee0-fe05-5df9-af40-21021c5f465b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:35:48.000Z",
-      "modified": "2026-11-06T05:26:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--73da31d6-aef8-5b5e-9f9b-796f8f5df68a",
-      "target_ref": "attack-pattern--09898053-6050-568b-9b47-61c1e3e2e624"
     },
     {
       "type": "relationship",
@@ -93265,17 +93173,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--75e0086b-09b8-58ab-b423-e45a8b464783",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:35:48.000Z",
-      "modified": "2026-11-06T05:26:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--73da31d6-aef8-5b5e-9f9b-796f8f5df68a",
-      "target_ref": "attack-pattern--6f935ba9-beb8-5ca0-8098-c7c045ce2de3"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--75e4ef60-fad4-5ae5-b6ae-5e7ae22b1df8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -104529,17 +104426,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--84fc27f5-63b0-582d-985d-c9b189677df1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:35:48.000Z",
-      "modified": "2026-11-06T05:26:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--73da31d6-aef8-5b5e-9f9b-796f8f5df68a",
-      "target_ref": "attack-pattern--01b0e09b-1506-5d2d-8ffa-f7854bbc1154"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--84fed44a-c10f-535f-a97a-2d233ee30311",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -104565,7 +104451,7 @@
       "id": "relationship--85046adc-70a9-511e-a073-083e55e9bd91",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-30T18:08:17.000Z",
-      "modified": "2026-11-30T18:08:17.000Z",
+      "modified": "2026-12-01T21:13:13.000Z",
       "relationship_type": "uses",
       "source_ref": "report--34145ce8-cce2-5e82-b4e2-a5b2d6571a0c",
       "target_ref": "attack-pattern--af8a173c-24c5-549d-93d6-e942357a5af7"
@@ -106377,17 +106263,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--8780ef8b-9ca4-5f8e-87ce-49c53350065d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:35:48.000Z",
-      "modified": "2026-11-06T05:26:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--73da31d6-aef8-5b5e-9f9b-796f8f5df68a",
-      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--8781cc95-95ec-5676-b196-1d130c021bcd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -107803,6 +107678,17 @@
       "relationship_type": "uses",
       "source_ref": "report--0d5e1625-6d25-5917-bc47-c01a84099c0b",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--89b4bbec-9c2d-5bb6-8a90-4cb607b320bb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:08:17.000Z",
+      "modified": "2026-12-01T21:13:13.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--34145ce8-cce2-5e82-b4e2-a5b2d6571a0c",
+      "target_ref": "indicator--4adc533c-ac49-52d2-8ac9-257e45c7acb7"
     },
     {
       "type": "relationship",
@@ -120270,17 +120156,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--9c442398-b0f2-5982-b32c-e0b64e13b259",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:35:48.000Z",
-      "modified": "2026-11-06T05:26:47.000Z",
-      "relationship_type": "attributed-to",
-      "source_ref": "report--73da31d6-aef8-5b5e-9f9b-796f8f5df68a",
-      "target_ref": "threat-actor--49a58259-e320-5333-9a45-ad035ebb038f"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--9c44ad64-e229-5c8b-90f8-9025d8524406",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -121289,17 +121164,6 @@
       "relationship_type": "has",
       "source_ref": "software--a9cedef4-2410-5963-b761-956c18697983",
       "target_ref": "vulnerability--8cad43f9-df89-5ff3-bac1-e9ce6f60171a"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--9d9d9075-365c-5931-81d5-29256f260d56",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:35:48.000Z",
-      "modified": "2026-11-06T05:26:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--73da31d6-aef8-5b5e-9f9b-796f8f5df68a",
-      "target_ref": "indicator--f5febe42-2670-5a3c-bc30-31224a9ad066"
     },
     {
       "type": "relationship",
@@ -129752,6 +129616,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a9632047-6e1e-5233-84da-74bc0d748154",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:08:17.000Z",
+      "modified": "2026-12-01T21:13:13.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--34145ce8-cce2-5e82-b4e2-a5b2d6571a0c",
+      "target_ref": "indicator--b4a2044d-c5b4-548a-bb3e-9d361287017f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a9642a2d-6777-5a8c-ac02-7ce4f7747487",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -135318,17 +135193,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--b07fa8f2-3e97-5524-b6d8-7581000dcf96",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:09:55.000Z",
-      "modified": "2026-11-01T20:09:55.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--be3a94b4-dcd9-56e3-984a-67b58b963372",
-      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--b083d6cd-e834-549a-92fc-2e3cff054eaf",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -138801,17 +138665,6 @@
       "relationship_type": "uses",
       "source_ref": "report--14d2abb7-9c04-52d2-88a3-f7133e973705",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--b54123fa-3cbd-53f3-8389-f1f9a64e2841",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:35:48.000Z",
-      "modified": "2026-11-06T05:26:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--73da31d6-aef8-5b5e-9f9b-796f8f5df68a",
-      "target_ref": "indicator--abcafd3f-a02e-5ede-9403-38af39949137"
     },
     {
       "type": "relationship",
@@ -152335,6 +152188,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c840418b-0536-5396-b9ad-66873710022f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:11:47.000Z",
+      "modified": "2026-12-01T21:11:47.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--6f72f456-f471-5d71-99ac-cbf419641227",
+      "target_ref": "attack-pattern--ddeae1b6-0e08-50d8-87ed-7f9f3f502e5f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c842bc3f-4655-5550-aace-74f3cd9c7788",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-22T11:10:43.000Z",
@@ -156643,17 +156507,6 @@
       "relationship_type": "has",
       "source_ref": "software--a9309f1f-bb30-5efa-b522-c52383a1bbb9",
       "target_ref": "vulnerability--214fab7c-3ab9-5adc-8e52-aa0ef41931bf"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--ce41365d-211d-5e69-af48-5b3de7597019",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--dba0aada-b3b0-5cc6-a42d-c06174b0e513",
-      "target_ref": "vulnerability--2b735269-afb9-5d9e-b55e-4ad24cac1c73"
     },
     {
       "type": "relationship",
@@ -161747,17 +161600,6 @@
       "relationship_type": "has",
       "source_ref": "software--10d5fe65-0fe6-5da5-8b9e-f86e108b3bb1",
       "target_ref": "vulnerability--82b6a6da-8986-5c4d-86f5-ac7a0a52f32d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--d5f9992c-f505-5f1f-9307-7c39bef6c499",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--355c53b0-936d-5a00-9bc2-3f86f8fa552d",
-      "target_ref": "vulnerability--2b735269-afb9-5d9e-b55e-4ad24cac1c73"
     },
     {
       "type": "relationship",
@@ -169957,17 +169799,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--e2315755-41de-5b4c-9da8-cae3d2bafd44",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:35:48.000Z",
-      "modified": "2026-11-06T05:26:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--73da31d6-aef8-5b5e-9f9b-796f8f5df68a",
-      "target_ref": "attack-pattern--237dc190-baec-5f58-ba15-3a2faf4e9150"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--e238dbe4-4e7c-57d4-ab76-db2e31308af7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -176964,17 +176795,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--eca48c98-d317-5c3f-9eb7-f7a5b1577add",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:35:48.000Z",
-      "modified": "2026-11-06T05:26:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--73da31d6-aef8-5b5e-9f9b-796f8f5df68a",
-      "target_ref": "attack-pattern--5817493e-ef12-5a84-adbd-e6ff66112ecd"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--ecb76ec4-7876-50cd-9217-cb9354178780",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -178291,17 +178111,6 @@
       "relationship_type": "has",
       "source_ref": "software--7dacf84e-e87f-51f6-a675-88d0def81084",
       "target_ref": "vulnerability--50d6ff7b-761d-56cb-b448-0abd415856f8"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--ee5c0deb-38a2-5165-9abe-59c634defdbc",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:35:48.000Z",
-      "modified": "2026-11-06T05:26:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--73da31d6-aef8-5b5e-9f9b-796f8f5df68a",
-      "target_ref": "indicator--5f43dba4-35e4-592e-bd78-bdbed4fb2e0b"
     },
     {
       "type": "relationship",
@@ -226661,52 +226470,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--2e65b3a4-323c-5d59-9397-40ca761e165f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:48:33.000Z",
-      "modified": "2026-11-01T20:48:33.000Z",
-      "name": "PhpSpreadsheet: XmlScanner TOCTOU bypass leading to XXE and DoS (CVE-2026-108357)",
-      "description": "## Overview\n\nPhpSpreadsheet contains a Time-of-Check Time-of-Use (TOCTOU) vulnerability (CVE-2026-108357) in its `XmlScanner::scan()` method. The scanner performs two sequential passes over input data, but the `unentity()` callback - which decodes HTML entities - executes *after* the security pattern check in both passes. By using double-encoded numeric entities (e.g., `\u0026#38;#60;`), an attacker can hide `\u0026lt;!DOCTYPE` declarations from the security filter. The first pass decodes the entity into a single-encoded format, and the second pass completes the decoding, resulting in a malicious `\u0026lt;!DOCTYPE` payload that the XML parser then executes.\n\n## Attack Chain\n\n1. Attacker crafts a malicious SpreadsheetML XML file containing double-encoded entities (e.g., `\u0026#38;#60;` for `\u003c`).\n2. The `Reader\\Xml` component passes the raw file content to `XmlScanner::scan()`.\n3. `XmlScanner::scan()` performs a pattern match on the raw input; the malicious `\u0026lt;!DOCTYPE` remains hidden.\n4. The `unentity()` callback executes `html_entity_decode()`, converting the double-encoded entity to a single-encoded entity.\n5. The partially decoded XML is stored in `Xml::$fileContents`.\n6. The `Xml` reader initiates a second scan pass, which also fails to match the pattern because the entity is only partially decoded.\n7. The `unentity()` callback executes again, converting the single-encoded entity into the raw `\u003c` character.\n8. `simplexml_load_string()` processes the final, now-malicious XML, triggering entity expansion (DoS) or XXE.\n\n## Impact\n\n- **Denial of Service:** Exploitation causes quadratic memory blowup via entity expansion.\n- **Information Disclosure:** XXE/SSRF allows unauthorized reading of local files or internal network resources, specifically on PHP versions \u003c 8.0 or when `LIBXML_NOENT` is enabled.\n\n## Recommendation\n\n- Upgrade PhpSpreadsheet to a patched version once available from PHPOffice.\n- Audit applications that use `PhpOffice\\PhpSpreadsheet\\Reader\\Xml` to identify intake points for user-supplied SpreadsheetML files.\n- Implement file-type validation and strictly forbid `LIBXML_NOENT` if using older PHP environments.\n",
-      "published": "2026-11-01T20:48:33.000Z",
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--355c53b0-936d-5a00-9bc2-3f86f8fa552d",
-        "software--dba0aada-b3b0-5cc6-a42d-c06174b0e513",
-        "vulnerability--2b735269-afb9-5d9e-b55e-4ad24cac1c73"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-01-phpspreadsheet-xxe-dos",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-phpspreadsheet-xxe-dos/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/advisories/GHSA-rxj4-h86g-25gc"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108357"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-01-phpspreadsheet-xxe-dos",
-      "x_craftedsignal_event_id": "brief-2026-11-01-phpspreadsheet-xxe-dos",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-phpspreadsheet-xxe-dos/",
-      "x_craftedsignal_activity_at": "2026-11-01T20:48:33.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_epss_max": 0.00463,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--2e68cad8-3acb-5c4c-aa5a-775a97d30bf8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-19T04:42:52.000Z",
@@ -233177,7 +232940,7 @@
       "id": "report--34145ce8-cce2-5e82-b4e2-a5b2d6571a0c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-30T18:08:17.000Z",
-      "modified": "2026-11-30T18:08:17.000Z",
+      "modified": "2026-12-01T21:13:13.000Z",
       "name": "Windows Devtunnels Execution",
       "description": "## Overview\nMicrosoft Devtunnels is a feature within Visual Studio that allows developers to expose their local development environment to the internet via secure, temporary tunnels, enabling external access for testing webhooks, APIs, and other services. While designed for legitimate development purposes, an attacker could exploit this feature to expose a compromised system or service to the internet, creating a covert communication channel that bypasses network security measures.\n\n## Attack Chain\nBy using Dev Tunnels, the attacker can establish a remote connection to the compromised environment, facilitate data exfiltration, or maintain command-and-control communications while avoiding detection by blending their activities with legitimate development traffic.\n\n## Impact\nMisuse of this feature may enable attackers to maintain remote access to a compromised environment, facilitate data exfiltration, or maintain command-and-control communications.\n\n## Recommendation\nDetection teams should monitor for the execution of Microsoft devtunnels.exe or the loading of devtunnel.dll. As some legitimate developers may use Microsoft Devtunnels for testing and debugging, it is recommended to filter alerts for approved development environments and users.",
       "published": "2026-11-30T18:08:17.000Z",
@@ -233188,7 +232951,9 @@
       "object_refs": [
         "attack-pattern--af8a173c-24c5-549d-93d6-e942357a5af7",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--9bbc2c45-7a03-5df3-83cc-2f3385491959"
+        "indicator--4adc533c-ac49-52d2-8ac9-257e45c7acb7",
+        "indicator--b4a2044d-c5b4-548a-bb3e-9d361287017f",
+        "software--d8e7180e-0d5c-53b6-9cdd-d4caf961ad5e"
       ],
       "external_references": [
         {
@@ -233202,15 +232967,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/command_and_control_devtunnel_host_execution.toml"
+        },
+        {
+          "source_name": "reference",
           "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_devtunnels_execution.yml"
         }
       ],
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-11-30-devtunnels-execution",
       "x_craftedsignal_event_id": "brief-2026-11-30-devtunnels-execution",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-devtunnels-execution/",
-      "x_craftedsignal_activity_at": "2026-11-30T18:08:17.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T21:13:13.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -283862,6 +283631,55 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--6f72f456-f471-5d71-99ac-cbf419641227",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:11:47.000Z",
+      "modified": "2026-12-01T21:11:47.000Z",
+      "name": "Linux Change File Owner To Root",
+      "description": "## Overview\nThis detection identifies `chown` or `chgrp` commands that attempt to assign a file or directory to the root user or group on Linux. It uses process creation telemetry (Sysmon for Linux EventID 1) to check the command line for root or the numeric ID 0. The detection does not confirm whether the ownership change succeeded.\n\n## Attack Chain\n- Technique: Linux and Mac File and Directory Permissions Modification (T1222.002)\n\n## Impact\nAttackers may attempt to modify file or directory ownership to gain unauthorized access, maintain persistence, or facilitate privilege escalation.\n\n## Recommendation\nInvestigate the target file, parent process, and user context to distinguish routine administrative activities - such as package installations or configuration management scripts - from unauthorized changes.",
+      "published": "2026-12-01T21:11:47.000Z",
+      "object_refs": [
+        "attack-pattern--ddeae1b6-0e08-50d8-87ed-7f9f3f502e5f",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1edfeb55-27e1-5902-b73a-a579755e07c3",
+        "software--9387fe0f-6725-5207-9634-e0b85646932a",
+        "software--e2b5646e-b488-50fe-bd79-8ffd4e160216"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-linux-root-chown",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-root-chown/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://askubuntu.com/questions/617850/changing-from-user-to-superuser"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/linux_change_file_owner_to_root.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://unix.stackexchange.com/questions/101073/how-to-change-permissions-from-root-user-to-all-users"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-linux-root-chown",
+      "x_craftedsignal_event_id": "brief-2026-12-01-linux-root-chown",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-root-chown/",
+      "x_craftedsignal_activity_at": "2026-12-01T21:11:47.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--6f7ed21a-3ae0-5b1c-8f00-e7a0b7a9bd67",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T17:20:20.000Z",
@@ -286993,120 +286811,6 @@
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_epss_max": 0.00716,
       "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--73da31d6-aef8-5b5e-9f9b-796f8f5df68a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:35:48.000Z",
-      "modified": "2026-11-06T05:26:47.000Z",
-      "name": "Adoption of Autonomous Agentic Frameworks for Offensive Operations",
-      "description": "## Overview\n\nThreat actors are increasingly weaponizing agentic, LLM-driven offensive frameworks - specifically ARTEX, Hexstrike, and CAIRN - to automate multiple stages of the attack lifecycle. These tools translate high-level tactical goals into machine commands, enabling rapid execution of reconnaissance, privilege escalation, and lateral movement. Unlike human operators, these frameworks exhibit distinct forensic characteristics, such as executing complex tasks in compressed bursts (2-25 seconds) and relying on iterative trial-and-error that generates high log volumes.\n\n## Attack Chain\n\n1. Initial Access: Adversaries utilize compromised credentials to gain entry.\n2. Reconnaissance: Agentic frameworks profile target environments (e.g., Active Directory, cloud infrastructure/AWS security groups).\n3. Exploitation: Frameworks target specific services, such as Linux web servers, using exposed application-specific APIs.\n4. Execution/Persistence: Automated injection of malicious files; specifically, poisoning MySQL general logs via `SET GLOBAL general_log_file` to write webshells to public directories.\n5. Lateral Movement: Autonomous exploration and pivot execution between services.\n6. Exfiltration: Automated staging and preparation of stolen data.\n\n## Impact\n\nAutomated attack frameworks enable adversaries to move from initial access to deep system access in significantly reduced timeframes, with observed incidents occurring in as little as 15 minutes. The high-volume, iterative nature of agentic activity increases the speed and scale of data theft and infrastructure exploitation.\n\n## Recommendation\n\n- Implement control-plane isolation to prevent automated tools from harvesting cloud service credentials.\n- Enforce short-lived credentials and strict least-privilege policies to limit the scope of autonomous tool activity.\n- Implement network segmentation to disrupt the lateral movement paths frequently probed by automated agents.\n- Deploy behavioral analytics to detect rapid, burst-like execution patterns that deviate from human-paced administrative activity.\n",
-      "published": "2026-11-01T20:35:48.000Z",
-      "labels": [
-        "ai-enabled-threats",
-        "automated-attacks",
-        "azure",
-        "cloud",
-        "cloud-security",
-        "credential-access",
-        "defense-evasion",
-        "identity",
-        "offensive-frameworks",
-        "privilege-escalation",
-        "rce",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--01b0e09b-1506-5d2d-8ffa-f7854bbc1154",
-        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
-        "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
-        "attack-pattern--09898053-6050-568b-9b47-61c1e3e2e624",
-        "attack-pattern--237dc190-baec-5f58-ba15-3a2faf4e9150",
-        "attack-pattern--5817493e-ef12-5a84-adbd-e6ff66112ecd",
-        "attack-pattern--6f935ba9-beb8-5ca0-8098-c7c045ce2de3",
-        "attack-pattern--80ecaa80-47dc-56ec-ad93-d8423043f218",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "indicator--5f43dba4-35e4-592e-bd78-bdbed4fb2e0b",
-        "indicator--a60d9af7-75f8-59a8-a6e2-05363b481d0e",
-        "indicator--abcafd3f-a02e-5ede-9403-38af39949137",
-        "indicator--f5febe42-2670-5a3c-bc30-31224a9ad066",
-        "software--2cd58b41-66b2-5245-8ac1-c7148220bca8",
-        "software--35ded41b-8223-548a-8b44-44f0b6542da6",
-        "software--4acc9506-a5e8-5c4e-89e6-655bd8fa8f8e",
-        "software--579335bd-eb93-55cf-b6e4-aba8e6137f99",
-        "software--70a81370-8370-5759-8028-78b687cec985",
-        "software--84807e8d-33ca-5d50-9cdd-fabcacd68c6c",
-        "software--d68808ce-1f39-50da-913c-50a81807535a",
-        "threat-actor--49a58259-e320-5333-9a45-ad035ebb038f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-01-artex-agentic-frameworks",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-artex-agentic-frameworks/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-frameworks/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://docs.microsoft.com/en-us/azure/azure-monitor/platform/diagnostic-settings"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/elastic/detection-rules/blob/main/rules/integrations/azure/credential_access_key_vault_secret_burst_by_application.toml"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/elastic/detection-rules/blob/main/rules/integrations/azure/defense_evasion_insights_diagnostic_settings_deletion.toml"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://learn.microsoft.com/en-us/azure/key-vault/general/logging"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4286"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.microsoft.com/en-us/security/blog/2025/10/20/inside-the-attack-chain-threat-activity-targeting-azure-blob-storage/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.wiz.io/blog/artex-in-the-wild-storm-0940-expands-targeting-of-it-and-software-vendors"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-01-artex-agentic-frameworks",
-      "x_craftedsignal_event_id": "brief-2026-11-01-artex-agentic-frameworks",
-      "x_craftedsignal_revision": 5,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-artex-agentic-frameworks/",
-      "x_craftedsignal_activity_at": "2026-11-06T05:26:47.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "threat",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "confirmed_active",
-        "source_url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/",
-        "observed_at": "2026-11-05T23:46:50.000Z",
-        "confidence": "high"
-      },
-      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -349948,59 +349652,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--be3a94b4-dcd9-56e3-984a-67b58b963372",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T20:09:55.000Z",
-      "modified": "2026-11-01T20:09:55.000Z",
-      "name": "Gitea: Archived repository metadata authorization bypass (CVE-2026-116296)",
-      "description": "## Overview\nGitea repositories configured as \"archived\" are intended to be permanently read-only. However, due to a missing authorization check (CWE-862) in the API middleware, users with write-collaborator access can bypass these restrictions. While previous security patches (PR #39839) secured Issues and Wikis, the API routes for Milestones, Releases, and Labels remained unprotected. This vulnerability is fixed in Gitea v28.2.1.\n\n## Impact\nUsers with write-collaborator privileges can tamper with historical project data, including deleting or modifying milestones and releases, which compromises the integrity of repositories intended to serve as audit-grade snapshots.\n\n## Recommendation\n- Upgrade all Gitea instances running versions \u003c= v28.2.0 to v28.2.1 or later.\n- Audit logs for API write activity on repositories marked as archived to identify potential unauthorized modifications.\n",
-      "published": "2026-11-01T20:09:55.000Z",
-      "labels": [
-        "authorization-bypass",
-        "cve-2026-116296",
-        "webserver"
-      ],
-      "object_refs": [
-        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--0c0e72d4-6099-59e0-a789-5cadb500f4bc",
-        "vulnerability--114868b6-d40d-591d-b091-569fb4feff5a"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-01-gitea-archived-repo-bypass",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-gitea-archived-repo-bypass/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/go-gitea/gitea/security/advisories/GHSA-6h2f-c8jm-84hc"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=30B5F992-F9A7-5310-8FA7-953D5ACF6CE8"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=30B5F992-F9A7-5310-8FA7-953D5ACF6CE8\u0026utm_source=rss\u0026utm_medium=rss"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-11-01-gitea-archived-repo-bypass",
-      "x_craftedsignal_event_id": "brief-2026-11-01-gitea-archived-repo-bypass",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-gitea-archived-repo-bypass/",
-      "x_craftedsignal_activity_at": "2026-11-01T20:09:55.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--be3d69c2-4f5b-5a0e-9bc1-90e6b99129e1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-10T02:45:15.000Z",
@@ -405574,13 +405225,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--0c0e72d4-6099-59e0-a789-5cadb500f4bc",
-      "name": "Gitea (\u003c= v28.2.0)",
-      "vendor": "Gitea"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--0c2241a5-82f7-534a-9661-bd331d0341b1",
       "name": "E2 Series IP Cameras (\u003c 1.12.0.25)",
       "vendor": "Geutebrück"
@@ -410640,13 +410284,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--355c53b0-936d-5a00-9bc2-3f86f8fa552d",
-      "name": "PhpSpreadsheet (\u003e= 4.0.0, \u003c= 5.9.0)",
-      "vendor": "PHPOffice"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--355e91d8-5548-5989-a1e5-d15cb7788621",
       "name": "Windows Server 2025 (Server Core installation) (\u003e= 10.0.26100.0, \u003c 10.0.26100.6905)",
       "vendor": "Microsoft"
@@ -413467,12 +413104,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--4acc9506-a5e8-5c4e-89e6-655bd8fa8f8e",
-      "name": "Exchange"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--4ae26112-125a-570d-8176-62f4165691f8",
       "name": "Make",
       "vendor": "The Theme Foundry"
@@ -415102,12 +414733,6 @@
       "spec_version": "2.1",
       "id": "software--5791074f-22bf-53a2-96ce-b7340f823634",
       "name": "GiveWP"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--579335bd-eb93-55cf-b6e4-aba8e6137f99",
-      "name": "Azure"
     },
     {
       "type": "software",
@@ -418236,12 +417861,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--70a81370-8370-5759-8028-78b687cec985",
-      "name": "Entra"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--70ace0ca-8a1a-5c0d-80fe-35821843d172",
       "name": "http-proxy-middleware (\u003e= 3.0.0-beta.0, \u003c 3.0.11)",
       "vendor": "chimurai"
@@ -420800,12 +420419,6 @@
       "id": "software--84749115-8769-525a-a86c-6be2d5067e1d",
       "name": "Kubernetes",
       "vendor": "Kubernetes"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--84807e8d-33ca-5d50-9cdd-fabcacd68c6c",
-      "name": "MySQL"
     },
     {
       "type": "software",
@@ -423670,12 +423283,6 @@
       "id": "software--9bb3d7ca-01a1-530c-a555-b999731d5812",
       "name": "cmd/go (\u003e= 1.27.0-0, \u003c 1.27.4)",
       "vendor": "Go toolchain"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--9bbc2c45-7a03-5df3-83cc-2f3385491959",
-      "name": "Microsoft Devtunnels"
     },
     {
       "type": "software",
@@ -431310,12 +430917,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--d68808ce-1f39-50da-913c-50a81807535a",
-      "name": "Next.js"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--d6947c6b-e35c-5acf-ac17-a9949bbeebe7",
       "name": "Control for BeagleBone SL (\u003e= 3.5.0.0, \u003c 4.24.0.0)",
       "vendor": "CODESYS"
@@ -431530,6 +431131,13 @@
       "id": "software--d8cfc5cf-96dd-5aaf-b668-b00072041ce7",
       "name": "Groundhogg — AI CRM, Newsletters, and Marketing Automation (\u003c= 4.11)",
       "vendor": "Groundhogg"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--d8e7180e-0d5c-53b6-9cdd-d4caf961ad5e",
+      "name": "Microsoft Devtunnels",
+      "vendor": "Microsoft"
     },
     {
       "type": "software",
@@ -431862,13 +431470,6 @@
       "id": "software--db9fa4ec-f0aa-5e30-94c3-14967ace7070",
       "name": "Traveler (\u003c 3.2.3)",
       "vendor": "Shinetheme"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--dba0aada-b3b0-5cc6-a42d-c06174b0e513",
-      "name": "PhpSpreadsheet (\u003e= 3.3.0, \u003c= 3.10.7)",
-      "vendor": "PHPOffice"
     },
     {
       "type": "software",
@@ -436687,15 +436288,6 @@
       "created": "2025-01-01T00:00:00.000Z",
       "modified": "2025-01-01T00:00:00.000Z",
       "name": "RomCom"
-    },
-    {
-      "type": "threat-actor",
-      "spec_version": "2.1",
-      "id": "threat-actor--49a58259-e320-5333-9a45-ad035ebb038f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "STORM-0940"
     },
     {
       "type": "threat-actor",
@@ -443167,22 +442759,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-105501",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105501"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--114868b6-d40d-591d-b091-569fb4feff5a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-116296",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-116296",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116296"
         }
       ]
     },
@@ -452175,22 +451751,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-109903",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109903"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--2b735269-afb9-5d9e-b55e-4ad24cac1c73",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-108357",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-108357",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108357"
         }
       ]
     },

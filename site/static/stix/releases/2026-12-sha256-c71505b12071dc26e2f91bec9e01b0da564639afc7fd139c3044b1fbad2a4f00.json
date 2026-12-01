@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--da53ff1c-4391-5b7d-b8c4-18304e6ab3e5",
+  "id": "bundle--b4885298-3383-5f85-9dbd-a2973807ca51",
   "objects": [
     {
       "type": "attack-pattern",
@@ -575,6 +575,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1012",
           "url": "https://attack.mitre.org/techniques/T1012"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--ddeae1b6-0e08-50d8-87ed-7f9f3f502e5f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Linux and Mac File and Directory Permissions Modification",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1222.002",
+          "url": "https://attack.mitre.org/techniques/T1222/002"
         }
       ]
     },
@@ -3990,6 +4006,17 @@
       "relationship_type": "uses",
       "source_ref": "report--4a6de444-9752-5803-93b1-2a839331a7a5",
       "target_ref": "attack-pattern--942c509a-a6cb-5ec1-bdbc-488dbadf021d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c840418b-0536-5396-b9ad-66873710022f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:11:47.000Z",
+      "modified": "2026-12-01T21:11:47.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--6f72f456-f471-5d71-99ac-cbf419641227",
+      "target_ref": "attack-pattern--ddeae1b6-0e08-50d8-87ed-7f9f3f502e5f"
     },
     {
       "type": "relationship",
@@ -9241,6 +9268,55 @@
       "x_craftedsignal_revision": 1,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-vlc-vulnerabilities/",
       "x_craftedsignal_activity_at": "2026-12-01T13:07:27.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6f72f456-f471-5d71-99ac-cbf419641227",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:11:47.000Z",
+      "modified": "2026-12-01T21:11:47.000Z",
+      "name": "Linux Change File Owner To Root",
+      "description": "## Overview\nThis detection identifies `chown` or `chgrp` commands that attempt to assign a file or directory to the root user or group on Linux. It uses process creation telemetry (Sysmon for Linux EventID 1) to check the command line for root or the numeric ID 0. The detection does not confirm whether the ownership change succeeded.\n\n## Attack Chain\n- Technique: Linux and Mac File and Directory Permissions Modification (T1222.002)\n\n## Impact\nAttackers may attempt to modify file or directory ownership to gain unauthorized access, maintain persistence, or facilitate privilege escalation.\n\n## Recommendation\nInvestigate the target file, parent process, and user context to distinguish routine administrative activities - such as package installations or configuration management scripts - from unauthorized changes.",
+      "published": "2026-12-01T21:11:47.000Z",
+      "object_refs": [
+        "attack-pattern--ddeae1b6-0e08-50d8-87ed-7f9f3f502e5f",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1edfeb55-27e1-5902-b73a-a579755e07c3",
+        "software--9387fe0f-6725-5207-9634-e0b85646932a",
+        "software--e2b5646e-b488-50fe-bd79-8ffd4e160216"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-linux-root-chown",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-root-chown/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://askubuntu.com/questions/617850/changing-from-user-to-superuser"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/linux_change_file_owner_to_root.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://unix.stackexchange.com/questions/101073/how-to-change-permissions-from-root-user-to-all-users"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-linux-root-chown",
+      "x_craftedsignal_event_id": "brief-2026-12-01-linux-root-chown",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-root-chown/",
+      "x_craftedsignal_activity_at": "2026-12-01T21:11:47.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -15272,6 +15348,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--1edfeb55-27e1-5902-b73a-a579755e07c3",
+      "name": "Splunk Cloud"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--2014b8d9-b18d-5ca4-a63a-dfdc2e8f2023",
       "name": "GPT-SoVITS (\u003c= 20250606v2pro)"
     },
@@ -15831,6 +15913,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--9387fe0f-6725-5207-9634-e0b85646932a",
+      "name": "Splunk Enterprise Security"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--9604b1ee-40f3-572f-855f-e1365541da5c",
       "name": "cross-spawn (\u003c 6.0.7)",
       "vendor": "npm"
@@ -16251,6 +16339,12 @@
       "id": "software--e1efed0c-b945-5950-a124-0395bac7b4ef",
       "name": "hugo (\u003c 0.170.0)",
       "vendor": "gohugoio"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--e2b5646e-b488-50fe-bd79-8ffd4e160216",
+      "name": "Splunk Enterprise"
     },
     {
       "type": "software",

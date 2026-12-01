@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--1ba446de-a551-505c-9938-1a75878b393e",
+  "id": "bundle--ea3273dd-ab77-5b9f-ba2c-7a1231056830",
   "objects": [
     {
       "type": "attack-pattern",
@@ -5223,6 +5223,19 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--4adc533c-ac49-52d2-8ac9-257e45c7acb7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:08:17.000Z",
+      "modified": "2026-12-01T21:13:13.000Z",
+      "name": "domain: global.rel.tunnels.api.visualstudio.com",
+      "description": "Microsoft API endpoint for Dev Tunnel relay communication.",
+      "pattern": "[domain-name:value = 'global.rel.tunnels.api.visualstudio.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-30T18:08:17.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--4c684611-8d53-55dc-920c-9c90ab37c53d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-21T12:01:21.000Z",
@@ -7109,6 +7122,19 @@
       "pattern": "[ipv4-addr:value = '94.181.203.45']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:38:48.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4a2044d-c5b4-548a-bb3e-9d361287017f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:08:17.000Z",
+      "modified": "2026-12-01T21:13:13.000Z",
+      "name": "domain: *.devtunnels.ms",
+      "description": "Microsoft Dev Tunnels infrastructure used for command and control relays.",
+      "pattern": "[domain-name:value = '*.devtunnels.ms']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-30T18:08:17.000Z"
     },
     {
       "type": "indicator",
@@ -102725,7 +102751,7 @@
       "id": "relationship--85046adc-70a9-511e-a073-083e55e9bd91",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-30T18:08:17.000Z",
-      "modified": "2026-11-30T18:08:17.000Z",
+      "modified": "2026-12-01T21:13:13.000Z",
       "relationship_type": "uses",
       "source_ref": "report--34145ce8-cce2-5e82-b4e2-a5b2d6571a0c",
       "target_ref": "attack-pattern--af8a173c-24c5-549d-93d6-e942357a5af7"
@@ -105941,6 +105967,17 @@
       "relationship_type": "uses",
       "source_ref": "report--0d5e1625-6d25-5917-bc47-c01a84099c0b",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--89b4bbec-9c2d-5bb6-8a90-4cb607b320bb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:08:17.000Z",
+      "modified": "2026-12-01T21:13:13.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--34145ce8-cce2-5e82-b4e2-a5b2d6571a0c",
+      "target_ref": "indicator--4adc533c-ac49-52d2-8ac9-257e45c7acb7"
     },
     {
       "type": "relationship",
@@ -127424,6 +127461,17 @@
       "relationship_type": "has",
       "source_ref": "software--d592dbeb-88f9-5f87-a115-a24656cf0df1",
       "target_ref": "vulnerability--f975c8d3-b104-5373-a04b-c6bd477d4d9d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a9632047-6e1e-5233-84da-74bc0d748154",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:08:17.000Z",
+      "modified": "2026-12-01T21:13:13.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--34145ce8-cce2-5e82-b4e2-a5b2d6571a0c",
+      "target_ref": "indicator--b4a2044d-c5b4-548a-bb3e-9d361287017f"
     },
     {
       "type": "relationship",
@@ -228710,7 +228758,7 @@
       "id": "report--34145ce8-cce2-5e82-b4e2-a5b2d6571a0c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-30T18:08:17.000Z",
-      "modified": "2026-11-30T18:08:17.000Z",
+      "modified": "2026-12-01T21:13:13.000Z",
       "name": "Windows Devtunnels Execution",
       "description": "## Overview\nMicrosoft Devtunnels is a feature within Visual Studio that allows developers to expose their local development environment to the internet via secure, temporary tunnels, enabling external access for testing webhooks, APIs, and other services. While designed for legitimate development purposes, an attacker could exploit this feature to expose a compromised system or service to the internet, creating a covert communication channel that bypasses network security measures.\n\n## Attack Chain\nBy using Dev Tunnels, the attacker can establish a remote connection to the compromised environment, facilitate data exfiltration, or maintain command-and-control communications while avoiding detection by blending their activities with legitimate development traffic.\n\n## Impact\nMisuse of this feature may enable attackers to maintain remote access to a compromised environment, facilitate data exfiltration, or maintain command-and-control communications.\n\n## Recommendation\nDetection teams should monitor for the execution of Microsoft devtunnels.exe or the loading of devtunnel.dll. As some legitimate developers may use Microsoft Devtunnels for testing and debugging, it is recommended to filter alerts for approved development environments and users.",
       "published": "2026-11-30T18:08:17.000Z",
@@ -228721,7 +228769,9 @@
       "object_refs": [
         "attack-pattern--af8a173c-24c5-549d-93d6-e942357a5af7",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--9bbc2c45-7a03-5df3-83cc-2f3385491959"
+        "indicator--4adc533c-ac49-52d2-8ac9-257e45c7acb7",
+        "indicator--b4a2044d-c5b4-548a-bb3e-9d361287017f",
+        "software--d8e7180e-0d5c-53b6-9cdd-d4caf961ad5e"
       ],
       "external_references": [
         {
@@ -228735,15 +228785,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/command_and_control_devtunnel_host_execution.toml"
+        },
+        {
+          "source_name": "reference",
           "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_devtunnels_execution.yml"
         }
       ],
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-11-30-devtunnels-execution",
       "x_craftedsignal_event_id": "brief-2026-11-30-devtunnels-execution",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-devtunnels-execution/",
-      "x_craftedsignal_activity_at": "2026-11-30T18:08:17.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T21:13:13.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -411157,12 +411211,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--9bbc2c45-7a03-5df3-83cc-2f3385491959",
-      "name": "Microsoft Devtunnels"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--9bddf641-e085-55b4-9e9a-153a23d4b4d4",
       "name": "spacewalk-java (\u003c 5.1.35)",
       "vendor": "Uyuni"
@@ -418775,6 +418823,13 @@
       "id": "software--d8cfc5cf-96dd-5aaf-b668-b00072041ce7",
       "name": "Groundhogg — AI CRM, Newsletters, and Marketing Automation (\u003c= 4.11)",
       "vendor": "Groundhogg"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--d8e7180e-0d5c-53b6-9cdd-d4caf961ad5e",
+      "name": "Microsoft Devtunnels",
+      "vendor": "Microsoft"
     },
     {
       "type": "software",
