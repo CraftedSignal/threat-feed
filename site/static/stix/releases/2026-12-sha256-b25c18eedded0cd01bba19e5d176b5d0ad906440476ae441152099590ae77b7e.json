@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--6a731a6f-0d49-5970-ac04-4b815d359272",
+  "id": "bundle--6f60a7ac-14c2-52e7-af23-d7290286f6ef",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2710,6 +2710,17 @@
       "relationship_type": "has",
       "source_ref": "software--f55a657f-e192-5a4a-b488-00504ebfb4cc",
       "target_ref": "vulnerability--270bf8bb-f46b-53f5-beb1-850c37ba1ea1"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f7d79bc9-2cea-5758-a060-86cfac2a9dfb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--32cc858b-2270-55d4-89be-2c79255556f5",
+      "target_ref": "vulnerability--fd9e5fae-344d-55a8-bb35-12bddfed7a1f"
     },
     {
       "type": "relationship",
@@ -5522,6 +5533,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--a181779c-0223-5e9a-819a-26ca910bd7c5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T10:41:41.000Z",
+      "modified": "2026-12-01T10:41:41.000Z",
+      "name": "Linux Kernel NTFS3: Use-after-free in ni_decompress_file (CVE-2026-99816)",
+      "description": "## Overview\n\nThe Linux kernel NTFS3 driver contains a use-after-free vulnerability in the `ni_decompress_file` function. The issue arises due to insufficient synchronization when freeing the `offs_folio` object, as the driver fails to acquire the `ni-\u003efile.run_lock` before calling `folio_put()`. A local attacker can trigger this race condition by performing concurrent read and write operations on WOF-compressed files, allowing a reader to dereference the folio after it has been returned to the buddy allocator.\n\n## Attack Chain\n\n- The vulnerability is triggered by a local user with read and write access to a WOF-compressed file on a read-write ntfs3 mount.\n- A local attacker initiates a race condition by performing concurrent operations: a `pread` loop against an `O_WRONLY` open, while the NTFS3 driver concurrently attempts to read the file.\n- The race condition allows `ni_decompress_file()` to drop the last reference to the `offs_folio` via `folio_put()` without holding the `run_lock` while a concurrent reader simultaneously dereferences the folio in `attr_wof_frame_info()`.\n\n## Impact\n\nThe vulnerability allows for local memory disclosure and kernel memory corruption. The attacker can trigger KASAN reports, kernel oopses, or system panics, effectively resulting in a denial-of-service or potential local privilege escalation within the kernel security authority.\n\n## Recommendation\n\nApply the kernel patch that wraps the `folio_put()` call in `ni_decompress_file()` with the `run_lock`, ensuring synchronization equivalent to other accesses of `ni-\u003efile.offs_folio`. Specific fix status must be verified against individual distribution branch maintenance and available kernel security advisories.",
+      "published": "2026-12-01T10:41:41.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--32cc858b-2270-55d4-89be-2c79255556f5",
+        "vulnerability--fd9e5fae-344d-55a8-bb35-12bddfed7a1f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-linux-ntfs3-uaf-cve-2026-99816",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-ntfs3-uaf-cve-2026-99816/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-99816"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99816"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-linux-ntfs3-uaf-cve-2026-99816",
+      "x_craftedsignal_event_id": "brief-2026-12-01-linux-ntfs3-uaf-cve-2026-99816",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-ntfs3-uaf-cve-2026-99816/",
+      "x_craftedsignal_activity_at": "2026-12-01T10:41:41.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_epss_max": 0.00283,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--a350dcaf-e82e-592d-9958-66c5d9811398",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:36:21.000Z",
@@ -6997,6 +7053,13 @@
       "id": "software--2efe915c-8461-5380-aba5-51e3ed913405",
       "name": "Stock Management System (1.0)",
       "vendor": "itsourcecode"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--32cc858b-2270-55d4-89be-2c79255556f5",
+      "name": "Linux",
+      "vendor": "Linux"
     },
     {
       "type": "software",
@@ -8731,6 +8794,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-8501",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-8501"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--fd9e5fae-344d-55a8-bb35-12bddfed7a1f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-99816",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-99816",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99816"
         }
       ]
     },
