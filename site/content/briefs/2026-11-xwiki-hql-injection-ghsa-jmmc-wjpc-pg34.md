@@ -1,12 +1,29 @@
 ---
 brief_id: brief-2026-11-20-xwiki-hql-injection-ghsa-jmmc-wjpc-pg34
 event_id: brief-2026-11-20-xwiki-hql-injection-ghsa-jmmc-wjpc-pg34
-revision: 1
-activity_at: "2026-11-20T02:07:34Z"
+revision: 2
+activity_at: "2026-12-01T18:44:53Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-01T18:44:53Z"
+    checksum: sha256:8dfb6654a8c40e4a1a44fd9bb55e8ac8e95ad36cc81cec01376331a88432a885
+    summary: poc_available
+    changed_fields:
+      - affected_products
+      - cve_verification
+      - cves
+      - has_poc
+      - lastmod
+      - poc_references
+      - references
+      - updates
+    source_urls:
+      - https://sploitus.com/exploit?id=4AA896B0-4717-5F8F-86B4-876AEBA842D3&utm_source=rss&utm_medium=rss
 title: 'XWiki Platform: REST API HQL injection (CVE-2026-61689)'
 slug: 2026-11-xwiki-hql-injection-ghsa-jmmc-wjpc-pg34
 description: An unauthenticated HQL injection vulnerability in the XWiki Platform REST API allows attackers to perform blind data extraction from the underlying database, including sensitive password hashes.
 date: "2026-11-20T02:07:34Z"
+lastmod: "2026-12-01T18:44:08Z"
 type: advisory
 types:
   - advisory
@@ -23,9 +40,13 @@ qa_status:
   verdict: pass
 cpes:
   - cpe:2.3:a:xwiki:xwiki_platform_rest_server:*:*:*:*:*:*:*:*
+has_poc: true
+poc_references:
+  - https://sploitus.com/exploit?id=4AA896B0-4717-5F8F-86B4-876AEBA842D3&utm_source=rss&utm_medium=rss
 vendors:
   - XWiki
 products:
+  - XWiki Platform
   - xwiki-platform-rest-server
 product_versions:
   - product: xwiki-platform-rest-server
@@ -47,13 +68,19 @@ mitre_ttps:
     technique_name: Unsecured Credentials
     evidence: An unauthenticated attacker can recover database values from inaccessible pages, including salted SHA1 password hashes and passwords stored in configuration properties.
     confidence_band: high
+cve_verification:
+  CVE-2026-61689:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-01T18:44:07.605477494Z
 cves:
   - id: CVE-2026-61689
-    epss: 0.00531
+    epss: 0.00801
     kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-jmmc-wjpc-pg34
   - https://cveawg.mitre.org/api/cve/CVE-2026-61689
+  - https://sploitus.com/exploit?id=4AA896B0-4717-5F8F-86B4-876AEBA842D3&utm_source=rss&utm_medium=rss
 action_plan:
   priority: elevated
   hunt_leads:
@@ -72,6 +99,14 @@ action_plan:
     - priority: short_term
       action: Block access to /rest/wikis/*/query at the WAF or reverse proxy.
       evidence: The requests to the /rest/wikis/{wikiName}/query endpoint could be blocked at the web server/reverse proxy level.
+updates:
+  - at: "2026-12-01T18:44:08Z"
+    level: L2
+    summary: poc_available
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=4AA896B0-4717-5F8F-86B4-876AEBA842D3&utm_source=rss&utm_medium=rss
 ---
 
 ## Overview

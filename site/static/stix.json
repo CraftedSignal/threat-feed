@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--38a19acd-0bb2-5e7e-b8b0-6f1e48d353ce",
+  "id": "bundle--04098f9f-af70-55be-a7e5-c4336790f523",
   "objects": [
     {
       "type": "attack-pattern",
@@ -25802,6 +25802,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--1724ffe1-897d-5b1d-ab3a-8adabe477979",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8ae8094d-d115-51b5-a353-f68c87db25a7",
+      "target_ref": "vulnerability--b723acf4-e645-5ac7-bedc-4939a379f100"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--172a94ba-244e-55ff-bef1-9e64f7a57ecf",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -29336,7 +29347,7 @@
       "id": "relationship--1bd7d2a5-d01f-554f-9f99-2ba44d4d20c9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T02:07:34.000Z",
-      "modified": "2026-11-20T02:07:34.000Z",
+      "modified": "2026-12-01T18:44:53.000Z",
       "relationship_type": "uses",
       "source_ref": "report--b6887d0b-fa7c-5eae-a173-dbfeff5a3511",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -162326,7 +162337,7 @@
       "id": "relationship--d6fdb141-3c2d-5753-93e3-9647c12826bb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T02:07:34.000Z",
-      "modified": "2026-11-20T02:07:34.000Z",
+      "modified": "2026-12-01T18:44:53.000Z",
       "relationship_type": "uses",
       "source_ref": "report--b6887d0b-fa7c-5eae-a173-dbfeff5a3511",
       "target_ref": "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653"
@@ -343047,7 +343058,7 @@
       "id": "report--b6887d0b-fa7c-5eae-a173-dbfeff5a3511",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T02:07:34.000Z",
-      "modified": "2026-11-20T02:07:34.000Z",
+      "modified": "2026-12-01T18:44:53.000Z",
       "name": "XWiki Platform: REST API HQL injection (CVE-2026-61689)",
       "description": "## Overview\nXWiki Platform is susceptible to an HQL injection vulnerability (CVE-2026-61689) in the `/rest/wikis/{wikiName}/query` REST endpoint. The vulnerability enables attackers to bypass the HQL validator's SELECT-column whitelist by using FROM-clause injection to join `BaseObject` and `StringProperty` tables. Attackers can leverage blind techniques to exfiltrate database content, such as salted SHA1 password hashes and stored configuration secrets, without authentication. Furthermore, the construction of resource-intensive queries can lead to system performance degradation and potential denial-of-service conditions.\n\n## Impact\nSuccessful exploitation allows unauthenticated attackers to recover sensitive information stored in the XWiki database. For a typical password hash, extraction requires approximately 800 API requests. Salted SHA1 hashes may be subject to offline cracking. High-load queries can also negatively affect platform availability.\n\n## Recommendation\n- Update to XWiki 16.10.18, 17.10.5, or 18.2.0, which disable HQL and XWQL queries in the REST API by default.\n- If patching is not immediately feasible, block access to the `/rest/wikis/{wikiName}/query` endpoint at the web server or reverse proxy layer.",
       "published": "2026-11-20T02:07:34.000Z",
@@ -343056,6 +343067,7 @@
         "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--49066e53-bda8-5f39-bebd-6b0f7f637008",
+        "software--8ae8094d-d115-51b5-a353-f68c87db25a7",
         "software--a58d9e1f-bc02-50dd-ad67-8a7f8ce85555",
         "software--beda3cf2-fb58-5224-9512-d3a5e62d6689",
         "vulnerability--b723acf4-e645-5ac7-bedc-4939a379f100"
@@ -343073,20 +343085,24 @@
         {
           "source_name": "reference",
           "url": "https://github.com/advisories/GHSA-jmmc-wjpc-pg34"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=4AA896B0-4717-5F8F-86B4-876AEBA842D3\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-11-20-xwiki-hql-injection-ghsa-jmmc-wjpc-pg34",
       "x_craftedsignal_event_id": "brief-2026-11-20-xwiki-hql-injection-ghsa-jmmc-wjpc-pg34",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-xwiki-hql-injection-ghsa-jmmc-wjpc-pg34/",
-      "x_craftedsignal_activity_at": "2026-11-20T02:07:34.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T18:44:53.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_epss_max": 0.00531,
+      "x_craftedsignal_epss_max": 0.00801,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -421230,6 +421246,13 @@
       "id": "software--8ac69f16-f007-57b9-88ea-f665963e85b9",
       "name": "littlefs (\u003c= 2.11.3)",
       "vendor": "littlefs-project"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--8ae8094d-d115-51b5-a353-f68c87db25a7",
+      "name": "XWiki Platform",
+      "vendor": "XWiki"
     },
     {
       "type": "software",
