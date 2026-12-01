@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 4
-activity_at: "2026-12-01T19:32:23Z"
+revision: 5
+activity_at: "2026-12-01T21:45:02Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -43,11 +43,27 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91415
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91579
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91608
+  - revision: 5
+    at: "2026-12-01T21:45:02Z"
+    checksum: sha256:1a55884e479e09ccca3264b6375142b3423b46cc92aa5ea70db19e48e050cdf5
+    summary: added CVE-2026-101735, CVE-2026-101736, CVE-2026-101757
+    changed_fields:
+      - content
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101735
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101736
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101757
 title: Oracle Security Updates - December 2026
 slug: 2026-12-oracle-security-updates
 description: Roundup of Oracle security advisories published in December 2026.
 date: "2026-12-01T15:36:25Z"
-lastmod: "2026-12-01T19:27:09Z"
+lastmod: "2026-12-01T21:44:46Z"
 type: threat
 types:
   - threat
@@ -59,6 +75,7 @@ cpes:
   - cpe:2.3:a:oracle:agile_engineering_data_management:6.2.1.0:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:agile_product_lifecycle_management:9.3.6:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:agile_product_lifecycle_management_for_process:6.2.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:application_object_library:*:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:bi_publisher:12.2.1.4.0:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:bi_publisher:26.01.0.0.0:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:bi_publisher:8.2.0.0.0:*:*:*:*:*:*:*
@@ -79,6 +96,7 @@ cpes:
   - cpe:2.3:a:oracle:jre:21.0.12.1:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:jre:25.0.4.1:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:jre:27:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:primavera_unifier:*:*:*:*:*:*:*:*
 tags:
   - roundup
 vendors:
@@ -132,6 +150,14 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-01T15:36:27.67137942Z
+  CVE-2026-101735:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-01T21:44:43.661170812Z
+  CVE-2026-101736:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-01T21:44:45.074145396Z
   CVE-2026-101739:
     status: verified
     source: nvd
@@ -144,6 +170,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-01T15:36:32.204946006Z
+  CVE-2026-101757:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-01T21:44:46.616001667Z
 cves:
   - id: CVE-2026-101602
     product: Agile Product Lifecycle Management for Process (6.2.4)
@@ -206,31 +236,43 @@ cves:
     cvss: 7.5
     epss: 0.00416
     kev_status: "false"
+  - id: CVE-2026-101735
+    cvss: 7.1
+    epss: 0.00296
+    kev_status: "false"
+  - id: CVE-2026-101736
+    cvss: 7.4
+    epss: 0.00345
+    kev_status: "false"
+  - id: CVE-2026-101757
+    cvss: 7.8
+    epss: 0.0016
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-91608
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-101757
 updates:
-  - at: "2026-12-01T15:36:41Z"
+  - at: "2026-12-01T19:27:07Z"
     level: L2
-    summary: added CVE-2026-91623, CVE-2026-91625
+    summary: added CVE-2026-91579, CVE-2026-91608
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-91623
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-91625
-  - at: "2026-12-01T19:27:05Z"
-    level: L2
-    summary: added CVE-2026-91415, CVE-2026-91579, CVE-2026-91608
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-91415
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91579
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91608
+  - at: "2026-12-01T21:44:43Z"
+    level: L2
+    summary: added CVE-2026-101735, CVE-2026-101736, CVE-2026-101757
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101735
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101736
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101757
 ---
 
 ## Overview
 
-This roundup covers 15 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Java SE.
+This roundup covers 17 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Java SE.
 
 ## Summary
 
@@ -251,6 +293,8 @@ This roundup covers 15 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-91415](#cve-2026-91415) | Java SE (8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27) | High | 7.0 | 0.24% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91415) (authoritative) |
 | [CVE-2026-91579](#cve-2026-91579) | n/a | High | 8.8 | 0.22% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91579) (authoritative) |
 | [CVE-2026-91608](#cve-2026-91608) | n/a | High | 7.5 | 0.42% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91608) (authoritative) |
+| [CVE-2026-101735](#cve-2026-101735) | n/a | High | 7.1 | 0.30% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101735) (authoritative) |
+| [CVE-2026-101736](#cve-2026-101736) | n/a | High | 7.4 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101736) (authoritative) |
 
 
 ## By product
@@ -392,3 +436,15 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91579
 CVE-2026-91608 is a vulnerability in the Web Server component of Oracle BI Publisher that allows an unauthenticated attacker to gain unauthorized access to critical data via network-based HTTP requests. The vulnerability is characterized by a high confidentiality impact (CVSS 7.5), enabling potential exposure of all data accessible to the application without requiring user interaction or specific privileges.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91608
+
+## CVE-2026-101735
+
+Oracle Primavera Unifier versions 23.12.0 through 23.12.16 contain a vulnerability in the Project Control component that allows a low-privileged network attacker to access, create, delete, or modify critical data via HTTP. The vulnerability is considered easily exploitable and carries a CVSS 3.1 base score of 7.1.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101735
+
+## CVE-2026-101736
+
+Oracle Primavera Unifier versions 21.12.0 through 21.12.17 contain a vulnerability in the Core component that allows an unauthenticated, network-adjacent attacker to perform unauthorized data creation, deletion, modification, or access via HTTP requests. The vulnerability is characterized by a CVSS 3.1 base score of 7.4, indicating significant risks to confidentiality and integrity.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101736
