@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--318ca706-e026-5f89-bab3-688ac545ff86",
+  "id": "bundle--e7333bb9-8ef4-5f4a-ac27-e1ff4704df9e",
   "objects": [
     {
       "type": "attack-pattern",
@@ -80391,6 +80391,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--647bdbaa-ec1d-5a02-a696-54ea2fbfb4e3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8cb26b87-3e56-53ef-b2b5-1aeec97fc99e",
+      "target_ref": "vulnerability--cf54dd0c-89c1-5a46-bbbf-f4268b14672a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--64801ce1-c398-5c4f-8ac5-ca7a889afdb1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:29:56.000Z",
@@ -144620,6 +144631,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--bdf6539a-6f8c-5ce5-bc21-0e5dc2f6d07f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:23:34.000Z",
+      "modified": "2026-12-01T21:23:34.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--0731bc5e-5dab-5d87-beec-362a00484a95",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--bdf689b8-0461-5a0c-aaf4-cbe02b3012b3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -195975,6 +195997,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--0731bc5e-5dab-5d87-beec-362a00484a95",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:23:34.000Z",
+      "modified": "2026-12-01T21:23:34.000Z",
+      "name": "node-tar synchronous stream extraction denial of service (CVE-2026-140252)",
+      "description": "## Overview\nnode-tar is a tar archive manipulation library for Node.js. In versions 7.5.22 up to, but excluding, 8.0.0, the `UnpackSync` class fails to correctly manage an internal pending counter during synchronous stream extraction. When a non-fatal entry error occurs (such as a hardlink with a non-existent target), `UnpackSync` incorrectly executes a decrement operation. This causes the counter to become negative, preventing the completion condition (`PENDING === 0`) from ever being met. \n\n## Impact\nThis vulnerability results in an availability denial-of-service where the consumer application hangs indefinitely, failing to emit `end`, `finish`, or `close` events after encountering a failing entry. The impact is limited to consumers piping data into `new UnpackSync()` or the stream returned by `tar.x({ sync: true })` without the `file` option. The default asynchronous API and the file-based synchronous API are not affected.\n\n## Recommendation\nUpgrade `node-tar` to version 8.0.0 or later to resolve the incorrect PEND/UNPEND counter management.",
+      "published": "2026-12-01T21:23:34.000Z",
+      "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--8cb26b87-3e56-53ef-b2b5-1aeec97fc99e",
+        "vulnerability--cf54dd0c-89c1-5a46-bbbf-f4268b14672a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-node-tar-sync-stream-hang-ghsa-25mm-r35j-6hgm",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-node-tar-sync-stream-hang-ghsa-25mm-r35j-6hgm/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-140252"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-25mm-r35j-6hgm"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-node-tar-sync-stream-hang-ghsa-25mm-r35j-6hgm",
+      "x_craftedsignal_event_id": "brief-2026-12-01-node-tar-sync-stream-hang-ghsa-25mm-r35j-6hgm",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-node-tar-sync-stream-hang-ghsa-25mm-r35j-6hgm/",
+      "x_craftedsignal_activity_at": "2026-12-01T21:23:34.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--0737b3c6-e515-5761-8f7a-8bea6cd36360",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T00:02:41.000Z",
@@ -203939,7 +204005,7 @@
       "id": "report--10d372ec-5de5-5289-bf7b-61ea2dc2e3fe",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:01:22.000Z",
-      "modified": "2026-12-01T10:01:22.000Z",
+      "modified": "2026-12-01T21:25:21.000Z",
       "name": "websocket-driver: Memory exhaustion denial-of-service (CVE-2026-140002)",
       "description": "## Overview\n\nwebsocket-driver, a WebSocket protocol handler, contains a vulnerability (CVE-2026-140002) that allows an unauthenticated remote attacker to trigger memory exhaustion and a denial-of-service condition. When the driver receives a WebSocket close frame, it stops parsing input but continues to buffer incoming data sent by a half-open TCP client. This allows an attacker to stream data indefinitely, eventually causing the server to crash due to memory exhaustion. This issue is resolved in version 0.8.1.\n\n## Impact\n\nSuccessful exploitation allows an unauthenticated remote attacker to crash the affected server, resulting in a denial-of-service. The vulnerability has a CVSS v3.1 base score of 7.5.\n\n## Recommendation\n\n* Upgrade the websocket-driver-node package to version 0.8.1 or later to remediate the vulnerability.\n* If an immediate upgrade is not possible, implement network-level monitoring to detect and block persistent connections that continue sending data after a WebSocket close frame has been initiated by the client.",
       "published": "2026-12-01T10:01:22.000Z",
@@ -203960,21 +204026,26 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-v674-7268-hvqh"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140002"
         }
       ],
       "confidence": 40,
       "x_craftedsignal_brief_id": "brief-2026-12-01-websocket-driver-dos-cve-2026-140002",
       "x_craftedsignal_event_id": "brief-2026-12-01-websocket-driver-dos-cve-2026-140002",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-websocket-driver-dos-cve-2026-140002/",
-      "x_craftedsignal_activity_at": "2026-12-01T10:01:22.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T21:25:21.000Z",
       "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00621,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -248603,7 +248674,7 @@
       "id": "report--44ec939e-e421-5fe2-b1e6-5f90796130f6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:30:59.000Z",
-      "modified": "2026-12-01T10:30:59.000Z",
+      "modified": "2026-12-01T21:25:21.000Z",
       "name": "http-proxy-middleware: Denial of service via WebSocket Upgrade requests (CVE-2026-140102)",
       "description": "## Overview\n\nhttp-proxy-middleware is a Node.js middleware for http-proxy. A vulnerability exists where an Upgrade request that does not match the configured pathFilter can leave a raw socket without an error listener when the ws: true option is enabled. A remote unauthenticated client can trigger this by sending such an Upgrade request and then resetting the TCP connection. This causes an unhandled ECONNRESET error, which leads to the termination of the gateway process, even if custom middleware or server error callbacks are configured.\n\n## Impact\n\nSuccessful exploitation results in the termination of the Node.js application process, causing a denial of service for the impacted gateway.\n\n## Recommendation\n\nUpgrade to the following fixed versions to resolve this vulnerability:\n- For the 0.x / 1.x / 2.x branch, upgrade to 2.0.12 or later.\n- For the 3.x branch, upgrade to 3.0.11 or later.\n- For the 4.x branch, upgrade to 4.2.2 or later.",
       "published": "2026-12-01T10:30:59.000Z",
@@ -248626,15 +248697,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-hvp5-3mrg-q5hg"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140102"
         }
       ],
       "confidence": 40,
       "x_craftedsignal_brief_id": "brief-2026-12-01-http-proxy-middleware-dos-cve-2026-140102",
       "x_craftedsignal_event_id": "brief-2026-12-01-http-proxy-middleware-dos-cve-2026-140102",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-http-proxy-middleware-dos-cve-2026-140102/",
-      "x_craftedsignal_activity_at": "2026-12-01T10:30:59.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T21:25:21.000Z",
       "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -268206,7 +268281,7 @@
       "id": "report--5c286d31-dbf8-5b1d-a350-f7c76020e7ce",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:30:34.000Z",
-      "modified": "2026-12-01T10:30:34.000Z",
+      "modified": "2026-12-01T21:25:21.000Z",
       "name": "Faye websocket-driver message parsing vulnerability (CVE-2026-140016)",
       "description": "## Overview\nwebsocket-driver is a WebSocket protocol handler with pluggable input and output. Versions prior to 0.9.0 contain a vulnerability where message parsing for draft75 and draft76 WebSocket connections could incorrectly handle a short crafted byte sequence.\n\n## Impact\nAn unauthenticated remote client could use this parsing flaw to duplicate an application message or crash the server, resulting in denial-of-service. The vulnerability carries a CVSS 3.1 base score of 9.1.\n\n## Recommendation\n- Upgrade to version 0.9.0 or later, as this issue is fixed in version 0.9.0.\n- Note that draft protocols are disabled by default after the fix and require 'allow_drafts: true' to be explicitly enabled.",
       "published": "2026-12-01T10:30:34.000Z",
@@ -268227,21 +268302,26 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-pf93-24xc-xgxc"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140016"
         }
       ],
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-12-01-websocket-driver-parsing-vulnerability-cve-2026-140016",
       "x_craftedsignal_event_id": "brief-2026-12-01-websocket-driver-parsing-vulnerability-cve-2026-140016",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-websocket-driver-parsing-vulnerability-cve-2026-140016/",
-      "x_craftedsignal_activity_at": "2026-12-01T10:30:34.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T21:25:21.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.00806,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -310181,7 +310261,7 @@
       "id": "report--8fb4b66b-af2c-5335-9c5c-1e4692aac19b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:01:34.000Z",
-      "modified": "2026-12-01T10:01:34.000Z",
+      "modified": "2026-12-01T21:25:21.000Z",
       "name": "websocket-driver: Parser message duplication and crash (CVE-2026-140004)",
       "description": "## Overview\nwebsocket-driver, a WebSocket protocol handler, is vulnerable to a flaw in its draft75 and draft76 message parser. The issue occurs when the library processes a specifically crafted short byte sequence, allowing an unauthenticated remote attacker to trigger message duplication or a process crash. This vulnerability is fixed in version 0.8.0.\n\n## Impact\nAn unauthenticated remote attacker can trigger a denial-of-service condition by forcing the server process to crash, or cause potential logic errors through message duplication. The vulnerability carries a CVSS v3.1 base score of 9.1.\n\n## Recommendation\n- Upgrade websocket-driver to version 0.8.0 or later to remediate the vulnerability.\n- Audit legacy WebSocket implementations that rely on draft75 or draft76 parsing protocols.",
       "published": "2026-12-01T10:01:34.000Z",
@@ -310202,21 +310282,26 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-v36f-rjg3-3v46"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140004"
         }
       ],
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-12-01-websocket-driver-parser-bug-cve-2026-140004",
       "x_craftedsignal_event_id": "brief-2026-12-01-websocket-driver-parser-bug-cve-2026-140004",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-websocket-driver-parser-bug-cve-2026-140004/",
-      "x_craftedsignal_activity_at": "2026-12-01T10:01:34.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T21:25:21.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.00638,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -357170,7 +357255,7 @@
       "id": "report--c7ef3884-12a5-54fc-bec5-1a1d9630d1e5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:01:45.000Z",
-      "modified": "2026-12-01T10:01:45.000Z",
+      "modified": "2026-12-01T21:25:21.000Z",
       "name": "ws: Denial of service in WebSocket client and server (CVE-2026-140009)",
       "description": "## Overview\nThe ws Node.js library for WebSockets is vulnerable to a denial-of-service condition where a malicious peer can exhaust process memory by sending continuous Ping frames while ceasing read operations. This causes the library to queue an unbounded number of automatic Pong responses, eventually leading to application termination. The issue is fixed in versions 5.2.8, 6.2.7, 7.5.14, and 8.23.0.\n\n## Impact\nExploitation can lead to application termination due to memory exhaustion, resulting in a denial of service for any service relying on the affected ws library.\n\n## Recommendation\n- Upgrade to one of the following fixed versions of ws: 5.2.8, 6.2.7, 7.5.14, or 8.23.0.\n- If patching is not immediately feasible, disable the autoPong feature in the ws configuration if available.\n- Implement rate limiting on incoming WebSocket frames in combination with heartbeats to mitigate potential exploitation.",
       "published": "2026-12-01T10:01:45.000Z",
@@ -357191,15 +357276,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140009"
         }
       ],
       "confidence": 40,
       "x_craftedsignal_brief_id": "brief-2026-12-01-ws-denial-of-service-cve-2026-140009",
       "x_craftedsignal_event_id": "brief-2026-12-01-ws-denial-of-service-cve-2026-140009",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ws-denial-of-service-cve-2026-140009/",
-      "x_craftedsignal_activity_at": "2026-12-01T10:01:45.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T21:25:21.000Z",
       "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -382543,7 +382632,7 @@
       "id": "report--e65edabb-c2fc-5fa2-ad6f-12b6432c1fbd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:01:28.000Z",
-      "modified": "2026-12-01T10:01:28.000Z",
+      "modified": "2026-12-01T21:25:21.000Z",
       "name": "Faye: websocket-driver-node Denial of Service (CVE-2026-140003)",
       "description": "## Overview\n\nThe Faye websocket-driver-node library (versions prior to 0.8.0) is vulnerable to a remote denial of service. The vulnerability exists within the draft76 handshake parser, which incorrectly handles integer derivation from the 'Sec-WebSocket-Key1' and 'Sec-WebSocket-Key2' headers. An unauthenticated attacker can supply keys that result in values exceeding 32-bit limits, triggering a Buffer range exception that causes the Node.js process to crash on Node.js versions v22 and below.\n\n## Impact\n\nSuccessful exploitation results in an immediate, unauthenticated denial of service (process crash) on the application running the affected library.\n\n## Recommendation\n\nUpgrade websocket-driver-node to version 0.8.0 or later to resolve the vulnerability. Teams should inventory applications using this library and verify the version of Node.js in use to confirm susceptibility.",
       "published": "2026-12-01T10:01:28.000Z",
@@ -382564,21 +382653,26 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-c4gv-fww2-jp3r"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140003"
         }
       ],
       "confidence": 40,
       "x_craftedsignal_brief_id": "brief-2026-12-01-websocket-driver-denial-of-service-cve-2026-140003",
       "x_craftedsignal_event_id": "brief-2026-12-01-websocket-driver-denial-of-service-cve-2026-140003",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-websocket-driver-denial-of-service-cve-2026-140003/",
-      "x_craftedsignal_activity_at": "2026-12-01T10:01:28.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T21:25:21.000Z",
       "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00621,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -382824,7 +382918,7 @@
       "id": "report--e6d323df-8219-5e26-860f-5cde4655f5c0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:01:39.000Z",
-      "modified": "2026-12-01T10:01:39.000Z",
+      "modified": "2026-12-01T21:25:21.000Z",
       "name": "websocket-driver: Denial of Service via malicious pong payload (CVE-2026-140005)",
       "description": "## Overview\n\nwebsocket-driver is a WebSocket protocol handler with pluggable input and output. A vulnerability exists in the way the library handles pong payloads, which are used directly as property names in an ordinary JavaScript callback object. An unauthenticated remote peer can send a pong payload (such as \"__proto__\" or \"hasOwnProperty\") that selects an inherited Object property, causing the driver to attempt to call a non-callback value or an unbound built-in method. This behavior leads to a process crash on Node.js v22 and earlier.\n\n## Impact\n\nSuccessful exploitation results in a denial-of-service condition by crashing the Node.js process hosting the affected application. The vulnerability is rated with a CVSS 3.1 base score of 7.5.\n\n## Recommendation\n\n- Update the websocket-driver-node dependency to version 0.8.0 or later to include the fix.\n- Monitor server-side logs for unexpected Node.js process crashes or exceptions related to property access errors within the websocket-driver library.",
       "published": "2026-12-01T10:01:39.000Z",
@@ -382845,21 +382939,26 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-9g4r-f5gq-qjrr"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140005"
         }
       ],
       "confidence": 40,
       "x_craftedsignal_brief_id": "brief-2026-12-01-websocket-driver-dos-cve-2026-140005",
       "x_craftedsignal_event_id": "brief-2026-12-01-websocket-driver-dos-cve-2026-140005",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-websocket-driver-dos-cve-2026-140005/",
-      "x_craftedsignal_activity_at": "2026-12-01T10:01:39.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T21:25:21.000Z",
       "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00608,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -421419,6 +421518,13 @@
       "id": "software--8cae7170-f467-5057-b3ac-c6a3a18ccd2b",
       "name": "laravel/framework (versions 13.x prior to 13.38.0)",
       "vendor": "Laravel"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--8cb26b87-3e56-53ef-b2b5-1aeec97fc99e",
+      "name": "node-tar",
+      "vendor": "isaacs"
     },
     {
       "type": "software",
@@ -509607,6 +509713,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-119919",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119919"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--cf54dd0c-89c1-5a46-bbbf-f4268b14672a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-140252",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-140252",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140252"
         }
       ]
     },
