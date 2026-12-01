@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--de09d0e6-01fc-5e00-9ca0-f81d9d6f0361",
+  "id": "bundle--e1210ec8-20d3-5b14-92c2-50d6e65f849d",
   "objects": [
     {
       "type": "attack-pattern",
@@ -175,6 +175,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1059.001",
           "url": "https://attack.mitre.org/techniques/T1059/001"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--3cd4f03e-a897-528a-b8b4-f10a4e277da7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Lateral Tool Transfer",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1570",
+          "url": "https://attack.mitre.org/techniques/T1570"
         }
       ]
     },
@@ -714,6 +730,32 @@
       "modified": "2025-01-01T00:00:00.000Z",
       "name": "CraftedSignal",
       "identity_class": "organization"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b50174d-4817-5879-987b-115cd40549ed",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T23:16:18.000Z",
+      "modified": "2026-12-01T23:16:18.000Z",
+      "name": "domain: internet-money.xyz",
+      "description": "Domain associated with the CyberStrikeAI console used in the ISP intrusion.",
+      "pattern": "[domain-name:value = 'internet-money.xyz']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T23:16:18.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2d2176e1-1f37-5051-b63d-131eec2dd5d5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T23:16:18.000Z",
+      "modified": "2026-12-01T23:16:18.000Z",
+      "name": "ip: 2.26.80.51",
+      "description": "Infrastructure used in the ISP intrusion, identified as a CyberStrikeAI console.",
+      "pattern": "[ipv4-addr:value = '2.26.80.51']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T23:16:18.000Z"
     },
     {
       "type": "indicator",
@@ -2172,6 +2214,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--4a49e2e4-b5b2-52dc-b0e4-d03ea0908f82",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T23:16:18.000Z",
+      "modified": "2026-12-01T23:16:18.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d55c4adf-4025-5642-b1fa-0497e9f97fb5",
+      "target_ref": "indicator--2d2176e1-1f37-5051-b63d-131eec2dd5d5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--4a83cd25-3f2d-55f3-a862-d6f81f5feb18",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2832,6 +2885,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6a2f24c5-a4db-5fad-8492-6a57e893d957",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T23:16:18.000Z",
+      "modified": "2026-12-01T23:16:18.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d55c4adf-4025-5642-b1fa-0497e9f97fb5",
+      "target_ref": "attack-pattern--3cd4f03e-a897-528a-b8b4-f10a4e277da7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--6ab0b257-247c-576d-b234-26d4e3a4c799",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -3261,6 +3325,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--7f80bc92-fe9c-53f4-9b6e-705723b332da",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T23:16:18.000Z",
+      "modified": "2026-12-01T23:16:18.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d55c4adf-4025-5642-b1fa-0497e9f97fb5",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--81745708-3771-5dc3-bc11-60745846565a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -3433,6 +3508,17 @@
       "relationship_type": "has",
       "source_ref": "software--a527678e-6b5b-516e-844b-088d462674e2",
       "target_ref": "vulnerability--9c064b06-36fc-5f79-ae56-f0ac6db84bbb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8b93b739-e5ec-5a34-b1ca-a547f5b42491",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T23:16:18.000Z",
+      "modified": "2026-12-01T23:16:18.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d55c4adf-4025-5642-b1fa-0497e9f97fb5",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -4225,6 +4311,17 @@
       "relationship_type": "has",
       "source_ref": "software--2b5e7b3d-f055-5a0a-abfe-9d67a46fdc69",
       "target_ref": "vulnerability--b4e9df30-6889-50e3-82a0-6d6afb960151"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b4940a61-85b6-5c19-9d86-444b7e406d8c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T23:16:18.000Z",
+      "modified": "2026-12-01T23:16:18.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d55c4adf-4025-5642-b1fa-0497e9f97fb5",
+      "target_ref": "indicator--1b50174d-4817-5879-987b-115cd40549ed"
     },
     {
       "type": "relationship",
@@ -15696,6 +15793,54 @@
       "x_craftedsignal_cvss_max": 7.1,
       "x_craftedsignal_epss_max": 0.00374,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d55c4adf-4025-5642-b1fa-0497e9f97fb5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T23:16:18.000Z",
+      "modified": "2026-12-01T23:16:18.000Z",
+      "name": "AI-Assisted Framework Used in Linux Server Intrusions",
+      "description": "## Overview\nMicrosoft observed an intrusion at an internet service provider and seven additional intrusions on Linux servers that exhibited high-tempo, iterative tradecraft. Microsoft assesses these intrusions were driven by AI-enabled offensive tooling, noting that the operations repeatedly adjusted methods (such as account names, service configurations, and network routing) after receiving results or failures. Evidence does not establish complete autonomy or a continuous end-to-end command-and-control session.\n\n## Attack Chain\nOperations involved application-origin command execution, recovery of database access material, querying of records, deployment of PHP shells to peer servers, and configuration of internal relays after direct outbound connections failed. The patterns involved repeated host-identification checks, discovery, and overlapping task execution.\n\n## Impact\nIntrusions resulted in access to application configurations, credentials, subscriber records, and identity infrastructure, depending on the environment.\n\n## Recommendation\nOrganizations should contain suspicious application-origin shell activity, rotate exposed credentials and tokens, and review downstream databases, identity systems, and application state. Microsoft provides detection and advanced hunting queries within their reporting to support investigation.",
+      "published": "2026-12-01T23:16:18.000Z",
+      "labels": [
+        "ai-assisted-attacks",
+        "linux"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--3cd4f03e-a897-528a-b8b4-f10a4e277da7",
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "indicator--1b50174d-4817-5879-987b-115cd40549ed",
+        "indicator--2d2176e1-1f37-5051-b63d-131eec2dd5d5"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-ai-assisted-linux-intrusions",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-ai-assisted-linux-intrusions/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
+        }
+      ],
+      "x_craftedsignal_brief_id": "brief-2026-12-01-ai-assisted-linux-intrusions",
+      "x_craftedsignal_event_id": "brief-2026-12-01-ai-assisted-linux-intrusions",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ai-assisted-linux-intrusions/",
+      "x_craftedsignal_activity_at": "2026-12-01T23:16:18.000Z",
+      "x_craftedsignal_severity": "informational",
+      "x_craftedsignal_type": "threat",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "confirmed_active",
+        "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+        "observed_at": "2026-12-01T23:16:18.000Z",
+        "confidence": "high"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",

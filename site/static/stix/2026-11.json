@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--ea3273dd-ab77-5b9f-ba2c-7a1231056830",
+  "id": "bundle--da713257-1c8b-5290-8afa-41ad05aa1d31",
   "objects": [
     {
       "type": "attack-pattern",
@@ -30962,6 +30962,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--1e82f7ea-cf9e-5828-b052-332585c4e8dc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-28T20:50:02.000Z",
+      "modified": "2026-12-01T23:17:02.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d334484a-4b27-5da9-ac27-3b805117a4dd",
+      "target_ref": "attack-pattern--0bdb3144-8287-52b4-bf8a-5656d212be61"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--1e85748c-1d63-50e8-8c04-ed2f313f14ff",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -45166,7 +45177,7 @@
       "id": "relationship--33447a4f-d751-5445-b85a-c9d93792fd8a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-28T20:50:02.000Z",
-      "modified": "2026-11-28T20:50:02.000Z",
+      "modified": "2026-12-01T23:17:02.000Z",
       "relationship_type": "uses",
       "source_ref": "report--d334484a-4b27-5da9-ac27-3b805117a4dd",
       "target_ref": "attack-pattern--e051365d-4c28-5c94-afb1-0ddd8a074fea"
@@ -91025,7 +91036,7 @@
       "id": "relationship--74e5815f-d344-59d1-b10c-67e1ca9a052d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-28T20:50:02.000Z",
-      "modified": "2026-11-28T20:50:02.000Z",
+      "modified": "2026-12-01T23:17:02.000Z",
       "relationship_type": "uses",
       "source_ref": "report--d334484a-4b27-5da9-ac27-3b805117a4dd",
       "target_ref": "attack-pattern--be941290-3e81-5166-aa79-9dcd4c15e5f0"
@@ -114818,7 +114829,7 @@
       "id": "relationship--9758bb5a-9a0d-5bdc-861b-5f10fb4325d7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-28T20:50:02.000Z",
-      "modified": "2026-11-28T20:50:02.000Z",
+      "modified": "2026-12-01T23:17:02.000Z",
       "relationship_type": "uses",
       "source_ref": "report--d334484a-4b27-5da9-ac27-3b805117a4dd",
       "target_ref": "attack-pattern--7db75a2f-c85d-5f91-89a5-49d8c79eef0e"
@@ -355821,7 +355832,7 @@
       "id": "report--d334484a-4b27-5da9-ac27-3b805117a4dd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-28T20:50:02.000Z",
-      "modified": "2026-11-28T20:50:02.000Z",
+      "modified": "2026-12-01T23:17:02.000Z",
       "name": "AWS CloudTrail: Detecting password spraying via console authentication failures",
       "description": "## Overview\n\nThe Splunk ES Content Update analytic (v16) detects password spraying against the AWS Console by using CloudTrail logs to identify anomalies. The detection logic calculates the standard deviation of failed authentication attempts per source IP address over a 10-minute window, triggering an alert when the count exceeds a 3-sigma threshold (defined as greater than 10 attempts and exceeding the calculated upper bound).\n\n## Impact\n\nConfirmed malicious activity of this type indicates an adversary attempting to gain unauthorized access to an AWS environment. Successful exploitation can lead to account takeover, privilege escalation, and subsequent data exposure or infrastructure manipulation.\n\n## Recommendation\n\n- Deploy the Splunk ES analytic provided in the source to detect anomalies in ConsoleLogin failures.\n- Configure the detection bucket span and upper bound threshold to align with the baseline noise levels of your specific AWS environment.\n- Review identified source IPs for suspicious patterns across multiple accounts.\n- Ensure the Splunk Add-on for AWS is correctly configured to ingest CloudTrail logs.",
       "published": "2026-11-28T20:50:02.000Z",
@@ -355829,9 +355840,11 @@
         "aws",
         "cloud",
         "credential-access",
+        "reconnaissance",
         "threat-detection"
       ],
       "object_refs": [
+        "attack-pattern--0bdb3144-8287-52b4-bf8a-5656d212be61",
         "attack-pattern--7db75a2f-c85d-5f91-89a5-49d8c79eef0e",
         "attack-pattern--be941290-3e81-5166-aa79-9dcd4c15e5f0",
         "attack-pattern--e051365d-4c28-5c94-afb1-0ddd8a074fea",
@@ -355846,7 +355859,15 @@
         },
         {
           "source_name": "reference",
+          "url": "https://attack.mitre.org/techniques/T1087/004/"
+        },
+        {
+          "source_name": "reference",
           "url": "https://attack.mitre.org/techniques/T1110/003/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/cloud/aws_identity_verification_followed_by_iam_discovery.yml"
         },
         {
           "source_name": "reference",
@@ -355856,9 +355877,9 @@
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-11-28-aws-unusual-failed-auth",
       "x_craftedsignal_event_id": "brief-2026-11-28-aws-unusual-failed-auth",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-aws-unusual-failed-auth/",
-      "x_craftedsignal_activity_at": "2026-11-28T20:50:02.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T23:17:02.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
