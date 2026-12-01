@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 6
-activity_at: "2026-12-01T22:18:20Z"
+revision: 7
+activity_at: "2026-12-01T23:31:26Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -70,11 +70,23 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101735
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101736
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101757
+  - revision: 7
+    at: "2026-12-01T23:31:26Z"
+    checksum: sha256:9dac2b35f00802bb5d507a3feef36291fc634331d59bc5b829bb11c9c87500f7
+    summary: added CVE-2026-101768
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101768
 title: Oracle Security Updates - December 2026
 slug: 2026-12-oracle-security-updates
 description: Roundup of Oracle security advisories published in December 2026.
 date: "2026-12-01T15:36:25Z"
-lastmod: "2026-12-01T21:44:46Z"
+lastmod: "2026-12-01T23:31:12Z"
 type: threat
 types:
   - threat
@@ -115,76 +127,80 @@ vendors:
 cve_verification:
   CVE-2026-91415:
     status: verified
-    source: nvd
-    checked_at: 2026-12-01T19:27:05.858741197Z
+    source: cve_program
+    checked_at: 2026-12-01T23:31:10.539463274Z
   CVE-2026-91512:
     status: verified
     source: cve_program
-    checked_at: 2026-12-01T15:36:33.850721265Z
+    checked_at: 2026-12-01T23:31:10.72910071Z
   CVE-2026-91520:
     status: verified
     source: cve_program
-    checked_at: 2026-12-01T15:36:35.2855598Z
+    checked_at: 2026-12-01T23:31:10.917288577Z
   CVE-2026-91521:
     status: verified
     source: cve_program
-    checked_at: 2026-12-01T15:36:36.681963534Z
+    checked_at: 2026-12-01T23:31:11.108963983Z
   CVE-2026-91550:
     status: verified
-    source: nvd
-    checked_at: 2026-12-01T15:36:38.081021368Z
+    source: cve_program
+    checked_at: 2026-12-01T23:31:11.298797859Z
   CVE-2026-91573:
     status: verified
     source: cve_program
-    checked_at: 2026-12-01T15:36:39.489291283Z
+    checked_at: 2026-12-01T23:31:11.487228766Z
   CVE-2026-91579:
     status: verified
-    source: nvd
-    checked_at: 2026-12-01T19:27:07.503778408Z
+    source: cve_program
+    checked_at: 2026-12-01T23:31:11.684813972Z
   CVE-2026-91608:
     status: verified
-    source: nvd
-    checked_at: 2026-12-01T19:27:08.994337702Z
+    source: cve_program
+    checked_at: 2026-12-01T23:31:11.874034488Z
   CVE-2026-91623:
     status: verified
     source: cve_program
-    checked_at: 2026-12-01T15:36:41.052919614Z
+    checked_at: 2026-12-01T23:31:12.065504214Z
   CVE-2026-91625:
     status: verified
     source: cve_program
-    checked_at: 2026-12-01T15:36:42.434592139Z
+    checked_at: 2026-12-01T23:31:12.254255281Z
   CVE-2026-101602:
     status: verified
     source: nvd
-    checked_at: 2026-12-01T15:36:27.445222405Z
+    checked_at: 2026-12-01T23:30:58.429191671Z
   CVE-2026-101719:
     status: verified
-    source: nvd
-    checked_at: 2026-12-01T15:36:27.67137942Z
+    source: cve_program
+    checked_at: 2026-12-01T23:31:08.606326542Z
   CVE-2026-101735:
     status: verified
     source: nvd
-    checked_at: 2026-12-01T21:44:43.661170812Z
+    checked_at: 2026-12-01T23:31:08.817048948Z
   CVE-2026-101736:
     status: verified
     source: nvd
-    checked_at: 2026-12-01T21:44:45.074145396Z
+    checked_at: 2026-12-01T23:31:09.093491822Z
   CVE-2026-101739:
     status: verified
     source: nvd
-    checked_at: 2026-12-01T15:36:29.264728551Z
+    checked_at: 2026-12-01T23:31:09.374047136Z
   CVE-2026-101744:
     status: verified
     source: nvd
-    checked_at: 2026-12-01T15:36:30.715679024Z
+    checked_at: 2026-12-01T23:31:09.596186852Z
   CVE-2026-101746:
     status: verified
     source: nvd
-    checked_at: 2026-12-01T15:36:32.204946006Z
+    checked_at: 2026-12-01T23:31:09.884431387Z
   CVE-2026-101757:
     status: verified
-    source: nvd
-    checked_at: 2026-12-01T21:44:46.616001667Z
+    source: cve_program
+    checked_at: 2026-12-01T23:31:10.159753682Z
+  CVE-2026-101768:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-01T23:31:10.350823058Z
 cves:
   - id: CVE-2026-101602
     product: Agile Product Lifecycle Management for Process (6.2.4)
@@ -260,16 +276,17 @@ cves:
     cvss: 7.8
     epss: 0.0016
     kev_status: "false"
+  - id: CVE-2026-101768
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-101757
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-101768
 updates:
-  - at: "2026-12-01T19:27:07Z"
+  - at: "2026-12-01T19:27:09Z"
     level: L2
-    summary: added CVE-2026-91579, CVE-2026-91608
+    summary: added CVE-2026-91608
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-91579
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91608
   - at: "2026-12-01T21:44:43Z"
     level: L2
@@ -280,6 +297,13 @@ updates:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101735
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101736
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101757
+  - at: "2026-12-01T23:31:12Z"
+    level: L2
+    summary: added CVE-2026-101768
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101768
 ---
 
 ## Overview
