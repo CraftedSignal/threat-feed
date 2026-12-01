@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 4
-activity_at: "2026-12-01T23:45:30Z"
+revision: 5
+activity_at: "2026-12-01T23:50:20Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -38,11 +38,23 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-55296
+  - revision: 5
+    at: "2026-12-01T23:50:20Z"
+    checksum: sha256:44a8491b84480ac8b49196c4b1c34fb2ebe3c26f7064e1953dade967a34bc41a
+    summary: added CVE-2026-59041
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-59041
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-01T23:42:01Z"
+lastmod: "2026-12-01T23:50:04Z"
 type: threat
 types:
   - threat
@@ -67,6 +79,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-01T23:42:01.350585017Z
+  CVE-2026-59041:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-01T23:50:04.492483586Z
 cves:
   - id: CVE-2026-28592
     product: Android
@@ -80,8 +96,11 @@ cves:
     product: Android (17 QPR2)
     cvss: 8.4
     kev_status: "false"
+  - id: CVE-2026-59041
+    cvss: 8.4
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-55296
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-59041
 updates:
   - at: "2026-12-01T21:42:38Z"
     level: L1
@@ -104,6 +123,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-55296
+  - at: "2026-12-01T23:50:04Z"
+    level: L2
+    summary: added CVE-2026-59041
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-59041
 ---
 
 ## Overview
