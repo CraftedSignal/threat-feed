@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 5
-activity_at: "2026-12-01T23:50:20Z"
+revision: 6
+activity_at: "2026-12-01T23:52:49Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -48,6 +48,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-59041
+  - revision: 6
+    at: "2026-12-01T23:52:49Z"
+    checksum: sha256:181e25215612f71933d615b6422e87dfa81ecb9ec724edd3c489fefdcc170e37
+    summary: added CVE-2026-59041
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-59041
 title: Google Security Updates - December 2026
@@ -97,6 +106,7 @@ cves:
     cvss: 8.4
     kev_status: "false"
   - id: CVE-2026-59041
+    product: Android (17 QPR2)
     cvss: 8.4
     kev_status: "false"
 references:
@@ -134,7 +144,7 @@ updates:
 
 ## Overview
 
-This roundup covers 3 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
+This roundup covers 4 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
 
 ## Summary
 
@@ -143,11 +153,12 @@ This roundup covers 3 Google security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-28592](#cve-2026-28592) | Android | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28592) (authoritative) |
 | [CVE-2026-49936](#cve-2026-49936) | Android (<= 17 QPR2) | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-49936) (authoritative) |
 | [CVE-2026-55296](#cve-2026-55296) | Android (17 QPR2) | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55296) (authoritative) |
+| [CVE-2026-59041](#cve-2026-59041) | Android (17 QPR2) | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59041) (authoritative) |
 
 
 ## By product
 
-- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296)
+- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041)
 
 ## Recommendation
 
@@ -179,3 +190,12 @@ Affected products:
 - Android (17 QPR2)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-55296
+
+## CVE-2026-59041
+
+A permission bypass vulnerability exists in the GrammaticalInflectionService.java component of the Android framework, specifically within the setRequestedApplicationGrammaticalGender method. The vulnerability, caused by a confused deputy issue, allows for local elevation of privilege without requiring additional execution privileges or user interaction.
+
+Affected products:
+- Android (17 QPR2)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-59041
