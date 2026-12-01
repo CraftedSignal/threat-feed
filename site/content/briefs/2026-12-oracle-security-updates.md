@@ -1,8 +1,22 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 1
-activity_at: "2026-12-01T15:36:25Z"
+revision: 2
+activity_at: "2026-12-01T15:39:38Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-01T15:39:38Z"
+    checksum: sha256:cede30b20ba9a4ae3e9a08d01c891650cf42c8bf5420b019506ea5ad193c4870
+    summary: added CVE-2026-91521 +4
+    changed_fields:
+      - content
+      - cves
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91521
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91550
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91573
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91623
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91625
 title: Oracle Security Updates - December 2026
 slug: 2026-12-oracle-security-updates
 description: Roundup of Oracle security advisories published in December 2026.
@@ -119,6 +133,7 @@ cves:
     product: Agile Product Lifecycle Management for Process (6.2.4)
     kev_status: "false"
   - id: CVE-2026-91625
+    product: Agile Product Lifecycle Management for Process (6.2.4)
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-91625
@@ -138,7 +153,7 @@ updates:
 
 ## Overview
 
-This roundup covers 11 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process.
+This roundup covers 12 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process.
 
 ## Summary
 
@@ -155,12 +170,13 @@ This roundup covers 11 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-91550](#cve-2026-91550) | Agile Product Lifecycle Management for Process (6.2.4) | High | 8.8 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91550) (authoritative) |
 | [CVE-2026-91573](#cve-2026-91573) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91573) (authoritative) |
 | [CVE-2026-91623](#cve-2026-91623) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91623) (authoritative) |
+| [CVE-2026-91625](#cve-2026-91625) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91625) (authoritative) |
 
 
 ## By product
 
 - **Agile Engineering Data Management**: [CVE-2026-101739](#cve-2026-101739), [CVE-2026-101744](#cve-2026-101744), [CVE-2026-101746](#cve-2026-101746)
-- **Agile Product Lifecycle Management for Process**: [CVE-2026-101602](#cve-2026-101602), [CVE-2026-91512](#cve-2026-91512), [CVE-2026-91520](#cve-2026-91520), [CVE-2026-91521](#cve-2026-91521), [CVE-2026-91550](#cve-2026-91550), [CVE-2026-91573](#cve-2026-91573), [CVE-2026-91623](#cve-2026-91623)
+- **Agile Product Lifecycle Management for Process**: [CVE-2026-101602](#cve-2026-101602), [CVE-2026-91512](#cve-2026-91512), [CVE-2026-91520](#cve-2026-91520), [CVE-2026-91521](#cve-2026-91521), [CVE-2026-91550](#cve-2026-91550), [CVE-2026-91573](#cve-2026-91573), [CVE-2026-91623](#cve-2026-91623), [CVE-2026-91625](#cve-2026-91625)
 
 ## Recommendation
 
@@ -264,3 +280,12 @@ Affected products:
 - Agile Product Lifecycle Management for Process (6.2.4)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91623
+
+## CVE-2026-91625
+
+CVE-2026-91625 is an unauthenticated, network-exploitable vulnerability in the Product Quality Management component of Oracle Agile Product Lifecycle Management for Process version 6.2.4. The flaw allows remote attackers to access, read, or modify sensitive data within the application without authentication. The vulnerability impacts confidentiality and integrity, with a CVSS 3.1 base score of 8.2.
+
+Affected products:
+- Agile Product Lifecycle Management for Process (6.2.4)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91625
