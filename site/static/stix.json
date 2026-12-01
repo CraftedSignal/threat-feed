@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--f45ba40a-1e73-5b3c-aa53-02da08a0cde5",
+  "id": "bundle--68714fbe-0784-54c1-af01-9c45690c95ac",
   "objects": [
     {
       "type": "attack-pattern",
@@ -5451,6 +5451,19 @@
       "pattern": "[file:hashes.MD5 = 'a1539b21e5d6849a3e0cf87a4dc70335']",
       "pattern_type": "stix",
       "valid_from": "2026-11-03T15:31:26.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5ae964bc-cc41-5979-8a09-234031c58733",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:51:11.000Z",
+      "modified": "2026-12-01T11:51:11.000Z",
+      "name": "domain: m.needtowatchthelist.com",
+      "description": "Command-and-control (C2) server domain.",
+      "pattern": "[domain-name:value = 'm.needtowatchthelist.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T11:51:11.000Z"
     },
     {
       "type": "indicator",
@@ -23496,6 +23509,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--13fbad3b-ecf8-5ab8-acfa-40504ab055c8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:51:11.000Z",
+      "modified": "2026-12-01T11:51:11.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--7c60d57f-302a-569d-8020-d9e4aac4b205",
+      "target_ref": "attack-pattern--745c9492-77e4-5572-9132-308959464536"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--13fe717a-63b3-5e80-acd1-9247e33e0c24",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -35959,6 +35983,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--25bb8415-ea6e-5cf5-a67d-e420e3d3114d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--72a0d548-67ee-586c-9dc3-38c257e4adf6",
+      "target_ref": "vulnerability--a3e6171f-85e6-514b-9242-14070517dfdb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--25c2957c-d921-5eae-8435-46fc051b81e9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -40091,6 +40126,17 @@
       "relationship_type": "has",
       "source_ref": "software--a9309f1f-bb30-5efa-b522-c52383a1bbb9",
       "target_ref": "vulnerability--489e1e4a-0d53-59cd-8c56-6abdf4e0f798"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2b263630-8764-5c8b-b6f5-4a1039bb44d5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:51:24.000Z",
+      "modified": "2026-12-01T11:51:24.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--b0adfbd0-bd0d-50dd-a131-416d8b124f88",
+      "target_ref": "attack-pattern--94afc18a-e28b-5cfc-8590-dcc0c02113cb"
     },
     {
       "type": "relationship",
@@ -58802,6 +58848,17 @@
       "relationship_type": "has",
       "source_ref": "software--476cd13a-3daf-5770-9a5f-0fa4f65c80af",
       "target_ref": "vulnerability--f7e76f7f-47c5-5cca-a829-60b5052e6e3b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--469c6e63-2dab-5851-b0c8-042c87b512a5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:51:11.000Z",
+      "modified": "2026-12-01T11:51:11.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--7c60d57f-302a-569d-8020-d9e4aac4b205",
+      "target_ref": "attack-pattern--a03365ac-fb7d-5f47-ba26-05523ae6a75a"
     },
     {
       "type": "relationship",
@@ -103081,6 +103138,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--838e5210-31b1-5fdd-b288-ee5dbbb5063a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:51:11.000Z",
+      "modified": "2026-12-01T11:51:11.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--7c60d57f-302a-569d-8020-d9e4aac4b205",
+      "target_ref": "attack-pattern--b904ac24-2b91-5953-b88c-2b09a819c39b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--8398d9a3-d8f1-5c97-8b4f-7edd99aea6a9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -105662,6 +105730,17 @@
       "relationship_type": "has",
       "source_ref": "software--7d80d01c-06b9-5959-9c89-a20f90c56aab",
       "target_ref": "vulnerability--de2556b4-46fd-5f6a-9806-923a339a5dc9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--872ecff5-74cb-5cfe-b934-1066ed1ee900",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:51:11.000Z",
+      "modified": "2026-12-01T11:51:11.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--7c60d57f-302a-569d-8020-d9e4aac4b205",
+      "target_ref": "indicator--5ae964bc-cc41-5979-8a09-234031c58733"
     },
     {
       "type": "relationship",
@@ -125400,6 +125479,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a3ffa368-51ae-56a2-a5ef-5a0fd5dbc1d2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--564ba225-078b-521b-856a-7849fc2d95b7",
+      "target_ref": "vulnerability--5e57f801-0d93-5001-afb3-9c175229db54"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a400fbad-840f-5550-93cd-ad06e9624d33",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -126320,6 +126410,17 @@
       "relationship_type": "has",
       "source_ref": "software--718836d9-fbdf-514c-bedf-130ac482e9bb",
       "target_ref": "vulnerability--8ec816a0-d16a-5ebd-bb15-519f25d0ecf5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a55e1285-04d3-5d71-b8cd-cc85777f4739",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:51:24.000Z",
+      "modified": "2026-12-01T11:51:24.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--b0adfbd0-bd0d-50dd-a131-416d8b124f88",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -292653,6 +292754,53 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--7c60d57f-302a-569d-8020-d9e4aac4b205",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:51:11.000Z",
+      "modified": "2026-12-01T11:51:11.000Z",
+      "name": "Protopterus Spyware Targeting Azerbaijani Civil Society",
+      "description": "## Overview\nA previously undocumented C++ based spyware family called Protopterus has been identified targeting family members and colleagues of imprisoned Azerbaijani political dissidents. The campaign, active between November 2025 and March 2026, impersonates humanitarian and human rights organizations to lure victims into downloading malicious archives. The malware is assessed to be associated with an Azerbaijan-sponsored threat actor. \n\n## Attack Chain\n1. The attacker initiates contact via social media (Facebook/WhatsApp) or email using a fictitious persona.\n2. The target receives a fake Proton Mail email impersonating a humanitarian organization (e.g., European Endowment for Democracy) regarding a funding opportunity.\n3. The victim is directed to download a RAR archive from a link that redirects to a compromised humanitarian website (care-caucasus.org[.]ge).\n4. The archive contains a Visual Basic Script (VBScript) that acts as a downloader.\n5. The VBScript fetches a PowerShell script from the remote server.\n6. The PowerShell script delivers and executes \"previewer.exe\" using the legitimate Windows binary \"pcalua.exe\".\n7. The malware achieves persistence via a Windows RunOnce registry key and initiates C2 communication.\n\n## Impact\nProtopterus provides attackers with persistent access to the victim's machine. Capabilities include system profiling, keystroke logging, screenshot capture, clipboard harvesting, audio recording, and the remote execution of commands. The malware proactively deletes itself after 2.5 hours of exfiltration or if analysis tools such as IDA Pro or Wireshark are detected.\n\n## Recommendation\n- Implement monitoring for suspicious use of pcalua.exe to launch unknown or unconventional binaries.\n- Hunt for persistence mechanisms in Windows RunOnce registry keys.\n- Block and monitor traffic to the identified C2 domain and hosting infrastructure.\n- Provide security awareness training to personnel regarding spear-phishing techniques that leverage fake funding opportunities.",
+      "published": "2026-12-01T11:51:11.000Z",
+      "labels": [
+        "cyber-espionage",
+        "malware",
+        "phishing",
+        "spyware"
+      ],
+      "object_refs": [
+        "attack-pattern--745c9492-77e4-5572-9132-308959464536",
+        "attack-pattern--a03365ac-fb7d-5f47-ba26-05523ae6a75a",
+        "attack-pattern--b904ac24-2b91-5953-b88c-2b09a819c39b",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "indicator--5ae964bc-cc41-5979-8a09-234031c58733"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-protopterus-spyware",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-protopterus-spyware/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-protopterus-spyware",
+      "x_craftedsignal_event_id": "brief-2026-12-01-protopterus-spyware",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-protopterus-spyware/",
+      "x_craftedsignal_activity_at": "2026-12-01T11:51:11.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--7ca70b04-08af-5513-81a1-22b7e924cdac",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-07T06:05:02.000Z",
@@ -311712,6 +311860,68 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--92e40f69-8661-594d-84c5-3cfff3b626bb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:51:15.000Z",
+      "modified": "2026-12-01T11:51:15.000Z",
+      "name": "llama.cpp: Signed integer overflow in ggml_roll (CVE-2026-138092)",
+      "description": "## Overview\nA signed integer overflow vulnerability exists in the `ggml_roll` function within `ggml/src/ggml.c` of the `llama.cpp` library. An attacker with the ability to supply a crafted roll shift value equal to `INT_MIN` can trigger undefined behavior, as the negation of `INT_MIN` cannot be represented in a 32-bit signed integer. \n\n## Impact\nExploitation of this vulnerability results in undefined behavior during the tensor roll bounds check, which may lead to application crashes or denial-of-service conditions. The vulnerability requires local access to the system where the affected llama.cpp build is running.\n\n## Recommendation\n- Inventory all instances of `llama.cpp` within the environment.\n- Upgrade `llama.cpp` to version 0.9.0 or later to apply the necessary patch (commit `0978a6e9022fb9bd6874b86154ee304e81929b9f`).\n- In environments where patching is delayed, ensure that inputs to functions utilizing `ggml_roll` are strictly validated to prevent the use of `INT_MIN` values.",
+      "published": "2026-12-01T11:51:15.000Z",
+      "labels": [
+        "integer-overflow",
+        "llama.cpp",
+        "vulnerability"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--564ba225-078b-521b-856a-7849fc2d95b7",
+        "vulnerability--5e57f801-0d93-5001-afb3-9c175229db54"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-llama-cpp-cve-cve-2026-138092",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-llama-cpp-cve-cve-2026-138092/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138092"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/ggml-org/llama.cpp/commit/0978a6e"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/ggml-org/llama.cpp/pull/30375"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=CAF3F9BA-C767-5188-9982-214A18FE3301"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=CAF3F9BA-C767-5188-9982-214A18FE3301\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-llama-cpp-cve-cve-2026-138092",
+      "x_craftedsignal_event_id": "brief-2026-12-01-llama-cpp-cve-cve-2026-138092",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-llama-cpp-cve-cve-2026-138092/",
+      "x_craftedsignal_activity_at": "2026-12-01T11:51:15.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 5.3,
+      "x_craftedsignal_epss_max": 0.00162,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -337215,6 +337425,66 @@
       },
       "x_craftedsignal_cvss_max": 9.8,
       "x_craftedsignal_epss_max": 0.00217,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b0adfbd0-bd0d-50dd-a131-416d8b124f88",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:51:24.000Z",
+      "modified": "2026-12-01T11:51:24.000Z",
+      "name": "Microsoft Visual Studio Code: Remote Code Execution via vscode-js-debug (CVE-2026-70094)",
+      "description": "## Overview\nMicrosoft Visual Studio Code is susceptible to a remote code execution (RCE) vulnerability (CVE-2026-70094) located in the bundled `vscode-js-debug` extension. The vulnerability arises from how the extension resolves paths within `terminalOptions` when a user opens a folder in an untrusted workspace with the JavaScript debugger auto-attach feature enabled. Attackers can leverage this to force the application to execute arbitrary binaries, such as a malicious node executable, instead of the expected system default.\n\n## Impact\nSuccessful exploitation allows an attacker to execute arbitrary code with the permissions of the victim user. This requires the user to interact with a malicious folder and bypass or ignore Workspace Trust protections.\n\n## Recommendation\n- Upgrade to Visual Studio Code version 1.145.3 or later to receive the patch that enforces restricted `terminalOptions` in untrusted workspaces.\n- Advise developers to strictly adhere to Workspace Trust warnings and avoid opening untrusted or unknown project folders.\n- Disable the JavaScript debugger auto-attach feature in untrusted environments if patching cannot be performed immediately.",
+      "published": "2026-12-01T11:51:24.000Z",
+      "labels": [
+        "cve",
+        "rce",
+        "vulnerability"
+      ],
+      "object_refs": [
+        "attack-pattern--94afc18a-e28b-5cfc-8590-dcc0c02113cb",
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--72a0d548-67ee-586c-9dc3-38c257e4adf6",
+        "vulnerability--a3e6171f-85e6-514b-9242-14070517dfdb"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-vs-code-rce-cve-2026-70094",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-vs-code-rce-cve-2026-70094/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-70094"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/microsoft/vscode/security/advisories/GHSA-3grj-pfwj-fffm"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=743F64A7-71AE-5B53-B3A6-514002D8F4A3"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=743F64A7-71AE-5B53-B3A6-514002D8F4A3\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-vs-code-rce-cve-2026-70094",
+      "x_craftedsignal_event_id": "brief-2026-12-01-vs-code-rce-cve-2026-70094",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-vs-code-rce-cve-2026-70094/",
+      "x_craftedsignal_activity_at": "2026-12-01T11:51:24.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.00837,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -412367,6 +412637,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--564ba225-078b-521b-856a-7849fc2d95b7",
+      "name": "llama.cpp (up to 0.8.0)",
+      "vendor": "ggml-org"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--565268a9-716f-5a07-bab1-309c38fb3959",
       "name": "Integration Camel for Spring Boot"
     },
@@ -415846,6 +416123,13 @@
       "id": "software--728f81dc-b239-5bbd-b66f-8345e0031caa",
       "name": "ServiceDesk Plus MSP",
       "vendor": "Zohocorp"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--72a0d548-67ee-586c-9dc3-38c257e4adf6",
+      "name": "Visual Studio Code (1.0.0 through 1.145.2)",
+      "vendor": "Microsoft"
     },
     {
       "type": "software",
@@ -466034,6 +466318,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-121890",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121890"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--5e57f801-0d93-5001-afb3-9c175229db54",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138092",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138092",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138092"
         }
       ]
     },

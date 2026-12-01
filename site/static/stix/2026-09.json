@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--a749b403-4202-5c18-bb37-e7e451b119e6",
+  "id": "bundle--645c28c9-23cc-5f24-9262-9eca0d449acf",
   "objects": [
     {
       "type": "attack-pattern",
@@ -6207,17 +6207,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--0731b24b-0e07-5cae-86a5-3b3d74df3d64",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-02T11:41:25.000Z",
-      "modified": "2026-09-02T11:41:25.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--bebf6b7c-4585-5765-acfd-d8f97ce338d9",
-      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--073315c7-9f96-5af6-a322-b913abb4fd08",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-10T11:06:05.000Z",
@@ -8660,17 +8649,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--1681fc2e-47a4-587a-bba1-8c14f2fbd70e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--f232efdf-b354-556c-be73-c7ab8737fe0c",
-      "target_ref": "vulnerability--c3d72f65-e83b-5dd9-b59a-88406001bcc6"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--16987040-7908-549b-ab25-dfd616902440",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -9535,17 +9513,6 @@
       "modified": "2026-09-15T06:56:24.000Z",
       "relationship_type": "uses",
       "source_ref": "report--0caae584-92ac-56f1-83dc-2fb1e74f72b8",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--1bfab03e-92cf-5f4e-8838-ae76b2688102",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-02T11:41:25.000Z",
-      "modified": "2026-09-02T11:41:25.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--bebf6b7c-4585-5765-acfd-d8f97ce338d9",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
@@ -16290,17 +16257,6 @@
       "relationship_type": "uses",
       "source_ref": "report--e075938a-c476-51c6-8e08-bdb13ab4a1b8",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--419ce2dc-e38a-5f44-a9dc-dbe75be3fc5e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--f232efdf-b354-556c-be73-c7ab8737fe0c",
-      "target_ref": "vulnerability--bf882d20-7775-53f4-85ad-90ba1f36cb94"
     },
     {
       "type": "relationship",
@@ -98358,58 +98314,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--bebf6b7c-4585-5765-acfd-d8f97ce338d9",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-02T11:41:25.000Z",
-      "modified": "2026-09-02T11:41:25.000Z",
-      "name": "Active Exploitation of SonicWall SMA 1000 Series Appliances",
-      "description": "## Overview\n\nSonicWall has released security updates for its SMA 1000 series appliances to remediate two vulnerabilities currently being exploited by threat actors in the wild. The first vulnerability, CVE-2024-5091, permits an unauthenticated remote attacker to perform unauthorized actions on the affected appliance. The second vulnerability, CVE-2024-5092, can be leveraged by an attacker who has already obtained administrative credentials to execute arbitrary commands at the operating system level. Given the combination of active exploitation and the critical nature of these edge devices, these vulnerabilities represent a high risk to organizations. Defenders should prioritize patching and initiate forensic reviews of administrative access logs and appliance integrity to identify any prior unauthorized access or persistent backdoors established during the exploitation window.\n\n## Impact\n\nSuccessful exploitation of these vulnerabilities allows for full system compromise, enabling unauthorized access to sensitive network traffic and lateral movement into the protected internal environment. Organizations relying on SMA 1000 appliances for secure remote access are at immediate risk of data exfiltration and persistent network intrusion. \n\n## Recommendation\n\n- Immediately apply the latest security patches provided by SonicWall to all SMA 1000 series appliances.\n- Review administrative access logs for suspicious sessions or anomalous command execution indicative of exploitation of CVE-2024-5092.\n- Conduct an immediate audit of user accounts and privilege assignments to identify potentially compromised credentials used to exploit CVE-2024-5092.\n- Monitor network traffic logs for unexpected outbound connections from the management interface of the SMA appliances.\n",
-      "published": "2026-09-02T11:41:25.000Z",
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--f232efdf-b354-556c-be73-c7ab8737fe0c",
-        "vulnerability--bf882d20-7775-53f4-85ad-90ba1f36cb94",
-        "vulnerability--c3d72f65-e83b-5dd9-b59a-88406001bcc6"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-02-sonicwall-sma-exploitation",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-sonicwall-sma-exploitation/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-5091"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-5092"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.ncsc.nl/alerts/actief-misbruikte-kwetsbaarheden-in-sonicwall-sma-1000-apparaten-voer-updates-uit"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-02-sonicwall-sma-exploitation",
-      "x_craftedsignal_event_id": "brief-2026-09-02-sonicwall-sma-exploitation",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-sonicwall-sma-exploitation/",
-      "x_craftedsignal_activity_at": "2026-09-02T11:41:25.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "threat",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.4,
-      "x_craftedsignal_epss_max": 0.00321,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--bf077862-8f1b-52d1-a1dc-242477f58206",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-15T18:58:01.000Z",
@@ -127971,13 +127875,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--f232efdf-b354-556c-be73-c7ab8737fe0c",
-      "name": "SMA 1000 Series",
-      "vendor": "SonicWall"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--f23ca981-aedc-52ab-8012-fc8a48098a45",
       "name": "Microsoft.WindowsDesktop.App.Runtime.win-arm64 (\u003e= 8.0.0, \u003c= 8.0.28)",
       "vendor": "Microsoft"
@@ -144539,22 +144436,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--bf882d20-7775-53f4-85ad-90ba1f36cb94",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2024-5091",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2024-5091",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-5091"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--bf8b7186-dfe6-5a22-b912-c8e84762fb74",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -144885,22 +144766,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-76423",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76423"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--c3d72f65-e83b-5dd9-b59a-88406001bcc6",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2024-5092",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2024-5092",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-5092"
         }
       ]
     },
