@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--1e5329a6-193c-5788-9f6b-c1545ea37642",
+  "id": "bundle--2106d8df-573e-52fa-9dbd-69a9db639fe8",
   "objects": [
     {
       "type": "attack-pattern",
@@ -4684,6 +4684,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--100af124-f975-543f-84bf-3668f8e3dd8d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T13:06:41.000Z",
+      "modified": "2026-12-01T13:06:41.000Z",
+      "name": "Zyxel Switch: Multiple vulnerabilities",
+      "description": "## Overview\n\nZyxel has released a security advisory concerning multiple vulnerabilities affecting their switch products. An attacker positioned on an adjacent network can exploit these flaws to achieve unauthorized data manipulation, bypass established security controls, or trigger a denial-of-service (DoS) state on the target device. Specific CVE identifiers were not provided in the initial notice from the BSI.\n\n## Impact\n\nSuccessful exploitation allows for the manipulation of data, circumvention of security measures, and disruption of device availability via a denial-of-service condition.\n\n## Recommendation\n\nOrganizations utilizing Zyxel switches are advised to monitor the official Zyxel security advisory portal for available firmware updates. Once updates are released, administrators should prioritize patching all affected switches, particularly those accessible from critical network segments.",
+      "published": "2026-12-01T13:06:41.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--33066f86-9d3b-561c-88f3-ef375feed7c0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-zyxel-switch-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-zyxel-switch-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4898"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-zyxel-switch-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-01-zyxel-switch-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-zyxel-switch-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-01T13:06:41.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--10d372ec-5de5-5289-bf7b-61ea2dc2e3fe",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:01:22.000Z",
@@ -5818,6 +5856,45 @@
       },
       "x_craftedsignal_cvss_max": 7.8,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--412f1885-e9fb-5c02-a59b-06d5e70dd045",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T13:06:10.000Z",
+      "modified": "2026-12-01T13:06:10.000Z",
+      "name": "Foxit PDF Reader and Foxit PDF Editor: Multiple vulnerabilities",
+      "description": "## Overview\n\nThe BSI has reported multiple vulnerabilities in Foxit PDF Reader and Foxit PDF Editor. A local attacker can exploit these flaws to achieve information disclosure, unauthorized file manipulation, or cause a denial-of-service state. The specific technical details, CVE identifiers, and fixed version information remain undisclosed in the primary advisory.\n\n## Recommendation\n\n- Monitor the vendor website for security updates and patches addressing these vulnerabilities.\n- Enforce the principle of least privilege for local users to limit the potential impact of local exploitation attempts on PDF processing software.\n- Ensure all installations of Foxit PDF Reader and Foxit PDF Editor are updated to the latest available version as soon as the vendor releases patches.",
+      "published": "2026-12-01T13:06:10.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--129d379e-b5de-5501-8066-9309c239263b",
+        "software--db45225a-237a-5528-abf0-674914dae095"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-foxit-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-foxit-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4904"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-foxit-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-01-foxit-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-foxit-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-01T13:06:10.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -7634,6 +7711,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--6f0ee586-4c0f-57c6-a7d4-47b4d81a5ea8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T13:07:27.000Z",
+      "modified": "2026-12-01T13:07:27.000Z",
+      "name": "VideoLAN VLC Media Player: Multiple vulnerabilities",
+      "description": "## Overview\n\nThe German Federal Office for Information Security (BSI) reports that multiple vulnerabilities have been identified in the VLC media player. These flaws can be exploited by a remote, unauthenticated attacker to execute arbitrary code with the privileges of the application or to perform information disclosure. Specific details regarding the affected versions or technical mechanisms were not provided in the advisory.\n\n## Recommendation\n\n- Monitor the official VideoLAN security bulletins for updates regarding affected versions and patches.\n- Ensure that VLC media player instances are updated to the latest available version once provided by the vendor.\n- In environments where the risk of exploitation is high, restrict the use of VLC or apply network-level controls to limit exposure to untrusted media content.",
+      "published": "2026-12-01T13:07:27.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--e8097bb8-42e3-5974-8093-aa9ebfbe2a2d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-vlc-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-vlc-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4592"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-vlc-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-01-vlc-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-vlc-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-01T13:07:27.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--71f3344b-5e05-5ef4-a6f5-63230a181930",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:34:14.000Z",
@@ -8023,6 +8138,44 @@
       },
       "x_craftedsignal_cvss_max": 7.8,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7914f45b-7ae4-5300-9daa-7ef333b8d006",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T13:06:47.000Z",
+      "modified": "2026-12-01T13:06:47.000Z",
+      "name": "Kong Gateway: Multiple vulnerabilities",
+      "description": "## Overview\n\nKong Gateway contains multiple vulnerabilities that an attacker can exploit to bypass security controls, manipulate data, or disclose sensitive information. The German Federal Office for Information Security (BSI) has issued an advisory regarding these security flaws. Specific technical details, CVE identifiers, and affected versions were not disclosed in the primary advisory at the time of publication.\n\n## Recommendation\n\nInventory all Kong Gateway deployments within your organization. Monitor the official Kong Gateway security advisory portal for upcoming patch releases and detailed vulnerability disclosures. Once patches are released by the vendor, prioritize deployment to internet-facing infrastructure.",
+      "published": "2026-12-01T13:06:47.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--68003da8-44d9-5a73-a0f2-8c9b400cc76a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-kong-gateway-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-kong-gateway-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4897"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-kong-gateway-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-01-kong-gateway-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-kong-gateway-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-01T13:06:47.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -10020,6 +10173,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--ac5320d2-d828-5d6d-8024-ecc4ba41987a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T13:06:23.000Z",
+      "modified": "2026-12-01T13:06:23.000Z",
+      "name": "TYPO3: Multiple Vulnerabilities in Extensions",
+      "description": "## Overview\n\nThe German Federal Office for Information Security (BSI) has issued an advisory regarding multiple security vulnerabilities affecting various TYPO3 extensions. Attackers can exploit these flaws to bypass security controls, escalate privileges, trigger denial-of-service conditions, disclose sensitive information, manipulate files, or perform Cross-Site Scripting (XSS) and SQL injection attacks. Specific affected extensions and CVE identifiers were not disclosed in the BSI notification.\n\n## Recommendation\n\n- Audit the TYPO3 installation to identify all installed third-party extensions.\n- Review the TYPO3 security advisory portal for specific update instructions once individual extension patches are released.\n- Monitor logs for unusual web traffic patterns indicative of injection attempts (e.g., SQL syntax in URL parameters or unexpected script injection in user-supplied input fields).\n- Enforce the principle of least privilege for the web server service account to limit potential impact from file manipulation or privilege escalation.",
+      "published": "2026-12-01T13:06:23.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a009cbec-f233-5b70-93e3-2942a15b6a71"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-typo3-extension-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-typo3-extension-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4902"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-typo3-extension-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-01-typo3-extension-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-typo3-extension-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-01T13:06:23.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--b00c08ef-ac58-52a7-b876-4b199aa7bc3d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:42:35.000Z",
@@ -10116,6 +10307,44 @@
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_epss_max": 0.00837,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b0bcdea4-06e0-5deb-b7b3-fffa99383f9d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T13:06:55.000Z",
+      "modified": "2026-12-01T13:06:55.000Z",
+      "name": "LibreOffice: Multiple vulnerabilities",
+      "description": "## Overview\n\nThe BSI has issued an advisory regarding multiple vulnerabilities in LibreOffice. A local attacker can exploit these flaws to perform unauthorized information disclosure or bypass security controls. The advisory does not disclose specific CVE identifiers or technical exploitation details at this time.\n\n## Recommendation\n\n- Monitor the official LibreOffice security advisories for patches and updates.\n- Organizations should restrict user ability to open untrusted documents from unknown sources to mitigate potential local exploitation vectors.\n- Update LibreOffice to the latest available version as soon as patches are released by The Document Foundation.",
+      "published": "2026-12-01T13:06:55.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2670b73b-8618-51b9-b4a8-be43898aa6c8"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-libreoffice-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-libreoffice-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4893"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-libreoffice-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-01-libreoffice-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-libreoffice-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-01T13:06:55.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -12452,6 +12681,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--129d379e-b5de-5501-8066-9309c239263b",
+      "name": "Foxit PDF Reader",
+      "vendor": "Foxit"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--13f8f52f-e918-5296-9318-ea96fb867ac7",
       "name": "WL-WN530BE1-A",
       "vendor": "WAVLINK"
@@ -12521,6 +12757,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--2670b73b-8618-51b9-b4a8-be43898aa6c8",
+      "name": "LibreOffice",
+      "vendor": "The Document Foundation"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--274a7288-88f2-5891-b367-12145b304cf9",
       "name": "KNXnet/IP Interface IPS/S3.1.1 (\u003c= 1.0.494)",
       "vendor": "ABB"
@@ -12565,6 +12808,13 @@
       "id": "software--32cc858b-2270-55d4-89be-2c79255556f5",
       "name": "Linux",
       "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--33066f86-9d3b-561c-88f3-ef375feed7c0",
+      "name": "Switch",
+      "vendor": "Zyxel"
     },
     {
       "type": "software",
@@ -12740,6 +12990,13 @@
       "id": "software--67c9a55b-ff1e-595d-a9a2-077983993494",
       "name": "react-router (\u003e= 8.0.0, \u003c 8.5.1)",
       "vendor": "React Router"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--68003da8-44d9-5a73-a0f2-8c9b400cc76a",
+      "name": "Kong Gateway",
+      "vendor": "Kong"
     },
     {
       "type": "software",
@@ -12920,6 +13177,13 @@
       "id": "software--9f699ad1-789d-5aec-8e6d-9ab9d544703b",
       "name": "Red Hat OpenShift Container Platform 4",
       "vendor": "Red Hat"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--a009cbec-f233-5b70-93e3-2942a15b6a71",
+      "name": "TYPO3 Extensions",
+      "vendor": "TYPO3"
     },
     {
       "type": "software",
@@ -13175,6 +13439,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--db45225a-237a-5528-abf0-674914dae095",
+      "name": "Foxit PDF Editor",
+      "vendor": "Foxit"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--e050512b-12be-5528-974f-e45d03661643",
       "name": "Linux kernel (5.2 and later)",
       "vendor": "Linux"
@@ -13191,6 +13462,13 @@
       "spec_version": "2.1",
       "id": "software--e50b978a-d0a0-5637-9381-3a9e2de1eeb1",
       "name": "mcp-use (1.7.0)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--e8097bb8-42e3-5974-8093-aa9ebfbe2a2d",
+      "name": "VLC media player",
+      "vendor": "VideoLAN"
     },
     {
       "type": "software",
