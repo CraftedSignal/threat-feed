@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--147ddcc0-adef-5bf4-bc54-fe29601c3cc0",
+  "id": "bundle--b91cc958-64e4-5dad-9b0c-bdc6bb0078f6",
   "objects": [
     {
       "type": "attack-pattern",
@@ -68457,6 +68457,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--5502de55-896c-5a38-a389-69a6976deea6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e6e65f59-88c9-55ff-8ae2-cce39ca50d36",
+      "target_ref": "vulnerability--e99c41e2-67ca-5f15-929d-7dfb23ac5e92"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--550b02f3-8f91-50c2-badc-0761e04c322c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -116615,6 +116626,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--9a2882db-49f7-538c-9763-3701185c2f35",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--43de24d9-6785-5f4e-b91b-2a69385550c3",
+      "target_ref": "vulnerability--e99c41e2-67ca-5f15-929d-7dfb23ac5e92"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--9a2ddab4-6bcf-5bac-95b1-a59154cf9af7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -139231,6 +139253,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--b97b8a51-3f3d-5a61-bc25-1489e344f164",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:35:21.000Z",
+      "modified": "2026-12-01T09:49:17.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--1f835100-5582-5ad5-b6cd-460ea4070d92",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--b97bdb2c-d5db-59c4-8305-2c442a5d971c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-23T05:58:40.000Z",
@@ -142032,6 +142065,17 @@
       "relationship_type": "has",
       "source_ref": "software--f1bd479c-11f2-5d69-84eb-c550f9e28eb1",
       "target_ref": "vulnerability--e66823dd-3f00-5c8f-aa20-27c4367759ac"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--bdb8ff50-6292-5709-bf28-165b44eb0f57",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--9f699ad1-789d-5aec-8e6d-9ab9d544703b",
+      "target_ref": "vulnerability--e99c41e2-67ca-5f15-929d-7dfb23ac5e92"
     },
     {
       "type": "relationship",
@@ -211740,13 +211784,23 @@
       "id": "report--1f835100-5582-5ad5-b6cd-460ea4070d92",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-30T18:35:21.000Z",
-      "modified": "2026-11-30T18:35:21.000Z",
-      "name": "Red Hat OpenShift Enterprise: Multiple vulnerabilities",
-      "description": "## Overview\n\nRed Hat has released a security advisory addressing multiple vulnerabilities in Red Hat OpenShift Enterprise. The vulnerabilities allow for various attack vectors, including remote, authenticated, or local exploitation. Successful exploitation may enable an attacker to execute arbitrary code with the privileges of the affected service or disclose sensitive system information.\n\n## Recommendation\n\n- Review the official Red Hat security advisory (WID-SEC-2026-4851) to identify affected versions within your environment.\n- Monitor the Red Hat product security portal for subsequent patch releases addressing these vulnerabilities and apply them according to organizational patching policy.\n- Audit current OpenShift deployments for unusual administrative activity or unauthorized access attempts to service accounts.",
+      "modified": "2026-12-01T09:49:17.000Z",
+      "name": "Red Hat OpenShift: Incomplete authorization in openshift-apiserver (CVE-2026-140094)",
+      "description": "## Overview\nA flaw exists in the openshift-apiserver component of Red Hat OpenShift Container Platform 4 and 5 that enables privilege escalation. The vulnerability arises from incomplete authorization checks within the TemplateInstance instantiation mechanism. Authenticated users with standard permissions, such as the self-provisioner role, can submit a specially crafted TemplateInstance request that includes forged group memberships, such as system:cluster-admins. The openshift-controller-manager trusts these unvalidated group claims, executing actions with elevated rights. This flaw can be leveraged to gain full administrative control over the cluster.\n\n## Impact\nSuccessful exploitation allows an authenticated attacker to gain elevated privileges, potentially achieving full administrative control over the target OpenShift cluster. The vulnerability is rated with a CVSS v3.1 base score of 9.9.\n\n## Recommendation\n- Audit existing cluster role bindings and template instantiation permissions to minimize the exposure of the self-provisioner role.\n- Monitor logs for unusual TemplateInstance requests, specifically those attempting to specify administrative group memberships.\n- Consult the official Red Hat Security Advisory (RHSA) portal for specific package update instructions as they become available for OpenShift Container Platform 4 and 5, as a confirmed fixed release version is currently not explicitly provided in the initial advisory evidence.",
       "published": "2026-11-30T18:35:21.000Z",
+      "labels": [
+        "cloud",
+        "critical",
+        "openshift",
+        "privilege-escalation"
+      ],
       "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--e6e65f59-88c9-55ff-8ae2-cce39ca50d36"
+        "software--43de24d9-6785-5f4e-b91b-2a69385550c3",
+        "software--9f699ad1-789d-5aec-8e6d-9ab9d544703b",
+        "software--e6e65f59-88c9-55ff-8ae2-cce39ca50d36",
+        "vulnerability--e99c41e2-67ca-5f15-929d-7dfb23ac5e92"
       ],
       "external_references": [
         {
@@ -211756,21 +211810,30 @@
         },
         {
           "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-140094"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094"
+        },
+        {
+          "source_name": "reference",
           "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4851"
         }
       ],
-      "confidence": 60,
+      "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-11-30-openshift-vulnerabilities",
       "x_craftedsignal_event_id": "brief-2026-11-30-openshift-vulnerabilities",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-openshift-vulnerabilities/",
-      "x_craftedsignal_activity_at": "2026-11-30T18:35:21.000Z",
-      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_activity_at": "2026-12-01T09:49:17.000Z",
+      "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_kev_status": "unknown"
+      "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -504014,6 +504077,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-137065",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137065"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e99c41e2-67ca-5f15-929d-7dfb23ac5e92",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-140094",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-140094",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094"
         }
       ]
     },
