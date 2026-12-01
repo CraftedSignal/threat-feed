@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--dbb9219b-cc04-5a32-a02b-39d10c5d5898",
+  "id": "bundle--af2a43b8-e78c-5e78-87fe-02acaa5b71e2",
   "objects": [
     {
       "type": "attack-pattern",
@@ -91835,6 +91835,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--73caf700-1f68-529d-aff0-38b840ea8ebe",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--050cbbf7-c23b-5efb-9714-74714d19cd7c",
+      "target_ref": "vulnerability--01ca489b-fff8-5e70-9e88-3ad6ef3e432f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--73cbd2a1-8849-5884-91b6-907639ff0661",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -100547,6 +100558,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--7f6df181-7bfd-51b0-87c1-ed1b7c28db7e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--604f15a7-e619-5b6d-8d5e-a0538ee2db06",
+      "target_ref": "vulnerability--fa9b141e-c2ce-5142-adf6-63c20ec3b9d7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--7f6eb7ff-3f5b-5f5e-8917-f5438def8fbd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -104778,6 +104800,17 @@
       "relationship_type": "has",
       "source_ref": "software--85475315-041c-542e-bcae-560f82ce7f95",
       "target_ref": "vulnerability--abebdda2-d6ec-5d09-b6b0-a7d15eeaac01"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--856d118f-8f24-5858-aaff-8b3541f3726e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--418f53fb-37f5-59e9-b380-f14609cfa64e",
+      "target_ref": "vulnerability--fa9b141e-c2ce-5142-adf6-63c20ec3b9d7"
     },
     {
       "type": "relationship",
@@ -110575,6 +110608,17 @@
       "relationship_type": "has",
       "source_ref": "software--411fde41-9060-5d53-b146-87fd8a4c8b49",
       "target_ref": "vulnerability--867d902c-6f01-5c39-8944-0e8a863dc295"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8e06d314-b1bb-5aab-95e2-24a1ab33de9f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--968396ac-f4c4-55d3-980d-e2ca9ce70977",
+      "target_ref": "vulnerability--01ca489b-fff8-5e70-9e88-3ad6ef3e432f"
     },
     {
       "type": "relationship",
@@ -119353,6 +119397,17 @@
       "relationship_type": "has",
       "source_ref": "software--709d4524-ae03-5c1b-907d-52d3407c824d",
       "target_ref": "vulnerability--8cd426db-b2a4-5da1-a76a-054b247b53ed"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9b014d1b-d4c7-52e0-abeb-cc895c8e3f9a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--7f31d6fe-1bbd-5d01-99f0-700b43fdb66e",
+      "target_ref": "vulnerability--fa9b141e-c2ce-5142-adf6-63c20ec3b9d7"
     },
     {
       "type": "relationship",
@@ -312121,6 +312176,53 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--91cb1acf-10f1-53cd-8fab-6706232f469e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T17:35:22.000Z",
+      "modified": "2026-12-01T17:35:22.000Z",
+      "name": "Apache TinkerPop: Resource Exhaustion in gremlin-core (CVE-2026-74249)",
+      "description": "## Overview\n\nApache TinkerPop is affected by an allocation of resources without limits or throttling vulnerability in the GraphBinary serialization component of the `gremlin-core` library. This flaw can be utilized in a denial-of-service (DoS) attack.\n\n## Impact\n\nSuccessful exploitation of this vulnerability can result in a denial-of-service condition.\n\n## Recommendation\n\nUsers of `gremlin-core` are recommended to upgrade to the following versions to remediate the vulnerability:\n\n- Upgrade to version 3.7.7\n- Upgrade to version 3.8.2",
+      "published": "2026-12-01T17:35:22.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--418f53fb-37f5-59e9-b380-f14609cfa64e",
+        "software--604f15a7-e619-5b6d-8d5e-a0538ee2db06",
+        "software--7f31d6fe-1bbd-5d01-99f0-700b43fdb66e",
+        "vulnerability--fa9b141e-c2ce-5142-adf6-63c20ec3b9d7"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-apache-tinkerpop-dos-cve-2026-74249",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apache-tinkerpop-dos-cve-2026-74249/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://lists.apache.org/thread.html/bcwt21g7fjp9j2row6mh4g9s0c8f28nf"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-74249"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-apache-tinkerpop-dos-cve-2026-74249",
+      "x_craftedsignal_event_id": "brief-2026-12-01-apache-tinkerpop-dos-cve-2026-74249",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-tinkerpop-dos-cve-2026-74249/",
+      "x_craftedsignal_activity_at": "2026-12-01T17:35:22.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00351,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--91d3b83d-f7d2-5633-aee2-bee7dfd2c1f3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-21T11:20:52.000Z",
@@ -351643,6 +351745,52 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c176a085-0023-5dc4-8025-e1610b186fe8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T17:35:12.000Z",
+      "modified": "2026-12-01T17:35:12.000Z",
+      "name": "Apache TinkerPop: Deserialization of untrusted data (CVE-2026-134135)",
+      "description": "## Overview\n\nApache TinkerPop: gremlin-server contains a deserialization of untrusted data vulnerability. An authenticated user can leverage this flaw to escalate privileges and execute arbitrary code.\n\n## Impact\n\nSuccessful exploitation allows an authenticated user to escalate privileges and perform arbitrary code execution on the affected system. This vulnerability has a CVSS v3.1 base score of 8.8.\n\n## Recommendation\n\nUpgrade to Apache TinkerPop: gremlin-server version 3.7.7 or 3.8.2, which fixes this issue.",
+      "published": "2026-12-01T17:35:12.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--050cbbf7-c23b-5efb-9714-74714d19cd7c",
+        "software--968396ac-f4c4-55d3-980d-e2ca9ce70977",
+        "vulnerability--01ca489b-fff8-5e70-9e88-3ad6ef3e432f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-apache-tinkerpop-deserialization-cve-2026-134135",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apache-tinkerpop-deserialization-cve-2026-134135/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://lists.apache.org/thread.html/953819q1pjwf05wtrsdyjzrdcksc63bk"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134135"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-apache-tinkerpop-deserialization-cve-2026-134135",
+      "x_craftedsignal_event_id": "brief-2026-12-01-apache-tinkerpop-deserialization-cve-2026-134135",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-tinkerpop-deserialization-cve-2026-134135/",
+      "x_craftedsignal_activity_at": "2026-12-01T17:35:12.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.00593,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -404260,6 +404408,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--050cbbf7-c23b-5efb-9714-74714d19cd7c",
+      "name": "Apache TinkerPop: gremlin-server (\u003e= 3.8.0, \u003c 3.8.2)",
+      "vendor": "Apache Software Foundation"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--05159c3e-de22-5e43-bccb-f1e6eb9e5459",
       "name": "Linux Kernel (\u003e= 3.16.60, \u003c 3.17)"
     },
@@ -411756,6 +411911,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--418f53fb-37f5-59e9-b380-f14609cfa64e",
+      "name": "Apache TinkerPop (\u003c= 3.7.6)",
+      "vendor": "Apache Software Foundation"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--4195aaa0-9328-5d05-bac3-96314481151a",
       "name": "MailAssure (\u003c 20261121.1943)",
       "vendor": "N-able"
@@ -415662,6 +415824,13 @@
       "id": "software--603a02f0-fa11-5a36-9567-45c96c4133c3",
       "name": "Mistral Vibe (\u003c 2.25.7)",
       "vendor": "Mistral AI"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--604f15a7-e619-5b6d-8d5e-a0538ee2db06",
+      "name": "gremlin-core",
+      "vendor": "Apache Software Foundation"
     },
     {
       "type": "software",
@@ -419591,6 +419760,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--7f31d6fe-1bbd-5d01-99f0-700b43fdb66e",
+      "name": "Apache TinkerPop (\u003e= 3.8.0, \u003c= 3.8.1)",
+      "vendor": "Apache Software Foundation"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--7f637847-63c1-5127-9036-d029cd953505",
       "name": "grav-plugin-form (\u003c 9.1.40)",
       "vendor": "Grav"
@@ -422538,6 +422714,13 @@
       "id": "software--967ed237-c86d-59d5-9f8a-699290b33573",
       "name": "TeamCity (\u003e= 2026.1, \u003c 2026.1.3)",
       "vendor": "JetBrains"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--968396ac-f4c4-55d3-980d-e2ca9ce70977",
+      "name": "Apache TinkerPop: gremlin-server (\u003c 3.7.7)",
+      "vendor": "Apache Software Foundation"
     },
     {
       "type": "software",
@@ -437186,6 +437369,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-115735",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115735"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--01ca489b-fff8-5e70-9e88-3ad6ef3e432f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-134135",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-134135",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134135"
         }
       ]
     },
@@ -525090,6 +525289,22 @@
           "source_name": "cve",
           "external_id": "CVE-2021-21972",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-21972"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--fa9b141e-c2ce-5142-adf6-63c20ec3b9d7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-74249",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-74249",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-74249"
         }
       ]
     },
