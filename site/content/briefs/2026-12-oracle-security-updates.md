@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 2
-activity_at: "2026-12-01T15:39:38Z"
+revision: 3
+activity_at: "2026-12-01T19:27:46Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -17,11 +17,27 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91573
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91623
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91625
+  - revision: 3
+    at: "2026-12-01T19:27:46Z"
+    checksum: sha256:013cef7488acb55ebf56649d288da0093926dfac4cc87743b1b64332056eadfb
+    summary: added CVE-2026-91415, CVE-2026-91579, CVE-2026-91608
+    changed_fields:
+      - content
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91415
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91579
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91608
 title: Oracle Security Updates - December 2026
 slug: 2026-12-oracle-security-updates
 description: Roundup of Oracle security advisories published in December 2026.
 date: "2026-12-01T15:36:25Z"
-lastmod: "2026-12-01T15:36:42Z"
+lastmod: "2026-12-01T19:27:09Z"
 type: threat
 types:
   - threat
@@ -33,11 +49,35 @@ cpes:
   - cpe:2.3:a:oracle:agile_engineering_data_management:6.2.1.0:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:agile_product_lifecycle_management:9.3.6:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:agile_product_lifecycle_management_for_process:6.2.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:bi_publisher:12.2.1.4.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:bi_publisher:26.01.0.0.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:bi_publisher:8.2.0.0.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:graalvm:21.3.19.1.1:*:*:*:enterprise:*:*:*
+  - cpe:2.3:a:oracle:graalvm_for_jdk:17.0.20.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:graalvm_for_jdk:21.0.12.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:jdk:1.8.0:update503:*:*:-:*:*:*
+  - cpe:2.3:a:oracle:jdk:1.8.0:update503:*:*:enterprise_performance_pack:*:*:*
+  - cpe:2.3:a:oracle:jdk:11.0.32.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:jdk:17.0.20.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:jdk:21.0.12.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:jdk:25.0.4.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:jdk:27:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:jre:1.8.0:update503:*:*:-:*:*:*
+  - cpe:2.3:a:oracle:jre:1.8.0:update503:*:*:enterprise_performance_pack:*:*:*
+  - cpe:2.3:a:oracle:jre:11.0.32.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:jre:17.0.20.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:jre:21.0.12.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:jre:25.0.4.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:jre:27:*:*:*:*:*:*:*
 tags:
   - roundup
 vendors:
   - Oracle
 cve_verification:
+  CVE-2026-91415:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-01T19:27:05.858741197Z
   CVE-2026-91512:
     status: verified
     source: cve_program
@@ -58,6 +98,14 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-01T15:36:39.489291283Z
+  CVE-2026-91579:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-01T19:27:07.503778408Z
+  CVE-2026-91608:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-01T19:27:08.994337702Z
   CVE-2026-91623:
     status: verified
     source: cve_program
@@ -135,25 +183,44 @@ cves:
   - id: CVE-2026-91625
     product: Agile Product Lifecycle Management for Process (6.2.4)
     kev_status: "false"
+  - id: CVE-2026-91415
+    product: Java SE (8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27)
+    cvss: 7
+    epss: 0.00239
+    kev_status: "false"
+  - id: CVE-2026-91579
+    cvss: 8.8
+    epss: 0.00216
+    kev_status: "false"
+  - id: CVE-2026-91608
+    cvss: 7.5
+    epss: 0.00416
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-91625
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-91608
 updates:
-  - at: "2026-12-01T15:36:36Z"
+  - at: "2026-12-01T15:36:41Z"
     level: L2
-    summary: added CVE-2026-91521 +4
+    summary: added CVE-2026-91623, CVE-2026-91625
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-91521
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-91550
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-91573
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91623
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91625
+  - at: "2026-12-01T19:27:05Z"
+    level: L2
+    summary: added CVE-2026-91415, CVE-2026-91579, CVE-2026-91608
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91415
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91579
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91608
 ---
 
 ## Overview
 
-This roundup covers 12 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process.
+This roundup covers 14 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Java SE.
 
 ## Summary
 
@@ -171,6 +238,8 @@ This roundup covers 12 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-91573](#cve-2026-91573) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91573) (authoritative) |
 | [CVE-2026-91623](#cve-2026-91623) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91623) (authoritative) |
 | [CVE-2026-91625](#cve-2026-91625) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91625) (authoritative) |
+| [CVE-2026-91415](#cve-2026-91415) | Java SE (8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27) | High | 7.0 | 0.24% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91415) (authoritative) |
+| [CVE-2026-91579](#cve-2026-91579) | n/a | High | 8.8 | 0.22% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91579) (authoritative) |
 
 
 ## By product
@@ -289,3 +358,20 @@ Affected products:
 - Agile Product Lifecycle Management for Process (6.2.4)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91625
+
+## CVE-2026-91415
+
+CVE-2026-91415 is a vulnerability in the 2D component of Oracle Java SE, GraalVM for JDK, and GraalVM Enterprise Edition. The flaw allows an unauthenticated, remote attacker to perform unauthorized data modification, data disclosure, and denial-of-service via a system hang or crash. Exploitation can occur through network-accessible APIs or by enticing a user to run untrusted code in a sandboxed Java environment, such as a web applet or Java Web Start application.
+
+Affected products:
+- Java SE (8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27)
+- GraalVM for JDK (17.0.20.1, 21.0.12.1)
+- GraalVM Enterprise Edition (21.3.19.1.1)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91415
+
+## CVE-2026-91579
+
+CVE-2026-91579 is a vulnerability in the BI Platform Security component of Oracle BI Publisher. The flaw is remotely exploitable over HTTP by an unauthenticated attacker, though it requires human interaction from a legitimate user. Successful exploitation allows for a full compromise (takeover) of the BI Publisher application.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91579

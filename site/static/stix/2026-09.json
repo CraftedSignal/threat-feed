@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--c83eff44-1481-5b26-b3f6-86d076d7d2a5",
+  "id": "bundle--ab565a3a-8a7c-589f-817b-e0d36d28f38b",
   "objects": [
     {
       "type": "attack-pattern",
@@ -6100,17 +6100,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--0809f13e-17fa-53de-9d6a-292a77eaaca9",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-02T19:15:32.000Z",
-      "modified": "2026-09-02T19:15:32.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--ebf51876-01c5-5fb1-8a76-60b43c66c24e",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--080bad1e-9572-5aba-8950-3cee4f145831",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -11596,17 +11585,6 @@
       "relationship_type": "uses",
       "source_ref": "report--fc1e5f32-0590-5887-960d-714971cb87bb",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--2975b831-add6-572d-a8a7-c5ec1321b3df",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-02T19:15:32.000Z",
-      "modified": "2026-09-02T19:15:32.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--ebf51876-01c5-5fb1-8a76-60b43c66c24e",
-      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -24290,17 +24268,6 @@
       "relationship_type": "uses",
       "source_ref": "report--ed06ff80-4a6d-5aba-bbfc-55f79bcc97f7",
       "target_ref": "attack-pattern--c29bff81-a408-5684-8e30-56be5debd839"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--7708943c-46a9-5c1f-88d4-258ecfa22bd9",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--09d314e8-e118-5e39-ae91-039fe64b7cf1",
-      "target_ref": "vulnerability--e6dc3f8b-54b7-5da4-a9a0-9c1b797af872"
     },
     {
       "type": "relationship",
@@ -107934,55 +107901,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--ebf51876-01c5-5fb1-8a76-60b43c66c24e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-02T19:15:32.000Z",
-      "modified": "2026-09-02T19:15:32.000Z",
-      "name": "Remote Code Execution in Submariner via CRD Injection",
-      "description": "## Overview\n\nCVE-2026-66786 is a critical vulnerability identified in Submariner when operating in cert-auth mode. The flaw stems from insufficient validation of user-supplied input within Custom Resource Definitions (CRDs). Specifically, the connection configuration is constructed using free-form strings from the CableName parameter. An attacker with the ability to modify or publish a CRD can inject newline characters alongside malicious ipsec.conf directives. \n\nBy manipulating these directives, an attacker can influence the execution of leftupdown hooks within the IPsec configuration. Because these hooks are executed in the context of the gateway node, this vulnerability facilitates remote code execution with root privileges. This poses a significant risk to the integrity and confidentiality of multi-cluster Kubernetes environments utilizing Submariner for cross-cluster connectivity. Defenders should prioritize restricting access to CRD creation and update operations and monitor for anomalous configurations within Submariner resources.\n\n## Attack Chain\n\n1. Attacker gains write access to the Kubernetes API server or manages a cluster federated via Submariner.\n2. Attacker initiates the creation or modification of a Submariner CRD object.\n3. Attacker injects a payload into the CableName field containing newline characters and crafted ipsec.conf directives.\n4. The Submariner controller processes the malicious CRD, appending the injection strings to the local IPsec configuration files.\n5. The underlying IPsec service reloads, processing the injected configuration directives.\n6. The system invokes the configured leftupdown hooks as defined by the attacker's injected parameters.\n7. The gateway node executes the arbitrary commands defined in the hook with root-level privileges.\n8. Attacker achieves persistent command execution and potential lateral movement across the connected clusters.\n\n## Impact\n\nSuccessful exploitation of CVE-2026-66786 results in full system compromise of the gateway node with root privileges. In a multi-cluster deployment, this allows an attacker to bridge the security boundary between clusters, leading to potential data exfiltration, service disruption, and total control over the interconnected network fabric. No victim counts or sector-specific data are currently available, but any organization using Submariner in cert-auth mode is considered at risk.\n\n## Recommendation\n\n* Restrict RBAC permissions for creating or updating Submariner Custom Resource Definitions to trusted administrative service accounts.\n* Audit existing Submariner CRDs for non-standard characters or unexpected directives within the CableName field.\n* Monitor Kubernetes API audit logs for unusual object modifications related to Submariner resources.\n* Upgrade Submariner installations to the latest patched version once released by the vendor to remediate the input validation logic.\n",
-      "published": "2026-09-02T19:15:32.000Z",
-      "labels": [
-        "cloud",
-        "cve",
-        "kubernetes",
-        "remote-code-execution"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--09d314e8-e118-5e39-ae91-039fe64b7cf1",
-        "vulnerability--e6dc3f8b-54b7-5da4-a9a0-9c1b797af872"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-submariner-cve",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-submariner-cve/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66786"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-09-submariner-cve",
-      "x_craftedsignal_event_id": "brief-2026-09-submariner-cve",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-submariner-cve/",
-      "x_craftedsignal_activity_at": "2026-09-02T19:15:32.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.1,
-      "x_craftedsignal_epss_max": 0.01357,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--ec2d93a6-a4fe-563f-8b9a-b60dd6836af1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-10T16:07:40.000Z",
@@ -114244,13 +114162,6 @@
       "id": "software--09b0cd45-df50-5b31-a466-dc9002fa0195",
       "name": "httpcore2 (\u003c 2.10.0)",
       "vendor": "encode"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--09d314e8-e118-5e39-ae91-039fe64b7cf1",
-      "name": "Submariner (cert-auth mode)",
-      "vendor": "Submariner"
     },
     {
       "type": "software",
@@ -144204,22 +144115,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-93604",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93604"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--e6dc3f8b-54b7-5da4-a9a0-9c1b797af872",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-66786",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-66786",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66786"
         }
       ]
     },
