@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-11-17-typo3-vulnerabilities
 event_id: brief-2026-11-17-typo3-vulnerabilities
-revision: 2
-activity_at: "2026-11-26T20:34:56Z"
+revision: 3
+activity_at: "2026-12-01T09:05:31Z"
 revision_history:
   - revision: 2
     at: "2026-11-26T20:34:56Z"
@@ -18,18 +18,36 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-125160
+  - revision: 3
+    at: "2026-12-01T09:05:31Z"
+    checksum: sha256:5387784b31d2f49626ab2844062f8c6b580161c8c280d14da699dba2ec3cb166
+    summary: exploited:true; KEV CVE-2026-125160
+    changed_fields:
+      - cves
+      - exploitation_evidence
+      - lastmod
+      - priority
+      - priority_score
+      - priority_signals
+      - updates
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 title: 'TYPO3 CMS: Multiple Remote Code Execution and Data Access Vulnerabilities'
 slug: 2026-11-typo3-vulnerabilities
 description: Multiple vulnerabilities in TYPO3 CMS (versions 10-14) allow for remote code execution, cross-site scripting, and unauthorized information disclosure, with some flaws already seeing active exploitation.
 date: "2026-11-17T15:16:15Z"
-lastmod: "2026-11-26T20:34:42Z"
+lastmod: "2026-12-01T09:04:45Z"
 type: threat
 types:
   - threat
 severities:
   - critical
+exploited: true
 exploitation_evidence:
-  status: unknown
+  status: confirmed_active
+  source_url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  observed_at: "2026-11-30T00:00:00Z"
+  confidence: high
 source_assessment:
   reliability: A
   credibility: "1"
@@ -87,7 +105,8 @@ cves:
     kev_status: "false"
   - id: CVE-2026-125160
     epss: 0.00524
-    kev_status: "false"
+    kev: true
+    kev_status: "true"
 references:
   - https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1553/
   - https://github.com/TYPO3/typo3/security/advisories/GHSA-2prm-vj76-hv7x
@@ -134,6 +153,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-125160
+  - at: "2026-12-01T09:04:45Z"
+    level: L3
+    summary: exploited:true; KEV CVE-2026-125160
+    sources:
+      - cisa-kev
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 ---
 
 ## Overview

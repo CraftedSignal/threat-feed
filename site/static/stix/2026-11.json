@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--00079a18-4be9-5214-a4b2-6fee0cf4b330",
+  "id": "bundle--0cf38939-85b8-5d45-a91d-dfe1f0c0974d",
   "objects": [
     {
       "type": "attack-pattern",
@@ -193428,6 +193428,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_epss_max": 0.01687,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -194898,6 +194899,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.02517,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -202876,6 +202878,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.02466,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -202966,6 +202969,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.01002,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -207268,6 +207272,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.02466,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -212472,6 +212477,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_epss_max": 0.01838,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -215460,6 +215466,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.01012,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -220001,6 +220008,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_epss_max": 0.01447,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -239441,6 +239449,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_epss_max": 0.0178,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -249785,6 +249794,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9,
+      "x_craftedsignal_epss_max": 0.01097,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -291792,6 +291802,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.02517,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -299053,6 +299064,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_epss_max": 0.01595,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -304238,7 +304250,7 @@
         "confidence": "medium"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.02695,
+      "x_craftedsignal_epss_max": 0.06551,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -320181,7 +320193,7 @@
         "observed_at": "2026-11-23T05:58:40.000Z",
         "confidence": "high"
       },
-      "x_craftedsignal_epss_max": 0.60598,
+      "x_craftedsignal_epss_max": 0.97834,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -322294,6 +322306,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.01002,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -328814,6 +328827,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01244,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -365305,7 +365319,7 @@
       "id": "report--defe9ca0-564f-5a6b-a335-6d1713c0e30d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-17T15:16:15.000Z",
-      "modified": "2026-11-26T20:34:56.000Z",
+      "modified": "2026-12-01T09:05:31.000Z",
       "name": "TYPO3 CMS: Multiple Remote Code Execution and Data Access Vulnerabilities",
       "description": "## Overview\nMultiple vulnerabilities have been disclosed in the TYPO3 content management system. These flaws range from remote code execution to information disclosure, affecting versions 10.x through 14.x. At least one vulnerability (CVE-2026-125160) is known to be actively exploited in the wild.\n\n## Vulnerabilities\n- CVE-2026-119621: Remote code execution in the Import/Export module via arbitrary file write using crafted T3D/XML files.\n- CVE-2026-119622: Backend file write vulnerability via the online media endpoint, potentially leading to RCE in combination with other flaws.\n- CVE-2026-119623: Re-enabling the installation wizard on already configured instances by placing marker files in the public web root.\n- CVE-2026-125159: Information disclosure via ImageMagick/GraphicsMagick MVG coders when processing crafted image uploads.\n- CVE-2026-125160: Exposure of temporary file paths leading to cross-site scripting (XSS) in the Form Framework. This vulnerability is reported as actively exploited.\n\n## Recommendation\n- Audit all TYPO3 instances and upgrade to the latest patched versions immediately: 10.4.63, 11.5.57, 12.4.52, 13.4.40, or 14.3.12.\n- Review TYPO3 access logs and web server error logs for unexpected file creations in the public web root or attempts to reach installation-related endpoints.\n- Ensure appropriate Content-Security-Policy (CSP) is implemented to mitigate XSS risks related to form uploads.",
       "published": "2026-11-17T15:16:15.000Z",
@@ -365387,16 +365401,19 @@
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-11-17-typo3-vulnerabilities",
       "x_craftedsignal_event_id": "brief-2026-11-17-typo3-vulnerabilities",
-      "x_craftedsignal_revision": 2,
+      "x_craftedsignal_revision": 3,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-typo3-vulnerabilities/",
-      "x_craftedsignal_activity_at": "2026-11-26T20:34:56.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T09:05:31.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
+        "status": "confirmed_active",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "observed_at": "2026-11-30T00:00:00.000Z",
+        "confidence": "high"
       },
       "x_craftedsignal_epss_max": 0.00938,
-      "x_craftedsignal_kev_status": "false"
+      "x_craftedsignal_kev_status": "true"
     },
     {
       "type": "report",
@@ -370418,6 +370435,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.01519,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -373199,6 +373217,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.02517,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -374163,6 +374182,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.03032,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -385597,6 +385617,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.02957,
       "x_craftedsignal_kev_status": "false"
     },
     {
