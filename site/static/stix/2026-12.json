@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--59827e34-bab9-5de4-a563-60d621b50467",
+  "id": "bundle--9fb39366-b8f4-504a-82d3-d3a1d33ce6d5",
   "objects": [
     {
       "type": "attack-pattern",
@@ -12730,7 +12730,7 @@
       "id": "report--8b1cec0d-18d7-521d-b4e2-df72f90dc6b3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T21:42:38.000Z",
-      "modified": "2026-12-01T21:42:38.000Z",
+      "modified": "2026-12-01T23:41:05.000Z",
       "name": "Google Security Updates - December 2026",
       "description": "## Overview\n\nThis roundup covers 1 Google security vulnerabilities. None are reported as actively exploited at the time of release. The issues affect Android.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-28592](#cve-2026-28592) | Android |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28592) (authoritative) |\n\n\n## Recommendation\n\nReview affected products and apply Google's December 2026 security updates.\n\n## CVE-2026-28592\n\nCVE-2026-28592 is a privilege escalation vulnerability in the Android Framework, specifically within the UriGrantsManagerService.java component. The vulnerability arises from a confused deputy issue in the checkGrantUriPermissionUnlocked method, which can be exploited locally without user interaction or additional execution privileges to escalate privileges on the device.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-28592",
       "published": "2026-12-01T21:42:38.000Z",
@@ -12739,6 +12739,7 @@
       ],
       "object_refs": [
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "vulnerability--78544bef-9bf0-558a-a25d-7bd7c860d39e",
         "vulnerability--8584bc27-114f-5ca3-8cc9-cdb20e632d19"
       ],
       "external_references": [
@@ -12749,21 +12750,22 @@
         },
         {
           "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28592"
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49936"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-google-security-updates",
       "x_craftedsignal_event_id": "brief-2026-12-google-security-updates",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-google-security-updates/",
-      "x_craftedsignal_activity_at": "2026-12-01T21:42:38.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T23:41:05.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_kev_status": "unknown"
+      "x_craftedsignal_cvss_max": 8.4,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -21849,6 +21851,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-91415",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91415"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--78544bef-9bf0-558a-a25d-7bd7c860d39e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-49936",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-49936",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49936"
         }
       ]
     },
