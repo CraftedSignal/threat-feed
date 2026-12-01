@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 3
-activity_at: "2026-12-01T23:42:40Z"
+revision: 4
+activity_at: "2026-12-01T23:45:30Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -27,6 +27,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-55296
+  - revision: 4
+    at: "2026-12-01T23:45:30Z"
+    checksum: sha256:16baa6fdcbeb8882e57761e9d0a4108911875775a9e11c3f1a93858f57b07d62
+    summary: added CVE-2026-55296
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-55296
 title: Google Security Updates - December 2026
@@ -68,6 +77,7 @@ cves:
     cvss: 7.5
     kev_status: "false"
   - id: CVE-2026-55296
+    product: Android (17 QPR2)
     cvss: 8.4
     kev_status: "false"
 references:
@@ -98,7 +108,7 @@ updates:
 
 ## Overview
 
-This roundup covers 2 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
+This roundup covers 3 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
 
 ## Summary
 
@@ -106,11 +116,12 @@ This roundup covers 2 Google security vulnerabilities. CVSS base scores range fr
 |-----|---------|----------|------|------|-----|--------|
 | [CVE-2026-28592](#cve-2026-28592) | Android | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28592) (authoritative) |
 | [CVE-2026-49936](#cve-2026-49936) | Android (<= 17 QPR2) | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-49936) (authoritative) |
+| [CVE-2026-55296](#cve-2026-55296) | Android (17 QPR2) | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55296) (authoritative) |
 
 
 ## By product
 
-- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936)
+- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296)
 
 ## Recommendation
 
@@ -133,3 +144,12 @@ Affected products:
 - Android (<= 17 QPR2)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-49936
+
+## CVE-2026-55296
+
+A privilege escalation vulnerability exists in the 'prepare_app_cache_dir' function of 'utils.cpp' within the Android framework. The issue arises from a confused deputy scenario, which allows a local attacker to escalate privileges without requiring additional execution permissions or user interaction.
+
+Affected products:
+- Android (17 QPR2)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-55296

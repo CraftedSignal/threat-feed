@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 7
-activity_at: "2026-12-01T23:31:26Z"
+revision: 8
+activity_at: "2026-12-01T23:45:30Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -80,6 +80,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101768
+  - revision: 8
+    at: "2026-12-01T23:45:30Z"
+    checksum: sha256:08dc08c17cdfaa088c52a4c3621acad08b096abc3e01d91549debb96c0265895
+    summary: added CVE-2026-101768
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101768
 title: Oracle Security Updates - December 2026
@@ -308,7 +316,7 @@ updates:
 
 ## Overview
 
-This roundup covers 18 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Java SE, Oracle E-Business Suite.
+This roundup covers 19 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Java SE, Oracle E-Business Suite.
 
 ## Summary
 
@@ -332,6 +340,7 @@ This roundup covers 18 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-101735](#cve-2026-101735) | n/a | High | 7.1 | 0.30% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101735) (authoritative) |
 | [CVE-2026-101736](#cve-2026-101736) | n/a | High | 7.4 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101736) (authoritative) |
 | [CVE-2026-101757](#cve-2026-101757) | Oracle E-Business Suite (Application Object Library 12.2.3-12.2.15) | High | 7.8 | 0.16% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101757) (authoritative) |
+| [CVE-2026-101768](#cve-2026-101768) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101768) (authoritative) |
 
 
 ## By product
@@ -494,3 +503,9 @@ Affected products:
 - Oracle E-Business Suite (Application Object Library 12.2.3-12.2.15)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101757
+
+## CVE-2026-101768
+
+CVE-2026-101768 is a critical vulnerability in Oracle MySQL Connector/J version 26.7.0. The vulnerability allows an unauthenticated, network-adjacent attacker to perform a full takeover of the affected connector via HTTP. Despite the high CVSS impact scores, exploitation is rated as difficult.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101768
