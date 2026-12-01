@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-adobe-security-updates
 event_id: brief-2026-12-adobe-security-updates
-revision: 2
-activity_at: "2026-12-01T19:29:15Z"
+revision: 3
+activity_at: "2026-12-01T19:32:23Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:29:15Z"
@@ -16,6 +16,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-123256
+  - revision: 3
+    at: "2026-12-01T19:32:23Z"
+    checksum: sha256:ea1327ca1c2e33e0923b4d178a69030c349e074d68e731fb59a444b3cdf49f5b
+    summary: added CVE-2026-123256
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-123256
 title: Adobe Security Updates - December 2026
@@ -71,6 +80,7 @@ cves:
     epss: 0.00866
     kev_status: "false"
   - id: CVE-2026-123256
+    product: Experience Manager
     cvss: 7.1
     epss: 0.00593
     kev_status: "false"
@@ -102,7 +112,7 @@ updates:
 
 ## Overview
 
-This roundup covers 2 Adobe security vulnerabilities. CVSS base scores range from 8.3 to 8.8. None are reported as actively exploited at the time of release. The issues affect Connect.
+This roundup covers 3 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 8.8. None are reported as actively exploited at the time of release. The issues affect Connect, Experience Manager.
 
 ## Summary
 
@@ -110,6 +120,7 @@ This roundup covers 2 Adobe security vulnerabilities. CVSS base scores range fro
 |-----|---------|----------|------|------|-----|--------|
 | [CVE-2026-121900](#cve-2026-121900) | Connect | High | 8.3 | 0.94% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121900) (authoritative) |
 | [CVE-2026-121913](#cve-2026-121913) | Connect | High | 8.8 | 0.87% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121913) (authoritative) |
+| [CVE-2026-123256](#cve-2026-123256) | Experience Manager | High | 7.1 | 0.59% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123256) (authoritative) |
 
 
 ## By product
@@ -137,3 +148,12 @@ Affected products:
 - Connect
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-121913
+
+## CVE-2026-123256
+
+Adobe Experience Manager contains an incorrect authorization vulnerability that allows a low-privileged attacker to bypass security controls and obtain unauthorized write access to the system. The vulnerability does not require user interaction for exploitation.
+
+Affected products:
+- Experience Manager
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-123256

@@ -1,8 +1,20 @@
 ---
 brief_id: brief-2026-12-mozilla-security-updates
 event_id: brief-2026-12-mozilla-security-updates
-revision: 1
-activity_at: "2026-12-01T19:27:25Z"
+revision: 2
+activity_at: "2026-12-01T19:32:23Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-01T19:32:23Z"
+    checksum: sha256:26198c286fe953411eb3f1248e0562807dfb3c2e0afdcdc7363ad2154d2750c5
+    summary: added CVE-2026-135573, CVE-2026-135609, CVE-2026-135613
+    changed_fields:
+      - content
+      - cves
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-135573
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-135609
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-135613
 title: Mozilla Security Updates - December 2026
 slug: 2026-12-mozilla-security-updates
 description: Roundup of Mozilla security advisories published in December 2026.
@@ -51,6 +63,7 @@ cves:
     product: Firefox (< 161)
     kev_status: "false"
   - id: CVE-2026-135613
+    product: Firefox ESR (< 153.8)
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-135613
@@ -75,7 +88,7 @@ updates:
 
 ## Overview
 
-This roundup covers 3 Mozilla security vulnerabilities. CVSS base scores range from 8.1 to 8.8. None are reported as actively exploited at the time of release. The issues affect Firefox.
+This roundup covers 4 Mozilla security vulnerabilities. CVSS base scores range from 8.1 to 8.8. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR.
 
 ## Summary
 
@@ -84,6 +97,7 @@ This roundup covers 3 Mozilla security vulnerabilities. CVSS base scores range f
 | [CVE-2026-135564](#cve-2026-135564) | Firefox (< 161) | High | 8.8 | 0.20% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135564) (authoritative) |
 | [CVE-2026-135573](#cve-2026-135573) | Firefox (< 161) | High | 8.1 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135573) (authoritative) |
 | [CVE-2026-135609](#cve-2026-135609) | Firefox (< 161) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135609) (authoritative) |
+| [CVE-2026-135613](#cve-2026-135613) | Firefox ESR (< 153.8) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135613) (authoritative) |
 
 
 ## By product
@@ -127,3 +141,13 @@ Affected products:
 - Thunderbird (< 153.8)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-135609
+
+## CVE-2026-135613
+
+A mitigation bypass vulnerability exists within the WebExtensions component of Mozilla Firefox ESR and Thunderbird, potentially allowing for security control circumvention. The vulnerability was addressed in versions 153.8.
+
+Affected products:
+- Firefox ESR (< 153.8)
+- Thunderbird (< 153.8)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-135613

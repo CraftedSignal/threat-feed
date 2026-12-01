@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 3
-activity_at: "2026-12-01T19:27:46Z"
+revision: 4
+activity_at: "2026-12-01T19:32:23Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -29,6 +29,16 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91415
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91579
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91608
+  - revision: 4
+    at: "2026-12-01T19:32:23Z"
+    checksum: sha256:cdccbfe42a3e3c3429c6b503d1d8bd5b1e5154916f7d3077ccbb84e119b939f5
+    summary: added CVE-2026-91415, CVE-2026-91579, CVE-2026-91608
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91415
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91579
@@ -220,7 +230,7 @@ updates:
 
 ## Overview
 
-This roundup covers 14 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Java SE.
+This roundup covers 15 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Java SE.
 
 ## Summary
 
@@ -240,6 +250,7 @@ This roundup covers 14 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-91625](#cve-2026-91625) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91625) (authoritative) |
 | [CVE-2026-91415](#cve-2026-91415) | Java SE (8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27) | High | 7.0 | 0.24% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91415) (authoritative) |
 | [CVE-2026-91579](#cve-2026-91579) | n/a | High | 8.8 | 0.22% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91579) (authoritative) |
+| [CVE-2026-91608](#cve-2026-91608) | n/a | High | 7.5 | 0.42% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91608) (authoritative) |
 
 
 ## By product
@@ -375,3 +386,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91415
 CVE-2026-91579 is a vulnerability in the BI Platform Security component of Oracle BI Publisher. The flaw is remotely exploitable over HTTP by an unauthenticated attacker, though it requires human interaction from a legitimate user. Successful exploitation allows for a full compromise (takeover) of the BI Publisher application.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91579
+
+## CVE-2026-91608
+
+CVE-2026-91608 is a vulnerability in the Web Server component of Oracle BI Publisher that allows an unauthenticated attacker to gain unauthorized access to critical data via network-based HTTP requests. The vulnerability is characterized by a high confidentiality impact (CVSS 7.5), enabling potential exposure of all data accessible to the application without requiring user interaction or specific privileges.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91608
