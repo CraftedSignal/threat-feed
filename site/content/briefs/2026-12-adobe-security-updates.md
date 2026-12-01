@@ -1,13 +1,28 @@
 ---
 brief_id: brief-2026-12-adobe-security-updates
 event_id: brief-2026-12-adobe-security-updates
-revision: 1
-activity_at: "2026-12-01T19:27:09Z"
+revision: 2
+activity_at: "2026-12-01T19:29:15Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-01T19:29:15Z"
+    checksum: sha256:3cbc80d8c64e8e2c5f88b4e54b7ed918da40ac247e7a316177099c51f2fe07c4
+    summary: added CVE-2026-123256
+    changed_fields:
+      - content
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-123256
 title: Adobe Security Updates - December 2026
 slug: 2026-12-adobe-security-updates
 description: Roundup of Adobe security advisories published in December 2026.
 date: "2026-12-01T19:27:09Z"
-lastmod: "2026-12-01T19:27:11Z"
+lastmod: "2026-12-01T19:28:58Z"
 type: threat
 types:
   - threat
@@ -24,6 +39,9 @@ cpes:
   - cpe:2.3:a:adobe:connect:12.11:*:*:*:*:-:*:*
   - cpe:2.3:a:adobe:connect:12.12:*:*:*:*:-:*:*
   - cpe:2.3:a:adobe:connect:12.9:*:*:*:*:-:*:*
+  - cpe:2.3:a:adobe:experience_manager:*:*:*:*:-:*:*:*
+  - cpe:2.3:a:adobe:experience_manager:*:*:*:*:aem_cloud_service:*:*:*
+  - cpe:2.3:a:adobe:experience_manager:6.5:*:*:*:lts:*:*:*
 tags:
   - roundup
 vendors:
@@ -37,6 +55,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-01T19:27:11.732798152Z
+  CVE-2026-123256:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-01T19:28:58.455978049Z
 cves:
   - id: CVE-2026-121900
     product: Connect
@@ -44,11 +66,16 @@ cves:
     epss: 0.00939
     kev_status: "false"
   - id: CVE-2026-121913
+    product: Connect
     cvss: 8.8
     epss: 0.00866
     kev_status: "false"
+  - id: CVE-2026-123256
+    cvss: 7.1
+    epss: 0.00593
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-121913
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-123256
 updates:
   - at: "2026-12-01T19:27:09Z"
     level: L1
@@ -64,18 +91,30 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-121913
+  - at: "2026-12-01T19:28:58Z"
+    level: L2
+    summary: added CVE-2026-123256
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-123256
 ---
 
 ## Overview
 
-This roundup covers 1 Adobe security vulnerabilities. None are reported as actively exploited at the time of release. The issues affect Connect.
+This roundup covers 2 Adobe security vulnerabilities. CVSS base scores range from 8.3 to 8.8. None are reported as actively exploited at the time of release. The issues affect Connect.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
-| [CVE-2026-121900](#cve-2026-121900) | Connect |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121900) (authoritative) |
+| [CVE-2026-121900](#cve-2026-121900) | Connect | High | 8.3 | 0.94% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121900) (authoritative) |
+| [CVE-2026-121913](#cve-2026-121913) | Connect | High | 8.8 | 0.87% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121913) (authoritative) |
 
+
+## By product
+
+- **Connect**: [CVE-2026-121900](#cve-2026-121900), [CVE-2026-121913](#cve-2026-121913)
 
 ## Recommendation
 
@@ -89,3 +128,12 @@ Affected products:
 - Connect
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-121900
+
+## CVE-2026-121913
+
+Adobe Connect is vulnerable to an incorrect authorization flaw that allows a low-privileged attacker to escalate their privileges to access sensitive information or restricted functionality without requiring user interaction.
+
+Affected products:
+- Connect
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-121913

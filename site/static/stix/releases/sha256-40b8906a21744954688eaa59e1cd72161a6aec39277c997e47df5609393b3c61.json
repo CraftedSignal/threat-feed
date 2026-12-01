@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--a8e7e96f-18c0-5c6a-9121-090eddf990d5",
+  "id": "bundle--05c4a1ef-e80d-53b5-886e-2b8f62f1cce6",
   "objects": [
     {
       "type": "attack-pattern",
@@ -296033,9 +296033,9 @@
       "id": "report--7e7c62fe-9de6-5c83-ad5d-1cc99b557ec5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T19:27:09.000Z",
-      "modified": "2026-12-01T19:27:11.000Z",
+      "modified": "2026-12-01T19:29:15.000Z",
       "name": "Adobe Security Updates - December 2026",
-      "description": "## Overview\n\nThis roundup covers 1 Adobe security vulnerabilities. None are reported as actively exploited at the time of release. The issues affect Connect.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-121900](#cve-2026-121900) | Connect |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121900) (authoritative) |\n\n\n## Recommendation\n\nReview affected products and apply Adobe's December 2026 security updates.\n\n## CVE-2026-121900\n\nAdobe Connect is vulnerable to SQL injection, which could allow a low-privileged attacker to execute arbitrary SQL commands and potentially lead to arbitrary code execution in the context of the application user. This vulnerability does not require user interaction for exploitation.\n\nAffected products:\n- Connect\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-121900",
+      "description": "## Overview\n\nThis roundup covers 2 Adobe security vulnerabilities. CVSS base scores range from 8.3 to 8.8. None are reported as actively exploited at the time of release. The issues affect Connect.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-121900](#cve-2026-121900) | Connect | High | 8.3 | 0.94% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121900) (authoritative) |\n| [CVE-2026-121913](#cve-2026-121913) | Connect | High | 8.8 | 0.87% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121913) (authoritative) |\n\n\n## By product\n\n- **Connect**: [CVE-2026-121900](#cve-2026-121900), [CVE-2026-121913](#cve-2026-121913)\n\n## Recommendation\n\nReview affected products and apply Adobe's December 2026 security updates.\n\n## CVE-2026-121900\n\nAdobe Connect is vulnerable to SQL injection, which could allow a low-privileged attacker to execute arbitrary SQL commands and potentially lead to arbitrary code execution in the context of the application user. This vulnerability does not require user interaction for exploitation.\n\nAffected products:\n- Connect\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-121900\n\n## CVE-2026-121913\n\nAdobe Connect is vulnerable to an incorrect authorization flaw that allows a low-privileged attacker to escalate their privileges to access sensitive information or restricted functionality without requiring user interaction.\n\nAffected products:\n- Connect\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-121913",
       "published": "2026-12-01T19:27:09.000Z",
       "labels": [
         "roundup"
@@ -296043,6 +296043,7 @@
       "object_refs": [
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "vulnerability--a1c067b0-6dd5-5d6a-b8a3-b6ea578e36ae",
+        "vulnerability--cd8829ec-af06-5f62-8756-a2f38a9e4bef",
         "vulnerability--d4a2091d-88ac-5037-839a-76f2c9739d6f"
       ],
       "external_references": [
@@ -296053,15 +296054,15 @@
         },
         {
           "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121913"
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123256"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-adobe-security-updates",
       "x_craftedsignal_event_id": "brief-2026-12-adobe-security-updates",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-adobe-security-updates/",
-      "x_craftedsignal_activity_at": "2026-12-01T19:27:11.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T19:29:15.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
@@ -509374,6 +509375,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-119505",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119505"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--cd8829ec-af06-5f62-8756-a2f38a9e4bef",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-123256",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-123256",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123256"
         }
       ]
     },
