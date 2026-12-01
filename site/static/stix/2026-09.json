@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--ff131472-8cff-5618-9e04-6b8863b411f7",
+  "id": "bundle--a749b403-4202-5c18-bb37-e7e451b119e6",
   "objects": [
     {
       "type": "attack-pattern",
@@ -11340,17 +11340,6 @@
       "relationship_type": "uses",
       "source_ref": "report--49299c23-7d4d-54f3-b205-9fbc3d31d405",
       "target_ref": "attack-pattern--3fc83c04-d94a-5ca3-9a9d-a73dbc36e527"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--254ad8c8-864a-53f9-9d64-a7a7b80afaeb",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-02T09:12:31.000Z",
-      "modified": "2026-09-02T09:12:31.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--f2800f09-7c43-5052-be41-a730e511ad54",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -27939,17 +27928,6 @@
       "relationship_type": "uses",
       "source_ref": "report--31f68760-5e27-5541-afa2-b6526ba476d4",
       "target_ref": "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--879c45e1-cb43-56d5-b9f1-a6197b720f33",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--6ca4ccbc-eea7-5655-a651-843f151310fb",
-      "target_ref": "vulnerability--0c1fc414-b985-5756-8003-a3478654269f"
     },
     {
       "type": "relationship",
@@ -113277,47 +113255,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--f2800f09-7c43-5052-be41-a730e511ad54",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-02T09:12:31.000Z",
-      "modified": "2026-09-02T09:12:31.000Z",
-      "name": "CVE-2026-75528 Stored XSS in Broken Link Checker WordPress Plugin",
-      "description": "## Overview\n\nThe Broken Link Checker plugin for WordPress, in versions up to and including 2.4.13, contains a security flaw resulting in Stored Cross-Site Scripting (XSS). The vulnerability stems from insufficient input sanitization and output escaping within the plugin's Comment Author URL and Link Log processing functions. An unauthenticated attacker can craft a malicious URL and submit it as a comment author link. When an administrator performs the plugin's standard \"dismiss-and-recheck\" workflow, the plugin fetches the malicious URL. The attacker's server then issues a redirect to a secondary URL containing an HTML/JavaScript payload. This payload is stored verbatim in the plugin's link log, where it executes upon being rendered in an administrative session. This vulnerability poses a significant risk to the integrity of the WordPress administrative environment.\n\n## Impact\n\nSuccessful exploitation of CVE-2026-75528 allows an unauthenticated attacker to execute arbitrary JavaScript in the context of an administrator's browser session. This could lead to account takeover, unauthorized administrative actions, or the injection of further malicious content into the site, impacting any WordPress installation using the vulnerable plugin version.\n\n## Recommendation\n\nUpdate the Broken Link Checker plugin to the latest version, ensuring it exceeds 2.4.13. Security operations should review administrative access logs for unusual patterns involving the \"dismiss-and-recheck\" functionality and monitor web application firewall (WAF) logs for POST requests to WordPress comment submission endpoints containing non-standard URL schemes or script-like patterns.\n",
-      "published": "2026-09-02T09:12:31.000Z",
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--6ca4ccbc-eea7-5655-a651-843f151310fb",
-        "vulnerability--0c1fc414-b985-5756-8003-a3478654269f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-02-broken-link-checker-xss",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-broken-link-checker-xss/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75528"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-02-broken-link-checker-xss",
-      "x_craftedsignal_event_id": "brief-2026-09-02-broken-link-checker-xss",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-broken-link-checker-xss/",
-      "x_craftedsignal_activity_at": "2026-09-02T09:12:31.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.2,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--f29b34e8-b54f-5a88-8d28-e726bfd75468",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-03T23:29:10.000Z",
@@ -121883,13 +121820,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--6ca4ccbc-eea7-5655-a651-843f151310fb",
-      "name": "Broken Link Checker (\u003c= 2.4.13)",
-      "vendor": "WordPress"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--6ca9f972-e922-5af3-8463-c5c608a9cb8f",
       "name": "Active Directory Rights Management Services",
       "vendor": "Microsoft"
@@ -129979,22 +129909,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-78438",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78438"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--0c1fc414-b985-5756-8003-a3478654269f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-75528",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-75528",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75528"
         }
       ]
     },
