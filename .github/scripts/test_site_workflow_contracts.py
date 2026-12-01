@@ -89,6 +89,25 @@ class SiteWorkflowContracts(unittest.TestCase):
         self.assertIn("needs.changes.outputs.site_changed == 'true'", self.jobs['build']['if'])
         self.assertEqual(self.jobs['notify-subscribers']['needs'], ['changes', 'deploy'])
 
+    def test_pinned_hugo_is_shared_and_dependabot_managed(self):
+        config = yaml.safe_load((ROOT / '.github/dependabot.yml').read_text())
+        self.assertIn('/site/tools/hugo', [u['directory'] for u in config['updates']
+                                         if u['package-ecosystem'] == 'docker'])
+        dockerfile = (ROOT / 'site/tools/hugo/Dockerfile').read_text()
+        self.assertRegex(dockerfile, r'(?m)^FROM ghcr\.io/gohugoio/hugo:v\d+\.\d+\.\d+@sha256:[0-9a-f]{64} AS upstream$')
+        self.assertIn('COPY --from=upstream /usr/bin/hugo /hugo', dockerfile)
+        for name in ['validate', 'build']:
+            with self.subTest(job=name):
+                named = {step.get('name'): (i, step) for i, step in enumerate(steps(self.jobs[name]))}
+                index, install = named['Install pinned Hugo']
+                self.assertEqual(install['working-directory'], '.')
+                self.assertIn('.github/scripts/install-hugo.sh "$RUNNER_TEMP/hugo"', install['run'])
+                self.assertIn('"$RUNNER_TEMP" >> "$GITHUB_PATH"', install['run'])
+                build_index, build = named['Build site']
+                self.assertLess(index, build_index)
+                self.assertIn('hugo --minify --gc', build['run'])
+                self.assertFalse(any('actions-hugo' in step.get('uses', '') for step in steps(self.jobs[name])))
+
     def test_avoids_ineffective_hugo_resource_cache(self):
         for name in ['validate', 'build']:
             self.assertFalse(any('actions/cache' in s.get('uses', '') for s in steps(self.jobs[name])))
