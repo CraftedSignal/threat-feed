@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 7
-activity_at: "2026-12-01T23:56:13Z"
+revision: 8
+activity_at: "2026-12-01T23:58:44Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -71,6 +71,15 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-28646
+  - revision: 8
+    at: "2026-12-01T23:58:44Z"
+    checksum: sha256:d75bf5dc1e1c0eccd4fe2006a462dff5112cc13fb9bec1eadefd60d0b1f9e522
+    summary: added CVE-2026-28646
+    changed_fields:
+      - content
+      - cves
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-28646
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
@@ -126,6 +135,7 @@ cves:
     cvss: 8.4
     kev_status: "false"
   - id: CVE-2026-28646
+    product: Android
     cvss: 8.4
     kev_status: "false"
 references:
@@ -170,7 +180,7 @@ updates:
 
 ## Overview
 
-This roundup covers 4 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
+This roundup covers 5 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
 
 ## Summary
 
@@ -180,11 +190,12 @@ This roundup covers 4 Google security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-49936](#cve-2026-49936) | Android (<= 17 QPR2) | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-49936) (authoritative) |
 | [CVE-2026-55296](#cve-2026-55296) | Android (17 QPR2) | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55296) (authoritative) |
 | [CVE-2026-59041](#cve-2026-59041) | Android (17 QPR2) | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59041) (authoritative) |
+| [CVE-2026-28646](#cve-2026-28646) | Android | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28646) (authoritative) |
 
 
 ## By product
 
-- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041)
+- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646)
 
 ## Recommendation
 
@@ -225,3 +236,12 @@ Affected products:
 - Android (17 QPR2)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-59041
+
+## CVE-2026-28646
+
+A logic error in PackageInstallerService.java within the Android framework allows for a local privilege escalation. Specifically, the setDeveloperVerificationResult method suffers from a permission bypass vulnerability that can be exploited without user interaction or additional execution privileges, potentially allowing a local attacker to elevate privileges on the device.
+
+Affected products:
+- Android
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-28646
