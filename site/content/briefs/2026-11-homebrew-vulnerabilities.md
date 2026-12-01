@@ -1,12 +1,25 @@
 ---
 brief_id: brief-2026-11-30-homebrew-vulnerabilities
 event_id: brief-2026-11-30-homebrew-vulnerabilities
-revision: 1
-activity_at: "2026-11-30T18:30:49Z"
+revision: 2
+activity_at: "2026-12-01T12:52:58Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-01T12:52:58Z"
+    checksum: sha256:0beb2a25ac68388b021440bba11635c672cae021f9cd5ee5c021aa0eb1d766d0
+    summary: OS macos
+    changed_fields:
+      - affected_os
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://github.com/elastic/detection-rules/blob/main/rules/macos/execution_homebrew_cask_suspicious_hook_child_process.toml
 title: 'Homebrew: Multiple vulnerabilities'
 slug: 2026-11-homebrew-vulnerabilities
 description: Homebrew contains multiple vulnerabilities that could allow a local attacker to execute arbitrary code, bypass security measures, and manipulate or disclose data.
 date: "2026-11-30T18:30:49Z"
+lastmod: "2026-12-01T12:52:41Z"
 type: advisory
 types:
   - advisory
@@ -26,8 +39,11 @@ vendors:
   - Homebrew
 products:
   - Homebrew
+affected_os:
+  - macOS
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4874
+  - https://github.com/elastic/detection-rules/blob/main/rules/macos/execution_homebrew_cask_suspicious_hook_child_process.toml
 action_plan:
   priority: elevated
   owners:
@@ -47,6 +63,14 @@ action_plan:
       confidence: medium
       disposition: hunt_now
       evidence: Vulnerabilities allow arbitrary code execution with user privileges.
+updates:
+  - at: "2026-12-01T12:52:41Z"
+    level: L1
+    summary: OS macos
+    sources:
+      - elastic
+    source_urls:
+      - https://github.com/elastic/detection-rules/blob/main/rules/macos/execution_homebrew_cask_suspicious_hook_child_process.toml
 ---
 
 ## Overview
