@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--af2a43b8-e78c-5e78-87fe-02acaa5b71e2",
+  "id": "bundle--38a19acd-0bb2-5e7e-b8b0-6f1e48d353ce",
   "objects": [
     {
       "type": "attack-pattern",
@@ -91288,7 +91288,7 @@
       "id": "relationship--731ab835-94af-51d3-95a6-8dd0d998993f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:42:48.000Z",
-      "modified": "2026-12-01T09:42:48.000Z",
+      "modified": "2026-12-01T17:48:07.000Z",
       "relationship_type": "uses",
       "source_ref": "report--dbb5dca6-5417-559d-85bd-d2fa6a9731a6",
       "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
@@ -186636,7 +186636,7 @@
       "id": "relationship--fa1071b1-502a-5fb8-ad79-d653454ca4dc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:42:40.000Z",
-      "modified": "2026-12-01T09:42:40.000Z",
+      "modified": "2026-12-01T17:48:07.000Z",
       "relationship_type": "uses",
       "source_ref": "report--17678c5d-e797-57f4-acba-c9f45f1c4bd7",
       "target_ref": "attack-pattern--29709c67-8ed9-5940-babb-b3a5216c76b2"
@@ -208812,7 +208812,7 @@
       "id": "report--17678c5d-e797-57f4-acba-c9f45f1c4bd7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:42:40.000Z",
-      "modified": "2026-12-01T09:42:40.000Z",
+      "modified": "2026-12-01T17:48:07.000Z",
       "name": "React Router: Prototype pollution via vendored turbo-stream deserializer (CVE-2026-139996)",
       "description": "## Overview\n\nReact Router (Framework mode) contains a prototype pollution vulnerability in its data deserialization logic due to the vendored 'turbo-stream' library. An attacker who can influence the serialized data processed by the affected decoder can manipulate the application's internal object structure, potentially compromising application integrity. This vulnerability is identified as CVE-2026-139996.\n\n## Impact\n\nSuccessful exploitation may allow an attacker to interfere with application behavior and potentially compromise application integrity or availability. The vulnerability is rated with a CVSS 3.1 base score of 7.4.\n\n## Recommendation\n\n- Update all instances of 'react-router' to version 7.18.5 or later to address affected 7.x.x branches.\n- Update all instances of 'react-router' to version 8.5.1 or later to address affected 8.x.x branches.",
       "published": "2026-12-01T09:42:40.000Z",
@@ -208836,20 +208836,25 @@
         {
           "source_name": "reference",
           "url": "https://github.com/advisories/GHSA-qhgm-jj2j-75wj"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=F192B3DE-D569-5080-9B63-5523CA8916BE\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-01-react-router-prototype-pollution-ghsa-qhgm-jj2j-75wj",
       "x_craftedsignal_event_id": "brief-2026-12-01-react-router-prototype-pollution-ghsa-qhgm-jj2j-75wj",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-react-router-prototype-pollution-ghsa-qhgm-jj2j-75wj/",
-      "x_craftedsignal_activity_at": "2026-12-01T09:42:40.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T17:48:07.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.4,
+      "x_craftedsignal_epss_max": 0.00773,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -373568,7 +373573,7 @@
       "id": "report--dbb5dca6-5417-559d-85bd-d2fa6a9731a6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:42:48.000Z",
-      "modified": "2026-12-01T09:42:48.000Z",
+      "modified": "2026-12-01T17:48:07.000Z",
       "name": "Vite+ Shell command injection via unvalidated registry version string (CVE-2026-137190)",
       "description": "## Overview\nVite+ is a toolchain for web development that includes a CLI tool, 'vp', which provides a 'vp env use' command to switch runtime environments. A vulnerability exists where the tool incorrectly handles the version string returned by a registry when resolving the 'latest' package version. If a developer uses the '--no-install' flag, the tool fetches this version string and interpolates it directly into shell export statements without sanitization or quoting. \n\n## Attack Chain\n1. Attacker creates a malicious repository containing a custom '.npmrc' file that points the registry URL to an attacker-controlled server.\n2. Attacker publishes a malicious dist-tag or payload version string on the controlled registry that includes shell syntax, such as command separators and commands.\n3. A developer clones the malicious repository.\n4. The developer runs 'vp env use \u0026lt;package\u003e --no-install' within the repository directory.\n5. The Vite+ 'vp' CLI retrieves the version string from the attacker-controlled registry.\n6. 'vp' generates shell environment export statements using the unvalidated version string.\n7. The developer's shell evaluates the generated export statements, executing the injected malicious commands with the developer's privileges.\n\n## Impact\nAn attacker can achieve arbitrary code execution with the permissions of the developer who executes the command. This enables the theft of sensitive credentials, modification of local files, and potential persistence if the attacker targets shell startup scripts.\n\n## Recommendation\n- Upgrade Vite+ to version 1.5.1 or later.\n- Avoid using 'vp env use --no-install' in untrusted repositories.\n- Audit existing project '.npmrc' files to ensure registry configurations point to trusted sources.",
       "published": "2026-12-01T09:42:48.000Z",
@@ -373597,20 +373602,25 @@
         {
           "source_name": "reference",
           "url": "https://github.com/advisories/GHSA-p79r-mf8q-r78h"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=2E8A3E50-26F8-54C0-B63C-BE8F18C62B00\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-01-vite-plus-command-injection-ghsa-p79r-mf8q-r78h",
       "x_craftedsignal_event_id": "brief-2026-12-01-vite-plus-command-injection-ghsa-p79r-mf8q-r78h",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-vite-plus-command-injection-ghsa-p79r-mf8q-r78h/",
-      "x_craftedsignal_activity_at": "2026-12-01T09:42:48.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T17:48:07.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7,
+      "x_craftedsignal_epss_max": 0.00452,
       "x_craftedsignal_kev_status": "false"
     },
     {
