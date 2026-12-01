@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-mozilla-security-updates
 event_id: brief-2026-12-mozilla-security-updates
-revision: 4
-activity_at: "2026-12-01T22:18:20Z"
+revision: 5
+activity_at: "2026-12-01T22:30:22Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:32:23Z"
@@ -36,11 +36,23 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-135612
+  - revision: 5
+    at: "2026-12-01T22:30:22Z"
+    checksum: sha256:59fee109483e2230fa930064bb7894d6128d0a70da33cddeb553b19defc4f46e
+    summary: added CVE-2026-135599
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-135599
 title: Mozilla Security Updates - December 2026
 slug: 2026-12-mozilla-security-updates
 description: Roundup of Mozilla security advisories published in December 2026.
 date: "2026-12-01T19:27:25Z"
-lastmod: "2026-12-01T21:59:51Z"
+lastmod: "2026-12-01T22:30:05Z"
 type: threat
 types:
   - threat
@@ -61,6 +73,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-01T19:27:27.35627941Z
+  CVE-2026-135599:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-01T22:30:04.862996287Z
   CVE-2026-135609:
     status: verified
     source: cve_program
@@ -95,16 +111,13 @@ cves:
     cvss: 8.8
     epss: 0.00306
     kev_status: "false"
+  - id: CVE-2026-135599
+    cvss: 9.6
+    epss: 0.00306
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-135612
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-135599
 updates:
-  - at: "2026-12-01T19:27:25Z"
-    level: L1
-    summary: posted roundup
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-135564
   - at: "2026-12-01T19:27:27Z"
     level: L2
     summary: added CVE-2026-135573, CVE-2026-135609, CVE-2026-135613
@@ -121,6 +134,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-135612
+  - at: "2026-12-01T22:30:05Z"
+    level: L2
+    summary: added CVE-2026-135599
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-135599
 ---
 
 ## Overview

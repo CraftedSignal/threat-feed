@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--ea716adc-34ec-593f-82f9-f8a68c3ea966",
+  "id": "bundle--ed6165e0-d6af-5ad6-ab4c-34778f6fdd91",
   "objects": [
     {
       "type": "attack-pattern",
@@ -17188,7 +17188,7 @@
       "id": "report--f7f7af32-3ea2-54df-95ca-9eade07b8e4c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T19:27:25.000Z",
-      "modified": "2026-12-01T22:18:20.000Z",
+      "modified": "2026-12-01T22:30:22.000Z",
       "name": "Mozilla Security Updates - December 2026",
       "description": "## Overview\n\nThis roundup covers 5 Mozilla security vulnerabilities. CVSS base scores range from 8.1 to 8.8. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-135564](#cve-2026-135564) | Firefox (\u003c 161) | High | 8.8 | 0.20% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135564) (authoritative) |\n| [CVE-2026-135573](#cve-2026-135573) | Firefox (\u003c 161) | High | 8.1 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135573) (authoritative) |\n| [CVE-2026-135609](#cve-2026-135609) | Firefox (\u003c 161) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135609) (authoritative) |\n| [CVE-2026-135613](#cve-2026-135613) | Firefox ESR (\u003c 153.8) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135613) (authoritative) |\n| [CVE-2026-135612](#cve-2026-135612) | Firefox ESR (\u003c 153.8) | High | 8.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135612) (authoritative) |\n\n\n## By product\n\n- **Firefox**: [CVE-2026-135564](#cve-2026-135564), [CVE-2026-135573](#cve-2026-135573), [CVE-2026-135609](#cve-2026-135609)\n- **Firefox ESR**: [CVE-2026-135613](#cve-2026-135613), [CVE-2026-135612](#cve-2026-135612)\n\n## Recommendation\n\nReview affected products and apply Mozilla's December 2026 security updates.\n\n## CVE-2026-135564\n\nCVE-2026-135564 describes a mitigation bypass vulnerability within the Machine Learning: Frontend component of Firefox and Thunderbird, addressed in version 161.\n\nAffected products:\n- Firefox (\u003c 161)\n- Thunderbird (\u003c 161)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135564\n\n## CVE-2026-135573\n\nA mitigation bypass vulnerability exists in the DOM Security component of Mozilla Firefox and Thunderbird, potentially allowing attackers to circumvent security controls. The issue was addressed in Firefox 161, Firefox ESR 153.8, Thunderbird 161, and Thunderbird 153.8.\n\nAffected products:\n- Firefox (\u003c 161)\n- Firefox ESR (\u003c 153.8)\n- Thunderbird (\u003c 161)\n- Thunderbird (\u003c 153.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135573\n\n## CVE-2026-135609\n\nA frame poisoning vulnerability exists in the DOM implementation of Mozilla Firefox and Thunderbird, potentially allowing for cross-site scripting or other DOM-based manipulation. The issue was addressed in Firefox 161, Firefox ESR 153.8, Thunderbird 161, and Thunderbird 153.8.\n\nAffected products:\n- Firefox (\u003c 161)\n- Firefox ESR (\u003c 153.8)\n- Thunderbird (\u003c 161)\n- Thunderbird (\u003c 153.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135609\n\n## CVE-2026-135613\n\nA mitigation bypass vulnerability exists within the WebExtensions component of Mozilla Firefox ESR and Thunderbird, potentially allowing for security control circumvention. The vulnerability was addressed in versions 153.8.\n\nAffected products:\n- Firefox ESR (\u003c 153.8)\n- Thunderbird (\u003c 153.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135613\n\n## CVE-2026-135612\n\nA privilege escalation vulnerability exists in the Messaging System component of Mozilla Firefox ESR and Thunderbird, potentially allowing a local attacker to elevate privileges. The issue was addressed in versions 153.8.\n\nAffected products:\n- Firefox ESR (\u003c 153.8)\n- Thunderbird (\u003c 153.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135612",
       "published": "2026-12-01T19:27:25.000Z",
@@ -17198,6 +17198,7 @@
       "object_refs": [
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "vulnerability--43746c99-01fd-5655-809b-b634b44b316a",
+        "vulnerability--4a0c8f84-8e3a-5cc5-90d7-d4015c94e3f6",
         "vulnerability--8e339108-eac5-55de-aaac-81188ae00528",
         "vulnerability--92ad3b1f-5998-56af-b4f7-6b7be355f4a2",
         "vulnerability--c82f78df-2264-592b-98b9-58c7306e9eb3",
@@ -17211,21 +17212,21 @@
         },
         {
           "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135612"
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135599"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-mozilla-security-updates",
       "x_craftedsignal_event_id": "brief-2026-12-mozilla-security-updates",
-      "x_craftedsignal_revision": 4,
+      "x_craftedsignal_revision": 5,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mozilla-security-updates/",
-      "x_craftedsignal_activity_at": "2026-12-01T22:18:20.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T22:30:22.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_cvss_max": 9.6,
       "x_craftedsignal_epss_max": 0.00335,
       "x_craftedsignal_kev_status": "false"
     },
@@ -20134,6 +20135,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-99894",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99894"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--4a0c8f84-8e3a-5cc5-90d7-d4015c94e3f6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-135599",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-135599",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135599"
         }
       ]
     },
