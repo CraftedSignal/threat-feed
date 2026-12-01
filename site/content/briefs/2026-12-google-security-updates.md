@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 2
-activity_at: "2026-12-01T23:41:05Z"
+revision: 3
+activity_at: "2026-12-01T23:42:40Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -16,11 +16,24 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-49936
+  - revision: 3
+    at: "2026-12-01T23:42:40Z"
+    checksum: sha256:32adf27e0d312ca00193e268596812b0a1668d06ae96ed96b1943b56d0e7456d
+    summary: added CVE-2026-55296
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-55296
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-01T23:40:50Z"
+lastmod: "2026-12-01T23:42:01Z"
 type: threat
 types:
   - threat
@@ -41,16 +54,24 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-01T23:40:50.056055987Z
+  CVE-2026-55296:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-01T23:42:01.350585017Z
 cves:
   - id: CVE-2026-28592
     product: Android
     cvss: 8.4
     kev_status: "false"
   - id: CVE-2026-49936
+    product: Android (<= 17 QPR2)
     cvss: 7.5
     kev_status: "false"
+  - id: CVE-2026-55296
+    cvss: 8.4
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-49936
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-55296
 updates:
   - at: "2026-12-01T21:42:38Z"
     level: L1
@@ -66,18 +87,30 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-49936
+  - at: "2026-12-01T23:42:01Z"
+    level: L2
+    summary: added CVE-2026-55296
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-55296
 ---
 
 ## Overview
 
-This roundup covers 1 Google security vulnerabilities. None are reported as actively exploited at the time of release. The issues affect Android.
+This roundup covers 2 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
-| [CVE-2026-28592](#cve-2026-28592) | Android |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28592) (authoritative) |
+| [CVE-2026-28592](#cve-2026-28592) | Android | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28592) (authoritative) |
+| [CVE-2026-49936](#cve-2026-49936) | Android (<= 17 QPR2) | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-49936) (authoritative) |
 
+
+## By product
+
+- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936)
 
 ## Recommendation
 
@@ -91,3 +124,12 @@ Affected products:
 - Android
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-28592
+
+## CVE-2026-49936
+
+CVE-2026-49936 is a denial of service vulnerability in the Android system component, specifically within MtcLocationObject::GetLocationFromMessage. The vulnerability arises from a logic error that can be triggered remotely without user interaction or elevated privileges, leading to a denial of service state on the affected device.
+
+Affected products:
+- Android (<= 17 QPR2)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-49936
