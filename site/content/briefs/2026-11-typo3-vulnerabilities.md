@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-11-17-typo3-vulnerabilities
 event_id: brief-2026-11-17-typo3-vulnerabilities
-revision: 3
-activity_at: "2026-12-01T09:05:31Z"
+revision: 4
+activity_at: "2026-12-01T09:20:51Z"
 revision_history:
   - revision: 2
     at: "2026-11-26T20:34:56Z"
@@ -32,11 +32,25 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 4
+    at: "2026-12-01T09:20:51Z"
+    checksum: sha256:339ce3f4ad092fd930d9ce221b2f43514ef623b1b60522ca66549fce4759c452
+    summary: new product
+    changed_fields:
+      - affected_products
+      - cve_verification
+      - cves
+      - exploitation_evidence
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://www.cve.org/CVERecord?id=CVE-2026-125160
 title: 'TYPO3 CMS: Multiple Remote Code Execution and Data Access Vulnerabilities'
 slug: 2026-11-typo3-vulnerabilities
 description: Multiple vulnerabilities in TYPO3 CMS (versions 10-14) allow for remote code execution, cross-site scripting, and unauthorized information disclosure, with some flaws already seeing active exploitation.
 date: "2026-11-17T15:16:15Z"
-lastmod: "2026-12-01T09:04:45Z"
+lastmod: "2026-12-01T09:20:00Z"
 type: threat
 types:
   - threat
@@ -46,7 +60,7 @@ exploited: true
 exploitation_evidence:
   status: confirmed_active
   source_url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
-  observed_at: "2026-11-30T00:00:00Z"
+  observed_at: "2026-11-17T15:16:15Z"
   confidence: high
 source_assessment:
   reliability: A
@@ -64,6 +78,7 @@ vendors:
   - TYPO3
 products:
   - TYPO3
+  - TYPO3 CMS
   - TYPO3 CMS (10.x < 10.4.63)
   - TYPO3 CMS (11.x < 11.5.57)
   - TYPO3 CMS (12.x < 12.4.52)
@@ -73,23 +88,23 @@ cve_verification:
   CVE-2026-119621:
     status: verified
     source: nvd
-    checked_at: 2026-11-26T20:34:41.301383353Z
+    checked_at: 2026-12-01T09:20:00.064679291Z
   CVE-2026-119622:
     status: verified
     source: nvd
-    checked_at: 2026-11-26T20:34:41.547897527Z
+    checked_at: 2026-12-01T09:20:00.303551796Z
   CVE-2026-119623:
     status: verified
     source: nvd
-    checked_at: 2026-11-26T20:34:41.762240812Z
+    checked_at: 2026-12-01T09:20:00.60271651Z
   CVE-2026-125159:
     status: verified
     source: nvd
-    checked_at: 2026-11-26T20:34:41.975086328Z
+    checked_at: 2026-12-01T09:20:00.845380336Z
   CVE-2026-125160:
     status: verified
     source: nvd
-    checked_at: 2026-11-26T20:34:42.252018392Z
+    checked_at: 2026-12-01T09:17:46.80346375Z
 cves:
   - id: CVE-2026-119621
     epss: 0.00786
@@ -120,6 +135,7 @@ references:
   - https://github.com/TYPO3/typo3/security/advisories/GHSA-rh78-wcww-vqm5
   - https://github.com/TYPO3/typo3/security/advisories/GHSA-xc46-q68g-r6h6
   - https://nvd.nist.gov/vuln/detail/CVE-2026-125160
+  - https://www.cve.org/CVERecord?id=CVE-2026-125160
 action_plan:
   priority: immediate_escalation
   owners:
@@ -160,6 +176,13 @@ updates:
       - cisa-kev
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - at: "2026-12-01T09:20:00Z"
+    level: L1
+    summary: new product
+    sources:
+      - cisa-kev
+    source_urls:
+      - https://www.cve.org/CVERecord?id=CVE-2026-125160
 ---
 
 ## Overview

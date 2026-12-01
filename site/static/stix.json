@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--e0375ae1-17fa-54d9-ad5d-ecb59a320d3f",
+  "id": "bundle--038d7ce1-31d5-57c7-9fa5-06efb9789d77",
   "objects": [
     {
       "type": "attack-pattern",
@@ -31087,6 +31087,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--1f11dee1-9b12-5a59-9e6d-652941da1ce1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f2dc5abe-1dda-541c-b49f-947425e71bbd",
+      "target_ref": "vulnerability--598ffd60-22e8-50b0-88af-8ea1c427e704"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--1f1490ae-4d09-5985-b749-3682d3c05cc3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-10T03:07:19.000Z",
@@ -41797,6 +41808,17 @@
       "relationship_type": "has",
       "source_ref": "software--feb2ffd1-72a7-5239-b49e-867baba35e64",
       "target_ref": "vulnerability--391037c1-a2c5-5e43-96b1-f954bec288b4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2e972192-ceb9-51c6-8c0c-2a43dc3fb37e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f2dc5abe-1dda-541c-b49f-947425e71bbd",
+      "target_ref": "vulnerability--9d7614cb-382b-57b1-8f6e-6df7063416af"
     },
     {
       "type": "relationship",
@@ -60937,6 +60959,17 @@
       "relationship_type": "has",
       "source_ref": "software--cc5a103a-6f47-5d65-9f80-688a7e2e8a69",
       "target_ref": "vulnerability--d8049c8f-a1c3-597b-a247-0bb881c94ea9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4afd22bc-3875-5d15-a0cf-741233b9e2ec",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f2dc5abe-1dda-541c-b49f-947425e71bbd",
+      "target_ref": "vulnerability--1479e8dc-ef66-5ccc-9623-061d969e8f42"
     },
     {
       "type": "relationship",
@@ -101538,6 +101571,17 @@
       "relationship_type": "uses",
       "source_ref": "report--0447e407-71ab-52fa-8f9d-778ee665ce11",
       "target_ref": "attack-pattern--d14a8d82-ce61-5344-abe4-5d71bb25404b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8408aa66-197d-52cc-aa11-f788406c659f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f2dc5abe-1dda-541c-b49f-947425e71bbd",
+      "target_ref": "vulnerability--d6506c3e-6a81-58aa-ab43-b4dc01e3cbe8"
     },
     {
       "type": "relationship",
@@ -166977,6 +167021,17 @@
       "relationship_type": "uses",
       "source_ref": "report--22bc9b54-a92d-584c-a618-2f37b3eab0c7",
       "target_ref": "attack-pattern--6438e094-8736-5051-84c8-690743a1ce5e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e330b904-e1da-5e8d-bd40-87171fc0684c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f2dc5abe-1dda-541c-b49f-947425e71bbd",
+      "target_ref": "vulnerability--c0df3eb5-93aa-5a22-a378-a30c5705722d"
     },
     {
       "type": "relationship",
@@ -364248,7 +364303,7 @@
       "id": "report--defe9ca0-564f-5a6b-a335-6d1713c0e30d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-17T15:16:15.000Z",
-      "modified": "2026-12-01T09:05:31.000Z",
+      "modified": "2026-12-01T09:20:51.000Z",
       "name": "TYPO3 CMS: Multiple Remote Code Execution and Data Access Vulnerabilities",
       "description": "## Overview\nMultiple vulnerabilities have been disclosed in the TYPO3 content management system. These flaws range from remote code execution to information disclosure, affecting versions 10.x through 14.x. At least one vulnerability (CVE-2026-125160) is known to be actively exploited in the wild.\n\n## Vulnerabilities\n- CVE-2026-119621: Remote code execution in the Import/Export module via arbitrary file write using crafted T3D/XML files.\n- CVE-2026-119622: Backend file write vulnerability via the online media endpoint, potentially leading to RCE in combination with other flaws.\n- CVE-2026-119623: Re-enabling the installation wizard on already configured instances by placing marker files in the public web root.\n- CVE-2026-125159: Information disclosure via ImageMagick/GraphicsMagick MVG coders when processing crafted image uploads.\n- CVE-2026-125160: Exposure of temporary file paths leading to cross-site scripting (XSS) in the Form Framework. This vulnerability is reported as actively exploited.\n\n## Recommendation\n- Audit all TYPO3 instances and upgrade to the latest patched versions immediately: 10.4.63, 11.5.57, 12.4.52, 13.4.40, or 14.3.12.\n- Review TYPO3 access logs and web server error logs for unexpected file creations in the public web root or attempts to reach installation-related endpoints.\n- Ensure appropriate Content-Security-Policy (CSP) is implemented to mitigate XSS risks related to form uploads.",
       "published": "2026-11-17T15:16:15.000Z",
@@ -364265,6 +364320,7 @@
         "software--853ca2b7-d3b8-538b-b683-c8b46475db6f",
         "software--bec95027-a145-51a2-b613-35f26bf33971",
         "software--e6f7c12d-4d8c-5f04-aba5-154471b8ea6f",
+        "software--f2dc5abe-1dda-541c-b49f-947425e71bbd",
         "software--f4cfd4de-248c-530d-ac33-b307cce90ed4",
         "vulnerability--1479e8dc-ef66-5ccc-9623-061d969e8f42",
         "vulnerability--598ffd60-22e8-50b0-88af-8ea1c427e704",
@@ -364325,20 +364381,24 @@
         {
           "source_name": "reference",
           "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1553/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-125160"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-11-17-typo3-vulnerabilities",
       "x_craftedsignal_event_id": "brief-2026-11-17-typo3-vulnerabilities",
-      "x_craftedsignal_revision": 3,
+      "x_craftedsignal_revision": 4,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-typo3-vulnerabilities/",
-      "x_craftedsignal_activity_at": "2026-12-01T09:05:31.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T09:20:51.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
         "status": "confirmed_active",
         "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-        "observed_at": "2026-11-30T00:00:00.000Z",
+        "observed_at": "2026-11-17T15:16:15.000Z",
         "confidence": "high"
       },
       "x_craftedsignal_epss_max": 0.00938,
@@ -420119,6 +420179,13 @@
       "id": "software--f2ce76c5-5f60-5562-9a13-7b774e19a747",
       "name": "QNX Software Development Platform (8.0)",
       "vendor": "BlackBerry"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--f2dc5abe-1dda-541c-b49f-947425e71bbd",
+      "name": "TYPO3 CMS",
+      "vendor": "TYPO3"
     },
     {
       "type": "software",

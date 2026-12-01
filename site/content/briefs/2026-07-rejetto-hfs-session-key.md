@@ -1,14 +1,58 @@
 ---
-title: Rejetto HFS Vulnerability Allows Remote Code Execution via Session Forgery (CVE-2026-61500)
+brief_id: brief-2026-07-rejetto-hfs-session-key
+event_id: brief-2026-07-rejetto-hfs-session-key
+revision: 2
+activity_at: "2026-12-01T09:20:51Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-01T09:20:51Z"
+    checksum: sha256:ebb5e49245a88db51fcc281904c46fce038370216c55c915de44dbe98942ff23
+    summary: exploited:true; KEV CVE-2026-61500
+    changed_fields:
+      - action_plan
+      - affected_products
+      - content
+      - cpes
+      - cves
+      - exploitation_evidence
+      - lastmod
+      - priority_score
+      - priority_signals
+      - qa_status
+      - references
+      - source_assessment
+      - summary
+      - title
+      - ttps
+      - updates
+    source_urls:
+      - https://www.cve.org/CVERecord?id=CVE-2026-61500
+title: Rejetto HTTP File Server (HFS) session-cookie key recovery remote code execution (CVE-2026-61500)
 slug: 2026-07-rejetto-hfs-session-key
-description: A remote attacker can exploit a critical vulnerability, CVE-2026-61500, in Rejetto HFS versions 3.0.0 through 3.2.0 by recovering the session-cookie signing key due to poor randomness, forging an administrator session, and achieving remote code execution.
+description: Rejetto HFS versions 3.0.0 through 3.2.0 are vulnerable to session-cookie forgery via a weak pseudo-random number generator, allowing unauthenticated remote attackers to gain administrative access and execute arbitrary code.
 date: "2026-07-13T18:17:56Z"
-lastmod: "2026-10-05T11:42:57Z"
-type: advisory
+lastmod: "2026-12-01T09:20:07Z"
+type: threat
 types:
-  - advisory
+  - threat
 severities:
   - critical
+exploited: true
+exploitation_evidence:
+  status: confirmed_active
+  source_url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  observed_at: "2026-12-01T09:20:04Z"
+  confidence: high
+source_assessment:
+  reliability: A
+  credibility: "1"
+  rating: A1
+  likelihood: almost certain
+qa_status:
+  verdict: pass
+cpes:
+  - cpe:2.3:a:rejetto:hfs:3.0.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:rejetto:hfs:3.2.0:*:*:*:*:*:*:*
 tags:
   - web-vulnerability
   - rce
@@ -17,7 +61,13 @@ vendors:
   - Rejetto
 products:
   - HFS (versions 3.0.0 through 3.2.0)
-  - HTTP File Server (< 3.2.1)
+  - HTTP File Server
+  - HTTP File Server (HFS)
+product_versions:
+  - product: HTTP File Server
+    range: < 3.2.1
+  - product: HTTP File Server (HFS)
+    range: 3.0.0 through 3.2.0
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -29,12 +79,16 @@ mitre_ttps:
     tactic_name: Credential Access
     technique_id: T1552
     technique_name: Unsecured Credentials
+    subtechnique_id: T1552.002
+    subtechnique_name: Credentials in Registry
     evidence: A remote attacker can ... reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie
     confidence_band: high
   - tactic_id: TA0004
     tactic_name: Privilege Escalation
     technique_id: T1550
     technique_name: Use Alternate Authentication Material
+    subtechnique_id: T1550.004
+    subtechnique_name: Web Session Cookie
     evidence: recover the signing key, and forge a valid administrator session cookie, leading to full administrative access
     confidence_band: high
   - tactic_id: TA0002
@@ -47,9 +101,43 @@ cves:
   - id: CVE-2026-61500
     cvss: 9.8
     epss: 0.00987
+    kev: true
+    kev_status: "true"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-61500
   - https://www.securityweek.com/exploitation-hits-rejetto-hfs-vulnerability-discovered-by-ai/
+  - https://www.cve.org/CVERecord?id=CVE-2026-61500
+  - https://github.com/rejetto/hfs/releases/tag/v3.2.1
+  - https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk
+action_plan:
+  priority: immediate_escalation
+  hunt_leads:
+    - lead: Identify unusual patterns of multiple, sequential login requests from single IP addresses preceding administrative session activity to detect PRNG-based cookie key recovery.
+      technique_id: T1190
+      data_needed:
+        - Web server access logs
+        - HTTP request/response telemetry
+      priority: high
+      confidence: medium
+      disposition: hunt_now
+      evidence: An unauthenticated remote attacker can collect a small number of login responses, reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie.
+    - lead: Monitor for anomalous administrative configuration changes within the HFS 'server_code' feature following authentication via forged session cookies.
+      technique_id: T1059
+      data_needed:
+        - Application configuration change logs
+        - Process execution logs
+        - Web server administrative audit logs
+      priority: high
+      confidence: high
+      disposition: hunt_now
+      evidence: A remote attacker can... forge a valid administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature.
+  mitigation_plan:
+    - priority: immediate
+      action: Upgrade to Rejetto HFS 3.2.1 or later.
+      addresses: CVE-2026-61500
+      evidence: https://github.com/rejetto/hfs/releases/tag/v3.2.1
+  gaps:
+    - No specific Sigma rule defined; detection relies on monitoring for unauthorized administrative session creation or anomalous usage of server_code configuration feature.
 updates:
   - at: "2026-10-05T11:42:57Z"
     level: L1
@@ -58,27 +146,29 @@ updates:
       - securityweek
     source_urls:
       - https://www.securityweek.com/exploitation-hits-rejetto-hfs-vulnerability-discovered-by-ai/
+  - at: "2026-12-01T09:20:07Z"
+    level: L3
+    summary: exploited:true; KEV CVE-2026-61500
+    sources:
+      - cisa-kev
+    source_urls:
+      - https://www.cve.org/CVERecord?id=CVE-2026-61500
 ---
 
-CVE-2026-61500 details a critical vulnerability affecting Rejetto HFS, a popular HTTP File Server, specifically versions 3.0.0 through 3.2.0. The vulnerability stems from the application's use of a non-cryptographic `Math.random()` generator to derive its session-cookie signing key. Compounding this issue, outputs from this same predictable generator are inadvertently disclosed to unauthenticated clients during login responses. A sophisticated remote attacker can leverage this weakness by collecting a limited number of login responses, subsequently reconstructing the `Math.random()` generator's internal state. This allows the attacker to recover the session-cookie signing key, forge a valid administrator session cookie, and ultimately gain full administrative access. This administrative control can then be weaponized to achieve remote code execution via the server's `server_code` configuration feature, posing a severe risk to the compromised system.
+## Overview
+Rejetto HFS 3.0.0 through 3.2.0 utilizes the non-cryptographic Math.random() function to generate session-cookie signing keys. An unauthenticated remote attacker can collect login responses to reconstruct the generator state, recover the signing key, and forge valid administrator session cookies. This enables full administrative access and potential remote code execution through the server_code configuration feature.
 
 ## Attack Chain
-
-1. A remote attacker identifies a vulnerable Rejetto HFS instance running versions 3.0.0 through 3.2.0.
-2. The attacker makes multiple requests to the HFS login endpoint to collect a sufficient number of `Math.random()` outputs, which are implicitly disclosed in login responses.
-3. Using the collected `Math.random()` outputs, the attacker reconstructs the internal state of the non-cryptographic `Math.random()` generator.
-4. From the reconstructed generator state, the attacker derives the session-cookie signing key, which is directly dependent on `Math.random()`'s output.
-5. With the recovered session-cookie signing key, the attacker forges a valid administrator session cookie.
-6. The attacker uses the forged session cookie to authenticate to the Rejetto HFS instance with full administrative privileges.
-7. Leveraging administrative access, the attacker utilizes the `server_code` configuration feature to inject and execute arbitrary commands or code on the underlying server.
-8. This results in remote code execution on the compromised system, allowing for complete control over the server.
+1. Attacker sends multiple login requests to the HFS server.
+2. Attacker collects the responses containing leaked generator outputs.
+3. Attacker reconstructs the state of the Math.random() generator from these outputs.
+4. Attacker recovers the session-cookie signing key using the predicted generator state.
+5. Attacker forges an administrative session cookie.
+6. Attacker leverages the forged cookie to gain administrative privileges.
+7. Attacker uses the server_code configuration feature to execute arbitrary code on the server.
 
 ## Impact
-
-Successful exploitation of CVE-2026-61500 grants an attacker full administrative access to the Rejetto HFS instance. This level of access enables remote code execution on the underlying server, allowing the attacker to completely compromise the system. The consequences can include data exfiltration, deployment of further malicious payloads (e.g., ransomware or cryptominers), establishment of persistence, or use of the compromised server as a pivot point for lateral movement within the network. This vulnerability poses a severe risk, as it permits unauthenticated attackers to gain complete control over the affected server.
+Successful exploitation allows unauthenticated remote attackers to obtain full administrative control over the HFS instance and achieve remote code execution on the underlying host.
 
 ## Recommendation
-
-* Patch CVE-2026-61500 by upgrading Rejetto HFS to a version beyond 3.2.0 as soon as a fix is available, or apply any vendor-provided security updates immediately.
-* Monitor web server logs for Rejetto HFS for any unusual patterns of login attempts, especially those preceding unexpected changes to `server_code` configurations or remote code execution attempts.
-* Implement a Web Application Firewall (WAF) to detect and potentially block anomalous HTTP requests that may indicate exploitation attempts related to session cookie forgery or attempts to manipulate the `server_code` feature.
+Upgrade to Rejetto HFS version 3.2.1 or later immediately, as this version contains the fix for CVE-2026-61500. Organizations must prioritize this update in accordance with CISA BOD 26-04 requirements.
