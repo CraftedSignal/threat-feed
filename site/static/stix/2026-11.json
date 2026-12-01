@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b91cc958-64e4-5dad-9b0c-bdc6bb0078f6",
+  "id": "bundle--21eaa7e8-882e-590b-949f-26baf60efa3c",
   "objects": [
     {
       "type": "attack-pattern",
@@ -66583,6 +66583,17 @@
       "relationship_type": "has",
       "source_ref": "software--10d5fe65-0fe6-5da5-8b9e-f86e108b3bb1",
       "target_ref": "vulnerability--ee813a29-1b24-56a3-a333-33a229b32294"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--529a23c1-cbae-5a39-bdec-03af148320d3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--82618c92-a756-57ba-9412-233406b9b3c4",
+      "target_ref": "vulnerability--87f12fa6-1b60-521e-b86a-054d6da38605"
     },
     {
       "type": "relationship",
@@ -206469,13 +206480,14 @@
       "id": "report--19a2e656-f635-5932-80fa-2c10973f696e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T12:03:20.000Z",
-      "modified": "2026-11-26T12:03:20.000Z",
+      "modified": "2026-12-01T10:26:13.000Z",
       "name": "BusyBox tftpd absolute path traversal (CVE-2026-136411)",
       "description": "## Overview\nBusyBox versions through 1.38.0 are susceptible to an absolute path traversal vulnerability within the tftpd service. This flaw manifests when the tftpd service is executed without specifying a base directory (DIR argument). Unauthenticated remote attackers can exploit this by crafting RRQ (Read Request) or WRQ (Write Request) packets containing absolute paths, such as those beginning with a forward slash. Successful exploitation typically grants an attacker the ability to read sensitive files like /etc/shadow or overwrite critical system binaries, typically executing with root privileges.\n\n## Impact\nSuccessful exploitation allows unauthenticated remote attackers to achieve unauthorized access to arbitrary files on the filesystem. This can lead to full system compromise through the exposure of sensitive configuration files or the malicious modification of system binaries or configuration files, given the service often runs with root privileges.\n\n## Recommendation\n- Audit all deployments of BusyBox tftpd to determine if the service is running without a restricted directory argument.\n- Restrict the tftpd service to a secure directory by always providing a base directory argument during startup to mitigate the current attack vector.\n- Monitor the BusyBox project release page for a patched version beyond 1.38.0 as none is currently identified in the primary advisory.\n- Implement network-level segmentation to restrict access to the tftpd service to only authorized, trusted internal segments.",
       "published": "2026-11-26T12:03:20.000Z",
       "object_refs": [
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--48304efb-f616-556c-8c2f-dc2721f78ae7",
+        "software--82618c92-a756-57ba-9412-233406b9b3c4",
         "vulnerability--87f12fa6-1b60-521e-b86a-054d6da38605"
       ],
       "external_references": [
@@ -206491,14 +206503,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136411"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4789"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-11-26-busybox-tftpd-traversal-cve-2026-136411",
       "x_craftedsignal_event_id": "brief-2026-11-26-busybox-tftpd-traversal-cve-2026-136411",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-busybox-tftpd-traversal-cve-2026-136411/",
-      "x_craftedsignal_activity_at": "2026-11-26T12:03:20.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T10:26:13.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {

@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--4966653a-8181-53c3-9788-097c7add464b",
+  "id": "bundle--dfc96fb9-0a95-536d-914d-18eb84575ea8",
   "objects": [
     {
       "type": "attack-pattern",
@@ -159,6 +159,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1110.001",
           "url": "https://attack.mitre.org/techniques/T1110/001"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--517e3cf6-0668-587e-8d91-d211f6b8fe6b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Malicious Link",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001",
+          "url": "https://attack.mitre.org/techniques/T1204/001"
         }
       ]
     },
@@ -453,6 +469,22 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
+      "id": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Command and Scripting Interpreter",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1059",
+          "url": "https://attack.mitre.org/techniques/T1059"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
       "id": "attack-pattern--f8813db2-bfd5-5508-9807-8e9414fca360",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -545,6 +577,17 @@
       "relationship_type": "has",
       "source_ref": "software--9dd86995-ece8-52ce-99be-084cf24ff46c",
       "target_ref": "vulnerability--47b62aae-b13f-5e73-8e51-a2c22cef27dc"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1143f133-7ae3-5827-b06f-965af6d8a19b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T10:25:07.000Z",
+      "modified": "2026-12-01T10:25:07.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--579ab421-2d6c-58cd-9bd4-5a06701db8a7",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
     },
     {
       "type": "relationship",
@@ -659,6 +702,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--235f0216-b19e-57b1-ab18-93e6b9de98ed",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T10:23:36.000Z",
+      "modified": "2026-12-01T10:23:36.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--829303d1-0d00-5446-bed8-04b8c0c368d7",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--23da5dee-e48e-5c2c-ad3e-7d95c23f5eb1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:22:53.000Z",
@@ -666,6 +720,17 @@
       "relationship_type": "uses",
       "source_ref": "report--c277cd50-fb5d-51d0-b1ce-0d40357fccf8",
       "target_ref": "attack-pattern--d8100894-0062-563c-a81b-7f4820e4cb88"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--270c92d6-7090-59b4-ac68-1e03c82f7a20",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5a0aafb2-07ee-5319-b638-714165f15a23",
+      "target_ref": "vulnerability--c0376604-a35a-5b8a-bfd5-20aeec7625ac"
     },
     {
       "type": "relationship",
@@ -930,6 +995,17 @@
       "relationship_type": "has",
       "source_ref": "software--ec7368a6-a466-5509-b2ac-e97c5099be10",
       "target_ref": "vulnerability--9becc1b4-61a0-5e93-9b9d-27e08553142f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5e176401-bb1b-5e59-9492-bb81eb4df3c0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5a0aafb2-07ee-5319-b638-714165f15a23",
+      "target_ref": "vulnerability--cba99715-28ef-543b-a0da-835d85f62e88"
     },
     {
       "type": "relationship",
@@ -1308,6 +1384,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--9bcb2dfb-1b17-54fd-8ba1-1bf01470f71a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T10:24:08.000Z",
+      "modified": "2026-12-01T10:24:08.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--f12bc916-6ff8-518b-b1c7-b53449f6bb55",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--9c34f92b-8007-5439-a19a-156d699240e3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -1359,6 +1446,17 @@
       "relationship_type": "has",
       "source_ref": "software--fa10c71b-c7c8-5899-adfe-cb3af64fe768",
       "target_ref": "vulnerability--aaf92f85-a35c-5342-9cd1-647014bcd5f8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b02bfb2b-ec5c-5e1a-962a-63b285e35ea4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--eec5646d-4bfc-5c41-8d54-5e99908e167d",
+      "target_ref": "vulnerability--20c1a984-ee04-5ae5-8dcf-cd6151f1e3f1"
     },
     {
       "type": "relationship",
@@ -1792,6 +1890,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--f1a580a5-50b0-525b-8f0c-05460dd23339",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T10:23:50.000Z",
+      "modified": "2026-12-01T10:23:50.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--55441385-d02e-5a1a-a1da-9e839afbd601",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--f2b444eb-d6e9-5463-9cb3-b70feacf5ffb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:23:22.000Z",
@@ -1799,6 +1908,17 @@
       "relationship_type": "uses",
       "source_ref": "report--b733f20a-8ac3-5e92-86a8-5c399b642da8",
       "target_ref": "attack-pattern--b0dd820e-398f-5fe4-9ad0-f166cccad91f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f32cf665-dc3c-5231-aac7-03f231964579",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T10:23:50.000Z",
+      "modified": "2026-12-01T10:23:50.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--55441385-d02e-5a1a-a1da-9e839afbd601",
+      "target_ref": "attack-pattern--517e3cf6-0668-587e-8d91-d211f6b8fe6b"
     },
     {
       "type": "relationship",
@@ -2961,6 +3081,100 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--55441385-d02e-5a1a-a1da-9e839afbd601",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T10:23:50.000Z",
+      "modified": "2026-12-01T10:23:50.000Z",
+      "name": "Visual Studio Code Remote Code Execution via MCP Install URI",
+      "description": "## Overview\nVisual Studio Code versions prior to 1.145.3 are vulnerable to remote code execution due to improper input validation in the parseMcpInstallUriPayload function, which handles vscode:mcp/install links. Attackers could inject ${command:...} variables within these URIs, which the editor would resolve and execute during installation.\n\n## Attack Chain\nExploitation requires a user to open a crafted vscode:mcp/install link and manually approve the installation process. The vulnerability also supports evasion via double-encoded variables within URL components.\n\n## Impact\nSuccessful exploitation allows an attacker to execute arbitrary commands with the permissions of the user running Visual Studio Code.\n\n## Recommendation\nUpgrade to Visual Studio Code 1.145.3 or later to receive the fix, which introduces recursive validation to detect and reject command-backed variables.",
+      "published": "2026-12-01T10:23:50.000Z",
+      "labels": [
+        "input-validation",
+        "remote-code-execution"
+      ],
+      "object_refs": [
+        "attack-pattern--517e3cf6-0668-587e-8d91-d211f6b8fe6b",
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--5a0aafb2-07ee-5319-b638-714165f15a23",
+        "vulnerability--cba99715-28ef-543b-a0da-835d85f62e88"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-vs-code-mcp-rce-cve-2026-114171",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-vs-code-mcp-rce-cve-2026-114171/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-114171"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/microsoft/vscode/security/advisories/GHSA-crhv-2887-p3xr"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=59C1BB1C-15AE-55E7-8558-2B0EDC16EA94\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-vs-code-mcp-rce-cve-2026-114171",
+      "x_craftedsignal_event_id": "brief-2026-12-01-vs-code-mcp-rce-cve-2026-114171",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-vs-code-mcp-rce-cve-2026-114171/",
+      "x_craftedsignal_activity_at": "2026-12-01T10:23:50.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.00837,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--579ab421-2d6c-58cd-9bd4-5a06701db8a7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T10:25:07.000Z",
+      "modified": "2026-12-01T10:25:07.000Z",
+      "name": "Apache ActiveMQ: Denial of Service vulnerability",
+      "description": "## Overview\n\nA vulnerability exists in Apache ActiveMQ that can be exploited by a remote, unauthenticated attacker to trigger a Denial of Service (DoS) condition. The BSI advisory notes that the vulnerability allows for service disruption but provides no further details on the mechanism or specific affected versions at this time.\n\n## Recommendation\n\n- Monitor the official Apache ActiveMQ security portal for the release of patch information and specific affected version ranges.\n- Implement network-level access controls to limit exposure of ActiveMQ instances to trusted networks, reducing the surface area for remote, unauthenticated attacks.\n- Review your environment's inventory for all deployed Apache ActiveMQ instances to prepare for potential remediation actions.",
+      "published": "2026-12-01T10:25:07.000Z",
+      "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--99bc846a-0fe6-5e57-a5bb-9846ee8a3104"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-apache-activemq-dos",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apache-activemq-dos/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0954"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-apache-activemq-dos",
+      "x_craftedsignal_event_id": "brief-2026-12-01-apache-activemq-dos",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-activemq-dos/",
+      "x_craftedsignal_activity_at": "2026-12-01T10:25:07.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--58e58d42-012f-5698-b20b-255293aa9875",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:48:44.000Z",
@@ -3276,6 +3490,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--7596f455-3392-5b5b-a8a9-77ff6e41693d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T10:25:15.000Z",
+      "modified": "2026-12-01T10:25:15.000Z",
+      "name": "IBM DataPower Gateway: Multiple vulnerabilities",
+      "description": "## Overview\n\nIBM has identified multiple vulnerabilities in the DataPower Gateway product. According to the BSI security advisory, these vulnerabilities enable a remote, unauthenticated attacker to execute a Denial of Service (DoS) attack or escalate their privileges on the affected system. Specific CVE identifiers and affected version ranges were not disclosed in the provided advisory. Organizations are advised to monitor official IBM security channels for forthcoming patch information.\n\n## Impact\n\nSuccessful exploitation could result in service disruption (DoS) or unauthorized privilege escalation by remote attackers.",
+      "published": "2026-12-01T10:25:15.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--9156f189-4fb0-5758-b55d-f89a14ca5a74"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-ibm-datapower-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-ibm-datapower-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0686"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-ibm-datapower-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-01-ibm-datapower-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ibm-datapower-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-01T10:25:15.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--7f31c7b6-8863-543e-8539-45785012cf40",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:46:09.000Z",
@@ -3325,6 +3577,70 @@
       },
       "x_craftedsignal_cvss_max": 8.7,
       "x_craftedsignal_epss_max": 0.00499,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--829303d1-0d00-5446-bed8-04b8c0c368d7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T10:23:36.000Z",
+      "modified": "2026-12-01T10:23:36.000Z",
+      "name": "Microsoft Visual Studio Code: Server-Side Request Forgery in MCP (CVE-2026-119983)",
+      "description": "## Overview\nVisual Studio Code contains a Server-Side Request Forgery (SSRF) vulnerability identified as CVE-2026-119983 (GHSA-4x35-6qr8-ww48). The vulnerability exists in the extHostMcp.ts file within the legacy SSE transport logic. A remote or compromised MCP server can send a crafted 'endpoint' event containing a non-HTTP destination URL (such as unix or pipe sockets). Unlike the standard fetch path, the legacy event handler failed to validate the origin and protocol of the supplied URL, allowing requests to be redirected to local sockets. This flaw can lead to credential exposure or secondary code execution.\n\n## Impact\nSuccessful exploitation allows a malicious MCP server to force the VS Code extension host to perform unauthorized requests against unintended destinations, including local named pipes or unix sockets accessible to the VS Code process.\n\n## Recommendation\n- Upgrade Visual Studio Code to version 1.145.3 or later immediately to patch CVE-2026-119983.\n- Audit existing Model Context Protocol (MCP) server configurations and ensure that connections are only established with trusted, reputable sources.\n- For organizations using VS Code in highly sensitive environments, monitor extension host activity for unexpected socket connections or outbound requests to non-HTTP protocols.",
+      "published": "2026-12-01T10:23:36.000Z",
+      "labels": [
+        "cve-2026-119983",
+        "microsoft",
+        "ssrf",
+        "visual-studio-code"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--eec5646d-4bfc-5c41-8d54-5e99908e167d",
+        "vulnerability--20c1a984-ee04-5ae5-8dcf-cd6151f1e3f1"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-vs-code-ssrf-cve-2026-119983",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-vs-code-ssrf-cve-2026-119983/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-119983"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/microsoft/vscode/commit/1ea9a4c"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/microsoft/vscode/security/advisories/GHSA-4x35-6qr8-ww48"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=2AF8D998-5193-59E7-AE4B-8CF4D8E37638"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=2AF8D998-5193-59E7-AE4B-8CF4D8E37638\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-vs-code-ssrf-cve-2026-119983",
+      "x_craftedsignal_event_id": "brief-2026-12-01-vs-code-ssrf-cve-2026-119983",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-vs-code-ssrf-cve-2026-119983/",
+      "x_craftedsignal_activity_at": "2026-12-01T10:23:36.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.00774,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -4476,6 +4792,65 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--f12bc916-6ff8-518b-b1c7-b53449f6bb55",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T10:24:08.000Z",
+      "modified": "2026-12-01T10:24:08.000Z",
+      "name": "Visual Studio Code: Agent Host local command execution via untrusted repository instructions (CVE-2026-120782)",
+      "description": "## Overview\nVisual Studio Code Agent Host contains a vulnerability in `BangLocalCommand` and `LocalCommandContribution` logic. The system failed to verify the origin of chat messages, allowing agent-originated messages starting with '!' to be executed as terminal commands. An attacker can influence an agent's response through untrusted repository instructions to trigger these commands without user approval.\n\n## Attack Chain\nAn attacker provides untrusted repository instructions that influence an agent to produce a message beginning with a '!' prefix. Because the Agent Host lacks an origin check, it treats this agent-generated message as a user-initiated command, resulting in unauthorized execution of terminal commands.\n\n## Impact\nSuccessful exploitation allows the execution of arbitrary terminal commands on the host system, bypassing the expected terminal approval workflow. The vulnerability requires user interaction and is scoped to the context of the running VS Code instance.\n\n## Recommendation\nUpgrade Visual Studio Code to version 1.145.3 or later. This update modifies the `tryHandle` and `incomingRequest` logic to enforce origin checks, ensuring only user-originated messages trigger local commands.",
+      "published": "2026-12-01T10:24:08.000Z",
+      "labels": [
+        "command-injection",
+        "cve",
+        "vscode"
+      ],
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--5a0aafb2-07ee-5319-b638-714165f15a23",
+        "vulnerability--c0376604-a35a-5b8a-bfd5-20aeec7625ac"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-vs-code-agent-bypass-cve-2026-120782",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-vs-code-agent-bypass-cve-2026-120782/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120782"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/microsoft/vscode/commit/0b7cb30"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/microsoft/vscode/security/advisories/GHSA-w9fm-7vcm-cvq4"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=48E6809B-B791-57BC-A3F3-7CDC47CBAC96\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-vs-code-agent-bypass-cve-2026-120782",
+      "x_craftedsignal_event_id": "brief-2026-12-01-vs-code-agent-bypass-cve-2026-120782",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-vs-code-agent-bypass-cve-2026-120782/",
+      "x_craftedsignal_activity_at": "2026-12-01T10:24:08.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_epss_max": 0.00447,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--f1c08b9c-3640-506b-b120-41e897a3c2fc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:51:22.000Z",
@@ -4832,6 +5207,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--5a0aafb2-07ee-5319-b638-714165f15a23",
+      "name": "Visual Studio Code (\u003e= 1.0.0, \u003c 1.145.3)",
+      "vendor": "Microsoft"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--5fad2c94-274d-501c-863d-d4ddb929b0db",
       "name": "Trick (\u003c= 25.1.1)",
       "vendor": "NASA"
@@ -4894,6 +5276,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--9156f189-4fb0-5758-b55d-f89a14ca5a74",
+      "name": "DataPower Gateway",
+      "vendor": "IBM"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--9604b1ee-40f3-572f-855f-e1365541da5c",
       "name": "cross-spawn (\u003c 6.0.7)",
       "vendor": "npm"
@@ -4911,6 +5300,13 @@
       "id": "software--974f4537-3f42-51e4-acdb-df1082624bac",
       "name": "GS1200-8HPv3 firmware (\u003c= 1.00(ACPV.4)C0)",
       "vendor": "Zyxel"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--99bc846a-0fe6-5e57-a5bb-9846ee8a3104",
+      "name": "ActiveMQ",
+      "vendor": "Apache"
     },
     {
       "type": "software",
@@ -5039,6 +5435,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--eec5646d-4bfc-5c41-8d54-5e99908e167d",
+      "name": "Visual Studio Code (\u003c 1.145.3)",
+      "vendor": "Microsoft"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--f133067d-6037-5383-a5d1-fabb957106d5",
       "name": "E3 Omni-Channel Retail Platform (\u003c= 2.5.1)",
       "vendor": "Baison"
@@ -5163,6 +5566,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-140001",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140001"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--20c1a984-ee04-5ae5-8dcf-cd6151f1e3f1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-119983",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-119983",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119983"
         }
       ]
     },
@@ -5697,6 +6116,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--c0376604-a35a-5b8a-bfd5-20aeec7625ac",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-120782",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-120782",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120782"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--c1196962-1134-53a2-8598-fc301fe714a2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -5739,6 +6174,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-140256",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140256"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--cba99715-28ef-543b-a0da-835d85f62e88",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-114171",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-114171",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114171"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--22499e49-9d78-5a26-8329-472a8f5cf407",
+  "id": "bundle--453ec2d4-dad0-5b58-9c3e-8f26b41a16d8",
   "objects": [
     {
       "type": "attack-pattern",
@@ -39623,6 +39623,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6c061302-9b19-55e9-9fbf-f1243ce59d1b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--4552865a-77d3-5ee7-ac27-02deb2c78469",
+      "target_ref": "vulnerability--865f874b-dbf0-5bda-b479-042d3486277a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--6c14466e-4b90-5feb-9054-1e94e92f6808",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -62312,6 +62323,17 @@
       "relationship_type": "has",
       "source_ref": "software--9f2bb01a-ed2c-5926-8016-0ec964f83b17",
       "target_ref": "vulnerability--a42720b8-8284-5ba0-8b94-92f50cb33fc8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b1e0f4ae-ba84-5a9c-8576-addcc211173e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3b7298dc-7aca-5032-aca9-cf302fd0bcba",
+      "target_ref": "vulnerability--865f874b-dbf0-5bda-b479-042d3486277a"
     },
     {
       "type": "relationship",
@@ -195481,7 +195503,7 @@
       "id": "report--f78e205c-e678-5c2a-bca5-9007c1a853ab",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-10-24T00:03:34.000Z",
-      "modified": "2026-10-24T00:03:34.000Z",
+      "modified": "2026-12-01T10:26:13.000Z",
       "name": "Craft CMS: CRLF injection in app/process-api-response-headers (CVE-2026-115935)",
       "description": "## Overview\n\nCraft CMS is vulnerable to a CRLF injection flaw within the 'app/process-api-response-headers' action. Authenticated users with 'accessCp' permissions can inject newline characters into the 'X-Craft-Plugin-Licenses' header. This input is processed by the application and written to the '.env' file without sanitization, allowing an attacker to replace the legitimate 'CRAFT_SECURITY_KEY' with one of their choosing. This compromise of the security key enables the forging of signed login redirects containing malicious Twig 'system()' callbacks for remote code execution.\n\n## Attack Chain\n\n1. Attacker authenticates to the Craft Control Panel with 'accessCp' permissions.\n2. Attacker sends a request containing the 'X-Craft-Plugin-Licenses' header populated with newline-injected payload data.\n3. The 'app/process-api-response-headers' action processes the malicious header.\n4. The application writes the injected header content to the '.env' file, successfully overwriting 'CRAFT_SECURITY_KEY'.\n5. Application reloads, adopting the attacker-controlled 'CRAFT_SECURITY_KEY'.\n6. Attacker generates a forged, signed login redirect string using the known security key.\n7. Attacker triggers the signed login redirect, causing the server to execute the embedded Twig 'system()' callback.\n\n## Impact\n\nSuccessful exploitation allows for remote code execution under the context of the web server process.\n\n## Recommendation\n\nPatch Craft CMS installations immediately upon the release of a security update addressing CVE-2026-115935. Monitor administrative access logs for unusual header injection patterns or modifications to the '.env' file.\n",
       "published": "2026-10-24T00:03:34.000Z",
@@ -195494,6 +195516,8 @@
       ],
       "object_refs": [
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--3b7298dc-7aca-5032-aca9-cf302fd0bcba",
+        "software--4552865a-77d3-5ee7-ac27-02deb2c78469",
         "software--88eabd33-6fa4-596b-b22b-9a41094f0d03",
         "vulnerability--865f874b-dbf0-5bda-b479-042d3486277a"
       ],
@@ -195506,20 +195530,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115935"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=719FBF48-9CE9-5180-837A-1D062FF28F56\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-10-24-craft-cms-cve-2026-115935",
       "x_craftedsignal_event_id": "brief-2026-10-24-craft-cms-cve-2026-115935",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-10-craft-cms-cve-2026-115935/",
-      "x_craftedsignal_activity_at": "2026-10-24T00:03:34.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T10:26:13.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.00682,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -204034,6 +204063,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--3b7298dc-7aca-5032-aca9-cf302fd0bcba",
+      "name": "Craft CMS (5.0.0-5.11.1)",
+      "vendor": "Craft CMS"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--3b8b5a03-6a6d-5b5d-ab48-ada8047f2ce3",
       "name": "MacOS (\u003c Tahoe 26.7.2)",
       "vendor": "Apple"
@@ -204762,6 +204798,13 @@
       "id": "software--454f33c2-2a93-5223-9706-e2f490cee12e",
       "name": "Fleet (\u003c 4.87.0)",
       "vendor": "FleetDM"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--4552865a-77d3-5ee7-ac27-02deb2c78469",
+      "name": "Craft CMS (4.0.0-4.18.8)",
+      "vendor": "Craft CMS"
     },
     {
       "type": "software",
