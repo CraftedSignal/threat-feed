@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--eb2bede1-ac16-5ae5-8bbe-9145b3dffa91",
+  "id": "bundle--6a731a6f-0d49-5970-ac04-4b815d359272",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2615,6 +2615,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--efca9fd9-7931-58b1-a94c-5e3b123b0fcf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--03a35498-2cc8-55e1-91cf-4b7260bd0ba9",
+      "target_ref": "vulnerability--60b8227f-8d63-5e0f-839d-bdb0b8832a1e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--f1a580a5-50b0-525b-8f0c-05460dd23339",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:23:50.000Z",
@@ -3633,6 +3644,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3671b86d-7d73-5f48-bb63-c8ae41adec50",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T10:39:58.000Z",
+      "modified": "2026-12-01T10:39:58.000Z",
+      "name": "Linux kernel: Out-of-bounds memory access in VLAN receive path (CVE-2026-99805)",
+      "description": "## Overview\nA flaw exists in the Linux kernel's priority VLAN receive path where the code does not limit the number of nested VID 0 tags removed. An attacker can supply a specially crafted packet with excessive nested VLAN tags, causing the kernel to repeatedly reset header offsets. These offsets are stored in 16-bit fields; deep nesting causes these values to wrap, leading subsequent protocol handlers to derive an incorrect pull length and access memory outside the original skb allocation. This issue is resolved by implementing a limit on the number of nested tags in the VID 0 retry path.\n\n## Impact\nExploitation can lead to the disclosure of host memory contents via network protocols (UDP/TCP/ICMP) or cause a kernel panic (oops) in the networking receive path, which may affect host availability and co-tenant resources.\n\n## Recommendation\nUpgrade the Linux kernel to a release containing the fix for CVE-2026-99805. Refer to your distribution's security advisory to confirm the patched version for your specific branch, as version bounds vary by kernel release.",
+      "published": "2026-12-01T10:39:58.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--03a35498-2cc8-55e1-91cf-4b7260bd0ba9",
+        "vulnerability--60b8227f-8d63-5e0f-839d-bdb0b8832a1e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-linux-vlan-oob-cve-2026-99805",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-vlan-oob-cve-2026-99805/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-99805"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99805"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-linux-vlan-oob-cve-2026-99805",
+      "x_craftedsignal_event_id": "brief-2026-12-01-linux-vlan-oob-cve-2026-99805",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-vlan-oob-cve-2026-99805/",
+      "x_craftedsignal_activity_at": "2026-12-01T10:39:58.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.4,
+      "x_craftedsignal_epss_max": 0.00311,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -6772,6 +6828,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--03a35498-2cc8-55e1-91cf-4b7260bd0ba9",
+      "name": "Linux kernel (5.2 and later, see specific branch exceptions)",
+      "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--06ac28e8-7972-53f6-9e8b-b44ce4755f3e",
       "name": "Snowflake CLI (\u003c 3.33.0)",
       "vendor": "Snowflake"
@@ -7900,6 +7963,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-134023",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134023"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--60b8227f-8d63-5e0f-839d-bdb0b8832a1e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-99805",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-99805",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99805"
         }
       ]
     },
