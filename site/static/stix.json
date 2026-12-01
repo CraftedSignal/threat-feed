@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--13c47ebd-cba9-5567-b120-fc59eff37976",
+  "id": "bundle--3e1d9110-bb46-5eea-a699-d255a8512920",
   "objects": [
     {
       "type": "attack-pattern",
@@ -43395,6 +43395,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--309a21bd-0e1e-51fd-8ef9-79c22c9861ab",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f227d6b9-b4b9-5232-bea7-d1900db4297b",
+      "target_ref": "vulnerability--f4e25686-7a03-5406-9775-255913c61092"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--309bce68-4238-5073-b6e5-72c0b46fb3ed",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-29T02:42:49.000Z",
@@ -50310,17 +50321,6 @@
       "relationship_type": "uses",
       "source_ref": "report--c959bec9-0feb-53ee-acb6-74ef29c5771b",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--3afdb744-f6d3-5103-b844-f8a029c6f99d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--e9ffedb1-cc6e-5064-9bba-1e8ef9e2d0c6",
-      "target_ref": "vulnerability--cd4f7263-d577-5b40-9f89-76dcc240e75a"
     },
     {
       "type": "relationship",
@@ -81158,6 +81158,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--66fab68f-8a33-5b6a-afcb-3e52ed789abf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f227d6b9-b4b9-5232-bea7-d1900db4297b",
+      "target_ref": "vulnerability--6f1f9e5f-6cb1-5ad5-9047-f135ea4f1b15"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--6701a83b-8226-512d-b6a1-f4ebc39c21e5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -88810,6 +88821,17 @@
       "relationship_type": "has",
       "source_ref": "software--91e4f579-d449-57dd-a962-be1624a27249",
       "target_ref": "vulnerability--a95ceea8-470f-53f5-a985-0a4471b057c8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7169b1e6-9b4a-53b9-a243-c665af1c2938",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--1772b403-531f-516c-9382-5b1489cd55a3",
+      "target_ref": "vulnerability--a964f4a3-42d7-5e31-b788-3a37857a5157"
     },
     {
       "type": "relationship",
@@ -104544,17 +104566,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--871cde6e-0551-57bc-a507-e5d35af9edd2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T09:58:38.000Z",
-      "modified": "2026-11-01T09:58:38.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--4b6cb576-d2c1-5892-935b-a4e0c4b911df",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--871ecdcc-0b1c-59c6-8024-08205db0e62f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-07T05:50:12.000Z",
@@ -110227,6 +110238,17 @@
       "relationship_type": "uses",
       "source_ref": "report--a145d2d2-a2c8-55db-b61b-3e3e11c1f1c4",
       "target_ref": "attack-pattern--3fc83c04-d94a-5ca3-9a9d-a73dbc36e527"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8f8d8c4e-79df-533c-aaac-af61a1484fef",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f227d6b9-b4b9-5232-bea7-d1900db4297b",
+      "target_ref": "vulnerability--a537464b-32b2-5a83-aa60-0dd6596036d9"
     },
     {
       "type": "relationship",
@@ -134299,6 +134321,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--b1edf649-f802-55b4-96ae-036733ab71b8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--1901df52-7681-5376-aef7-d97144ba3425",
+      "target_ref": "vulnerability--204255eb-ac12-59d4-9a0b-f1188ae9c025"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--b1eef7ff-f5d1-5a23-83e6-1681c2be6bf1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -151158,6 +151191,17 @@
       "relationship_type": "has",
       "source_ref": "software--34ab25a9-0b12-5a3e-bb56-3b0bb99ca8fc",
       "target_ref": "vulnerability--99f8b9a6-09f6-55bc-9310-dc6f5cf0f97e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c9a9f3ff-5b73-5ef3-97bb-f7ca687fd669",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--1901df52-7681-5376-aef7-d97144ba3425",
+      "target_ref": "vulnerability--c7bab0ba-90c8-5fc5-b4b4-6d317c46efde"
     },
     {
       "type": "relationship",
@@ -201208,6 +201252,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--10d372ec-5de5-5289-bf7b-61ea2dc2e3fe",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T10:01:22.000Z",
+      "modified": "2026-12-01T10:01:22.000Z",
+      "name": "websocket-driver: Memory exhaustion denial-of-service (CVE-2026-140002)",
+      "description": "## Overview\n\nwebsocket-driver, a WebSocket protocol handler, contains a vulnerability (CVE-2026-140002) that allows an unauthenticated remote attacker to trigger memory exhaustion and a denial-of-service condition. When the driver receives a WebSocket close frame, it stops parsing input but continues to buffer incoming data sent by a half-open TCP client. This allows an attacker to stream data indefinitely, eventually causing the server to crash due to memory exhaustion. This issue is resolved in version 0.8.1.\n\n## Impact\n\nSuccessful exploitation allows an unauthenticated remote attacker to crash the affected server, resulting in a denial-of-service. The vulnerability has a CVSS v3.1 base score of 7.5.\n\n## Recommendation\n\n* Upgrade the websocket-driver-node package to version 0.8.1 or later to remediate the vulnerability.\n* If an immediate upgrade is not possible, implement network-level monitoring to detect and block persistent connections that continue sending data after a WebSocket close frame has been initiated by the client.",
+      "published": "2026-12-01T10:01:22.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1901df52-7681-5376-aef7-d97144ba3425",
+        "vulnerability--c7bab0ba-90c8-5fc5-b4b4-6d317c46efde"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-websocket-driver-dos-cve-2026-140002",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-websocket-driver-dos-cve-2026-140002/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-140002"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140002"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-websocket-driver-dos-cve-2026-140002",
+      "x_craftedsignal_event_id": "brief-2026-12-01-websocket-driver-dos-cve-2026-140002",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-websocket-driver-dos-cve-2026-140002/",
+      "x_craftedsignal_activity_at": "2026-12-01T10:01:22.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--10d43ff5-3dd3-5d0f-80f7-f7f0e6ab07df",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T20:29:36.000Z",
@@ -250621,52 +250709,6 @@
       },
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_epss_max": 0.00272,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--4b6cb576-d2c1-5892-935b-a4e0c4b911df",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T09:58:38.000Z",
-      "modified": "2026-11-01T09:58:38.000Z",
-      "name": "Apache HTTP Server: TLS 1.3 Session Resumption Authentication Bypass (CVE-2025-23048)",
-      "description": "## Overview\nApache HTTP Server versions 2.4.35 through 2.4.62 are vulnerable to a client certificate authentication bypass (CVE-2025-23048) when TLS 1.3 session resumption is enabled. The vulnerability occurs because the server may incorrectly reuse a session established on one virtual host (vhost1) for a different virtual host (vhost2) that requires a distinct client CA certificate. This allows an attacker possessing a valid certificate for vhost1 to access protected resources on vhost2 without providing a certificate trusted by vhost2.\n\n## Attack Chain\n1. Attacker identifies two virtual hosts on a target Apache server configured with differing `SSLCACertificateFile` directives.\n2. Attacker performs a full TLS 1.3 handshake with the first virtual host using a valid client certificate trusted by that specific host.\n3. The Apache server accepts the handshake and issues a session ticket.\n4. Attacker captures the session ticket or maintains the session state.\n5. Attacker initiates a connection to the second virtual host (vhost2) requesting a restricted path.\n6. Attacker uses the session ticket from vhost1 to resume the TLS session on vhost2.\n7. Apache incorrectly validates the resumed session, bypassing the client certificate check required for vhost2.\n8. Attacker gains unauthorized access to protected resources on vhost2.\n\n## Recommendation\n- Upgrade Apache HTTP Server to version 2.4.64 or later to address the vulnerability.\n- If upgrading is not immediately possible, set `SSLStrictSNIVHostCheck on` within the virtual host configuration for all TLS 1.3 enabled hosts that rely on distinct client certificate authorities. This setting prevents cross-SNI session resumption and mitigates the bypass.\n",
-      "published": "2026-11-01T09:58:38.000Z",
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--e9ffedb1-cc6e-5064-9bba-1e8ef9e2d0c6",
-        "vulnerability--cd4f7263-d577-5b40-9f89-76dcc240e75a"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-01-cve-2025-23048",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-cve-2025-23048/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-ABSHOLI7LY-CVE-2025-23048-POC"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-ABSHOLI7LY-CVE-2025-23048-POC\u0026utm_source=rss\u0026utm_medium=rss"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-01-cve-2025-23048",
-      "x_craftedsignal_event_id": "brief-2026-11-01-cve-2025-23048",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-cve-2025-23048/",
-      "x_craftedsignal_activity_at": "2026-11-01T09:58:38.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.1,
-      "x_craftedsignal_epss_max": 0.0104,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -303792,6 +303834,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--8fb4b66b-af2c-5335-9c5c-1e4692aac19b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T10:01:34.000Z",
+      "modified": "2026-12-01T10:01:34.000Z",
+      "name": "websocket-driver: Parser message duplication and crash (CVE-2026-140004)",
+      "description": "## Overview\nwebsocket-driver, a WebSocket protocol handler, is vulnerable to a flaw in its draft75 and draft76 message parser. The issue occurs when the library processes a specifically crafted short byte sequence, allowing an unauthenticated remote attacker to trigger message duplication or a process crash. This vulnerability is fixed in version 0.8.0.\n\n## Impact\nAn unauthenticated remote attacker can trigger a denial-of-service condition by forcing the server process to crash, or cause potential logic errors through message duplication. The vulnerability carries a CVSS v3.1 base score of 9.1.\n\n## Recommendation\n- Upgrade websocket-driver to version 0.8.0 or later to remediate the vulnerability.\n- Audit legacy WebSocket implementations that rely on draft75 or draft76 parsing protocols.",
+      "published": "2026-12-01T10:01:34.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f227d6b9-b4b9-5232-bea7-d1900db4297b",
+        "vulnerability--f4e25686-7a03-5406-9775-255913c61092"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-websocket-driver-parser-bug-cve-2026-140004",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-websocket-driver-parser-bug-cve-2026-140004/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-140004"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140004"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-websocket-driver-parser-bug-cve-2026-140004",
+      "x_craftedsignal_event_id": "brief-2026-12-01-websocket-driver-parser-bug-cve-2026-140004",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-websocket-driver-parser-bug-cve-2026-140004/",
+      "x_craftedsignal_activity_at": "2026-12-01T10:01:34.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--8fb916b4-c438-57bb-869c-a1db97bb62b0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T20:01:46.000Z",
@@ -306544,6 +306630,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--92e714fe-2b45-57db-8e79-8e8c7d058d8a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T10:01:16.000Z",
+      "modified": "2026-12-01T10:01:16.000Z",
+      "name": "faye: websocket-driver-node heap memory exhaustion denial of service (CVE-2026-140001)",
+      "description": "## Overview\n\nfaye websocket-driver-node is a WebSocket protocol handler with pluggable input and output. The library is affected by a heap memory exhaustion vulnerability (CVE-2026-140001) resulting from improper handling of fragmented message buffers. An unauthenticated remote client can keep a message unfinished while sending an indefinite stream of zero-length continuation frames. The fragmented-message buffer stores these frames until a final fragment arrives, causing the fragment array to grow until the Node.js process exhausts heap memory and crashes. This vulnerability is addressed in version 0.8.1.\n\n## Impact\n\nSuccessful exploitation results in a denial-of-service condition, where the Node.js process crashes due to heap memory exhaustion. The vulnerability allows for unauthenticated, remote exploitation with low attack complexity.\n\n## Recommendation\n\n- Update faye websocket-driver-node to version 0.8.1 or later to remediate the vulnerability.",
+      "published": "2026-12-01T10:01:16.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1901df52-7681-5376-aef7-d97144ba3425",
+        "vulnerability--204255eb-ac12-59d4-9a0b-f1188ae9c025"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-websocket-driver-dos-cve-2026-140001",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-websocket-driver-dos-cve-2026-140001/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-140001"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140001"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-websocket-driver-dos-cve-2026-140001",
+      "x_craftedsignal_event_id": "brief-2026-12-01-websocket-driver-dos-cve-2026-140001",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-websocket-driver-dos-cve-2026-140001/",
+      "x_craftedsignal_activity_at": "2026-12-01T10:01:16.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -349044,6 +349174,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--c7ef3884-12a5-54fc-bec5-1a1d9630d1e5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T10:01:45.000Z",
+      "modified": "2026-12-01T10:01:45.000Z",
+      "name": "ws: Denial of service in WebSocket client and server (CVE-2026-140009)",
+      "description": "## Overview\nThe ws Node.js library for WebSockets is vulnerable to a denial-of-service condition where a malicious peer can exhaust process memory by sending continuous Ping frames while ceasing read operations. This causes the library to queue an unbounded number of automatic Pong responses, eventually leading to application termination. The issue is fixed in versions 5.2.8, 6.2.7, 7.5.14, and 8.23.0.\n\n## Impact\nExploitation can lead to application termination due to memory exhaustion, resulting in a denial of service for any service relying on the affected ws library.\n\n## Recommendation\n- Upgrade to one of the following fixed versions of ws: 5.2.8, 6.2.7, 7.5.14, or 8.23.0.\n- If patching is not immediately feasible, disable the autoPong feature in the ws configuration if available.\n- Implement rate limiting on incoming WebSocket frames in combination with heartbeats to mitigate potential exploitation.",
+      "published": "2026-12-01T10:01:45.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1772b403-531f-516c-9382-5b1489cd55a3",
+        "vulnerability--a964f4a3-42d7-5e31-b788-3a37857a5157"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-ws-denial-of-service-cve-2026-140009",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-ws-denial-of-service-cve-2026-140009/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-140009"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140009"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-ws-denial-of-service-cve-2026-140009",
+      "x_craftedsignal_event_id": "brief-2026-12-01-ws-denial-of-service-cve-2026-140009",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ws-denial-of-service-cve-2026-140009/",
+      "x_craftedsignal_activity_at": "2026-12-01T10:01:45.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--c7f3e189-465f-5fab-8b9b-9389d6fbd7eb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-04T00:24:25.000Z",
@@ -373731,6 +373905,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e65edabb-c2fc-5fa2-ad6f-12b6432c1fbd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T10:01:28.000Z",
+      "modified": "2026-12-01T10:01:28.000Z",
+      "name": "Faye: websocket-driver-node Denial of Service (CVE-2026-140003)",
+      "description": "## Overview\n\nThe Faye websocket-driver-node library (versions prior to 0.8.0) is vulnerable to a remote denial of service. The vulnerability exists within the draft76 handshake parser, which incorrectly handles integer derivation from the 'Sec-WebSocket-Key1' and 'Sec-WebSocket-Key2' headers. An unauthenticated attacker can supply keys that result in values exceeding 32-bit limits, triggering a Buffer range exception that causes the Node.js process to crash on Node.js versions v22 and below.\n\n## Impact\n\nSuccessful exploitation results in an immediate, unauthenticated denial of service (process crash) on the application running the affected library.\n\n## Recommendation\n\nUpgrade websocket-driver-node to version 0.8.0 or later to resolve the vulnerability. Teams should inventory applications using this library and verify the version of Node.js in use to confirm susceptibility.",
+      "published": "2026-12-01T10:01:28.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f227d6b9-b4b9-5232-bea7-d1900db4297b",
+        "vulnerability--a537464b-32b2-5a83-aa60-0dd6596036d9"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-websocket-driver-denial-of-service-cve-2026-140003",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-websocket-driver-denial-of-service-cve-2026-140003/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-140003"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140003"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-websocket-driver-denial-of-service-cve-2026-140003",
+      "x_craftedsignal_event_id": "brief-2026-12-01-websocket-driver-denial-of-service-cve-2026-140003",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-websocket-driver-denial-of-service-cve-2026-140003/",
+      "x_craftedsignal_activity_at": "2026-12-01T10:01:28.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e66051cc-c9c1-5a37-b229-7148eefdf3c5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-18T16:37:50.000Z",
@@ -373957,6 +374175,50 @@
       "x_craftedsignal_revision": 1,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-supergateway-dos-cve-2026-131857/",
       "x_craftedsignal_activity_at": "2026-11-18T02:31:45.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e6d323df-8219-5e26-860f-5cde4655f5c0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T10:01:39.000Z",
+      "modified": "2026-12-01T10:01:39.000Z",
+      "name": "websocket-driver: Denial of Service via malicious pong payload (CVE-2026-140005)",
+      "description": "## Overview\n\nwebsocket-driver is a WebSocket protocol handler with pluggable input and output. A vulnerability exists in the way the library handles pong payloads, which are used directly as property names in an ordinary JavaScript callback object. An unauthenticated remote peer can send a pong payload (such as \"__proto__\" or \"hasOwnProperty\") that selects an inherited Object property, causing the driver to attempt to call a non-callback value or an unbound built-in method. This behavior leads to a process crash on Node.js v22 and earlier.\n\n## Impact\n\nSuccessful exploitation results in a denial-of-service condition by crashing the Node.js process hosting the affected application. The vulnerability is rated with a CVSS 3.1 base score of 7.5.\n\n## Recommendation\n\n- Update the websocket-driver-node dependency to version 0.8.0 or later to include the fix.\n- Monitor server-side logs for unexpected Node.js process crashes or exceptions related to property access errors within the websocket-driver library.",
+      "published": "2026-12-01T10:01:39.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f227d6b9-b4b9-5232-bea7-d1900db4297b",
+        "vulnerability--6f1f9e5f-6cb1-5ad5-9047-f135ea4f1b15"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-websocket-driver-dos-cve-2026-140005",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-websocket-driver-dos-cve-2026-140005/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-140005"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140005"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-websocket-driver-dos-cve-2026-140005",
+      "x_craftedsignal_event_id": "brief-2026-12-01-websocket-driver-dos-cve-2026-140005",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-websocket-driver-dos-cve-2026-140005/",
+      "x_craftedsignal_activity_at": "2026-12-01T10:01:39.000Z",
       "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -397188,6 +397450,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--1772b403-531f-516c-9382-5b1489cd55a3",
+      "name": "ws (5.2.8, 6.2.7, 7.5.14, 8.23.0)",
+      "vendor": "ws"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--177575ea-e607-5836-bce9-c25e31b725c4",
       "name": "phpMyFAQ (4.2.0-alpha, \u003c 4.2.0-RC.2)",
       "vendor": "phpMyFAQ"
@@ -397349,6 +397618,13 @@
       "id": "software--18fe30a4-f5e2-5f5c-b305-eb53d800f113",
       "name": "BIG-IP (21.1.0 \u003c 21.1.0.3)",
       "vendor": "F5"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--1901df52-7681-5376-aef7-d97144ba3425",
+      "name": "websocket-driver-node (\u003c 0.8.1)",
+      "vendor": "faye"
     },
     {
       "type": "software",
@@ -423246,13 +423522,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--e9ffedb1-cc6e-5064-9bba-1e8ef9e2d0c6",
-      "name": "Apache HTTP Server (2.4.35-2.4.62)",
-      "vendor": "Apache"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--ea048541-d99c-5fed-9e8b-7096c1066884",
       "name": "SIMATIC Management Console (\u003c V9.1 SP1 Upd8)",
       "vendor": "Siemens"
@@ -424340,6 +424609,13 @@
       "id": "software--f2262750-89a7-5289-8e58-c60687ee7b9c",
       "name": "App Connect Operator",
       "vendor": "IBM"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--f227d6b9-b4b9-5232-bea7-d1900db4297b",
+      "name": "websocket-driver-node (\u003c 0.8.0)",
+      "vendor": "faye"
     },
     {
       "type": "software",
@@ -437507,6 +437783,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-137064",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137064"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--204255eb-ac12-59d4-9a0b-f1188ae9c025",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-140001",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-140001",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140001"
         }
       ]
     },
@@ -463417,6 +463709,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--6f1f9e5f-6cb1-5ad5-9047-f135ea4f1b15",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-140005",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-140005",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140005"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--6f2603ac-8c7e-558b-baab-39f1dc321194",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -483049,6 +483357,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--a537464b-32b2-5a83-aa60-0dd6596036d9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-140003",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-140003",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140003"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--a5389f23-876f-5090-bd14-a982393abd75",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -484547,6 +484871,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-92248",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92248"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--a964f4a3-42d7-5e31-b788-3a37857a5157",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-140009",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-140009",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140009"
         }
       ]
     },
@@ -495049,6 +495389,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--c7bab0ba-90c8-5fc5-b4b4-6d317c46efde",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-140002",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-140002",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140002"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--c7c0abaf-6a30-5e31-b452-c746140f5f2c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -496851,22 +497207,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-118115",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118115"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--cd4f7263-d577-5b40-9f89-76dcc240e75a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2025-23048",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2025-23048",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-23048"
         }
       ]
     },
@@ -510787,6 +511127,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-77367",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77367"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f4e25686-7a03-5406-9775-255913c61092",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-140004",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-140004",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140004"
         }
       ]
     },
