@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--dfc96fb9-0a95-536d-914d-18eb84575ea8",
+  "id": "bundle--bf954532-95fc-52c2-a77c-ab6792bf49c0",
   "objects": [
     {
       "type": "attack-pattern",
@@ -819,6 +819,28 @@
       "relationship_type": "has",
       "source_ref": "software--b60a788d-58e5-58e9-9d06-0a6749db61bd",
       "target_ref": "vulnerability--41ba93c3-ae5d-5233-8b3c-8d42a00cc06d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3bdb684c-d5cb-58ab-aa2b-edd522ecbbce",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T10:01:59.000Z",
+      "modified": "2026-12-01T10:01:59.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--6d23f078-fdd0-58ad-8c6e-051d76159ff7",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4072cb6a-093a-58ba-9fde-3e42d4dd7803",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d1fcb29d-94f7-53db-b4e1-63a1583daf5d",
+      "target_ref": "vulnerability--a6cd2c24-bbe5-5350-a1d6-b796b844f1d2"
     },
     {
       "type": "relationship",
@@ -3441,6 +3463,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--6d23f078-fdd0-58ad-8c6e-051d76159ff7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T10:01:59.000Z",
+      "modified": "2026-12-01T10:01:59.000Z",
+      "name": "faye: websocket-driver remote denial of service (CVE-2026-140015)",
+      "description": "## Overview\n\nThe faye websocket-driver library (prior to version 0.9.1) contains an uncontrolled resource consumption vulnerability. When the library is configured to pipe socket bytes, it continues to add data to an internal buffer even after a WebSocket close frame has been processed. Because TCP allows a peer to maintain a half-open connection while continuing to transmit data, an attacker can exploit this behavior to cause the internal buffer to grow indefinitely, resulting in memory exhaustion and a process crash.\n\n## Impact\n\nAn unauthenticated remote attacker can force a denial-of-service (DoS) condition by crashing the application or server process, impacting availability.\n\n## Recommendation\n\nUpgrade websocket-driver to version 0.9.1 or later to address the vulnerability. If immediate patching is not possible, review server architecture to ensure that socket buffers are properly managed or closed upon receipt of a WebSocket close event.",
+      "published": "2026-12-01T10:01:59.000Z",
+      "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--d1fcb29d-94f7-53db-b4e1-63a1583daf5d",
+        "vulnerability--a6cd2c24-bbe5-5350-a1d6-b796b844f1d2"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-websocket-driver-memory-exhaustion-cve-2026-140015",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-websocket-driver-memory-exhaustion-cve-2026-140015/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-140015"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140015"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-websocket-driver-memory-exhaustion-cve-2026-140015",
+      "x_craftedsignal_event_id": "brief-2026-12-01-websocket-driver-memory-exhaustion-cve-2026-140015",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-websocket-driver-memory-exhaustion-cve-2026-140015/",
+      "x_craftedsignal_activity_at": "2026-12-01T10:01:59.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--6ee4874c-2396-538a-904a-dd301e63c56c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:51:53.000Z",
@@ -5415,6 +5481,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--d1fcb29d-94f7-53db-b4e1-63a1583daf5d",
+      "name": "websocket-driver-ruby (\u003c 0.9.1)",
+      "vendor": "faye"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--d661d1c7-6a7d-5b4a-ae84-61f00d58dfb0",
       "name": "WP Remote Users Sync (\u003c= 2.3.0)",
       "vendor": "frogerme"
@@ -6014,6 +6087,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-140003",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140003"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--a6cd2c24-bbe5-5350-a1d6-b796b844f1d2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-140015",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-140015",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140015"
         }
       ]
     },
