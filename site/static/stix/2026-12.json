@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--925cb231-8c83-5406-9d3a-b60db8ff6df5",
+  "id": "bundle--da1f9098-8b8e-57e9-9c37-e4be4f80a620",
   "objects": [
     {
       "type": "attack-pattern",
@@ -580,6 +580,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--01135ee2-6af2-51f2-931b-d74cd7c28d6a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b85cb592-050d-58c9-ac1a-5c0413c57722",
+      "target_ref": "vulnerability--069a41ef-76d5-5e37-a8a5-88810420384e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--024a0096-8b0d-5859-ac48-3505734dc769",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -888,6 +899,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--1aeea4d9-2888-5d89-9dcd-963235677d71",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
+      "target_ref": "vulnerability--f457c478-8d31-5ae7-b11d-20d527a9cccb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--1bc7cc6b-6155-5c44-8fd8-f0765aa2307b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -1060,6 +1082,17 @@
       "relationship_type": "uses",
       "source_ref": "report--9981b331-05ca-501f-9bd9-5c5e212116fc",
       "target_ref": "attack-pattern--942c509a-a6cb-5ec1-bdbc-488dbadf021d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--29390576-68eb-54ee-86fa-1a819d639285",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:25:11.000Z",
+      "modified": "2026-12-01T11:25:11.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--8a028394-c7f3-554d-a2b1-1e703cc667bd",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -1361,6 +1394,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--495839c6-bd63-5fe0-844b-050f0ba4e6ff",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
+      "target_ref": "vulnerability--646cb457-0d1e-5eb9-bab2-7b875d271ab6"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--4bb28819-4ffd-5b4d-a543-fc752097a63b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -1379,6 +1423,17 @@
       "relationship_type": "has",
       "source_ref": "software--4b606a55-f7c9-599c-ac2f-57cd673950f4",
       "target_ref": "vulnerability--8cd426db-b2a4-5da1-a76a-054b247b53ed"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4c9abc2b-f923-5976-a72d-799cbc8f731e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
+      "target_ref": "vulnerability--760cee61-82df-58a2-a2bd-c929e9d0f00d"
     },
     {
       "type": "relationship",
@@ -1427,6 +1482,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--53296f08-37c4-5838-9f29-1d8f41d4684d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a3ee4496-058d-5119-940c-a5d47f0a5577",
+      "target_ref": "vulnerability--d57c95d0-ca25-5768-9232-d9ece09c25f4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--533ce3a0-ffd1-5766-9565-ae09c5506e5e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:22:08.000Z",
@@ -1434,6 +1500,17 @@
       "relationship_type": "uses",
       "source_ref": "report--1e7ffe60-b517-5f59-b34f-8c7cfa66c707",
       "target_ref": "attack-pattern--8fc56897-9604-585d-b9ba-92e6c29d47c9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--53d58726-6f3c-571e-b653-7f4accc02de1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ab64afc3-318f-5f66-9b2c-6218d1fdd0dd",
+      "target_ref": "vulnerability--963cab6c-15f4-503d-ba42-ed75d75d2706"
     },
     {
       "type": "relationship",
@@ -1544,6 +1621,17 @@
       "relationship_type": "has",
       "source_ref": "software--9e6befbf-fc0d-5a50-b111-97856c9a2381",
       "target_ref": "vulnerability--ef331c7f-2dc8-5643-9478-6ffe8e6e8d45"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5d8d037e-1297-5e78-a027-4265a2ee3b1c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:27:12.000Z",
+      "modified": "2026-12-01T11:27:12.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--75e1c8d4-980f-52a0-8e4c-a9535512e427",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -2043,6 +2131,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--84ce29e9-9e15-5bb2-8994-2a577436a3b5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e050512b-12be-5528-974f-e45d03661643",
+      "target_ref": "vulnerability--88adc761-bedb-5c67-b86c-cf8e635e50b1"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--84fb001c-b8cc-5dcd-9ac4-9550198cf542",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:46:18.000Z",
@@ -2127,6 +2226,17 @@
       "relationship_type": "uses",
       "source_ref": "report--fec6d0f7-382a-54ea-bbb0-8edfbc19e859",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8e623088-0cc6-5202-a4a3-a19fdef3f01b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
+      "target_ref": "vulnerability--00709869-f9c4-51a5-9e8e-092ecafae68f"
     },
     {
       "type": "relationship",
@@ -2406,6 +2516,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--aa7548e2-2c2a-5c51-aba6-cb13818d648a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--9e21660a-6943-5194-9a72-eb5347e5c2b4",
+      "target_ref": "vulnerability--94b2358d-6479-5c00-8d8b-2a28d6ef6387"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--ab00c75a-d5e0-5bda-b1a5-4ab70e7b476d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2670,6 +2791,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--bede9b03-6cbe-51ae-a356-6859dd7459b8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--32cc858b-2270-55d4-89be-2c79255556f5",
+      "target_ref": "vulnerability--69e7558a-52a4-5a99-a49a-d770c6a9769c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--bedfdfd9-6c67-5081-a161-80fb831cd2b8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:52:28.000Z",
@@ -2688,6 +2820,17 @@
       "relationship_type": "uses",
       "source_ref": "report--1e7ffe60-b517-5f59-b34f-8c7cfa66c707",
       "target_ref": "attack-pattern--a5740393-cbb7-519d-96a3-ea93fe91d681"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--bf2ba7f3-bbc9-5719-9d5f-d2f84cd9178c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--32cc858b-2270-55d4-89be-2c79255556f5",
+      "target_ref": "vulnerability--8ee4baeb-4ed0-503d-ae95-d89c987477c0"
     },
     {
       "type": "relationship",
@@ -3022,6 +3165,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--deb1e838-1402-503d-a21f-f3d4b325b090",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--6a296ca6-6024-5778-8410-6ea7f8505fe0",
+      "target_ref": "vulnerability--ebbe215f-49db-5ef3-8f71-88f3d18b067a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--df45922b-fe18-53f9-aeea-efb7d7c312c2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -3172,6 +3326,17 @@
       "relationship_type": "has",
       "source_ref": "software--2268003f-6f7a-586a-8735-ac2cc31516f8",
       "target_ref": "vulnerability--f77a614b-72d2-59a7-9e21-7dbb6d543c4f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--eaa75355-e0a4-5dd3-b0ea-d5676c3e2976",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--32cc858b-2270-55d4-89be-2c79255556f5",
+      "target_ref": "vulnerability--e5dd5e2b-2c71-5e3d-b51d-b14a2a4adb08"
     },
     {
       "type": "relationship",
@@ -4578,6 +4743,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--313a2788-9568-5b37-afd1-fd2d7bffbc5d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:26:13.000Z",
+      "modified": "2026-12-01T11:26:13.000Z",
+      "name": "Linux Kernel: BPF instruction patching logic error (CVE-2026-139623)",
+      "description": "## Overview\n\nA vulnerability exists in the Linux kernel BPF subsystem due to a flaw in `bpf_adj_branches()`. When the kernel performs instruction patching - specifically within `bpf_do_misc_fixups()` or `bpf_convert_ctx_accesses()` - it copies instructions without correctly adjusting pc-relative jump, call, or ld_imm64 targets. \n\n## Attack Chain\n\nUnprivileged loading of the SOCKET_FILTER program requires `kernel.unprivileged_bpf_disabled=0`. When enabled, the attacker writes instructions where a mis-targeted jump is deterministic. The verifier's rewrite in `bpf_convert_ctx_accesses` or `bpf_do_misc_fixups` leaves the copied jump or call offset unadjusted. The backward jump can land at an incorrect target, skipping instructions the verifier assumed had run, which facilitates type confusion.\n\n## Impact\n\nThe verifier bypass allows an unprivileged user to perform arbitrary kernel memory reads and writes, potentially facilitating privilege escalation. Misaligned jump targets may also cause kernel crashes or panics.\n\n## Recommendation\n\nAs the provided evidence specifies git commit-based fixes rather than standard versioned releases, consult your distribution's security advisory portal for the specific package updates that include the fix for CVE-2026-139623.",
+      "published": "2026-12-01T11:26:13.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--32cc858b-2270-55d4-89be-2c79255556f5",
+        "vulnerability--8ee4baeb-4ed0-503d-ae95-d89c987477c0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-linux-kernel-bpf-insn-patching-cve-2026-139623",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-bpf-insn-patching-cve-2026-139623/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-139623"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139623"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-linux-kernel-bpf-insn-patching-cve-2026-139623",
+      "x_craftedsignal_event_id": "brief-2026-12-01-linux-kernel-bpf-insn-patching-cve-2026-139623",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-bpf-insn-patching-cve-2026-139623/",
+      "x_craftedsignal_activity_at": "2026-12-01T11:26:13.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--336d0338-bb07-5a1f-97e9-10af5d4cb15a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:43:08.000Z",
@@ -5065,6 +5274,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--48c9d88a-31e9-5314-af63-5f6fd48ec933",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:27:44.000Z",
+      "modified": "2026-12-01T11:27:44.000Z",
+      "name": "Linux Kernel: ath11k Wi-Fi driver use-after-free (CVE-2026-139739)",
+      "description": "## Overview\n\nA locking vulnerability exists in the Linux kernel ath11k Wi-Fi driver function ath11k_dp_rx_tid_del_func(). The driver incorrectly iterates over a command cache list while dropping and re-acquiring the reo_cmd_lock during the iteration process. This pattern allows concurrent threads to modify the list during the iteration, which can lead to use-after-free, double-free, or memory corruption. The issue results in a kernel oops and subsequent denial of service (AP crash).\n\n## Impact\n\nSuccessful exploitation of this race condition results in a kernel panic ('Unable to handle kernel paging request'), causing an immediate denial of service for the affected access point. The vulnerability affects kernel memory stability and can involve reading or writing to freed heap memory.\n\n## Recommendation\n\n- Update Linux kernel environments to a version that includes the fix for CVE-2026-139739. As of the current advisory, identify your kernel version branch and consult the official Linux kernel stable tree for the specific commit or patched release matching your distribution.\n- Monitor kernel dmesg logs for 'Unable to handle kernel paging request' errors occurring within the ath11k_dp_rx_tid_del_func call stack, which may indicate attempted or accidental exploitation of this flaw.",
+      "published": "2026-12-01T11:27:44.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
+        "vulnerability--646cb457-0d1e-5eb9-bab2-7b875d271ab6"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-linux-kernel-ath11k-race-condition-cve-2026-139739",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-ath11k-race-condition-cve-2026-139739/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-139739"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139739"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-linux-kernel-ath11k-race-condition-cve-2026-139739",
+      "x_craftedsignal_event_id": "brief-2026-12-01-linux-kernel-ath11k-race-condition-cve-2026-139739",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-ath11k-race-condition-cve-2026-139739/",
+      "x_craftedsignal_activity_at": "2026-12-01T11:27:44.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--497f74e3-a139-5408-8e8e-2928517f4074",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:46:13.000Z",
@@ -5237,6 +5490,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.7,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4f352c40-2dac-5518-9066-0a3af8e72c30",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:26:43.000Z",
+      "modified": "2026-12-01T11:26:43.000Z",
+      "name": "Linux kernel: sh-sci serial driver use-after-free (CVE-2026-139637)",
+      "description": "## Overview\n\nA vulnerability exists in the Linux kernel sh-sci serial driver where `sci_probe_single()` registers a UART port before creating RX FIFO tuning attributes. If `device_create_file()` fails during the creation of these attributes, the kernel returns an error without unregistering the previously registered UART port. This results in device-managed resources being released while the port remains registered in the serial core, creating an opportunity for a use-after-free condition.\n\n## Impact\n\nLocal attackers with access to the `dialout` group can interact with the orphaned `/dev/ttySCn` character device. By performing `open()` or `ioctl()` calls, an attacker can access freed memory (specifically `sci_port-\u003eclks`, `sp-\u003ecfg`, and `sp-\u003egpios` objects). This can lead to kernel-mode control-flow hijacking through indirect call steering or kernel crashes (Denial of Service). The issue is confined to the kernel and does not cross security boundaries like VMs or sandboxes.\n\n## Recommendation\n\nUsers should monitor kernel updates from their respective distributions and apply patches that implement proper UART unregistration during `sci_probe()` failures. Verification of the fix requires ensuring the kernel code correctly calls unregistration sequences prior to returning error codes in the `sci_probe_single()` failure path.",
+      "published": "2026-12-01T11:26:43.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
+        "vulnerability--f457c478-8d31-5ae7-b11d-20d527a9cccb"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-linux-kernel-serial-uaf-cve-2026-139637",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-serial-uaf-cve-2026-139637/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-139637"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139637"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-linux-kernel-serial-uaf-cve-2026-139637",
+      "x_craftedsignal_event_id": "brief-2026-12-01-linux-kernel-serial-uaf-cve-2026-139637",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-serial-uaf-cve-2026-139637/",
+      "x_craftedsignal_activity_at": "2026-12-01T11:26:43.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -5560,6 +5857,56 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--57f3d519-614c-58ce-8259-0e0fbff08a98",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:27:32.000Z",
+      "modified": "2026-12-01T11:27:32.000Z",
+      "name": "Linux Kernel: ath12k driver DMA memory corruption (CVE-2026-139738)",
+      "description": "## Overview\nA memory management flaw exists in the Linux kernel ath12k driver within the DMA unwind logic for extended MSDU descriptors. When an extended MSDU descriptor is utilized, the driver overwrites internal state variables used for memory mapping tracking. If TCL ring allocation subsequently fails, the error handling path incorrectly uses these overwritten variables. This results in the extended descriptor address being unmapped twice, while the original MSDU mapping remains active, leading to potential IOVA cache corruption.\n\n## Impact\nThe vulnerability can lead to kernel memory corruption, including IOVA cache corruption, IOMMU faults, and system panics when 'panic_on_warn' is enabled. Impact is bounded to the kernel's own DMA/IOVA bookkeeping and memory reachable by the WiFi device; no guest/host boundary is crossed.\n\n## Recommendation\nCheck the installed kernel against current vendor guidance regarding the identified git commit fixes for CVE-2026-139738.",
+      "published": "2026-12-01T11:27:32.000Z",
+      "labels": [
+        "ath12k",
+        "cve-2026-139738",
+        "kernel",
+        "wifi"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--32cc858b-2270-55d4-89be-2c79255556f5",
+        "vulnerability--69e7558a-52a4-5a99-a49a-d770c6a9769c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-linux-ath12k-dma-unwind-cve-2026-139738",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-ath12k-dma-unwind-cve-2026-139738/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-139738"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139738"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-linux-ath12k-dma-unwind-cve-2026-139738",
+      "x_craftedsignal_event_id": "brief-2026-12-01-linux-ath12k-dma-unwind-cve-2026-139738",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-ath12k-dma-unwind-cve-2026-139738/",
+      "x_craftedsignal_activity_at": "2026-12-01T11:27:32.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -6064,6 +6411,46 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--68f0563f-acdb-5870-ba30-059023f6e114",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:26:51.000Z",
+      "modified": "2026-12-01T11:26:51.000Z",
+      "name": "Linux Kernel: Reference counting vulnerability in NOMMU __get_user_pages_locked (CVE-2026-139657)",
+      "description": "## Overview\n\nA reference counting vulnerability exists in the Linux kernel's !CONFIG_MMU implementation of __get_user_pages_locked(), which occurs when FOLL_PIN flags are used. The implementation improperly handles reference counts, where pin operations increment the count by 1 while unpin operations subtract 1024 (GUP_PIN_COUNTING_BIAS). This asymmetry allows local users to trigger premature page freeing and subsequent use-after-free conditions, enabling corruption of kernel-owned data through stale mappings in environments lacking MMU hardware support.\n\n## Impact\n\nSuccessful exploitation can lead to kernel-level memory corruption, potential system crashes (oops/panic), and arbitrary memory access within the same kernel execution context. Exploitation is limited to platforms compiled with CONFIG_MMU=n, such as CPU_V7M and RISCV_M_MODE architectures.\n\n## Recommendation\n\nIdentify systems running kernels with !CONFIG_MMU (typically embedded or specialized microcontrollers) and ensure they are patched against the upstream resolution in mm/gup. The resolution involves switching to try_grab_folio() to ensure symmetry between pin and unpin operations.",
+      "published": "2026-12-01T11:26:51.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--9e21660a-6943-5194-9a72-eb5347e5c2b4",
+        "vulnerability--94b2358d-6479-5c00-8d8b-2a28d6ef6387"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-linux-kernel-gup-vulnerability-cve-2026-139657",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-gup-vulnerability-cve-2026-139657/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139657"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-linux-kernel-gup-vulnerability-cve-2026-139657",
+      "x_craftedsignal_event_id": "brief-2026-12-01-linux-kernel-gup-vulnerability-cve-2026-139657",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-gup-vulnerability-cve-2026-139657/",
+      "x_craftedsignal_activity_at": "2026-12-01T11:26:51.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--6af71ce0-28bd-5228-afe4-31ca52eb541e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:48:27.000Z",
@@ -6471,6 +6858,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--75e1c8d4-980f-52a0-8e4c-a9535512e427",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:27:12.000Z",
+      "modified": "2026-12-01T11:27:12.000Z",
+      "name": "Linux Kernel: RSASSA-PKCS1 heap out-of-bounds write (CVE-2026-139706)",
+      "description": "## Overview\nA vulnerability in the Linux kernel crypto subsystem, specifically within the `rsassa_pkcs1_sign()` function, occurs because the implementation fails to validate the RSA modulus size before subtracting 11 bytes to account for PKCS#1 v1.5 padding. If an RSA modulus is shorter than 11 bytes, the subtraction wraps, causing a massive out-of-bounds memory write during the padding operation. An unprivileged local user can trigger this by providing a specially crafted RSA key and signature request via `keyctl`.\n\n## Impact\nSuccessful exploitation results in kernel heap memory corruption. The operation performs a `memset` of approximately 4 GiB of data, which typically results in an immediate kernel panic or system crash. The vulnerability is local and does not cross security boundaries such as virtual machines or IOMMU. The CVSS 3.1 base score is 7.0 (AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H).\n\n## Recommendation\nReview the Linux kernel source tree against the documented fix commits, specifically those identified as referencing the resolution for `crypto: rsassa-pkcs1 - reject undersized keys when signing`. Because specific fixed release versions for the broad Linux ecosystem are not provided in the primary evidence, verify the kernel branch and configuration against the upstream mainline patch. Ensure `PKCS8_PRIVATE_KEY_PARSER` is not unnecessarily enabled if not required for system operations.",
+      "published": "2026-12-01T11:27:12.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--ab64afc3-318f-5f66-9b2c-6218d1fdd0dd",
+        "vulnerability--963cab6c-15f4-503d-ba42-ed75d75d2706"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-linux-kernel-heap-overflow-cve-2026-139706",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-heap-overflow-cve-2026-139706/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-139706"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139706"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-linux-kernel-heap-overflow-cve-2026-139706",
+      "x_craftedsignal_event_id": "brief-2026-12-01-linux-kernel-heap-overflow-cve-2026-139706",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-heap-overflow-cve-2026-139706/",
+      "x_craftedsignal_activity_at": "2026-12-01T11:27:12.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--760d9d62-505d-5a61-905b-4593f9b92144",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:31:54.000Z",
@@ -6677,6 +7109,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.4,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7bd76ed6-d2ca-5ac6-ac01-f87f802daa58",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:25:18.000Z",
+      "modified": "2026-12-01T11:25:18.000Z",
+      "name": "Linux kernel: EFA driver race condition (CVE-2026-139414)",
+      "description": "## Overview\nA race condition exists in the Linux kernel's RDMA/efa driver between admin command timeouts and interrupt handler completions. The vulnerability arises due to insufficient synchronization when a command times out, allowing the completion handler to write into an invalidated context or allowing the waiter to proceed with uninitialized stack data.\n\n## Impact\nSuccessful exploitation can result in local memory corruption, leakage of sensitive stack data, or a kernel panic. The vulnerability specifically affects users able to open the uverbs device (typically 0666 permissions) to issue commands like CREATE_QP or REG_MR. The attacker does not need to be a privileged user to interact with the device.",
+      "published": "2026-12-01T11:25:18.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--e050512b-12be-5528-974f-e45d03661643",
+        "vulnerability--88adc761-bedb-5c67-b86c-cf8e635e50b1"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-linux-efa-race-condition-cve-2026-139414",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-efa-race-condition-cve-2026-139414/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-139414"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139414"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-linux-efa-race-condition-cve-2026-139414",
+      "x_craftedsignal_event_id": "brief-2026-12-01-linux-efa-race-condition-cve-2026-139414",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-efa-race-condition-cve-2026-139414/",
+      "x_craftedsignal_activity_at": "2026-12-01T11:25:18.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -6973,6 +7449,51 @@
       "x_craftedsignal_revision": 1,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-l2cap-race-condition-cve-2026-139085/",
       "x_craftedsignal_activity_at": "2026-12-01T11:00:14.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8a028394-c7f3-554d-a2b1-1e703cc667bd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:25:11.000Z",
+      "modified": "2026-12-01T11:25:11.000Z",
+      "name": "Linux Kernel: NVMe partition security bypass (CVE-2026-139400)",
+      "description": "## Overview\n\nThe Linux kernel nvme_user_cmd function incorrectly processes partition flags when handling NVME_IOCTL_IO_CMD on namespace block devices. By passing a value of 0 instead of the actual partition flags to nvme_cmd_allowed, the kernel fails to enforce partition boundaries. This allows an unprivileged user with access to a delegated partition to issue passthrough commands that access or modify sectors outside their authorized partition.\n\n## Impact\n\nSuccessful exploitation leads to local privilege escalation by enabling unauthorized access to data stored on other partitions within the same namespace. An attacker can read sensitive files, such as the host root filesystem, or overwrite system configuration and binary files to gain full control over the host. Arbitrary write, write zero, or write uncorrectable operations can also destroy the partition table, resulting in a denial-of-service condition.\n\n## Recommendation\n\nVerify if your Linux kernel version is affected by checking against vendor-specific patch releases that address this issue. Ensure that access to delegated NVMe devices (e.g., via container device passthrough or udev rules) is restricted to only necessary users. As a precautionary measure, audit usage of ioctl access to block devices in environments where multiple tenants or untrusted users share access to NVMe hardware.",
+      "published": "2026-12-01T11:25:11.000Z",
+      "labels": [
+        "cve-2026-139400",
+        "privilege-escalation"
+      ],
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a3ee4496-058d-5119-940c-a5d47f0a5577",
+        "vulnerability--d57c95d0-ca25-5768-9232-d9ece09c25f4"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-linux-kernel-nvme-privilege-escalation-cve-2026-139400",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-nvme-privilege-escalation-cve-2026-139400/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139400"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-linux-kernel-nvme-privilege-escalation-cve-2026-139400",
+      "x_craftedsignal_event_id": "brief-2026-12-01-linux-kernel-nvme-privilege-escalation-cve-2026-139400",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-nvme-privilege-escalation-cve-2026-139400/",
+      "x_craftedsignal_activity_at": "2026-12-01T11:25:11.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -7539,6 +8060,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a0c93331-eb09-557a-962c-6f4f05df3d84",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:25:30.000Z",
+      "modified": "2026-12-01T11:25:30.000Z",
+      "name": "Linux Kernel: Use-after-free in Iris media driver (CVE-2026-139585)",
+      "description": "## Overview\nA use-after-free vulnerability exists in the Linux kernel Iris media driver. The issue arises in iris_get_instance() because the function does not take a reference to an instance before dropping core-\u003elock. Consequently, a threaded interrupt handler may attempt to access an instance while the userspace-driven iris_close() process is actively destroying the associated mutex and freeing the memory.\n\n## Impact\nThis vulnerability, rated with a CVSS v3.1 base score of 7.8, occurs when interacting with a /dev/videoN device node. The race condition involves the kernel processing VPU firmware messages via a threaded IRQ handler while the file descriptor is being closed, which leads to the handler operating on freed memory and a destroyed mutex.\n\n## Recommendation\nRemediation status is unknown based on the supplied source. Users are advised to monitor official Linux kernel security updates for the Iris media driver and verify their current kernel branch against vendor-provided security guidance regarding this vulnerability.",
+      "published": "2026-12-01T11:25:30.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
+        "vulnerability--760cee61-82df-58a2-a2bd-c929e9d0f00d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-linux-iris-uaf-cve-2026-139585",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-iris-uaf-cve-2026-139585/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-139585"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139585"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-linux-iris-uaf-cve-2026-139585",
+      "x_craftedsignal_event_id": "brief-2026-12-01-linux-iris-uaf-cve-2026-139585",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-iris-uaf-cve-2026-139585/",
+      "x_craftedsignal_activity_at": "2026-12-01T11:25:30.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -8810,6 +9375,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--cdb37239-dc1d-553f-af4b-07e7d7bafc09",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:25:52.000Z",
+      "modified": "2026-12-01T11:25:52.000Z",
+      "name": "Linux Kernel: RDMA/hns memory pinning vulnerability (CVE-2026-139598)",
+      "description": "## Overview\nA vulnerability exists in the Linux kernel RDMA/hns driver where the completion queue (CQ) buffer is not properly pinned as writable. The alloc_cq_buf() function leaves user_access zero-initialized, failing to set IB_ACCESS_LOCAL_WRITE, which creates a mismatch between the memory pinning logic and the device's DMA write access.\n\n## Attack Chain\nLocal attackers with access to /dev/infiniband/uverbsN can perform unauthorized writes to kernel-managed memory. By mapping world-readable files or shared objects, an attacker can trigger CQE writes that overwrite cached page content. The vulnerability is reachable via the local uverbs CREATE_CQ command, does not require special privileges beyond those available to any ordinary local user on a host with hns RoCE hardware, and involves no race conditions.\n\n## Impact\nSuccessful exploitation can result in local privilege escalation, for instance by overwriting cached text of a root-run setuid binary or a shared library to execute code as root. Alternatively, it can cause system-wide crashes by corrupting cached pages for critical files like /etc/passwd or libc.\n\n## Recommendation\nAdministrators should review vendor-provided security updates for the Linux kernel. The supplied git commit and version range data cannot be mapped safely to specific release versions; verify the installed branch against current vendor guidance.",
+      "published": "2026-12-01T11:25:52.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--32cc858b-2270-55d4-89be-2c79255556f5",
+        "vulnerability--e5dd5e2b-2c71-5e3d-b51d-b14a2a4adb08"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-linux-kernel-rdma-hns-cve-2026-139598",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-rdma-hns-cve-2026-139598/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-139598"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139598"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-linux-kernel-rdma-hns-cve-2026-139598",
+      "x_craftedsignal_event_id": "brief-2026-12-01-linux-kernel-rdma-hns-cve-2026-139598",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-rdma-hns-cve-2026-139598/",
+      "x_craftedsignal_activity_at": "2026-12-01T11:25:52.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--d36a24a3-3487-5f56-9ae3-f62122412fd9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:25:38.000Z",
@@ -9284,6 +9893,46 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e308df96-100e-54eb-a5aa-9ce441935dbf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:28:21.000Z",
+      "modified": "2026-12-01T11:28:21.000Z",
+      "name": "Linux Kernel: NULL pointer dereference in Distributed Lock Manager (CVE-2026-139769)",
+      "description": "## Overview\n\nA vulnerability exists in the Linux kernel's Distributed Lock Manager (dlm) component, specifically within the dlm_dump_rsb_name() function. The issue is caused by inverted error handling logic when processing RCOM_LOOKUP messages containing a specific resource ID (rc_id 0xFFFFFFFF). When the kernel fails to locate the resource name in its local hash table, the dlm_search_rsb_tree() function returns -EBADR and leaves the pointer as NULL. Due to the faulty error check, the system proceeds to call dlm_dump_rsb() using the NULL pointer, triggering a fatal exception and kernel panic.\n\n## Impact\n\nThe vulnerability allows for a denial-of-service (DoS) condition. Because the dlm_process worker responsible for this code path is a softirq workqueue (in kernel version 6.12 and later), the NULL dereference results in a fatal exception that panics the node. An attacker can repeatedly trigger this condition on any node with an active lockspace. No memory corruption occurs, and no sensitive information is leaked.\n\n## Recommendation\n\n1. Inventory systems running the Linux kernel with the Distributed Lock Manager (dlm) module enabled.\n2. Review the provided CVE-2026-139769 advisory for specific kernel patch availability. Updates are expected to be integrated into long-term stable kernel release branches.\n3. Implement network-level access controls for the dlm port (TCP/SCTP 21064) to restrict connectivity to trusted peer nodes only, preventing arbitrary unauthenticated access.",
+      "published": "2026-12-01T11:28:21.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--b85cb592-050d-58c9-ac1a-5c0413c57722",
+        "vulnerability--069a41ef-76d5-5e37-a8a5-88810420384e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-linux-dlm-null-deref-cve-2026-139769",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-dlm-null-deref-cve-2026-139769/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139769"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-linux-dlm-null-deref-cve-2026-139769",
+      "x_craftedsignal_event_id": "brief-2026-12-01-linux-dlm-null-deref-cve-2026-139769",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-dlm-null-deref-cve-2026-139769/",
+      "x_craftedsignal_activity_at": "2026-12-01T11:28:21.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e65edabb-c2fc-5fa2-ad6f-12b6432c1fbd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:01:28.000Z",
@@ -9612,6 +10261,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--f5cfe116-5892-5a80-a8a0-b6483b2d4326",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:25:44.000Z",
+      "modified": "2026-12-01T11:25:44.000Z",
+      "name": "Linux kernel RDMA/bnxt_re bitmap buffer overflow (CVE-2026-139589)",
+      "description": "## Overview\n\nThe Linux kernel's `bnxt_re` RDMA driver contains a memory safety vulnerability related to the allocation size of PD (Protection Domain) and DPI (Doorbell Page Index) bitmaps. The driver calculates bitmap sizes based on bytes (max \u003e\u003e 3), whereas the kernel's bitmap operations require alignment to unsigned long words. When the maximum value is not a multiple of `BITS_PER_LONG`, the buffer under-allocates, leading to out-of-bounds read and write operations by the `set_bit`, `clear_bit`, and `find_first_bit` functions.\n\n## Impact\n\nSuccessful exploitation by a local, unprivileged attacker (using uverbs ioctls on `/dev/infiniband/uverbsN`) can result in memory corruption of adjacent slab objects. This can lead to kernel crashes (oops), use-after-free conditions, or arbitrary memory bit-flips, potentially facilitating privilege escalation within the kernel context. The vulnerability does not cross VM or IOMMU boundaries.\n\n## Recommendation\n\n- Audit and update Linux kernel instances that utilize the `bnxt_re` driver.\n- Implement kernel memory protections such as KASAN to detect out-of-bounds accesses during testing.\n- Restrict access to infiniband device nodes where possible to prevent unprivileged users from interacting with the vulnerable IOCTL interfaces.",
+      "published": "2026-12-01T11:25:44.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--6a296ca6-6024-5778-8410-6ea7f8505fe0",
+        "vulnerability--ebbe215f-49db-5ef3-8f71-88f3d18b067a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-linux-kernel-rdma-bnxt-re-vulnerability-cve-2026-139589",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-rdma-bnxt-re-vulnerability-cve-2026-139589/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-139589"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139589"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-linux-kernel-rdma-bnxt-re-vulnerability-cve-2026-139589",
+      "x_craftedsignal_event_id": "brief-2026-12-01-linux-kernel-rdma-bnxt-re-vulnerability-cve-2026-139589",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-rdma-bnxt-re-vulnerability-cve-2026-139589/",
+      "x_craftedsignal_activity_at": "2026-12-01T11:25:44.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--f61f2ca3-cfe1-592f-bebe-028a0fa024cb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:01:27.000Z",
@@ -9846,6 +10539,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--fe6a54bb-8f96-516a-99b4-a3090cd693e9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T11:26:25.000Z",
+      "modified": "2026-12-01T11:26:25.000Z",
+      "name": "Linux kernel: amdxdna driver use-after-free (CVE-2026-139630)",
+      "description": "## Overview\nA use-after-free vulnerability exists in the Linux kernel accel/amdxdna driver. The issue occurs because the hardware context scheduler fence is exposed via drm_syncobj_add_point(). When a hardware context is destroyed, the scheduler is freed; however, userspace can still invoke drm_sched_fence_get_timeline_name() on the associated fence through SYNC_IOC_FILE_INFO. This access to the freed fence-\u003esched-\u003ename pointer leads to a use-after-free condition. The vulnerability was resolved by preallocating hardware context schedulers and deferring their destruction until device teardown.\n\n## Attack Chain\nA local user who can open /dev/accel/accel* (render group or uaccess seat user) can trigger the vulnerability by submitting their own hardware context and subsequently destroying it, followed by executing SYNC_IOC_FILE_INFO against the freed memory.\n\n## Impact\nSuccessful exploitation by a local user allows for reading up to 31 bytes of arbitrary kernel memory or triggering a kernel panic (oops) via repeated access to the freed memory slot.\n\n## Recommendation\nUpgrade the Linux kernel to a release incorporating the fix. The supplied record provides Git-based commit bounds but cannot be safely mapped to specific distribution-based release versions. Verify the installed branch against current vendor guidance.",
+      "published": "2026-12-01T11:26:25.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
+        "vulnerability--00709869-f9c4-51a5-9e8e-092ecafae68f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-linux-kernel-amdxdna-uaf-cve-2026-139630",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-amdxdna-uaf-cve-2026-139630/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-139630"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139630"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-linux-kernel-amdxdna-uaf-cve-2026-139630",
+      "x_craftedsignal_event_id": "brief-2026-12-01-linux-kernel-amdxdna-uaf-cve-2026-139630",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-amdxdna-uaf-cve-2026-139630/",
+      "x_craftedsignal_activity_at": "2026-12-01T11:26:25.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.1,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -10258,6 +10995,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--6a296ca6-6024-5778-8410-6ea7f8505fe0",
+      "name": "Linux kernel (\u003e= 4.11)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--6d84d37b-fb2f-5399-8925-6b4518f83bf8",
       "name": "Netpbm (\u003e= 11.0, \u003c 11.02.30)",
       "vendor": "Netpbm"
@@ -10405,7 +11148,7 @@
       "type": "software",
       "spec_version": "2.1",
       "id": "software--9e21660a-6943-5194-9a72-eb5347e5c2b4",
-      "name": "Linux kernel",
+      "name": "Linux Kernel",
       "vendor": "Linux Foundation"
     },
     {
@@ -10439,6 +11182,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--a3ee4496-058d-5119-940c-a5d47f0a5577",
+      "name": "Linux kernel (6.2 and later, subject to branch-specific patching)",
+      "vendor": "Linux Foundation"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--a5bf622d-d14f-5ca9-a051-53ddf03b6bab",
       "name": "go-eventlog (\u003c 0.0.3-0.20261001001437-1991f15bc4b0)",
       "vendor": "Google"
@@ -10463,6 +11213,13 @@
       "id": "software--a9bcb4b1-1afb-5253-845c-0f8a90a2fbe8",
       "name": "POS Pharmacy System (1.0)",
       "vendor": "code-projects"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--ab64afc3-318f-5f66-9b2c-6218d1fdd0dd",
+      "name": "Linux kernel (4.5 and later)",
+      "vendor": "Linux"
     },
     {
       "type": "software",
@@ -10519,6 +11276,13 @@
       "id": "software--b675a875-98e8-5725-b81d-81862a7c3075",
       "name": "Stock Management System (= 1.0)",
       "vendor": "itsourcecode"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--b85cb592-050d-58c9-ac1a-5c0413c57722",
+      "name": "Linux kernel (6.10)",
+      "vendor": "Linux"
     },
     {
       "type": "software",
@@ -10648,6 +11412,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--e050512b-12be-5528-974f-e45d03661643",
+      "name": "Linux kernel (5.2 and later)",
+      "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
       "name": "Linux Kernel",
       "vendor": "Linux"
@@ -10751,6 +11522,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--00709869-f9c4-51a5-9e8e-092ecafae68f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-139630",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-139630",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139630"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--053e4302-7335-5757-9202-8bf20c03ca3c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -10793,6 +11580,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-120436",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120436"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--069a41ef-76d5-5e37-a8a5-88810420384e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-139769",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-139769",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139769"
         }
       ]
     },
@@ -11487,6 +12290,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--646cb457-0d1e-5eb9-bab2-7b875d271ab6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-139739",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-139739",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139739"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--6916d85c-17cb-5a13-b53b-0d10a038ad20",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -11497,6 +12316,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-139016",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139016"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--69e7558a-52a4-5a99-a49a-d770c6a9769c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-139738",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-139738",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139738"
         }
       ]
     },
@@ -11593,6 +12428,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-138854",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138854"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--760cee61-82df-58a2-a2bd-c929e9d0f00d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-139585",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-139585",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139585"
         }
       ]
     },
@@ -11727,6 +12578,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--88adc761-bedb-5c67-b86c-cf8e635e50b1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-139414",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-139414",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139414"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--89317c00-f561-5147-899c-233269bc9d10",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -11823,6 +12690,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--8ee4baeb-4ed0-503d-ae95-d89c987477c0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-139623",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-139623",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139623"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--9143fa7d-161c-516b-865a-569cb3d48843",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -11849,6 +12732,38 @@
           "source_name": "cve",
           "external_id": "CVE-2026-139254",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139254"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--94b2358d-6479-5c00-8d8b-2a28d6ef6387",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-139657",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-139657",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139657"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--963cab6c-15f4-503d-ba42-ed75d75d2706",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-139706",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-139706",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139706"
         }
       ]
     },
@@ -12479,6 +13394,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--d57c95d0-ca25-5768-9232-d9ece09c25f4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-139400",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-139400",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139400"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--d75878b1-56c5-5b42-b283-152fab2ac8d2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -12559,6 +13490,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--e5dd5e2b-2c71-5e3d-b51d-b14a2a4adb08",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-139598",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-139598",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139598"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--e8ba6df4-b791-5984-aa36-97e262dcc5aa",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -12607,6 +13554,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--ebbe215f-49db-5ef3-8f71-88f3d18b067a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-139589",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-139589",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139589"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--ec42d4fa-2d59-54e4-93ae-15fc33991983",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -12649,6 +13612,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-137190",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137190"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f457c478-8d31-5ae7-b11d-20d527a9cccb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-139637",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-139637",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139637"
         }
       ]
     },
