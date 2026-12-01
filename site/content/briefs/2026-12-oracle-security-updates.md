@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 5
-activity_at: "2026-12-01T21:45:02Z"
+revision: 6
+activity_at: "2026-12-01T22:18:20Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -55,6 +55,17 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101735
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101736
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101757
+  - revision: 6
+    at: "2026-12-01T22:18:20Z"
+    checksum: sha256:e5aa8c56fb754231ecfd4a2533080e5828f71c1c98e3c3f26175ed8c784058d5
+    summary: added CVE-2026-101735, CVE-2026-101736, CVE-2026-101757
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101735
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101736
@@ -245,6 +256,7 @@ cves:
     epss: 0.00345
     kev_status: "false"
   - id: CVE-2026-101757
+    product: Oracle E-Business Suite (Application Object Library 12.2.3-12.2.15)
     cvss: 7.8
     epss: 0.0016
     kev_status: "false"
@@ -272,7 +284,7 @@ updates:
 
 ## Overview
 
-This roundup covers 17 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Java SE.
+This roundup covers 18 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Java SE, Oracle E-Business Suite.
 
 ## Summary
 
@@ -295,6 +307,7 @@ This roundup covers 17 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-91608](#cve-2026-91608) | n/a | High | 7.5 | 0.42% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91608) (authoritative) |
 | [CVE-2026-101735](#cve-2026-101735) | n/a | High | 7.1 | 0.30% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101735) (authoritative) |
 | [CVE-2026-101736](#cve-2026-101736) | n/a | High | 7.4 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101736) (authoritative) |
+| [CVE-2026-101757](#cve-2026-101757) | Oracle E-Business Suite (Application Object Library 12.2.3-12.2.15) | High | 7.8 | 0.16% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101757) (authoritative) |
 
 
 ## By product
@@ -448,3 +461,12 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101735
 Oracle Primavera Unifier versions 21.12.0 through 21.12.17 contain a vulnerability in the Core component that allows an unauthenticated, network-adjacent attacker to perform unauthorized data creation, deletion, modification, or access via HTTP requests. The vulnerability is characterized by a CVSS 3.1 base score of 7.4, indicating significant risks to confidentiality and integrity.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101736
+
+## CVE-2026-101757
+
+A vulnerability in the DB Privileges component of Oracle Application Object Library within Oracle E-Business Suite (versions 12.2.3 through 12.2.15) allows a low-privileged authenticated attacker to achieve a full takeover of the library component. The vulnerability is locally exploitable, requiring the attacker to have logon access to the underlying infrastructure.
+
+Affected products:
+- Oracle E-Business Suite (Application Object Library 12.2.3-12.2.15)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101757

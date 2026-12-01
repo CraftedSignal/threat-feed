@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-mozilla-security-updates
 event_id: brief-2026-12-mozilla-security-updates
-revision: 3
-activity_at: "2026-12-01T22:00:11Z"
+revision: 4
+activity_at: "2026-12-01T22:18:20Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:32:23Z"
@@ -25,6 +25,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-135612
+  - revision: 4
+    at: "2026-12-01T22:18:20Z"
+    checksum: sha256:cf7d2f2d4f0573d6fd32aa92b12940d58be0d3b60e48151fd13ae100ed0601f9
+    summary: added CVE-2026-135612
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-135612
 title: Mozilla Security Updates - December 2026
@@ -82,6 +91,7 @@ cves:
     product: Firefox ESR (< 153.8)
     kev_status: "false"
   - id: CVE-2026-135612
+    product: Firefox ESR (< 153.8)
     cvss: 8.8
     epss: 0.00306
     kev_status: "false"
@@ -115,7 +125,7 @@ updates:
 
 ## Overview
 
-This roundup covers 4 Mozilla security vulnerabilities. CVSS base scores range from 8.1 to 8.8. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR.
+This roundup covers 5 Mozilla security vulnerabilities. CVSS base scores range from 8.1 to 8.8. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR.
 
 ## Summary
 
@@ -125,11 +135,13 @@ This roundup covers 4 Mozilla security vulnerabilities. CVSS base scores range f
 | [CVE-2026-135573](#cve-2026-135573) | Firefox (< 161) | High | 8.1 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135573) (authoritative) |
 | [CVE-2026-135609](#cve-2026-135609) | Firefox (< 161) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135609) (authoritative) |
 | [CVE-2026-135613](#cve-2026-135613) | Firefox ESR (< 153.8) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135613) (authoritative) |
+| [CVE-2026-135612](#cve-2026-135612) | Firefox ESR (< 153.8) | High | 8.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135612) (authoritative) |
 
 
 ## By product
 
 - **Firefox**: [CVE-2026-135564](#cve-2026-135564), [CVE-2026-135573](#cve-2026-135573), [CVE-2026-135609](#cve-2026-135609)
+- **Firefox ESR**: [CVE-2026-135613](#cve-2026-135613), [CVE-2026-135612](#cve-2026-135612)
 
 ## Recommendation
 
@@ -178,3 +190,13 @@ Affected products:
 - Thunderbird (< 153.8)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-135613
+
+## CVE-2026-135612
+
+A privilege escalation vulnerability exists in the Messaging System component of Mozilla Firefox ESR and Thunderbird, potentially allowing a local attacker to elevate privileges. The issue was addressed in versions 153.8.
+
+Affected products:
+- Firefox ESR (< 153.8)
+- Thunderbird (< 153.8)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-135612
