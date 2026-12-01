@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-mozilla-security-updates
 event_id: brief-2026-12-mozilla-security-updates
-revision: 5
-activity_at: "2026-12-01T22:30:22Z"
+revision: 6
+activity_at: "2026-12-01T22:32:53Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:32:23Z"
@@ -46,6 +46,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-135599
+  - revision: 6
+    at: "2026-12-01T22:32:53Z"
+    checksum: sha256:a09c32d7ad5a4122d59cf9abfdda52347a0f7672cbe7ac4b8db55f39b13c2e48
+    summary: added CVE-2026-135599
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-135599
 title: Mozilla Security Updates - December 2026
@@ -145,7 +153,7 @@ updates:
 
 ## Overview
 
-This roundup covers 5 Mozilla security vulnerabilities. CVSS base scores range from 8.1 to 8.8. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR.
+This roundup covers 6 Mozilla security vulnerabilities. CVSS base scores range from 8.1 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR.
 
 ## Summary
 
@@ -156,6 +164,7 @@ This roundup covers 5 Mozilla security vulnerabilities. CVSS base scores range f
 | [CVE-2026-135609](#cve-2026-135609) | Firefox (< 161) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135609) (authoritative) |
 | [CVE-2026-135613](#cve-2026-135613) | Firefox ESR (< 153.8) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135613) (authoritative) |
 | [CVE-2026-135612](#cve-2026-135612) | Firefox ESR (< 153.8) | High | 8.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135612) (authoritative) |
+| [CVE-2026-135599](#cve-2026-135599) | n/a | Critical | 9.6 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135599) (authoritative) |
 
 
 ## By product
@@ -220,3 +229,9 @@ Affected products:
 - Thunderbird (< 153.8)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-135612
+
+## CVE-2026-135599
+
+A use-after-free vulnerability exists in the Widget: Gtk component of Mozilla Firefox and Thunderbird versions prior to 161, which could allow a remote attacker to trigger a sandbox escape.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-135599
