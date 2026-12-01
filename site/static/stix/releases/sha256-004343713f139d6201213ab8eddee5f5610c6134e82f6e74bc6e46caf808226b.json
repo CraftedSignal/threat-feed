@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--3208759e-9f5d-5062-8ad6-6783dbe88834",
+  "id": "bundle--3ca43c6e-7fa4-5fd0-a7b5-6616cac61d27",
   "objects": [
     {
       "type": "attack-pattern",
@@ -46849,6 +46849,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3670d91e-4fff-5274-a9ae-5ffe471de32e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b95f38ba-2ac7-5429-9a09-a1902126f5a7",
+      "target_ref": "vulnerability--066cecbd-84f1-5a56-bd2f-dd370ddfad01"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--367335f5-2de2-5f1d-9a78-e4130bf431d5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-17T17:41:03.000Z",
@@ -79321,6 +79332,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--64efff9c-495c-55b5-a6ce-4fb3beeb073c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--6d84d37b-fb2f-5399-8925-6b4518f83bf8",
+      "target_ref": "vulnerability--066cecbd-84f1-5a56-bd2f-dd370ddfad01"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--64f5ddde-1bec-54e8-b2e3-4de7b3cd700a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T18:53:03.000Z",
@@ -79746,6 +79768,17 @@
       "relationship_type": "has",
       "source_ref": "software--5836dbb0-b1e2-53d3-9d2e-004878c3254a",
       "target_ref": "vulnerability--807e7b12-e09f-5d82-9a1c-c345ef6c6a18"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6584e9b6-e827-5e80-8dd8-fc7cce1f400e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--53772aa8-d985-5c7e-939a-524a697f3eaa",
+      "target_ref": "vulnerability--066cecbd-84f1-5a56-bd2f-dd370ddfad01"
     },
     {
       "type": "relationship",
@@ -86346,6 +86379,17 @@
       "relationship_type": "has",
       "source_ref": "software--02091b8b-3d48-54f2-b361-0d74a2675a99",
       "target_ref": "vulnerability--07c964b8-4de8-5bd4-a91f-eb2b972d6a3f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6e79381f-6f82-5907-a148-5fe1f34738f2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T09:39:32.000Z",
+      "modified": "2026-12-01T09:39:32.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--faa2c56f-dffd-512f-ba6b-03744b236c0b",
+      "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
     },
     {
       "type": "relationship",
@@ -117362,7 +117406,7 @@
       "id": "relationship--9b932e5c-b154-533a-ab81-1573f0313b4f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-02T11:28:52.000Z",
-      "modified": "2026-11-02T11:28:52.000Z",
+      "modified": "2026-12-01T09:40:37.000Z",
       "relationship_type": "uses",
       "source_ref": "report--a93fbb5a-562b-55bb-9e1f-961207afe056",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -323427,7 +323471,7 @@
       "id": "report--a93fbb5a-562b-55bb-9e1f-961207afe056",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-02T11:28:52.000Z",
-      "modified": "2026-11-02T11:28:52.000Z",
+      "modified": "2026-12-01T09:40:37.000Z",
       "name": "Fastify: Path restriction bypass in @fastify/http-proxy (CVE-2026-120213)",
       "description": "## Overview\n\nThe @fastify/http-proxy plugin, versions 9.0.0 through 11.6.5, contains a path-restriction bypass vulnerability. When the plugin is configured with parameterized prefix and rewritePrefix options, it fails to correctly re-encode URL-decoded parameters before they are used in the upstream proxy path. An attacker can inject URL-encoded path separators (e.g., %2f) or query delimiters that decode into active separators on the server, allowing the proxy to direct requests to unintended upstream endpoints. This flaw enables SSRF and authorization bypass in backend services that rely on the proxy to enforce path constraints.\n\n## Impact\n\nThe vulnerability allows unauthenticated remote attackers to reach upstream locations outside the intended prefix. Observed impacts include path-restriction bypass, server-side request forgery (SSRF), and potential authorization bypass in the proxied service.\n\n## Recommendation\n\nUpgrade @fastify/http-proxy to version 11.6.6 or later immediately. There are no available workarounds; patching is required to address the injection flaw.\n",
       "published": "2026-11-02T11:28:52.000Z",
@@ -323446,20 +323490,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120213"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=03C597C4-BAE3-553F-8F7B-CFC45F92A6E9\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-11-02-fastify-http-proxy-bypass",
       "x_craftedsignal_event_id": "brief-2026-11-02-fastify-http-proxy-bypass",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-fastify-http-proxy-bypass/",
-      "x_craftedsignal_activity_at": "2026-11-02T11:28:52.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T09:40:37.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.00853,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -386602,6 +386651,62 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--faa2c56f-dffd-512f-ba6b-03744b236c0b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T09:39:32.000Z",
+      "modified": "2026-12-01T09:39:32.000Z",
+      "name": "Integer Overflow in Netpbm jbigtopnm",
+      "description": "## Overview\nNetpbm versions before 10.86.51, 11.x before 11.02.30, and 11.03 before 11.15.08 contain an integer overflow in the jbigtopnm component. By supplying a crafted multi-plane JBIG file with large header dimensions, the output buffer size calculation in jbigtopnm can wrap, leading to an undersized allocation and subsequent heap buffer overflow via jbg_dec_merge_planes().\n\n## Attack Chain\nAn attacker provides a malicious multi-plane JBIG file to the jbigtopnm component. The application performs unsigned integer arithmetic to determine the output buffer size. If the dimensions are sufficiently large, the calculation wraps to a small value, causing malloc() to allocate a buffer that is too small for the image data. Subsequent processing by jbg_dec_merge_planes() results in a heap-based buffer overflow.\n\n## Impact\nSuccessful exploitation may result in process crashes or potential arbitrary code execution. The vulnerability is triggered when the software processes an attacker-supplied file.\n\n## Recommendation\nUpgrade to the identified fixed releases: 10.86.51 for the 10.x branch, 11.02.30 for the 11.x branch, and 11.15.08 for the 11.03 branch.",
+      "published": "2026-12-01T09:39:32.000Z",
+      "object_refs": [
+        "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--53772aa8-d985-5c7e-939a-524a697f3eaa",
+        "software--6d84d37b-fb2f-5399-8925-6b4518f83bf8",
+        "software--b95f38ba-2ac7-5429-9a09-a1902126f5a7",
+        "vulnerability--066cecbd-84f1-5a56-bd2f-dd370ddfad01"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-netpbm-jbigtopnm-overflow-cve-2026-120436",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-netpbm-jbigtopnm-overflow-cve-2026-120436/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120436"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sourceforge.net/p/netpbm/code/5324/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=E7A68577-36B8-5159-8661-E12FF3C4DE02"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=E7A68577-36B8-5159-8661-E12FF3C4DE02\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-netpbm-jbigtopnm-overflow-cve-2026-120436",
+      "x_craftedsignal_event_id": "brief-2026-12-01-netpbm-jbigtopnm-overflow-cve-2026-120436",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-netpbm-jbigtopnm-overflow-cve-2026-120436/",
+      "x_craftedsignal_activity_at": "2026-12-01T09:39:32.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_epss_max": 0.0018,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--faae6727-9499-5faf-b29c-7e62e7e10366",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-22T05:13:17.000Z",
@@ -401228,6 +401333,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--53772aa8-d985-5c7e-939a-524a697f3eaa",
+      "name": "Netpbm (\u003e= 11.03, \u003c 11.15.08)",
+      "vendor": "Netpbm"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--5379845c-ec63-5f35-a9dd-c8ad777dfb35",
       "name": "R15 (= 1.18)",
       "vendor": "D-Link"
@@ -404390,6 +404502,13 @@
       "id": "software--6d5a4040-3bea-5783-a3cc-cd300cdc67cf",
       "name": "altcha-lib-go",
       "vendor": "altcha-org"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--6d84d37b-fb2f-5399-8925-6b4518f83bf8",
+      "name": "Netpbm (\u003e= 11.0, \u003c 11.02.30)",
+      "vendor": "Netpbm"
     },
     {
       "type": "software",
@@ -413807,6 +413926,13 @@
       "id": "software--b9271bda-c0c3-5afd-a423-19d5f6d20c21",
       "name": "API Connect (12.1.0.0-12.1.1.2)",
       "vendor": "IBM"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--b95f38ba-2ac7-5429-9a09-a1902126f5a7",
+      "name": "Netpbm (\u003c 10.86.51)",
+      "vendor": "Netpbm"
     },
     {
       "type": "software",
@@ -425418,6 +425544,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-112754",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112754"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--066cecbd-84f1-5a56-bd2f-dd370ddfad01",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-120436",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-120436",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120436"
         }
       ]
     },

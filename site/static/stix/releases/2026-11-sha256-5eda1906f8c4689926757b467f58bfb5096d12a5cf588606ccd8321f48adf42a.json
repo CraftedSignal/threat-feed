@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--c474324d-655d-5b83-9ed0-afbf70a9432c",
+  "id": "bundle--820a3936-3f6e-5bfb-a416-7d6ab9b6cce9",
   "objects": [
     {
       "type": "attack-pattern",
@@ -117575,7 +117575,7 @@
       "id": "relationship--9b932e5c-b154-533a-ab81-1573f0313b4f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-02T11:28:52.000Z",
-      "modified": "2026-11-02T11:28:52.000Z",
+      "modified": "2026-12-01T09:40:37.000Z",
       "relationship_type": "uses",
       "source_ref": "report--a93fbb5a-562b-55bb-9e1f-961207afe056",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -324090,7 +324090,7 @@
       "id": "report--a93fbb5a-562b-55bb-9e1f-961207afe056",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-02T11:28:52.000Z",
-      "modified": "2026-11-02T11:28:52.000Z",
+      "modified": "2026-12-01T09:40:37.000Z",
       "name": "Fastify: Path restriction bypass in @fastify/http-proxy (CVE-2026-120213)",
       "description": "## Overview\n\nThe @fastify/http-proxy plugin, versions 9.0.0 through 11.6.5, contains a path-restriction bypass vulnerability. When the plugin is configured with parameterized prefix and rewritePrefix options, it fails to correctly re-encode URL-decoded parameters before they are used in the upstream proxy path. An attacker can inject URL-encoded path separators (e.g., %2f) or query delimiters that decode into active separators on the server, allowing the proxy to direct requests to unintended upstream endpoints. This flaw enables SSRF and authorization bypass in backend services that rely on the proxy to enforce path constraints.\n\n## Impact\n\nThe vulnerability allows unauthenticated remote attackers to reach upstream locations outside the intended prefix. Observed impacts include path-restriction bypass, server-side request forgery (SSRF), and potential authorization bypass in the proxied service.\n\n## Recommendation\n\nUpgrade @fastify/http-proxy to version 11.6.6 or later immediately. There are no available workarounds; patching is required to address the injection flaw.\n",
       "published": "2026-11-02T11:28:52.000Z",
@@ -324109,20 +324109,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120213"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=03C597C4-BAE3-553F-8F7B-CFC45F92A6E9\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-11-02-fastify-http-proxy-bypass",
       "x_craftedsignal_event_id": "brief-2026-11-02-fastify-http-proxy-bypass",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-fastify-http-proxy-bypass/",
-      "x_craftedsignal_activity_at": "2026-11-02T11:28:52.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T09:40:37.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.00853,
       "x_craftedsignal_kev_status": "false"
     },
     {

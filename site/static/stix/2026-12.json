@@ -1,7 +1,23 @@
 {
   "type": "bundle",
-  "id": "bundle--2b8333db-eef6-5b64-8901-0356eba89939",
+  "id": "bundle--49dc84d9-9a8a-593f-9b05-dc38020f99fc",
   "objects": [
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Exploitation for Client Execution",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1203",
+          "url": "https://attack.mitre.org/techniques/T1203"
+        }
+      ]
+    },
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
@@ -298,6 +314,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3670d91e-4fff-5274-a9ae-5ffe471de32e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b95f38ba-2ac7-5429-9a09-a1902126f5a7",
+      "target_ref": "vulnerability--066cecbd-84f1-5a56-bd2f-dd370ddfad01"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--43974c52-abdd-50d6-88da-6b26f7cc00cb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:25:02.000Z",
@@ -353,6 +380,28 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--64efff9c-495c-55b5-a6ce-4fb3beeb073c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--6d84d37b-fb2f-5399-8925-6b4518f83bf8",
+      "target_ref": "vulnerability--066cecbd-84f1-5a56-bd2f-dd370ddfad01"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6584e9b6-e827-5e80-8dd8-fc7cce1f400e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--53772aa8-d985-5c7e-939a-524a697f3eaa",
+      "target_ref": "vulnerability--066cecbd-84f1-5a56-bd2f-dd370ddfad01"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--661fee9e-4be4-5120-af36-477157863ff1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:23:34.000Z",
@@ -360,6 +409,17 @@
       "relationship_type": "uses",
       "source_ref": "report--9981b331-05ca-501f-9bd9-5c5e212116fc",
       "target_ref": "attack-pattern--36fac444-61e3-5e99-a69d-42438a455876"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6e79381f-6f82-5907-a148-5fe1f34738f2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T09:39:32.000Z",
+      "modified": "2026-12-01T09:39:32.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--faa2c56f-dffd-512f-ba6b-03744b236c0b",
+      "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
     },
     {
       "type": "relationship",
@@ -937,10 +997,103 @@
       "x_craftedsignal_kev_status": "unknown"
     },
     {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--faa2c56f-dffd-512f-ba6b-03744b236c0b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T09:39:32.000Z",
+      "modified": "2026-12-01T09:39:32.000Z",
+      "name": "Integer Overflow in Netpbm jbigtopnm",
+      "description": "## Overview\nNetpbm versions before 10.86.51, 11.x before 11.02.30, and 11.03 before 11.15.08 contain an integer overflow in the jbigtopnm component. By supplying a crafted multi-plane JBIG file with large header dimensions, the output buffer size calculation in jbigtopnm can wrap, leading to an undersized allocation and subsequent heap buffer overflow via jbg_dec_merge_planes().\n\n## Attack Chain\nAn attacker provides a malicious multi-plane JBIG file to the jbigtopnm component. The application performs unsigned integer arithmetic to determine the output buffer size. If the dimensions are sufficiently large, the calculation wraps to a small value, causing malloc() to allocate a buffer that is too small for the image data. Subsequent processing by jbg_dec_merge_planes() results in a heap-based buffer overflow.\n\n## Impact\nSuccessful exploitation may result in process crashes or potential arbitrary code execution. The vulnerability is triggered when the software processes an attacker-supplied file.\n\n## Recommendation\nUpgrade to the identified fixed releases: 10.86.51 for the 10.x branch, 11.02.30 for the 11.x branch, and 11.15.08 for the 11.03 branch.",
+      "published": "2026-12-01T09:39:32.000Z",
+      "object_refs": [
+        "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--53772aa8-d985-5c7e-939a-524a697f3eaa",
+        "software--6d84d37b-fb2f-5399-8925-6b4518f83bf8",
+        "software--b95f38ba-2ac7-5429-9a09-a1902126f5a7",
+        "vulnerability--066cecbd-84f1-5a56-bd2f-dd370ddfad01"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-netpbm-jbigtopnm-overflow-cve-2026-120436",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-netpbm-jbigtopnm-overflow-cve-2026-120436/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-120436"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sourceforge.net/p/netpbm/code/5324/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=E7A68577-36B8-5159-8661-E12FF3C4DE02"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=E7A68577-36B8-5159-8661-E12FF3C4DE02\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-netpbm-jbigtopnm-overflow-cve-2026-120436",
+      "x_craftedsignal_event_id": "brief-2026-12-01-netpbm-jbigtopnm-overflow-cve-2026-120436",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-netpbm-jbigtopnm-overflow-cve-2026-120436/",
+      "x_craftedsignal_activity_at": "2026-12-01T09:39:32.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_epss_max": 0.0018,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--53772aa8-d985-5c7e-939a-524a697f3eaa",
+      "name": "Netpbm (\u003e= 11.03, \u003c 11.15.08)",
+      "vendor": "Netpbm"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--6d84d37b-fb2f-5399-8925-6b4518f83bf8",
+      "name": "Netpbm (\u003e= 11.0, \u003c 11.02.30)",
+      "vendor": "Netpbm"
+    },
+    {
       "type": "software",
       "spec_version": "2.1",
       "id": "software--7e197d2a-b02d-552e-8999-af8bb997ed0f",
       "name": "Kubernetes"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--b95f38ba-2ac7-5429-9a09-a1902126f5a7",
+      "name": "Netpbm (\u003c 10.86.51)",
+      "vendor": "Netpbm"
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--066cecbd-84f1-5a56-bd2f-dd370ddfad01",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-120436",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-120436",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120436"
+        }
+      ]
     }
   ]
 }
