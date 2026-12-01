@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--e69ab82c-ffaa-5c1b-a826-8ff0df43f226",
+  "id": "bundle--8479a3a6-8c3a-538d-92ae-71b5b23b9fb7",
   "objects": [
     {
       "type": "attack-pattern",
@@ -95,6 +95,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1499",
           "url": "https://attack.mitre.org/techniques/T1499"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--260dedee-cd4e-5745-813e-f11eadb293a3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "ARP Cache Poisoning",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1557.002",
+          "url": "https://attack.mitre.org/techniques/T1557/002"
         }
       ]
     },
@@ -527,6 +543,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1012",
           "url": "https://attack.mitre.org/techniques/T1012"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--e45ab8fc-efb0-5498-ad7e-0b8b432b8de2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Drive-by Compromise",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1189",
+          "url": "https://attack.mitre.org/techniques/T1189"
         }
       ]
     },
@@ -1110,6 +1142,17 @@
       "relationship_type": "has",
       "source_ref": "software--11633711-31c5-5db2-bbd4-8d1690919877",
       "target_ref": "vulnerability--792f0e35-0c71-5fa0-9645-3f017236c73a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--21555aec-6442-59fc-8b20-ad3489422d74",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T15:11:42.000Z",
+      "modified": "2026-12-01T15:11:42.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--9170bc8f-88b1-515b-9392-31aafadccb40",
+      "target_ref": "attack-pattern--260dedee-cd4e-5745-813e-f11eadb293a3"
     },
     {
       "type": "relationship",
@@ -2632,6 +2675,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--910f2b42-5df9-5f56-b63f-8f66c61d0c9e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T15:11:07.000Z",
+      "modified": "2026-12-01T15:11:07.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--cddce3e3-b184-5692-a0b2-a8ce912ffc20",
+      "target_ref": "attack-pattern--e45ab8fc-efb0-5498-ad7e-0b8b432b8de2"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--915d403c-6ce4-5fb2-9cb3-ad159d9cc193",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -3413,6 +3467,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c8bdb39b-c075-5812-90e3-39cd3b4b191f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T15:11:07.000Z",
+      "modified": "2026-12-01T15:11:07.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--cddce3e3-b184-5692-a0b2-a8ce912ffc20",
+      "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c9a9f3ff-5b73-5ef3-97bb-f7ca687fd669",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -3651,6 +3716,17 @@
       "relationship_type": "has",
       "source_ref": "software--6a296ca6-6024-5778-8410-6ea7f8505fe0",
       "target_ref": "vulnerability--ebbe215f-49db-5ef3-8f71-88f3d18b067a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--dee36889-fcf8-5da3-ba71-485d32fccb2f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T15:11:07.000Z",
+      "modified": "2026-12-01T15:11:07.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--cddce3e3-b184-5692-a0b2-a8ce912ffc20",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -4997,6 +5073,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01124,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -5321,6 +5398,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_epss_max": 0.01905,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -6079,6 +6157,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01018,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -8704,6 +8783,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01295,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -8997,6 +9077,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01421,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -9047,6 +9128,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_epss_max": 0.0101,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -9277,6 +9359,53 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--9170bc8f-88b1-515b-9392-31aafadccb40",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T15:11:42.000Z",
+      "modified": "2026-12-01T15:11:42.000Z",
+      "name": "Detecting Adversary-in-the-Middle via On-Path Network Relay",
+      "description": "## Overview\n\nThis detection rule identifies TCP connections that abruptly transition from a direct MAC-to-MAC path to a two-leg path through a third, relay MAC address. This topology change is characteristic of ARP cache poisoning, which attackers use to intercept and relay traffic between two legitimate endpoints. The rule relies on monitoring network flow records for changes in Ethernet pathing while maintaining a consistent Community ID.\n\n## Impact\n\nSuccessful interception allows for credential sniffing, data collection, or unauthorized modification of traffic. If confirmed, the adversary has the capability to observe sensitive information traversing the affected connection.\n\n## Recommendation\n\n- Deploy the provided ES|QL rule within the Elastic Stack (version 9.5.0 or later) to monitor for unexpected path changes.\n- Investigate flagged relay MAC addresses in switch forwarding tables to identify the physical port and associated device.\n- Audit ARP cache, neighbor tables, and switch inspection logs for unauthorized IP-to-MAC bindings.\n- If interception is confirmed, contain the relay device at the switch level, restore legitimate ARP bindings, and initiate a credential rotation for accounts or sessions identified on the compromised path.",
+      "published": "2026-12-01T15:11:42.000Z",
+      "labels": [
+        "credential-access",
+        "mitm",
+        "network-security"
+      ],
+      "object_refs": [
+        "attack-pattern--260dedee-cd4e-5745-813e-f11eadb293a3",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-potential-on-path-relay",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-potential-on-path-relay/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/network/credential_access_potential_on_path_relay_in_tcp_flow.toml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-potential-on-path-relay",
+      "x_craftedsignal_event_id": "brief-2026-12-01-potential-on-path-relay",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-potential-on-path-relay/",
+      "x_craftedsignal_activity_at": "2026-12-01T15:11:42.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--92e40f69-8661-594d-84c5-3cfff3b626bb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:51:15.000Z",
@@ -9422,6 +9551,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01139,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -10255,6 +10385,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01104,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -10299,6 +10430,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.01168,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -10890,6 +11022,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.01965,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -10934,6 +11067,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01121,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -11326,6 +11460,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.012,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -11371,6 +11506,68 @@
       },
       "x_craftedsignal_cvss_max": 7.8,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--cddce3e3-b184-5692-a0b2-a8ce912ffc20",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T15:11:07.000Z",
+      "modified": "2026-12-01T15:11:07.000Z",
+      "name": "Suspicious Browser Child Process on macOS",
+      "description": "## Overview\nThis detection rule identifies the execution of a suspicious browser child process on macOS. Adversaries may gain access to a system or execute code through a user visiting a website by targeting the browser for exploitation.\n\n## Attack Chain\n- Initial Access: Adversaries target a user through a website visit.\n- Execution: Adversaries leverage the browser to execute malicious scripts or commands by spawning child processes.\n\n## Impact\nSuccessful exploitation may allow an adversary to gain access to a system or execute unauthorized commands with the privileges of the user running the browser.\n\n## Recommendation\nDeploy the provided detection rule to monitor for unusual child processes spawned by web browsers. Review findings to filter out legitimate administrative activities or software updates, and ensure the latest security patches are applied to the browser and operating system.",
+      "published": "2026-12-01T15:11:07.000Z",
+      "labels": [
+        "Endpoint",
+        "Execution",
+        "Initial Access",
+        "Threat Detection",
+        "macOS"
+      ],
+      "object_refs": [
+        "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
+        "attack-pattern--e45ab8fc-efb0-5498-ad7e-0b8b432b8de2",
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0f8a065a-e23f-54cd-8ad9-52f0820c0abd",
+        "software--43f4e4b3-3ef8-594c-af48-036432507ac6",
+        "software--4a0a1bbb-eac5-5997-aa9c-b1e446475db8",
+        "software--4f6ec690-86f8-574d-8d9f-d1a363c8e534",
+        "software--8d50df48-3f36-55ba-80fc-03d6b143b925",
+        "software--c13d4f98-e67d-5852-8417-47c04dc359b6",
+        "software--dab0cd94-65a8-5676-bf0c-f05063b4c107"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-suspicious-browser-child-process",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-suspicious-browser-child-process/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://fr.slideshare.net/codeblue_jp/cb19-recent-apt-attack-on-crypto-exchange-employees-by-heungsoo-kang"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/macos/execution_initial_access_suspicious_browser_childproc.toml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://objective-see.com/blog/blog_0x43.html"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-suspicious-browser-child-process",
+      "x_craftedsignal_event_id": "brief-2026-12-01-suspicious-browser-child-process",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-suspicious-browser-child-process/",
+      "x_craftedsignal_activity_at": "2026-12-01T15:11:07.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -11746,6 +11943,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01215,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -11972,6 +12170,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01107,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -12438,6 +12637,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01223,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -12627,6 +12827,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01262,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -12794,6 +12995,12 @@
       "id": "software--0f46f8e9-f242-55b8-b489-f6a601573edb",
       "name": "http4s-ember-core_2.13 (\u003e= 1.0.0-M2, \u003c 1.0.0-M47)",
       "vendor": "http4s"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--0f8a065a-e23f-54cd-8ad9-52f0820c0abd",
+      "name": "Firefox"
     },
     {
       "type": "software",
@@ -12985,6 +13192,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--43f4e4b3-3ef8-594c-af48-036432507ac6",
+      "name": "com.apple.WebKit.WebContent"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--46ba637e-1cd5-530d-b4b6-8d4287236640",
       "name": "Linux kernel (\u003e= 6.13, \u003c 6.18.42)",
       "vendor": "Linux"
@@ -13013,6 +13226,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--4a0a1bbb-eac5-5997-aa9c-b1e446475db8",
+      "name": "Google Chrome"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--4b606a55-f7c9-599c-ac2f-57cd673950f4",
       "name": "Red Hat Directory Server 12",
       "vendor": "Red Hat"
@@ -13023,6 +13242,12 @@
       "id": "software--4ed122ce-13aa-5649-a15f-051cbc805f26",
       "name": "node-cross-spawn (\u003e= 7.0.0, \u003c 7.1.1)",
       "vendor": "moxystudio"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--4f6ec690-86f8-574d-8d9f-d1a363c8e534",
+      "name": "Opera"
     },
     {
       "type": "software",
@@ -13245,6 +13470,12 @@
       "id": "software--8ab1df31-c078-542b-969c-dca7dfad3f1c",
       "name": "Red Hat Discovery 2",
       "vendor": "Red Hat"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--8d50df48-3f36-55ba-80fc-03d6b143b925",
+      "name": "Google Chrome Helper"
     },
     {
       "type": "software",
@@ -13486,6 +13717,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--c13d4f98-e67d-5852-8417-47c04dc359b6",
+      "name": "Safari"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--c4642e90-9eef-54f0-afa7-a3edddcf7551",
       "name": "Red Hat Enterprise Linux 6",
       "vendor": "Red Hat"
@@ -13580,6 +13817,12 @@
       "id": "software--d88d667c-2489-5263-a58f-56d104407e93",
       "name": "PC Tools Internet Security",
       "vendor": "Symantec"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--dab0cd94-65a8-5676-bf0c-f05063b4c107",
+      "name": "Microsoft Edge"
     },
     {
       "type": "software",

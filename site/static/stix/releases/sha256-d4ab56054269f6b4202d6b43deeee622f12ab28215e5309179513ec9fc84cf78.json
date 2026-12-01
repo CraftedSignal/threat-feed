@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--dd4d0a6a-2691-5866-92ac-63ba18e1b9e8",
+  "id": "bundle--c4401742-1e9a-5702-b8ca-f93681ea2330",
   "objects": [
     {
       "type": "attack-pattern",
@@ -687,6 +687,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1187",
           "url": "https://attack.mitre.org/techniques/T1187"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--260dedee-cd4e-5745-813e-f11eadb293a3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "ARP Cache Poisoning",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1557.002",
+          "url": "https://attack.mitre.org/techniques/T1557/002"
         }
       ]
     },
@@ -32892,6 +32908,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--21555aec-6442-59fc-8b20-ad3489422d74",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T15:11:42.000Z",
+      "modified": "2026-12-01T15:11:42.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--9170bc8f-88b1-515b-9392-31aafadccb40",
+      "target_ref": "attack-pattern--260dedee-cd4e-5745-813e-f11eadb293a3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--215a6e13-d9af-5054-87fd-fbdce2167dec",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -50147,17 +50174,6 @@
       "relationship_type": "uses",
       "source_ref": "report--01074bdf-d167-5622-8f83-9ec214607a3f",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--3a10049b-de26-50bd-b007-d8c42dd5742b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T14:53:59.000Z",
-      "modified": "2026-11-01T14:53:59.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--e5f1895b-738e-593e-9b76-4e08c93ec120",
-      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -109265,17 +109281,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--8c663bc6-0769-5e6c-8130-e6bccbd916b4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--489e2eef-7eb3-57bd-9dcb-0706c8552f6c",
-      "target_ref": "vulnerability--45d9f8af-576c-598a-ad2f-587d6df804fe"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--8c72fe3d-cafa-5a51-8fc9-d513117891ac",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-18T01:33:14.000Z",
@@ -112440,6 +112445,17 @@
       "relationship_type": "has",
       "source_ref": "software--85475315-041c-542e-bcae-560f82ce7f95",
       "target_ref": "vulnerability--d7d996c8-830b-5731-ad0c-6606afef91e5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--910f2b42-5df9-5f56-b63f-8f66c61d0c9e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T15:11:07.000Z",
+      "modified": "2026-12-01T15:11:07.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--cddce3e3-b184-5692-a0b2-a8ce912ffc20",
+      "target_ref": "attack-pattern--e45ab8fc-efb0-5498-ad7e-0b8b432b8de2"
     },
     {
       "type": "relationship",
@@ -140054,17 +140070,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--b7cf648c-9c96-5fa4-bcf0-fa0746a90fa9",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T14:53:54.000Z",
-      "modified": "2026-11-01T14:53:54.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--347a9da5-294a-505e-b4a4-05d96d10d3bd",
-      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--b7d082ae-c380-5355-90ce-593f44415e26",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -143761,17 +143766,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--bd1f680e-e4de-5b46-b771-1b184b9093f6",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--2beae11f-6a95-5e98-a07b-ca3e831a9810",
-      "target_ref": "vulnerability--36fd87f3-121d-5fed-ab4b-1ca81b006607"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--bd1f9c00-5722-5bd2-9073-e6171f4cbfe8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -143922,17 +143916,6 @@
       "relationship_type": "uses",
       "source_ref": "report--1f132545-864a-5323-92b3-75dd8f03e1b2",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--bd4b4151-d037-5aff-a789-e9bbfc8ee9e8",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--94c8f785-186a-5cd4-9c30-d717f1672360",
-      "target_ref": "vulnerability--737c6a33-10b6-513c-b033-8285829391ba"
     },
     {
       "type": "relationship",
@@ -152370,6 +152353,17 @@
       "relationship_type": "has",
       "source_ref": "software--c5ba304f-e45b-5419-8953-93488ec9d0f5",
       "target_ref": "vulnerability--3b80435b-e834-5546-8708-883c0690752c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c8bdb39b-c075-5812-90e3-39cd3b4b191f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T15:11:07.000Z",
+      "modified": "2026-12-01T15:11:07.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--cddce3e3-b184-5692-a0b2-a8ce912ffc20",
+      "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
     },
     {
       "type": "relationship",
@@ -167220,6 +167214,17 @@
       "relationship_type": "has",
       "source_ref": "software--02091b8b-3d48-54f2-b361-0d74a2675a99",
       "target_ref": "vulnerability--8564d7c9-5625-588c-9f9b-1d1db96fa9b5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--dee36889-fcf8-5da3-ba71-485d32fccb2f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T15:11:07.000Z",
+      "modified": "2026-12-01T15:11:07.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--cddce3e3-b184-5692-a0b2-a8ce912ffc20",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -185847,17 +185852,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--f956f1c8-76c3-5cfe-b9b8-e610629859fb",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--2beae11f-6a95-5e98-a07b-ca3e831a9810",
-      "target_ref": "vulnerability--45d9f8af-576c-598a-ad2f-587d6df804fe"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--f958de3e-9dee-534d-aef2-a401f395c154",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -191325,7 +191319,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_epss_max": 0.02973,
+      "x_craftedsignal_epss_max": 0.35347,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -193509,7 +193503,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.01161,
+      "x_craftedsignal_epss_max": 0.24894,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -196507,7 +196501,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.13713,
+      "x_craftedsignal_epss_max": 0.10272,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -197810,6 +197804,7 @@
         "source_url": "https://sploitus.com/exploit?id=CVE-2026-115732",
         "confidence": "high"
       },
+      "x_craftedsignal_epss_max": 0.01319,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -198103,7 +198098,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
-      "x_craftedsignal_epss_max": 0.26985,
+      "x_craftedsignal_epss_max": 0.24378,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -200721,7 +200716,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
-      "x_craftedsignal_epss_max": 0.03024,
+      "x_craftedsignal_epss_max": 0.00873,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -201326,7 +201321,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7,
-      "x_craftedsignal_epss_max": 0.06836,
+      "x_craftedsignal_epss_max": 0.27816,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -202709,7 +202704,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
-      "x_craftedsignal_epss_max": 0.03212,
+      "x_craftedsignal_epss_max": 0.02035,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -204811,6 +204806,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.02335,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -206181,7 +206177,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.04731,
+      "x_craftedsignal_epss_max": 0.03208,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -207234,7 +207230,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_epss_max": 0.04266,
+      "x_craftedsignal_epss_max": 0.03121,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -209077,6 +209073,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01124,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -213377,7 +213374,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_epss_max": 0.0334,
+      "x_craftedsignal_epss_max": 0.04947,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -214286,6 +214283,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.0133,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -214702,7 +214700,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.01475,
+      "x_craftedsignal_epss_max": 0.21807,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -217244,7 +217242,7 @@
         "status": "not_observed"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.02642,
+      "x_craftedsignal_epss_max": 0.25582,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -218868,7 +218866,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.08146,
+      "x_craftedsignal_epss_max": 0.03667,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -219118,6 +219116,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.0277,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -220810,7 +220809,7 @@
         "observed_at": "2026-11-07T10:16:23.000Z",
         "confidence": "medium"
       },
-      "x_craftedsignal_epss_max": 0.0054,
+      "x_craftedsignal_epss_max": 0.0804,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -221077,7 +221076,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
-      "x_craftedsignal_epss_max": 0.04203,
+      "x_craftedsignal_epss_max": 0.02667,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -222216,6 +222215,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_epss_max": 0.01905,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -223789,7 +223789,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_epss_max": 0.00924,
+      "x_craftedsignal_epss_max": 0.24558,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -223935,7 +223935,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.01479,
+      "x_craftedsignal_epss_max": 0.16841,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -224805,7 +224805,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.4,
-      "x_craftedsignal_epss_max": 0.0274,
+      "x_craftedsignal_epss_max": 0.01573,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -228629,7 +228629,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
-      "x_craftedsignal_epss_max": 0.02959,
+      "x_craftedsignal_epss_max": 0.0846,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -228889,7 +228889,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
-      "x_craftedsignal_epss_max": 0.4048,
+      "x_craftedsignal_epss_max": 0.8358,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -232086,7 +232086,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 6.6,
-      "x_craftedsignal_epss_max": 0.02185,
+      "x_craftedsignal_epss_max": 0.00983,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -233021,47 +233021,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_epss_max": 0.01059,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--347a9da5-294a-505e-b4a4-05d96d10d3bd",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T14:53:54.000Z",
-      "modified": "2026-11-01T14:53:54.000Z",
-      "name": "Beta9 Worker: Sandbox path traversal (CVE-2026-120307)",
-      "description": "## Overview\n\nBeta9 worker versions prior to 0.1.756 are vulnerable to a path traversal flaw in the sandbox file API due to improper sanitization in the getHostPathFromContainerPath function. Attackers with a valid workspace token and an active sandbox can perform unauthorized file operations on the host worker filesystem. This access can be used to read or modify data belonging to other tenants and, in cases where the worker pod is assigned cluster-admin permissions, can lead to full cluster compromise. The vulnerability is confirmed to allow reading the Kubernetes service account token.\n\n## Attack Chain\n\n1. Attacker gains access to a valid tenant workspace token.\n2. Attacker initiates or uses an active sandbox session.\n3. Attacker crafts a file path containing sequences that bypass the mount destination prefix check.\n4. The getHostPathFromContainerPath function resolves the malicious path to an absolute path on the host worker filesystem.\n5. The file API calls (Upload, download, stat, list, find-in-files, replace-in-files, or delete-file) interact with the resolved host path.\n6. The attacker reads or modifies sensitive host files, such as the Kubernetes service account token.\n7. If applicable, the attacker uses the stolen service account token to achieve cluster-admin access.\n\n## Impact\n\nAn attacker can achieve full read, write, and delete access to the host worker filesystem as root. This allows for the exfiltration of data from other tenants on the same worker and potential cluster-wide privilege escalation if the worker pod is configured with elevated Kubernetes permissions.\n\n## Recommendation\n\n- Upgrade the Beta9 worker to version 0.1.756 or later immediately to implement os.OpenRoot for sandbox file operations.\n- Audit Kubernetes RBAC configurations for worker pods to ensure the principle of least privilege is applied, specifically restricting cluster-admin access for worker pods.\n- Review access logs for the sandbox file API for anomalous path requests involving multiple parent-directory segments.\n",
-      "published": "2026-11-01T14:53:54.000Z",
-      "object_refs": [
-        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--2beae11f-6a95-5e98-a07b-ca3e831a9810",
-        "vulnerability--36fd87f3-121d-5fed-ab4b-1ca81b006607"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-01-beta9-worker-traversal",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-beta9-worker-traversal/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120307"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-11-01-beta9-worker-traversal",
-      "x_craftedsignal_event_id": "brief-2026-11-01-beta9-worker-traversal",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-beta9-worker-traversal/",
-      "x_craftedsignal_activity_at": "2026-11-01T14:53:54.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.9,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -234154,7 +234113,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.02466,
+      "x_craftedsignal_epss_max": 0.03546,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -240320,6 +240279,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01234,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -246722,6 +246682,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_epss_max": 0.01003,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -248418,6 +248379,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01018,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -248575,7 +248537,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.06244,
+      "x_craftedsignal_epss_max": 0.36425,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -252285,7 +252247,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.09228,
+      "x_craftedsignal_epss_max": 0.20709,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -255208,7 +255170,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.01552,
+      "x_craftedsignal_epss_max": 0.02609,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -255752,7 +255714,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.94055,
+      "x_craftedsignal_epss_max": 0.92061,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -263295,7 +263257,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_epss_max": 0.03154,
+      "x_craftedsignal_epss_max": 0.01702,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -263622,7 +263584,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 7.8,
-      "x_craftedsignal_epss_max": 0.00232,
+      "x_craftedsignal_epss_max": 0.03269,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -264714,7 +264676,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.31905,
+      "x_craftedsignal_epss_max": 0.85129,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -264917,7 +264879,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.04539,
+      "x_craftedsignal_epss_max": 0.03243,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -265941,7 +265903,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
-      "x_craftedsignal_epss_max": 0.08125,
+      "x_craftedsignal_epss_max": 0.09685,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -266515,6 +266477,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_epss_max": 0.01068,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -268101,51 +268064,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--5c67d043-1206-5833-a7ad-876c1818be7a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T14:53:46.000Z",
-      "modified": "2026-11-01T14:53:46.000Z",
-      "name": "Beta9: Build worker isolation deficiency (CVE-2026-120306)",
-      "description": "Beta9 worker pods perform image builds using Buildah with insufficient isolation. Tenant-provided shell commands are executed as RUN instructions within the worker, which shares PID, network, IPC, and user namespaces with the build worker container. The worker runs as UID 0 with CAP_DAC_OVERRIDE. Access to /proc/1/root allows the build process to interact with the worker's filesystem, which contains runc, buildah, and runsc binaries, Kubernetes service account tokens, and mounted host directories.\n",
-      "published": "2026-11-01T14:53:46.000Z",
-      "labels": [
-        "container-security",
-        "privilege-escalation",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--94c8f785-186a-5cd4-9c30-d717f1672360",
-        "vulnerability--737c6a33-10b6-513c-b033-8285829391ba"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-01-beta9-worker-breakout",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-beta9-worker-breakout/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120306"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-11-01-beta9-worker-breakout",
-      "x_craftedsignal_event_id": "brief-2026-11-01-beta9-worker-breakout",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-beta9-worker-breakout/",
-      "x_craftedsignal_activity_at": "2026-11-01T14:53:46.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.9,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--5c88221a-a640-538e-bfb8-a5b9d956c74f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-17T20:32:59.000Z",
@@ -268328,6 +268246,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01047,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -269656,7 +269575,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.94815,
+      "x_craftedsignal_epss_max": 0.99985,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -273071,7 +272990,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_epss_max": 0.04248,
+      "x_craftedsignal_epss_max": 0.02392,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -273253,7 +273172,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_epss_max": 0.02541,
+      "x_craftedsignal_epss_max": 0.03758,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -273305,7 +273224,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_epss_max": 0.00386,
+      "x_craftedsignal_epss_max": 0.07508,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -274564,6 +274483,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_epss_max": 0.01969,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -275482,6 +275402,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01061,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -276032,7 +275953,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_epss_max": 0.01487,
+      "x_craftedsignal_epss_max": 0.03154,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -277839,7 +277760,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.00778,
+      "x_craftedsignal_epss_max": 0.02256,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -278812,7 +278733,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.00356,
+      "x_craftedsignal_epss_max": 0.01719,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -279152,7 +279073,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.03616,
+      "x_craftedsignal_epss_max": 0.024,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -283129,6 +283050,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_epss_max": 0.01164,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -283342,7 +283264,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.28304,
+      "x_craftedsignal_epss_max": 0.99997,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -284143,7 +284065,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.58821,
+      "x_craftedsignal_epss_max": 0.87448,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -284786,7 +284708,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_epss_max": 0.03796,
+      "x_craftedsignal_epss_max": 0.02724,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -285160,6 +285082,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.01218,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -286920,7 +286843,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.69797,
+      "x_craftedsignal_epss_max": 0.94135,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -287270,7 +287193,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.05902,
+      "x_craftedsignal_epss_max": 0.07036,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -287365,7 +287288,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 9.1,
-      "x_craftedsignal_epss_max": 0.59037,
+      "x_craftedsignal_epss_max": 0.99146,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -287860,7 +287783,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
-      "x_craftedsignal_epss_max": 0.02508,
+      "x_craftedsignal_epss_max": 0.04092,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -288527,7 +288450,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.00953,
+      "x_craftedsignal_epss_max": 0.02159,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -291101,7 +291024,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.7,
-      "x_craftedsignal_epss_max": 0.04083,
+      "x_craftedsignal_epss_max": 0.02474,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -292238,7 +292161,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.06466,
+      "x_craftedsignal_epss_max": 0.44363,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -292464,7 +292387,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_epss_max": 0.01898,
+      "x_craftedsignal_epss_max": 0.02922,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -293935,7 +293858,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
-      "x_craftedsignal_epss_max": 0.6652,
+      "x_craftedsignal_epss_max": 0.83242,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -294382,6 +294305,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 6.5,
+      "x_craftedsignal_epss_max": 0.01023,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -296950,7 +296874,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.05476,
+      "x_craftedsignal_epss_max": 0.01971,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -298046,6 +297970,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_epss_max": 0.01425,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -298831,6 +298756,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01295,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -298922,7 +298848,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.04754,
+      "x_craftedsignal_epss_max": 0.03462,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -299676,7 +299602,7 @@
         "confidence": "medium"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.02623,
+      "x_craftedsignal_epss_max": 0.44825,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -299954,7 +299880,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.06138,
+      "x_craftedsignal_epss_max": 0.04422,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -301128,7 +301054,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_epss_max": 0.00976,
+      "x_craftedsignal_epss_max": 0.02678,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -301330,7 +301256,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.05576,
+      "x_craftedsignal_epss_max": 0.63077,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -303108,7 +303034,7 @@
         "observed_at": "2026-11-10T00:00:00.000Z",
         "confidence": "high"
       },
-      "x_craftedsignal_epss_max": 0.13801,
+      "x_craftedsignal_epss_max": 0.77091,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -303342,6 +303268,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.012,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -305726,6 +305653,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01421,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -306288,6 +306216,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_epss_max": 0.0101,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -307770,7 +307699,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.72897,
+      "x_craftedsignal_epss_max": 0.92658,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -311074,6 +311003,53 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--9170bc8f-88b1-515b-9392-31aafadccb40",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T15:11:42.000Z",
+      "modified": "2026-12-01T15:11:42.000Z",
+      "name": "Detecting Adversary-in-the-Middle via On-Path Network Relay",
+      "description": "## Overview\n\nThis detection rule identifies TCP connections that abruptly transition from a direct MAC-to-MAC path to a two-leg path through a third, relay MAC address. This topology change is characteristic of ARP cache poisoning, which attackers use to intercept and relay traffic between two legitimate endpoints. The rule relies on monitoring network flow records for changes in Ethernet pathing while maintaining a consistent Community ID.\n\n## Impact\n\nSuccessful interception allows for credential sniffing, data collection, or unauthorized modification of traffic. If confirmed, the adversary has the capability to observe sensitive information traversing the affected connection.\n\n## Recommendation\n\n- Deploy the provided ES|QL rule within the Elastic Stack (version 9.5.0 or later) to monitor for unexpected path changes.\n- Investigate flagged relay MAC addresses in switch forwarding tables to identify the physical port and associated device.\n- Audit ARP cache, neighbor tables, and switch inspection logs for unauthorized IP-to-MAC bindings.\n- If interception is confirmed, contain the relay device at the switch level, restore legitimate ARP bindings, and initiate a credential rotation for accounts or sessions identified on the compromised path.",
+      "published": "2026-12-01T15:11:42.000Z",
+      "labels": [
+        "credential-access",
+        "mitm",
+        "network-security"
+      ],
+      "object_refs": [
+        "attack-pattern--260dedee-cd4e-5745-813e-f11eadb293a3",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-potential-on-path-relay",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-potential-on-path-relay/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/network/credential_access_potential_on_path_relay_in_tcp_flow.toml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-potential-on-path-relay",
+      "x_craftedsignal_event_id": "brief-2026-12-01-potential-on-path-relay",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-potential-on-path-relay/",
+      "x_craftedsignal_activity_at": "2026-12-01T15:11:42.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--918acd9c-3cdc-5593-8d7b-fdf8892c48c8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T15:22:10.000Z",
@@ -311170,7 +311146,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
-      "x_craftedsignal_epss_max": 0.31794,
+      "x_craftedsignal_epss_max": 0.28818,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -311281,7 +311257,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_epss_max": 0.01905,
+      "x_craftedsignal_epss_max": 0.16409,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -312075,7 +312051,7 @@
         "confidence": "medium"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.06551,
+      "x_craftedsignal_epss_max": 0.6022,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -312868,7 +312844,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.03482,
+      "x_craftedsignal_epss_max": 0.01732,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -312952,6 +312928,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01139,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -313736,7 +313713,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.03888,
+      "x_craftedsignal_epss_max": 0.47188,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -314720,7 +314697,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.03616,
+      "x_craftedsignal_epss_max": 0.04972,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -315768,7 +315745,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 8.2,
-      "x_craftedsignal_epss_max": 0.04271,
+      "x_craftedsignal_epss_max": 0.07324,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -316554,7 +316531,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_epss_max": 0.06173,
+      "x_craftedsignal_epss_max": 0.04945,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -316933,7 +316910,7 @@
         "status": "not_observed"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.00755,
+      "x_craftedsignal_epss_max": 0.04822,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -318357,6 +318334,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8,
+      "x_craftedsignal_epss_max": 0.011,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -319483,6 +319461,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_epss_max": 0.0111,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -321245,7 +321224,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.06508,
+      "x_craftedsignal_epss_max": 0.05082,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -321414,7 +321393,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.19164,
+      "x_craftedsignal_epss_max": 0.13716,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -322563,6 +322542,7 @@
         "observed_at": "2026-11-25T23:21:19.000Z",
         "confidence": "high"
       },
+      "x_craftedsignal_epss_max": 0.71195,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -324262,7 +324242,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_epss_max": 0.67542,
+      "x_craftedsignal_epss_max": 0.89431,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -325256,6 +325236,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.03949,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -326424,7 +326405,7 @@
         "confidence": "medium"
       },
       "x_craftedsignal_cvss_max": 6.5,
-      "x_craftedsignal_epss_max": 0.01042,
+      "x_craftedsignal_epss_max": 0.24894,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -327540,6 +327521,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.01155,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -328860,7 +328842,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.1031,
+      "x_craftedsignal_epss_max": 0.85159,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -331271,7 +331253,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_epss_max": 0.06561,
+      "x_craftedsignal_epss_max": 0.98503,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -332180,7 +332162,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.06246,
+      "x_craftedsignal_epss_max": 0.03601,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -333225,6 +333207,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01104,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -333269,7 +333252,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.24348,
+      "x_craftedsignal_epss_max": 0.47051,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -333658,6 +333641,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.01168,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -336553,7 +336537,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.00953,
+      "x_craftedsignal_epss_max": 0.02159,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -336730,6 +336714,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.01025,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -336874,7 +336859,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.8,
-      "x_craftedsignal_epss_max": 0.02471,
+      "x_craftedsignal_epss_max": 0.0385,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -340543,6 +340528,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.01052,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -341395,7 +341381,7 @@
         "confidence": "medium"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.01307,
+      "x_craftedsignal_epss_max": 0.07323,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -342985,6 +342971,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.0107,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -343221,7 +343208,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 6.1,
-      "x_craftedsignal_epss_max": 0.48608,
+      "x_craftedsignal_epss_max": 0.63759,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -343881,7 +343868,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.01502,
+      "x_craftedsignal_epss_max": 0.18857,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -345007,7 +344994,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_epss_max": 0.17016,
+      "x_craftedsignal_epss_max": 0.74771,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -345570,7 +345557,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.6,
-      "x_craftedsignal_epss_max": 0.03348,
+      "x_craftedsignal_epss_max": 0.01737,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -348773,7 +348760,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.08538,
+      "x_craftedsignal_epss_max": 0.83933,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -348958,6 +348945,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.0116,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -349011,7 +348999,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_epss_max": 0.21379,
+      "x_craftedsignal_epss_max": 0.19154,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -349155,7 +349143,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.24159,
+      "x_craftedsignal_epss_max": 0.51769,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -350109,6 +350097,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.01965,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -350791,6 +350780,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01121,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -351624,7 +351614,7 @@
         "confidence": "low"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.04292,
+      "x_craftedsignal_epss_max": 0.02872,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -357886,6 +357876,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.012,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -358153,7 +358144,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_epss_max": 0.08833,
+      "x_craftedsignal_epss_max": 0.06345,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -358267,7 +358258,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.08036,
+      "x_craftedsignal_epss_max": 0.41741,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -359080,7 +359071,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 9.3,
-      "x_craftedsignal_epss_max": 0.07854,
+      "x_craftedsignal_epss_max": 0.81624,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -359464,7 +359455,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.21171,
+      "x_craftedsignal_epss_max": 0.12516,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -359553,6 +359544,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.01351,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -360809,6 +360801,68 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--cddce3e3-b184-5692-a0b2-a8ce912ffc20",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T15:11:07.000Z",
+      "modified": "2026-12-01T15:11:07.000Z",
+      "name": "Suspicious Browser Child Process on macOS",
+      "description": "## Overview\nThis detection rule identifies the execution of a suspicious browser child process on macOS. Adversaries may gain access to a system or execute code through a user visiting a website by targeting the browser for exploitation.\n\n## Attack Chain\n- Initial Access: Adversaries target a user through a website visit.\n- Execution: Adversaries leverage the browser to execute malicious scripts or commands by spawning child processes.\n\n## Impact\nSuccessful exploitation may allow an adversary to gain access to a system or execute unauthorized commands with the privileges of the user running the browser.\n\n## Recommendation\nDeploy the provided detection rule to monitor for unusual child processes spawned by web browsers. Review findings to filter out legitimate administrative activities or software updates, and ensure the latest security patches are applied to the browser and operating system.",
+      "published": "2026-12-01T15:11:07.000Z",
+      "labels": [
+        "Endpoint",
+        "Execution",
+        "Initial Access",
+        "Threat Detection",
+        "macOS"
+      ],
+      "object_refs": [
+        "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
+        "attack-pattern--e45ab8fc-efb0-5498-ad7e-0b8b432b8de2",
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0f8a065a-e23f-54cd-8ad9-52f0820c0abd",
+        "software--43f4e4b3-3ef8-594c-af48-036432507ac6",
+        "software--4a0a1bbb-eac5-5997-aa9c-b1e446475db8",
+        "software--4f6ec690-86f8-574d-8d9f-d1a363c8e534",
+        "software--8d50df48-3f36-55ba-80fc-03d6b143b925",
+        "software--c13d4f98-e67d-5852-8417-47c04dc359b6",
+        "software--dab0cd94-65a8-5676-bf0c-f05063b4c107"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-suspicious-browser-child-process",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-suspicious-browser-child-process/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://fr.slideshare.net/codeblue_jp/cb19-recent-apt-attack-on-crypto-exchange-employees-by-heungsoo-kang"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/macos/execution_initial_access_suspicious_browser_childproc.toml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://objective-see.com/blog/blog_0x43.html"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-suspicious-browser-child-process",
+      "x_craftedsignal_event_id": "brief-2026-12-01-suspicious-browser-child-process",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-suspicious-browser-child-process/",
+      "x_craftedsignal_activity_at": "2026-12-01T15:11:07.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--cde7c36f-bce2-5ca2-88d3-f4e4f0c78f1c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-12T00:18:58.000Z",
@@ -362052,7 +362106,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.01536,
+      "x_craftedsignal_epss_max": 0.86592,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -362743,7 +362797,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.00507,
+      "x_craftedsignal_epss_max": 0.12794,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -365882,7 +365936,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
-      "x_craftedsignal_epss_max": 0.75266,
+      "x_craftedsignal_epss_max": 0.99225,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -366659,7 +366713,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
-      "x_craftedsignal_epss_max": 0.04144,
+      "x_craftedsignal_epss_max": 0.02474,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -368784,7 +368838,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.01534,
+      "x_craftedsignal_epss_max": 0.14655,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -370359,6 +370413,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01215,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -372037,7 +372092,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 6.1,
-      "x_craftedsignal_epss_max": 0.04815,
+      "x_craftedsignal_epss_max": 0.0608,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -372129,7 +372184,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.3,
-      "x_craftedsignal_epss_max": 0.0023,
+      "x_craftedsignal_epss_max": 0.02338,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -372225,7 +372280,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.19213,
+      "x_craftedsignal_epss_max": 0.78368,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -372550,6 +372605,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_epss_max": 0.02259,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -372779,7 +372835,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.03276,
+      "x_craftedsignal_epss_max": 0.43597,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -373305,7 +373361,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_epss_max": 0.0376,
+      "x_craftedsignal_epss_max": 0.02052,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -374357,6 +374413,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01242,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -374646,7 +374703,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.03663,
+      "x_craftedsignal_epss_max": 0.24122,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -378274,7 +378331,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.20159,
+      "x_craftedsignal_epss_max": 0.43177,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -378558,7 +378615,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_epss_max": 0.09895,
+      "x_craftedsignal_epss_max": 0.10989,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -378610,7 +378667,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_epss_max": 0.03515,
+      "x_craftedsignal_epss_max": 0.0251,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -378696,6 +378753,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01107,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -381012,53 +381070,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--e5f1895b-738e-593e-9b76-4e08c93ec120",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-01T14:53:59.000Z",
-      "modified": "2026-11-01T14:53:59.000Z",
-      "name": "Beta9: Sandbox escape via volume mount path traversal (CVE-2026-120308)",
-      "description": "## Overview\nA path traversal vulnerability exists in Beta9 gateway and worker components where volume identifiers are not validated for ownership or path constraints. By providing a volume identifier containing parent-directory traversal sequences, an authenticated tenant can cause the worker to bind-mount directories from the host filesystem into their sandbox. This grants read/write access to worker files and data belonging to other tenants. This vulnerability is confirmed in gateway version 0.1.769 and worker version 0.1.745.\n\n## Impact\nA tenant with a workspace token can perform unauthorized read and write operations on the underlying worker filesystem, potentially resulting in cross-tenant data exposure and host system compromise.\n\n## Recommendation\nPatch all Beta9 deployments by upgrading the gateway component to version 0.1.776 or later and the worker component to version 0.1.756 or later. These versions implement strict validation of volume identifiers and ownership checks.\n",
-      "published": "2026-11-01T14:53:59.000Z",
-      "labels": [
-        "cloud",
-        "path-traversal",
-        "sandbox-escape"
-      ],
-      "object_refs": [
-        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--2beae11f-6a95-5e98-a07b-ca3e831a9810",
-        "software--489e2eef-7eb3-57bd-9dcb-0706c8552f6c",
-        "vulnerability--45d9f8af-576c-598a-ad2f-587d6df804fe"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-01-beta9-volume-traversal",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-beta9-volume-traversal/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120308"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-11-01-beta9-volume-traversal",
-      "x_craftedsignal_event_id": "brief-2026-11-01-beta9-volume-traversal",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-beta9-volume-traversal/",
-      "x_craftedsignal_activity_at": "2026-11-01T14:53:59.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.9,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--e5f1f7fd-0a2e-51b3-be82-cf25d4298425",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-09T13:49:10.000Z",
@@ -381957,7 +381968,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_epss_max": 0.04471,
+      "x_craftedsignal_epss_max": 0.0301,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -382091,7 +382102,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8,
-      "x_craftedsignal_epss_max": 0.03275,
+      "x_craftedsignal_epss_max": 0.01822,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -385592,6 +385603,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 6.5,
+      "x_craftedsignal_epss_max": 0.01023,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -386055,6 +386067,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_epss_max": 0.01257,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -387357,6 +387370,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.01052,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -389702,7 +389716,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.03572,
+      "x_craftedsignal_epss_max": 0.02548,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -392078,7 +392092,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 5.3,
-      "x_craftedsignal_epss_max": 0.17016,
+      "x_craftedsignal_epss_max": 0.74771,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -394071,7 +394085,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.4,
-      "x_craftedsignal_epss_max": 0.00604,
+      "x_craftedsignal_epss_max": 0.02341,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -394354,6 +394368,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01223,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -395946,7 +395961,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.3,
-      "x_craftedsignal_epss_max": 0.20254,
+      "x_craftedsignal_epss_max": 0.07158,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -397295,6 +397310,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01239,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -397779,7 +397795,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.02258,
+      "x_craftedsignal_epss_max": 0.01054,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -399169,6 +399185,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01262,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -399591,7 +399608,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.08546,
+      "x_craftedsignal_epss_max": 0.2014,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -401828,6 +401845,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01011,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -404321,6 +404339,12 @@
       "id": "software--0f800785-c997-5889-ac42-86adc6bed9e0",
       "name": "SIMATIC Process Historian 2020 / 2022 (All versions)",
       "vendor": "Siemens"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--0f8a065a-e23f-54cd-8ad9-52f0820c0abd",
+      "name": "Firefox"
     },
     {
       "type": "software",
@@ -407686,13 +407710,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--2beae11f-6a95-5e98-a07b-ca3e831a9810",
-      "name": "Worker (\u003c 0.1.756)",
-      "vendor": "Beta9"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--2bf565b7-1656-55e1-90d4-e6e02e40de4f",
       "name": "traefik (\u003e= 3.7.0, \u003c 3.7.11)",
       "vendor": "traefik"
@@ -410729,6 +410746,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--43f4e4b3-3ef8-594c-af48-036432507ac6",
+      "name": "com.apple.WebKit.WebContent"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--4402a9ef-fe11-5111-a1c5-f8535a8cd4ad",
       "name": "rsyslog (8.1901.0 through pre-2026-11-11)",
       "vendor": "rsyslog"
@@ -411442,13 +411465,6 @@
       "id": "software--489c86a5-bff6-5c8c-9b49-ef1c510b5cb1",
       "name": "GMS (\u003c= 9.5.2)",
       "vendor": "SonicWall"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--489e2eef-7eb3-57bd-9dcb-0706c8552f6c",
-      "name": "Gateway (\u003c 0.1.776)",
-      "vendor": "Beta9"
     },
     {
       "type": "software",
@@ -420073,6 +420089,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--8d50df48-3f36-55ba-80fc-03d6b143b925",
+      "name": "Google Chrome Helper"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--8d6824eb-2da9-5b35-94d6-dd733f8887c8",
       "name": "GNU Emacs (\u003e= 28.1, \u003c= 30.2)"
     },
@@ -420941,12 +420963,6 @@
       "id": "software--94bae8ea-b264-5977-b8db-ad477c8ce967",
       "name": "Zephyr RTOS (\u003e= 4.4.0, \u003c 4.5.0)",
       "vendor": "zephyrproject"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--94c8f785-186a-5cd4-9c30-d717f1672360",
-      "name": "Beta9 worker (prior to 0.1.756)"
     },
     {
       "type": "software",
@@ -426674,6 +426690,12 @@
       "id": "software--c12342a2-18ac-5614-b896-3d959fda4585",
       "name": "Tapo P125M (v1.0.2)",
       "vendor": "TP-Link"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--c13d4f98-e67d-5852-8417-47c04dc359b6",
+      "name": "Safari"
     },
     {
       "type": "software",
@@ -454290,22 +454312,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--36fd87f3-121d-5fed-ab4b-1ca81b006607",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-120307",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-120307",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120307"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--371403f4-a4c4-5502-bb37-3f7a3a642c9c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -459020,22 +459026,6 @@
           "source_name": "cve",
           "external_id": "CVE-2021-2394",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-2394"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--45d9f8af-576c-598a-ad2f-587d6df804fe",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-120308",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-120308",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120308"
         }
       ]
     },
@@ -474108,22 +474098,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-131295",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131295"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--737c6a33-10b6-513c-b033-8285829391ba",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-120306",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-120306",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120306"
         }
       ]
     },
