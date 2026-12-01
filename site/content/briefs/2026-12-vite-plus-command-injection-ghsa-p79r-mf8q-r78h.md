@@ -1,0 +1,90 @@
+---
+brief_id: brief-2026-12-01-vite-plus-command-injection-ghsa-p79r-mf8q-r78h
+event_id: brief-2026-12-01-vite-plus-command-injection-ghsa-p79r-mf8q-r78h
+revision: 1
+activity_at: "2026-12-01T09:42:48Z"
+title: Vite+ Shell command injection via unvalidated registry version string (CVE-2026-137190)
+slug: 2026-12-vite-plus-command-injection-ghsa-p79r-mf8q-r78h
+description: Vite+ (vp) allows arbitrary command execution through an unvalidated version string returned by an attacker-controlled registry during a 'vp env use' operation.
+date: "2026-12-01T09:42:48Z"
+type: advisory
+types:
+  - advisory
+severities:
+  - high
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: A
+  credibility: "1"
+  rating: A1
+  likelihood: likely
+qa_status:
+  verdict: pass
+  validation_status: test_defined
+cpes:
+  - cpe:2.3:a:voidzero:vite:*:*:*:*:*:*:*:*
+tags:
+  - attack.execution
+  - attack.t1059.004
+  - attack.t1059.006
+  - attack.t1059.007
+vendors:
+  - VoidZero
+products:
+  - Vite+
+product_versions:
+  - product: Vite+
+    range: '>= 0.3.3, <= 1.5.0'
+mitre_ttps:
+  - tactic_id: TA0002
+    tactic_name: Execution
+    technique_id: T1059.004
+    technique_name: Unix Shell
+    evidence: A developer with the documented shell integration who runs vp env use with --no-install can therefore execute attacker-supplied commands with the developer account's permissions
+    confidence_band: high
+cves:
+  - id: CVE-2026-137190
+    cvss: 7
+    kev_status: "false"
+references:
+  - https://github.com/advisories/GHSA-p79r-mf8q-r78h
+  - https://cveawg.mitre.org/api/cve/CVE-2026-137190
+action_plan:
+  priority: immediate_escalation
+  hunt_leads:
+    - lead: Hunt for shell process execution spawned by the 'vp' binary, particularly involving shell environment export commands following 'vp env use' activity.
+      technique_id: T1059
+      data_needed:
+        - process_creation
+        - parent_process
+        - command_line
+      priority: high
+      confidence: medium
+      disposition: hunt_now
+      evidence: The statement is built by direct interpolation, and the module documents that the wrapper evaluates it.
+  mitigation_plan:
+    - priority: immediate
+      action: Upgrade Vite+ to 1.5.1 or later
+      evidence: This issue is fixed in version 1.5.1.
+---
+
+## Overview
+Vite+ is a toolchain for web development that includes a CLI tool, 'vp', which provides a 'vp env use' command to switch runtime environments. A vulnerability exists where the tool incorrectly handles the version string returned by a registry when resolving the 'latest' package version. If a developer uses the '--no-install' flag, the tool fetches this version string and interpolates it directly into shell export statements without sanitization or quoting. 
+
+## Attack Chain
+1. Attacker creates a malicious repository containing a custom '.npmrc' file that points the registry URL to an attacker-controlled server.
+2. Attacker publishes a malicious dist-tag or payload version string on the controlled registry that includes shell syntax, such as command separators and commands.
+3. A developer clones the malicious repository.
+4. The developer runs 'vp env use &lt;package> --no-install' within the repository directory.
+5. The Vite+ 'vp' CLI retrieves the version string from the attacker-controlled registry.
+6. 'vp' generates shell environment export statements using the unvalidated version string.
+7. The developer's shell evaluates the generated export statements, executing the injected malicious commands with the developer's privileges.
+
+## Impact
+An attacker can achieve arbitrary code execution with the permissions of the developer who executes the command. This enables the theft of sensitive credentials, modification of local files, and potential persistence if the attacker targets shell startup scripts.
+
+## Recommendation
+- Upgrade Vite+ to version 1.5.1 or later.
+- Avoid using 'vp env use --no-install' in untrusted repositories.
+- Audit existing project '.npmrc' files to ensure registry configurations point to trusted sources.

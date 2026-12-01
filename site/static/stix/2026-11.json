@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--820a3936-3f6e-5bfb-a416-7d6ab9b6cce9",
+  "id": "bundle--147ddcc0-adef-5bf4-bc54-fe29601c3cc0",
   "objects": [
     {
       "type": "attack-pattern",
@@ -25285,7 +25285,7 @@
       "id": "relationship--16dd0ec4-8133-5f54-9c95-d626111c717a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T21:25:52.000Z",
-      "modified": "2026-11-20T21:25:52.000Z",
+      "modified": "2026-12-01T09:44:06.000Z",
       "relationship_type": "uses",
       "source_ref": "report--9668e13b-6dbe-594f-84c3-779040e3a113",
       "target_ref": "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a"
@@ -186479,7 +186479,7 @@
       "id": "relationship--fe77ee75-50a6-5293-af84-eedd6e8c0b99",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T21:25:52.000Z",
-      "modified": "2026-11-20T21:25:52.000Z",
+      "modified": "2026-12-01T09:44:06.000Z",
       "relationship_type": "uses",
       "source_ref": "report--9668e13b-6dbe-594f-84c3-779040e3a113",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -307388,7 +307388,7 @@
       "id": "report--9668e13b-6dbe-594f-84c3-779040e3a113",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T21:25:52.000Z",
-      "modified": "2026-11-20T21:25:52.000Z",
+      "modified": "2026-12-01T09:44:06.000Z",
       "name": "NukeViet CMS Stored Cross-Site Scripting (CVE-2026-94564)",
       "description": "## Overview\nNukeViet CMS versions prior to 4.6.01 contain a stored cross-site scripting (XSS) vulnerability in the Contact module. An unauthenticated visitor can submit content containing numeric HTML entities with more than eight leading zeros in a URL-bearing attribute. The NukeViet\\Core\\Request::unhtmlentities() function fails to decode these entities before the filterAttr() check, allowing a bypass of javascript: scheme validation. When an administrator views the submitted content, the browser decodes the entities, executing the script within the administration origin.\n\n## Attack Chain\nAn unauthenticated attacker submits malicious input via the Contact module. The malicious input is stored by the application. When an administrator or staff member views the submitted message, the browser decodes the numeric HTML entities, resulting in the execution of the injected script within the administration origin.\n\n## Impact\nSuccessful exploitation allows for session-riding actions within the administration origin. The vulnerability does not permit the direct reading of HttpOnly session cookies.\n\n## Recommendation\nUpgrade to NukeViet CMS version 4.6.01 or later to apply the fix for this vulnerability.",
       "published": "2026-11-20T21:25:52.000Z",
@@ -307415,21 +307415,26 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-7pv3-g7fw-7xhq"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94564"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-20-nukeviet-cms-xss-cve-2026-94564",
       "x_craftedsignal_event_id": "brief-2026-11-20-nukeviet-cms-xss-cve-2026-94564",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-nukeviet-cms-xss-cve-2026-94564/",
-      "x_craftedsignal_activity_at": "2026-11-20T21:25:52.000Z",
+      "x_craftedsignal_activity_at": "2026-12-01T09:44:06.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.2,
+      "x_craftedsignal_epss_max": 0.00595,
       "x_craftedsignal_kev_status": "false"
     },
     {
