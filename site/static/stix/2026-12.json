@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--4f654f04-bb5a-5ad9-af6c-9fecb2c55538",
+  "id": "bundle--1ca6541a-27e3-5395-b303-a3a6afc4cab0",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2500,6 +2500,17 @@
       "relationship_type": "has",
       "source_ref": "software--1772b403-531f-516c-9382-5b1489cd55a3",
       "target_ref": "vulnerability--a964f4a3-42d7-5e31-b788-3a37857a5157"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--71a49c7a-d8cc-560e-aeda-ebded69833fd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--9d99086e-be29-5500-90ef-5e41becf3bbe",
+      "target_ref": "vulnerability--8fcd5c82-d2c7-5a5b-852f-7b352fab7e70"
     },
     {
       "type": "relationship",
@@ -8810,6 +8821,45 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6cd32d0a-9a35-5796-8ee6-19597c7dd286",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T19:11:13.000Z",
+      "modified": "2026-12-01T19:11:13.000Z",
+      "name": "Apache NiFi: Missing Authorization for Controller Service Component Updates (CVE-2026-97733)",
+      "description": "## Overview\n\nApache NiFi versions 1.0.0 through 2.12.0 contain an authorization vulnerability (CVE-2026-97733) in the Controller Service references REST API. The vulnerability occurs because the API incorrectly validates component state changes when an authenticated user provides an empty or incomplete set of component revisions in the request. This can allow unauthorized modification of component states.\n\n## Impact\n\nThe vulnerability allows an authenticated user to perform state changes on components they might otherwise be restricted from modifying due to missing or bypassed authorization checks.\n\n## Recommendation\n\n- Upgrade Apache NiFi to a version beyond 2.12.0. The vendor advisory indicates the vulnerability affects all versions from 1.0.0 through 2.12.0.\n- Audit logs for the Controller Service REST API endpoints, specifically looking for requests that modify component states with missing or incomplete revision parameters.",
+      "published": "2026-12-01T19:11:13.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--9d99086e-be29-5500-90ef-5e41becf3bbe",
+        "vulnerability--8fcd5c82-d2c7-5a5b-852f-7b352fab7e70"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-nifi-auth-bypass-cve-2026-97733",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-nifi-auth-bypass-cve-2026-97733/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/960"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-nifi-auth-bypass-cve-2026-97733",
+      "x_craftedsignal_event_id": "brief-2026-12-01-nifi-auth-bypass-cve-2026-97733",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-nifi-auth-bypass-cve-2026-97733/",
+      "x_craftedsignal_activity_at": "2026-12-01T19:11:13.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -15381,6 +15431,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--9d99086e-be29-5500-90ef-5e41becf3bbe",
+      "name": "NiFi (1.0.0 through 2.12.0)",
+      "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--9dd86995-ece8-52ce-99be-084cf24ff46c",
       "name": "Red Hat Enterprise Linux 10",
       "vendor": "Red Hat"
@@ -17740,6 +17797,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-139623",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139623"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--8fcd5c82-d2c7-5a5b-852f-7b352fab7e70",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-97733",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-97733",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97733"
         }
       ]
     },
