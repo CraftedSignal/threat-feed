@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--645c28c9-23cc-5f24-9262-9eca0d449acf",
+  "id": "bundle--c067f83b-11ad-5186-b4bf-6e54789799ef",
   "objects": [
     {
       "type": "attack-pattern",
@@ -39229,17 +39229,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--cba97671-b0ab-5685-8000-585c1e3a1c68",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-02T12:02:49.000Z",
-      "modified": "2026-09-02T12:02:49.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--a3976f0d-b2eb-5343-953a-481ab2d02cfd",
-      "target_ref": "attack-pattern--fe1e140b-0e35-5f0d-a990-f0c9146cacb3"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--cbacd68f-f76e-590f-aec1-2bad8a6651b7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -45070,17 +45059,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--ea6c1a9f-2c4b-59a6-9d86-a9b595740e74",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-02T12:03:04.000Z",
-      "modified": "2026-09-02T12:03:04.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--dea6d1b2-312d-55ac-957b-8da464548d45",
-      "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--ea8749e1-af2a-53db-a1b0-e57ff4190796",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -47479,17 +47457,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--f8fcd5a6-a8f4-5f08-9817-e26ca86dc78f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--95846b91-31f3-50b4-9893-5c04a881bc8c",
-      "target_ref": "vulnerability--19cdab54-a587-5850-ad97-4059aa936212"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--f907c8b0-4ebd-5387-a9e0-d9759550dcd2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -48025,17 +47992,6 @@
       "relationship_type": "has",
       "source_ref": "software--a9a91ff1-0630-51ed-abbe-137c08e2600a",
       "target_ref": "vulnerability--e687afa9-277f-5c01-a7a4-f6a1c6f0621a"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--fc3b72a0-4b86-5a27-8e5d-a235917173c3",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-02T12:02:56.000Z",
-      "modified": "2026-09-02T12:02:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--fdb62ca5-37e0-547c-b915-f61afba71f2b",
-      "target_ref": "attack-pattern--fe1e140b-0e35-5f0d-a990-f0c9146cacb3"
     },
     {
       "type": "relationship",
@@ -90417,53 +90373,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--a3976f0d-b2eb-5343-953a-481ab2d02cfd",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-02T12:02:49.000Z",
-      "modified": "2026-09-02T12:02:49.000Z",
-      "name": "Information Disclosure Vulnerability in IBM QRadar SIEM",
-      "description": "## Overview\n\nIBM has disclosed a security vulnerability identified as CVE-2024-42037 affecting IBM QRadar SIEM. The vulnerability permits a remote, authenticated attacker to access sensitive information that should otherwise be restricted. Successful exploitation of this flaw leads to unauthorized information disclosure, potentially exposing configuration details, logs, or system data. This issue highlights the importance of access control verification within the SIEM environment. As of the current advisory, there are no reports of widespread active exploitation, but the impact necessitates prompt patch management to prevent potential reconnaissance activities by authorized users who may attempt to exceed their privileges.\n\n## Impact\n\nThe vulnerability allows an authenticated user to bypass intended access controls to retrieve restricted system data. Successful exploitation could compromise the confidentiality of security data managed by the SIEM, affecting organizations that rely on QRadar for sensitive log aggregation and incident response. The scope of impact is limited to organizations using vulnerable versions of IBM QRadar SIEM.\n\n## Recommendation\n\nPrioritize patching of the affected IBM QRadar SIEM instances as specified by the vendor's security bulletin. Monitor access logs for unusual patterns of data retrieval or high volumes of unexpected queries originating from authenticated user accounts.\n",
-      "published": "2026-09-02T12:02:49.000Z",
-      "labels": [
-        "ibm-qradar",
-        "information-disclosure",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--fe1e140b-0e35-5f0d-a990-f0c9146cacb3",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--95846b91-31f3-50b4-9893-5c04a881bc8c",
-        "vulnerability--19cdab54-a587-5850-ad97-4059aa936212"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-02-ibm-qradar-disclosure",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-ibm-qradar-disclosure/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3139"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-02-ibm-qradar-disclosure",
-      "x_craftedsignal_event_id": "brief-2026-09-02-ibm-qradar-disclosure",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-ibm-qradar-disclosure/",
-      "x_craftedsignal_activity_at": "2026-09-02T12:02:49.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "threat",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.3,
-      "x_craftedsignal_epss_max": 0.00124,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--a3b4dd83-23fe-5650-bc1d-b95169e18bed",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-28T01:11:25.000Z",
@@ -107280,49 +107189,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--dea6d1b2-312d-55ac-957b-8da464548d45",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-02T12:03:04.000Z",
-      "modified": "2026-09-02T12:03:04.000Z",
-      "name": "Filebeat Denial of Service Vulnerability",
-      "description": "## Overview\n\nA vulnerability has been identified in Filebeat that allows a remote, authenticated attacker to conduct a denial of service (DoS) attack. The flaw resides within the processing logic of the application when handling specific authenticated requests. Successful exploitation of this vulnerability results in the disruption of service availability for the affected Filebeat instance. This poses a operational risk to environments relying on Filebeat for critical log shipping and data ingestion pipelines. Organizations using Filebeat should review their authentication configurations and ensure that only trusted entities have access to the service management interfaces to minimize the risk of malicious exploitation. \n\n## Impact\n\nSuccessful exploitation results in a denial of service, rendering the Filebeat instance unresponsive or causing it to crash. This interrupts the flow of log data to centralized logging platforms, causing gaps in audit trails and observability, potentially masking further malicious activity. The target scope includes all deployments of Filebeat reachable by authenticated users.\n\n## Recommendation\n\nPrioritize monitoring of system resource utilization on hosts running Filebeat. Monitor log shipping delays or service restarts that may indicate an ongoing DoS condition. Ensure that Filebeat management interfaces are restricted to authorized administrative networks and enforce strict authentication controls. Monitor for unusual authentication attempts originating from untrusted network segments.\n",
-      "published": "2026-09-02T12:03:04.000Z",
-      "labels": [
-        "denial-of-service",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--ccbb337b-7f70-53aa-874e-45b11108264d"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-02-filebeat-dos",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-filebeat-dos/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3134"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-02-filebeat-dos",
-      "x_craftedsignal_event_id": "brief-2026-09-02-filebeat-dos",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-filebeat-dos/",
-      "x_craftedsignal_activity_at": "2026-09-02T12:03:04.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--debab722-a8d3-5449-a7a7-06ea2f000d99",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-26T10:59:04.000Z",
@@ -116306,50 +116172,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--fdb62ca5-37e0-547c-b915-f61afba71f2b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-02T12:02:56.000Z",
-      "modified": "2026-09-02T12:02:56.000Z",
-      "name": "Information Disclosure Vulnerability in MailPit",
-      "description": "## Overview\n\nThe BSI has reported an information disclosure vulnerability affecting MailPit, a widely used open-source email testing tool. The vulnerability permits a remote, unauthenticated attacker to bypass existing security controls and access sensitive information managed by the application. Because MailPit is frequently deployed in development and staging environments to capture and inspect emails, this exposure may lead to the exfiltration of credentials, personal identifiable information (PII), or internal project details contained within intercepted messages. Defenders should prioritize auditing instances of MailPit for unauthorized access and ensuring that exposure to public networks is restricted, as the tool is not intended for production-grade security postures.\n\n## Impact\n\nSuccessful exploitation results in the unauthorized disclosure of sensitive data processed by the MailPit instance. Depending on the environment, this may include cleartext passwords, password reset links, or other PII contained in development or test emails, leading to potential account takeovers or broader credential exposure across development pipelines.\n\n## Recommendation\n\n- Restrict access to MailPit instances via network-level controls such as firewall rules or VPNs to ensure they are not exposed to the public internet.\n- Review access logs to MailPit to identify unusual patterns or unauthorized requests targeting the web interface.\n- Upgrade MailPit to the latest version as soon as a security update is released by the maintainers.\n",
-      "published": "2026-09-02T12:02:56.000Z",
-      "labels": [
-        "information-disclosure",
-        "mailpit",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--fe1e140b-0e35-5f0d-a990-f0c9146cacb3",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--32e48c25-6ed8-5686-8756-bf93f1a88a0d"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-02-mailpit-info-disclosure",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-mailpit-info-disclosure/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3138"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-02-mailpit-info-disclosure",
-      "x_craftedsignal_event_id": "brief-2026-09-02-mailpit-info-disclosure",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-mailpit-info-disclosure/",
-      "x_craftedsignal_activity_at": "2026-09-02T12:02:56.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--fdb82421-495f-5f81-9279-6beb52c1ffea",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-03T13:36:02.000Z",
@@ -119126,13 +118948,6 @@
       "id": "software--32d19518-afd3-55b1-855a-1bd9aa991a58",
       "name": "Shuffle through (2.2.1)",
       "vendor": "Shuffle"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--32e48c25-6ed8-5686-8756-bf93f1a88a0d",
-      "name": "MailPit",
-      "vendor": "MailPit"
     },
     {
       "type": "software",
@@ -123650,13 +123465,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--95846b91-31f3-50b4-9893-5c04a881bc8c",
-      "name": "QRadar SIEM",
-      "vendor": "IBM"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--95a8b3fe-5aef-5412-967b-cd0aabc2d854",
       "name": "AWS Lambda",
       "vendor": "Amazon"
@@ -126214,13 +126022,6 @@
       "id": "software--cc963e8c-b313-570b-972c-b5d405bd8eff",
       "name": "Perses (\u003c 0.54.0-rc.0)",
       "vendor": "Perses"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--ccbb337b-7f70-53aa-874e-45b11108264d",
-      "name": "Filebeat",
-      "vendor": "Elastic"
     },
     {
       "type": "software",
@@ -131118,22 +130919,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-85397",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85397"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--19cdab54-a587-5850-ad97-4059aa936212",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2024-42037",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2024-42037",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-42037"
         }
       ]
     },

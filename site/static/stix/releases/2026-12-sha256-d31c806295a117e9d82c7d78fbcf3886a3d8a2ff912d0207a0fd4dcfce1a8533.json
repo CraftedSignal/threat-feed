@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--a381a653-f548-5f72-ba5a-d85a549bd441",
+  "id": "bundle--1e5329a6-193c-5788-9f6b-c1545ea37642",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1202,6 +1202,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--248c55b8-d394-57dd-8c97-340630a55499",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T12:14:41.000Z",
+      "modified": "2026-12-01T12:14:41.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--7c5d7615-a446-5982-bcf9-041e7796a45f",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--25bb8415-ea6e-5cf5-a67d-e420e3d3114d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -1774,6 +1785,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--5839ecc3-dbec-5ab7-addd-6d54057d070b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0bcd1602-410f-5c3f-90cd-229fad0b068e",
+      "target_ref": "vulnerability--c27b238d-f21d-5179-8922-345175431a1c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5844b1e0-a82d-5031-b199-f038fc0ab8cc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2155,6 +2177,17 @@
       "relationship_type": "uses",
       "source_ref": "report--faa2c56f-dffd-512f-ba6b-03744b236c0b",
       "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6ef1842e-92b0-5cd0-aae7-8c24ba6d5587",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f51e752a-dc63-5365-a948-18e317c3f6e9",
+      "target_ref": "vulnerability--064ec99d-0ffe-5f0d-8199-973305a317f5"
     },
     {
       "type": "relationship",
@@ -2764,6 +2797,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--9cf328fc-0428-51c1-9728-c7638f542cc3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--55a679c1-7909-5e23-b4a7-6b2bba3adca2",
+      "target_ref": "vulnerability--2b88f566-91ea-56c5-a17b-47490658ac7d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--9d0ebe3d-01ad-516d-994c-ec0024d8546f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:06:47.000Z",
@@ -2782,6 +2826,17 @@
       "relationship_type": "has",
       "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
       "target_ref": "vulnerability--ea92e5b0-fdf1-5b08-abcf-a85238f8e103"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9f148a98-eb8d-5388-bd8d-41bf69535fd2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T12:14:48.000Z",
+      "modified": "2026-12-01T12:14:48.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--471943a2-4c61-5516-8b0a-f98371d0b884",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -5993,6 +6048,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--471943a2-4c61-5516-8b0a-f98371d0b884",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T12:14:48.000Z",
+      "modified": "2026-12-01T12:14:48.000Z",
+      "name": "GiveWP Seamless Donations: Blind SQL injection (CVE-2026-141091)",
+      "description": "## Overview\n\nThe Seamless Donations plugin for WordPress, maintained by GiveWP, contains a blind SQL injection vulnerability due to improper neutralization of special elements in SQL commands. This vulnerability, identified as CVE-2026-141091, allows an unauthenticated attacker to execute arbitrary SQL queries, which may lead to database exfiltration or manipulation.\n\n## Impact\n\nThe vulnerability is rated with a CVSS 3.1 base score of 9.3 (Critical). It allows an unauthenticated remote attacker to potentially read sensitive data from the underlying database or impact application integrity.\n\n## Recommendation\n\n- Audit the current version of the Seamless Donations plugin in your WordPress environment.\n- Monitor the vendor's official release notes for a security patch addressing CVE-2026-141091, as no fix information is currently provided in the primary source.\n- If a patch is unavailable, consider restricting access to the plugin's functionality or disabling it until a vendor-supplied update is available.",
+      "published": "2026-12-01T12:14:48.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f51e752a-dc63-5365-a948-18e317c3f6e9",
+        "vulnerability--064ec99d-0ffe-5f0d-8199-973305a317f5"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-seamless-donations-sql-injection-cve-2026-141091",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-seamless-donations-sql-injection-cve-2026-141091/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141091"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141091"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-seamless-donations-sql-injection-cve-2026-141091",
+      "x_craftedsignal_event_id": "brief-2026-12-01-seamless-donations-sql-injection-cve-2026-141091",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-seamless-donations-sql-injection-cve-2026-141091/",
+      "x_craftedsignal_activity_at": "2026-12-01T12:14:48.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--48c9d88a-31e9-5314-af63-5f6fd48ec933",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:27:44.000Z",
@@ -8090,6 +8190,47 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7c5d7615-a446-5982-bcf9-041e7796a45f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T12:14:41.000Z",
+      "modified": "2026-12-01T12:14:41.000Z",
+      "name": "ngzxing IntellectKindergarten_Managamenet_System SQL injection (CVE-2026-140262)",
+      "description": "## Overview\nA SQL injection vulnerability exists in the ngzxing IntellectKindergarten_Managamenet_System, specifically affecting the forgetPasswordProcess.php file. The vulnerability allows remote attackers to perform SQL injection by manipulating the 'email' parameter. The vendor utilizes a rolling release model, and no specific fixed version is currently documented. Public exploit material exists for this vulnerability.\n\n## Impact\nSuccessful exploitation allows remote attackers to manipulate database queries, which may result in unauthorized data access or modification. The vulnerability has a CVSS v3.1 base score of 7.3.\n\n## Recommendation\n- Audit web server logs for suspicious requests targeting 'forgetPasswordProcess.php' with malicious SQL patterns in the 'email' parameter.\n- Since the software uses a rolling release model, monitor the vendor's repository for updates addressing this vulnerability.\n- Implement input validation and parameterized queries for the 'email' argument in 'forgetPasswordProcess.php' to mitigate the risk.",
+      "published": "2026-12-01T12:14:41.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0bcd1602-410f-5c3f-90cd-229fad0b068e",
+        "vulnerability--c27b238d-f21d-5179-8922-345175431a1c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-ngzxing-kindergarten-sqli-cve-2026-140262",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-ngzxing-kindergarten-sqli-cve-2026-140262/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140262"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-ngzxing-kindergarten-sqli-cve-2026-140262",
+      "x_craftedsignal_event_id": "brief-2026-12-01-ngzxing-kindergarten-sqli-cve-2026-140262",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ngzxing-kindergarten-sqli-cve-2026-140262/",
+      "x_craftedsignal_activity_at": "2026-12-01T12:14:41.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -10350,6 +10491,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--c07afdc8-31b0-5a0d-801d-5ad1dba77c06",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T12:14:33.000Z",
+      "modified": "2026-12-01T12:14:33.000Z",
+      "name": "TOTOLINK X6000R: Authentication bypass vulnerability (CVE-2026-140263)",
+      "description": "## Overview\n\nA critical authentication bypass vulnerability has been identified in the TOTOLINK X6000R firmware version 9.4.0cu.1640_B20260528. The vulnerability exists within the function sub_4151C0 of the file cstecgi.cgi in the shttpd component. By manipulating the 'action' argument, an unauthenticated remote attacker can bypass authentication mechanisms. Publicly available exploit code exists for this vulnerability.\n\n## Impact\n\nSuccessful exploitation allows for complete unauthorized control of the affected network device. The vulnerability carries a CVSS score of 10.0, indicating the highest level of severity for confidentiality, integrity, and availability.\n\n## Recommendation\n\nAs of the current advisory, there is no disclosed firmware update to resolve this vulnerability. Until an official patch is provided by the vendor, network administrators should restrict access to the device management interface to trusted IP addresses only and disable remote management features over the public internet.",
+      "published": "2026-12-01T12:14:33.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--55a679c1-7909-5e23-b4a7-6b2bba3adca2",
+        "vulnerability--2b88f566-91ea-56c5-a17b-47490658ac7d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-totolink-x6000r-auth-bypass-cve-2026-140263",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-totolink-x6000r-auth-bypass-cve-2026-140263/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-140263"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140263"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-totolink-x6000r-auth-bypass-cve-2026-140263",
+      "x_craftedsignal_event_id": "brief-2026-12-01-totolink-x6000r-auth-bypass-cve-2026-140263",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-totolink-x6000r-auth-bypass-cve-2026-140263/",
+      "x_craftedsignal_activity_at": "2026-12-01T12:14:33.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--c1ba0b69-7359-5760-8c20-4b6b55abfbc6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:01:44.000Z",
@@ -12225,6 +12410,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0bcd1602-410f-5c3f-90cd-229fad0b068e",
+      "name": "IntellectKindergarten_Managamenet_System (up to e01c2d383d08e78a4b96a923d6e7952f16829210)",
+      "vendor": "ngzxing"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--0c9be255-af99-5e3b-926f-33152e1e0fb2",
       "name": "http4s-ember-core_2.12 (\u003c 0.23.35)",
       "vendor": "http4s"
@@ -12450,6 +12642,13 @@
       "id": "software--53772aa8-d985-5c7e-939a-524a697f3eaa",
       "name": "Netpbm (\u003e= 11.03, \u003c 11.15.08)",
       "vendor": "Netpbm"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--55a679c1-7909-5e23-b4a7-6b2bba3adca2",
+      "name": "X6000R (9.4.0cu.1640_B20260528)",
+      "vendor": "TOTOLINK"
     },
     {
       "type": "software",
@@ -13044,6 +13243,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--f51e752a-dc63-5365-a948-18e317c3f6e9",
+      "name": "Seamless Donations (n/a through 5.3)",
+      "vendor": "GiveWP"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--f55a657f-e192-5a4a-b488-00504ebfb4cc",
       "name": "websocket-driver-ruby",
       "vendor": "faye"
@@ -13135,6 +13341,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-139144",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139144"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--064ec99d-0ffe-5f0d-8199-973305a317f5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-141091",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-141091",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141091"
         }
       ]
     },
@@ -13455,6 +13677,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-139258",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139258"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--2b88f566-91ea-56c5-a17b-47490658ac7d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-140263",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-140263",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140263"
         }
       ]
     },
@@ -15087,6 +15325,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-99983",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99983"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--c27b238d-f21d-5179-8922-345175431a1c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-140262",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-140262",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140262"
         }
       ]
     },
