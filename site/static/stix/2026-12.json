@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--6d69d450-597f-5896-b903-d7bdc66aea86",
+  "id": "bundle--2149f0a5-1ad0-508a-a4d0-4d13278b7510",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1689,6 +1689,28 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3c305f9e-a8ba-544b-9307-28d4aff9d1cc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--69e22910-8fdc-5808-9ed1-80fad1ec547f",
+      "target_ref": "vulnerability--9f9a30fb-73ec-5170-bdff-cb6662b0cc4c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3c7e9eed-be5d-523f-9fda-7834a94c5e8f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--005890c8-162a-5108-bb8d-930f0cb484f1",
+      "target_ref": "vulnerability--08eee77f-4d1c-5db8-bf87-96f300ab4e21"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--3cfc69ef-bf6b-53e6-a790-34ce812526b3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -1799,6 +1821,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--4283949c-897f-596a-8eb5-c154bffe4e38",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--005890c8-162a-5108-bb8d-930f0cb484f1",
+      "target_ref": "vulnerability--666a1919-e5c3-5756-a551-a2ff5468ac22"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--42b37381-6b6e-568d-9acf-6835fe8ab924",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -1828,6 +1861,17 @@
       "relationship_type": "uses",
       "source_ref": "report--efeb86da-364e-55e1-91b9-a0300ff6868d",
       "target_ref": "attack-pattern--a03365ac-fb7d-5f47-ba26-05523ae6a75a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--43ef3cd5-d115-5e4a-ac97-f1066ee8a371",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--005890c8-162a-5108-bb8d-930f0cb484f1",
+      "target_ref": "vulnerability--05fe12c0-6ca8-526a-a376-2cb220451615"
     },
     {
       "type": "relationship",
@@ -2052,6 +2096,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--52cd9ae3-ac48-5f03-942c-a8e4953862f3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5cb606de-c87a-561d-b697-9661cd36c64c",
+      "target_ref": "vulnerability--9f9a30fb-73ec-5170-bdff-cb6662b0cc4c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--53296f08-37c4-5838-9f29-1d8f41d4684d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2070,6 +2125,17 @@
       "relationship_type": "uses",
       "source_ref": "report--1e7ffe60-b517-5f59-b34f-8c7cfa66c707",
       "target_ref": "attack-pattern--8fc56897-9604-585d-b9ba-92e6c29d47c9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--53cc2154-cfa1-5a26-878e-590b130edfd2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:38:11.000Z",
+      "modified": "2026-12-01T21:38:11.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--397ad8db-d885-5da7-9297-8cd1ef771208",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -2206,6 +2272,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--5b585d0e-1cde-58fe-828d-553dc37b073d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3e9ca53f-d4d0-53aa-bcc9-535433d6e9aa",
+      "target_ref": "vulnerability--f19c6385-8d1a-5075-8717-08c12b76df9d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5bc8245e-5b36-53dc-93c0-6b6488b906e4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2323,6 +2400,17 @@
       "relationship_type": "uses",
       "source_ref": "report--b733f20a-8ac3-5e92-86a8-5c399b642da8",
       "target_ref": "attack-pattern--119922bc-1709-5c39-a91d-5cfccacef48a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--63b9569e-a3d5-574c-8647-0772b6d4c710",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--005890c8-162a-5108-bb8d-930f0cb484f1",
+      "target_ref": "vulnerability--caa9b1f8-2a3f-597f-be12-83f6fdcccaaf"
     },
     {
       "type": "relationship",
@@ -2554,6 +2642,17 @@
       "relationship_type": "has",
       "source_ref": "software--4ed122ce-13aa-5649-a15f-051cbc805f26",
       "target_ref": "vulnerability--aaf92f85-a35c-5342-9cd1-647014bcd5f8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6e5d2c3f-e6b3-523f-ba3e-ac55320d3018",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:37:59.000Z",
+      "modified": "2026-12-01T21:37:59.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e6a1005d-678e-5011-8a9a-b93a92a96350",
+      "target_ref": "attack-pattern--c4489928-de90-5790-a03c-dc56a4c9d32b"
     },
     {
       "type": "relationship",
@@ -3042,6 +3141,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--8db6e513-1f1d-534b-8008-e3ed57825f8c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--005890c8-162a-5108-bb8d-930f0cb484f1",
+      "target_ref": "vulnerability--f1b65b1f-9319-5d91-9c57-22d77603092d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--8dd0f6b8-4cee-5cc3-851f-c11aa26e095a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:06:30.000Z",
@@ -3196,6 +3306,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--9600bec5-0540-549b-a17c-efd26ab4d60f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d857d6ec-5362-5f6a-b856-4c92829d5c44",
+      "target_ref": "vulnerability--2506ea47-5dbf-5c66-a51f-96dcf6f0984f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--96387dd1-d350-5ef2-9bdd-15aa8e1861eb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -3291,6 +3412,17 @@
       "relationship_type": "uses",
       "source_ref": "report--014e3cda-ab32-55cd-8d7d-481652488248",
       "target_ref": "attack-pattern--745c9492-77e4-5572-9132-308959464536"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--989dc903-d139-57a9-a057-1875ba5f3b3e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--005890c8-162a-5108-bb8d-930f0cb484f1",
+      "target_ref": "vulnerability--d6736bf4-b86b-5d1e-a2ad-e7b418e71a29"
     },
     {
       "type": "relationship",
@@ -3423,6 +3555,28 @@
       "relationship_type": "has",
       "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
       "target_ref": "vulnerability--ea92e5b0-fdf1-5b08-abcf-a85238f8e103"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9dc6a423-b656-5b04-8258-4894f48f42ad",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--005890c8-162a-5108-bb8d-930f0cb484f1",
+      "target_ref": "vulnerability--8938affc-1556-5eab-be8a-63be6efd0a77"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9e857086-dc78-529b-a6a4-4955ebbe33a2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--50179917-f23c-5db9-8a6a-429d2048fcb1",
+      "target_ref": "vulnerability--f4aa773c-25d2-5e10-a143-790f5f20809f"
     },
     {
       "type": "relationship",
@@ -3576,6 +3730,17 @@
       "modified": "2026-12-01T09:51:17.000Z",
       "relationship_type": "uses",
       "source_ref": "report--5e22ddde-ae00-5724-9b6c-a5d4653b954b",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--aca158b3-2e57-562a-b454-f69c1e7db1f6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:39:13.000Z",
+      "modified": "2026-12-01T21:39:13.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--a62fc039-09cf-5e70-86ca-e9629415ac3f",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
@@ -3786,6 +3951,17 @@
       "relationship_type": "has",
       "source_ref": "software--3ce6cb4c-14ae-509f-b9c1-2e4f0444321a",
       "target_ref": "vulnerability--2e6b48cf-61d2-5552-8901-0cb1dce1daa8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--bc6017d5-ff19-58bd-aff0-45c6462f33ea",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3e9ca53f-d4d0-53aa-bcc9-535433d6e9aa",
+      "target_ref": "vulnerability--5dd9ee1c-2299-5814-81d8-f324e0d991ec"
     },
     {
       "type": "relationship",
@@ -4142,6 +4318,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--d0b6743a-a39d-5fd1-be07-ba436c3c627c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--005890c8-162a-5108-bb8d-930f0cb484f1",
+      "target_ref": "vulnerability--f4454048-3266-57a2-a694-dbd4d08a6dc2"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--d0bd93b3-cad7-5152-a09f-4aa4b3d098e9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -4237,6 +4424,17 @@
       "relationship_type": "has",
       "source_ref": "software--ba1d2ff5-3000-555a-ab03-83a448da9336",
       "target_ref": "vulnerability--ce7157ff-c061-5dff-b35a-c519349c5d46"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d75eef2d-5727-5791-8dfb-bab7e70e33d9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ce65b0b1-c417-5296-85ae-1368dfd73e42",
+      "target_ref": "vulnerability--67e27778-258a-5dc7-8f45-9636512f83ba"
     },
     {
       "type": "relationship",
@@ -4472,6 +4670,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--e6ba5e35-aa28-5579-a3e3-cc1a7aa9a98a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d857d6ec-5362-5f6a-b856-4c92829d5c44",
+      "target_ref": "vulnerability--f4aa773c-25d2-5e10-a143-790f5f20809f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--e6c41c40-bca8-5b90-a661-688b048f0059",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:23:27.000Z",
@@ -4648,6 +4857,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--f03656d5-9727-5404-a912-efe00408ceef",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--37ba9886-ca4c-5b47-aa01-16e8f92794c4",
+      "target_ref": "vulnerability--f4aa773c-25d2-5e10-a143-790f5f20809f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--f0cd2a78-c994-58dd-a8cb-418ce125b70e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -4699,6 +4919,17 @@
       "relationship_type": "uses",
       "source_ref": "report--5cf6e4d3-1303-53fd-903c-cd09083a134f",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f2a4ba6f-11dc-5f12-b5ef-94b5ecb3d9f1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--50179917-f23c-5db9-8a6a-429d2048fcb1",
+      "target_ref": "vulnerability--2506ea47-5dbf-5c66-a51f-96dcf6f0984f"
     },
     {
       "type": "relationship",
@@ -5276,6 +5507,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0a015675-706d-5143-be77-19f3c0afa2e3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:37:29.000Z",
+      "modified": "2026-12-01T21:37:29.000Z",
+      "name": "ABB Ability Edgenius Gateway and Server authentication bypass (CVE-2026-18377)",
+      "description": "## Overview\n\nABB Ability Edgenius Gateway and Server are affected by an authentication bypass vulnerability (CWE-288) using an alternate path or channel. This vulnerability allows an unauthenticated, remote attacker to bypass authentication controls. ABB Ability Edgenius Gateway through version 3.2.4.1 and ABB Ability Edgenius Server through version 3.2.4.1 are affected. The vendor has not yet disclosed remediation or patch availability.\n\n## Impact\n\nA successful exploit results in a critical impact on confidentiality, integrity, and availability. Per the CVSS v3.1 vector (AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H), the vulnerability is exploitable remotely with low attack complexity, requiring no special privileges or user interaction.\n\n## Recommendation\n\n- Inventory all instances of ABB Ability Edgenius Gateway and Server within the industrial environment.\n- Monitor these assets for unusual administrative activity or unauthorized connections until the vendor releases a security update.\n- Coordinate with your ABB support representative to obtain information regarding the availability of patches for versions through 3.2.4.1.",
+      "published": "2026-12-01T21:37:29.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--50179917-f23c-5db9-8a6a-429d2048fcb1",
+        "software--d857d6ec-5362-5f6a-b856-4c92829d5c44",
+        "vulnerability--2506ea47-5dbf-5c66-a51f-96dcf6f0984f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-abb-edgenius-auth-bypass-cve-2026-18377",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-abb-edgenius-auth-bypass-cve-2026-18377/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-18377"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18377"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-abb-edgenius-auth-bypass-cve-2026-18377",
+      "x_craftedsignal_event_id": "brief-2026-12-01-abb-edgenius-auth-bypass-cve-2026-18377",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-abb-edgenius-auth-bypass-cve-2026-18377/",
+      "x_craftedsignal_activity_at": "2026-12-01T21:37:29.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -6643,6 +6919,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--34e16198-fadb-51f6-b3c7-3c5e6e760ec4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:39:57.000Z",
+      "modified": "2026-12-01T21:39:57.000Z",
+      "name": "HPE Networking Central On-Premises: Query string injection (CVE-2026-137299)",
+      "description": "## Overview\n\nA query string injection vulnerability exists in the API of HPE Networking Central On-Premises (COP). The vulnerability allows an unauthenticated remote attacker to perform unauthorized read access to sensitive information on the affected system.\n\n## Impact\n\nSuccessful exploitation could allow an unauthenticated remote attacker to gain unauthorized read access to sensitive information on the affected system.\n\n## Recommendation\n\nThere is no remediation currently confirmed in the primary evidence. Monitor vendor security advisories for updates.",
+      "published": "2026-12-01T21:39:57.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--005890c8-162a-5108-bb8d-930f0cb484f1",
+        "vulnerability--05fe12c0-6ca8-526a-a376-2cb220451615"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-hpe-cop-query-injection-cve-2026-137299",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-cop-query-injection-cve-2026-137299/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-137299"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137299"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-hpe-cop-query-injection-cve-2026-137299",
+      "x_craftedsignal_event_id": "brief-2026-12-01-hpe-cop-query-injection-cve-2026-137299",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-cop-query-injection-cve-2026-137299/",
+      "x_craftedsignal_activity_at": "2026-12-01T21:39:57.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--3671b86d-7d73-5f48-bb63-c8ae41adec50",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:39:58.000Z",
@@ -6770,6 +7090,54 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--397ad8db-d885-5da7-9297-8cd1ef771208",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:38:11.000Z",
+      "modified": "2026-12-01T21:38:11.000Z",
+      "name": "HPE Networking Central On-Premises: API privilege escalation (CVE-2026-137287)",
+      "description": "## Overview\nA privilege escalation vulnerability exists in the API layer of HPE Networking Central On-Premises (COP). The vulnerability is rated with a CVSS v3.1 base score of 9.9.\n\n## Attack Chain\nSuccessful exploitation requires the attacker to be authenticated with low-privileged credentials and perform remote actions against the API layer of the affected system.\n\n## Impact\nSuccessful exploitation could allow an authenticated low-privileged remote attacker to gain administrative access to the affected system.\n\n## Recommendation\nRemediation information is currently unavailable. Users should monitor official HPE security advisories for updates.",
+      "published": "2026-12-01T21:38:11.000Z",
+      "labels": [
+        "cve-2026-137287"
+      ],
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--005890c8-162a-5108-bb8d-930f0cb484f1",
+        "vulnerability--08eee77f-4d1c-5db8-bf87-96f300ab4e21"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-hpe-central-privilege-escalation-cve-2026-137287",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-central-privilege-escalation-cve-2026-137287/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-137287"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137287"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-hpe-central-privilege-escalation-cve-2026-137287",
+      "x_craftedsignal_event_id": "brief-2026-12-01-hpe-central-privilege-escalation-cve-2026-137287",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-central-privilege-escalation-cve-2026-137287/",
+      "x_craftedsignal_activity_at": "2026-12-01T21:38:11.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.9,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -9050,6 +9418,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--6bd79310-a609-51f7-b593-e4211f4952b3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:38:49.000Z",
+      "modified": "2026-12-01T21:38:49.000Z",
+      "name": "HPE Networking Central On-Premises: API authentication bypass (CVE-2026-137291)",
+      "description": "## Overview\n\nAn authentication bypass exists in the API of HPE Networking Central On-Premises (COP). An unauthenticated remote attacker can circumvent existing authentication controls, potentially gaining unauthorized read-write access to sensitive system information. The vulnerability is rated with a CVSS v3.1 base score of 9.3.\n\n## Impact\n\nSuccessful exploitation allows an unauthenticated remote attacker to perform unauthorized read-write operations on the system, potentially exposing or modifying sensitive system data.\n\n## Recommendation\n\n- Inventory all instances of HPE Networking Central On-Premises (COP) to determine exposure.\n- Monitor HPE security advisories for the release of a patch or mitigation guidance for CVE-2026-137291.\n- Restrict network access to the API interface of Central On-Premises to trusted management subnets only until a fix is available.",
+      "published": "2026-12-01T21:38:49.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--3e9ca53f-d4d0-53aa-bcc9-535433d6e9aa",
+        "vulnerability--5dd9ee1c-2299-5814-81d8-f324e0d991ec"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-hpe-cop-auth-bypass-cve-2026-137291",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-cop-auth-bypass-cve-2026-137291/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-137291"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137291"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-hpe-cop-auth-bypass-cve-2026-137291",
+      "x_craftedsignal_event_id": "brief-2026-12-01-hpe-cop-auth-bypass-cve-2026-137291",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-cop-auth-bypass-cve-2026-137291/",
+      "x_craftedsignal_activity_at": "2026-12-01T21:38:49.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--6c5ef19a-8a67-56ce-831d-6d3fa43d4bde",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:32:44.000Z",
@@ -10528,6 +10940,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--83300d69-b0e3-51a0-8840-cdc69106f1fc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:38:38.000Z",
+      "modified": "2026-12-01T21:38:38.000Z",
+      "name": "HPE Central On-Premises: Insecure deserialization (CVE-2026-137289)",
+      "description": "## Overview\n\nHPE Central On-Premises (COP) version 2.5.8.0 through 2.5.8.12 is vulnerable to insecure deserialization in an API endpoint. An unauthenticated attacker can exploit this flaw to circumvent authentication controls and gain unauthorized access to sensitive information on the affected system and adjacent hosts. As of the current vendor advisory, a specific fixed version has not been disclosed.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated remote attackers to gain unauthorized access to sensitive information and system resources, with potential for impact on adjacent hosts within the network.\n\n## Recommendation\n\n- Immediately audit HPE Central On-Premises deployments for API endpoint exposure.\n- Monitor HPE security advisories for the release of a patch or mitigation guidance for CVE-2026-137289.\n- Restrict access to the COP management API endpoint to trusted administrative networks.",
+      "published": "2026-12-01T21:38:38.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--ce65b0b1-c417-5296-85ae-1368dfd73e42",
+        "vulnerability--67e27778-258a-5dc7-8f45-9636512f83ba"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-hpe-cop-deserialization-cve-2026-137289",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-cop-deserialization-cve-2026-137289/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-137289"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137289"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-hpe-cop-deserialization-cve-2026-137289",
+      "x_craftedsignal_event_id": "brief-2026-12-01-hpe-cop-deserialization-cve-2026-137289",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-cop-deserialization-cve-2026-137289/",
+      "x_craftedsignal_activity_at": "2026-12-01T21:38:38.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--8337e55d-f79d-57a1-a95a-54a62608770a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:59:51.000Z",
@@ -11039,6 +11495,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--91351c99-27be-555c-ac12-59f89d761fd0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:39:40.000Z",
+      "modified": "2026-12-01T21:39:40.000Z",
+      "name": "HPE Networking Central On-Premises command injection (CVE-2026-137297)",
+      "description": "## Overview\nA command injection vulnerability exists in the API endpoint of HPE Networking Central On-Premises (COP) that could allow a remote, low-privilege, authenticated attacker to perform actions on the underlying system.\n\n## Impact\nSuccessful exploitation could allow the attacker to execute arbitrary commands on the underlying host with elevated privileges.\n\n## Recommendation\nRemediation details are currently unknown as the available source does not explicitly state a fixed release. Users should monitor vendor security guidance for updates regarding CVE-2026-137297.",
+      "published": "2026-12-01T21:39:40.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--005890c8-162a-5108-bb8d-930f0cb484f1",
+        "vulnerability--666a1919-e5c3-5756-a551-a2ff5468ac22"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-hpe-cop-command-injection-cve-2026-137297",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-cop-command-injection-cve-2026-137297/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-137297"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137297"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-hpe-cop-command-injection-cve-2026-137297",
+      "x_craftedsignal_event_id": "brief-2026-12-01-hpe-cop-command-injection-cve-2026-137297",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-cop-command-injection-cve-2026-137297/",
+      "x_craftedsignal_activity_at": "2026-12-01T21:39:40.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.3,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -12039,6 +12539,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--a62fc039-09cf-5e70-86ca-e9629415ac3f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:39:13.000Z",
+      "modified": "2026-12-01T21:39:13.000Z",
+      "name": "HPE Networking Central On-Premises: Hard-coded credentials (CVE-2026-137294)",
+      "description": "## Overview\n\nHPE Networking Central On-Premises (COP) contains a vulnerability due to the presence of hard-coded credentials. This vulnerability, tracked as CVE-2026-137294, carries a CVSS v3.1 base score of 9.1.\n\n## Attack Chain\n\nThe vulnerability is exploitable over the network by an unauthenticated remote attacker without requiring user interaction. The attack complexity is rated as low.\n\n## Impact\n\nSuccessful exploitation could allow an unauthenticated remote attacker to gain unauthorized access to the affected system. The vulnerability results in high confidentiality and high integrity impact.\n\n## Recommendation\n\n- Inventory all instances of HPE Networking Central On-Premises (COP).\n- Monitor official vendor security bulletins for updates or remediation instructions, as no fixed version is specified in the current advisory.",
+      "published": "2026-12-01T21:39:13.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--005890c8-162a-5108-bb8d-930f0cb484f1",
+        "vulnerability--f4454048-3266-57a2-a694-dbd4d08a6dc2"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-hpe-cop-credentials-cve-2026-137294",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-cop-credentials-cve-2026-137294/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-137294"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137294"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-hpe-cop-credentials-cve-2026-137294",
+      "x_craftedsignal_event_id": "brief-2026-12-01-hpe-cop-credentials-cve-2026-137294",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-cop-credentials-cve-2026-137294/",
+      "x_craftedsignal_activity_at": "2026-12-01T21:39:13.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--a724ffa7-cfcb-5716-896f-a8ccaeb75cb5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:59:41.000Z",
@@ -12262,6 +12807,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--ab7c978e-efdc-591a-84f5-7f9091a5f9e2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:37:23.000Z",
+      "modified": "2026-12-01T21:37:23.000Z",
+      "name": "ABB Ability Edgenius Gateway and Server client-side security enforcement vulnerability (CVE-2026-16012)",
+      "description": "## Overview\n\nABB Ability Edgenius Gateway and Server are affected by a client-side enforcement of server-side security vulnerability. This flaw allows a low-privileged, network-authenticated user to potentially manipulate client-side logic to bypass server-side security controls. Impact includes unauthorized integrity modifications and potential service disruption.\n\n## Impact\n\nSuccessful exploitation by a low-privileged attacker allows for the bypass of intended server-side security controls, potentially resulting in unauthorized integrity impacts and high availability impact on the affected system.\n\n## Recommendation\n\nAt this time, there is no public information regarding a fixed version for CVE-2026-16012. Organizations utilizing ABB Ability Edgenius Gateway or Server versions 3.2.4.1 and earlier should restrict access to the web interface to authorized internal networks only and monitor for anomalous administrative activity.",
+      "published": "2026-12-01T21:37:23.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--5cb606de-c87a-561d-b697-9661cd36c64c",
+        "software--69e22910-8fdc-5808-9ed1-80fad1ec547f",
+        "vulnerability--9f9a30fb-73ec-5170-bdff-cb6662b0cc4c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-abb-edgenius-cve-2026-16012",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-abb-edgenius-cve-2026-16012/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-16012"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16012"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-abb-edgenius-cve-2026-16012",
+      "x_craftedsignal_event_id": "brief-2026-12-01-abb-edgenius-cve-2026-16012",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-abb-edgenius-cve-2026-16012/",
+      "x_craftedsignal_activity_at": "2026-12-01T21:37:23.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--ac5320d2-d828-5d6d-8024-ecc4ba41987a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T13:06:23.000Z",
@@ -12477,6 +13067,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.4,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b10898af-be10-5f53-8142-929bf0e53b0a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:39:48.000Z",
+      "modified": "2026-12-01T21:39:48.000Z",
+      "name": "HPE Networking Central On-Premises Prototype Pollution (CVE-2026-137298)",
+      "description": "## Overview\n\nAn authenticated prototype pollution vulnerability exists in the API of HPE Networking Central On-Premises (COP). A low-privileged remote attacker can exploit this vulnerability to read device configuration information from the affected system. This vulnerability has been assigned a CVSS v3.1 base score of 7.7.\n\n## Impact\n\nSuccessful exploitation allows an authenticated attacker with low privileges to read sensitive device configuration information from the target system.\n\n## Recommendation\n\nThe provided source does not specify a fixed release for this vulnerability. Organizations should monitor official HPE security advisories for further guidance and potential patches. Verify the currently installed version against official vendor documentation.",
+      "published": "2026-12-01T21:39:48.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--005890c8-162a-5108-bb8d-930f0cb484f1",
+        "vulnerability--8938affc-1556-5eab-be8a-63be6efd0a77"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-hpe-central-on-premises-cve-2026-137298",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-central-on-premises-cve-2026-137298/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-137298"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137298"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-hpe-central-on-premises-cve-2026-137298",
+      "x_craftedsignal_event_id": "brief-2026-12-01-hpe-central-on-premises-cve-2026-137298",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-central-on-premises-cve-2026-137298/",
+      "x_craftedsignal_activity_at": "2026-12-01T21:39:48.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.7,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -13586,6 +14220,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--cfe00207-4766-59bd-ba68-3f73480eec08",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:37:50.000Z",
+      "modified": "2026-12-01T21:37:50.000Z",
+      "name": "HPE Networking Central On-Premises Hard-coded Credentials (CVE-2026-137285)",
+      "description": "## Overview\nHPE Networking Central On-Premises (COP) contains hard-coded credentials that can be exploited by an unauthenticated attacker with network access to log in to the appliance over SSH.\n\n## Impact\nSuccessful exploitation allows an attacker to gain full administrative control of the affected appliance, resulting in a total compromise of system confidentiality, integrity, and availability.\n\n## Recommendation\n- Consult official Hewlett Packard Enterprise (HPE) security guidance for information regarding remediation, updates, or configuration mitigations. No fix is explicitly documented in the current source.",
+      "published": "2026-12-01T21:37:50.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--005890c8-162a-5108-bb8d-930f0cb484f1",
+        "vulnerability--caa9b1f8-2a3f-597f-be12-83f6fdcccaaf"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-hpe-cop-hardcoded-credentials-cve-2026-137285",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-cop-hardcoded-credentials-cve-2026-137285/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-137285"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137285"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-hpe-cop-hardcoded-credentials-cve-2026-137285",
+      "x_craftedsignal_event_id": "brief-2026-12-01-hpe-cop-hardcoded-credentials-cve-2026-137285",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-cop-hardcoded-credentials-cve-2026-137285/",
+      "x_craftedsignal_activity_at": "2026-12-01T21:37:50.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--d08813b9-8a82-5b05-8a50-0e739d99b08f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:37:34.000Z",
@@ -14109,6 +14787,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--dce6264d-412f-5676-a576-84a1b8c20059",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:37:05.000Z",
+      "modified": "2026-12-01T21:37:05.000Z",
+      "name": "ABB Ability: Improper neutralization of input cross-site scripting (CVE-2026-16010)",
+      "description": "## Overview\nABB Ability™ Edgenius Gateway, ABB Ability™ Edgenius Server, and ABB Ability™ APM Predict contain an improper neutralization of input during web page generation ('cross-site scripting') vulnerability. \n\n## Impact\nAccording to CVSS 3.1, this vulnerability has a base score of 8.0 (High). The vulnerability allows for impacts to confidentiality, integrity, and availability. The attack vector is network-based with low privileges required and user interaction required.\n\n## Recommendation\nThere is no fixed release or remediation available for this vulnerability at this time. Users should monitor for updates from the vendor.",
+      "published": "2026-12-01T21:37:05.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--37ba9886-ca4c-5b47-aa01-16e8f92794c4",
+        "software--50179917-f23c-5db9-8a6a-429d2048fcb1",
+        "software--d857d6ec-5362-5f6a-b856-4c92829d5c44",
+        "vulnerability--f4aa773c-25d2-5e10-a143-790f5f20809f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-abb-xss-cve-2026-16010",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-abb-xss-cve-2026-16010/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-16010"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16010"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-abb-xss-cve-2026-16010",
+      "x_craftedsignal_event_id": "brief-2026-12-01-abb-xss-cve-2026-16010",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-abb-xss-cve-2026-16010/",
+      "x_craftedsignal_activity_at": "2026-12-01T21:37:05.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--df8a8794-d2a4-5282-81ab-ae39677b3c43",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:41:45.000Z",
@@ -14334,6 +15058,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e4c0dc75-c927-5cbb-b275-a145a3f9b92a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:39:04.000Z",
+      "modified": "2026-12-01T21:39:04.000Z",
+      "name": "HPE Networking Central On-Premises API authentication bypass (CVE-2026-137293)",
+      "description": "## Overview\nAn authentication bypass vulnerability exists in the API of HPE Networking Central On-Premises (COP). The vulnerability, identified as CVE-2026-137293, allows an unauthenticated remote attacker to interact with the system to send arbitrary email messages.\n\n## Attack Chain\nAn unauthenticated remote attacker can exploit the API authentication bypass to send arbitrary email messages on behalf of the affected system without requiring interaction or elevated privileges.\n\n## Impact\nSuccessful exploitation allows an unauthorized party to send arbitrary email messages from the affected system.\n\n## Recommendation\nMonitor official HPE security advisories for updates and remediation guidance. No fixed release or mitigation is currently provided in the authoritative vulnerability records.",
+      "published": "2026-12-01T21:39:04.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--005890c8-162a-5108-bb8d-930f0cb484f1",
+        "vulnerability--d6736bf4-b86b-5d1e-a2ad-e7b418e71a29"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-hpe-cop-auth-bypass-cve-2026-137293",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-cop-auth-bypass-cve-2026-137293/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-137293"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137293"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-hpe-cop-auth-bypass-cve-2026-137293",
+      "x_craftedsignal_event_id": "brief-2026-12-01-hpe-cop-auth-bypass-cve-2026-137293",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-cop-auth-bypass-cve-2026-137293/",
+      "x_craftedsignal_activity_at": "2026-12-01T21:39:04.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e4e7bb70-9067-597c-af73-5f3a06a4d54f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T17:31:46.000Z",
@@ -14373,6 +15141,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e520077f-9512-5794-b638-4607cd2abbf5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:38:43.000Z",
+      "modified": "2026-12-01T21:38:43.000Z",
+      "name": "HPE Networking Central On-Premises SSRF (CVE-2026-137290)",
+      "description": "## Overview\nA server-side request forgery (SSRF) vulnerability exists in the API of HPE Networking Central On-Premises (COP). A remote attacker with low-privilege authentication can leverage this flaw to read or modify sensitive information on the affected system.\n\n## Impact\nSuccessful exploitation allows authenticated attackers to gain unauthorized access to or modify sensitive information within the environment. The vulnerability has a CVSS v3.1 base score of 9.6.\n\n## Recommendation\n- Identify all instances of HPE Networking Central On-Premises in the environment.\n- Consult the official HPE security advisories for the availability of a patch for the affected versions (2.5.8.0 through 2.5.8.12). \n- Restrict network access to the management API to trusted administrative accounts to reduce the risk of exploitation by low-privileged users.",
+      "published": "2026-12-01T21:38:43.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--3e9ca53f-d4d0-53aa-bcc9-535433d6e9aa",
+        "vulnerability--f19c6385-8d1a-5075-8717-08c12b76df9d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-hpe-central-ssrf-cve-2026-137290",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-central-ssrf-cve-2026-137290/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-137290"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137290"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-hpe-central-ssrf-cve-2026-137290",
+      "x_craftedsignal_event_id": "brief-2026-12-01-hpe-central-ssrf-cve-2026-137290",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-central-ssrf-cve-2026-137290/",
+      "x_craftedsignal_activity_at": "2026-12-01T21:38:43.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.6,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -14422,6 +15234,51 @@
       },
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_epss_max": 0.00621,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e6a1005d-678e-5011-8a9a-b93a92a96350",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-01T21:37:59.000Z",
+      "modified": "2026-12-01T21:37:59.000Z",
+      "name": "HPE Networking Central On-Premises: Hard-coded credentials (CVE-2026-137286)",
+      "description": "## Overview\n\nHPE Networking Central On-Premises (COP) is affected by a vulnerability involving hard-coded credentials, identified as CVE-2026-137286. An unauthenticated, remote attacker could exploit this vulnerability to gain unauthorized access to the system, potentially facilitating the exfiltration or modification of sensitive data. The vulnerability has been assigned a CVSS v3.1 base score of 10.0.\n\n## Impact\n\nSuccessful exploitation allows an unauthenticated remote attacker to obtain or modify sensitive information from the affected system. The potential impact on confidentiality and integrity is high.\n\n## Recommendation\n\nInventory all deployments of HPE Networking Central On-Premises within your environment. Monitor official HPE Security Bulletins for further guidance or patch availability, as the primary source does not currently specify a remediation or fixed release for this vulnerability. Until further information is available, review the exposure of the management interface.",
+      "published": "2026-12-01T21:37:59.000Z",
+      "object_refs": [
+        "attack-pattern--c4489928-de90-5790-a03c-dc56a4c9d32b",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--005890c8-162a-5108-bb8d-930f0cb484f1",
+        "vulnerability--f1b65b1f-9319-5d91-9c57-22d77603092d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-01-hpe-central-on-premises-hardcoded-credentials-cve-2026-137286",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-central-on-premises-hardcoded-credentials-cve-2026-137286/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-137286"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137286"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-01-hpe-central-on-premises-hardcoded-credentials-cve-2026-137286",
+      "x_craftedsignal_event_id": "brief-2026-12-01-hpe-central-on-premises-hardcoded-credentials-cve-2026-137286",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-central-on-premises-hardcoded-credentials-cve-2026-137286/",
+      "x_craftedsignal_activity_at": "2026-12-01T21:37:59.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -15280,6 +16137,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--005890c8-162a-5108-bb8d-930f0cb484f1",
+      "name": "Central On-Premises (COP)",
+      "vendor": "Hewlett Packard Enterprise (HPE)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--03a35498-2cc8-55e1-91cf-4b7260bd0ba9",
       "name": "Linux kernel (5.2 and later, see specific branch exceptions)",
       "vendor": "Linux"
@@ -15570,6 +16434,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--37ba9886-ca4c-5b47-aa01-16e8f92794c4",
+      "name": "Ability™ APM Predict (through 25.2.1)",
+      "vendor": "ABB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--3ce6cb4c-14ae-509f-b9c1-2e4f0444321a",
       "name": "http4s-ember-core_2.13 (\u003c 0.23.35)",
       "vendor": "http4s"
@@ -15580,6 +16451,13 @@
       "id": "software--3dc93e56-41a3-59b2-8845-3e0912391635",
       "name": "mcp-ssh-manager",
       "vendor": "bvisible"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--3e9ca53f-d4d0-53aa-bcc9-535433d6e9aa",
+      "name": "Central On-Premises (COP) (2.5.8.0 through 2.5.8.12)",
+      "vendor": "HPE"
     },
     {
       "type": "software",
@@ -15672,6 +16550,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--50179917-f23c-5db9-8a6a-429d2048fcb1",
+      "name": "Ability™ Edgenius Gateway (through 3.2.4.1)",
+      "vendor": "ABB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--515787c3-16d9-50b2-a742-83ed76350598",
       "name": "Lumen (\u003c= 1.4.0)",
       "vendor": "HoloViz"
@@ -15756,6 +16641,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--5cb606de-c87a-561d-b697-9661cd36c64c",
+      "name": "Ability™ Edgenius Server (\u003c= 3.2.4.1)",
+      "vendor": "ABB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--5d3e6e6b-0c27-51db-885f-21b5667e5aba",
       "name": "jackson-dataformat-avro (2.19.0-2.21.7)",
       "vendor": "FasterXML"
@@ -15829,6 +16721,13 @@
       "id": "software--68003da8-44d9-5a73-a0f2-8c9b400cc76a",
       "name": "Kong Gateway",
       "vendor": "Kong"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--69e22910-8fdc-5808-9ed1-80fad1ec547f",
+      "name": "Ability™ Edgenius Gateway (\u003c= 3.2.4.1)",
+      "vendor": "ABB"
     },
     {
       "type": "software",
@@ -16366,6 +17265,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--ce65b0b1-c417-5296-85ae-1368dfd73e42",
+      "name": "Central On-Premises (COP) (2.5.8.0-2.5.8.12)",
+      "vendor": "HPE"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--d0226772-a278-5e8c-81a6-f95e6c37e535",
       "name": "Linux kernel (\u003e= 6.13, \u003c 6.18.21)",
       "vendor": "Linux"
@@ -16397,6 +17303,13 @@
       "id": "software--d7e6e0ca-7ade-5e3f-8f1c-376bffd5a43c",
       "name": "Linux kernel (\u003e= 5.15)",
       "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--d857d6ec-5362-5f6a-b856-4c92829d5c44",
+      "name": "Ability™ Edgenius Server (through 3.2.4.1)",
+      "vendor": "ABB"
     },
     {
       "type": "software",
@@ -16685,6 +17598,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--05fe12c0-6ca8-526a-a376-2cb220451615",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-137299",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137299",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137299"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--064ec99d-0ffe-5f0d-8199-973305a317f5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -16727,6 +17656,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-139769",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139769"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--08eee77f-4d1c-5db8-bf87-96f300ab4e21",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-137287",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137287",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137287"
         }
       ]
     },
@@ -17047,6 +17992,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-119983",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119983"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--2506ea47-5dbf-5c66-a51f-96dcf6f0984f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-18377",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-18377",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18377"
         }
       ]
     },
@@ -17789,6 +18750,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--5dd9ee1c-2299-5814-81d8-f324e0d991ec",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-137291",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137291",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137291"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--5e57f801-0d93-5001-afb3-9c175229db54",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -17917,6 +18894,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--666a1919-e5c3-5756-a551-a2ff5468ac22",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-137297",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137297",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137297"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--66aedf11-6d75-54ba-acf8-729adb8710e4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -17943,6 +18936,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-99863",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99863"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--67e27778-258a-5dc7-8f45-9636512f83ba",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-137289",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137289",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137289"
         }
       ]
     },
@@ -18461,6 +19470,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--8938affc-1556-5eab-be8a-63be6efd0a77",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-137298",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137298",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137298"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--8c219d7f-1fc1-59fe-874c-ef152ab71ec3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -18775,6 +19800,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-138814",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138814"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--9f9a30fb-73ec-5170-bdff-cb6662b0cc4c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-16012",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-16012",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16012"
         }
       ]
     },
@@ -19421,6 +20462,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--caa9b1f8-2a3f-597f-be12-83f6fdcccaaf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-137285",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137285",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137285"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--cba99715-28ef-543b-a0da-835d85f62e88",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -19655,6 +20712,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-139400",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139400"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--d6736bf4-b86b-5d1e-a2ad-e7b418e71a29",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-137293",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137293",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137293"
         }
       ]
     },
@@ -19933,6 +21006,38 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--f19c6385-8d1a-5075-8717-08c12b76df9d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-137290",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137290",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137290"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f1b65b1f-9319-5d91-9c57-22d77603092d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-137286",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137286",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137286"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--f334c455-6dff-589d-8a1e-55c1bf1952d1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -19949,6 +21054,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--f4454048-3266-57a2-a694-dbd4d08a6dc2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-137294",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137294",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137294"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--f457c478-8d31-5ae7-b11d-20d527a9cccb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -19959,6 +21080,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-139637",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139637"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f4aa773c-25d2-5e10-a143-790f5f20809f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-16010",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-16010",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16010"
         }
       ]
     },
