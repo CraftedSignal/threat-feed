@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--e79a2e6a-a13c-5cc9-8080-eefa583c0d13",
+  "id": "bundle--3570e45a-a1a0-5dd4-abcf-4b0ed0992f09",
   "objects": [
     {
       "type": "attack-pattern",
@@ -4414,6 +4414,17 @@
       "relationship_type": "has",
       "source_ref": "software--9ec98489-ab2f-56b9-b352-883ab92f870b",
       "target_ref": "vulnerability--bbe4ecbd-158f-50fe-93bc-2c40d092114e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5f2d57f2-189c-5870-8fc7-c1482db27276",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5e6111e3-a0b0-5083-a371-b10d973cc0b8",
+      "target_ref": "vulnerability--fffc0488-8f85-5cf8-bdfc-452b25d8c0c5"
     },
     {
       "type": "relationship",
@@ -18366,6 +18377,58 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--72c38905-1bae-5add-8162-75824090ecd3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T18:27:34.000Z",
+      "modified": "2026-12-02T18:27:34.000Z",
+      "name": "Apache JSPWIKI: CSRF protection bypass (CVE-2026-82359)",
+      "description": "## Overview\n\nApache JSPWIKI version 3.0.0 is affected by a vulnerability involving misconfigured Cross-Site Request Forgery (CSRF) protections in the jspwiki.war deployment artifact. This configuration issue enables attackers to bypass intended CSRF defenses, potentially allowing the execution of unauthorized actions on behalf of authenticated users. The vulnerability affects all platforms where the software is deployed.\n\n## Impact\n\nAn attacker can exploit this flaw to perform unauthorized actions as an authenticated user, leading to a compromise of integrity within the JSPWIKI instance.\n\n## Recommendation\n\nUpgrade Apache JSPWIKI to version 3.0.1 or later to remediate the vulnerability. For existing deployments that cannot be immediately patched, consult the vendor advisory for documented workarounds.",
+      "published": "2026-12-02T18:27:34.000Z",
+      "labels": [
+        "cve-2026-82359"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--5e6111e3-a0b0-5083-a371-b10d973cc0b8",
+        "vulnerability--fffc0488-8f85-5cf8-bdfc-452b25d8c0c5"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-apache-jspwiki-csrf-cve-2026-82359",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apache-jspwiki-csrf-cve-2026-82359/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-82359"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://lists.apache.org/thread.html/22kp8zg0pfbfzjzkbyrxbgckt1por1bl"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82359"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-apache-jspwiki-csrf-cve-2026-82359",
+      "x_craftedsignal_event_id": "brief-2026-12-02-apache-jspwiki-csrf-cve-2026-82359",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-jspwiki-csrf-cve-2026-82359/",
+      "x_craftedsignal_activity_at": "2026-12-02T18:27:34.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.00181,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--74ee41a2-4b38-578f-b1a6-84eebe8d932f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:34:22.000Z",
@@ -30657,6 +30720,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--5e6111e3-a0b0-5083-a371-b10d973cc0b8",
+      "name": "Apache JSPWIKI (3.0.0)",
+      "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--5e7651f0-03bd-5613-861e-9f62aef649ea",
       "name": "NextMove Lite – Thank You Page for WooCommerce (\u003c= 2.24.0)",
       "vendor": "xlplugins"
@@ -39594,6 +39664,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-68145",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68145"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--fffc0488-8f85-5cf8-bdfc-452b25d8c0c5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-82359",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-82359",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82359"
         }
       ]
     }
