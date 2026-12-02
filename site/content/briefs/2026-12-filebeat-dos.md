@@ -1,12 +1,27 @@
 ---
 brief_id: brief-2026-12-02-filebeat-dos
 event_id: brief-2026-12-02-filebeat-dos
-revision: 1
-activity_at: "2026-12-02T11:17:40Z"
+revision: 2
+activity_at: "2026-12-02T21:15:32Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-02T21:15:32Z"
+    checksum: sha256:3df65b8a1d30db6af1a04ee931311b4a0b265283f95cede80cdb53831802591c
+    summary: added CVE-2026-139907
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-139907
 title: 'Elastic Filebeat: Denial of Service vulnerability'
 slug: 2026-12-filebeat-dos
 description: A remote, unauthenticated attacker can exploit a vulnerability in Elastic Filebeat to trigger a denial-of-service (DoS) condition, leading to service unavailability.
 date: "2026-12-02T11:17:40Z"
+lastmod: "2026-12-02T21:15:15Z"
 type: advisory
 types:
   - advisory
@@ -22,6 +37,8 @@ source_assessment:
 qa_status:
   verdict: pass
   validation_status: Content verified against BSI source.
+cpes:
+  - cpe:2.3:a:elastic:filebeat:*:*:*:*:*:*:*:*
 vendors:
   - Elastic
 products:
@@ -33,8 +50,19 @@ mitre_ttps:
     technique_name: Network Denial of Service
     evidence: Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Filebeat ausnutzen, um einen Denial of Service Angriff durchzuführen.
     confidence_band: high
+cve_verification:
+  CVE-2026-139907:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-02T21:15:15.009985031Z
+cves:
+  - id: CVE-2026-139907
+    cvss: 7.5
+    epss: 0.0057
+    kev_status: "false"
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4922
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-139907
 action_plan:
   priority: elevated
   owners:
@@ -55,6 +83,14 @@ action_plan:
       confidence: medium
       disposition: hunt_now
       evidence: The vulnerability enables a remote DoS attack against Filebeat.
+updates:
+  - at: "2026-12-02T21:15:15Z"
+    level: L2
+    summary: added CVE-2026-139907
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-139907
 ---
 
 ## Overview
