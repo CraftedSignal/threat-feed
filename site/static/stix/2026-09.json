@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--6d7a88af-7bcb-50a7-890c-b3a8d4a08cc5",
+  "id": "bundle--a3429e49-1545-59bd-b553-a8b29c8bf452",
   "objects": [
     {
       "type": "attack-pattern",
@@ -271,22 +271,6 @@
           "source_name": "mitre-attack",
           "external_id": "T1556",
           "url": "https://attack.mitre.org/techniques/T1556"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--139e63b4-7520-5370-b408-c1bff3a4d51f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Software",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1592.002",
-          "url": "https://attack.mitre.org/techniques/T1592/002"
         }
       ]
     },
@@ -33601,17 +33585,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--b1d288fb-8bd0-5187-b805-a7524fae2f98",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--298c001a-c297-50ff-bb45-b502048ab99d",
-      "target_ref": "vulnerability--f11cde25-efb3-5234-9e28-a9668c78225b"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--b1d75bcb-02b3-52d9-9aba-25d52891e0ee",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T19:14:20.000Z",
@@ -43149,17 +43122,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--e97faea9-91cd-5744-8c52-7ac8d2e06dbb",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--298c001a-c297-50ff-bb45-b502048ab99d",
-      "target_ref": "vulnerability--b7a69742-9aea-59e6-990b-29fa879140d4"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--e9829649-b4f3-5870-ad3d-b211673262a2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -46324,17 +46286,6 @@
       "relationship_type": "has",
       "source_ref": "software--0c52229d-d4c0-57b1-b2a9-86d5f733a0d4",
       "target_ref": "vulnerability--5728144f-51ce-567d-8cdd-58fdfdd06b15"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--fcb41e20-5276-52cc-b0fa-669d26853dd2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-03T08:51:15.000Z",
-      "modified": "2026-09-03T08:51:15.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--5ad238a0-0393-5d31-a675-ff07d3b58b6c",
-      "target_ref": "attack-pattern--139e63b4-7520-5370-b408-c1bff3a4d51f"
     },
     {
       "type": "relationship",
@@ -68425,54 +68376,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--5ad238a0-0393-5d31-a675-ff07d3b58b6c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-03T08:51:15.000Z",
-      "modified": "2026-09-03T08:51:15.000Z",
-      "name": "Unauthenticated Information Disclosure in LearnDash LMS",
-      "description": "## Overview\n\nLearnDash LMS, a widely used WordPress learning management system, contains critical vulnerabilities (CVE-2024-1208 and CVE-2024-1210) within its REST API implementation. These vulnerabilities permit unauthenticated remote attackers to access sensitive quiz content and examination questions via the `/ldlms/v1/` and `/ldlms/v2/` REST API endpoints. Because the plugin fails to enforce proper authorization checks on these API routes, any visitor can retrieve private assessment data without being enrolled in the associated courses or possessing administrative privileges. This vulnerability exposes proprietary course content and compromises the integrity of assessments that rely on these questions to verify student knowledge. The vulnerability was disclosed and fixed in version 4.10.3 of the LearnDash plugin. Organizations utilizing LearnDash are at risk of data exfiltration and intellectual property theft if they have not patched to the current secure version.\n\n## Impact\n\nSuccessful exploitation results in the unauthorized disclosure of proprietary educational content, including complete sets of quiz and exam questions. This facilitates cheating and undermines the educational integrity of the platform. There are no reports of widespread active exploitation, but the public availability of proof-of-concept exploits significantly increases the likelihood of opportunistic discovery by malicious actors targeting WordPress-based environments.\n\n## Recommendation\n\nPrioritized actions for security and IT teams:\n\n- Update the LearnDash LMS plugin to version 4.10.3 or later immediately to resolve CVE-2024-1208 and CVE-2024-1210.\n- Audit WordPress access logs for anomalous requests to the `/wp-json/ldlms/v1/` or `/wp-json/ldlms/v2/` endpoints, specifically monitoring for high-frequency requests from non-authenticated source IPs.\n- Evaluate the necessity of exposing the LearnDash REST API and, if not required for business functionality, utilize the `learndash_rest_api_enabled` filter in `class-ld-rest-api.php` to disable the API for sensitive post types.\n",
-      "published": "2026-09-03T08:51:15.000Z",
-      "labels": [
-        "vulnerability",
-        "web-application",
-        "wordpress"
-      ],
-      "object_refs": [
-        "attack-pattern--139e63b4-7520-5370-b408-c1bff3a4d51f",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--298c001a-c297-50ff-bb45-b502048ab99d",
-        "vulnerability--b7a69742-9aea-59e6-990b-29fa879140d4",
-        "vulnerability--f11cde25-efb3-5234-9e28-a9668c78225b"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-learndash-api-exposure",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-learndash-api-exposure/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-KARLEMILNIKKA-CVE-2024-1208-AND-CVE-2024-1210"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-learndash-api-exposure",
-      "x_craftedsignal_event_id": "brief-2026-09-learndash-api-exposure",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-learndash-api-exposure/",
-      "x_craftedsignal_activity_at": "2026-09-03T08:51:15.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "threat",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 5.3,
-      "x_craftedsignal_epss_max": 0.05285,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -114274,13 +114177,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--298c001a-c297-50ff-bb45-b502048ab99d",
-      "name": "LearnDash LMS (\u003c 4.10.3)",
-      "vendor": "LearnDash"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--29c13b0e-d9bf-5b2e-971e-b82ed0074c47",
       "name": "laravel-crm (\u003c= 2.2.4)",
       "vendor": "Krayin"
@@ -138463,22 +138359,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--b7a69742-9aea-59e6-990b-29fa879140d4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2024-1210",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2024-1210",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-1210"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--b7ad3cc4-8aba-5ddc-b2ff-3d17c5e44ad5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -143273,22 +143153,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-62759",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62759"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--f11cde25-efb3-5234-9e28-a9668c78225b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2024-1208",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2024-1208",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-1208"
         }
       ]
     },
