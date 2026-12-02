@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 19
-activity_at: "2026-12-02T21:07:46Z"
+revision: 20
+activity_at: "2026-12-02T21:18:58Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -244,6 +244,16 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101769
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-87322
+  - revision: 20
+    at: "2026-12-02T21:18:58Z"
+    checksum: sha256:8cc2cbf7cc38dbb987fb921d5845fd81f50135daf261481c8eb010e28853e407
+    summary: added CVE-2026-101769, CVE-2026-87322
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101769
       - https://nvd.nist.gov/vuln/detail/CVE-2026-87322
@@ -659,6 +669,7 @@ cves:
     product: MySQL Cluster (26.7.0-26.7.1)
     kev_status: "false"
   - id: CVE-2026-87322
+    product: VM VirtualBox (7.2.20)
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-87322
@@ -684,7 +695,7 @@ updates:
 
 ## Overview
 
-This roundup covers 45 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Database Server, GraalVM, GraalVM for JDK, HCM Common Architecture, Java SE, MySQL Cluster, Oracle E-Business Suite, PeopleSoft Enterprise FIN Common Objects Argentina, ZFS Storage Appliance Kit.
+This roundup covers 46 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Database Server, GraalVM, GraalVM for JDK, HCM Common Architecture, Java SE, MySQL Cluster, Oracle E-Business Suite, PeopleSoft Enterprise FIN Common Objects Argentina, VM VirtualBox, ZFS Storage Appliance Kit.
 
 ## Summary
 
@@ -735,6 +746,7 @@ This roundup covers 45 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-101827](#cve-2026-101827) | Oracle E-Business Suite (12.2.3-12.2.15) | High | 7.1 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101827) (authoritative) |
 | [CVE-2026-91465](#cve-2026-91465) | PeopleSoft Enterprise FIN Common Objects Argentina (9.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91465) (authoritative) |
 | [CVE-2026-101769](#cve-2026-101769) | MySQL Cluster (26.7.0-26.7.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101769) (authoritative) |
+| [CVE-2026-87322](#cve-2026-87322) | VM VirtualBox (7.2.20) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87322) (authoritative) |
 
 
 ## By product
@@ -1124,3 +1136,12 @@ Affected products:
 - MySQL Cluster (26.7.0-26.7.1)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101769
+
+## CVE-2026-87322
+
+CVE-2026-87322 is a vulnerability in the Oracle VM VirtualBox Core component, specifically affecting version 7.2.20. The flaw allows a high-privileged attacker with access to the physical communication segment of the host hardware to achieve a compromise of the VirtualBox application. The vulnerability carries a CVSS 3.1 base score of 8.4 and involves a scope change, meaning successful exploitation can impact the integrity, confidentiality, and availability of systems beyond the virtual environment.
+
+Affected products:
+- VM VirtualBox (7.2.20)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-87322
