@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--4db33838-7b1a-522d-a130-326ab9c1d7e4",
+  "id": "bundle--02b495e7-cd77-56f4-b8a7-3ab2c3cac44b",
   "objects": [
     {
       "type": "attack-pattern",
@@ -167044,6 +167044,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--d9c20f6d-74a6-5041-a7f6-f09ae0e94783",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--9383d0fe-c8ff-5d82-ad68-3d2aa7c1e31e",
+      "target_ref": "vulnerability--66c9ba96-14a4-5e87-8adc-c0de8ff3d689"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--d9c68268-cdbe-55e5-a035-a31e83302fc6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-29T14:58:27.000Z",
@@ -280795,6 +280806,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--651d3769-e8fc-5843-b79f-4c04104285f8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T21:13:48.000Z",
+      "modified": "2026-12-02T21:13:48.000Z",
+      "name": "HPE Networking Central On-Premises: Path traversal vulnerability (CVE-2026-137303)",
+      "description": "## Overview\nA path traversal vulnerability exists in the API of HPE Networking Central On-Premises (COP). This flaw allows a low-privileged, authenticated remote attacker to overwrite arbitrary files on the system, potentially leading to a denial-of-service (DoS) condition. As of the current advisory, there is no disclosed vendor remediation available.\n\n## Impact\nSuccessful exploitation could lead to system file overwrites and a denial-of-service condition. The vulnerability carries a CVSS v3.1 base score of 7.1.\n\n## Recommendation\nInventory instances of HPE Networking Central On-Premises (COP) and monitor for unauthorized or anomalous file modification attempts originating from authenticated API sessions. Consult the official HPE security portal regularly for patch releases, as the primary source currently provides no remediation path.",
+      "published": "2026-12-02T21:13:48.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--9383d0fe-c8ff-5d82-ad68-3d2aa7c1e31e",
+        "vulnerability--66c9ba96-14a4-5e87-8adc-c0de8ff3d689"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-hpe-cop-path-traversal-cve-2026-137303",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-cop-path-traversal-cve-2026-137303/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-137303"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137303"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-hpe-cop-path-traversal-cve-2026-137303",
+      "x_craftedsignal_event_id": "brief-2026-12-02-hpe-cop-path-traversal-cve-2026-137303",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hpe-cop-path-traversal-cve-2026-137303/",
+      "x_craftedsignal_activity_at": "2026-12-02T21:13:48.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_epss_max": 0.00508,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -433064,6 +433120,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--9383d0fe-c8ff-5d82-ad68-3d2aa7c1e31e",
+      "name": "Networking Central On-Premises (COP) (2.5.8.0-2.5.8.12)",
+      "vendor": "HPE"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--9387fe0f-6725-5207-9634-e0b85646932a",
       "name": "Splunk Enterprise Security"
     },
@@ -484246,6 +484309,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-57004",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-57004"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--66c9ba96-14a4-5e87-8adc-c0de8ff3d689",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-137303",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137303",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137303"
         }
       ]
     },
