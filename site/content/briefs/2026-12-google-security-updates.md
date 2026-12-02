@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 10
-activity_at: "2026-12-02T00:04:43Z"
+revision: 11
+activity_at: "2026-12-02T00:07:13Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -105,6 +105,15 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58887
+  - revision: 11
+    at: "2026-12-02T00:07:13Z"
+    checksum: sha256:8188cff5d0d34486e38e7a124c99c4d894d65138384088ac87f23aaa9f2704cf
+    summary: added CVE-2026-58887
+    changed_fields:
+      - content
+      - cves
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58887
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
@@ -176,6 +185,7 @@ cves:
     cvss: 8.4
     kev_status: "false"
   - id: CVE-2026-58887
+    product: Android (17 QPR2)
     cvss: 8.4
     kev_status: "false"
 references:
@@ -220,7 +230,7 @@ updates:
 
 ## Overview
 
-This roundup covers 6 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
+This roundup covers 7 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
 
 ## Summary
 
@@ -232,11 +242,12 @@ This roundup covers 6 Google security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-59041](#cve-2026-59041) | Android (17 QPR2) | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59041) (authoritative) |
 | [CVE-2026-28646](#cve-2026-28646) | Android | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28646) (authoritative) |
 | [CVE-2026-45530](#cve-2026-45530) | Android | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-45530) (authoritative) |
+| [CVE-2026-58887](#cve-2026-58887) | Android (17 QPR2) | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58887) (authoritative) |
 
 
 ## By product
 
-- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530)
+- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887)
 
 ## Recommendation
 
@@ -295,3 +306,12 @@ Affected products:
 - Android
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-45530
+
+## CVE-2026-58887
+
+CVE-2026-58887 is a vulnerability in the DataLeakPrevention component of the Android framework, specifically within DataLeakPrevention.java. A logic error in the code can lead to a local elevation of privilege (EoP). The vulnerability does not require additional execution privileges or user interaction for successful exploitation.
+
+Affected products:
+- Android (17 QPR2)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58887
