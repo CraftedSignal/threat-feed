@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--cb987763-a016-577e-b243-cc6b851e5111",
+  "id": "bundle--4db33838-7b1a-522d-a130-326ab9c1d7e4",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1717,22 +1717,6 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--6b7b86a9-346d-5b18-8c55-2d4bd08889f8",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Cloud Infrastructure Discovery",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1580",
-          "url": "https://attack.mitre.org/techniques/T1580"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
       "id": "attack-pattern--6e401219-aa89-591e-9244-dfe5e4e83612",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2015,22 +1999,6 @@
           "source_name": "mitre-attack",
           "external_id": "T1548.001",
           "url": "https://attack.mitre.org/techniques/T1548/001"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--80ecaa80-47dc-56ec-ad93-d8423043f218",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Disable or Modify Cloud Logs",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1562.008",
-          "url": "https://attack.mitre.org/techniques/T1562/008"
         }
       ]
     },
@@ -2399,22 +2367,6 @@
           "source_name": "mitre-attack",
           "external_id": "T1053.005",
           "url": "https://attack.mitre.org/techniques/T1053/005"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--a47b70aa-61f9-5718-9f92-acff2f2eff96",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Hybrid Identity",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1556.007",
-          "url": "https://attack.mitre.org/techniques/T1556/007"
         }
       ]
     },
@@ -3391,22 +3343,6 @@
           "source_name": "mitre-attack",
           "external_id": "T1561.001",
           "url": "https://attack.mitre.org/techniques/T1561/001"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--ec0c1b82-cb0b-5af1-8405-949863271ac2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Cloud Instance Metadata API",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1552.005",
-          "url": "https://attack.mitre.org/techniques/T1552/005"
         }
       ]
     },
@@ -25780,17 +25716,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--16c2f0ec-30c0-59c6-a6e9-950b40353574",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-02T21:10:22.000Z",
-      "modified": "2026-11-04T20:57:13.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--324161f1-4134-5d97-afbc-37b593bdb43d",
-      "target_ref": "attack-pattern--a47b70aa-61f9-5718-9f92-acff2f2eff96"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--16c3548a-a717-5206-8dd0-6cabfb05b61e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -28449,17 +28374,6 @@
       "relationship_type": "has",
       "source_ref": "software--d40532e8-5d1f-5603-89e3-1ac300d3b5ab",
       "target_ref": "vulnerability--075ffcae-9e07-5da3-8b68-4d3875c24cf9"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--19e01c79-c5f1-5e9f-9fe2-54d6e6ecd6e7",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-02T21:10:22.000Z",
-      "modified": "2026-11-04T20:57:13.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--324161f1-4134-5d97-afbc-37b593bdb43d",
-      "target_ref": "attack-pattern--80ecaa80-47dc-56ec-ad93-d8423043f218"
     },
     {
       "type": "relationship",
@@ -42342,17 +42256,6 @@
       "relationship_type": "has",
       "source_ref": "software--d5afe796-a0f6-5615-8be2-774b4409c7cc",
       "target_ref": "vulnerability--c762eff8-c358-52a9-b4f9-4d4eb419a4a3"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--2cf604ca-73b2-5f8d-bab5-d12cd3af08a8",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-02T21:10:22.000Z",
-      "modified": "2026-11-04T20:57:13.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--324161f1-4134-5d97-afbc-37b593bdb43d",
-      "target_ref": "attack-pattern--c70a2e65-c065-55f2-9e9e-0ff6d591826b"
     },
     {
       "type": "relationship",
@@ -66300,17 +66203,6 @@
       "relationship_type": "has",
       "source_ref": "software--02091b8b-3d48-54f2-b361-0d74a2675a99",
       "target_ref": "vulnerability--8b2341cd-4f49-525b-a9b1-2397c572b3ec"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--4f08bc48-9d75-5eac-8b86-2babaf829d2d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-02T21:10:22.000Z",
-      "modified": "2026-11-04T20:57:13.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--324161f1-4134-5d97-afbc-37b593bdb43d",
-      "target_ref": "attack-pattern--c2e6b7a7-4d3e-5088-b103-b0a679e94ab5"
     },
     {
       "type": "relationship",
@@ -97302,17 +97194,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--790ad78e-2f3c-5cfa-a5c5-93cbe6b74794",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-02T21:10:02.000Z",
-      "modified": "2026-11-02T21:10:02.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--a76706d0-fbda-52c2-a4c9-bb5afd5fa29c",
-      "target_ref": "attack-pattern--ec0c1b82-cb0b-5af1-8405-949863271ac2"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--790b5520-9289-581f-820d-89edc8b4c399",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -115397,17 +115278,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--922e2c06-1c8e-5b53-80e9-2f4d8dd3a3dd",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-02T21:10:02.000Z",
-      "modified": "2026-11-02T21:10:02.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--a76706d0-fbda-52c2-a4c9-bb5afd5fa29c",
-      "target_ref": "attack-pattern--6b7b86a9-346d-5b18-8c55-2d4bd08889f8"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--9231ca12-92e3-5d6f-a564-4102f3fcfd71",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-18T14:35:55.000Z",
@@ -117494,17 +117364,6 @@
       "relationship_type": "has",
       "source_ref": "software--da1a3f11-566c-5eb0-aff1-05f2daf20c9a",
       "target_ref": "vulnerability--46f69ca9-67e1-5ed0-a944-3fd253e002d4"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--954eac4b-3a63-5796-b49d-d66813df59cd",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-02T21:10:22.000Z",
-      "modified": "2026-11-04T20:57:13.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--324161f1-4134-5d97-afbc-37b593bdb43d",
-      "target_ref": "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653"
     },
     {
       "type": "relationship",
@@ -122521,6 +122380,17 @@
       "relationship_type": "uses",
       "source_ref": "report--e767d9fa-6c66-57dc-b516-889618adf0ec",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9c8385ca-9a88-5845-8a2f-dfaaed9aca08",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--43ecd663-a6ba-56e8-8216-2dbe29afd681",
+      "target_ref": "vulnerability--555aca44-3225-5c65-a8eb-2bfd4cd4543a"
     },
     {
       "type": "relationship",
@@ -173187,17 +173057,6 @@
       "relationship_type": "uses",
       "source_ref": "report--a0a68461-fd30-5700-8c18-09cd86826195",
       "target_ref": "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--e297bb3b-3172-5af9-9274-04ee0c697f63",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-02T21:10:22.000Z",
-      "modified": "2026-11-04T20:57:13.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--324161f1-4134-5d97-afbc-37b593bdb43d",
-      "target_ref": "attack-pattern--3d68445d-540f-51c3-b6d4-10fb30d8d08e"
     },
     {
       "type": "relationship",
@@ -236103,85 +235962,6 @@
       "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-xapi-timing-side-channel/",
       "x_craftedsignal_activity_at": "2026-11-11T15:55:21.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--324161f1-4134-5d97-afbc-37b593bdb43d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-02T21:10:22.000Z",
-      "modified": "2026-11-04T20:57:13.000Z",
-      "name": "GitHub Enterprise: Audit log streaming modification or destruction",
-      "description": "## Overview\nGitHub Enterprise audit log streaming provides a durable record of enterprise events. Unauthorized modification or deletion of these streams allows attackers to evade detection by preventing audit logs from reaching the configured SIEM destination or by hijacking the data stream. This activity is considered a significant defense evasion technique.\n\n## Impact\nUnauthorized modification of audit log streams results in a loss of security visibility. If the production SIEM destination is deleted or reconfigured to an untrusted endpoint, security operations teams will lose the ability to detect subsequent malicious activity within the GitHub environment.\n\n## Recommendation\n- Implement monitoring for `audit_log_streaming.update` and `audit_log_streaming.destroy` events in GitHub Enterprise audit logs.\n- Establish a process to audit current GitHub Enterprise streaming configurations against known-good baselines.\n- Review credentials of all enterprise owners to ensure minimal privilege and verify that MFA is enforced for all administrative access.\n- If a production stream is destroyed, immediately verify the integrity of the remaining logs and initiate an incident response procedure to rotate credentials and investigate for further unauthorized access.\n",
-      "published": "2026-11-02T21:10:22.000Z",
-      "labels": [
-        "cloud",
-        "collection",
-        "credential-access",
-        "defense-evasion",
-        "discovery",
-        "github",
-        "persistence",
-        "saas"
-      ],
-      "object_refs": [
-        "attack-pattern--3d68445d-540f-51c3-b6d4-10fb30d8d08e",
-        "attack-pattern--80ecaa80-47dc-56ec-ad93-d8423043f218",
-        "attack-pattern--a47b70aa-61f9-5718-9f92-acff2f2eff96",
-        "attack-pattern--c2e6b7a7-4d3e-5088-b103-b0a679e94ab5",
-        "attack-pattern--c70a2e65-c065-55f2-9e9e-0ff6d591826b",
-        "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--3a73bf4a-6cd6-5ef6-9396-a0ed70307865",
-        "software--485df5f9-5c6e-5af9-bf3e-4d3077532995"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-02-github-audit-log-evasion",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-github-audit-log-evasion/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://docs.github.com/en/enterprise-cloud@latest/admin/identity-and-access-management/using-saml-for-enterprise-iam/configuring-saml-single-sign-on-for-your-enterprise"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://docs.github.com/en/enterprise-cloud@latest/admin/monitoring-activity-in-your-enterprise/reviewing-audit-logs-for-your-enterprise/streaming-the-audit-log-for-your-enterprise"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://docs.github.com/en/enterprise-cloud@latest/admin/monitoring-activity-in-your-enterprise/reviewing-audit-logs-for-your-enterprise/streaming-the-audit-log-for-your-enterprise#enabling-api-request-events"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/elastic/detection-rules/blob/main/rules/integrations/github/defense_evasion_github_audit_log_streaming_modified.toml"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/elastic/detection-rules/blob/main/rules/integrations/github/defense_evasion_github_saml_disabled.toml"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/elastic/detection-rules/blob/main/rules/integrations/github/discovery_github_api_sensitive_resource_enumeration.toml"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://securitylabs.datadoghq.com/articles/mapping-out-your-unknown-threat-hunters-guide-to-github/"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-02-github-audit-log-evasion",
-      "x_craftedsignal_event_id": "brief-2026-11-02-github-audit-log-evasion",
-      "x_craftedsignal_revision": 3,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-github-audit-log-evasion/",
-      "x_craftedsignal_activity_at": "2026-11-04T20:57:13.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -339150,65 +338930,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--a76706d0-fbda-52c2-a4c9-bb5afd5fa29c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-02T21:10:02.000Z",
-      "modified": "2026-11-02T21:10:02.000Z",
-      "name": "AWS EC2 Bulk User Data Enumeration",
-      "description": "## Overview\nThe Elastic detection rule monitors AWS CloudTrail logs for the 'DescribeInstanceAttribute' API action when the 'userData' attribute is requested. Bulk enumeration of this attribute is a high-risk activity, as instance user data often contains sensitive bootstrap scripts, hardcoded credentials, or API tokens. The rule triggers when a single principal, identified by ARN and source IP, accesses this attribute for more than 20 distinct EC2 instances in a 10-minute lookback period.\n\n## Impact\nUnauthorized access to EC2 user data can lead to the exposure of plain-text secrets, environment-specific configuration tokens, and infrastructure-level credentials, facilitating further privilege escalation or lateral movement within the cloud environment.\n\n## Recommendation\n- Deploy the provided Elastic detection logic to monitor CloudTrail for bulk 'DescribeInstanceAttribute' calls.\n- Review alerts triggered by this rule for unauthorized principals, particularly those originating from unexpected ASNs or non-standard user agents.\n- Investigate the retrieved 'instanceId' values to determine if sensitive production workloads are targeted.\n- Implement a policy of least privilege, restricting 'ec2:DescribeInstanceAttribute' access to only those roles that require it for operational health or inventory management.\n- Audit existing instance user data and migrate sensitive secrets to dedicated solutions such as AWS Secrets Manager or Systems Manager Parameter Store.\n",
-      "published": "2026-11-02T21:10:02.000Z",
-      "labels": [
-        "aws",
-        "cloud",
-        "cloud-security",
-        "credential-access",
-        "discovery"
-      ],
-      "object_refs": [
-        "attack-pattern--6b7b86a9-346d-5b18-8c55-2d4bd08889f8",
-        "attack-pattern--ec0c1b82-cb0b-5af1-8405-949863271ac2",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--fd3e3605-0343-5ba9-bfb6-910fabb33460"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-02-aws-ec2-bulk-user-data-enumeration",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-aws-ec2-bulk-user-data-enumeration/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://docs.aws.amazon.com/AWSEC2/latest/APIReference/API_DescribeInstanceAttribute.html"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/user-data.html"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/discovery_ec2_bulk_user_data_enumeration.toml"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://hackingthe.cloud/aws/exploitation/local_ec2_priv_esc_through_user_data"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-02-aws-ec2-bulk-user-data-enumeration",
-      "x_craftedsignal_event_id": "brief-2026-11-02-aws-ec2-bulk-user-data-enumeration",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-aws-ec2-bulk-user-data-enumeration/",
-      "x_craftedsignal_activity_at": "2026-11-02T21:10:02.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--a769be50-e756-5b9d-9fd9-27440ea65363",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T16:09:29.000Z",
@@ -360606,6 +360327,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.4,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c21e7e3f-5a3d-5ea3-a1fc-f0d40a595687",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T21:09:42.000Z",
+      "modified": "2026-12-02T21:09:42.000Z",
+      "name": "Drupal Content Synchronizer: Remote Code Execution (CVE-2026-118547)",
+      "description": "## Overview\nThe Content Synchronizer module for Drupal is vulnerable to remote code execution due to insecure deserialization of untrusted data (PHP Object Injection, CWE-502) when processing imported archive files.\n\n## Impact\nSuccessful exploitation can result in remote code execution on the Drupal server. The vendor advisory identifies this vulnerability as Critical, noting that exploitation requires administrator access (AC:Basic/A:Admin).\n\n## Recommendation\nUpgrade the Content Synchronizer module to version 4.1.1 or later to remediate the vulnerability.",
+      "published": "2026-12-02T21:09:42.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--43ecd663-a6ba-56e8-8216-2dbe29afd681",
+        "vulnerability--555aca44-3225-5c65-a8eb-2bfd4cd4543a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-drupal-content-synchronizer-rce-cve-2026-118547",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-drupal-content-synchronizer-rce-cve-2026-118547/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118547"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.drupal.org/sa-contrib-2026-293"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-drupal-content-synchronizer-rce-cve-2026-118547",
+      "x_craftedsignal_event_id": "brief-2026-12-02-drupal-content-synchronizer-rce-cve-2026-118547",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-drupal-content-synchronizer-rce-cve-2026-118547/",
+      "x_craftedsignal_activity_at": "2026-12-02T21:09:42.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.00621,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -421550,13 +421316,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--3a73bf4a-6cd6-5ef6-9396-a0ed70307865",
-      "name": "GitHub Organizations",
-      "vendor": "GitHub"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--3a830b4c-41c8-5903-9b09-f6513e978df0",
       "name": "openid4vp (\u003c 0.8.1)",
       "vendor": "openeudi"
@@ -422771,6 +422530,13 @@
       "id": "software--43de24d9-6785-5f4e-b91b-2a69385550c3",
       "name": "Red Hat OpenShift Container Platform 5",
       "vendor": "Red Hat"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--43ecd663-a6ba-56e8-8216-2dbe29afd681",
+      "name": "Content Synchronizer (\u003e= 0.0.0, \u003c 4.1.1)",
+      "vendor": "Drupal"
     },
     {
       "type": "software",
@@ -478288,6 +478054,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-130626",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130626"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--555aca44-3225-5c65-a8eb-2bfd4cd4543a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-118547",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-118547",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118547"
         }
       ]
     },

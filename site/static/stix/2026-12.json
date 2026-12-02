@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--713fcc1b-8b0b-5b49-9528-fb260d5348e1",
+  "id": "bundle--de6072f3-16f4-592c-b1e9-3c5295f14b5a",
   "objects": [
     {
       "type": "attack-pattern",
@@ -7389,6 +7389,17 @@
       "relationship_type": "has",
       "source_ref": "software--ac97cd03-1927-5746-8cb2-f37d8a868e80",
       "target_ref": "vulnerability--4a001d71-4872-5d10-adbd-9755b57bfe50"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9c8385ca-9a88-5845-8a2f-dfaaed9aca08",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--43ecd663-a6ba-56e8-8216-2dbe29afd681",
+      "target_ref": "vulnerability--555aca44-3225-5c65-a8eb-2bfd4cd4543a"
     },
     {
       "type": "relationship",
@@ -27724,6 +27735,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--c21e7e3f-5a3d-5ea3-a1fc-f0d40a595687",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T21:09:42.000Z",
+      "modified": "2026-12-02T21:09:42.000Z",
+      "name": "Drupal Content Synchronizer: Remote Code Execution (CVE-2026-118547)",
+      "description": "## Overview\nThe Content Synchronizer module for Drupal is vulnerable to remote code execution due to insecure deserialization of untrusted data (PHP Object Injection, CWE-502) when processing imported archive files.\n\n## Impact\nSuccessful exploitation can result in remote code execution on the Drupal server. The vendor advisory identifies this vulnerability as Critical, noting that exploitation requires administrator access (AC:Basic/A:Admin).\n\n## Recommendation\nUpgrade the Content Synchronizer module to version 4.1.1 or later to remediate the vulnerability.",
+      "published": "2026-12-02T21:09:42.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--43ecd663-a6ba-56e8-8216-2dbe29afd681",
+        "vulnerability--555aca44-3225-5c65-a8eb-2bfd4cd4543a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-drupal-content-synchronizer-rce-cve-2026-118547",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-drupal-content-synchronizer-rce-cve-2026-118547/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118547"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.drupal.org/sa-contrib-2026-293"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-drupal-content-synchronizer-rce-cve-2026-118547",
+      "x_craftedsignal_event_id": "brief-2026-12-02-drupal-content-synchronizer-rce-cve-2026-118547",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-drupal-content-synchronizer-rce-cve-2026-118547/",
+      "x_craftedsignal_activity_at": "2026-12-02T21:09:42.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.00621,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--c277cd50-fb5d-51d0-b1ce-0d40357fccf8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:22:53.000Z",
@@ -33256,6 +33312,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--43ecd663-a6ba-56e8-8216-2dbe29afd681",
+      "name": "Content Synchronizer (\u003e= 0.0.0, \u003c 4.1.1)",
+      "vendor": "Drupal"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--43f4e4b3-3ef8-594c-af48-036432507ac6",
       "name": "com.apple.WebKit.WebContent"
     },
@@ -38510,6 +38573,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-99845",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99845"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--555aca44-3225-5c65-a8eb-2bfd4cd4543a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-118547",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-118547",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118547"
         }
       ]
     },
