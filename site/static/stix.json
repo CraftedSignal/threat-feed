@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--5fab36a3-21a2-52e9-8ec8-06ad7331b33f",
+  "id": "bundle--c522d0af-1bef-5c78-bfae-0a03abe87279",
   "objects": [
     {
       "type": "attack-pattern",
@@ -127316,6 +127316,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a48b4714-46cf-5cef-b954-991eceb5721a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--4a81c2bb-7f9d-5ab9-9fca-65a200e8cb70",
+      "target_ref": "vulnerability--a2856406-5114-5946-a3f9-732b5661a4dd"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a48c7699-4e13-551b-99a1-fd11702541e3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -151343,7 +151354,7 @@
       "id": "relationship--c5832f50-22af-5d1b-974b-9f17cd5c5865",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T03:04:47.000Z",
-      "modified": "2026-11-27T14:56:12.000Z",
+      "modified": "2026-12-02T11:07:30.000Z",
       "relationship_type": "uses",
       "source_ref": "report--be984648-54d8-5ce4-aac3-ec5a51fd51da",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -353537,7 +353548,7 @@
       "id": "report--be984648-54d8-5ce4-aac3-ec5a51fd51da",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T03:04:47.000Z",
-      "modified": "2026-11-27T14:56:12.000Z",
+      "modified": "2026-12-02T11:07:30.000Z",
       "name": "Exim: Heap out-of-bounds write in SMTP expansion code (CVE-2026-137702)",
       "description": "## Overview\n\nExim versions prior to 4.100.2 contain a heap out-of-bounds write vulnerability. This vulnerability is triggered by sending specially crafted SMTP traffic that is processed by the application's expansion code, which operates with root privileges.\n\n## Impact\n\nSuccessful exploitation triggers a heap out-of-bounds write within the context of root-level process expansion code. The precise technical impact beyond this memory corruption is not defined by the source.\n\n## Recommendation\n\nUpgrade to Exim 4.100.2 or later to address this vulnerability.",
       "published": "2026-11-27T03:04:47.000Z",
@@ -353545,6 +353556,7 @@
         "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--3679c392-31da-5554-930d-aecb972bdfd2",
+        "software--4a81c2bb-7f9d-5ab9-9fca-65a200e8cb70",
         "vulnerability--a2856406-5114-5946-a3f9-732b5661a4dd"
       ],
       "external_references": [
@@ -353560,14 +353572,18 @@
         {
           "source_name": "reference",
           "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4830"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4927"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-27-exim-heap-write-cve-2026-137702",
       "x_craftedsignal_event_id": "brief-2026-11-27-exim-heap-write-cve-2026-137702",
-      "x_craftedsignal_revision": 2,
+      "x_craftedsignal_revision": 3,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-exim-heap-write-cve-2026-137702/",
-      "x_craftedsignal_activity_at": "2026-11-27T14:56:12.000Z",
+      "x_craftedsignal_activity_at": "2026-12-02T11:07:30.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -417741,6 +417757,13 @@
       "spec_version": "2.1",
       "id": "software--4a687c16-9b87-51b3-b968-c88cc19e6795",
       "name": "TightVNC"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--4a81c2bb-7f9d-5ab9-9fca-65a200e8cb70",
+      "name": "Exim",
+      "vendor": "Exim"
     },
     {
       "type": "software",
