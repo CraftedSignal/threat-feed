@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 8
-activity_at: "2026-12-01T23:58:44Z"
+revision: 9
+activity_at: "2026-12-02T00:03:08Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -80,11 +80,23 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-28646
+  - revision: 9
+    at: "2026-12-02T00:03:08Z"
+    checksum: sha256:ff627df1d0204405f52fcd27470cb2cfb2540b36e3652a87711a7c770aa2de70
+    summary: added CVE-2026-45530
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-45530
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-01T23:55:46Z"
+lastmod: "2026-12-02T00:02:49Z"
 type: threat
 types:
   - threat
@@ -105,6 +117,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-01T23:55:46.469569237Z
+  CVE-2026-45530:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-02T00:02:49.261878033Z
   CVE-2026-49936:
     status: verified
     source: nvd
@@ -138,16 +154,12 @@ cves:
     product: Android
     cvss: 8.4
     kev_status: "false"
+  - id: CVE-2026-45530
+    cvss: 8.4
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-28646
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-45530
 updates:
-  - at: "2026-12-01T21:42:38Z"
-    level: L1
-    summary: posted roundup
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-28592
   - at: "2026-12-01T23:40:50Z"
     level: L2
     summary: added CVE-2026-49936
@@ -176,6 +188,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-28646
+  - at: "2026-12-02T00:02:49Z"
+    level: L2
+    summary: added CVE-2026-45530
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-45530
 ---
 
 ## Overview
