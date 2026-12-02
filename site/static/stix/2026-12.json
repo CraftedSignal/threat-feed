@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--3570e45a-a1a0-5dd4-abcf-4b0ed0992f09",
+  "id": "bundle--b16b6f98-dd7d-5f45-adac-0928558a9d53",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1965,6 +1965,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--17875dd5-b5fc-53b9-8dee-cc87c7d45590",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2a7e1fa4-f73b-57fd-97ad-ec5e4fcf4367",
+      "target_ref": "vulnerability--c4dedd88-b538-57c7-80f5-56cd25e418c3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--17a2ffee-825d-5494-af7e-de086adb192c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -3358,6 +3369,17 @@
       "relationship_type": "has",
       "source_ref": "software--9dd86995-ece8-52ce-99be-084cf24ff46c",
       "target_ref": "vulnerability--8cd426db-b2a4-5da1-a76a-054b247b53ed"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--404576ef-c898-5453-8ece-b7e6c84a4df5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ca27ce11-4f99-59e9-ab77-39049c44988b",
+      "target_ref": "vulnerability--0bf6093a-8ac9-53cd-8735-8f28080f8bf7"
     },
     {
       "type": "relationship",
@@ -7164,6 +7186,17 @@
       "relationship_type": "uses",
       "source_ref": "report--67b0c67a-20fe-5172-880d-9bac4806e710",
       "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a854c53b-a6d8-5804-a938-b3c80e7a60f6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T18:29:16.000Z",
+      "modified": "2026-12-02T18:29:16.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--5f74e710-3f1b-55f8-bb62-d3ad9c002b70",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -16485,6 +16518,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--5f74e710-3f1b-55f8-bb62-d3ad9c002b70",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T18:29:16.000Z",
+      "modified": "2026-12-02T18:29:16.000Z",
+      "name": "ActivityPub WordPress plugin: Remote media caching remote code execution (CVE-2026-131965)",
+      "description": "## Overview\n\nThe ActivityPub WordPress plugin before version 9.4.4 does not properly validate remote media cached during the display of comments. This flaw allows unauthenticated users to trigger the storage of PHP files within the uploads directory.\n\n## Impact\n\nSuccessful exploitation could allow an unauthenticated attacker to achieve remote code execution (RCE) on servers that are configured to execute PHP files stored within the uploads directory.\n\n## Recommendation\n\nUpgrade the ActivityPub WordPress plugin to version 9.4.4 or later.",
+      "published": "2026-12-02T18:29:16.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2a7e1fa4-f73b-57fd-97ad-ec5e4fcf4367",
+        "vulnerability--c4dedd88-b538-57c7-80f5-56cd25e418c3"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-activitypub-rce-cve-2026-131965",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-activitypub-rce-cve-2026-131965/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-131965"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131965"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-activitypub-rce-cve-2026-131965",
+      "x_craftedsignal_event_id": "brief-2026-12-02-activitypub-rce-cve-2026-131965",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-activitypub-rce-cve-2026-131965/",
+      "x_craftedsignal_activity_at": "2026-12-02T18:29:16.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.00225,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--5ff73429-d739-5023-b741-b4f4b3054613",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T16:09:21.000Z",
@@ -19715,6 +19794,54 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7d34113c-9a87-5ebf-940a-49464f554dff",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T18:29:08.000Z",
+      "modified": "2026-12-02T18:29:08.000Z",
+      "name": "HHVM: Remote code execution via SplDoublyLinkedList deserialization (CVE-2026-139938)",
+      "description": "## Overview\nHHVM versions prior to commit 69cfc9f046a3ac4720e9790686c5cc6adc04a3d9 contain a vulnerability in the SplDoublyLinkedList class. The class implemented the Serializable interface and utilized a custom unserialize method that performed recursive deserialization and iteration on user-provided data. This flaw may allow an attacker who can influence the serialized input to achieve remote code execution, contingent upon the availability of specific classes or functions within the application environment.\n\n## Impact\nThe vulnerability carries a CVSS base score of 9.8 and could allow an attacker to execute arbitrary code within the context of the running application.\n\n## Recommendation\nUpgrade HHVM to commit 69cfc9f046a3ac4720e9790686c5cc6adc04a3d9 or later to remediate the vulnerability.",
+      "published": "2026-12-02T18:29:08.000Z",
+      "labels": [
+        "cve-2026-139938"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--ca27ce11-4f99-59e9-ab77-39049c44988b",
+        "vulnerability--0bf6093a-8ac9-53cd-8735-8f28080f8bf7"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-hhvm-deserialization-cve-2026-139938",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hhvm-deserialization-cve-2026-139938/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-139938"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139938"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-hhvm-deserialization-cve-2026-139938",
+      "x_craftedsignal_event_id": "brief-2026-12-02-hhvm-deserialization-cve-2026-139938",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hhvm-deserialization-cve-2026-139938/",
+      "x_craftedsignal_activity_at": "2026-12-02T18:29:08.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.004,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -30146,6 +30273,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--2a7e1fa4-f73b-57fd-97ad-ec5e4fcf4367",
+      "name": "ActivityPub (\u003e= 8.0.0, \u003c 9.4.4)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--2a9f5e69-7e93-53a0-8f40-2dc53d500dcc",
       "name": "jackson-dataformat-avro (2.22.0-2.22.3)",
       "vendor": "FasterXML"
@@ -32024,6 +32157,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--ca27ce11-4f99-59e9-ab77-39049c44988b",
+      "name": "HHVM (\u003c 69cfc9f046a3ac4720e9790686c5cc6adc04a3d9)",
+      "vendor": "Facebook"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--ca5def2f-07b7-5d17-9356-ee6e1ac371f6",
       "name": "Uploadcare File Uploader and Adaptive Delivery (beta) (\u003c= 3.1.0)",
       "vendor": "grayhound1"
@@ -32960,6 +33100,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-141294",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141294"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--0bf6093a-8ac9-53cd-8735-8f28080f8bf7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-139938",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-139938",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139938"
         }
       ]
     },
@@ -38032,6 +38188,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-59433",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59433"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--c4dedd88-b538-57c7-80f5-56cd25e418c3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-131965",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-131965",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131965"
         }
       ]
     },
