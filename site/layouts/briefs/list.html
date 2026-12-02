@@ -83,9 +83,20 @@
     <div id="{{ $anchor }}" class="space-y-3" data-month-section>
       <h2 class="font-display text-lg font-semibold text-text whitespace-nowrap">{{ .Key }} <span class="text-xs text-muted font-mono font-normal">(<span data-month-count>{{ len .Pages }}</span>)</span></h2>
       <div class="space-y-3">
+        {{ $pending := slice }}
+        {{ $previousVendor := "" }}
+        {{ $previousProduct := "" }}
         {{ range .Pages }}
-          {{ partial "brief-card.html" . }}
+          {{ $identity := partial "brief-product-identity.html" . }}
+          {{ if and (gt (len $pending) 0) (or (not $identity.vendor) (not $identity.product) (ne $identity.vendor $previousVendor) (ne $identity.product $previousProduct)) }}
+            {{ partial "brief-product-group.html" (dict "pages" $pending "vendor" $previousVendor "product" $previousProduct) }}
+            {{ $pending = slice }}
+          {{ end }}
+          {{ $pending = $pending | append . }}
+          {{ $previousVendor = $identity.vendor }}
+          {{ $previousProduct = $identity.product }}
         {{ end }}
+        {{ if $pending }}{{ partial "brief-product-group.html" (dict "pages" $pending "vendor" $previousVendor "product" $previousProduct) }}{{ end }}
       </div>
     </div>
     {{ end }}

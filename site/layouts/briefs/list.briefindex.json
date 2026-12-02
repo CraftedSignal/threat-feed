@@ -44,6 +44,10 @@
     "counts" $counts
   -}}
   {{- if gt (len $products) 0 -}}{{- $item = merge $item (dict "primary_product" (index $products 0)) -}}{{- end -}}
+  {{- $identity := partial "brief-product-identity.html" . -}}
+  {{- if and $identity.vendor $identity.product -}}
+    {{- $item = merge $item (dict "group_vendor" $identity.vendor "group_product" $identity.product) -}}
+  {{- end -}}
   {{- if gt (len $actors) 0 -}}{{- $item = merge $item (dict "primary_actor" (index $actors 0)) -}}{{- end -}}
   {{- if gt (len $tags) 0 -}}{{- $item = merge $item (dict "tags" $tags) -}}{{- end -}}
   {{- $items = $items | append $item -}}

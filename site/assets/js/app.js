@@ -7,6 +7,7 @@ import {
   projectBriefControls,
   updateBriefQuery,
 } from './brief-filters.js';
+import { briefCardHeadingTag, groupAdjacentBriefs } from './brief-groups.js';
 
 // Theme toggle + Pagefind search + addressable brief filters + mobile menu wiring.
 // Default mode is 'auto' (follow OS); the toggle cycles auto → light → dark.
@@ -116,6 +117,60 @@ function initSearch() {
 // filter is active; filtered views use the complete metadata index and apply
 // filtering before client-side pagination.
 
+function node(tag, className, text) {
+  const element = document.createElement(tag);
+  if (className) element.className = className;
+  if (text !== undefined) element.textContent = text;
+  return element;
+}
+
+function badge(text, className) {
+  return node('span', `inline-flex items-center px-1.5 py-0.5 rounded font-mono uppercase tracking-wider text-[11px] ${className}`, text);
+}
+
+export function createClientCard(item, grouped = false) {
+  const card = node('a', 'brief-card block rounded-xl border border-stroke bg-panel/70 hover:bg-panel hover:border-accent/40 p-5 transition group');
+  card.href = item.url;
+  card.dataset.briefDate = String(Math.floor(Date.parse(item.activity_at) / 1000));
+  const row = node('div', 'flex items-start gap-4');
+  const labels = node('div', 'pt-0.5 flex-none flex flex-col items-stretch gap-1 min-w-[88px] max-w-[88px]');
+  labels.append(badge(item.severity === 'informational' ? 'info' : item.severity, `sev-badge sev-${item.severity} justify-center`));
+  labels.append(badge(item.type === 'coverage' ? 'rule' : item.type, `type-badge type-${item.type} justify-center`));
+
+  const body = node('div', 'flex-1 min-w-0');
+  const headline = node('div', 'flex items-baseline justify-between gap-3');
+  headline.append(node(briefCardHeadingTag(grouped), 'font-display text-base md:text-lg font-semibold text-text leading-snug group-hover:text-accent transition line-clamp-2', item.title));
+  const countLine = node('span', 'hidden md:flex items-center gap-3 text-xs text-muted whitespace-nowrap');
+  const countLabels = { rules: 'rules', ttps: 'TTPs', cves: 'CVEs', iocs: 'IOCs' };
+  Object.entries(countLabels).forEach(([key, label]) => {
+    const count = Number(item.counts?.[key] || 0);
+    if (count > 0) countLine.append(node('span', '', `${count} ${count === 1 ? label.replace(/s$/, '') : label}`));
+  });
+  headline.append(countLine);
+  body.append(headline);
+  if (item.summary) body.append(node('p', 'mt-1.5 text-sm text-muted line-clamp-2', item.summary));
+
+  const footer = node('div', 'mt-3 flex items-end justify-between gap-3 text-[11px]');
+  const facts = node('div', 'flex flex-wrap items-center gap-x-3 gap-y-1.5 min-w-0');
+  const itemFlags = new Set(Array.isArray(item.flags) ? item.flags : Object.keys(item.flags || {}).filter((key) => item.flags[key]));
+  if (itemFlags.has('exploited')) facts.append(badge('exploited', 'bg-sev-critical/10 text-sev-critical'));
+  if (itemFlags.has('poc')) facts.append(badge('PoC', 'bg-sev-high/10 text-sev-high border border-sev-high/30'));
+  if (itemFlags.has('ioc')) facts.append(badge('IOCs', 'bg-panel-2 text-text'));
+  if (item.primary_product) facts.append(badge(item.primary_product, 'bg-panel-2 text-text'));
+  if (item.primary_actor) facts.append(badge(item.primary_actor, 'bg-accent/10 text-accent'));
+  (item.tags || []).slice(0, 5).forEach((tag) => facts.append(badge(tag, 'bg-panel-2 text-muted')));
+  footer.append(facts);
+  const time = node('time', 'font-mono text-muted whitespace-nowrap', formatRelativeTime(new Date(item.activity_at)));
+  time.dateTime = item.activity_at;
+  time.title = new Date(item.activity_at).toLocaleString();
+  footer.append(time);
+  body.append(footer);
+  row.append(labels, body);
+  card.append(row);
+  return card;
+}
+
+
 function initBriefFilters() {
   const controls = document.querySelector('[data-brief-filters]');
   const serverResults = document.querySelector('[data-server-results]');
@@ -201,59 +256,6 @@ function initBriefFilters() {
     return indexPromise;
   }
 
-  function node(tag, className, text) {
-    const element = document.createElement(tag);
-    if (className) element.className = className;
-    if (text !== undefined) element.textContent = text;
-    return element;
-  }
-
-  function badge(text, className) {
-    return node('span', `inline-flex items-center px-1.5 py-0.5 rounded font-mono uppercase tracking-wider text-[11px] ${className}`, text);
-  }
-
-  function createClientCard(item) {
-    const card = node('a', 'brief-card block rounded-xl border border-stroke bg-panel/70 hover:bg-panel hover:border-accent/40 p-5 transition group');
-    card.href = item.url;
-    card.dataset.briefDate = String(Math.floor(Date.parse(item.activity_at) / 1000));
-    const row = node('div', 'flex items-start gap-4');
-    const labels = node('div', 'pt-0.5 flex-none flex flex-col items-stretch gap-1 min-w-[88px] max-w-[88px]');
-    labels.append(badge(item.severity === 'informational' ? 'info' : item.severity, `sev-badge sev-${item.severity} justify-center`));
-    labels.append(badge(item.type === 'coverage' ? 'rule' : item.type, `type-badge type-${item.type} justify-center`));
-
-    const body = node('div', 'flex-1 min-w-0');
-    const headline = node('div', 'flex items-baseline justify-between gap-3');
-    headline.append(node('h3', 'font-display text-base md:text-lg font-semibold text-text leading-snug group-hover:text-accent transition line-clamp-2', item.title));
-    const countLine = node('span', 'hidden md:flex items-center gap-3 text-xs text-muted whitespace-nowrap');
-    const countLabels = { rules: 'rules', ttps: 'TTPs', cves: 'CVEs', iocs: 'IOCs' };
-    Object.entries(countLabels).forEach(([key, label]) => {
-      const count = Number(item.counts?.[key] || 0);
-      if (count > 0) countLine.append(node('span', '', `${count} ${count === 1 ? label.replace(/s$/, '') : label}`));
-    });
-    headline.append(countLine);
-    body.append(headline);
-    if (item.summary) body.append(node('p', 'mt-1.5 text-sm text-muted line-clamp-2', item.summary));
-
-    const footer = node('div', 'mt-3 flex items-end justify-between gap-3 text-[11px]');
-    const facts = node('div', 'flex flex-wrap items-center gap-x-3 gap-y-1.5 min-w-0');
-    const itemFlags = new Set(Array.isArray(item.flags) ? item.flags : Object.keys(item.flags || {}).filter((key) => item.flags[key]));
-    if (itemFlags.has('exploited')) facts.append(badge('exploited', 'bg-sev-critical/10 text-sev-critical'));
-    if (itemFlags.has('poc')) facts.append(badge('PoC', 'bg-sev-high/10 text-sev-high border border-sev-high/30'));
-    if (itemFlags.has('ioc')) facts.append(badge('IOCs', 'bg-panel-2 text-text'));
-    if (item.primary_product) facts.append(badge(item.primary_product, 'bg-panel-2 text-text'));
-    if (item.primary_actor) facts.append(badge(item.primary_actor, 'bg-accent/10 text-accent'));
-    (item.tags || []).slice(0, 5).forEach((tag) => facts.append(badge(tag, 'bg-panel-2 text-muted')));
-    footer.append(facts);
-    const time = node('time', 'font-mono text-muted whitespace-nowrap', formatRelativeTime(new Date(item.activity_at)));
-    time.dateTime = item.activity_at;
-    time.title = new Date(item.activity_at).toLocaleString();
-    footer.append(time);
-    body.append(footer);
-    row.append(labels, body);
-    card.append(row);
-    return card;
-  }
-
   function createFilteredPagination(page) {
     if (page.totalPages <= 1) return null;
     const nav = node('nav', 'flex items-center justify-between border-t border-stroke pt-6 mt-4 text-sm text-muted');
@@ -290,9 +292,26 @@ function initBriefFilters() {
     let currentMonth = '';
     let section;
     let list;
+    const renderMonth = (items) => {
+      for (const group of groupAdjacentBriefs(items)) {
+        if (group.items.length === 1) {
+          list.append(createClientCard(group.items[0]));
+          continue;
+        }
+        const label = `${group.vendor} · ${group.product}`;
+        const container = node('section', 'space-y-3');
+        container.setAttribute('aria-label', `${label} briefs`);
+        container.append(node('h3', 'text-sm font-semibold text-muted break-words', label));
+        group.items.forEach((item) => container.append(createClientCard(item, true)));
+        list.append(container);
+      }
+    };
+    let monthItems = [];
     page.items.forEach((item) => {
       const month = monthFormat.format(new Date(item.activity_at));
       if (month !== currentMonth) {
+        if (monthItems.length) renderMonth(monthItems);
+        monthItems = [];
         currentMonth = month;
         section = node('section', 'space-y-3');
         section.append(node('h2', 'font-display text-lg font-semibold text-text', month));
@@ -300,8 +319,9 @@ function initBriefFilters() {
         section.append(list);
         clientResults.append(section);
       }
-      list.append(createClientCard(item));
+      monthItems.push(item);
     });
+    if (monthItems.length) renderMonth(monthItems);
     const pagination = createFilteredPagination(page);
     if (pagination) clientResults.append(pagination);
   }
