@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--d59e89b4-a28d-5f8d-9960-684f32149d12",
+  "id": "bundle--9fd5cf77-179e-5980-a7f3-5ee3482303c1",
   "objects": [
     {
       "type": "attack-pattern",
@@ -303,6 +303,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1078",
           "url": "https://attack.mitre.org/techniques/T1078"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--5c7b2996-04b0-587c-b2de-8b20afcc2de6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Application Layer Protocol",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1071",
+          "url": "https://attack.mitre.org/techniques/T1071"
         }
       ]
     },
@@ -693,6 +709,22 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
+      "id": "attack-pattern--d1ec9446-7c7c-5d3e-a3f5-88355568dcdf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Boot or Logon Autostart Execution",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1547",
+          "url": "https://attack.mitre.org/techniques/T1547"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
       "id": "attack-pattern--d1ed5799-980b-5d2c-bc5a-beb8d47d4d92",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -907,6 +939,32 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--20c4350b-e4ca-5457-a5ec-7ccaaf649dce",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T15:55:37.000Z",
+      "modified": "2026-12-02T15:55:37.000Z",
+      "name": "hash_sha256: fb9abe6285fc0152b35673b36a5fbf1893bf8592fac7e352357ab4bdeccd67f1",
+      "description": "Neural Override Build 4 (.pyc)",
+      "pattern": "[file:hashes.'SHA-256' = 'fb9abe6285fc0152b35673b36a5fbf1893bf8592fac7e352357ab4bdeccd67f1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T15:55:37.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28c253f0-e06b-5af3-95e9-ec4de4758d6a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T15:55:37.000Z",
+      "modified": "2026-12-02T15:55:37.000Z",
+      "name": "hash_sha256: bfaa12c5196123fd159b631a08fb126b55cdd1a8236fe6d19f5c66530360367d",
+      "description": "Neural Override Build 5 (PE)",
+      "pattern": "[file:hashes.'SHA-256' = 'bfaa12c5196123fd159b631a08fb126b55cdd1a8236fe6d19f5c66530360367d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T15:55:37.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--2d2176e1-1f37-5051-b63d-131eec2dd5d5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T23:16:18.000Z",
@@ -920,6 +978,19 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--54ef5b97-0f38-5f3f-a98f-89e656eb7c32",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T15:55:37.000Z",
+      "modified": "2026-12-02T15:55:37.000Z",
+      "name": "hash_sha256: cee0bc699073dbcf97b68e05110a29503b844748bcd2492cbae0f6882a3775e0",
+      "description": "Neural Override Build 3 (.py)",
+      "pattern": "[file:hashes.'SHA-256' = 'cee0bc699073dbcf97b68e05110a29503b844748bcd2492cbae0f6882a3775e0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T15:55:37.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--5ae964bc-cc41-5979-8a09-234031c58733",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:51:11.000Z",
@@ -929,6 +1000,45 @@
       "pattern": "[domain-name:value = 'm.needtowatchthelist.com']",
       "pattern_type": "stix",
       "valid_from": "2026-12-01T11:51:11.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7f9b7d59-afcc-5c2f-8440-653b31f28578",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T15:55:37.000Z",
+      "modified": "2026-12-02T15:55:37.000Z",
+      "name": "hash_sha256: 5138f443dfd519c77adcfc1f86821cd1821a558e3e2c5a09b9cc6aab84639657",
+      "description": "Neural Override Build 6 (.pyc)",
+      "pattern": "[file:hashes.'SHA-256' = '5138f443dfd519c77adcfc1f86821cd1821a558e3e2c5a09b9cc6aab84639657']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T15:55:37.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8df3f9b8-39ea-55ce-b658-4fc5746c0b13",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T15:55:37.000Z",
+      "modified": "2026-12-02T15:55:37.000Z",
+      "name": "hash_sha256: 7eb8b6b1b5934a5f1011320c27a25e30d69c76a8a338a42b74eeccb04080e06e",
+      "description": "Neural Override Build 1 (.pyc)",
+      "pattern": "[file:hashes.'SHA-256' = '7eb8b6b1b5934a5f1011320c27a25e30d69c76a8a338a42b74eeccb04080e06e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T15:55:37.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--deec444d-2d9d-53d2-b14d-013156884e3e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T15:55:37.000Z",
+      "modified": "2026-12-02T15:55:37.000Z",
+      "name": "hash_sha256: e7c63a717539e2c78a1600dbb69ce0c48d9707832c8a747e9d211a6a711b1cd9",
+      "description": "Neural Override Build 2 (.pyc)",
+      "pattern": "[file:hashes.'SHA-256' = 'e7c63a717539e2c78a1600dbb69ce0c48d9707832c8a747e9d211a6a711b1cd9']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T15:55:37.000Z"
     },
     {
       "type": "relationship",
@@ -1050,6 +1160,17 @@
       "relationship_type": "uses",
       "source_ref": "report--7aa9e56a-c6b3-5b22-a757-8de927ca006e",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--032b618d-c724-5eb8-a682-1bb0c1e74af9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T15:55:37.000Z",
+      "modified": "2026-12-02T15:55:37.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--21590dff-1f4a-5d21-bef7-9a7e08db4659",
+      "target_ref": "indicator--8df3f9b8-39ea-55ce-b658-4fc5746c0b13"
     },
     {
       "type": "relationship",
@@ -2022,6 +2143,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--20233c58-4889-55ec-926a-96651a23a247",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T15:55:37.000Z",
+      "modified": "2026-12-02T15:55:37.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--21590dff-1f4a-5d21-bef7-9a7e08db4659",
+      "target_ref": "attack-pattern--d1ec9446-7c7c-5d3e-a3f5-88355568dcdf"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--21446531-9fae-5eaa-8b5a-e7554e770997",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T23:30:43.000Z",
@@ -2733,6 +2865,17 @@
       "relationship_type": "uses",
       "source_ref": "report--1518af19-fdb3-5289-89ec-f2aeac4ad5bf",
       "target_ref": "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--38d3ff03-e7b9-5df6-9ea8-af490473c0b9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T15:55:37.000Z",
+      "modified": "2026-12-02T15:55:37.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--21590dff-1f4a-5d21-bef7-9a7e08db4659",
+      "target_ref": "indicator--54ef5b97-0f38-5f3f-a98f-89e656eb7c32"
     },
     {
       "type": "relationship",
@@ -6213,6 +6356,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a23a1f67-358c-5675-a0b8-e118a618ed5b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T15:55:37.000Z",
+      "modified": "2026-12-02T15:55:37.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--21590dff-1f4a-5d21-bef7-9a7e08db4659",
+      "target_ref": "indicator--7f9b7d59-afcc-5c2f-8440-653b31f28578"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a2475368-9f4a-5d42-b300-8930fbf1f1e8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -8193,6 +8347,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--e79ea7e7-af96-5b44-b4c2-44057a27d5f3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T15:55:37.000Z",
+      "modified": "2026-12-02T15:55:37.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--21590dff-1f4a-5d21-bef7-9a7e08db4659",
+      "target_ref": "indicator--20c4350b-e4ca-5457-a5ec-7ccaaf649dce"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--e82039ee-d995-5ed3-af06-9e1f31a3ad80",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -8303,6 +8468,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--ee23c6aa-0c08-501c-9d3e-1456bc4c4acf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T15:55:37.000Z",
+      "modified": "2026-12-02T15:55:37.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--21590dff-1f4a-5d21-bef7-9a7e08db4659",
+      "target_ref": "attack-pattern--5c7b2996-04b0-587c-b2de-8b20afcc2de6"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--ee535759-5a9c-5de0-b2a6-20fb3685b417",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -8369,6 +8545,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--f01ba347-cfb1-5923-a41c-d15758a83c31",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T15:55:37.000Z",
+      "modified": "2026-12-02T15:55:37.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--21590dff-1f4a-5d21-bef7-9a7e08db4659",
+      "target_ref": "indicator--28c253f0-e06b-5af3-95e9-ec4de4758d6a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--f03656d5-9727-5404-a912-efe00408ceef",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -8376,6 +8563,17 @@
       "relationship_type": "has",
       "source_ref": "software--37ba9886-ca4c-5b47-aa01-16e8f92794c4",
       "target_ref": "vulnerability--f4aa773c-25d2-5e10-a143-790f5f20809f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f0970a42-f560-5844-9ac6-de04661e3354",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T15:55:37.000Z",
+      "modified": "2026-12-02T15:55:37.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--21590dff-1f4a-5d21-bef7-9a7e08db4659",
+      "target_ref": "indicator--deec444d-2d9d-53d2-b14d-013156884e3e"
     },
     {
       "type": "relationship",
@@ -10617,6 +10815,61 @@
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_epss_max": 0.00304,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--21590dff-1f4a-5d21-bef7-9a7e08db4659",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T15:55:37.000Z",
+      "modified": "2026-12-02T15:55:37.000Z",
+      "name": "Neural Override: Python RAT with AI-Powered Attack Planning",
+      "description": "## Overview\nNeural Override is a Python-based remote access Trojan (RAT) designed for Windows systems. It utilizes Telegram as a command-and-control channel and integrates with large language models via the OpenRouter API to autonomously plan and execute attacks. While the framework includes modular support for SCADA-related commands, the required protocol-level code for industrial systems has not been identified.\n\n## Attack Chain\n- Deployment: The malware resides on Windows hosts as a Python script or bundled executable.\n- Command and Control: It uses Telegram for C2 communications.\n- Autonomous Execution: An `autopilot_loop()` function executes every 300 seconds, collecting system state (processes, disk usage, network information) and sending it to an LLM via the OpenRouter API to receive an attack plan.\n- Functionality: The malware implements ransomware, persistent routines in the registry and startup folders, credential theft from Chrome databases, and DDoS attack capabilities.\n\n## Impact\nThe malware can perform file encryption, exfiltrate credentials, and participate in DDoS activities. A significant portion of the codebase functions as stubs or runtime delegates to the LLM, indicating an evolving framework that may increase its capabilities through LLM-assisted code generation.\n\n## Recommendation\n- Monitor for outbound connections to api.telegram[.]org and openrouter[.]ai from Windows hosts, particularly from Python processes.\n- Investigate the presence of files or services named 'SystemHelper' within Windows startup, system directories, or registry Run keys.\n- Watch for execution of 'scada_commander.py' in process creation logs.",
+      "published": "2026-12-02T15:55:37.000Z",
+      "labels": [
+        "AI",
+        "API",
+        "DDoS",
+        "ICS",
+        "Python",
+        "Telegram",
+        "Windows"
+      ],
+      "object_refs": [
+        "attack-pattern--5c7b2996-04b0-587c-b2de-8b20afcc2de6",
+        "attack-pattern--d1ec9446-7c7c-5d3e-a3f5-88355568dcdf",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "indicator--20c4350b-e4ca-5457-a5ec-7ccaaf649dce",
+        "indicator--28c253f0-e06b-5af3-95e9-ec4de4758d6a",
+        "indicator--54ef5b97-0f38-5f3f-a98f-89e656eb7c32",
+        "indicator--7f9b7d59-afcc-5c2f-8440-653b31f28578",
+        "indicator--8df3f9b8-39ea-55ce-b658-4fc5746c0b13",
+        "indicator--deec444d-2d9d-53d2-b14d-013156884e3e",
+        "software--10d92f73-8f68-5d0c-81db-df1f19e85e2d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-neural-override",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-neural-override/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-neural-override",
+      "x_craftedsignal_event_id": "brief-2026-12-02-neural-override",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-neural-override/",
+      "x_craftedsignal_activity_at": "2026-12-02T15:55:37.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -26504,6 +26757,13 @@
       "id": "software--10832030-324f-550d-b67b-128f454b1fe1",
       "name": "trigger.dev (\u003e= 4.5.1, \u003c 4.8.10)",
       "vendor": "triggerdotdev"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--10d92f73-8f68-5d0c-81db-df1f19e85e2d",
+      "name": "Windows",
+      "vendor": "Microsoft"
     },
     {
       "type": "software",
