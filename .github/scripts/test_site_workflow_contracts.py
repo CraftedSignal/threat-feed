@@ -209,6 +209,32 @@ class SiteWorkflowContracts(unittest.TestCase):
                                              'site/content/briefs/new.md=site/content/briefs/old.md',
                                              'site/content/briefs/new.md'])
 
+    def test_changed_artifact_validation_fails_if_git_diff_fails(self):
+        # A failed diff must never be treated as an empty list of changes.
+        for job in ['validate', 'build']:
+            with self.subTest(job=job), tempfile.TemporaryDirectory() as directory:
+                root = Path(directory)
+                subprocess.run(['git', 'init', '-q'], cwd=root, check=True)
+                subprocess.run(['git', 'config', 'user.email', 'test@example.test'], cwd=root, check=True)
+                subprocess.run(['git', 'config', 'user.name', 'Workflow Test'], cwd=root, check=True)
+                (root / 'file').write_text('test')
+                subprocess.run(['git', 'add', '.'], cwd=root, check=True)
+                subprocess.run(['git', 'commit', '-qm', 'test'], cwd=root, check=True)
+                sha = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=root, text=True).strip()
+                bin_dir = root / 'bin'
+                bin_dir.mkdir()
+                real_git = subprocess.check_output(['which', 'git'], text=True).strip()
+                proxy = bin_dir / 'git'
+                proxy.write_text('#!/bin/bash\nif [[ "$1" == diff ]]; then exit 42; fi\nexec "' + real_git + '" "$@"\n')
+                proxy.chmod(0o755)
+                script = next(s['run'] for s in steps(self.jobs[job])
+                              if s.get('name') == 'Validate changed public artifacts')
+                env = dict(os.environ, BASE_SHA=sha, CURRENT_SHA=sha,
+                           PATH=str(bin_dir) + os.pathsep + os.environ['PATH'])
+                result = subprocess.run(['bash', '-euo', 'pipefail', '-c', script],
+                                        cwd=root, env=env, capture_output=True, text=True)
+                self.assertEqual(result.returncode, 42, result.stdout + result.stderr)
+
     def test_website_does_not_own_go_source_or_dependencies(self):
         self.assertFalse((ROOT / 'go.mod').exists())
         self.assertFalse((ROOT / 'go.sum').exists())

@@ -162,6 +162,12 @@ jobs:
             base="$(git rev-parse "${CURRENT_SHA}^")"
           fi
 
+          diff_file="$(mktemp)"
+          trap 'rm -f "$diff_file"' EXIT
+          git diff --find-renames --name-status -z --diff-filter=AMRD "$base" "$CURRENT_SHA" -- \
+            'site/content/briefs/*.md' ':(exclude)site/content/briefs/_index.md' \
+            'site/static/stix.json' 'site/static/stix/**' > "$diff_file"
+
           changed=()
           previous_args=()
           stix_changed=false
@@ -186,9 +192,7 @@ jobs:
             if [[ "$path" == site/static/stix/index.json ]]; then
               index_present=true
             fi
-          done < <(git diff --find-renames --name-status -z --diff-filter=AMRD "$base" "$CURRENT_SHA" -- \
-            'site/content/briefs/*.md' ':(exclude)site/content/briefs/_index.md' \
-            'site/static/stix.json' 'site/static/stix/**')
+          done < "$diff_file"
 
           # The index is the parity authority. Validate it and every immutable
           # release it references whenever any STIX artifact changes; stable
@@ -282,6 +286,12 @@ jobs:
             base="$(git rev-parse "${CURRENT_SHA}^")"
           fi
 
+          diff_file="$(mktemp)"
+          trap 'rm -f "$diff_file"' EXIT
+          git diff --find-renames --name-status -z --diff-filter=AMRD "$base" "$CURRENT_SHA" -- \
+            'site/content/briefs/*.md' ':(exclude)site/content/briefs/_index.md' \
+            'site/static/stix.json' 'site/static/stix/**' > "$diff_file"
+
           changed=()
           previous_args=()
           stix_changed=false
@@ -306,9 +316,7 @@ jobs:
             if [[ "$path" == site/static/stix/index.json ]]; then
               index_present=true
             fi
-          done < <(git diff --find-renames --name-status -z --diff-filter=AMRD "$base" "$CURRENT_SHA" -- \
-            'site/content/briefs/*.md' ':(exclude)site/content/briefs/_index.md' \
-            'site/static/stix.json' 'site/static/stix/**')
+          done < "$diff_file"
 
           if $stix_changed && ! $index_present; then
             changed+=("site/static/stix/index.json")
