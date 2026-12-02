@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-adobe-security-updates
 event_id: brief-2026-12-adobe-security-updates
-revision: 3
-activity_at: "2026-12-01T19:32:23Z"
+revision: 4
+activity_at: "2026-12-02T15:16:25Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:29:15Z"
@@ -27,11 +27,24 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-123256
+  - revision: 4
+    at: "2026-12-02T15:16:25Z"
+    checksum: sha256:cfeeb2d47a05547e74f82a3f919a65f6742ebd76d6a96cd98396c13ee2c3c1a4
+    summary: added CVE-2026-113516
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-113516
 title: Adobe Security Updates - December 2026
 slug: 2026-12-adobe-security-updates
 description: Roundup of Adobe security advisories published in December 2026.
 date: "2026-12-01T19:27:09Z"
-lastmod: "2026-12-01T19:28:58Z"
+lastmod: "2026-12-02T15:14:48Z"
 type: threat
 types:
   - threat
@@ -40,6 +53,7 @@ severities:
 exploitation_evidence:
   status: unknown
 cpes:
+  - cpe:2.3:a:adobe:after_effects:*:*:*:*:*:*:*:*
   - cpe:2.3:a:adobe:connect:*:*:*:*:*:-:*:*
   - cpe:2.3:a:adobe:connect:12.10.e:*:*:*:*:-:*:*
   - cpe:2.3:a:adobe:connect:12.10:*:*:*:*:-:*:*
@@ -56,23 +70,27 @@ tags:
 vendors:
   - Adobe
 cve_verification:
+  CVE-2026-113516:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-02T15:14:40.153303495Z
   CVE-2026-121900:
     status: verified
     source: nvd
-    checked_at: 2026-12-01T19:27:11.419685858Z
+    checked_at: 2026-12-02T15:14:43.485549432Z
   CVE-2026-121913:
     status: verified
     source: nvd
-    checked_at: 2026-12-01T19:27:11.732798152Z
+    checked_at: 2026-12-02T15:14:46.18804404Z
   CVE-2026-123256:
     status: verified
     source: nvd
-    checked_at: 2026-12-01T19:28:58.455978049Z
+    checked_at: 2026-12-02T15:14:48.406648958Z
 cves:
   - id: CVE-2026-121900
     product: Connect
     cvss: 8.3
-    epss: 0.00939
+    epss: 0.0096
     kev_status: "false"
   - id: CVE-2026-121913
     product: Connect
@@ -82,10 +100,14 @@ cves:
   - id: CVE-2026-123256
     product: Experience Manager
     cvss: 7.1
-    epss: 0.00593
+    epss: 0.00577
+    kev_status: "false"
+  - id: CVE-2026-113516
+    cvss: 7.8
+    epss: 0.00272
     kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-123256
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-113516
 updates:
   - at: "2026-12-01T19:27:09Z"
     level: L1
@@ -108,6 +130,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-123256
+  - at: "2026-12-02T15:14:48Z"
+    level: L2
+    summary: added CVE-2026-113516
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-113516
 ---
 
 ## Overview

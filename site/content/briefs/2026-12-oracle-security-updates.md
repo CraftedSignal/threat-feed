@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 10
-activity_at: "2026-12-02T01:36:37Z"
+revision: 11
+activity_at: "2026-12-02T15:16:25Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -117,11 +117,26 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91563
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91568
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91604
+  - revision: 11
+    at: "2026-12-02T15:16:25Z"
+    checksum: sha256:69055c5bc5cfed86fab71f01f1e3b8e66c5f3a5a854c7b51f2a99706ec246706
+    summary: added CVE-2026-83357, CVE-2026-83368
+    changed_fields:
+      - content
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-83357
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-83368
 title: Oracle Security Updates - December 2026
 slug: 2026-12-oracle-security-updates
 description: Roundup of Oracle security advisories published in December 2026.
 date: "2026-12-01T15:36:25Z"
-lastmod: "2026-12-02T01:29:36Z"
+lastmod: "2026-12-02T15:09:17Z"
 type: threat
 types:
   - threat
@@ -139,8 +154,11 @@ cpes:
   - cpe:2.3:a:oracle:bi_publisher:8.2.0.0.0:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:database_server:*:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:graalvm:21.3.19.1.1:*:*:*:enterprise:*:*:*
+  - cpe:2.3:a:oracle:graalvm:25.0.4.1:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:oracle:graalvm_for_jdk:17.0.20.1:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:graalvm_for_jdk:21.0.12.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:graalvm_for_jdk:23.0.13.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:graalvm_for_jdk:23.1.12.1:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:jdk:1.8.0:update503:*:*:-:*:*:*
   - cpe:2.3:a:oracle:jdk:1.8.0:update503:*:*:enterprise_performance_pack:*:*:*
   - cpe:2.3:a:oracle:jdk:11.0.32.1:*:*:*:*:*:*:*
@@ -155,125 +173,134 @@ cpes:
   - cpe:2.3:a:oracle:jre:21.0.12.1:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:jre:25.0.4.1:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:jre:27:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:mysql_connector\/j:26.7.0:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:primavera_unifier:*:*:*:*:*:*:*:*
 tags:
   - roundup
 vendors:
   - Oracle
 cve_verification:
+  CVE-2026-83357:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-02T15:09:12.764307768Z
+  CVE-2026-83368:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-02T15:09:17.234426507Z
   CVE-2026-91415:
     status: verified
     source: cve_program
-    checked_at: 2026-12-01T23:31:10.539463274Z
+    checked_at: 2026-12-02T15:09:13.040358783Z
   CVE-2026-91512:
     status: verified
     source: cve_program
-    checked_at: 2026-12-01T23:31:10.72910071Z
+    checked_at: 2026-12-02T15:09:13.231325179Z
   CVE-2026-91520:
     status: verified
     source: cve_program
-    checked_at: 2026-12-01T23:31:10.917288577Z
+    checked_at: 2026-12-02T15:09:13.426826156Z
   CVE-2026-91521:
     status: verified
     source: cve_program
-    checked_at: 2026-12-01T23:31:11.108963983Z
+    checked_at: 2026-12-02T15:09:13.624388742Z
   CVE-2026-91550:
     status: verified
     source: cve_program
-    checked_at: 2026-12-01T23:31:11.298797859Z
+    checked_at: 2026-12-02T15:09:13.815512168Z
   CVE-2026-91563:
     status: verified
-    source: nvd
-    checked_at: 2026-12-02T01:29:32.854463515Z
+    source: cve_program
+    checked_at: 2026-12-02T15:09:14.009083305Z
   CVE-2026-91568:
     status: verified
-    source: nvd
-    checked_at: 2026-12-02T01:29:34.708831957Z
+    source: cve_program
+    checked_at: 2026-12-02T15:09:14.220775941Z
   CVE-2026-91573:
     status: verified
     source: cve_program
-    checked_at: 2026-12-01T23:31:11.487228766Z
+    checked_at: 2026-12-02T15:09:14.411697498Z
   CVE-2026-91579:
     status: verified
     source: cve_program
-    checked_at: 2026-12-01T23:31:11.684813972Z
+    checked_at: 2026-12-02T15:09:14.611052784Z
   CVE-2026-91604:
     status: verified
-    source: nvd
-    checked_at: 2026-12-02T01:29:36.229935326Z
+    source: cve_program
+    checked_at: 2026-12-02T15:09:14.804956041Z
   CVE-2026-91608:
     status: verified
     source: cve_program
-    checked_at: 2026-12-01T23:31:11.874034488Z
+    checked_at: 2026-12-02T15:09:14.997553127Z
   CVE-2026-91623:
     status: verified
     source: cve_program
-    checked_at: 2026-12-01T23:31:12.065504214Z
+    checked_at: 2026-12-02T15:09:15.189509944Z
   CVE-2026-91625:
     status: verified
     source: cve_program
-    checked_at: 2026-12-01T23:31:12.254255281Z
+    checked_at: 2026-12-02T15:09:15.38739416Z
   CVE-2026-101602:
     status: verified
     source: nvd
-    checked_at: 2026-12-01T23:30:58.429191671Z
+    checked_at: 2026-12-02T15:09:10.111046936Z
   CVE-2026-101719:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-01T23:31:08.606326542Z
+    source: nvd
+    checked_at: 2026-12-02T15:09:10.789394633Z
   CVE-2026-101735:
     status: verified
     source: nvd
-    checked_at: 2026-12-01T23:31:08.817048948Z
+    checked_at: 2026-12-02T15:09:11.079149858Z
   CVE-2026-101736:
     status: verified
     source: nvd
-    checked_at: 2026-12-01T23:31:09.093491822Z
+    checked_at: 2026-12-02T15:09:11.322504893Z
   CVE-2026-101739:
     status: verified
     source: nvd
-    checked_at: 2026-12-01T23:31:09.374047136Z
+    checked_at: 2026-12-02T15:09:11.57453026Z
   CVE-2026-101744:
     status: verified
     source: nvd
-    checked_at: 2026-12-01T23:31:09.596186852Z
+    checked_at: 2026-12-02T15:09:11.796311085Z
   CVE-2026-101746:
     status: verified
     source: nvd
-    checked_at: 2026-12-01T23:31:09.884431387Z
+    checked_at: 2026-12-02T15:09:12.038044021Z
   CVE-2026-101757:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-01T23:31:10.159753682Z
+    source: nvd
+    checked_at: 2026-12-02T15:09:12.260616797Z
   CVE-2026-101768:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-01T23:31:10.350823058Z
+    source: nvd
+    checked_at: 2026-12-02T15:09:12.488531103Z
 cves:
   - id: CVE-2026-101602
     product: Agile Product Lifecycle Management for Process (6.2.4)
     cvss: 8
-    epss: 0.00348
+    epss: 0.0036
     kev_status: "false"
   - id: CVE-2026-101719
     product: Agile PLM (9.3.6)
     cvss: 7.5
-    epss: 0.00348
+    epss: 0.00366
     kev_status: "false"
   - id: CVE-2026-101739
     product: Agile Engineering Data Management (6.2.1.0)
     cvss: 7
-    epss: 0.00129
+    epss: 0.00144
     kev_status: "false"
   - id: CVE-2026-101744
     product: Agile Engineering Data Management (6.2.1.0)
     cvss: 8.4
-    epss: 0.003
+    epss: 0.0031
     kev_status: "false"
   - id: CVE-2026-101746
     product: Agile Engineering Data Management (6.2.1)
     cvss: 7.3
-    epss: 0.00234
+    epss: 0.0033
     kev_status: "false"
   - id: CVE-2026-91512
     product: Agile Product Lifecycle Management for Process (6.2.4)
@@ -313,18 +340,20 @@ cves:
     kev_status: "false"
   - id: CVE-2026-101735
     cvss: 7.1
-    epss: 0.00296
+    epss: 0.00298
     kev_status: "false"
   - id: CVE-2026-101736
     cvss: 7.4
-    epss: 0.00345
+    epss: 0.00363
     kev_status: "false"
   - id: CVE-2026-101757
     product: Oracle E-Business Suite (Application Object Library 12.2.3-12.2.15)
     cvss: 7.8
-    epss: 0.0016
+    epss: 0.00178
     kev_status: "false"
   - id: CVE-2026-101768
+    cvss: 8.1
+    epss: 0.00449
     kev_status: "false"
   - id: CVE-2026-91563
     cvss: 8.8
@@ -339,23 +368,16 @@ cves:
     cvss: 7.5
     epss: 0.00301
     kev_status: "false"
+  - id: CVE-2026-83357
+    product: 'GraalVM for JDK (17: 23.0.13.1)'
+    cvss: 8.1
+    epss: 0.0038
+    kev_status: "false"
+  - id: CVE-2026-83368
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-91604
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-83368
 updates:
-  - at: "2026-12-01T21:44:46Z"
-    level: L2
-    summary: added CVE-2026-101757
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-101757
-  - at: "2026-12-01T23:31:12Z"
-    level: L2
-    summary: added CVE-2026-101768
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-101768
   - at: "2026-12-02T01:29:33Z"
     level: L2
     summary: added CVE-2026-91563, CVE-2026-91568, CVE-2026-91604
@@ -365,21 +387,29 @@ updates:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91563
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91568
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91604
+  - at: "2026-12-02T15:09:15Z"
+    level: L2
+    summary: added CVE-2026-83357, CVE-2026-83368
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-83357
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-83368
 ---
 
 ## Overview
 
-This roundup covers 22 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Java SE, Oracle E-Business Suite.
+This roundup covers 23 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, GraalVM for JDK, Java SE, Oracle E-Business Suite.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
-| [CVE-2026-101602](#cve-2026-101602) | Agile Product Lifecycle Management for Process (6.2.4) | High | 8.0 | 0.35% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101602) (authoritative) |
-| [CVE-2026-101719](#cve-2026-101719) | Agile PLM (9.3.6) | High | 7.5 | 0.35% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101719) (authoritative) |
-| [CVE-2026-101739](#cve-2026-101739) | Agile Engineering Data Management (6.2.1.0) | High | 7.0 | 0.13% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101739) (authoritative) |
-| [CVE-2026-101744](#cve-2026-101744) | Agile Engineering Data Management (6.2.1.0) | High | 8.4 | 0.30% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101744) (authoritative) |
-| [CVE-2026-101746](#cve-2026-101746) | Agile Engineering Data Management (6.2.1) | High | 7.3 | 0.23% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101746) (authoritative) |
+| [CVE-2026-101602](#cve-2026-101602) | Agile Product Lifecycle Management for Process (6.2.4) | High | 8.0 | 0.36% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101602) (authoritative) |
+| [CVE-2026-101719](#cve-2026-101719) | Agile PLM (9.3.6) | High | 7.5 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101719) (authoritative) |
+| [CVE-2026-101739](#cve-2026-101739) | Agile Engineering Data Management (6.2.1.0) | High | 7.0 | 0.14% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101739) (authoritative) |
+| [CVE-2026-101744](#cve-2026-101744) | Agile Engineering Data Management (6.2.1.0) | High | 8.4 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101744) (authoritative) |
+| [CVE-2026-101746](#cve-2026-101746) | Agile Engineering Data Management (6.2.1) | High | 7.3 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101746) (authoritative) |
 | [CVE-2026-91512](#cve-2026-91512) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91512) (authoritative) |
 | [CVE-2026-91520](#cve-2026-91520) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91520) (authoritative) |
 | [CVE-2026-91521](#cve-2026-91521) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91521) (authoritative) |
@@ -391,12 +421,13 @@ This roundup covers 22 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-91579](#cve-2026-91579) | n/a | High | 8.8 | 0.22% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91579) (authoritative) |
 | [CVE-2026-91608](#cve-2026-91608) | n/a | High | 7.5 | 0.42% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91608) (authoritative) |
 | [CVE-2026-101735](#cve-2026-101735) | n/a | High | 7.1 | 0.30% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101735) (authoritative) |
-| [CVE-2026-101736](#cve-2026-101736) | n/a | High | 7.4 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101736) (authoritative) |
-| [CVE-2026-101757](#cve-2026-101757) | Oracle E-Business Suite (Application Object Library 12.2.3-12.2.15) | High | 7.8 | 0.16% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101757) (authoritative) |
-| [CVE-2026-101768](#cve-2026-101768) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101768) (authoritative) |
+| [CVE-2026-101736](#cve-2026-101736) | n/a | High | 7.4 | 0.36% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101736) (authoritative) |
+| [CVE-2026-101757](#cve-2026-101757) | Oracle E-Business Suite (Application Object Library 12.2.3-12.2.15) | High | 7.8 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101757) (authoritative) |
+| [CVE-2026-101768](#cve-2026-101768) | n/a | High | 8.1 | 0.45% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101768) (authoritative) |
 | [CVE-2026-91563](#cve-2026-91563) | n/a | High | 8.8 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91563) (authoritative) |
 | [CVE-2026-91568](#cve-2026-91568) | n/a | High | 7.7 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91568) (authoritative) |
 | [CVE-2026-91604](#cve-2026-91604) | Agile Product Lifecycle Management for Process (6.2.4) | High | 7.5 | 0.30% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91604) (authoritative) |
+| [CVE-2026-83357](#cve-2026-83357) | GraalVM for JDK (17: 23.0.13.1) | High | 8.1 | 0.38% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83357) (authoritative) |
 
 
 ## By product
@@ -586,3 +617,14 @@ Affected products:
 - Agile Product Lifecycle Management for Process (6.2.4)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91604
+
+## CVE-2026-83357
+
+CVE-2026-83357 is a critical vulnerability in the Oracle GraalVM Compiler component. An unauthenticated remote attacker with network access via HTTP can exploit this vulnerability to achieve a full system compromise (takeover) of the affected Oracle GraalVM instances. The vulnerability is characterized as difficult to exploit but carries a high impact on confidentiality, integrity, and availability.
+
+Affected products:
+- GraalVM for JDK (17: 23.0.13.1)
+- GraalVM for JDK (21: 23.1.12.1)
+- GraalVM (25.0.4.1)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-83357
