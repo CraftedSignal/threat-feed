@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b94fa007-195a-5bea-9c8a-505c79c3c8b2",
+  "id": "bundle--a92e5df5-fab7-5e3b-8dbe-9670014d7169",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1133,6 +1133,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--0d43a485-8172-56c4-bd90-31711d931f43",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5ca908fd-53ee-57ee-8150-07f656b0b7b6",
+      "target_ref": "vulnerability--227eb3fa-9e1d-5cdf-89bc-3120c450bb05"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--0d5dcc62-ce0e-51b8-a52e-af0af63e2fa0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2222,6 +2233,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3fda81a9-e1ce-5ff7-b46e-bfe15d8be0c8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--32deed3a-346b-51ed-83b2-41b41254618d",
+      "target_ref": "vulnerability--43cad3a4-ee0f-5d1c-b2b5-56e75cb73ed3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--4023a675-ec7b-5a7b-82c3-3c8ba885d52b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2680,6 +2702,17 @@
       "relationship_type": "uses",
       "source_ref": "report--01346695-4fcf-5bf0-897a-a16e7f79461b",
       "target_ref": "attack-pattern--f8813db2-bfd5-5508-9807-8e9414fca360"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--54950a3c-a510-582b-a400-3a18258c8e26",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T05:32:43.000Z",
+      "modified": "2026-12-02T05:32:43.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--6bcdb05d-8aec-5792-94f0-dae3d60a2d85",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -3571,6 +3604,17 @@
       "relationship_type": "has",
       "source_ref": "software--59306aec-7125-5ea8-89f0-67512798e73d",
       "target_ref": "vulnerability--c8a9a609-5fb2-580a-a48d-1c2a1b25bb7d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7baa32b7-b8b2-5821-8777-df77cc6a9f0c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--49b49c12-83fd-531d-8155-560b36066de7",
+      "target_ref": "vulnerability--9a25abb9-5ec7-5050-9559-c0e52a3ec871"
     },
     {
       "type": "relationship",
@@ -4554,6 +4598,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--ab1b9efe-0be6-55d8-bcaa-ebad6adf8b63",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T05:32:35.000Z",
+      "modified": "2026-12-02T05:32:35.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--40cc1a7d-32da-5487-b59e-637bab3eaae6",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--ac15dca9-5c3f-5741-a3c3-ba0355b6a3c7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -5452,6 +5507,17 @@
       "relationship_type": "uses",
       "source_ref": "report--7aa9e56a-c6b3-5b22-a757-8de927ca006e",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d73a27a2-0320-505f-9828-c52871f5b29b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--87842896-1df8-52c1-bde4-a3a25ce5fcaf",
+      "target_ref": "vulnerability--61ad9206-d22c-5997-94cb-a88dcb80dab9"
     },
     {
       "type": "relationship",
@@ -9025,6 +9091,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--40cc1a7d-32da-5487-b59e-637bab3eaae6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T05:32:35.000Z",
+      "modified": "2026-12-02T05:32:35.000Z",
+      "name": "Blog Floating Button: Unauthenticated time-based SQL injection (CVE-2026-131841)",
+      "description": "## Overview\nThe Blog Floating Button plugin for WordPress is vulnerable to time-based SQL injection in versions up to and including 1.4.21. The issue exists within the 'bfb/api/bfb_write_log' REST route, which is registered with a '__return_true' permission callback, allowing unauthenticated access. An attacker can inject arbitrary SQL queries via the 'data' parameter due to insufficient input sanitization and a lack of prepared statements.\n\n## Impact\nUnauthenticated attackers can extract sensitive information from the WordPress database via the affected REST API endpoint.\n\n## Recommendation\nCurrently, there is no disclosed fixed version. Administrators should monitor the plugin vendor for updates and disable the Blog Floating Button plugin until a security patch is released and verified. If the plugin is essential, restrict access to the 'bfb/api/bfb_write_log' REST route at the web server level.",
+      "published": "2026-12-02T05:32:35.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--87842896-1df8-52c1-bde4-a3a25ce5fcaf",
+        "vulnerability--61ad9206-d22c-5997-94cb-a88dcb80dab9"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-blog-floating-button-sqli-cve-2026-131841",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-blog-floating-button-sqli-cve-2026-131841/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-131841"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131841"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-blog-floating-button-sqli-cve-2026-131841",
+      "x_craftedsignal_event_id": "brief-2026-12-02-blog-floating-button-sqli-cve-2026-131841",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-blog-floating-button-sqli-cve-2026-131841/",
+      "x_craftedsignal_activity_at": "2026-12-02T05:32:35.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--412f1885-e9fb-5c02-a59b-06d5e70dd045",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T13:06:10.000Z",
@@ -11396,6 +11507,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6bcdb05d-8aec-5792-94f0-dae3d60a2d85",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T05:32:43.000Z",
+      "modified": "2026-12-02T05:32:43.000Z",
+      "name": "Video Gallery WordPress plugin: SQL injection (CVE-2026-135643)",
+      "description": "## Overview\n\nThe Video Gallery - Vimeo and YouTube Gallery plugin for WordPress is vulnerable to time-based SQL injection. The issue resides in the plugin's data logging functionality, specifically where it processes the 'HTTP_CLIENT_IP' and 'HTTP_X_FORWARDED_FOR' headers without sufficient escaping or prepared statements. An unauthenticated attacker can exploit this by providing a novel header value to trigger an INSERT operation, allowing them to append arbitrary SQL queries to the database. \n\n## Impact\n\nSuccessful exploitation allows unauthenticated attackers to execute arbitrary SQL queries against the underlying database, potentially leading to the unauthorized extraction of sensitive information.\n\n## Recommendation\n\nCurrently, there is no disclosed security update or fixed version for this vulnerability. Security teams should inventory instances of the 'Video Gallery - Vimeo and YouTube Gallery' plugin and consider restricting access to the affected functionality or removing the plugin until a vendor-supplied patch is available.",
+      "published": "2026-12-02T05:32:43.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--49b49c12-83fd-531d-8155-560b36066de7",
+        "vulnerability--9a25abb9-5ec7-5050-9559-c0e52a3ec871"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-video-gallery-sqli-cve-2026-135643",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-video-gallery-sqli-cve-2026-135643/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-135643"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135643"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-video-gallery-sqli-cve-2026-135643",
+      "x_craftedsignal_event_id": "brief-2026-12-02-video-gallery-sqli-cve-2026-135643",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-video-gallery-sqli-cve-2026-135643/",
+      "x_craftedsignal_activity_at": "2026-12-02T05:32:43.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -16514,6 +16670,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--c690a272-d574-589f-a1a8-11befa63c888",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T05:32:26.000Z",
+      "modified": "2026-12-02T05:32:26.000Z",
+      "name": "AForms WordPress Plugin: Stored Cross-Site Scripting (CVE-2026-111319)",
+      "description": "## Overview\n\nThe AForms - Form Builder for Price Calculator \u0026 Cost Estimation plugin for WordPress (versions 2.2.8 and earlier) contains a vulnerability that allows for Stored Cross-Site Scripting (XSS). The flaw stems from insufficient input sanitization and output escaping of the 'attrs.\u0026lt;text_attr_id\u003e.name' parameter. \n\n## Impact\n\nUnauthenticated attackers can inject arbitrary web scripts into pages. These scripts execute whenever a user accesses an affected page. The security nonce required to perform this action is exposed via `wp_localize_script` on any page containing the `[aforms-form]` shortcode, making it trivial for an unauthenticated visitor to obtain the nonce and bypass the intended protection.\n\n## Recommendation\n\n- Monitor for updates to the AForms plugin. As of this report, no fixed version is publicly confirmed by the vendor.\n- In environments where this plugin is deployed, consider disabling the `[aforms-form]` shortcode on public-facing pages until a vendor patch is released.\n- Audit existing AForms configurations for suspicious content within the 'attrs.\u0026lt;text_attr_id\u003e.name' parameters.",
+      "published": "2026-12-02T05:32:26.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--32deed3a-346b-51ed-83b2-41b41254618d",
+        "vulnerability--43cad3a4-ee0f-5d1c-b2b5-56e75cb73ed3"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-aforms-stored-xss-cve-2026-111319",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-aforms-stored-xss-cve-2026-111319/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-111319"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111319"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-aforms-stored-xss-cve-2026-111319",
+      "x_craftedsignal_event_id": "brief-2026-12-02-aforms-stored-xss-cve-2026-111319",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-aforms-stored-xss-cve-2026-111319/",
+      "x_craftedsignal_activity_at": "2026-12-02T05:32:26.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--c72f08a4-dbcf-58c4-8900-81d39b2141aa",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:58:41.000Z",
@@ -18210,6 +18410,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e79ef8d1-bdc4-507e-a8ef-da012338c446",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T05:32:49.000Z",
+      "modified": "2026-12-02T05:32:49.000Z",
+      "name": "Widgetize Pages Light: Stored Cross-Site Scripting (CVE-2026-136486)",
+      "description": "## Overview\n\nThe Widgetize Pages Light plugin for WordPress is vulnerable to Stored Cross-Site Scripting (XSS) via the 'sbm_title' parameter in all versions up to, and including, 3.0. The vulnerability stems from insufficient input sanitization and output escaping. The malicious payload is stored in the 'otw_sidebars' WordPress option and rendered unescaped within an \u0026lt;option\u003e element in the classic-editor Insert Sidebar dialog, leading to script execution when an administrator accesses that interface.\n\n## Impact\n\nSuccessful exploitation allows an unauthenticated attacker to inject arbitrary web scripts that execute in the context of an administrator's browser session. This can lead to session hijacking, unauthorized administrative actions, or other client-side attacks within the WordPress dashboard.\n\n## Recommendation\n\nRemediation for CVE-2026-136486 is currently unknown as the provided evidence does not identify a patched version. Users of Widgetize Pages Light are advised to inventory the plugin and monitor vendor update channels for a fix. Given the lack of a patch, restricting access to the administrative dashboard or disabling the vulnerable plugin is recommended until a secure version is available.",
+      "published": "2026-12-02T05:32:49.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--5ca908fd-53ee-57ee-8150-07f656b0b7b6",
+        "vulnerability--227eb3fa-9e1d-5cdf-89bc-3120c450bb05"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-widgetize-pages-xss-cve-2026-136486",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-widgetize-pages-xss-cve-2026-136486/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-136486"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136486"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-widgetize-pages-xss-cve-2026-136486",
+      "x_craftedsignal_event_id": "brief-2026-12-02-widgetize-pages-xss-cve-2026-136486",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-widgetize-pages-xss-cve-2026-136486/",
+      "x_craftedsignal_activity_at": "2026-12-02T05:32:49.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e7cfc6ba-ce89-5d55-aee2-16992faa665b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T17:27:23.000Z",
@@ -19735,6 +19979,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--32deed3a-346b-51ed-83b2-41b41254618d",
+      "name": "AForms — Form Builder for Price Calculator \u0026 Cost Estimation (\u003c= 2.2.8)",
+      "vendor": "vividcolorsjp"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--33066f86-9d3b-561c-88f3-ef375feed7c0",
       "name": "Switch",
       "vendor": "Zyxel"
@@ -19841,6 +20092,13 @@
       "id": "software--496f2239-9df7-5296-ba63-bbbf632598f2",
       "name": "SevenExcellence pH meter line (2.2.1 through 4.3.6 and 4.3.7)",
       "vendor": "Mettler-Toledo"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--49b49c12-83fd-531d-8155-560b36066de7",
+      "name": "Video Gallery – Vimeo and YouTube Gallery (\u003c= 1.1.7)",
+      "vendor": "origincode"
     },
     {
       "type": "software",
@@ -19984,6 +20242,13 @@
       "id": "software--5c464113-9310-5131-b7ad-2a04931786f0",
       "name": "Red Hat OpenShift AI (RHOAI)",
       "vendor": "Red Hat"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--5ca908fd-53ee-57ee-8150-07f656b0b7b6",
+      "name": "Widgetize Pages Light (\u003c= 3.0)",
+      "vendor": "otwthemes"
     },
     {
       "type": "software",
@@ -20239,6 +20504,13 @@
       "id": "software--874265a2-9378-57c1-9185-74dfb3c76878",
       "name": "ti-ext-user (\u003c 4.2.0)",
       "vendor": "TastyIgniter"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--87842896-1df8-52c1-bde4-a3a25ce5fcaf",
+      "name": "Blog Floating Button (\u003c= 1.4.21)",
+      "vendor": "1meril"
     },
     {
       "type": "software",
@@ -21719,6 +21991,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--227eb3fa-9e1d-5cdf-89bc-3120c450bb05",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-136486",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-136486",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136486"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--2506ea47-5dbf-5c66-a51f-96dcf6f0984f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -22193,6 +22481,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-135613",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135613"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--43cad3a4-ee0f-5d1c-b2b5-56e75cb73ed3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-111319",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-111319",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111319"
         }
       ]
     },
@@ -22705,6 +23009,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-99805",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99805"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--61ad9206-d22c-5997-94cb-a88dcb80dab9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-131841",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-131841",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131841"
         }
       ]
     },
@@ -23809,6 +24129,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-99990",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99990"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--9a25abb9-5ec7-5050-9559-c0e52a3ec871",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-135643",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-135643",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135643"
         }
       ]
     },
