@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 15
-activity_at: "2026-12-02T18:18:53Z"
+revision: 16
+activity_at: "2026-12-02T18:33:20Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -183,6 +183,19 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91499
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91503
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91515
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91517
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91527
+  - revision: 16
+    at: "2026-12-02T18:33:20Z"
+    checksum: sha256:777d3617f8b87c01e41febcb723dd18ccabcc238da3ce2f3d4ab72b1a15bc25d
+    summary: added CVE-2026-91499 +4
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91499
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91503
@@ -541,6 +554,7 @@ cves:
   - id: CVE-2026-91517
     kev_status: "false"
   - id: CVE-2026-91527
+    product: ZFS Storage Appliance Kit (8.8)
     cvss: 8.8
     epss: 0.00389
     kev_status: "false"
@@ -562,7 +576,7 @@ updates:
 
 ## Overview
 
-This roundup covers 37 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Database Server, GraalVM, GraalVM for JDK, Java SE, Oracle E-Business Suite.
+This roundup covers 38 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Database Server, GraalVM, GraalVM for JDK, Java SE, Oracle E-Business Suite, ZFS Storage Appliance Kit.
 
 ## Summary
 
@@ -605,6 +619,7 @@ This roundup covers 37 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-91503](#cve-2026-91503) | Database Server (19.3-19.32, 21.3-21.23, 23.4.0-23.26.3) | High | 8.1 | 0.25% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91503) (authoritative) |
 | [CVE-2026-91515](#cve-2026-91515) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91515) (authoritative) |
 | [CVE-2026-91517](#cve-2026-91517) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91517) (authoritative) |
+| [CVE-2026-91527](#cve-2026-91527) | ZFS Storage Appliance Kit (8.8) | High | 8.8 | 0.39% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91527) (authoritative) |
 
 
 ## By product
@@ -930,3 +945,12 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91515
 CVE-2026-91517 is a vulnerability in the EM Plugin component of the Oracle Management Pack for Oracle GoldenGate. An unauthenticated attacker with access to the physical network segment where the software executes can compromise the application, provided they can facilitate human interaction from a legitimate user. Successful exploitation leads to a full takeover of the Management Pack, impacting confidentiality, integrity, and availability.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91517
+
+## CVE-2026-91527
+
+CVE-2026-91527 is a critical vulnerability in the Oracle ZFS Storage Appliance Kit (Core component), version 8.8. The vulnerability is accessible via HTTP and allows a low-privileged network attacker to achieve a full takeover of the appliance, impacting confidentiality, integrity, and availability.
+
+Affected products:
+- ZFS Storage Appliance Kit (8.8)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91527
