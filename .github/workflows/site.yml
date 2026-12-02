@@ -225,7 +225,7 @@ jobs:
         run: make fonts
 
       - name: Build site
-        run: hugo --minify --gc
+        run: hugo --minify --gc --templateMetrics --templateMetricsHints
 
       - name: Test site behavior, compiled CSS and sitemap sharding
         run: npm test
