@@ -60,6 +60,8 @@ All Go tools, compiler code and subscription-service code live in [ti-bot](https
 
 Both PR and production site builds install Hugo from the official image pinned by tag and digest in `site/tools/hugo/Dockerfile`. Dependabot checks that Dockerfile for updates; the builds extract and verify the image's Hugo binary before using it. For local builds, use the same Hugo version and Node.js 24.
 
+The footer links to a shared deployment-details page, which works without JavaScript. JavaScript also fetches the details for display in the footer without reusing the browser's HTTP cache. Intermediary caches may delay updates to either response, and the details do not identify the build of a separately cached page.
+
 The main branch requires `Static Site Contracts`, Site Deploy `validate`, `Analyze Website`, `Dependency Review` and `Secret Scanning`. These replace the old feed Go checks; Go tests, lint, formatting, module hygiene and vulnerability checks belong to ti-bot. Keep repository rules aligned with these workflow job names when changing CI.
 
 Build `feedgen` and `feedcheck` from a reviewed ti-bot checkout, then run them **from this feed checkout**:
