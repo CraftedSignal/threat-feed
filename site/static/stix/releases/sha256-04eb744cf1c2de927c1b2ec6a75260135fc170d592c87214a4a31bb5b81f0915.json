@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--04d9aa71-ffed-57e6-b1c0-a3e7dcbd3e5f",
+  "id": "bundle--8d961b87-80c3-5fff-ae35-c61351f7ed0b",
   "objects": [
     {
       "type": "attack-pattern",
@@ -72920,7 +72920,7 @@
       "id": "relationship--8fe89647-4267-5682-8b97-dca1b61b1d60",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:52:54.000Z",
-      "modified": "2026-12-01T09:52:54.000Z",
+      "modified": "2026-12-02T23:09:32.000Z",
       "relationship_type": "uses",
       "source_ref": "report--0c4d3a7d-5487-51fa-afb5-ac16c2176920",
       "target_ref": "attack-pattern--d14a8d82-ce61-5344-abe4-5d71bb25404b"
@@ -132803,7 +132803,7 @@
       "id": "report--0c4d3a7d-5487-51fa-afb5-ac16c2176920",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:52:54.000Z",
-      "modified": "2026-12-01T09:52:54.000Z",
+      "modified": "2026-12-02T23:09:32.000Z",
       "name": "Vite+ Arbitrary Code Execution (CVE-2026-137191)",
       "description": "## Overview\n\nVite+ is a unified toolchain and entry point for web development. In versions of Vite+ from 0.2.9 until 1.5.1, the global 'vp' setup path downloads the pinned pnpm package manager and executes it without verifying its integrity against a trusted digest.\n\n## Attack Chain\n\nA cloned repository's .npmrc file can be configured to point to an attacker-controlled registry. During a new installation, upgrade, or within an ephemeral CI setup where the package manager is not already cached, Vite+ may download and execute substituted pnpm bytes.\n\n## Impact\n\nThe resulting code executes with the privileges of the developer or build account. This allows an attacker to read files and credentials accessible to that account, modify writable resources, or disrupt installation and build processes.\n\n## Recommendation\n\nUpgrade to Vite+ version 1.5.1 or later to address this vulnerability.",
       "published": "2026-12-01T09:52:54.000Z",
@@ -132826,20 +132826,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137191"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=13CA8A97-D156-5705-BD9F-E9D054FBBBC1\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-01-vite-plus-rce-cve-2026-137191",
       "x_craftedsignal_event_id": "brief-2026-12-01-vite-plus-rce-cve-2026-137191",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-vite-plus-rce-cve-2026-137191/",
-      "x_craftedsignal_activity_at": "2026-12-01T09:52:54.000Z",
+      "x_craftedsignal_activity_at": "2026-12-02T23:09:32.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_epss_max": 0.00307,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -274249,7 +274254,7 @@
       "id": "report--b00c08ef-ac58-52a7-b876-4b199aa7bc3d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:42:35.000Z",
-      "modified": "2026-12-01T09:42:35.000Z",
+      "modified": "2026-12-02T23:09:32.000Z",
       "name": "React Router: Unauthenticated denial of service (CVE-2026-139995)",
       "description": "## Overview\nReact Router applications are vulnerable to a denial-of-service (DoS) condition when performing server-side rendering or handling RSC data requests. Specially crafted requests can trigger unbounded route-manifest path expansion, resulting in excessive resource consumption. This affects applications in Framework mode with lazy route discovery enabled, as well as those utilizing unstable RSC Data or RSC Framework modes.\n\n## Impact\nSuccessful exploitation can cause an unauthenticated denial of service, leading to increased server resource consumption and potential service unavailability.\n\n## Recommendation\n- Update react-router to version 7.18.5 or later for the 7.x branch.\n- Update react-router to version 8.5.1 or later for the 8.x branch.\n- Monitor server resource usage, particularly CPU and memory utilization, for spikes following public-facing requests in environments utilizing SSR or RSC features.",
       "published": "2026-12-01T09:42:35.000Z",
@@ -274268,14 +274273,18 @@
         {
           "source_name": "reference",
           "url": "https://github.com/advisories/GHSA-2rq8-3rm6-2w8f"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=BAE8AD46-28AD-56EF-8E07-340B904CB4D3\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-12-01-react-router-dos-ghsa-2rq8-3rm6-2w8f",
       "x_craftedsignal_event_id": "brief-2026-12-01-react-router-dos-ghsa-2rq8-3rm6-2w8f",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-react-router-dos-ghsa-2rq8-3rm6-2w8f/",
-      "x_craftedsignal_activity_at": "2026-12-01T09:42:35.000Z",
+      "x_craftedsignal_activity_at": "2026-12-02T23:09:32.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
