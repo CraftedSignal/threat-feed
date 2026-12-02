@@ -137,9 +137,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          fetch-depth: 0
-          # Keep ancestry for append-only comparisons without downloading
-          # every historical generated feed and STIX blob.
+          # Usually the comparison base is recent. Resolve older history on
+          # demand before performing append-only comparisons.
+          fetch-depth: 64
           filter: blob:none
 
       # The public validator contains only previously public feed code.
@@ -157,10 +157,7 @@ jobs:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           CURRENT_SHA: ${{ github.sha }}
         run: |
-          base="$BASE_SHA"
-          if [ -z "$base" ] || ! git cat-file -e "${base}^{commit}" || ! git merge-base --is-ancestor "$base" "$CURRENT_SHA"; then
-            base="$(git rev-parse "${CURRENT_SHA}^")"
-          fi
+          base="$(bash .github/scripts/resolve-feed-base.sh "$BASE_SHA" "$CURRENT_SHA")"
 
           diff_file="$(mktemp)"
           trap 'rm -f "$diff_file"' EXIT
@@ -261,9 +258,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          fetch-depth: 0
-          # The build needs full commit ancestry, while only current-tree
-          # blobs are needed to render and publish the site.
+          # Resolve older ancestry on demand for append-only checks.
+          fetch-depth: 64
           filter: blob:none
 
       # The public validator contains only previously public feed code.
@@ -281,10 +277,7 @@ jobs:
           BASE_SHA: ${{ needs.changes.outputs.previous_sha }}
           CURRENT_SHA: ${{ github.sha }}
         run: |
-          base="$BASE_SHA"
-          if [ -z "$base" ] || ! git cat-file -e "${base}^{commit}" || ! git merge-base --is-ancestor "$base" "$CURRENT_SHA"; then
-            base="$(git rev-parse "${CURRENT_SHA}^")"
-          fi
+          base="$(bash .github/scripts/resolve-feed-base.sh "$BASE_SHA" "$CURRENT_SHA")"
 
           diff_file="$(mktemp)"
           trap 'rm -f "$diff_file"' EXIT

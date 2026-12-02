@@ -122,12 +122,13 @@ class SiteWorkflowContracts(unittest.TestCase):
                 # Only the feed checkout needs ancestry; tooling checkout is bounded.
                 feed_checkout = next(s for s in steps(job) if 'actions/checkout' in s.get('uses', '')
                                      and s.get('with', {}).get('repository') != 'CraftedSignal/ti-bot')['with']
-                self.assertEqual(feed_checkout['fetch-depth'], 0)
+                self.assertEqual(feed_checkout['fetch-depth'], 64)
                 self.assertEqual(feed_checkout['filter'], 'blob:none')
                 named = {s['name']: (i, s) for i, s in enumerate(steps(job)) if 'name' in s}
                 validation_index, validation = named['Validate changed public artifacts']
                 self.assertIn(base, validation['env']['BASE_SHA'])
                 self.assertEqual(validation['working-directory'], '.')
+                self.assertIn('resolve-feed-base.sh "$BASE_SHA" "$CURRENT_SHA"', validation['run'])
                 for required in ['git diff --find-renames --name-status -z --diff-filter=AMRD',
                                  "read -r -d ''", 'if [[ "$status" == D* ]]; then',
                                  'stix_changed=true', 'continue', '--previous-path', 'feedcheck --base-ref',
@@ -193,6 +194,9 @@ class SiteWorkflowContracts(unittest.TestCase):
             git('add', '-A')
             git('commit', '-qm', 'rename brief')
             current = git('rev-parse', 'HEAD')
+            helper = root / '.github/scripts/resolve-feed-base.sh'
+            helper.parent.mkdir(parents=True)
+            helper.write_bytes((ROOT / '.github/scripts/resolve-feed-base.sh').read_bytes())
             bin_dir = root / 'bin'
             bin_dir.mkdir()
             binary = bin_dir / 'feedcheck'
@@ -221,6 +225,9 @@ class SiteWorkflowContracts(unittest.TestCase):
                 subprocess.run(['git', 'add', '.'], cwd=root, check=True)
                 subprocess.run(['git', 'commit', '-qm', 'test'], cwd=root, check=True)
                 sha = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=root, text=True).strip()
+                helper = root / '.github/scripts/resolve-feed-base.sh'
+                helper.parent.mkdir(parents=True)
+                helper.write_bytes((ROOT / '.github/scripts/resolve-feed-base.sh').read_bytes())
                 bin_dir = root / 'bin'
                 bin_dir.mkdir()
                 real_git = subprocess.check_output(['which', 'git'], text=True).strip()
