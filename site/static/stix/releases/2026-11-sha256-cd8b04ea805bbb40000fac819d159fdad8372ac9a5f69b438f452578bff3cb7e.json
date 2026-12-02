@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--1bc342fe-c92a-525a-94a4-b1cd103e7ad2",
+  "id": "bundle--da1e502f-4c4d-5ef7-a6f3-648783b5965b",
   "objects": [
     {
       "type": "attack-pattern",
@@ -173580,7 +173580,7 @@
       "id": "relationship--ec1d91e1-b1f0-5a3c-a004-0b34a7741c66",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T11:12:16.000Z",
-      "modified": "2026-11-26T11:12:16.000Z",
+      "modified": "2026-12-02T12:57:43.000Z",
       "relationship_type": "uses",
       "source_ref": "report--57d0aef1-7274-5b5a-af3d-35e1781f58c7",
       "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
@@ -259358,7 +259358,7 @@
       "id": "report--57d0aef1-7274-5b5a-af3d-35e1781f58c7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T11:12:16.000Z",
-      "modified": "2026-11-26T11:12:16.000Z",
+      "modified": "2026-12-02T12:57:43.000Z",
       "name": "Laravel: Remote denial of service vulnerability",
       "description": "## Overview\n\nA denial of service vulnerability has been identified in the Laravel framework. This flaw allows a remote attacker to cause a service disruption. The vulnerability is documented in the vendor security advisory GHSA-c25c-x5r7-2v5m. Impact is limited to potential service unavailability. No technical details on the exploitation mechanism are currently provided by the source.\n\n## Impact\n\nSuccessful exploitation of this vulnerability results in a remote denial of service, impacting the availability of applications running on the affected versions of the Laravel framework.\n\n## Recommendation\n\nUpgrade Laravel to the patched versions as specified by the vendor advisory GHSA-c25c-x5r7-2v5m. Specifically, ensure instances are running at least version 12.74.0 for the 12.x branch or version 13.44.1 for the 13.x branch.",
       "published": "2026-11-26T11:12:16.000Z",
@@ -259370,6 +259370,7 @@
       "object_refs": [
         "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--49ed18d2-91c7-51d0-b827-b4def6737ba0",
         "software--9af4b7d7-9580-5cdb-a600-afc897178b88",
         "software--d8b02732-b818-5f39-9377-af91f79c486d"
       ],
@@ -259385,15 +259386,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4941"
+        },
+        {
+          "source_name": "reference",
           "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/"
         }
       ],
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-11-26-laravel-dos-15ef6481",
       "x_craftedsignal_event_id": "brief-2026-11-26-laravel-dos-15ef6481",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-laravel-dos-15ef6481/",
-      "x_craftedsignal_activity_at": "2026-11-26T11:12:16.000Z",
+      "x_craftedsignal_activity_at": "2026-12-02T12:57:43.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
