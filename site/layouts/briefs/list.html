@@ -83,20 +83,28 @@
     <div id="{{ $anchor }}" class="space-y-3" data-month-section>
       <h2 class="font-display text-lg font-semibold text-text whitespace-nowrap">{{ .Key }} <span class="text-xs text-muted font-mono font-normal">(<span data-month-count>{{ len .Pages }}</span>)</span></h2>
       <div class="space-y-3">
-        {{ $pending := slice }}
-        {{ $previousVendor := "" }}
-        {{ $previousProduct := "" }}
-        {{ range .Pages }}
-          {{ $identity := partial "brief-product-identity.html" . }}
-          {{ if and (gt (len $pending) 0) (or (not $identity.vendor) (not $identity.product) (ne $identity.vendor $previousVendor) (ne $identity.product $previousProduct)) }}
-            {{ partial "brief-product-group.html" (dict "pages" $pending "vendor" $previousVendor "product" $previousProduct) }}
-            {{ $pending = slice }}
-          {{ end }}
-          {{ $pending = $pending | append . }}
-          {{ $previousVendor = $identity.vendor }}
-          {{ $previousProduct = $identity.product }}
-        {{ end }}
-        {{ if $pending }}{{ partial "brief-product-group.html" (dict "pages" $pending "vendor" $previousVendor "product" $previousProduct) }}{{ end }}
+        {{- $groups := dict -}}
+        {{- range .Pages -}}
+          {{- $identity := partial "brief-product-identity.html" . -}}
+          {{- if and $identity.vendor $identity.product -}}
+            {{- $key := crypto.SHA256 (printf "%q:%q" $identity.vendor $identity.product) -}}
+            {{- $matching := index $groups $key | default slice -}}
+            {{- $groups = merge $groups (dict $key ($matching | append .)) -}}
+          {{- end -}}
+        {{- end -}}
+        {{- $seen := dict -}}
+        {{- range .Pages -}}
+          {{- $identity := partial "brief-product-identity.html" . -}}
+          {{- if and $identity.vendor $identity.product -}}
+            {{- $key := crypto.SHA256 (printf "%q:%q" $identity.vendor $identity.product) -}}
+            {{- if not (index $seen $key) -}}
+              {{- $seen = merge $seen (dict $key true) -}}
+              {{- partial "brief-product-group.html" (dict "pages" (index $groups $key) "vendor" $identity.vendor "product" $identity.product) -}}
+            {{- end -}}
+          {{- else -}}
+            {{- partial "brief-card.html" . -}}
+          {{- end -}}
+        {{- end -}}
       </div>
     </div>
     {{ end }}

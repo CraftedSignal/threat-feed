@@ -7,6 +7,10 @@
   {{- $sameProduct := true -}}
   {{- range $index, $value := $products -}}
     {{- $candidate := trim $value " \t\r\n" -}}
+    {{/* DSM is the product's own abbreviation, only for this exact Synology name. */}}
+    {{- if and (eq $vendor "Synology") (findRE "^DiskStation Manager \\(DSM,?[[:space:]]*(<=|>=|<|>)[[:space:]]*[0-9]+([.-][0-9]+)+([[:space:]]*,[[:space:]]*(<=|>=|<|>)[[:space:]]*[0-9]+([.-][0-9]+)+)*[[:space:]]*\\)$" $candidate 1) -}}
+      {{- $candidate = replaceRE "^DiskStation Manager \\(DSM,?[[:space:]]*" "DiskStation Manager (" $candidate -}}
+    {{- end -}}
     {{/* Only remove numeric comparison ranges; never infer aliases, editions or channels. */}}
     {{- $pattern := "[[:space:]]+\\([[:space:]]*(<=|>=|<|>)[[:space:]]*[0-9]+([.-][0-9]+)+([[:space:]]*,[[:space:]]*(<=|>=|<|>)[[:space:]]*[0-9]+([.-][0-9]+)+)*[[:space:]]*\\)$" -}}
     {{- $suffix := findRE $pattern $candidate 1 -}}

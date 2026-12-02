@@ -7,7 +7,7 @@ import {
   projectBriefControls,
   updateBriefQuery,
 } from './brief-filters.js';
-import { briefCardHeadingTag, groupAdjacentBriefs } from './brief-groups.js';
+import { briefCardHeadingTag, groupBriefs } from './brief-groups.js';
 
 // Theme toggle + Pagefind search + addressable brief filters + mobile menu wiring.
 // Default mode is 'auto' (follow OS); the toggle cycles auto → light → dark.
@@ -293,7 +293,7 @@ function initBriefFilters() {
     let section;
     let list;
     const renderMonth = (items) => {
-      for (const group of groupAdjacentBriefs(items)) {
+      for (const group of groupBriefs(items)) {
         if (group.items.length === 1) {
           list.append(createClientCard(group.items[0]));
           continue;
