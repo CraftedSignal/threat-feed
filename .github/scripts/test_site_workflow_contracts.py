@@ -58,6 +58,7 @@ class SiteWorkflowContracts(unittest.TestCase):
                      'site/scripts/stage-current-stix-releases.mjs',
                      '.github/workflows/site.yml', '.github/scripts/install-hugo.sh',
                      '.github/scripts/install-feedcheck.py', '.github/scripts/check_taxonomy_links.py',
+                     '.github/scripts/validate-and-index.sh',
                      '.github/tooling/feedcheck.json', 'site/static/stix.json']:
             with self.subTest(path=path):
                 self.assertTrue(starts_deploy(path))
@@ -121,6 +122,7 @@ class SiteWorkflowContracts(unittest.TestCase):
         comparison = next(s['run'] for s in steps(changes) if s.get('id') == 'diff')
         for path in ['.github/workflows/site.yml', '.github/scripts/install-hugo.sh',
                      '.github/scripts/install-feedcheck.py', '.github/scripts/check_taxonomy_links.py',
+                     '.github/scripts/validate-and-index.sh',
                      '.github/tooling/feedcheck.json']:
             self.assertIn(path, comparison)
 
@@ -171,12 +173,16 @@ class SiteWorkflowContracts(unittest.TestCase):
                 self.assertNotIn('--legacy', validation['run'])
                 build_index = named['Build site'][0]
                 shard_index, shard = named['Shard generated sitemap']
-                sitemap_index, sitemap = named['Validate generated sitemap']
+                sitemap_index, sitemap = named['Validate generated sitemap and build Pagefind index']
                 self.assertLess(validation_index, build_index)
                 self.assertLess(build_index, shard_index)
                 self.assertLess(shard_index, sitemap_index)
                 self.assertIn('python3 scripts/shard_sitemap.py public', shard['run'])
-                self.assertIn('feedcheck --generated-site site/public', sitemap['run'])
+                self.assertIn('.github/scripts/validate-and-index.sh', sitemap['run'])
+                helper = (ROOT / '.github/scripts/validate-and-index.sh').read_text()
+                self.assertIn('feedcheck --generated-site site/public', helper)
+                self.assertIn('python3 .github/scripts/check_taxonomy_links.py site/public', helper)
+                self.assertIn("npx pagefind --site public --exclude-selectors '[data-pagefind-ignore], .pagefind-ignore'", helper)
                 self.assertEqual(sitemap['working-directory'], '.')
 
     def test_tooling_is_public_digest_pinned_without_private_auth_or_source(self):
