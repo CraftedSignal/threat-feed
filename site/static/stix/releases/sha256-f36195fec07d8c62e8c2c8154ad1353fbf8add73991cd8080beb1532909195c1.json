@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--c9078ca7-29ac-5a31-a483-43fad6804cf8",
+  "id": "bundle--0524dc9c-7d14-5ee7-8fdf-813146328714",
   "objects": [
     {
       "type": "attack-pattern",
@@ -16494,6 +16494,17 @@
       "relationship_type": "uses",
       "source_ref": "report--d236e900-650b-5bf8-8fa8-de697ea1b16e",
       "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--109feb5b-147e-5ae7-9db1-1db8401f26ef",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T22:01:20.000Z",
+      "modified": "2026-12-02T22:01:20.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--ec5e6bbf-47ac-576d-9150-71bf1bccb7fa",
+      "target_ref": "attack-pattern--f0d59d2a-1a46-508a-afde-4e90b0f822b3"
     },
     {
       "type": "relationship",
@@ -111798,6 +111809,17 @@
       "relationship_type": "has",
       "source_ref": "software--76497b4b-c00d-53ce-bb02-cec73290c0b4",
       "target_ref": "vulnerability--bc52d260-924d-59ff-bf71-6fba559f4055"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e7cead77-8523-5b2d-b97c-30e5386de83c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f574ec59-50c0-5b9b-80e5-a1f7a272a0ea",
+      "target_ref": "vulnerability--5f795672-40d7-5c40-8e64-f12ef957dc11"
     },
     {
       "type": "relationship",
@@ -324577,6 +324599,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--ec5e6bbf-47ac-576d-9150-71bf1bccb7fa",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T22:01:20.000Z",
+      "modified": "2026-12-02T22:01:20.000Z",
+      "name": "Dell Secure Connect Gateway - Virtual Edition: Hard-coded cryptographic key vulnerability (CVE-2026-80498)",
+      "description": "## Overview\n\nDell Secure Connect Gateway - Virtual Edition, in versions prior to 5.36.00.16, contains a Use of Hard-coded Cryptographic Key vulnerability. A low-privileged local attacker could potentially exploit this flaw, leading to information exposure. \n\n## Impact\n\nA successful exploit could allow a local, low-privileged attacker to bypass cryptographic protections, resulting in the exposure of sensitive system information. The vulnerability is assigned a CVSS v3.1 base score of 7.8.\n\n## Recommendation\n\nOrganizations using Dell Secure Connect Gateway - Virtual Edition should verify their current version against the vendor's security advisory. While the primary evidence identifies versions prior to 5.36.00.16 as affected, users should review the official Dell security bulletin to confirm the availability of patches or specific remediation steps for their deployment.",
+      "published": "2026-12-02T22:01:20.000Z",
+      "object_refs": [
+        "attack-pattern--f0d59d2a-1a46-508a-afde-4e90b0f822b3",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f574ec59-50c0-5b9b-80e5-a1f7a272a0ea",
+        "vulnerability--5f795672-40d7-5c40-8e64-f12ef957dc11"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-dell-secure-connect-gateway-cve-2026-80498",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-dell-secure-connect-gateway-cve-2026-80498/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-80498"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80498"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-dell-secure-connect-gateway-cve-2026-80498",
+      "x_craftedsignal_event_id": "brief-2026-12-02-dell-secure-connect-gateway-cve-2026-80498",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-dell-secure-connect-gateway-cve-2026-80498/",
+      "x_craftedsignal_activity_at": "2026-12-02T22:01:20.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_epss_max": 0.00222,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--ec61332b-5e9b-5269-95dc-73ef11614a7e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-17T20:34:08.000Z",
@@ -402976,6 +403044,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-102704",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102704"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--5f795672-40d7-5c40-8e64-f12ef957dc11",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-80498",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-80498",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80498"
         }
       ]
     },
