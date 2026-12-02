@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 11
-activity_at: "2026-12-02T15:16:25Z"
+revision: 12
+activity_at: "2026-12-02T15:19:21Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -129,6 +129,16 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-83357
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-83368
+  - revision: 12
+    at: "2026-12-02T15:19:21Z"
+    checksum: sha256:95cfb8557ab977e4115f95d78e7c33d49421fdd534969771bb88dac796a6002d
+    summary: added CVE-2026-83357, CVE-2026-83368
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-83357
       - https://nvd.nist.gov/vuln/detail/CVE-2026-83368
@@ -374,6 +384,7 @@ cves:
     epss: 0.0038
     kev_status: "false"
   - id: CVE-2026-83368
+    product: 'GraalVM for JDK (17: 23.0.13.1)'
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-83368
@@ -399,7 +410,7 @@ updates:
 
 ## Overview
 
-This roundup covers 23 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, GraalVM for JDK, Java SE, Oracle E-Business Suite.
+This roundup covers 24 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, GraalVM for JDK, Java SE, Oracle E-Business Suite.
 
 ## Summary
 
@@ -428,12 +439,14 @@ This roundup covers 23 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-91568](#cve-2026-91568) | n/a | High | 7.7 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91568) (authoritative) |
 | [CVE-2026-91604](#cve-2026-91604) | Agile Product Lifecycle Management for Process (6.2.4) | High | 7.5 | 0.30% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91604) (authoritative) |
 | [CVE-2026-83357](#cve-2026-83357) | GraalVM for JDK (17: 23.0.13.1) | High | 8.1 | 0.38% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83357) (authoritative) |
+| [CVE-2026-83368](#cve-2026-83368) | GraalVM for JDK (17: 23.0.13.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83368) (authoritative) |
 
 
 ## By product
 
 - **Agile Engineering Data Management**: [CVE-2026-101739](#cve-2026-101739), [CVE-2026-101744](#cve-2026-101744), [CVE-2026-101746](#cve-2026-101746)
 - **Agile Product Lifecycle Management for Process**: [CVE-2026-101602](#cve-2026-101602), [CVE-2026-91512](#cve-2026-91512), [CVE-2026-91520](#cve-2026-91520), [CVE-2026-91521](#cve-2026-91521), [CVE-2026-91550](#cve-2026-91550), [CVE-2026-91573](#cve-2026-91573), [CVE-2026-91623](#cve-2026-91623), [CVE-2026-91625](#cve-2026-91625), [CVE-2026-91604](#cve-2026-91604)
+- **GraalVM for JDK**: [CVE-2026-83357](#cve-2026-83357), [CVE-2026-83368](#cve-2026-83368)
 
 ## Recommendation
 
@@ -628,3 +641,15 @@ Affected products:
 - GraalVM (25.0.4.1)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-83357
+
+## CVE-2026-83368
+
+Oracle GraalVM contains a vulnerability within its Compiler component that can be exploited by an unauthenticated attacker via HTTP. The vulnerability allows for unauthorized access to data, modification of data, and a partial denial-of-service condition. Successful exploitation is rated as difficult.
+
+Affected products:
+- GraalVM for JDK (17: 23.0.13.1)
+- GraalVM for JDK (21: 23.1.12.1)
+- GraalVM Enterprise Edition (21.3.19.1)
+- GraalVM (25.0.4.1)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-83368

@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-adobe-security-updates
 event_id: brief-2026-12-adobe-security-updates
-revision: 4
-activity_at: "2026-12-02T15:16:25Z"
+revision: 5
+activity_at: "2026-12-02T15:19:21Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:29:15Z"
@@ -38,6 +38,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-113516
+  - revision: 5
+    at: "2026-12-02T15:19:21Z"
+    checksum: sha256:dcd820f9641e83a6e81e78518710f7606e328c1c7f787b81719e4a2c8e9b893f
+    summary: added CVE-2026-113516
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-113516
 title: Adobe Security Updates - December 2026
@@ -103,6 +112,7 @@ cves:
     epss: 0.00577
     kev_status: "false"
   - id: CVE-2026-113516
+    product: After Effects (<= 26.5)
     cvss: 7.8
     epss: 0.00272
     kev_status: "false"
@@ -141,15 +151,16 @@ updates:
 
 ## Overview
 
-This roundup covers 3 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 8.8. None are reported as actively exploited at the time of release. The issues affect Connect, Experience Manager.
+This roundup covers 4 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 8.8. None are reported as actively exploited at the time of release. The issues affect After Effects, Connect, Experience Manager.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
-| [CVE-2026-121900](#cve-2026-121900) | Connect | High | 8.3 | 0.94% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121900) (authoritative) |
+| [CVE-2026-121900](#cve-2026-121900) | Connect | High | 8.3 | 0.96% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121900) (authoritative) |
 | [CVE-2026-121913](#cve-2026-121913) | Connect | High | 8.8 | 0.87% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121913) (authoritative) |
-| [CVE-2026-123256](#cve-2026-123256) | Experience Manager | High | 7.1 | 0.59% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123256) (authoritative) |
+| [CVE-2026-123256](#cve-2026-123256) | Experience Manager | High | 7.1 | 0.58% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123256) (authoritative) |
+| [CVE-2026-113516](#cve-2026-113516) | After Effects (<= 26.5) | High | 7.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113516) (authoritative) |
 
 
 ## By product
@@ -186,3 +197,13 @@ Affected products:
 - Experience Manager
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-123256
+
+## CVE-2026-113516
+
+Adobe released a security update addressing multiple vulnerabilities in After Effects, including out-of-bounds writes, buffer overflows, path traversal, and input validation issues. These vulnerabilities could lead to arbitrary code execution, denial-of-service, or memory exposure if a user is tricked into opening a malicious file. There are no reports of active exploitation in the wild.
+
+Affected products:
+- After Effects (<= 26.5)
+- After Effects (<= 25.6.6)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-113516
