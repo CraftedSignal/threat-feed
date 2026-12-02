@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--ea2c4994-18e9-5452-b3c6-8d15cc5406db",
+  "id": "bundle--4df7ac1f-66f3-52ff-8701-1cf3370c8292",
   "objects": [
     {
       "type": "attack-pattern",
@@ -5847,6 +5847,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6b751955-64dd-5d55-9035-d426fd7e0c9c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T22:49:38.000Z",
+      "modified": "2026-12-02T22:49:38.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e470ec5d-ee98-52e5-8211-7631d6e24bf7",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--6bc46874-1f52-5122-9e7d-ab31acb0e317",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T15:07:22.000Z",
@@ -9715,6 +9726,17 @@
       "relationship_type": "has",
       "source_ref": "software--ce68c34b-14a2-5f64-a1e6-f003a30050e1",
       "target_ref": "vulnerability--656d2c3b-205a-5c23-876b-924c182be65b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c3eb1153-151f-57fd-b3d5-682b012538c9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--9ec60428-390c-5093-b2df-615fc1e80a2a",
+      "target_ref": "vulnerability--1a80e6a2-dbbd-5796-b2cc-6cdfce006498"
     },
     {
       "type": "relationship",
@@ -32133,6 +32155,64 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e470ec5d-ee98-52e5-8211-7631d6e24bf7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T22:49:38.000Z",
+      "modified": "2026-12-02T22:49:38.000Z",
+      "name": "Flyto2 Core Path Traversal and Arbitrary File Write (CVE-2026-67429)",
+      "description": "## Overview\nFlyto2 Core is an execution kernel for automation and AI-agent workflows. The image.download module and related file-writing components fail to adequately validate the caller-controlled 'output_dir' parameter, bypassing the 'FLYTO_SANDBOX_DIR' confinement. This allows an attacker to write arbitrary bytes to any filesystem path accessible by the process.\n\n## Attack Chain\nThe vulnerability is reachable through the generic 'execute_module' MCP tool or hosted API. An attacker can supply a malicious 'output_dir' and 'output_path' combination that escapes the intended sandbox, permitting the overwriting of configuration files, shell profiles, or other process-writable files.\n\n## Impact\nSuccessful exploitation can lead to arbitrary file writes, potentially resulting in code execution or the modification of sensitive system files.\n\n## Recommendation\nUpgrade flyto-core to version 2.26.6 or later, which routes file writes through a validated path mechanism that confines output to the operator-defined sandbox.",
+      "published": "2026-12-02T22:49:38.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--9ec60428-390c-5093-b2df-615fc1e80a2a",
+        "vulnerability--1a80e6a2-dbbd-5796-b2cc-6cdfce006498"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-flyto-core-rce-cve-2026-67429",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-flyto-core-rce-cve-2026-67429/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-67429"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/flytohub/flyto-core/commit/d5f89d71"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/flytohub/flyto-core/security/advisories/GHSA-2956-977x-2w3r"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=65290844-85E3-5ADB-845D-32A7A67F7C6B"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=65290844-85E3-5ADB-845D-32A7A67F7C6B\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-flyto-core-rce-cve-2026-67429",
+      "x_craftedsignal_event_id": "brief-2026-12-02-flyto-core-rce-cve-2026-67429",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-flyto-core-rce-cve-2026-67429/",
+      "x_craftedsignal_activity_at": "2026-12-02T22:49:38.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.00575,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e4966434-a6d5-5191-b826-44c10b6acc99",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T03:31:00.000Z",
@@ -36686,6 +36766,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--9ec60428-390c-5093-b2df-615fc1e80a2a",
+      "name": "flyto-core",
+      "vendor": "flytohub"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--9ec98489-ab2f-56b9-b352-883ab92f870b",
       "name": "fogproject (\u003c 1.5.10.2149)",
       "vendor": "FOGProject"
@@ -38972,6 +39059,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-136599",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136599"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--1a80e6a2-dbbd-5796-b2cc-6cdfce006498",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-67429",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-67429",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67429"
         }
       ]
     },

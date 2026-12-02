@@ -1,36 +1,56 @@
 ---
-title: phpMyFAQ SQL Injection Vulnerability in CurrentUser::setTokenData (CVE-2026-46359)
+brief_id: brief-2026-05-16-phpmyfaq-sql-injection
+event_id: brief-2026-05-16-phpmyfaq-sql-injection
+revision: 1
+activity_at: "2026-05-15T19:20:23Z"
+title: Unauthenticated SQL Injection in phpMyFAQ via User-Agent Header
 slug: 2026-05-phpmyfaq-sql-injection
-description: phpMyFAQ before version 4.1.2 contains a SQL injection vulnerability in CurrentUser::setTokenData, allowing authenticated attackers with crafted Azure AD accounts to execute arbitrary SQL queries by injecting malicious OAuth token claims.
+description: phpMyFAQ versions before 4.1.2 are vulnerable to unauthenticated SQL injection via crafted User-Agent headers in the /api/captcha endpoint, allowing attackers to extract sensitive information.
 date: "2026-05-15T19:20:23Z"
+lastmod: "2026-12-02T22:50:21Z"
 type: advisory
 types:
   - advisory
 severities:
-  - high
+  - critical
+exploitation_evidence:
+  status: unknown
+cpes:
+  - cpe:2.3:a:phpmyfaq:4_1_2:*:*:*:*:*:*:*:*
+has_poc: true
+poc_references:
+  - https://sploitus.com/exploit?id=59E7F8ED-9397-5BB4-9B0B-84DB27C2740B&utm_source=rss&utm_medium=rss
 tags:
-  - sql-injection
-  - vulnerability
   - phpMyFAQ
+  - sql-injection
+  - unauthenticated
+  - CVE-2026-46364
+  - web-application
 vendors:
   - phpMyFAQ
 products:
-  - phpMyFAQ
+  - phpMyFAQ < 4.1.2
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
     technique_id: T1190
     technique_name: Exploit Public-Facing Application
+cve_verification:
+  CVE-2026-46364:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-02T22:50:21.665470109Z
 cves:
-  - id: CVE-2026-46359
-    cvss: 7.5
+  - id: CVE-2026-46364
+    cvss: 9.8
+    epss: 0.01709
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-46359
-  - https://github.com/thorsten/phpMyFAQ/security/advisories/GHSA-pm8c-3qq3-72w7
-  - https://www.vulncheck.com/advisories/phpmyfaq-sql-injection-in-currentuser-settokendata-via-unescaped-oauth-token-fields
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-46364
+  - https://sploitus.com/exploit?id=59E7F8ED-9397-5BB4-9B0B-84DB27C2740B&utm_source=rss&utm_medium=rss
 rules:
-  - title: Detects CVE-2026-46359 Exploitation - phpMyFAQ SQL Injection via OAuth Token
-    description: Detects CVE-2026-46359 exploitation - Attempts to inject SQL commands into OAuth token claims processed by phpMyFAQ's CurrentUser::setTokenData function
+  - title: Detects CVE-2026-46364 Exploitation — phpMyFAQ SQL Injection via User-Agent
+    description: Detects CVE-2026-46364 exploitation — Detects SQL injection attempts in the User-Agent header when accessing the /api/captcha endpoint in phpMyFAQ.
     platform: sigma
     severity: high
     tactics:
@@ -39,8 +59,8 @@ rules:
       - T1190
     data_sources:
       - webserver
-  - title: Detects CVE-2026-46359 Exploitation - phpMyFAQ SQL Injection via Azure AD Display Name
-    description: Detects CVE-2026-46359 exploitation - Azure AD display names with SQL metacharacters being processed by phpMyFAQ
+  - title: Detects CVE-2026-46364 Exploitation — phpMyFAQ Time-Based SQL Injection
+    description: Detects CVE-2026-46364 exploitation — Detects potential time-based SQL injection attempts in the User-Agent header by looking for sleep commands.
     platform: sigma
     severity: high
     tactics:
@@ -50,28 +70,37 @@ rules:
     data_sources:
       - webserver
 rules_count: 2
+updates:
+  - at: "2026-12-02T22:50:21Z"
+    level: L2
+    summary: poc_available
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=59E7F8ED-9397-5BB4-9B0B-84DB27C2740B&utm_source=rss&utm_medium=rss
 ---
 
-phpMyFAQ before version 4.1.2 is vulnerable to SQL injection in the `CurrentUser::setTokenData` function. This vulnerability, identified as CVE-2026-46359, allows authenticated attackers to execute arbitrary SQL queries. The attack vector involves injecting malicious OAuth token claims. Specifically, attackers with Azure AD accounts containing SQL metacharacters in their display names or JWT claims can exploit this vulnerability. Successful exploitation can lead to unauthorized data access, modification, or complete compromise of the database. This poses a significant risk to organizations using affected versions of phpMyFAQ, particularly those integrated with Azure AD for authentication.
+## Overview
+
+phpMyFAQ before version 4.1.2 is vulnerable to an unauthenticated SQL injection vulnerability in the `BuiltinCaptcha::garbageCollector()` and `BuiltinCaptcha::saveCaptcha()` methods. This vulnerability stems from the improper sanitization of User-Agent headers, which are then interpolated into DELETE and INSERT SQL queries. Exploitation occurs via the publicly accessible GET `/api/captcha` endpoint, which allows unauthenticated attackers to inject malicious SQL code through crafted User-Agent headers, leading to time-based blind SQL injection. Successful exploitation enables the extraction of sensitive data, potentially including user credentials, administrative tokens, and SMTP credentials stored within the database. This vulnerability poses a significant risk to the confidentiality and integrity of phpMyFAQ installations.
 
 ## Attack Chain
 
-1. An attacker authenticates to the phpMyFAQ application using an Azure AD account.
-2. The Azure AD account contains SQL metacharacters in its display name or JWT claims.
-3. phpMyFAQ's `CurrentUser::setTokenData` function processes the OAuth token claims without proper sanitization.
-4. Malicious SQL metacharacters are injected into the SQL query executed by the function.
-5. The injected SQL commands modify the intended query, allowing arbitrary SQL execution.
-6. The attacker can then read, modify, or delete data within the phpMyFAQ database.
-7. The attacker may gain administrative privileges or access sensitive information.
-8. Finally, the attacker achieves full database compromise, potentially exfiltrating sensitive data.
+1. An unauthenticated attacker identifies a phpMyFAQ instance running a version prior to 4.1.2.
+2. The attacker crafts a malicious HTTP GET request targeting the `/api/captcha` endpoint.
+3. The crafted request includes a User-Agent header containing SQL injection payloads designed for time-based blind SQL injection.
+4. phpMyFAQ's `BuiltinCaptcha::saveCaptcha()` method receives the request and processes the malicious User-Agent header.
+5. The unsanitized User-Agent string is then interpolated directly into an INSERT query to store captcha data.
+6. The SQL injection payload executes within the INSERT query, allowing the attacker to inject arbitrary SQL code.
+7. The attacker uses time-based techniques (e.g., `SLEEP()`) to infer data from the database based on response times.
+8. The attacker extracts sensitive information, such as user credentials, admin tokens, and SMTP credentials, from the database.
 
 ## Impact
 
-Successful exploitation of this SQL injection vulnerability (CVE-2026-46359) can lead to complete compromise of the phpMyFAQ database. This can result in unauthorized access to sensitive information, data modification, or data deletion. The impact can range from information disclosure to full system takeover, depending on the privileges of the database user used by phpMyFAQ. Organizations using vulnerable versions are at risk of data breaches, financial loss, and reputational damage.
+Successful exploitation of this vulnerability allows attackers to extract sensitive information from the phpMyFAQ database. This includes user credentials, potentially granting unauthorized access to user accounts and administrative functions. Additionally, extracted SMTP credentials can be used to send malicious emails, and admin tokens can lead to full system compromise. Given the CVSS v3.1 base score of 9.8, this is a critical vulnerability, and successful attacks can lead to complete compromise of the application and data.
 
 ## Recommendation
 
-*   Upgrade to phpMyFAQ version 4.1.2 or later to patch the SQL injection vulnerability (CVE-2026-46359).
-*   Deploy the Sigma rules provided below to your SIEM to detect potential exploitation attempts.
-*   Review Azure AD account creation policies to restrict the use of special characters in display names.
-*   Implement proper input validation and sanitization techniques in the `CurrentUser::setTokenData` function if patching is not immediately feasible.
+*   Upgrade phpMyFAQ to version 4.1.2 or later to patch CVE-2026-46364.
+*   Deploy the Sigma rule "Detects CVE-2026-46364 Exploitation — phpMyFAQ SQL Injection via User-Agent" to identify exploitation attempts in web server logs.
+*   Deploy the Sigma rule "Detects CVE-2026-46364 Exploitation — phpMyFAQ Time-Based SQL Injection" to identify time-based SQL injection attempts in web server logs.
