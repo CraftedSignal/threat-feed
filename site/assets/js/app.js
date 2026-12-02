@@ -7,6 +7,7 @@ import {
   projectBriefControls,
   updateBriefQuery,
 } from './brief-filters.js';
+import { groupAdjacentBriefs } from './brief-groups.js';
 
 // Theme toggle + Pagefind search + addressable brief filters + mobile menu wiring.
 // Default mode is 'auto' (follow OS); the toggle cycles auto → light → dark.
@@ -290,9 +291,26 @@ function initBriefFilters() {
     let currentMonth = '';
     let section;
     let list;
+    const renderMonth = (items) => {
+      for (const group of groupAdjacentBriefs(items)) {
+        if (group.items.length === 1) {
+          list.append(createClientCard(group.items[0]));
+          continue;
+        }
+        const label = `${group.vendor} · ${group.product}`;
+        const container = node('section', 'space-y-3');
+        container.setAttribute('aria-label', `${label} briefs`);
+        container.append(node('h3', 'text-sm font-semibold text-muted break-words', label));
+        group.items.forEach((item) => container.append(createClientCard(item)));
+        list.append(container);
+      }
+    };
+    let monthItems = [];
     page.items.forEach((item) => {
       const month = monthFormat.format(new Date(item.activity_at));
       if (month !== currentMonth) {
+        if (monthItems.length) renderMonth(monthItems);
+        monthItems = [];
         currentMonth = month;
         section = node('section', 'space-y-3');
         section.append(node('h2', 'font-display text-lg font-semibold text-text', month));
@@ -300,8 +318,9 @@ function initBriefFilters() {
         section.append(list);
         clientResults.append(section);
       }
-      list.append(createClientCard(item));
+      monthItems.push(item);
     });
+    if (monthItems.length) renderMonth(monthItems);
     const pagination = createFilteredPagination(page);
     if (pagination) clientResults.append(pagination);
   }

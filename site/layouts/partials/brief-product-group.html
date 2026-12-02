@@ -1,0 +1,8 @@
+{{- if gt (len .pages) 1 }}
+<section class="space-y-3" aria-label="{{ .vendor }} · {{ .product }} briefs">
+  <h3 class="text-sm font-semibold text-muted break-words">{{ .vendor }} · {{ .product }}</h3>
+  {{ range .pages }}{{ partial "brief-card.html" . }}{{ end }}
+</section>
+{{- else }}
+  {{ range .pages }}{{ partial "brief-card.html" . }}{{ end }}
+{{- end }}

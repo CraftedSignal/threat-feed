@@ -1,0 +1,9 @@
+{{- $vendors := .Params.vendors | default slice -}}
+{{- $products := .Params.products | default slice | uniq -}}
+{{- $vendor := "" -}}
+{{- $product := "" -}}
+{{- if and (eq (len $vendors) 1) (eq (len $products) 1) -}}
+  {{- $vendor = trim (index $vendors 0) " \t\r\n" -}}
+  {{- $product = trim (index $products 0) " \t\r\n" -}}
+{{- end -}}
+{{- return (dict "vendor" $vendor "product" $product) -}}
