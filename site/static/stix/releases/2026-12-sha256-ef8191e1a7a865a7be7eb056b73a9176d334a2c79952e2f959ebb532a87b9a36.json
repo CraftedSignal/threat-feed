@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--2bd80b30-b36b-5ceb-92c6-3d3de2b7a4fc",
+  "id": "bundle--2394e96f-0b98-523a-a800-5a1ace79c15e",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1323,7 +1323,7 @@
       "id": "relationship--165beb72-eb98-5366-b031-0d564b222925",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:47:24.000Z",
-      "modified": "2026-12-01T09:47:24.000Z",
+      "modified": "2026-12-02T07:34:28.000Z",
       "relationship_type": "uses",
       "source_ref": "report--1ae2c825-48c5-571e-9200-be48bd51dcd8",
       "target_ref": "attack-pattern--c08aa517-a62c-5afd-9c53-b3465a60a42e"
@@ -7723,7 +7723,7 @@
       "id": "report--1ae2c825-48c5-571e-9200-be48bd51dcd8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:47:24.000Z",
-      "modified": "2026-12-01T09:47:24.000Z",
+      "modified": "2026-12-02T07:34:28.000Z",
       "name": "WP Remote Users Sync: Privilege escalation via account takeover (CVE-2026-124997)",
       "description": "## Overview\nThe WP Remote Users Sync plugin for WordPress is vulnerable to privilege escalation in versions up to and including 2.3.0. The vulnerability exists within the handle_notification function in the password synchronization action. The plugin resolves target users exclusively by login string using get_user_by('login', $data['username']) without performing cross-site identity attestation or role parity checks before executing wp_set_password. An attacker with Subscriber-level access on a source site can overwrite the password hash of an Administrator account on a target peer site if both accounts share the same login name, allowing the attacker to gain administrative control.\n\n## Attack Chain\n1. Attacker registers as a Subscriber on a source site that is a trusted peer of the target site.\n2. Attacker selects an account login name that is also present on the target site with Administrator privileges.\n3. Attacker triggers a password synchronization event from the source site.\n4. The target site blindly processes the sync request because it lacks validation beyond the login string.\n5. The plugin executes wp_set_password on the target Administrator account using the attacker-supplied password.\n6. Attacker authenticates to the target site using the Administrator username and the new password.\n\n## Impact\nSuccessful exploitation grants the attacker full administrative control over a distinct, already-privileged Administrator account on the target site. It does not promote the attacker's original account.\n\n## Recommendation\n- Verify if the WP Remote Users Sync plugin is installed and check if Password sync is enabled.\n- Review Administrator account usernames on all peer-connected sites to ensure they do not overlap with Subscriber accounts on source sites.\n- Restrict or disable Password sync functionality until a vendor-provided fix is confirmed available and applied.",
       "published": "2026-12-01T09:47:24.000Z",
@@ -7746,20 +7746,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124997"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=305D0604-8594-5B68-800B-EE78F7EB1122\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-01-wp-remote-users-sync-priv-esc-cve-2026-124997",
       "x_craftedsignal_event_id": "brief-2026-12-01-wp-remote-users-sync-priv-esc-cve-2026-124997",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-wp-remote-users-sync-priv-esc-cve-2026-124997/",
-      "x_craftedsignal_activity_at": "2026-12-01T09:47:24.000Z",
+      "x_craftedsignal_activity_at": "2026-12-02T07:34:28.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.00678,
       "x_craftedsignal_kev_status": "false"
     },
     {
