@@ -36,6 +36,7 @@ on:
       - ".github/scripts/install-hugo.sh"
       - ".github/scripts/install-feedcheck.py"
       - ".github/scripts/check_taxonomy_links.py"
+      - ".github/scripts/validate-and-index.sh"
       - ".github/tooling/feedcheck.json"
       # Final commit in a successful ti-bot publication sequence.
       - "site/static/stix.json"
@@ -148,7 +149,8 @@ jobs:
           elif git diff --quiet "$PREVIOUS_SHA" "$CURRENT_SHA" -- \
             site/ .github/workflows/site.yml \
             .github/scripts/install-hugo.sh .github/scripts/install-feedcheck.py \
-            .github/scripts/check_taxonomy_links.py .github/tooling/feedcheck.json; then
+            .github/scripts/check_taxonomy_links.py .github/scripts/validate-and-index.sh \
+            .github/tooling/feedcheck.json; then
             echo "No undeployed site changes"
             echo "site_changed=false" >> "$GITHUB_OUTPUT"
           else
@@ -267,12 +269,9 @@ jobs:
       - name: Stage current STIX releases
         run: npm run stage-stix
 
-      - name: Validate generated sitemap
+      - name: Validate generated sitemap and build Pagefind index
         working-directory: .
-        run: feedcheck --generated-site site/public && python3 .github/scripts/check_taxonomy_links.py site/public
-
-      - name: Build Pagefind index
-        run: npx pagefind --site public --exclude-selectors '[data-pagefind-ignore], .pagefind-ignore'
+        run: .github/scripts/validate-and-index.sh
 
   build:
     needs: changes
@@ -384,14 +383,10 @@ jobs:
       - name: Stage current STIX releases
         run: npm run stage-stix
 
-      - name: Validate generated sitemap
+      - name: Validate generated sitemap and build Pagefind index
         working-directory: .
-        run: feedcheck --generated-site site/public && python3 .github/scripts/check_taxonomy_links.py site/public
-
-      - name: Build Pagefind index
-        # Excluding rendered brief cards avoids indexing each brief again on
-        # every listing page.
-        run: npx pagefind --site public --exclude-selectors '[data-pagefind-ignore], .pagefind-ignore'
+        # Both independent gates must succeed before the artifact is uploaded.
+        run: .github/scripts/validate-and-index.sh
 
       - name: Setup Pages
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d
