@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--0524dc9c-7d14-5ee7-8fdf-813146328714",
+  "id": "bundle--229301e7-4f63-5620-a83d-51fe261ea64e",
   "objects": [
     {
       "type": "attack-pattern",
@@ -82659,6 +82659,17 @@
       "relationship_type": "has",
       "source_ref": "software--0f7222aa-bf8c-5390-b6a1-67118a204004",
       "target_ref": "vulnerability--dee99723-0760-5442-b888-832f2bb672b0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a5e9ffbd-4fc9-54e8-8376-e280b25cbd02",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f50fb3f1-d826-53f9-8674-2477b584daeb",
+      "target_ref": "vulnerability--75c45ae4-fc93-51aa-ba2d-2fa429918bca"
     },
     {
       "type": "relationship",
@@ -266797,6 +266808,47 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--a7a88e23-2ef0-51ab-9c18-856238244387",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T22:02:58.000Z",
+      "modified": "2026-12-02T22:02:58.000Z",
+      "name": "Dell Secure Connect Gateway: Path traversal vulnerability (CVE-2026-81060)",
+      "description": "## Overview\nDell Secure Connect Gateway - Virtual Edition, in versions prior to 5.36.00.16, contains an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability.\n\n## Impact\nA low-privileged local attacker could potentially exploit this vulnerability, leading to filesystem access for the attacker.\n\n## Recommendation\nUsers should consult official Dell security guidance for remediation. The current source does not explicitly define a fixed release; verify installed versions against current vendor documentation.",
+      "published": "2026-12-02T22:02:58.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f50fb3f1-d826-53f9-8674-2477b584daeb",
+        "vulnerability--75c45ae4-fc93-51aa-ba2d-2fa429918bca"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-dell-secure-connect-gateway-path-traversal-cve-2026-81060",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-dell-secure-connect-gateway-path-traversal-cve-2026-81060/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81060"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-dell-secure-connect-gateway-path-traversal-cve-2026-81060",
+      "x_craftedsignal_event_id": "brief-2026-12-02-dell-secure-connect-gateway-path-traversal-cve-2026-81060",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-dell-secure-connect-gateway-path-traversal-cve-2026-81060/",
+      "x_craftedsignal_activity_at": "2026-12-02T22:02:58.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_epss_max": 0.00258,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--a7b8f238-a354-5e61-8c56-9a18b5adf63a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T13:06:47.000Z",
@@ -409460,6 +409512,22 @@
           "source_name": "cve",
           "external_id": "CVE-2025-71459",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71459"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--75c45ae4-fc93-51aa-ba2d-2fa429918bca",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-81060",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-81060",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81060"
         }
       ]
     },
