@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 18
-activity_at: "2026-12-02T20:53:47Z"
+revision: 19
+activity_at: "2026-12-02T21:07:46Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -233,11 +233,25 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-83349
       - https://nvd.nist.gov/vuln/detail/CVE-2026-83350
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91465
+  - revision: 19
+    at: "2026-12-02T21:07:46Z"
+    checksum: sha256:56a3662917a426313ba1a7f58906f1c18a2c7858c634874aa20ca5cf74139ffd
+    summary: added CVE-2026-101769, CVE-2026-87322
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101769
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-87322
 title: Oracle Security Updates - December 2026
 slug: 2026-12-oracle-security-updates
 description: Roundup of Oracle security advisories published in December 2026.
 date: "2026-12-01T15:36:25Z"
-lastmod: "2026-12-02T20:27:09Z"
+lastmod: "2026-12-02T21:07:17Z"
 type: threat
 types:
   - threat
@@ -288,179 +302,187 @@ cve_verification:
   CVE-2026-83333:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:54.737802156Z
+    checked_at: 2026-12-02T21:07:09.460208825Z
   CVE-2026-83349:
     status: verified
-    source: nvd
-    checked_at: 2026-12-02T20:27:02.24228975Z
+    source: cve_program
+    checked_at: 2026-12-02T21:07:09.648915021Z
   CVE-2026-83350:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:27:04.037066544Z
+    checked_at: 2026-12-02T21:07:09.840153398Z
   CVE-2026-83357:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:54.931503292Z
+    checked_at: 2026-12-02T21:07:10.028925724Z
   CVE-2026-83368:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:55.124501078Z
+    checked_at: 2026-12-02T21:07:10.2178005Z
   CVE-2026-83408:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:55.326764914Z
+    checked_at: 2026-12-02T21:07:10.407888576Z
   CVE-2026-87165:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:55.51830149Z
+    checked_at: 2026-12-02T21:07:10.597470123Z
   CVE-2026-87259:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:55.709524557Z
+    checked_at: 2026-12-02T21:07:10.78597094Z
   CVE-2026-87260:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:55.904788613Z
+    checked_at: 2026-12-02T21:07:10.976137326Z
   CVE-2026-87261:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:56.101013319Z
+    checked_at: 2026-12-02T21:07:11.165490592Z
   CVE-2026-87262:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:56.300192615Z
+    checked_at: 2026-12-02T21:07:11.357020019Z
   CVE-2026-87286:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:56.494393051Z
+    checked_at: 2026-12-02T21:07:11.547060655Z
   CVE-2026-87287:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:56.686453398Z
+    checked_at: 2026-12-02T21:07:11.739074752Z
   CVE-2026-87288:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:56.877374664Z
+    checked_at: 2026-12-02T21:07:11.926902028Z
+  CVE-2026-87322:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-02T21:07:17.233750264Z
   CVE-2026-91415:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:57.07134528Z
+    checked_at: 2026-12-02T21:07:12.115836004Z
   CVE-2026-91465:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:27:09.499101918Z
+    checked_at: 2026-12-02T21:07:12.304693381Z
   CVE-2026-91499:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:57.265154336Z
+    checked_at: 2026-12-02T21:07:12.494848677Z
   CVE-2026-91503:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:57.457532683Z
+    checked_at: 2026-12-02T21:07:12.685335743Z
   CVE-2026-91512:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:57.659171079Z
+    checked_at: 2026-12-02T21:07:12.87385641Z
   CVE-2026-91515:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:57.854267045Z
+    checked_at: 2026-12-02T21:07:13.062892466Z
   CVE-2026-91517:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:58.054466432Z
+    checked_at: 2026-12-02T21:07:13.252546782Z
   CVE-2026-91520:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:58.247327278Z
+    checked_at: 2026-12-02T21:07:13.442106198Z
   CVE-2026-91521:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:58.440126514Z
+    checked_at: 2026-12-02T21:07:13.631843445Z
   CVE-2026-91527:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:58.63138745Z
+    checked_at: 2026-12-02T21:07:13.820221891Z
   CVE-2026-91550:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:58.823225698Z
+    checked_at: 2026-12-02T21:07:14.011893438Z
   CVE-2026-91563:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:59.014041803Z
+    checked_at: 2026-12-02T21:07:14.203198943Z
   CVE-2026-91568:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:59.207135439Z
+    checked_at: 2026-12-02T21:07:14.390888Z
   CVE-2026-91573:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:59.401364036Z
+    checked_at: 2026-12-02T21:07:14.582781106Z
   CVE-2026-91579:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:59.596974052Z
+    checked_at: 2026-12-02T21:07:14.774181372Z
   CVE-2026-91604:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:59.786921988Z
+    checked_at: 2026-12-02T21:07:14.965746788Z
   CVE-2026-91608:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:59.980352874Z
+    checked_at: 2026-12-02T21:07:15.154322025Z
   CVE-2026-91623:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:27:00.17363317Z
+    checked_at: 2026-12-02T21:07:15.345928961Z
   CVE-2026-91625:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:27:00.366014947Z
+    checked_at: 2026-12-02T21:07:15.535558637Z
   CVE-2026-101602:
     status: verified
     source: nvd
-    checked_at: 2026-12-02T20:26:52.616091647Z
+    checked_at: 2026-12-02T21:07:06.342527335Z
   CVE-2026-101719:
     status: verified
     source: nvd
-    checked_at: 2026-12-02T20:26:52.871444802Z
+    checked_at: 2026-12-02T21:07:06.641253879Z
   CVE-2026-101735:
     status: verified
     source: nvd
-    checked_at: 2026-12-02T20:26:53.117513547Z
+    checked_at: 2026-12-02T21:07:06.914056794Z
   CVE-2026-101736:
     status: verified
     source: nvd
-    checked_at: 2026-12-02T20:26:53.355525813Z
+    checked_at: 2026-12-02T21:07:07.173170169Z
   CVE-2026-101739:
     status: verified
     source: nvd
-    checked_at: 2026-12-02T20:26:53.582063208Z
+    checked_at: 2026-12-02T21:07:07.477285123Z
   CVE-2026-101744:
     status: verified
     source: nvd
-    checked_at: 2026-12-02T20:26:53.841550423Z
+    checked_at: 2026-12-02T21:07:07.750630247Z
   CVE-2026-101746:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-02T20:26:54.120277228Z
+    source: nvd
+    checked_at: 2026-12-02T21:07:08.007014042Z
   CVE-2026-101757:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-02T20:26:54.319755184Z
+    source: nvd
+    checked_at: 2026-12-02T21:07:08.347145126Z
   CVE-2026-101768:
     status: verified
+    source: nvd
+    checked_at: 2026-12-02T21:07:08.612867951Z
+  CVE-2026-101769:
+    status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:26:54.52106017Z
+    checked_at: 2026-12-02T21:07:08.887050756Z
   CVE-2026-101826:
     status: verified
     source: cve_program
-    checked_at: 2026-12-02T20:27:05.75317045Z
+    checked_at: 2026-12-02T21:07:09.078195012Z
   CVE-2026-101827:
     status: verified
-    source: nvd
-    checked_at: 2026-12-02T20:27:07.693669403Z
+    source: cve_program
+    checked_at: 2026-12-02T21:07:09.267414769Z
 cves:
   - id: CVE-2026-101602
     product: Agile Product Lifecycle Management for Process (6.2.4)
@@ -633,25 +655,36 @@ cves:
   - id: CVE-2026-91465
     product: PeopleSoft Enterprise FIN Common Objects Argentina (9.1)
     kev_status: "false"
+  - id: CVE-2026-101769
+    product: MySQL Cluster (26.7.0-26.7.1)
+    kev_status: "false"
+  - id: CVE-2026-87322
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-91465
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-87322
 updates:
-  - at: "2026-12-02T20:27:02Z"
+  - at: "2026-12-02T20:27:05Z"
     level: L2
-    summary: added CVE-2026-101826 +4
+    summary: added CVE-2026-101826, CVE-2026-101827, CVE-2026-91465
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-83349
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-83350
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101826
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101827
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91465
+  - at: "2026-12-02T21:07:15Z"
+    level: L2
+    summary: added CVE-2026-101769, CVE-2026-87322
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101769
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-87322
 ---
 
 ## Overview
 
-This roundup covers 44 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Database Server, GraalVM, GraalVM for JDK, HCM Common Architecture, Java SE, Oracle E-Business Suite, PeopleSoft Enterprise FIN Common Objects Argentina, ZFS Storage Appliance Kit.
+This roundup covers 45 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Database Server, GraalVM, GraalVM for JDK, HCM Common Architecture, Java SE, MySQL Cluster, Oracle E-Business Suite, PeopleSoft Enterprise FIN Common Objects Argentina, ZFS Storage Appliance Kit.
 
 ## Summary
 
@@ -701,6 +734,7 @@ This roundup covers 44 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-101826](#cve-2026-101826) | HCM Common Architecture (12.2.3-12.2.15) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101826) (authoritative) |
 | [CVE-2026-101827](#cve-2026-101827) | Oracle E-Business Suite (12.2.3-12.2.15) | High | 7.1 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101827) (authoritative) |
 | [CVE-2026-91465](#cve-2026-91465) | PeopleSoft Enterprise FIN Common Objects Argentina (9.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91465) (authoritative) |
+| [CVE-2026-101769](#cve-2026-101769) | MySQL Cluster (26.7.0-26.7.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101769) (authoritative) |
 
 
 ## By product
@@ -1081,3 +1115,12 @@ Affected products:
 - PeopleSoft Enterprise FIN Common Objects Argentina (9.1)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91465
+
+## CVE-2026-101769
+
+A vulnerability in Oracle MySQL Cluster (versions 26.7.0 through 26.7.1) allows an unauthenticated, remote attacker to perform unauthorized read, update, insert, or delete operations on data and trigger a denial-of-service condition via a hang or crash. The vulnerability is accessible over the network via TCP, although it requires high attack complexity.
+
+Affected products:
+- MySQL Cluster (26.7.0-26.7.1)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101769
