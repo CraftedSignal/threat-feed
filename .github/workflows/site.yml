@@ -4,14 +4,34 @@
 # ti-bot writes one brief per commit, so deploying on every content push would
 # create a backlog of identical full-site builds. Its final commit updates the
 # rolling STIX compatibility alias, which triggers one deployment for the
-# completed batch. The schedule remains a fallback and workflow_dispatch an
-# operator escape hatch. Pull requests still build the full site as a check.
+# completed batch. Site code and configuration changes deploy immediately.
+# The schedule remains a fallback and workflow_dispatch an operator escape
+# hatch. Pull requests still build the full site as a check.
 name: Site Deploy
 
 on:
   push:
     branches: ["main"]
     paths:
+      # Human-maintained site code, configuration, and non-feed content.
+      - "site/assets/**"
+      - "site/layouts/**"
+      - "site/data/**"
+      - "site/content/**"
+      - "!site/content/briefs/**"
+      - "site/content/briefs/_index.md"
+      - "site/static/**"
+      # Keep generated feed assets on the existing completed-batch trigger.
+      - "!site/static/stix/**"
+      - "!site/static/briefs/**"
+      - "site/hugo.toml"
+      - "site/package.json"
+      - "site/package-lock.json"
+      - "site/postcss.config.cjs"
+      - "site/tailwind.config.js"
+      - "site/scripts/**"
+      - "site/tools/hugo/**"
+      - ".github/workflows/site.yml"
       # Final commit in a successful ti-bot publication sequence.
       - "site/static/stix.json"
   schedule:
