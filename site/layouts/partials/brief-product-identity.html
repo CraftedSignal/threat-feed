@@ -2,8 +2,24 @@
 {{- $products := .Params.products | default slice | uniq -}}
 {{- $vendor := "" -}}
 {{- $product := "" -}}
-{{- if and (eq (len $vendors) 1) (eq (len $products) 1) -}}
+{{- if and (eq (len $vendors) 1) (gt (len $products) 0) -}}
   {{- $vendor = trim (index $vendors 0) " \t\r\n" -}}
-  {{- $product = trim (index $products 0) " \t\r\n" -}}
+  {{- $sameProduct := true -}}
+  {{- range $index, $value := $products -}}
+    {{- $candidate := trim $value " \t\r\n" -}}
+    {{/* Only remove numeric comparison ranges; never infer aliases, editions or channels. */}}
+    {{- $pattern := "[[:space:]]+\\([[:space:]]*(<=|>=|<|>)[[:space:]]*[0-9]+([.-][0-9]+)+([[:space:]]*,[[:space:]]*(<=|>=|<|>)[[:space:]]*[0-9]+([.-][0-9]+)+)*[[:space:]]*\\)$" -}}
+    {{- $suffix := findRE $pattern $candidate 1 -}}
+    {{- if $suffix -}}
+      {{- $candidate = trim (replaceRE $pattern "" $candidate) " \t\r\n" -}}
+    {{- end -}}
+    {{- if eq $index 0 -}}
+      {{- $product = $candidate -}}
+    {{- else if ne $product $candidate -}}
+      {{- $sameProduct = false -}}
+    {{- end -}}
+    {{- if not $candidate -}}{{- $sameProduct = false -}}{{- end -}}
+  {{- end -}}
+  {{- if not $sameProduct -}}{{- $product = "" -}}{{- end -}}
 {{- end -}}
 {{- return (dict "vendor" $vendor "product" $product) -}}

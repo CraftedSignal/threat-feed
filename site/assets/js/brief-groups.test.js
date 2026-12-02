@@ -1,6 +1,11 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { groupAdjacentBriefs } from './brief-groups.js';
+import { briefCardHeadingTag, groupAdjacentBriefs } from './brief-groups.js';
+
+test('grouped card headings are children of the product heading', () => {
+  assert.equal(briefCardHeadingTag(true), 'h4');
+  assert.equal(briefCardHeadingTag(false), 'h3');
+});
 
 const item = (id, vendor, product) => ({ url: `/${id}/`, group_vendor: vendor, group_product: product });
 

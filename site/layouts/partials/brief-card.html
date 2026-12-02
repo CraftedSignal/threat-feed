@@ -1,4 +1,11 @@
 {{/* Single-row brief card. Used on home, listings, and taxonomy term pages. */}}
+{{ $page := . }}
+{{ $grouped := false }}
+{{ if reflect.IsMap . }}
+  {{ $page = .page }}
+  {{ $grouped = .grouped | default false }}
+{{ end }}
+{{ with $page }}
 {{ $sev := index (.Params.severities | default (slice "medium")) 0 }}
 {{ $sevClass := printf "sev-%s" $sev }}
 {{/* Old briefs (pre-publisher type-emit) carry no `type` in frontmatter
@@ -38,7 +45,7 @@
 
     <div class="flex-1 min-w-0">
       <div class="flex items-baseline justify-between gap-3">
-        <h3 class="font-display text-base md:text-lg font-semibold text-text leading-snug group-hover:text-accent transition line-clamp-2">{{ .Title }}</h3>
+        {{ if $grouped }}<h4 class="font-display text-base md:text-lg font-semibold text-text leading-snug group-hover:text-accent transition line-clamp-2">{{ .Title }}</h4>{{ else }}<h3 class="font-display text-base md:text-lg font-semibold text-text leading-snug group-hover:text-accent transition line-clamp-2">{{ .Title }}</h3>{{ end }}
         <span class="hidden md:flex items-center gap-3 text-xs text-muted whitespace-nowrap">
           {{ if gt $rulesCount 0 }}<span><span class="font-mono text-text">{{ $rulesCount }}</span> {{ if eq $rulesCount 1 }}rule{{ else }}rules{{ end }}</span>{{ end }}
           {{ if gt $ttpCount 0 }}<span><span class="font-mono text-text">{{ $ttpCount }}</span> {{ if eq $ttpCount 1 }}TTP{{ else }}TTPs{{ end }}</span>{{ end }}
@@ -138,3 +145,4 @@
 
   </div>
 </a>
+{{ end }}
