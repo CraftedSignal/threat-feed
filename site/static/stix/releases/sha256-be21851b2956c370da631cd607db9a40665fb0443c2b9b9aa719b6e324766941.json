@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--7299d1e0-9ecf-578d-bbdf-bc460c2cd19a",
+  "id": "bundle--058b8a83-81f9-5df8-866e-0bdc3dd11758",
   "objects": [
     {
       "type": "attack-pattern",
@@ -115078,6 +115078,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--91e84f64-b251-5d5c-a38a-df4411e67eb2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ef0c36fb-907c-5623-b075-3c7ad194dd4d",
+      "target_ref": "vulnerability--afedb8ef-81c2-56ea-9f13-ebaa4791aff5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--91f07d14-35d1-5615-a281-437577a4e973",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-09T13:35:28.000Z",
@@ -161175,6 +161186,17 @@
       "relationship_type": "has",
       "source_ref": "software--c2a4ea37-d62a-5296-8030-14086cf3d2e9",
       "target_ref": "vulnerability--3a7114a3-96ac-5316-be01-883bb4969af5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d16ebda4-cd41-5de8-91ed-c68b6c365456",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T20:47:08.000Z",
+      "modified": "2026-12-02T20:47:08.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e1c484e6-e289-55ca-a1db-2b341169acb0",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -387404,6 +387426,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e1c484e6-e289-55ca-a1db-2b341169acb0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T20:47:08.000Z",
+      "modified": "2026-12-02T20:47:08.000Z",
+      "name": "SUSE Rancher Fleet: Missing authentication in downstream resources (CVE-2026-104616)",
+      "description": "## Overview\nSUSE Rancher Fleet versions 0.14.0 up to 0.14.12, 0.15.0 up to 0.15.8, 0.16.0 up to 0.16.3, and 0.17 are affected by a missing authentication vulnerability when copying Secrets and ConfigMaps listed in a Bundle's downstreamResources. \n\n## Impact\nA local attacker may leverage this vulnerability to gain privileges in other tenants on the same system. The vulnerability has a CVSS v3.1 base score of 7.7.\n\n## Recommendation\nRemediation for this vulnerability is currently unknown as the provided source documentation does not specify fixed versions or patches. Users should verify the installed branch and monitor official SUSE security guidance for updates.",
+      "published": "2026-12-02T20:47:08.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--ef0c36fb-907c-5623-b075-3c7ad194dd4d",
+        "vulnerability--afedb8ef-81c2-56ea-9f13-ebaa4791aff5"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-rancher-fleet-auth-bypass-cve-2026-104616",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-rancher-fleet-auth-bypass-cve-2026-104616/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-104616"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104616"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-rancher-fleet-auth-bypass-cve-2026-104616",
+      "x_craftedsignal_event_id": "brief-2026-12-02-rancher-fleet-auth-bypass-cve-2026-104616",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-rancher-fleet-auth-bypass-cve-2026-104616/",
+      "x_craftedsignal_activity_at": "2026-12-02T20:47:08.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.7,
+      "x_craftedsignal_epss_max": 0.00358,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e1c7ed3f-033d-5e43-be2f-42a6a430c037",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-03T15:46:13.000Z",
@@ -445042,6 +445110,13 @@
       "id": "software--eef2d7b4-6acf-5bea-ba35-5272e2ac7db5",
       "name": "SRS (8.0.0 \u003c= x \u003c 8.0.73)",
       "vendor": "ossrs"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--ef0c36fb-907c-5623-b075-3c7ad194dd4d",
+      "name": "Rancher Fleet",
+      "vendor": "SUSE"
     },
     {
       "type": "software",
@@ -511299,6 +511374,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-114630",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114630"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--afedb8ef-81c2-56ea-9f13-ebaa4791aff5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-104616",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-104616",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104616"
         }
       ]
     },
