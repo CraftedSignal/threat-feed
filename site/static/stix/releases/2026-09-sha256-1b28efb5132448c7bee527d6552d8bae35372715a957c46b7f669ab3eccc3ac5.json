@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--a15f9341-9026-5648-90ad-3fc4e5debf82",
+  "id": "bundle--6d7a88af-7bcb-50a7-890c-b3a8d4a08cc5",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1935,22 +1935,6 @@
           "source_name": "mitre-attack",
           "external_id": "T1195",
           "url": "https://attack.mitre.org/techniques/T1195"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--a2f16e0c-0bb1-55e2-8b23-a68b281562ed",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Direct Network Flood",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1498.001",
-          "url": "https://attack.mitre.org/techniques/T1498/001"
         }
       ]
     },
@@ -43264,17 +43248,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--e9c511a8-ddac-5b4f-bb00-fb32209d9aac",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-03T06:00:49.000Z",
-      "modified": "2026-09-03T06:00:49.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--033cabd2-8c36-5ca2-af83-afc6afa58481",
-      "target_ref": "attack-pattern--a2f16e0c-0bb1-55e2-8b23-a68b281562ed"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--e9c6c6f5-4aa3-59af-926b-239966e02186",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-21T19:13:25.000Z",
@@ -43865,17 +43838,6 @@
       "relationship_type": "uses",
       "source_ref": "report--ac86dbcc-6a54-568c-8e6a-1fc7e4206272",
       "target_ref": "attack-pattern--a2bbc1a7-f032-500e-86d9-c38716e236cb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--ed2d0798-f9af-5547-a1ce-ff287b7600c1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-03T06:00:49.000Z",
-      "modified": "2026-09-03T06:00:49.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--033cabd2-8c36-5ca2-af83-afc6afa58481",
-      "target_ref": "attack-pattern--d14a8d82-ce61-5344-abe4-5d71bb25404b"
     },
     {
       "type": "relationship",
@@ -47589,51 +47551,6 @@
       },
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_epss_max": 0.00511,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--033cabd2-8c36-5ca2-af83-afc6afa58481",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-03T06:00:49.000Z",
-      "modified": "2026-09-03T06:00:49.000Z",
-      "name": "BGP Hijacking Campaign Targeting Virtualizor Software Updates",
-      "description": "## Overview\n\nDuring a 33-hour window in late August 2026, an unidentified threat actor conducted a BGP hijack against the infrastructure belonging to Softaculous, the vendor behind the Virtualizor web hosting management platform. By hijacking IP address space associated with the vendor, the attackers intercepted legitimate traffic intended for update servers. The threat actors successfully generated a fraudulent TLS certificate to present as the legitimate vendor, allowing them to host a cloned update portal and distribute malicious updates directly to Virtualizor users. The incident demonstrates a sophisticated supply-chain attack vector that bypasses traditional endpoint and network perimeter defenses by compromising the underlying internet routing fabric. The vendor has reported that the total impact remains unknown due to the lack of visibility into the traffic diverted through the attacker's infrastructure.\n\n## Attack Chain\n\n1. The threat actor performs reconnaissance on Softaculous/Virtualizor infrastructure to identify BGP prefixes and update server endpoints.\n2. The actor initiates a BGP hijack (T1498.001) to commandeer the victim's IP space, redirecting traffic through attacker-controlled infrastructure.\n3. The actor requests and obtains a fraudulent TLS certificate (T1588.003) for the domain names associated with Virtualizor update services.\n4. A cloned update server is deployed on the hijacked IP range, mirroring the vendor's update portal.\n5. Virtualizor systems checking for updates are transparently redirected to the malicious portal due to the BGP route manipulation.\n6. Victim systems download and execute the malicious update package (T1195.002) delivered via the attacker's server.\n7. The compromised hosts initiate outbound connections to attacker-controlled C2 infrastructure (T1071.001).\n\n## Impact\n\nThe campaign compromised the update mechanism of the Virtualizor platform, a critical tool for web hosting management. The impact includes the potential for widespread remote code execution across thousands of hosted web environments. Because the traffic was intercepted at the network layer, the vendor lacked logs to identify the number of victims or the specific nature of the malicious payloads delivered.\n\n## Recommendation\n\n1. Audit BGP routing logs (e.g., from BGPStream or internal routers) for unauthorized advertisements or path changes involving Softaculous IP prefixes during the period of August 2026.\n2. Review system logs on Virtualizor nodes for update activities occurring between the affected Friday and Sunday window to identify potential unauthorized binaries.\n3. Implement RPKI (Resource Public Key Infrastructure) validation on network infrastructure to prevent unauthorized BGP origin advertisements.\n4. Verify the certificate authority (CA) and serial number for TLS certificates associated with critical update endpoints to ensure they match expected, vendor-provided fingerprints.\n",
-      "published": "2026-09-03T06:00:49.000Z",
-      "labels": [
-        "bgp-hijacking",
-        "software-update-tampering",
-        "supply-chain-attack"
-      ],
-      "object_refs": [
-        "attack-pattern--a2f16e0c-0bb1-55e2-8b23-a68b281562ed",
-        "attack-pattern--d14a8d82-ce61-5344-abe4-5d71bb25404b",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--989288f7-0e52-5b9e-969d-ade82fbf9922"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-03-bgp-hijack-virtualizor",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-bgp-hijack-virtualizor/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://news.risky.biz/srsly-risky-biz-chinas-private-sector-botnets-are-worth-disrupting/"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-03-bgp-hijack-virtualizor",
-      "x_craftedsignal_event_id": "brief-2026-09-03-bgp-hijack-virtualizor",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-bgp-hijack-virtualizor/",
-      "x_craftedsignal_activity_at": "2026-09-03T06:00:49.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -119184,13 +119101,6 @@
       "id": "software--98737bb8-67b8-512a-8f03-0be205f12ec8",
       "name": "student-management-system (\u003c= 98760f5711cf6dc8b4adca53a9e207ca49b02ebf)",
       "vendor": "ningzichun"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--989288f7-0e52-5b9e-969d-ade82fbf9922",
-      "name": "Virtualizor",
-      "vendor": "Softaculous"
     },
     {
       "type": "software",
