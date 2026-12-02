@@ -1,17 +1,32 @@
 ---
 brief_id: brief-2026-11-30-opencti-info-disclosure
 event_id: brief-2026-11-30-opencti-info-disclosure
-revision: 1
-activity_at: "2026-11-30T18:32:39Z"
+revision: 2
+activity_at: "2026-12-02T11:19:02Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-02T11:19:02Z"
+    checksum: sha256:f36d9a407f988f09d336facdde3fa4e20cdf9bd1d55bac67291cb1183e05cfd5
+    summary: added coverage for OpenCTI
+    changed_fields:
+      - action_plan
+      - lastmod
+      - references
+      - severity
+      - ttps
+      - updates
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4931
 title: 'OpenCTI: Information disclosure vulnerability'
 slug: 2026-11-opencti-info-disclosure
 description: An information disclosure vulnerability in OpenCTI can be exploited by a remote, authenticated attacker.
 date: "2026-11-30T18:32:39Z"
+lastmod: "2026-12-02T11:16:53Z"
 type: advisory
 types:
   - advisory
 severities:
-  - low
+  - medium
 exploitation_evidence:
   status: unknown
 source_assessment:
@@ -26,8 +41,16 @@ vendors:
   - OpenCTI
 products:
   - OpenCTI
+mitre_ttps:
+  - tactic_id: TA0040
+    tactic_name: Impact
+    technique_id: T1498
+    technique_name: Network Denial of Service
+    evidence: Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in OpenCTI ausnutzen, um einen Denial of Service Angriff durchzuführen.
+    confidence_band: high
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4869
+  - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4931
 action_plan:
   priority: elevated
   owners:
@@ -43,6 +66,10 @@ action_plan:
       owner: CTI
       reason: The source advisory does not list a version to upgrade to.
       evidence: Source only mentions the vulnerability exists.
+    - item: Vulnerability details / CVE identifier
+      owner: CTI
+      reason: Tracking official vendor updates requires a CVE identifier to map to specific release versions.
+      evidence: Advisory provided by BSI with no specific CVE or version data.
   hunt_leads:
     - lead: Monitor administrative logs for abnormal data export or unauthorized access attempts from authenticated users.
       data_needed:
@@ -52,6 +79,30 @@ action_plan:
       confidence: medium
       disposition: hunt_now
       evidence: The vulnerability involves authenticated information disclosure, which would manifest as unexpected data access patterns.
+    - lead: Unusual platform resource consumption or service restarts initiated by authenticated accounts.
+      technique_id: T1498
+      data_needed:
+        - OpenCTI application logs
+        - Web server access/error logs
+        - System resource monitoring metrics
+      priority: medium
+      confidence: medium
+      disposition: hunt_now
+      evidence: Remote, authenticated users can trigger a denial-of-service condition.
+  mitigation_plan:
+    - priority: short_term
+      action: Audit authenticated user access to OpenCTI and restrict unnecessary administrative or write permissions.
+      owner: IT Operations
+      addresses: Denial of Service exploitation
+      evidence: The vulnerability requires an authenticated attacker.
+updates:
+  - at: "2026-12-02T11:16:53Z"
+    level: L2
+    summary: added coverage for OpenCTI
+    sources:
+      - bsi
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4931
 ---
 
 ## Overview

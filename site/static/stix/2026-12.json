@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--08d31965-f2d5-5975-bafb-67e8f61198e3",
+  "id": "bundle--ea617af9-addc-543a-b515-05bb0dfb928f",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1138,6 +1138,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--088192a2-580d-53df-b049-fa5400d5c5d6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:17:40.000Z",
+      "modified": "2026-12-02T11:17:40.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--7c4c12d8-93b0-5ce7-a2b5-aa87993e73da",
+      "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--0887b4db-b71c-5751-9ba9-e6e901857716",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -1779,7 +1790,7 @@
       "id": "relationship--21446531-9fae-5eaa-8b5a-e7554e770997",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T23:30:43.000Z",
-      "modified": "2026-12-01T23:30:43.000Z",
+      "modified": "2026-12-02T11:19:02.000Z",
       "relationship_type": "uses",
       "source_ref": "report--f79960d6-453d-52b0-a85b-feea0cc47835",
       "target_ref": "attack-pattern--67193ec2-dec7-586e-a385-cc0f1baa8526"
@@ -2359,6 +2370,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3889db18-c387-5f45-8dc5-8c175c8ad206",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:18:27.000Z",
+      "modified": "2026-12-02T11:18:27.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--a6ba7c0b-e211-5a4e-868f-3b8411fc9c4b",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--38b886d9-90f0-50c8-8aaa-331f4def1561",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2403,6 +2425,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3a17f36b-f499-5411-989b-99ec951e4b75",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ce7b85a0-1a77-51f0-aa7e-8db22db7394a",
+      "target_ref": "vulnerability--49de59be-3709-509b-83f8-e2365f74d4c7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--3a307bbc-878e-530a-8f2a-ffc8026d3c27",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2443,6 +2476,17 @@
       "relationship_type": "has",
       "source_ref": "software--80476e3c-b136-5f6c-aebb-65ba26617df8",
       "target_ref": "vulnerability--86630056-2ca1-5393-a864-7337eb7afb58"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3b8e06a3-46da-57e1-b0ab-af9223721295",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3e301de5-8fe7-529a-ae44-4e84726bcd6e",
+      "target_ref": "vulnerability--8fcd5c82-d2c7-5a5b-852f-7b352fab7e70"
     },
     {
       "type": "relationship",
@@ -12269,6 +12313,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--5e11c925-942b-502b-8598-077968443747",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:17:10.000Z",
+      "modified": "2026-12-02T11:17:10.000Z",
+      "name": "Grafana: Information disclosure vulnerability",
+      "description": "## Overview\n\nThe BSI (German Federal Office for Information Security) reports that a vulnerability in Grafana allows a remote, unauthenticated attacker to access sensitive information. No CVE identifier is provided in the source report.\n\n## Recommendation\n\n- Identify all internet-facing Grafana instances within the environment.\n- Monitor logs for unusual or excessive access requests to APIs and dashboard endpoints.\n- Review Grafana release notes for patches and update instances to the latest available version once the vendor releases a fix.",
+      "published": "2026-12-02T11:17:10.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--e72f52d6-18e9-53d0-a976-1674bfd1fa9d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-grafana-info-disclosure",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-grafana-info-disclosure/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4928"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-grafana-info-disclosure",
+      "x_craftedsignal_event_id": "brief-2026-12-02-grafana-info-disclosure",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-grafana-info-disclosure/",
+      "x_craftedsignal_activity_at": "2026-12-02T11:17:10.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--5e22ddde-ae00-5724-9b6c-a5d4653b954b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:51:17.000Z",
@@ -13052,12 +13134,13 @@
       "id": "report--6cd32d0a-9a35-5796-8ee6-19597c7dd286",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T19:11:13.000Z",
-      "modified": "2026-12-01T19:11:13.000Z",
+      "modified": "2026-12-02T11:19:02.000Z",
       "name": "Apache NiFi: Missing Authorization for Controller Service Component Updates (CVE-2026-97733)",
       "description": "## Overview\n\nApache NiFi versions 1.0.0 through 2.12.0 contain an authorization vulnerability (CVE-2026-97733) in the Controller Service references REST API. The vulnerability occurs because the API incorrectly validates component state changes when an authenticated user provides an empty or incomplete set of component revisions in the request. This can allow unauthorized modification of component states.\n\n## Impact\n\nThe vulnerability allows an authenticated user to perform state changes on components they might otherwise be restricted from modifying due to missing or bypassed authorization checks.\n\n## Recommendation\n\n- Upgrade Apache NiFi to a version beyond 2.12.0. The vendor advisory indicates the vulnerability affects all versions from 1.0.0 through 2.12.0.\n- Audit logs for the Controller Service REST API endpoints, specifically looking for requests that modify component states with missing or incomplete revision parameters.",
       "published": "2026-12-01T19:11:13.000Z",
       "object_refs": [
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--3e301de5-8fe7-529a-ae44-4e84726bcd6e",
         "software--9d99086e-be29-5500-90ef-5e41becf3bbe",
         "vulnerability--8fcd5c82-d2c7-5a5b-852f-7b352fab7e70"
       ],
@@ -13070,14 +13153,18 @@
         {
           "source_name": "reference",
           "url": "https://seclists.org/oss-sec/2026/q4/960"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4925"
         }
       ],
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-12-01-nifi-auth-bypass-cve-2026-97733",
       "x_craftedsignal_event_id": "brief-2026-12-01-nifi-auth-bypass-cve-2026-97733",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-nifi-auth-bypass-cve-2026-97733/",
-      "x_craftedsignal_activity_at": "2026-12-01T19:11:13.000Z",
+      "x_craftedsignal_activity_at": "2026-12-02T11:19:02.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -13407,6 +13494,44 @@
       "x_craftedsignal_revision": 1,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-root-chown/",
       "x_craftedsignal_activity_at": "2026-12-01T21:11:47.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--70851434-b1c8-5762-a9f2-453e9692da7b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:18:15.000Z",
+      "modified": "2026-12-02T11:18:15.000Z",
+      "name": "MikroTik RouterOS: Security bypass vulnerability",
+      "description": "## Overview\n\nBSI has reported a vulnerability in MikroTik RouterOS that allows an attacker located on an adjacent network to bypass security restrictions. The issue impacts internal security controls of the operating system, potentially enabling unauthorized access or the circumvention of established configuration policies.\n\n## Impact\n\nSuccessful exploitation allows an attacker to bypass security mechanisms, which may lead to unauthorized access or modification of router configurations for systems reachable from an adjacent network.\n\n## Recommendation\n\nAdministrators should monitor vendor security portals for the release of security patches or official firmware updates. Ensure that MikroTik devices are not exposed to untrusted networks and apply recommended hardening practices, such as restricting access to management interfaces, to mitigate the risk until updates are available.",
+      "published": "2026-12-02T11:18:15.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c98b4881-3aec-54df-958a-0632b7d6c810"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-mikrotik-routeros-bypass",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mikrotik-routeros-bypass/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4916"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-mikrotik-routeros-bypass",
+      "x_craftedsignal_event_id": "brief-2026-12-02-mikrotik-routeros-bypass",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mikrotik-routeros-bypass/",
+      "x_craftedsignal_activity_at": "2026-12-02T11:18:15.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -14331,6 +14456,45 @@
       },
       "x_craftedsignal_cvss_max": 7,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7c4c12d8-93b0-5ce7-a2b5-aa87993e73da",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:17:40.000Z",
+      "modified": "2026-12-02T11:17:40.000Z",
+      "name": "Elastic Filebeat: Denial of Service vulnerability",
+      "description": "## Overview\n\nThe German Federal Office for Information Security (BSI) has reported a vulnerability in Elastic Filebeat that allows a remote, unauthenticated attacker to cause a denial-of-service (DoS) condition. The vulnerability affects the processing logic within the application.\n\n## Impact\n\nSuccessful exploitation results in a denial-of-service, rendering the Filebeat instance unavailable and potentially disrupting log collection pipelines dependent on the affected service.\n\n## Recommendation\n\n1. Inventory all instances of Elastic Filebeat within the environment.\n2. Monitor the BSI security advisory portal for upcoming patch releases or vendor-specific guidance from Elastic.\n3. Implement network-level access controls to restrict access to Filebeat management interfaces to authorized IP addresses only, as a temporary mitigation to prevent remote exploitation.",
+      "published": "2026-12-02T11:17:40.000Z",
+      "object_refs": [
+        "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--ccbb337b-7f70-53aa-874e-45b11108264d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-filebeat-dos",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-filebeat-dos/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4922"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-filebeat-dos",
+      "x_craftedsignal_event_id": "brief-2026-12-02-filebeat-dos",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-filebeat-dos/",
+      "x_craftedsignal_activity_at": "2026-12-02T11:17:40.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -15438,6 +15602,44 @@
       },
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8f5959bd-e997-56d6-8aa4-6e5f87f1aea7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:17:28.000Z",
+      "modified": "2026-12-02T11:17:28.000Z",
+      "name": "Elasticsearch: Multiple vulnerabilities",
+      "description": "## Overview\n\nMultiple vulnerabilities have been identified in Elasticsearch. An attacker with authenticated access can exploit these flaws to bypass established security controls, conduct unauthorized information disclosure, or trigger a denial-of-service (DoS) condition on the affected service.\n\n## Impact\n\nSuccessful exploitation may result in loss of confidentiality, integrity, or availability of the Elasticsearch cluster depending on the specific vulnerability and configuration.\n\n## Recommendation\n\n- Inventory all Elasticsearch installations to identify current versions in use.\n- Monitor the Elastic security advisories portal for upcoming patches and detailed version information.\n- Apply security updates immediately upon release from the vendor.",
+      "published": "2026-12-02T11:17:28.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1c3dfe8d-2e5a-5786-81a1-bf94a6342b3a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-elasticsearch-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-elasticsearch-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4924"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-elasticsearch-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-02-elasticsearch-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-elasticsearch-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-02T11:17:28.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -16959,6 +17161,45 @@
       },
       "x_craftedsignal_cvss_max": 9.1,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a6ba7c0b-e211-5a4e-868f-3b8411fc9c4b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:18:27.000Z",
+      "modified": "2026-12-02T11:18:27.000Z",
+      "name": "Joomla: Remote authenticated code execution",
+      "description": "## Overview\nAccording to the BSI, a vulnerability in Joomla exists that can be exploited by a remote, authenticated attacker to achieve arbitrary code execution.\n\n## Impact\nSuccessful exploitation allows a remote, authenticated attacker to execute arbitrary code on the affected system.\n\n## Recommendation\nMonitor official Joomla security documentation for updates or patches. At this time, no specific version information or remediation details have been released.",
+      "published": "2026-12-02T11:18:27.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c0ce1b93-b84c-5600-9171-f9784f38cbf5"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-joomla-rce",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-joomla-rce/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4914"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-joomla-rce",
+      "x_craftedsignal_event_id": "brief-2026-12-02-joomla-rce",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-joomla-rce/",
+      "x_craftedsignal_activity_at": "2026-12-02T11:18:27.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -21068,7 +21309,7 @@
       "id": "report--f79960d6-453d-52b0-a85b-feea0cc47835",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T23:30:43.000Z",
-      "modified": "2026-12-01T23:30:43.000Z",
+      "modified": "2026-12-02T11:19:02.000Z",
       "name": "Elastic Kibana relative path traversal (CVE-2026-118062)",
       "description": "## Overview\nA relative path traversal vulnerability exists in Kibana which allows an authenticated, low-privileged user to impact administrative operations. An attacker with permissions to manage Fleet download sources can inject a path traversal payload into a download source attribute. When an administrator later deletes this crafted source, the request is redirected, potentially resulting in the unauthorized deletion of unintended organizational resources, such as workspaces.\n\n## Impact\nSuccessful exploitation allows for the unauthorized deletion of organizational resources, including workspaces, by manipulating administrative actions. The vulnerability carries a CVSS v3.1 base score of 7.3 (CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:N/I:H/A:H).\n\n## Recommendation\nUpgrade Kibana to the versions listed below to remediate this vulnerability:\n- For 8.x users, upgrade to 8.19.22 or later.\n- For 9.4.x users, upgrade to 9.4.8 or later.\n- For 9.5.x users, upgrade to 9.5.5 or later.",
       "published": "2026-12-01T23:30:43.000Z",
@@ -21077,6 +21318,7 @@
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--9a4da3e9-0320-5648-8754-4c7182fc37fc",
         "software--b977106f-8bcc-5bc9-85b7-276442820e2c",
+        "software--ce7b85a0-1a77-51f0-aa7e-8db22db7394a",
         "software--d6d3ed82-68cd-57bd-8bcf-edd5f900dd37",
         "vulnerability--49de59be-3709-509b-83f8-e2365f74d4c7"
       ],
@@ -21093,14 +21335,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118062"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4921"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-01-kibana-path-traversal-cve-2026-118062",
       "x_craftedsignal_event_id": "brief-2026-12-01-kibana-path-traversal-cve-2026-118062",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-kibana-path-traversal-cve-2026-118062/",
-      "x_craftedsignal_activity_at": "2026-12-01T23:30:43.000Z",
+      "x_craftedsignal_activity_at": "2026-12-02T11:19:02.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -21866,6 +22112,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--1c3dfe8d-2e5a-5786-81a1-bf94a6342b3a",
+      "name": "Elasticsearch",
+      "vendor": "Elastic"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--1c864689-0caf-5c57-8dfd-d3a7d7f8b086",
       "name": "react-router (\u003e= 7.0.0, \u003c 7.18.5)",
       "vendor": "remix-run"
@@ -22138,6 +22391,13 @@
       "id": "software--3dc93e56-41a3-59b2-8845-3e0912391635",
       "name": "mcp-ssh-manager",
       "vendor": "bvisible"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--3e301de5-8fe7-529a-ae44-4e84726bcd6e",
+      "name": "NiFi",
+      "vendor": "Apache"
     },
     {
       "type": "software",
@@ -23289,6 +23549,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--c0ce1b93-b84c-5600-9171-f9784f38cbf5",
+      "name": "Joomla",
+      "vendor": "Joomla"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--c0f09413-75b1-5410-a8be-274646b04026",
       "name": "jackson-dataformat-avro (2.9.0-2.18.11)",
       "vendor": "FasterXML"
@@ -23372,6 +23639,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--c98b4881-3aec-54df-958a-0632b7d6c810",
+      "name": "RouterOS",
+      "vendor": "MikroTik"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--c9d57418-9d10-5c83-96dd-a50f6a10bae1",
       "name": "Snowflake CLI Labs (\u003c 3.33.0)",
       "vendor": "Snowflake"
@@ -23393,6 +23667,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--ccbb337b-7f70-53aa-874e-45b11108264d",
+      "name": "Filebeat",
+      "vendor": "Elastic"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--cdc6b0f1-f35d-5ff7-b243-e9cf278e9df7",
       "name": "Spring Framework (\u003e= 7.0.0, \u003c 7.0.10.1)",
       "vendor": "Spring"
@@ -23410,6 +23691,13 @@
       "id": "software--ce65b0b1-c417-5296-85ae-1368dfd73e42",
       "name": "Central On-Premises (COP) (2.5.8.0-2.5.8.12)",
       "vendor": "HPE"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--ce7b85a0-1a77-51f0-aa7e-8db22db7394a",
+      "name": "Kibana",
+      "vendor": "Elastic"
     },
     {
       "type": "software",
@@ -23608,6 +23896,13 @@
       "id": "software--e632a813-1d58-5b0c-971f-7d5f85e66aba",
       "name": "symfony/symfony (\u003c 5.4.56, \u003e= 6.0.0 \u003c 6.4.50, \u003e= 7.0.0 \u003c 7.4.23, \u003e= 8.0.0 \u003c 8.1.11)",
       "vendor": "Symfony"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--e72f52d6-18e9-53d0-a976-1674bfd1fa9d",
+      "name": "Grafana",
+      "vendor": "Grafana Labs"
     },
     {
       "type": "software",
