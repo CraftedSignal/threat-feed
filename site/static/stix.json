@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--7c7e436a-8cec-5431-98fc-423394328a94",
+  "id": "bundle--9e0d7365-8839-509a-975e-b574fac8a55a",
   "objects": [
     {
       "type": "attack-pattern",
@@ -77097,6 +77097,17 @@
       "relationship_type": "has",
       "source_ref": "software--b05f8ccd-ab62-5411-8b52-3d78dffb3a04",
       "target_ref": "vulnerability--264cc7ba-c967-5f6c-9e3c-5c2f91bdf0a3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5e54e9fb-9644-55d4-b516-3b7315ea122d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T13:25:21.000Z",
+      "modified": "2026-12-02T13:25:21.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--71bbfb4e-6e38-59fd-9aca-4fc595cfb7a4",
+      "target_ref": "attack-pattern--dba05e09-3e54-51b6-af3e-58644b62ad7d"
     },
     {
       "type": "relationship",
@@ -288987,6 +288998,43 @@
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-windows-inheritance-abuse/",
       "x_craftedsignal_activity_at": "2026-11-30T18:12:54.000Z",
       "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--71bbfb4e-6e38-59fd-9aca-4fc595cfb7a4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T13:25:21.000Z",
+      "modified": "2026-12-02T13:25:21.000Z",
+      "name": "MacOS File and Directory Discovery",
+      "description": "## Overview\n\nThis brief provides detection logic for identifying activity involving common system utilities on MacOS that may be used for file and directory discovery. The Sigma rule monitors for the execution of binaries including file, ls, find, mdfind, and tree, which can be leveraged to enumerate filesystem contents.\n\n## Recommendation\n\nDeploy the provided Sigma detection rule to monitor process creation telemetry on MacOS endpoints. Given that these utilities are frequently used for legitimate administrative tasks, detections should be treated as informational and tuned to filter out known baseline administrative activity.",
+      "published": "2026-12-02T13:25:21.000Z",
+      "object_refs": [
+        "attack-pattern--dba05e09-3e54-51b6-af3e-58644b62ad7d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-macos-file-discovery",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-macos-file-discovery/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/SigmaHQ/sigma/blob/main/rules/macos/process_creation/proc_creation_macos_file_and_directory_discovery.yml"
+        }
+      ],
+      "x_craftedsignal_brief_id": "brief-2026-12-02-macos-file-discovery",
+      "x_craftedsignal_event_id": "brief-2026-12-02-macos-file-discovery",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-macos-file-discovery/",
+      "x_craftedsignal_activity_at": "2026-12-02T13:25:21.000Z",
+      "x_craftedsignal_severity": "informational",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
