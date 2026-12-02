@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 17
-activity_at: "2026-12-02T20:32:24Z"
+revision: 18
+activity_at: "2026-12-02T20:53:47Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -214,6 +214,19 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101826
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101827
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-83349
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-83350
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91465
+  - revision: 18
+    at: "2026-12-02T20:53:47Z"
+    checksum: sha256:00088e8df31f179ad16cb54510d7f03d832e75729528b52dd56d5080032f8417
+    summary: added CVE-2026-101826 +4
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101826
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101827
@@ -618,6 +631,7 @@ cves:
     epss: 0.00269
     kev_status: "false"
   - id: CVE-2026-91465
+    product: PeopleSoft Enterprise FIN Common Objects Argentina (9.1)
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-91465
@@ -637,7 +651,7 @@ updates:
 
 ## Overview
 
-This roundup covers 43 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Database Server, GraalVM, GraalVM for JDK, HCM Common Architecture, Java SE, Oracle E-Business Suite, ZFS Storage Appliance Kit.
+This roundup covers 44 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Database Server, GraalVM, GraalVM for JDK, HCM Common Architecture, Java SE, Oracle E-Business Suite, PeopleSoft Enterprise FIN Common Objects Argentina, ZFS Storage Appliance Kit.
 
 ## Summary
 
@@ -686,6 +700,7 @@ This roundup covers 43 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-83350](#cve-2026-83350) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83350) (authoritative) |
 | [CVE-2026-101826](#cve-2026-101826) | HCM Common Architecture (12.2.3-12.2.15) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101826) (authoritative) |
 | [CVE-2026-101827](#cve-2026-101827) | Oracle E-Business Suite (12.2.3-12.2.15) | High | 7.1 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101827) (authoritative) |
+| [CVE-2026-91465](#cve-2026-91465) | PeopleSoft Enterprise FIN Common Objects Argentina (9.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91465) (authoritative) |
 
 
 ## By product
@@ -1057,3 +1072,12 @@ Affected products:
 - Oracle E-Business Suite (12.2.3-12.2.15)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101827
+
+## CVE-2026-91465
+
+Oracle PeopleSoft Enterprise FIN Common Objects Argentina version 9.1 is vulnerable to an unauthenticated, network-based attack via Oracle Net. The vulnerability, which affects the Integration component, allows a remote attacker to gain unauthorized access to sensitive data, resulting in a high confidentiality impact.
+
+Affected products:
+- PeopleSoft Enterprise FIN Common Objects Argentina (9.1)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91465
