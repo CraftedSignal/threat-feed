@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--fd6d171d-5ef4-5bfd-bb4a-11dfb488adc0",
+  "id": "bundle--dd611d4c-6085-5ba4-b561-7304d614a503",
   "objects": [
     {
       "type": "attack-pattern",
@@ -399,6 +399,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1048",
           "url": "https://attack.mitre.org/techniques/T1048"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--6f935ba9-beb8-5ca0-8098-c7c045ce2de3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Disable or Modify Tools",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1562.001",
+          "url": "https://attack.mitre.org/techniques/T1562/001"
         }
       ]
     },
@@ -1310,6 +1326,17 @@
       "relationship_type": "uses",
       "source_ref": "report--f6ad0bb2-f188-508d-848c-7dc0a145ec61",
       "target_ref": "attack-pattern--3fc83c04-d94a-5ca3-9a9d-a73dbc36e527"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0ec902f3-10ed-5a38-9855-a651b4edf888",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T12:11:22.000Z",
+      "modified": "2026-12-02T12:11:22.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e2d38f84-27cb-5dde-b9f7-4f5f4ba62569",
+      "target_ref": "attack-pattern--6f935ba9-beb8-5ca0-8098-c7c045ce2de3"
     },
     {
       "type": "relationship",
@@ -3213,6 +3240,17 @@
       "relationship_type": "has",
       "source_ref": "software--66e4e5d4-bfbb-5f5a-baff-c010c646364a",
       "target_ref": "vulnerability--ef331c7f-2dc8-5643-9478-6ffe8e6e8d45"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5731b1b2-2ab2-5eee-851d-7bb136b97e07",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--28f7e4d8-05df-53b5-9900-97f806771235",
+      "target_ref": "vulnerability--46e03f18-de94-5694-ac60-f5082dc1f979"
     },
     {
       "type": "relationship",
@@ -5373,6 +5411,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a2b4587d-2118-51a0-aad7-f6f9fed48fc8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T12:11:22.000Z",
+      "modified": "2026-12-02T12:11:22.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e2d38f84-27cb-5dde-b9f7-4f5f4ba62569",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a3105e8b-f76c-5215-ac64-b7aac736f80b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T11:02:37.000Z",
@@ -5820,6 +5869,17 @@
       "relationship_type": "uses",
       "source_ref": "report--67bd8321-84e7-51eb-93cd-196ab035fa9e",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b86f54dc-60c5-5c1a-af0e-4fd8d823bb4c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--4a041555-9e64-52d7-9007-3fb7652a0bdb",
+      "target_ref": "vulnerability--46e03f18-de94-5694-ac60-f5082dc1f979"
     },
     {
       "type": "relationship",
@@ -20854,6 +20914,68 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e2d38f84-27cb-5dde-b9f7-4f5f4ba62569",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T12:11:22.000Z",
+      "modified": "2026-12-02T12:11:22.000Z",
+      "name": "SolarWinds Serv-U: Remote Code Execution (CVE-2021-35211)",
+      "description": "## Overview\nCVE-2021-35211 is a remote memory escape vulnerability in SolarWinds Serv-U Managed File Transfer and Serv-U Secured FTP for Windows. An unauthenticated attacker can exploit this vulnerability to achieve remote code execution (RCE) with NT AUTHORITY\\SYSTEM privileges. Publicly available exploit material confirms the use of ROP-based memory corruption techniques to trigger the flaw. Successful exploitation is intermittent and frequently causes the Serv-U service to crash.\n\n## Attack Chain\n1. Attacker targets a reachable Serv-U FTP server instance.\n2. Attacker sends a specially crafted trigger payload to the Serv-U service.\n3. Memory corruption via ROP chain occurs, enabling shellcode execution.\n4. Attacker executes a payload to achieve initial system-level access.\n5. Attacker optionally uses PowerShell to add an exclusion to Microsoft Defender (`Add-MpPreference -ExclusionPath`) to evade detection.\n6. Attacker downloads and executes follow-on malicious binaries, such as Sliver or Meterpreter agents.\n\n## Impact\nExploitation results in full system compromise with NT AUTHORITY\\SYSTEM privileges. Failed exploitation attempts often lead to service instability, crashes, and denial of service for legitimate users.\n\n## Recommendation\n1. Upgrade all instances of SolarWinds Serv-U to version 15.2.3 HF2 or later.\n2. If immediate patching is not possible, disconnect the Serv-U server from the internet as a temporary mitigation.\n3. Monitor for suspicious PowerShell command lines containing `Add-MpPreference` or modifications to Microsoft Defender exclusions.\n4. Inspect server processes for unusual outbound network connections or the migration of shellcode into unexpected process contexts.",
+      "published": "2026-12-02T12:11:22.000Z",
+      "labels": [
+        "cve",
+        "rce",
+        "solarwinds",
+        "vulnerability",
+        "windows"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--6f935ba9-beb8-5ca0-8098-c7c045ce2de3",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--28f7e4d8-05df-53b5-9900-97f806771235",
+        "software--4a041555-9e64-52d7-9007-3fb7652a0bdb",
+        "vulnerability--46e03f18-de94-5694-ac60-f5082dc1f979"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-serv-u-rce-cve-2021-35211",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-serv-u-rce-cve-2021-35211/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2021-35211"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-BISHOPFOX-CVE-2021-35211"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-BISHOPFOX-CVE-2021-35211\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-serv-u-rce-cve-2021-35211",
+      "x_craftedsignal_event_id": "brief-2026-12-02-serv-u-rce-cve-2021-35211",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-serv-u-rce-cve-2021-35211/",
+      "x_craftedsignal_activity_at": "2026-12-02T12:11:22.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "threat",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "confirmed_active",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "observed_at": "2026-12-02T12:11:22.000Z",
+        "confidence": "high"
+      },
+      "x_craftedsignal_cvss_max": 9,
+      "x_craftedsignal_epss_max": 0.9116,
+      "x_craftedsignal_kev_status": "true"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e308df96-100e-54eb-a5aa-9ce441935dbf",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:28:21.000Z",
@@ -23118,6 +23240,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--28f7e4d8-05df-53b5-9900-97f806771235",
+      "name": "Serv-U Secured FTP (\u003c 15.2.3 HF2)",
+      "vendor": "SolarWinds"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--2a0ef5a8-43c3-5610-8f7b-78a754b7d6b2",
       "name": "symfony/security-http (\u003c 5.4.56)",
       "vendor": "Symfony"
@@ -23371,6 +23500,13 @@
       "id": "software--49b49c12-83fd-531d-8155-560b36066de7",
       "name": "Video Gallery – Vimeo and YouTube Gallery (\u003c= 1.1.7)",
       "vendor": "origincode"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--4a041555-9e64-52d7-9007-3fb7652a0bdb",
+      "name": "Serv-U Managed File Transfer Server (\u003c 15.2.3 HF2)",
+      "vendor": "SolarWinds"
     },
     {
       "type": "software",
@@ -26319,6 +26455,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-111319",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111319"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--46e03f18-de94-5694-ac60-f5082dc1f979",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2021-35211",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2021-35211",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-35211"
         }
       ]
     },
