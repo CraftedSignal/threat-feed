@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 9
-activity_at: "2026-12-02T00:03:08Z"
+revision: 10
+activity_at: "2026-12-02T00:04:43Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -92,11 +92,24 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-45530
+  - revision: 10
+    at: "2026-12-02T00:04:43Z"
+    checksum: sha256:d1a66bdb07b3b88a456b2a6a1a12c3c43a7aca6a205b7172f72c60d31b5fda34
+    summary: added CVE-2026-58887
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58887
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-02T00:02:49Z"
+lastmod: "2026-12-02T00:04:08Z"
 type: threat
 types:
   - threat
@@ -129,6 +142,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-01T23:42:01.350585017Z
+  CVE-2026-58887:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-02T00:04:08.705486459Z
   CVE-2026-59041:
     status: verified
     source: nvd
@@ -155,18 +172,15 @@ cves:
     cvss: 8.4
     kev_status: "false"
   - id: CVE-2026-45530
+    product: Android
+    cvss: 8.4
+    kev_status: "false"
+  - id: CVE-2026-58887
     cvss: 8.4
     kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-45530
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-58887
 updates:
-  - at: "2026-12-01T23:40:50Z"
-    level: L2
-    summary: added CVE-2026-49936
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-49936
   - at: "2026-12-01T23:42:01Z"
     level: L2
     summary: added CVE-2026-55296
@@ -195,11 +209,18 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-45530
+  - at: "2026-12-02T00:04:08Z"
+    level: L2
+    summary: added CVE-2026-58887
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58887
 ---
 
 ## Overview
 
-This roundup covers 5 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
+This roundup covers 6 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
 
 ## Summary
 
@@ -210,11 +231,12 @@ This roundup covers 5 Google security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-55296](#cve-2026-55296) | Android (17 QPR2) | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55296) (authoritative) |
 | [CVE-2026-59041](#cve-2026-59041) | Android (17 QPR2) | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59041) (authoritative) |
 | [CVE-2026-28646](#cve-2026-28646) | Android | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28646) (authoritative) |
+| [CVE-2026-45530](#cve-2026-45530) | Android | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-45530) (authoritative) |
 
 
 ## By product
 
-- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646)
+- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530)
 
 ## Recommendation
 
@@ -264,3 +286,12 @@ Affected products:
 - Android
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-28646
+
+## CVE-2026-45530
+
+CVE-2026-45530 is a critical vulnerability in the ParseManifest function of apex_manifest.cpp within the Android system. The issue stems from improper input validation, which can allow a local attacker to achieve privilege escalation without requiring additional execution privileges or user interaction.
+
+Affected products:
+- Android
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-45530
