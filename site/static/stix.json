@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--4d7b1dd8-e6e9-5c96-8686-371e447f278b",
+  "id": "bundle--e442b26b-0798-58bd-8f3b-d17a82c7c1b9",
   "objects": [
     {
       "type": "attack-pattern",
@@ -68420,6 +68420,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--5280bab8-5342-5629-b786-8e26ccfe024a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2a5e0d6f-793d-5ca9-bf60-0204d25ccec7",
+      "target_ref": "vulnerability--4ad818fe-19f9-5731-9acb-52d5e275997f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--528187fe-1735-5f03-ac0c-1ea0fa15174f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -86889,6 +86900,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6bc46874-1f52-5122-9e7d-ab31acb0e317",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T15:07:22.000Z",
+      "modified": "2026-12-02T15:07:22.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--7ce94582-6e16-5fe2-b40f-372c7c0e68e7",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--6bcd8b2a-9e22-5fba-b38c-09805b76879a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -95403,6 +95425,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--773cf27b-d5c0-5865-ade1-e7f18fd9dc9a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8a3e8994-469c-5643-9028-9119165ddf39",
+      "target_ref": "vulnerability--84be562f-f88f-5982-b80d-a43d2f5f4a8a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--773f1cc9-7d7a-59bd-a28e-36341fb2076b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -103044,6 +103077,17 @@
       "relationship_type": "has",
       "source_ref": "software--7f9bf3c3-9562-504a-9463-2fc43a4398f1",
       "target_ref": "vulnerability--d2cb5454-8137-584f-912e-9b366e4aff19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--80e6be2e-c8ed-5890-9244-adb7ad091038",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--53e92088-9bf4-5b91-9077-bc0bffd37734",
+      "target_ref": "vulnerability--7c74f055-1e81-5581-a1bb-74fda301fabf"
     },
     {
       "type": "relationship",
@@ -160486,6 +160530,17 @@
       "relationship_type": "has",
       "source_ref": "software--e632a813-1d58-5b0c-971f-7d5f85e66aba",
       "target_ref": "vulnerability--cec7c3e6-a9e1-5724-a409-d56c09698774"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d0ffbb7a-e0e4-5ccd-89a2-c9aa57a8a643",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T15:07:31.000Z",
+      "modified": "2026-12-02T15:07:31.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--62711c88-b49c-5bf9-9cb3-d8ac1a564197",
+      "target_ref": "attack-pattern--6b03145b-7498-5541-90f0-417695744f7a"
     },
     {
       "type": "relationship",
@@ -277425,6 +277480,56 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--62711c88-b49c-5bf9-9cb3-d8ac1a564197",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T15:07:31.000Z",
+      "modified": "2026-12-02T15:07:31.000Z",
+      "name": "HCL BigFix Service Management Server-Side Request Forgery (CVE-2026-103154)",
+      "description": "## Overview\n\nHCL BigFix Service Management version v27 is affected by a Server-Side Request Forgery (SSRF) vulnerability. An attacker with low privileges can exploit the api parameter within the /api/getUrgencyImpactValues endpoint to send requests to arbitrary internal or external hosts, which may result in unauthorized exposure of sensitive information or internal service access.\n\n## Impact\n\nThe vulnerability allows remote, authenticated attackers to leverage the server as a proxy to reach restricted network resources. This can lead to the discovery of internal infrastructure, unauthorized interaction with internal services, or the exfiltration of sensitive data reachable from the affected server.\n\n## Recommendation\n\nAs of the current advisory, there is no disclosed fix or remediation information. Security teams should monitor for anomalous network activity originating from the BigFix Service Management host and restrict its ability to initiate outbound connections to unauthorized internal or external segments.",
+      "published": "2026-12-02T15:07:31.000Z",
+      "labels": [
+        "high-severity",
+        "ssrf",
+        "web-vulnerability"
+      ],
+      "object_refs": [
+        "attack-pattern--6b03145b-7498-5541-90f0-417695744f7a",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2a5e0d6f-793d-5ca9-bf60-0204d25ccec7",
+        "vulnerability--4ad818fe-19f9-5731-9acb-52d5e275997f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-hcl-bigfix-ssrf-cve-2026-103154",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hcl-bigfix-ssrf-cve-2026-103154/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-103154"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103154"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-hcl-bigfix-ssrf-cve-2026-103154",
+      "x_craftedsignal_event_id": "brief-2026-12-02-hcl-bigfix-ssrf-cve-2026-103154",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hcl-bigfix-ssrf-cve-2026-103154/",
+      "x_craftedsignal_activity_at": "2026-12-02T15:07:31.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.7,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--628c3ae5-de31-5baa-bf18-65377108db87",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-19T18:42:09.000Z",
@@ -298675,6 +298780,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7ce94582-6e16-5fe2-b40f-372c7c0e68e7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T15:07:22.000Z",
+      "modified": "2026-12-02T15:07:22.000Z",
+      "name": "3K Yazılım ve Bilişim Sistemleri Smart Mite Web Konsol SQL injection (CVE-2026-104695)",
+      "description": "## Overview\n\n3K Yazılım ve Bilişim Sistemleri Smart Mite Web Konsol versions before v1.1.0 are vulnerable to an SQL injection attack caused by improper neutralization of special elements within SQL commands. The vulnerability allows an unauthenticated, network-based attacker to impact the confidentiality, integrity, and availability of the underlying database.\n\n## Impact\n\nSuccessful exploitation allows an unauthenticated attacker to execute arbitrary SQL commands against the database, resulting in potential unauthorized data access, modification, or deletion, as well as service disruption. The vulnerability is rated with a CVSS v3.1 base score of 9.8.\n\n## Recommendation\n\n- Update Smart Mite Web Konsol to version v1.1.0 or later to remediate CVE-2026-104695.\n- Inventory all deployments of Smart Mite Web Konsol to identify instances running versions earlier than v1.1.0.",
+      "published": "2026-12-02T15:07:22.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--53e92088-9bf4-5b91-9077-bc0bffd37734",
+        "vulnerability--7c74f055-1e81-5581-a1bb-74fda301fabf"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-smart-mite-web-konsol-sql-injection-cve-2026-104695",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-smart-mite-web-konsol-sql-injection-cve-2026-104695/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-104695"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104695"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-smart-mite-web-konsol-sql-injection-cve-2026-104695",
+      "x_craftedsignal_event_id": "brief-2026-12-02-smart-mite-web-konsol-sql-injection-cve-2026-104695",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-smart-mite-web-konsol-sql-injection-cve-2026-104695/",
+      "x_craftedsignal_activity_at": "2026-12-02T15:07:22.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -364642,6 +364792,54 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--c9199339-2ec0-5490-a274-2f09dc6330c0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T15:07:37.000Z",
+      "modified": "2026-12-02T15:07:37.000Z",
+      "name": "Django: Remote code execution in RasterField (CVE-2026-124827)",
+      "description": "## Overview\n\nA vulnerability in `django.contrib.gis.db.models.RasterField` allows the creation of files at attacker-controlled locations via the `name` parameter of a data definition. Depending on the raster driver, this could enable remote code execution.\n\n## Impact\n\nSuccessful exploitation may allow for the creation of files at attacker-controlled locations. Depending on the raster driver, this may result in remote code execution on the server.\n\n## Recommendation\n\n- Upgrade to Django 5.2.20 or later.\n- Upgrade to Django 6.0.11 or later.\n- Upgrade to Django 6.1.4 or later.\n\nEarlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected.",
+      "published": "2026-12-02T15:07:37.000Z",
+      "labels": [
+        "path-traversal",
+        "remote-code-execution"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--8a3e8994-469c-5643-9028-9119165ddf39",
+        "vulnerability--84be562f-f88f-5982-b80d-a43d2f5f4a8a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-django-rasterfield-rce-cve-2026-124827",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-django-rasterfield-rce-cve-2026-124827/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-124827"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124827"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-django-rasterfield-rce-cve-2026-124827",
+      "x_craftedsignal_event_id": "brief-2026-12-02-django-rasterfield-rce-cve-2026-124827",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-django-rasterfield-rce-cve-2026-124827/",
+      "x_craftedsignal_activity_at": "2026-12-02T15:07:37.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--c932aa44-0bf1-5acf-9fcb-78e4e3f9f168",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-14T02:27:14.000Z",
@@ -417092,6 +417290,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--2a5e0d6f-793d-5ca9-bf60-0204d25ccec7",
+      "name": "BigFix Service Management (v27)",
+      "vendor": "HCL"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--2a65626e-50ea-552a-b6ab-bdde60f498d9",
       "name": "Otter Blocks (\u003c 3.2.10)"
     },
@@ -422616,6 +422821,13 @@
       "id": "software--53d1fb7e-0531-5c3f-abe9-bc63b5b7b7a1",
       "name": "easy-php-cms",
       "vendor": "Black-coffe"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--53e92088-9bf4-5b91-9077-bc0bffd37734",
+      "name": "Smart Mite Web Konsol (\u003c 1.1.0)",
+      "vendor": "3K Yazılım ve Bilişim Sistemleri"
     },
     {
       "type": "software",
@@ -429560,6 +429772,13 @@
       "id": "software--8a3e7f3a-0ff4-5dcd-9d95-3fdd2b9f464a",
       "name": "PrivateGPT (1.0.0, 1.0.1)",
       "vendor": "Zylon"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--8a3e8994-469c-5643-9028-9119165ddf39",
+      "name": "Django",
+      "vendor": "djangoproject"
     },
     {
       "type": "software",
@@ -471897,6 +472116,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--4ad818fe-19f9-5731-9acb-52d5e275997f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-103154",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-103154",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103154"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--4af96da0-2dc0-5749-841a-490d37a75666",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -488985,6 +489220,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--7c74f055-1e81-5581-a1bb-74fda301fabf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-104695",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-104695",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104695"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--7c883340-4122-57e9-9065-6a6478c7c8d4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -492403,6 +492654,22 @@
           "source_name": "cve",
           "external_id": "CVE-2021-21974",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-21974"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--84be562f-f88f-5982-b80d-a43d2f5f4a8a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-124827",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-124827",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124827"
         }
       ]
     },
