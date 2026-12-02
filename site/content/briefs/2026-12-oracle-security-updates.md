@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 8
-activity_at: "2026-12-01T23:45:30Z"
+revision: 9
+activity_at: "2026-12-02T01:34:03Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -90,11 +90,27 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101768
+  - revision: 9
+    at: "2026-12-02T01:34:03Z"
+    checksum: sha256:686193c58f32fe93c353eaf3d4fa66cf95af10ad140d872bf0fdd583049c0528
+    summary: added CVE-2026-91563, CVE-2026-91568, CVE-2026-91604
+    changed_fields:
+      - content
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91563
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91568
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91604
 title: Oracle Security Updates - December 2026
 slug: 2026-12-oracle-security-updates
 description: Roundup of Oracle security advisories published in December 2026.
 date: "2026-12-01T15:36:25Z"
-lastmod: "2026-12-01T23:31:12Z"
+lastmod: "2026-12-02T01:29:36Z"
 type: threat
 types:
   - threat
@@ -110,6 +126,7 @@ cpes:
   - cpe:2.3:a:oracle:bi_publisher:12.2.1.4.0:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:bi_publisher:26.01.0.0.0:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:bi_publisher:8.2.0.0.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:database_server:*:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:graalvm:21.3.19.1.1:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:oracle:graalvm_for_jdk:17.0.20.1:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:graalvm_for_jdk:21.0.12.1:*:*:*:*:*:*:*
@@ -153,6 +170,14 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-01T23:31:11.298797859Z
+  CVE-2026-91563:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-02T01:29:32.854463515Z
+  CVE-2026-91568:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-02T01:29:34.708831957Z
   CVE-2026-91573:
     status: verified
     source: cve_program
@@ -161,6 +186,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-01T23:31:11.684813972Z
+  CVE-2026-91604:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-02T01:29:36.229935326Z
   CVE-2026-91608:
     status: verified
     source: cve_program
@@ -286,24 +315,27 @@ cves:
     kev_status: "false"
   - id: CVE-2026-101768
     kev_status: "false"
+  - id: CVE-2026-91563
+    cvss: 8.8
+    epss: 0.00316
+    kev_status: "false"
+  - id: CVE-2026-91568
+    cvss: 7.7
+    epss: 0.00326
+    kev_status: "false"
+  - id: CVE-2026-91604
+    cvss: 7.5
+    epss: 0.00301
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-101768
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-91604
 updates:
-  - at: "2026-12-01T19:27:09Z"
+  - at: "2026-12-01T21:44:46Z"
     level: L2
-    summary: added CVE-2026-91608
+    summary: added CVE-2026-101757
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-91608
-  - at: "2026-12-01T21:44:43Z"
-    level: L2
-    summary: added CVE-2026-101735, CVE-2026-101736, CVE-2026-101757
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-101735
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-101736
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101757
   - at: "2026-12-01T23:31:12Z"
     level: L2
@@ -312,11 +344,20 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101768
+  - at: "2026-12-02T01:29:33Z"
+    level: L2
+    summary: added CVE-2026-91563, CVE-2026-91568, CVE-2026-91604
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91563
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91568
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91604
 ---
 
 ## Overview
 
-This roundup covers 19 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Java SE, Oracle E-Business Suite.
+This roundup covers 21 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Java SE, Oracle E-Business Suite.
 
 ## Summary
 
@@ -341,6 +382,8 @@ This roundup covers 19 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-101736](#cve-2026-101736) | n/a | High | 7.4 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101736) (authoritative) |
 | [CVE-2026-101757](#cve-2026-101757) | Oracle E-Business Suite (Application Object Library 12.2.3-12.2.15) | High | 7.8 | 0.16% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101757) (authoritative) |
 | [CVE-2026-101768](#cve-2026-101768) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101768) (authoritative) |
+| [CVE-2026-91563](#cve-2026-91563) | n/a | High | 8.8 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91563) (authoritative) |
+| [CVE-2026-91568](#cve-2026-91568) | n/a | High | 7.7 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91568) (authoritative) |
 
 
 ## By product
@@ -509,3 +552,15 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101757
 CVE-2026-101768 is a critical vulnerability in Oracle MySQL Connector/J version 26.7.0. The vulnerability allows an unauthenticated, network-adjacent attacker to perform a full takeover of the affected connector via HTTP. Despite the high CVSS impact scores, exploitation is rated as difficult.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101768
+
+## CVE-2026-91563
+
+A vulnerability in the Oracle OLAP component of the Oracle Database Server allows a low-privileged attacker with the DBMS_AW privilege to compromise the component via network access. Successful exploitation leads to a full takeover of the OLAP component, resulting in high impacts to confidentiality, integrity, and availability.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91563
+
+## CVE-2026-91568
+
+The RDBMS component of Oracle Database Server versions 23.4.0 through 23.26.3 contains a vulnerability allowing a low-privileged user with 'Create Session' privileges and network access via Oracle Net to compromise the RDBMS. Due to a scope change, this vulnerability can lead to unauthorized access to critical data or complete compromise of all data accessible to the RDBMS.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91568
