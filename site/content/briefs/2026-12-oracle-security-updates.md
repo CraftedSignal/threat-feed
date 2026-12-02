@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 9
-activity_at: "2026-12-02T01:34:03Z"
+revision: 10
+activity_at: "2026-12-02T01:36:37Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -102,6 +102,17 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91563
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91568
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91604
+  - revision: 10
+    at: "2026-12-02T01:36:37Z"
+    checksum: sha256:b1dddfa118a6107cf7da66b76e2066152f44f97d936428fd3d7d9de7e0a71b67
+    summary: added CVE-2026-91563, CVE-2026-91568, CVE-2026-91604
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91563
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91568
@@ -324,6 +335,7 @@ cves:
     epss: 0.00326
     kev_status: "false"
   - id: CVE-2026-91604
+    product: Agile Product Lifecycle Management for Process (6.2.4)
     cvss: 7.5
     epss: 0.00301
     kev_status: "false"
@@ -357,7 +369,7 @@ updates:
 
 ## Overview
 
-This roundup covers 21 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Java SE, Oracle E-Business Suite.
+This roundup covers 22 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Java SE, Oracle E-Business Suite.
 
 ## Summary
 
@@ -384,12 +396,13 @@ This roundup covers 21 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-101768](#cve-2026-101768) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101768) (authoritative) |
 | [CVE-2026-91563](#cve-2026-91563) | n/a | High | 8.8 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91563) (authoritative) |
 | [CVE-2026-91568](#cve-2026-91568) | n/a | High | 7.7 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91568) (authoritative) |
+| [CVE-2026-91604](#cve-2026-91604) | Agile Product Lifecycle Management for Process (6.2.4) | High | 7.5 | 0.30% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91604) (authoritative) |
 
 
 ## By product
 
 - **Agile Engineering Data Management**: [CVE-2026-101739](#cve-2026-101739), [CVE-2026-101744](#cve-2026-101744), [CVE-2026-101746](#cve-2026-101746)
-- **Agile Product Lifecycle Management for Process**: [CVE-2026-101602](#cve-2026-101602), [CVE-2026-91512](#cve-2026-91512), [CVE-2026-91520](#cve-2026-91520), [CVE-2026-91521](#cve-2026-91521), [CVE-2026-91550](#cve-2026-91550), [CVE-2026-91573](#cve-2026-91573), [CVE-2026-91623](#cve-2026-91623), [CVE-2026-91625](#cve-2026-91625)
+- **Agile Product Lifecycle Management for Process**: [CVE-2026-101602](#cve-2026-101602), [CVE-2026-91512](#cve-2026-91512), [CVE-2026-91520](#cve-2026-91520), [CVE-2026-91521](#cve-2026-91521), [CVE-2026-91550](#cve-2026-91550), [CVE-2026-91573](#cve-2026-91573), [CVE-2026-91623](#cve-2026-91623), [CVE-2026-91625](#cve-2026-91625), [CVE-2026-91604](#cve-2026-91604)
 
 ## Recommendation
 
@@ -564,3 +577,12 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91563
 The RDBMS component of Oracle Database Server versions 23.4.0 through 23.26.3 contains a vulnerability allowing a low-privileged user with 'Create Session' privileges and network access via Oracle Net to compromise the RDBMS. Due to a scope change, this vulnerability can lead to unauthorized access to critical data or complete compromise of all data accessible to the RDBMS.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91568
+
+## CVE-2026-91604
+
+Oracle Agile Product Lifecycle Management for Process version 6.2.4 contains a vulnerability in the Product Quality Management component. A low-privileged attacker with network access via HTTP can exploit this vulnerability to achieve a full system takeover, impacting the confidentiality, integrity, and availability of the application. The vulnerability is noted as being difficult to exploit.
+
+Affected products:
+- Agile Product Lifecycle Management for Process (6.2.4)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91604
