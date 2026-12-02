@@ -3,6 +3,7 @@
 Tests read the actual repository workflow files; no tooling-repository fixtures.
 """
 from pathlib import Path
+from fnmatch import fnmatchcase
 import json
 import os
 import subprocess
@@ -38,7 +39,34 @@ class SiteWorkflowContracts(unittest.TestCase):
     def test_batches_production_and_keeps_manual_pr_gates(self):
         event = triggers(self.site)
         self.assertEqual(event['push']['branches'], ['main'])
-        self.assertEqual(event['push']['paths'], ['site/static/stix.json'])
+        paths = event['push']['paths']
+        # GitHub evaluates ordered negative patterns and allows a later
+        # positive pattern to re-include a path.
+        def starts_deploy(path):
+            matched = False
+            for pattern in paths:
+                negative = pattern.startswith('!')
+                if fnmatchcase(path, pattern[1:] if negative else pattern):
+                    matched = not negative
+            return matched
+
+        for path in ['site/layouts/briefs/list.html', 'site/assets/js/app.js',
+                     'site/data/actor_aliases.yml', 'site/hugo.toml',
+                     'site/content/about.md', 'site/content/briefs/_index.md',
+                     'site/static/fonts/inter.woff2', 'site/static/favicon.svg',
+                     'site/package-lock.json', 'site/Makefile', 'site/tools/hugo/Dockerfile',
+                     'site/scripts/stage-current-stix-releases.mjs',
+                     '.github/workflows/site.yml', '.github/scripts/install-hugo.sh',
+                     '.github/scripts/install-feedcheck.py', '.github/scripts/check_taxonomy_links.py',
+                     '.github/tooling/feedcheck.json', 'site/static/stix.json']:
+            with self.subTest(path=path):
+                self.assertTrue(starts_deploy(path))
+        for path in ['site/content/briefs/new-brief.md',
+                     'site/static/stix/2026-12.json',
+                     'site/static/stix/releases/hash.json',
+                     'site/static/briefs/old-brief/index.html', 'README.md']:
+            with self.subTest(path=path):
+                self.assertFalse(starts_deploy(path))
         self.assertEqual(event['schedule'], [{'cron': '7,22,37,52 * * * *'}])
         self.assertIn('workflow_dispatch', event)
         self.assertEqual(self.site['concurrency']['cancel-in-progress'], "${{ github.event_name == 'pull_request' }}")
@@ -90,6 +118,11 @@ class SiteWorkflowContracts(unittest.TestCase):
         self.assertEqual(self.jobs['build']['needs'], 'changes')
         self.assertIn("needs.changes.outputs.site_changed == 'true'", self.jobs['build']['if'])
         self.assertEqual(self.jobs['notify-subscribers']['needs'], ['changes', 'deploy'])
+        comparison = next(s['run'] for s in steps(changes) if s.get('id') == 'diff')
+        for path in ['.github/workflows/site.yml', '.github/scripts/install-hugo.sh',
+                     '.github/scripts/install-feedcheck.py', '.github/scripts/check_taxonomy_links.py',
+                     '.github/tooling/feedcheck.json']:
+            self.assertIn(path, comparison)
 
     def test_pinned_hugo_is_shared_and_dependabot_managed(self):
         config = yaml.safe_load((ROOT / '.github/dependabot.yml').read_text())
