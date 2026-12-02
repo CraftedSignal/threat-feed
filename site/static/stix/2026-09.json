@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--32df7b47-1858-50c1-89c7-18eb2b89712b",
+  "id": "bundle--012812e6-8839-59b1-8629-c4a5ddfed524",
   "objects": [
     {
       "type": "attack-pattern",
@@ -16429,17 +16429,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--46395edc-7d1a-515f-9cef-490c75bc293a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--da289ce7-d360-5825-b11a-2fa72c0ffae5",
-      "target_ref": "vulnerability--cf655c5e-ae74-50ff-bbf4-ad518dee096f"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--46454e1c-6b35-531f-9688-15392a047565",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-29T04:24:40.000Z",
@@ -28459,17 +28448,6 @@
       "relationship_type": "has",
       "source_ref": "software--f84b0301-f6d5-5f09-81bf-a66a30bc50ed",
       "target_ref": "vulnerability--a5642b5e-c36c-5665-a513-5ac53520760b"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--92196c92-557c-5226-9be3-d38734af4d60",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--da289ce7-d360-5825-b11a-2fa72c0ffae5",
-      "target_ref": "vulnerability--f21472ae-c68a-5525-92f8-14dc3408e04e"
     },
     {
       "type": "relationship",
@@ -47408,56 +47386,6 @@
       },
       "x_craftedsignal_cvss_max": 9.3,
       "x_craftedsignal_epss_max": 0.00278,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--0169b0d3-52e2-5ca8-a5d2-e5fb57dd1e49",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-03T00:08:03.000Z",
-      "modified": "2026-09-03T00:08:03.000Z",
-      "name": "Critical Vulnerabilities in Progress Telerik UI for ASP.NET AJAX",
-      "description": "## Overview\n\nProgress Software has released a security advisory concerning two vulnerabilities impacting Telerik UI for ASP.NET AJAX. The affected versions include all releases prior to 2026.3.812. The first vulnerability, CVE-2026-18672, is a path traversal flaw residing within the RadImageEditor component, which could allow an attacker to read or manipulate files on the underlying web server. The second vulnerability, CVE-2026-19219, involves improper handling of the DialogHandler UploadPaths configuration, potentially enabling unauthorized file uploads or system tampering. These vulnerabilities pose a significant risk to organizations hosting ASP.NET web applications that rely on the Telerik UI framework, as successful exploitation could lead to full system compromise or sensitive data exposure. Defenders should immediately identify all instances of Telerik UI for ASP.NET AJAX within their environment and upgrade to version 2026.3.812 or later to eliminate these attack vectors.\n\n## Impact\n\nSuccessful exploitation of these vulnerabilities allows unauthorized remote actors to bypass security controls in ASP.NET web applications. CVE-2026-18672 could lead to arbitrary file read or write access on the host server, while CVE-2026-19219 could be leveraged to gain remote code execution or facilitate persistent backdoors via unauthorized file uploads. Organizations across all sectors utilizing vulnerable Progress Telerik components are at risk of data exfiltration and server takeover.\n\n## Recommendation\n\nPrioritize the identification and patching of all web applications using Progress Telerik UI for ASP.NET AJAX.\n\n* Upgrade Telerik UI for ASP.NET AJAX to version 2026.3.812 or later immediately to resolve CVE-2026-18672 and CVE-2026-19219.\n* Audit web server logs for irregular POST requests to the DialogHandler and unusual file access patterns in the web root that may indicate attempted path traversal via RadImageEditor.\n* Implement strict file system permissions for the web application user to minimize the impact if path traversal is successfully exploited.\n",
-      "published": "2026-09-03T00:08:03.000Z",
-      "labels": [
-        "patch-management",
-        "vulnerability",
-        "web-application"
-      ],
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--da289ce7-d360-5825-b11a-2fa72c0ffae5",
-        "vulnerability--cf655c5e-ae74-50ff-bbf4-ad518dee096f",
-        "vulnerability--f21472ae-c68a-5525-92f8-14dc3408e04e"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-02-progress-telerik-vulnerabilities",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-progress-telerik-vulnerabilities/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.telerik.com/products/aspnet-ajax/documentation/knowledge-base/kb-security-dialoghandler-uploadpaths-tampering-cve-2026-19219"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.telerik.com/products/aspnet-ajax/documentation/knowledge-base/kb-security-rie-path-traversal-cve-2026-18672"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-02-progress-telerik-vulnerabilities",
-      "x_craftedsignal_event_id": "brief-2026-09-02-progress-telerik-vulnerabilities",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-progress-telerik-vulnerabilities/",
-      "x_craftedsignal_activity_at": "2026-09-03T00:08:03.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 8.1,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -122528,13 +122456,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--da289ce7-d360-5825-b11a-2fa72c0ffae5",
-      "name": "Telerik UI for ASP.NET AJAX (\u003c 2026.3.812)",
-      "vendor": "Progress"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--da6ee7f6-b3d8-5f41-98f3-de43d8ff4232",
       "name": "OpenSign (\u003c= 2.41.3)",
       "vendor": "OpenSign"
@@ -140777,22 +140698,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--cf655c5e-ae74-50ff-bbf4-ad518dee096f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-18672",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-18672",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18672"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--cf6cc4c6-2f55-54aa-9e7c-6f717ba7330c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -143875,22 +143780,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-83060",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83060"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--f21472ae-c68a-5525-92f8-14dc3408e04e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-19219",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-19219",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19219"
         }
       ]
     },
