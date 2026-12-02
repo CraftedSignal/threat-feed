@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b23d97e8-6514-5698-95a4-b1943a60a426",
+  "id": "bundle--5fab36a3-21a2-52e9-8ec8-06ad7331b33f",
   "objects": [
     {
       "type": "attack-pattern",
@@ -40170,6 +40170,17 @@
       "relationship_type": "has",
       "source_ref": "software--d5afe796-a0f6-5615-8be2-774b4409c7cc",
       "target_ref": "vulnerability--3d00843d-0ec3-5db2-9187-1a6adb66c996"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2ab94f9f-2d7b-5dde-9c4c-851b3a9cb639",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:02:37.000Z",
+      "modified": "2026-12-02T11:02:37.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--5dd6d66d-7421-5b82-a2e8-1b1ee5a355c4",
+      "target_ref": "attack-pattern--237dc190-baec-5f58-ba15-3a2faf4e9150"
     },
     {
       "type": "relationship",
@@ -117878,6 +117889,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--978e416f-f37c-5a3c-81c9-458003f7b470",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:02:37.000Z",
+      "modified": "2026-12-02T11:02:37.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--5dd6d66d-7421-5b82-a2e8-1b1ee5a355c4",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--978f84a3-e299-5d85-8359-1f7c02812ab1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -126157,6 +126179,17 @@
       "relationship_type": "has",
       "source_ref": "software--85475315-041c-542e-bcae-560f82ce7f95",
       "target_ref": "vulnerability--76c83bc9-1244-58b8-a968-ac95fa1213ff"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a3105e8b-f76c-5215-ac64-b7aac736f80b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:02:37.000Z",
+      "modified": "2026-12-02T11:02:37.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--5dd6d66d-7421-5b82-a2e8-1b1ee5a355c4",
+      "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
     },
     {
       "type": "relationship",
@@ -271820,6 +271853,57 @@
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-aws-iam-password-policy-recon/",
       "x_craftedsignal_activity_at": "2026-11-20T14:00:49.000Z",
       "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5dd6d66d-7421-5b82-a2e8-1b1ee5a355c4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:02:37.000Z",
+      "modified": "2026-12-02T11:02:37.000Z",
+      "name": "Linux: Potential Web Server Compromise Detection via Alert Correlation",
+      "description": "## Overview\n\nThis higher-order detection rule leverages a weighted scoring model to identify suspicious activity associated with web server compromise on Linux hosts. It correlates alerts from five distinct source rules within a 10-minute period: \"Suspicious Child Execution via Web Server,\" \"Suspicious Command Execution via Web Server,\" \"Unusual Child Execution via Web Server,\" \"Unusual Command Execution via Web Server,\" and \"Unusual File Creation via Web Server.\"\n\nThe correlation model assigns points to individual events (3 points for suspicious execution, 2 for unusual execution, and 1 for unusual file creation) and triggers when a host exceeds a total score of 6, with at least three source alerts and at least two process-execution events identified.\n\n## Impact\n\nSuccessful triggering of this rule indicates likely malicious activity, such as web shell deployment, remote command execution, or post-exploitation activity, which may lead to unauthorized system access, persistence, or data theft.\n\n## Recommendation\n\n- Deploy the provided correlation rule to your SIEM to monitor Linux endpoints for clustered suspicious activity.\n- Investigate correlation alerts by analyzing the process tree, command lines, and file paths surfaced in the rule's output to identify potential web shells or malicious scripts.\n- Cross-reference activity with web server access, error, and WAF logs to identify the initial request, source IP, or URI that served as the entry point.\n- If unauthorized activity is confirmed, isolate the host, terminate attacker-controlled processes, and restore the service from a known-good baseline while rotating application and service credentials.",
+      "published": "2026-12-02T11:02:37.000Z",
+      "labels": [
+        "esql",
+        "linux",
+        "threat-detection",
+        "web-server",
+        "web-shell"
+      ],
+      "object_refs": [
+        "attack-pattern--237dc190-baec-5f58-ba15-3a2faf4e9150",
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-linux-web-server-compromise-correlation",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-web-server-compromise-correlation/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/linux/initial_access_potential_web_server_compromise_from_multiple_alerts.toml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.elastic.co/docs/solutions/security/detect-and-alert/about-building-block-rules"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-linux-web-server-compromise-correlation",
+      "x_craftedsignal_event_id": "brief-2026-12-02-linux-web-server-compromise-correlation",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-web-server-compromise-correlation/",
+      "x_craftedsignal_activity_at": "2026-12-02T11:02:37.000Z",
+      "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
