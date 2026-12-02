@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 12
-activity_at: "2026-12-02T00:10:21Z"
+revision: 13
+activity_at: "2026-12-02T00:13:16Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -126,6 +126,15 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58889
+  - revision: 13
+    at: "2026-12-02T00:13:16Z"
+    checksum: sha256:6f1d4f11d6849152ad55ad8f18134a7cf1460c07213ac8d930b92a93973f666c
+    summary: added CVE-2026-58889
+    changed_fields:
+      - content
+      - cves
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58889
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
@@ -205,6 +214,7 @@ cves:
     cvss: 8.4
     kev_status: "false"
   - id: CVE-2026-58889
+    product: Android
     cvss: 8.4
     kev_status: "false"
 references:
@@ -249,7 +259,7 @@ updates:
 
 ## Overview
 
-This roundup covers 7 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
+This roundup covers 8 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
 
 ## Summary
 
@@ -262,11 +272,12 @@ This roundup covers 7 Google security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-28646](#cve-2026-28646) | Android | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28646) (authoritative) |
 | [CVE-2026-45530](#cve-2026-45530) | Android | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-45530) (authoritative) |
 | [CVE-2026-58887](#cve-2026-58887) | Android (17 QPR2) | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58887) (authoritative) |
+| [CVE-2026-58889](#cve-2026-58889) | Android | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58889) (authoritative) |
 
 
 ## By product
 
-- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887)
+- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889)
 
 ## Recommendation
 
@@ -334,3 +345,12 @@ Affected products:
 - Android (17 QPR2)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58887
+
+## CVE-2026-58889
+
+CVE-2026-58889 is a security vulnerability in the sae_pk_set_password function within sae_pk.c. The vulnerability involves a missing bounds check, resulting in a potential out-of-bounds write. This flaw allows a local attacker to achieve elevation of privilege without requiring additional execution privileges or user interaction.
+
+Affected products:
+- Android
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58889
