@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--e57edac7-590d-5847-ae0a-3dcfd261970d",
+  "id": "bundle--9714a60a-eb28-5a37-a7d2-47e2317c1004",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1750,6 +1750,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--0f5b8ae9-8cf8-59ed-9129-6f347217daa2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d354253d-6ebf-58c4-a18f-a8b1e50daa83",
+      "target_ref": "vulnerability--39e7ed52-a860-5c03-9bf9-cb5558243371"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--0f7dbfb9-3e7d-5294-b3e1-ac9aa9e87e7b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -1768,6 +1779,17 @@
       "relationship_type": "uses",
       "source_ref": "report--0ae5dcdf-0f07-580c-b4a7-462e4ca0071d",
       "target_ref": "attack-pattern--f0d59d2a-1a46-508a-afde-4e90b0f822b3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--10f5c66c-a7d3-5086-a431-60d087d0c6f6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d11ac233-dba4-5cb6-abe3-bd614c5ed76f",
+      "target_ref": "vulnerability--39e7ed52-a860-5c03-9bf9-cb5558243371"
     },
     {
       "type": "relationship",
@@ -2142,6 +2164,17 @@
       "relationship_type": "has",
       "source_ref": "software--ba8da44a-3f01-5626-bf35-957e7d279a86",
       "target_ref": "vulnerability--f1758140-008c-54c8-a213-139547e2d083"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--191d8df6-7b7e-5cca-8e6e-e832bdd86ba4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a7afc44b-015f-5c19-a781-ab1ff68fb80c",
+      "target_ref": "vulnerability--39e7ed52-a860-5c03-9bf9-cb5558243371"
     },
     {
       "type": "relationship",
@@ -3521,6 +3554,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3f760211-e35e-555e-8e2b-d46918c14dd0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8ca64755-b429-5820-8f8b-6f53f9e70f78",
+      "target_ref": "vulnerability--39e7ed52-a860-5c03-9bf9-cb5558243371"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--3f8ee2d0-ad2b-55fe-ad8f-1182bb10319b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -4775,6 +4819,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--5ffd9163-a14a-533a-8eb3-34af667a94b5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--03f91b84-73ec-598c-b989-3295d0d8fd85",
+      "target_ref": "vulnerability--39e7ed52-a860-5c03-9bf9-cb5558243371"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--60822de6-d634-59a6-b59c-5b1cdde45cd4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -5497,6 +5552,17 @@
       "relationship_type": "has",
       "source_ref": "software--515787c3-16d9-50b2-a742-83ed76350598",
       "target_ref": "vulnerability--eb639dcd-aaa9-5404-a449-1497edc1e420"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6ea89039-229b-5736-93cd-0eb2d9b0725f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--300151fb-13e1-51fd-93b5-19b5f0bd36ea",
+      "target_ref": "vulnerability--39e7ed52-a860-5c03-9bf9-cb5558243371"
     },
     {
       "type": "relationship",
@@ -8467,6 +8533,17 @@
       "relationship_type": "has",
       "source_ref": "software--aab16bee-0dbd-5aeb-b9de-9e4afb6077b2",
       "target_ref": "vulnerability--60d3ef55-9c3e-50e4-9bd1-ac8108d5e619"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--baef150e-4776-50e9-8994-de0ea8d1d677",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--bb43e12d-8345-5f0f-b75f-d7cf4b0c6f24",
+      "target_ref": "vulnerability--39e7ed52-a860-5c03-9bf9-cb5558243371"
     },
     {
       "type": "relationship",
@@ -17091,6 +17168,57 @@
       },
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_epss_max": 0.00837,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--55974a16-3003-5d30-a671-b17bdf153020",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T20:50:21.000Z",
+      "modified": "2026-12-02T20:50:21.000Z",
+      "name": "Spring Boot: Security bypass via trailing slash request matching (CVE-2026-59414)",
+      "description": "## Overview\nRequest matchers created by EndpointRequest and PathRequest in Spring Boot may not correctly handle paths with trailing slashes. This may prevent security matching rules from having the intended effect and leave a path unintentionally unsecured.\n\n## Impact\nThis vulnerability may prevent security matching rules from having the intended effect and leave a path unintentionally unsecured. The CVSS 3.1 base score is 9.1.\n\n## Recommendation\nUpgrade to the following fixed versions:\n- For the 4.1.x branch, upgrade to 4.1.2.1 or 4.1.3 or later.\n- For the 4.0.x branch, upgrade to 4.0.9.1 or 4.0.10 or later.\n- For the 3.5.x branch, upgrade to 3.5.18 or later.\n- For the 3.0.x and 3.4.x branches, upgrade to 3.4.19 or later.\n- For the 2.7.x branch, upgrade to 2.7.36 or later.",
+      "published": "2026-12-02T20:50:21.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--03f91b84-73ec-598c-b989-3295d0d8fd85",
+        "software--300151fb-13e1-51fd-93b5-19b5f0bd36ea",
+        "software--8ca64755-b429-5820-8f8b-6f53f9e70f78",
+        "software--a7afc44b-015f-5c19-a781-ab1ff68fb80c",
+        "software--bb43e12d-8345-5f0f-b75f-d7cf4b0c6f24",
+        "software--d11ac233-dba4-5cb6-abe3-bd614c5ed76f",
+        "software--d354253d-6ebf-58c4-a18f-a8b1e50daa83",
+        "vulnerability--39e7ed52-a860-5c03-9bf9-cb5558243371"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-spring-boot-path-bypass-cve-2026-59414",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-spring-boot-path-bypass-cve-2026-59414/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-59414"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59414"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-spring-boot-path-bypass-cve-2026-59414",
+      "x_craftedsignal_event_id": "brief-2026-12-02-spring-boot-path-bypass-cve-2026-59414",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-spring-boot-path-bypass-cve-2026-59414/",
+      "x_craftedsignal_activity_at": "2026-12-02T20:50:21.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.00448,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -32032,6 +32160,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--03f91b84-73ec-598c-b989-3295d0d8fd85",
+      "name": "Spring Boot (\u003e= 4.0.0, \u003c 4.0.9.1)",
+      "vendor": "Spring"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--0451c746-c9fb-55c6-98e2-47959e769675",
       "name": "executor-engine (= 0.3.5)"
     },
@@ -32651,6 +32786,13 @@
       "id": "software--2f76ede1-00bc-5db5-bcbe-46976ea3be20",
       "name": "Fusion (2706.1.14 - 2707.1.22)",
       "vendor": "Autodesk"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--300151fb-13e1-51fd-93b5-19b5f0bd36ea",
+      "name": "Spring Boot (\u003c 2.7.36)",
+      "vendor": "Spring"
     },
     {
       "type": "software",
@@ -33797,6 +33939,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--8ca64755-b429-5820-8f8b-6f53f9e70f78",
+      "name": "Spring Boot (\u003e= 4.1.0, \u003c 4.1.3)",
+      "vendor": "Spring"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--8cb26b87-3e56-53ef-b2b5-1aeec97fc99e",
       "name": "node-tar",
       "vendor": "isaacs"
@@ -34263,6 +34412,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--a7afc44b-015f-5c19-a781-ab1ff68fb80c",
+      "name": "Spring Boot (\u003e= 4.0.0, \u003c 4.0.10)",
+      "vendor": "Spring"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--a7c92a80-99c2-57cb-8c66-c6e71de0a86a",
       "name": "Linux Kernel (\u003e= 4.10)",
       "vendor": "Linux"
@@ -34541,6 +34697,13 @@
       "id": "software--bad7759d-786a-5ad7-b1b1-b49ae9da64f9",
       "name": "Linux kernel (\u003e= 6.19, \u003c 6.19.11)",
       "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--bb43e12d-8345-5f0f-b75f-d7cf4b0c6f24",
+      "name": "Spring Boot (\u003e= 4.1.0, \u003c 4.1.2.1)",
+      "vendor": "Spring"
     },
     {
       "type": "software",
@@ -34852,6 +35015,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--d11ac233-dba4-5cb6-abe3-bd614c5ed76f",
+      "name": "Spring Boot (\u003e= 3.0.0, \u003c 3.4.19)",
+      "vendor": "Spring"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--d1fcb29d-94f7-53db-b4e1-63a1583daf5d",
       "name": "websocket-driver-ruby (\u003c 0.9.1)",
       "vendor": "faye"
@@ -34862,6 +35032,13 @@
       "id": "software--d256a349-8e32-53b0-8c39-2e57a5129b96",
       "name": "Kotlin (\u003c 2.5.0)",
       "vendor": "JetBrains"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--d354253d-6ebf-58c4-a18f-a8b1e50daa83",
+      "name": "Spring Boot (\u003e= 3.5.0, \u003c 3.5.18)",
+      "vendor": "Spring"
     },
     {
       "type": "software",
@@ -37174,6 +37351,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-136795",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136795"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--39e7ed52-a860-5c03-9bf9-cb5558243371",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-59414",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-59414",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59414"
         }
       ]
     },
