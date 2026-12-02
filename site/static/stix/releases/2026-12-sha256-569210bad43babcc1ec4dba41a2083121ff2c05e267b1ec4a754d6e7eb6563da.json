@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b291be2f-db37-5846-8e97-5fbf2046de61",
+  "id": "bundle--39bdb7bc-f2df-5906-9775-ded23aa8fcc3",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2316,6 +2316,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--1a9b0062-9632-5054-8e76-8ddb472f716d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T21:59:25.000Z",
+      "modified": "2026-12-02T21:59:25.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--a846c363-3ad3-5899-a512-0c968a5f49a0",
+      "target_ref": "attack-pattern--f0d59d2a-1a46-508a-afde-4e90b0f822b3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--1ad710a9-9267-52f3-9493-bc37a12c6d1d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2884,6 +2895,17 @@
       "relationship_type": "uses",
       "source_ref": "report--de7fd1ff-00e1-5bff-bfc3-a4532f7c9113",
       "target_ref": "attack-pattern--6321d9e8-1495-5cee-9dc7-66574584ff1b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--26030986-8a34-5a9a-90c0-c0743daec9d7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f50fb3f1-d826-53f9-8674-2477b584daeb",
+      "target_ref": "vulnerability--9828dc37-aae4-56b8-82b5-ea01e229d54a"
     },
     {
       "type": "relationship",
@@ -27029,6 +27051,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--a846c363-3ad3-5899-a512-0c968a5f49a0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T21:59:25.000Z",
+      "modified": "2026-12-02T21:59:25.000Z",
+      "name": "Dell Secure Connect Gateway - Virtual Edition: Hard-coded cryptographic key (CVE-2026-80451)",
+      "description": "## Overview\nDell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Use of Hard-coded Cryptographic Key vulnerability. \n\n## Impact\nA low-privileged local attacker could potentially exploit this vulnerability to achieve remote execution. The vulnerability is assigned a CVSS v3.1 base score of 7.8.\n\n## Recommendation\nThe availability of a fix is currently unknown; verify the installed version against current vendor guidance to determine applicability.",
+      "published": "2026-12-02T21:59:25.000Z",
+      "object_refs": [
+        "attack-pattern--f0d59d2a-1a46-508a-afde-4e90b0f822b3",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f50fb3f1-d826-53f9-8674-2477b584daeb",
+        "vulnerability--9828dc37-aae4-56b8-82b5-ea01e229d54a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-dell-secure-connect-gateway-cve-2026-80451",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-dell-secure-connect-gateway-cve-2026-80451/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-80451"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80451"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-dell-secure-connect-gateway-cve-2026-80451",
+      "x_craftedsignal_event_id": "brief-2026-12-02-dell-secure-connect-gateway-cve-2026-80451",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-dell-secure-connect-gateway-cve-2026-80451/",
+      "x_craftedsignal_activity_at": "2026-12-02T21:59:25.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_epss_max": 0.00288,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--a8ea810c-83b2-5c19-85e1-93095a6f12f1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T11:26:21.000Z",
@@ -42566,6 +42634,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-139706",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139706"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--9828dc37-aae4-56b8-82b5-ea01e229d54a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-80451",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-80451",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80451"
         }
       ]
     },
