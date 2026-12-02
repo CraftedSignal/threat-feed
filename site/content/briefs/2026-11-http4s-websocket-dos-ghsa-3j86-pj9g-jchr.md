@@ -1,12 +1,28 @@
 ---
 brief_id: brief-2026-11-30-http4s-websocket-dos-ghsa-3j86-pj9g-jchr
 event_id: brief-2026-11-30-http4s-websocket-dos-ghsa-3j86-pj9g-jchr
-revision: 1
-activity_at: "2026-11-30T18:28:05Z"
+revision: 2
+activity_at: "2026-12-02T21:31:17Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-02T21:31:17Z"
+    checksum: sha256:897750bd7eef1cead1528f87b274ae745a7a859ef75b4a7e1d763a63b2797cb2
+    summary: poc_available
+    changed_fields:
+      - cve_verification
+      - cves
+      - has_poc
+      - lastmod
+      - poc_references
+      - references
+      - updates
+    source_urls:
+      - https://sploitus.com/exploit?id=1896F8D8-837A-58EF-9C24-274ED77B39CB&utm_source=rss&utm_medium=rss
 title: 'http4s: WebSocket decoder denial of service (CVE-2026-69210)'
 slug: 2026-11-http4s-websocket-dos-ghsa-3j86-pj9g-jchr
 description: A vulnerability in the http4s WebSocket decoder allows remote attackers to trigger an infinite loop and unbounded memory growth by sending a frame with a negative payload length, resulting in a denial of service.
 date: "2026-11-30T18:28:05Z"
+lastmod: "2026-12-02T21:29:36Z"
 type: advisory
 types:
   - advisory
@@ -21,6 +37,9 @@ source_assessment:
   likelihood: likely
 qa_status:
   verdict: pass
+has_poc: true
+poc_references:
+  - https://sploitus.com/exploit?id=1896F8D8-837A-58EF-9C24-274ED77B39CB&utm_source=rss&utm_medium=rss
 vendors:
   - http4s
 products:
@@ -32,14 +51,20 @@ mitre_ttps:
     technique_id: T1499
     technique_name: Endpoint Denial of Service
     evidence: A remote client that completes a WebSocket handshake through an Ember server can send such a frame, causing the decoder to return an empty frame without advancing its input. The decode loop then runs indefinitely, pins a worker at full CPU, and grows an ArrayBuffer without bound, resulting in denial of service.
+cve_verification:
+  CVE-2026-69210:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-02T21:29:36.275093393Z
 cves:
   - id: CVE-2026-69210
     cvss: 7.5
-    epss: 0.0063
+    epss: 0.00466
     kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-3j86-pj9g-jchr
   - https://cveawg.mitre.org/api/cve/CVE-2026-69210
+  - https://sploitus.com/exploit?id=1896F8D8-837A-58EF-9C24-274ED77B39CB&utm_source=rss&utm_medium=rss
 action_plan:
   priority: elevated
   hunt_leads:
@@ -59,6 +84,14 @@ action_plan:
       evidence: This issue is fixed in versions 0.23.35 and 1.0.0-M47.
   gaps:
     - No specific WAF or signature-based detection exists for this low-level frame manipulation; upgrading the application library is the primary defense.
+updates:
+  - at: "2026-12-02T21:29:36Z"
+    level: L2
+    summary: poc_available
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=1896F8D8-837A-58EF-9C24-274ED77B39CB&utm_source=rss&utm_medium=rss
 ---
 
 ## Overview

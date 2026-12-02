@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--e3e575d9-6446-5794-a1b4-8544efaa8e8c",
+  "id": "bundle--a60636b2-8196-52d7-8687-6aede6ecfd91",
   "objects": [
     {
       "type": "attack-pattern",
@@ -12602,17 +12602,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--32c748a3-ced8-5ed7-866e-9b31171b8455",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--b792abd1-472d-5335-bf21-07cf3e747595",
-      "target_ref": "vulnerability--7bc12ad1-4df4-557e-8944-59c174ebadbb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--32cb8417-882b-5ae9-8f2f-34c8fdedb843",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -14644,17 +14633,6 @@
       "relationship_type": "has",
       "source_ref": "software--56af1d29-e64f-5d52-8eb9-b2d2b20c5124",
       "target_ref": "vulnerability--d31c6543-fc20-5e0e-9e1c-0c6b66e7631c"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--3fdb35a5-7c4a-56d9-b6ac-833755823f34",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--1178f616-d078-55d5-8c94-0698a74abf53",
-      "target_ref": "vulnerability--4bb7811f-8dc6-585e-9fc3-dd5a235758e1"
     },
     {
       "type": "relationship",
@@ -21717,17 +21695,6 @@
       "relationship_type": "has",
       "source_ref": "software--24bae4d7-b92c-57cd-a2d8-f5f975eabc9b",
       "target_ref": "vulnerability--62b90ecb-68ff-5b5f-bfcf-9699926fe72c"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--6fc4083c-d59a-59b2-b0be-4ff2f7938d7e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-03T21:23:14.000Z",
-      "modified": "2026-09-03T21:23:14.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--f8ce1f33-4e32-5bc8-8d25-6a140d3604ad",
-      "target_ref": "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653"
     },
     {
       "type": "relationship",
@@ -72246,51 +72213,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--7a3259a9-d6e3-5851-8a81-33dd2d9317c1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-03T21:23:03.000Z",
-      "modified": "2026-09-03T21:23:03.000Z",
-      "name": "Denial of Service in parsedmarc via Unbounded Attachment Decompression",
-      "description": "## Overview\n\nThe parsedmarc library, a utility used for parsing DMARC reports, contains a critical vulnerability (CVE-2026-82520) in versions prior to 11.0.1. The vulnerability stems from the library performing a single, unbounded read when decompressing gzip and ZIP email attachments. Because parsedmarc is designed to automatically ingest and process emails from monitored mailboxes without user interaction, an unauthenticated remote attacker can exploit this behavior by sending a specially crafted, highly compressed attachment.\n\nWhen parsedmarc attempts to decompress the malicious payload, it allocates memory proportional to the potential uncompressed size of the data. By providing a 'zip bomb' or similar high-compression ratio file, an attacker forces the application to consume excessive system memory, resulting in process crashes or total exhaustion of host RAM. This vulnerability is particularly dangerous due to the automated nature of the software, which facilitates unauthenticated remote exploitation without requiring any victim action beyond the delivery of the email to the monitored inbox.\n\n## Impact\n\nSuccessful exploitation results in an immediate denial-of-service condition for the affected parsedmarc instance. Organizations relying on this tool for DMARC report processing will experience a loss of visibility into email authentication compliance and potential system instability for the host running the software. If the process is running on shared infrastructure, the memory exhaustion could impact other services co-located on the same host.\n\n## Recommendation\n\n1. Upgrade all instances of parsedmarc to version 11.0.1 or later to implement size limits on decompression.\n2. Implement strict incoming email attachment size and content filtering at the Mail Transfer Agent (MTA) level to prevent highly compressed files from reaching the parsedmarc ingest mailbox.\n3. Monitor system memory usage for the process handling parsedmarc execution to identify potential crash loops or anomalous spikes.\n",
-      "published": "2026-09-03T21:23:03.000Z",
-      "labels": [
-        "denial-of-service",
-        "email-security",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--b792abd1-472d-5335-bf21-07cf3e747595",
-        "vulnerability--7bc12ad1-4df4-557e-8944-59c174ebadbb"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-03-parsedmarc-dos",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-parsedmarc-dos/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82520"
-        }
-      ],
-      "confidence": 40,
-      "x_craftedsignal_brief_id": "brief-2026-09-03-parsedmarc-dos",
-      "x_craftedsignal_event_id": "brief-2026-09-03-parsedmarc-dos",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-parsedmarc-dos/",
-      "x_craftedsignal_activity_at": "2026-09-03T21:23:03.000Z",
-      "x_craftedsignal_severity": "low",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--7a51260a-bbf4-567f-ae3a-507949d759dd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-29T16:18:29.000Z",
@@ -103400,52 +103322,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--f8ce1f33-4e32-5bc8-8d25-6a140d3604ad",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-03T21:23:14.000Z",
-      "modified": "2026-09-03T21:23:14.000Z",
-      "name": "Hardcoded Credentials in IBM Netezza Software",
-      "description": "## Overview\n\nIBM Netezza Software versions 11.3.0.3 through Interim Fix 002 contain hardcoded credentials within the application source code. This vulnerability, identified as CVE-2026-8862, allows an unauthenticated attacker to gain unauthorized access to the container registry associated with the Netezza environment. By leveraging these static, hardcoded credentials, an adversary can pull private container images. The exposure of these images presents a significant risk, as it may reveal proprietary source code, internal configuration details, environment secrets, and architectural information that could facilitate further exploitation of the Netezza platform or the surrounding infrastructure.\n\n## Impact\n\nSuccessful exploitation allows unauthorized third parties to access sensitive, private container images. This can lead to the exfiltration of intellectual property and provide attackers with the necessary intelligence to identify additional vulnerabilities or compromise the integrity of the organization's containerized Netezza environment.\n\n## Recommendation\n\n1. Identify all instances of IBM Netezza Software 11.3.0.3 through 11.3.0.3 Interim Fix 002 within the environment.\n2. Apply the latest security patches provided by IBM to remediate CVE-2026-8862.\n3. Rotate all credentials associated with the container registry if it is suspected that the hardcoded credentials have been accessed or if the software was deployed in an insecure environment.\n4. Audit container registry access logs for anomalous authentication attempts or image pull activities originating from unauthorized sources.\n",
-      "published": "2026-09-03T21:23:14.000Z",
-      "labels": [
-        "cve-2026-8862",
-        "ibm",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--1178f616-d078-55d5-8c94-0698a74abf53",
-        "vulnerability--4bb7811f-8dc6-585e-9fc3-dd5a235758e1"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-03-ibm-netezza-hardcoded-creds",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-ibm-netezza-hardcoded-creds/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-8862"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-03-ibm-netezza-hardcoded-creds",
-      "x_craftedsignal_event_id": "brief-2026-09-03-ibm-netezza-hardcoded-creds",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-ibm-netezza-hardcoded-creds/",
-      "x_craftedsignal_activity_at": "2026-09-03T21:23:14.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--f90561ad-4504-5f69-aa62-823f864ce59d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-09T12:49:50.000Z",
@@ -106062,13 +105938,6 @@
       "id": "software--11300e30-2aa9-59c6-8a1f-6b6ab241de21",
       "name": "Azure Kubernetes Service (AKS)",
       "vendor": "Microsoft"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--1178f616-d078-55d5-8c94-0698a74abf53",
-      "name": "Netezza Software (11.3.0.3 through 11.3.0.3 Interim Fix 002)",
-      "vendor": "IBM"
     },
     {
       "type": "software",
@@ -113174,13 +113043,6 @@
       "id": "software--b78d907e-20f8-5190-8c00-4cf117d8654b",
       "name": "Task Management System In PHP (1.0)",
       "vendor": "code-projects"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--b792abd1-472d-5335-bf21-07cf3e747595",
-      "name": "parsedmarc (\u003c 11.0.1)",
-      "vendor": "parsedmarc"
     },
     {
       "type": "software",
@@ -122348,22 +122210,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--4bb7811f-8dc6-585e-9fc3-dd5a235758e1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-8862",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-8862",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-8862"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--4be8ece1-c972-5e6d-9e31-c7379cf64a42",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -125926,22 +125772,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-96271",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96271"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--7bc12ad1-4df4-557e-8944-59c174ebadbb",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-82520",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-82520",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82520"
         }
       ]
     },

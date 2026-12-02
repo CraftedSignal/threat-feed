@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--92e0ad11-aa4c-538f-8b7a-e287ba6aa29b",
+  "id": "bundle--70940ebb-32f4-5a84-987c-0512f1182ebb",
   "objects": [
     {
       "type": "attack-pattern",
@@ -13288,7 +13288,7 @@
       "id": "relationship--067f8354-f6df-5583-9952-7478a1bf64c7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-30T18:28:05.000Z",
-      "modified": "2026-11-30T18:28:05.000Z",
+      "modified": "2026-12-02T21:31:17.000Z",
       "relationship_type": "uses",
       "source_ref": "report--07e5d1ea-ee37-5e16-a078-c010fd3dc293",
       "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
@@ -54285,7 +54285,7 @@
       "id": "relationship--4119f4b2-b9c2-5afa-8efb-219b6dd68a3a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T21:25:34.000Z",
-      "modified": "2026-11-20T21:25:34.000Z",
+      "modified": "2026-12-02T21:31:17.000Z",
       "relationship_type": "uses",
       "source_ref": "report--9dcba769-5a10-5ce7-aa8b-812cc8c3de40",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -94270,7 +94270,7 @@
       "id": "relationship--795e3f78-913a-5d70-a06f-ac0c2c57422e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T21:26:31.000Z",
-      "modified": "2026-11-20T21:26:31.000Z",
+      "modified": "2026-12-02T21:31:17.000Z",
       "relationship_type": "uses",
       "source_ref": "report--1d5d13cb-ed87-5bc8-b8de-4491e2d78c64",
       "target_ref": "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a"
@@ -119361,7 +119361,7 @@
       "id": "relationship--9df20d6b-c14f-5d10-8005-603df385efaf",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T21:26:31.000Z",
-      "modified": "2026-11-20T21:26:31.000Z",
+      "modified": "2026-12-02T21:31:17.000Z",
       "relationship_type": "uses",
       "source_ref": "report--1d5d13cb-ed87-5bc8-b8de-4491e2d78c64",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -193310,7 +193310,7 @@
       "id": "report--07e5d1ea-ee37-5e16-a078-c010fd3dc293",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-30T18:28:05.000Z",
-      "modified": "2026-11-30T18:28:05.000Z",
+      "modified": "2026-12-02T21:31:17.000Z",
       "name": "http4s: WebSocket decoder denial of service (CVE-2026-69210)",
       "description": "## Overview\n\nHttp4s, a Scala interface for HTTP services, contains a vulnerability in the `FrameTranscoder.bodyLength` component that impacts servers using `http4s-ember-server`. The decoder incorrectly permits negative 64-bit payload lengths, which causes the decoder to return an empty frame without advancing the input buffer. This behavior initiates an uninterruptible infinite decode loop, leading to sustained 100% CPU utilization on a worker thread and unbounded growth of an `ArrayBuffer`.\n\n## Impact\n\nSuccessful exploitation results in a denial of service. A single crafted WebSocket frame can cause a worker thread to pin at 100% CPU usage and lead to memory exhaustion via uncontrolled `ArrayBuffer` expansion.\n\n## Recommendation\n\nUpgrade to the fixed versions for your respective branch to mitigate the vulnerability:\n- For the 0.23.x branch: Upgrade `http4s-core` to 0.23.35 or later.\n- For the 1.0.x branch: Upgrade `http4s-core` to 1.0.0-M47 or later.",
       "published": "2026-11-30T18:28:05.000Z",
@@ -193334,21 +193334,25 @@
         {
           "source_name": "reference",
           "url": "https://github.com/advisories/GHSA-3j86-pj9g-jchr"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=1896F8D8-837A-58EF-9C24-274ED77B39CB\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 40,
       "x_craftedsignal_brief_id": "brief-2026-11-30-http4s-websocket-dos-ghsa-3j86-pj9g-jchr",
       "x_craftedsignal_event_id": "brief-2026-11-30-http4s-websocket-dos-ghsa-3j86-pj9g-jchr",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-http4s-websocket-dos-ghsa-3j86-pj9g-jchr/",
-      "x_craftedsignal_activity_at": "2026-11-30T18:28:05.000Z",
+      "x_craftedsignal_activity_at": "2026-12-02T21:31:17.000Z",
       "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_epss_max": 0.0063,
+      "x_craftedsignal_epss_max": 0.00466,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -210385,7 +210389,7 @@
       "id": "report--1d5d13cb-ed87-5bc8-b8de-4491e2d78c64",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T21:26:31.000Z",
-      "modified": "2026-11-20T21:26:31.000Z",
+      "modified": "2026-12-02T21:31:17.000Z",
       "name": "NukeViet CMS: Cross-site scripting (CVE-2026-94598)",
       "description": "## Overview\nNukeViet CMS is vulnerable to a stored cross-site scripting (XSS) attack due to improper input sanitization within the `NukeViet\\Core\\Request::filterTags()` method. An attacker can inject the application's internal sanitizer markers (`{@[, ]@}, [@{, and }@]`) into the `srcdoc` attribute of an `iframe` element by using HTML entity encoding for square brackets. The system recursively decodes these entities, incorrectly validating the forged markers, and subsequently renders them as executable markup. Because the `iframe` is unsandboxed and shares the parent's origin, this allows attackers to execute arbitrary JavaScript within a viewer's session via persistent inputs, including contact messages, user comments, or submitted articles.\n\n## Impact\nSuccessful exploitation allows an attacker to execute arbitrary JavaScript in the browser context of users viewing malicious content, potentially leading to unauthorized actions performed on behalf of the user or session hijacking.\n\n## Recommendation\nUpgrade NukeViet CMS to versions 4.5.12 or 4.6.02, which address the recursive filtering issue.",
       "published": "2026-11-20T21:26:31.000Z",
@@ -210410,20 +210414,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94598"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=E1E6C356-1CFA-515C-A879-60CBD828ECF7\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-20-nukeviet-xss-cve-2026-94598",
       "x_craftedsignal_event_id": "brief-2026-11-20-nukeviet-xss-cve-2026-94598",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-nukeviet-xss-cve-2026-94598/",
-      "x_craftedsignal_activity_at": "2026-11-20T21:26:31.000Z",
+      "x_craftedsignal_activity_at": "2026-12-02T21:31:17.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.2,
+      "x_craftedsignal_epss_max": 0.00609,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -313748,7 +313757,7 @@
       "id": "report--9dcba769-5a10-5ce7-aa8b-812cc8c3de40",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T21:25:34.000Z",
-      "modified": "2026-11-20T21:25:34.000Z",
+      "modified": "2026-12-02T21:31:17.000Z",
       "name": "NukeViet CMS Server-Side Request Forgery (CVE-2026-94561)",
       "description": "## Overview\nNukeViet CMS version 4.6.00 is susceptible to a server-side request forgery (SSRF) vulnerability. An unauthenticated attacker can place the configured domain in the X-Forwarded-Host header while choosing a different destination in the ordinary Host header. The set_ini_file() function in includes/ini.php constructs an outbound cURL request from the separately retained NV_SERVER_NAME before the ordinary host is rejected. Redirect following can carry the blind request to an attacker-selected private host, port, and path, enabling interaction with internal HTTP endpoints.\n\n## Impact\nSuccessful exploitation allows an unauthenticated attacker to invoke internal HTTP endpoints reachable by the CMS server. The CVSS vector for this vulnerability is CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N.\n\n## Recommendation\nThis issue is fixed in NukeViet CMS version 4.6.01.",
       "published": "2026-11-20T21:25:34.000Z",
@@ -313771,20 +313780,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94561"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=233BBE9C-ABF3-506E-9FB2-021CC67E295E\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-20-nukeviet-ssrf-cve-2026-94561",
       "x_craftedsignal_event_id": "brief-2026-11-20-nukeviet-ssrf-cve-2026-94561",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-nukeviet-ssrf-cve-2026-94561/",
-      "x_craftedsignal_activity_at": "2026-11-20T21:25:34.000Z",
+      "x_craftedsignal_activity_at": "2026-12-02T21:31:17.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.00558,
       "x_craftedsignal_kev_status": "false"
     },
     {
