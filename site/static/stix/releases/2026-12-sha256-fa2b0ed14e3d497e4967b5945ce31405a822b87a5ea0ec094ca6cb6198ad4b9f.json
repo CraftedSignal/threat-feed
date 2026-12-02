@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--211a1760-83eb-53cb-8cfd-c02a6d5aab24",
+  "id": "bundle--3c29173d-eafe-52d8-bc50-ae93b6cdda3d",
   "objects": [
     {
       "type": "attack-pattern",
@@ -4479,6 +4479,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--b27d3107-9afa-539a-a368-e1872ade23b4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T02:21:27.000Z",
+      "modified": "2026-12-02T02:21:27.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--fb01e97c-6b5f-52ec-8574-176610fbcb19",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--b2b6e393-57d7-5cdb-946e-2ec7f7447419",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -4508,6 +4519,17 @@
       "relationship_type": "has",
       "source_ref": "software--2b5e7b3d-f055-5a0a-abfe-9d67a46fdc69",
       "target_ref": "vulnerability--b4e9df30-6889-50e3-82a0-6d6afb960151"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b33c3dde-338b-5940-ba32-0f92338f35c5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--9ce5d1da-0868-5066-8213-3fc0b73d0882",
+      "target_ref": "vulnerability--e748bab2-6c9b-5a0e-ab32-7377e1f9512b"
     },
     {
       "type": "relationship",
@@ -18043,6 +18065,61 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--fb01e97c-6b5f-52ec-8574-176610fbcb19",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T02:21:27.000Z",
+      "modified": "2026-12-02T02:21:27.000Z",
+      "name": "Microvirt MEmu: Remote code execution via OS command injection (CVE-2019-14514)",
+      "description": "## Overview\n\nMicrovirt MEmu versions prior to 7.0.2 are vulnerable to an OS command injection flaw (CVE-2019-14514) within the proprietary `/system/bin/systemd` binary. This binary runs with root privileges on the emulated Android system and listens on TCP port 21509. An unauthenticated remote attacker can send a crafted message beginning with `installer:uninstall` followed by shell metacharacters to this port. The input is concatenated directly into a system() call, allowing for the execution of arbitrary shell commands with root privileges.\n\n## Impact\n\nSuccessful exploitation grants an attacker full command execution with root privileges on the emulated Android system. CVSS 3.0 severity is 10.0 (Critical) due to the lack of required authentication, low attack complexity, and high impact on confidentiality, integrity, and availability.\n\n## Recommendation\n\nUpgrade all installations of Microvirt MEmu to version 7.0.2 or later immediately to address this vulnerability.",
+      "published": "2026-12-02T02:21:27.000Z",
+      "labels": [
+        "command-injection",
+        "cve-2019-14514",
+        "rce"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--9ce5d1da-0868-5066-8213-3fc0b73d0882",
+        "vulnerability--e748bab2-6c9b-5a0e-ab32-7377e1f9512b"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-cve-2019-14514",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-cve-2019-14514/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2019-14514"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-SEQRED-S-A-CVE-2019-14514"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-SEQRED-S-A-CVE-2019-14514\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-cve-2019-14514",
+      "x_craftedsignal_event_id": "brief-2026-12-02-cve-2019-14514",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-cve-2019-14514/",
+      "x_craftedsignal_activity_at": "2026-12-02T02:21:27.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.07009,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--fb44fdfd-57b4-5c4c-a6d6-28a8439bb41b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:06:36.000Z",
@@ -19273,6 +19350,13 @@
       "id": "software--9b45f19e-8bc0-5517-a85e-33a4a85181e1",
       "name": "Apache Struts (7.0.0 through 7.4.0)",
       "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--9ce5d1da-0868-5066-8213-3fc0b73d0882",
+      "name": "MEmu (\u003c 7.0.2)",
+      "vendor": "Microvirt"
     },
     {
       "type": "software",
@@ -23876,6 +23960,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-139598",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139598"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e748bab2-6c9b-5a0e-ab32-7377e1f9512b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2019-14514",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2019-14514",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-14514"
         }
       ]
     },
