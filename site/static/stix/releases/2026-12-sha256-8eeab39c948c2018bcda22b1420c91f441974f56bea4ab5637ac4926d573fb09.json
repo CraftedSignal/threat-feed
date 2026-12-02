@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--77204bc1-ba9b-57b2-b453-023f69b1166f",
+  "id": "bundle--b291be2f-db37-5846-8e97-5fbf2046de61",
   "objects": [
     {
       "type": "attack-pattern",
@@ -4692,6 +4692,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--568d0f1e-6dda-5a0a-b51b-09a0aacf0604",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--aee71c21-c284-5b12-ab99-4efb216d24a1",
+      "target_ref": "vulnerability--a932e542-cd06-522b-8b40-847a4c4e2479"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5696aa90-6135-5842-8d3d-9827f04ef8bf",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T18:12:13.000Z",
@@ -6206,6 +6217,17 @@
       "relationship_type": "has",
       "source_ref": "software--fda99de2-d856-5605-8f06-9b93dc8ca933",
       "target_ref": "vulnerability--be307736-1013-5f52-844b-59a26f3c76e4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7777a8fb-1d3e-5448-a6a4-cea6af983cb0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T21:54:42.000Z",
+      "modified": "2026-12-02T21:54:42.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--dfc80018-71a5-56c2-8cb0-a3ae03374766",
+      "target_ref": "attack-pattern--d1ed5799-980b-5d2c-bc5a-beb8d47d4d92"
     },
     {
       "type": "relationship",
@@ -9070,6 +9092,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--ba8e88a2-66aa-5fe4-bd4c-d56a6c5ca4d6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T21:54:34.000Z",
+      "modified": "2026-12-02T21:54:34.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--11e22356-f75d-55c0-b461-d56fe4858032",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--baa308fa-ad5f-5468-a65b-91637983bc8a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -9528,6 +9561,17 @@
       "relationship_type": "uses",
       "source_ref": "report--f9ce996f-a70f-5c16-85f5-9c1d7053cffd",
       "target_ref": "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c503646f-29d4-5526-b027-ad89dab0f84b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2710a487-8cac-5a46-bb1c-780d04bddf33",
+      "target_ref": "vulnerability--07094bc8-84c4-5c5f-9a06-254aab646484"
     },
     {
       "type": "relationship",
@@ -13209,6 +13253,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.4,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--11e22356-f75d-55c0-b461-d56fe4858032",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T21:54:34.000Z",
+      "modified": "2026-12-02T21:54:34.000Z",
+      "name": "Vapor JWTKit: Denial of service via integer parsing (CVE-2026-142550)",
+      "description": "## Overview\nVapor JWTKit, a Swift library for signing and verifying JSON Web Tokens, contains an integer conversion vulnerability. The issue arises in the header parsing logic when the library decodes JSON numbers as Double and attempts to cast them to Int without range verification. An unauthenticated remote attacker can trigger this vulnerability by providing a JWT with an extremely large integral value in the header. This action causes a Swift runtime trap, resulting in an application crash.\n\n## Impact\nThe vulnerability allows for a remote, unauthenticated denial-of-service (DoS) attack, as the application crashes upon encountering the malformed header before verifying the token's signature.\n\n## Recommendation\n- Upgrade the Vapor JWTKit library to version 5.8.0 or later to ensure proper handling of header integer values.\n- Audit all application entry points that process JWTs using vulnerable versions of JWTKit to identify potential crash vectors.",
+      "published": "2026-12-02T21:54:34.000Z",
+      "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2710a487-8cac-5a46-bb1c-780d04bddf33",
+        "vulnerability--07094bc8-84c4-5c5f-9a06-254aab646484"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-jwtkit-denial-of-service-cve-2026-142550",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-jwtkit-denial-of-service-cve-2026-142550/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142550"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142550"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-jwtkit-denial-of-service-cve-2026-142550",
+      "x_craftedsignal_event_id": "brief-2026-12-02-jwtkit-denial-of-service-cve-2026-142550",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-jwtkit-denial-of-service-cve-2026-142550/",
+      "x_craftedsignal_activity_at": "2026-12-02T21:54:34.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -20290,37 +20379,46 @@
       "id": "report--69385bf0-5595-5820-9f69-1d6d425205be",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T15:36:25.000Z",
-      "modified": "2026-12-02T21:18:58.000Z",
+      "modified": "2026-12-02T21:56:15.000Z",
       "name": "Oracle Security Updates - December 2026",
-      "description": "## Overview\n\nThis roundup covers 46 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Database Server, GraalVM, GraalVM for JDK, HCM Common Architecture, Java SE, MySQL Cluster, Oracle E-Business Suite, PeopleSoft Enterprise FIN Common Objects Argentina, VM VirtualBox, ZFS Storage Appliance Kit.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-101602](#cve-2026-101602) | Agile Product Lifecycle Management for Process (6.2.4) | High | 8.0 | 0.36% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101602) (authoritative) |\n| [CVE-2026-101719](#cve-2026-101719) | Agile PLM (9.3.6) | High | 7.5 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101719) (authoritative) |\n| [CVE-2026-101739](#cve-2026-101739) | Agile Engineering Data Management (6.2.1.0) | High | 7.0 | 0.14% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101739) (authoritative) |\n| [CVE-2026-101744](#cve-2026-101744) | Agile Engineering Data Management (6.2.1.0) | High | 8.4 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101744) (authoritative) |\n| [CVE-2026-101746](#cve-2026-101746) | Agile Engineering Data Management (6.2.1) | High | 7.3 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101746) (authoritative) |\n| [CVE-2026-91512](#cve-2026-91512) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91512) (authoritative) |\n| [CVE-2026-91520](#cve-2026-91520) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91520) (authoritative) |\n| [CVE-2026-91521](#cve-2026-91521) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91521) (authoritative) |\n| [CVE-2026-91550](#cve-2026-91550) | Agile Product Lifecycle Management for Process (6.2.4) | High | 8.8 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91550) (authoritative) |\n| [CVE-2026-91573](#cve-2026-91573) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91573) (authoritative) |\n| [CVE-2026-91623](#cve-2026-91623) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91623) (authoritative) |\n| [CVE-2026-91625](#cve-2026-91625) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91625) (authoritative) |\n| [CVE-2026-91415](#cve-2026-91415) | Java SE (8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27) | High | 7.0 | 0.24% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91415) (authoritative) |\n| [CVE-2026-91579](#cve-2026-91579) | n/a | High | 8.8 | 0.22% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91579) (authoritative) |\n| [CVE-2026-91608](#cve-2026-91608) | n/a | High | 7.5 | 0.42% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91608) (authoritative) |\n| [CVE-2026-101735](#cve-2026-101735) | n/a | High | 7.1 | 0.30% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101735) (authoritative) |\n| [CVE-2026-101736](#cve-2026-101736) | n/a | High | 7.4 | 0.36% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101736) (authoritative) |\n| [CVE-2026-101757](#cve-2026-101757) | Oracle E-Business Suite (Application Object Library 12.2.3-12.2.15) | High | 7.8 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101757) (authoritative) |\n| [CVE-2026-101768](#cve-2026-101768) | n/a | High | 8.1 | 0.45% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101768) (authoritative) |\n| [CVE-2026-91563](#cve-2026-91563) | n/a | High | 8.8 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91563) (authoritative) |\n| [CVE-2026-91568](#cve-2026-91568) | n/a | High | 7.7 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91568) (authoritative) |\n| [CVE-2026-91604](#cve-2026-91604) | Agile Product Lifecycle Management for Process (6.2.4) | High | 7.5 | 0.30% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91604) (authoritative) |\n| [CVE-2026-83357](#cve-2026-83357) | GraalVM for JDK (17: 23.0.13.1) | High | 8.1 | 0.38% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83357) (authoritative) |\n| [CVE-2026-83368](#cve-2026-83368) | GraalVM for JDK (17: 23.0.13.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83368) (authoritative) |\n| [CVE-2026-87286](#cve-2026-87286) | GraalVM (25.0.4.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87286) (authoritative) |\n| [CVE-2026-87287](#cve-2026-87287) | GraalVM (25.0.4.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87287) (authoritative) |\n| [CVE-2026-87288](#cve-2026-87288) | GraalVM (25.0.4.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87288) (authoritative) |\n| [CVE-2026-83408](#cve-2026-83408) | GraalVM (25.0.4.1) | High | 8.1 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83408) (authoritative) |\n| [CVE-2026-87165](#cve-2026-87165) | n/a | High | 8.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87165) (authoritative) |\n| [CVE-2026-87259](#cve-2026-87259) | n/a | High | 8.4 | 0.13% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87259) (authoritative) |\n| [CVE-2026-87260](#cve-2026-87260) | Agile Engineering Data Management (6.2.1.0) | High | 7.3 | 0.23% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87260) (authoritative) |\n| [CVE-2026-87261](#cve-2026-87261) | Agile Engineering Data Management (6.2.1.0) | High | 7.3 | 0.13% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87261) (authoritative) |\n| [CVE-2026-87262](#cve-2026-87262) | Agile Engineering Data Management (6.2.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87262) (authoritative) |\n| [CVE-2026-91499](#cve-2026-91499) | Database Server (23.4.0-23.26.3) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91499) (authoritative) |\n| [CVE-2026-91503](#cve-2026-91503) | Database Server (19.3-19.32, 21.3-21.23, 23.4.0-23.26.3) | High | 8.1 | 0.25% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91503) (authoritative) |\n| [CVE-2026-91515](#cve-2026-91515) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91515) (authoritative) |\n| [CVE-2026-91517](#cve-2026-91517) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91517) (authoritative) |\n| [CVE-2026-91527](#cve-2026-91527) | ZFS Storage Appliance Kit (8.8) | High | 8.8 | 0.39% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91527) (authoritative) |\n| [CVE-2026-83333](#cve-2026-83333) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83333) (authoritative) |\n| [CVE-2026-83349](#cve-2026-83349) | n/a | High | 7.5 | 0.44% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83349) (authoritative) |\n| [CVE-2026-83350](#cve-2026-83350) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83350) (authoritative) |\n| [CVE-2026-101826](#cve-2026-101826) | HCM Common Architecture (12.2.3-12.2.15) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101826) (authoritative) |\n| [CVE-2026-101827](#cve-2026-101827) | Oracle E-Business Suite (12.2.3-12.2.15) | High | 7.1 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101827) (authoritative) |\n| [CVE-2026-91465](#cve-2026-91465) | PeopleSoft Enterprise FIN Common Objects Argentina (9.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91465) (authoritative) |\n| [CVE-2026-101769](#cve-2026-101769) | MySQL Cluster (26.7.0-26.7.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101769) (authoritative) |\n| [CVE-2026-87322](#cve-2026-87322) | VM VirtualBox (7.2.20) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87322) (authoritative) |\n\n\n## By product\n\n- **Agile Engineering Data Management**: [CVE-2026-101739](#cve-2026-101739), [CVE-2026-101744](#cve-2026-101744), [CVE-2026-101746](#cve-2026-101746), [CVE-2026-87260](#cve-2026-87260), [CVE-2026-87261](#cve-2026-87261), [CVE-2026-87262](#cve-2026-87262)\n- **Agile Product Lifecycle Management for Process**: [CVE-2026-101602](#cve-2026-101602), [CVE-2026-91512](#cve-2026-91512), [CVE-2026-91520](#cve-2026-91520), [CVE-2026-91521](#cve-2026-91521), [CVE-2026-91550](#cve-2026-91550), [CVE-2026-91573](#cve-2026-91573), [CVE-2026-91623](#cve-2026-91623), [CVE-2026-91625](#cve-2026-91625), [CVE-2026-91604](#cve-2026-91604), [CVE-2026-91515](#cve-2026-91515)\n- **Database Server**: [CVE-2026-91499](#cve-2026-91499), [CVE-2026-91503](#cve-2026-91503)\n- **GraalVM**: [CVE-2026-87286](#cve-2026-87286), [CVE-2026-87287](#cve-2026-87287), [CVE-2026-87288](#cve-2026-87288), [CVE-2026-83408](#cve-2026-83408)\n- **GraalVM for JDK**: [CVE-2026-83357](#cve-2026-83357), [CVE-2026-83368](#cve-2026-83368)\n- **Oracle E-Business Suite**: [CVE-2026-101757](#cve-2026-101757), [CVE-2026-101827](#cve-2026-101827)\n\n## Recommendation\n\nReview affected products and apply Oracle's December 2026 security updates.\n\n## CVE-2026-101602\n\nOracle Agile Product Lifecycle Management for Process, specifically the Product Quality Management component in version 6.2.4, contains a vulnerability reachable via HTTP. A low-privileged attacker with network access can leverage this flaw to gain full control over the application, though successful exploitation requires human interaction from another user.\n\nAffected products:\n- Agile Product Lifecycle Management for Process (6.2.4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101602\n\n## CVE-2026-101719\n\nOracle Agile PLM version 9.3.6 contains a vulnerability in the Application Server component that can be exploited by an unauthenticated remote attacker via HTTP. Successful exploitation requires user interaction and could lead to a full takeover of the application. The vulnerability is rated with a CVSS base score of 7.5.\n\nAffected products:\n- Agile PLM (9.3.6)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101719\n\n## CVE-2026-101739\n\nA vulnerability in the Engineering Communication Interface component of Oracle Agile Engineering Data Management version 6.2.1.0 allows a low-privileged, authenticated attacker with local access to the infrastructure to compromise the application. Successful exploitation results in full takeover of the system.\n\nAffected products:\n- Agile Engineering Data Management (6.2.1.0)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101739\n\n## CVE-2026-101744\n\nOracle Agile Engineering Data Management version 6.2.1.0 contains a vulnerability in the Engineering Communication Interface that allows a low-privileged network attacker to compromise the application via HTTP. The vulnerability has a high CVSS score of 8.4 and supports scope change, potentially impacting related products. Successful exploitation grants attackers unauthorized access to modify, delete, or exfiltrate critical data, and allows for partial denial-of-service conditions.\n\nAffected products:\n- Agile Engineering Data Management (6.2.1.0)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101744\n\n## CVE-2026-101746\n\nCVE-2026-101746 is a vulnerability in the Oracle Agile Engineering Data Management installation component (version 6.2.1). The vulnerability is exploitable by an unauthenticated attacker with access to the local physical communication segment. A successful exploit requires human interaction and allows the attacker to gain unauthorized access to or modify critical data within the application.\n\nAffected products:\n- Agile Engineering Data Management (6.2.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101746\n\n## CVE-2026-91512\n\nCVE-2026-91512 is a high-severity vulnerability in the Product Quality Management component of Oracle Agile Product Lifecycle Management for Process version 6.2.4. A high-privileged attacker with network access can leverage this vulnerability via HTTP to achieve full system takeover, resulting in complete loss of confidentiality, integrity, and availability.\n\nAffected products:\n- Agile Product Lifecycle Management for Process (6.2.4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91512\n\n## CVE-2026-91520\n\nOracle Agile Product Lifecycle Management for Process version 6.2.4 contains a vulnerability in the Product Quality Management component that allows a low-privileged attacker with network access to achieve a full system compromise via HTTP. The vulnerability is rated with a CVSS 3.1 score of 8.8, indicating significant impact on confidentiality, integrity, and availability.\n\nAffected products:\n- Agile Product Lifecycle Management for Process (6.2.4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91520\n\n## CVE-2026-91521\n\nCVE-2026-91521 is a high-severity vulnerability in the Product Quality Management component of Oracle Agile Product Lifecycle Management for Process version 6.2.4. A low-privileged attacker with network access can exploit this via HTTP to achieve full system compromise (takeover) of the affected application. The vulnerability impacts confidentiality, integrity, and availability.\n\nAffected products:\n- Agile Product Lifecycle Management for Process (6.2.4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91521\n\n## CVE-2026-91550\n\nOracle Agile Product Lifecycle Management for Process version 6.2.4 contains a vulnerability in the Product Quality Management component. An attacker with low privileges can leverage network access via HTTP to fully compromise the application, resulting in impacts to confidentiality, integrity, and availability.\n\nAffected products:\n- Agile Product Lifecycle Management for Process (6.2.4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91550\n\n## CVE-2026-91573\n\nCVE-2026-91573 is an unauthenticated, network-exploitable vulnerability in the Product Quality Management component of Oracle Agile Product Lifecycle Management for Process version 6.2.4. An attacker can leverage HTTP requests to gain unauthorized access to, or modify, critical data within the application. The vulnerability carries a CVSS base score of 8.2 and impacts both confidentiality and integrity.\n\nAffected products:\n- Agile Product Lifecycle Management for Process (6.2.4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91573\n\n## CVE-2026-91623\n\nCVE-2026-91623 is a vulnerability in the Product Quality Management component of Oracle Agile Product Lifecycle Management for Process version 6.2.4. An unauthenticated remote attacker can leverage this issue via HTTP to gain unauthorized access to, modify, or delete critical data within the application. The vulnerability is characterized by a high impact on confidentiality and integrity, though it is considered difficult to exploit.\n\nAffected products:\n- Agile Product Lifecycle Management for Process (6.2.4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91623\n\n## CVE-2026-91625\n\nCVE-2026-91625 is an unauthenticated, network-exploitable vulnerability in the Product Quality Management component of Oracle Agile Product Lifecycle Management for Process version 6.2.4. The flaw allows remote attackers to access, read, or modify sensitive data within the application without authentication. The vulnerability impacts confidentiality and integrity, with a CVSS 3.1 base score of 8.2.\n\nAffected products:\n- Agile Product Lifecycle Management for Process (6.2.4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91625\n\n## CVE-2026-91415\n\nCVE-2026-91415 is a vulnerability in the 2D component of Oracle Java SE, GraalVM for JDK, and GraalVM Enterprise Edition. The flaw allows an unauthenticated, remote attacker to perform unauthorized data modification, data disclosure, and denial-of-service via a system hang or crash. Exploitation can occur through network-accessible APIs or by enticing a user to run untrusted code in a sandboxed Java environment, such as a web applet or Java Web Start application.\n\nAffected products:\n- Java SE (8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27)\n- GraalVM for JDK (17.0.20.1, 21.0.12.1)\n- GraalVM Enterprise Edition (21.3.19.1.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91415\n\n## CVE-2026-91579\n\nCVE-2026-91579 is a vulnerability in the BI Platform Security component of Oracle BI Publisher. The flaw is remotely exploitable over HTTP by an unauthenticated attacker, though it requires human interaction from a legitimate user. Successful exploitation allows for a full compromise (takeover) of the BI Publisher application.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91579\n\n## CVE-2026-91608\n\nCVE-2026-91608 is a vulnerability in the Web Server component of Oracle BI Publisher that allows an unauthenticated attacker to gain unauthorized access to critical data via network-based HTTP requests. The vulnerability is characterized by a high confidentiality impact (CVSS 7.5), enabling potential exposure of all data accessible to the application without requiring user interaction or specific privileges.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91608\n\n## CVE-2026-101735\n\nOracle Primavera Unifier versions 23.12.0 through 23.12.16 contain a vulnerability in the Project Control component that allows a low-privileged network attacker to access, create, delete, or modify critical data via HTTP. The vulnerability is considered easily exploitable and carries a CVSS 3.1 base score of 7.1.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101735\n\n## CVE-2026-101736\n\nOracle Primavera Unifier versions 21.12.0 through 21.12.17 contain a vulnerability in the Core component that allows an unauthenticated, network-adjacent attacker to perform unauthorized data creation, deletion, modification, or access via HTTP requests. The vulnerability is characterized by a CVSS 3.1 base score of 7.4, indicating significant risks to confidentiality and integrity.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101736\n\n## CVE-2026-101757\n\nA vulnerability in the DB Privileges component of Oracle Application Object Library within Oracle E-Business Suite (versions 12.2.3 through 12.2.15) allows a low-privileged authenticated attacker to achieve a full takeover of the library component. The vulnerability is locally exploitable, requiring the attacker to have logon access to the underlying infrastructure.\n\nAffected products:\n- Oracle E-Business Suite (Application Object Library 12.2.3-12.2.15)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101757\n\n## CVE-2026-101768\n\nCVE-2026-101768 is a critical vulnerability in Oracle MySQL Connector/J version 26.7.0. The vulnerability allows an unauthenticated, network-adjacent attacker to perform a full takeover of the affected connector via HTTP. Despite the high CVSS impact scores, exploitation is rated as difficult.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101768\n\n## CVE-2026-91563\n\nA vulnerability in the Oracle OLAP component of the Oracle Database Server allows a low-privileged attacker with the DBMS_AW privilege to compromise the component via network access. Successful exploitation leads to a full takeover of the OLAP component, resulting in high impacts to confidentiality, integrity, and availability.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91563\n\n## CVE-2026-91568\n\nThe RDBMS component of Oracle Database Server versions 23.4.0 through 23.26.3 contains a vulnerability allowing a low-privileged user with 'Create Session' privileges and network access via Oracle Net to compromise the RDBMS. Due to a scope change, this vulnerability can lead to unauthorized access to critical data or complete compromise of all data accessible to the RDBMS.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91568\n\n## CVE-2026-91604\n\nOracle Agile Product Lifecycle Management for Process version 6.2.4 contains a vulnerability in the Product Quality Management component. A low-privileged attacker with network access via HTTP can exploit this vulnerability to achieve a full system takeover, impacting the confidentiality, integrity, and availability of the application. The vulnerability is noted as being difficult to exploit.\n\nAffected products:\n- Agile Product Lifecycle Management for Process (6.2.4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91604\n\n## CVE-2026-83357\n\nCVE-2026-83357 is a critical vulnerability in the Oracle GraalVM Compiler component. An unauthenticated remote attacker with network access via HTTP can exploit this vulnerability to achieve a full system compromise (takeover) of the affected Oracle GraalVM instances. The vulnerability is characterized as difficult to exploit but carries a high impact on confidentiality, integrity, and availability.\n\nAffected products:\n- GraalVM for JDK (17: 23.0.13.1)\n- GraalVM for JDK (21: 23.1.12.1)\n- GraalVM (25.0.4.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-83357\n\n## CVE-2026-83368\n\nOracle GraalVM contains a vulnerability within its Compiler component that can be exploited by an unauthenticated attacker via HTTP. The vulnerability allows for unauthorized access to data, modification of data, and a partial denial-of-service condition. Successful exploitation is rated as difficult.\n\nAffected products:\n- GraalVM for JDK (17: 23.0.13.1)\n- GraalVM for JDK (21: 23.1.12.1)\n- GraalVM Enterprise Edition (21.3.19.1)\n- GraalVM (25.0.4.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-83368\n\n## CVE-2026-87286\n\nOracle GraalVM version 25.0.4.1 contains a vulnerability in the Compiler component that can be exploited by an unauthenticated attacker over the network via HTTP. The vulnerability allows for the potential takeover of the affected system, though it is described as difficult to exploit.\n\nAffected products:\n- GraalVM (25.0.4.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87286\n\n## CVE-2026-87287\n\nA high-severity remote code execution vulnerability exists in the Compiler component of Oracle GraalVM version 25.0.4.1. An unauthenticated attacker with network access can leverage this flaw via HTTP to achieve a full compromise of the GraalVM instance.\n\nAffected products:\n- GraalVM (25.0.4.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87287\n\n## CVE-2026-87288\n\nOracle GraalVM version 25.0.4.1 contains a vulnerability in the Compiler component that allows an unauthenticated, remote attacker to achieve full system takeover via HTTP. The vulnerability is characterized as difficult to exploit but carries a high CVSS 3.1 base score of 8.1, impacting confidentiality, integrity, and availability.\n\nAffected products:\n- GraalVM (25.0.4.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87288\n\n## CVE-2026-83408\n\nCVE-2026-83408 describes a vulnerability in the Compiler component of Oracle GraalVM and Oracle GraalVM for JDK. An unauthenticated remote attacker with network access via HTTP can potentially gain control of the affected product. The vulnerability is rated with a CVSS base score of 8.1, indicating high impacts on confidentiality, integrity, and availability, though it is described as difficult to exploit.\n\nAffected products:\n- GraalVM (25.0.4.1)\n- GraalVM for JDK (23.0.13.1)\n- GraalVM for JDK (23.1.12.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-83408\n\n## CVE-2026-87165\n\nA vulnerability in the Oracle Contract Lifecycle Management for Public Sector component of Oracle E-Business Suite (specifically ECC For Award and IDV) allows a low-privileged network attacker to achieve full compromise (takeover) of the affected application via HTTP. The flaw is rated with a CVSS 3.1 score of 8.8, indicating high impact on confidentiality, integrity, and availability.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87165\n\n## CVE-2026-87259\n\nOracle Agile Engineering Data Management version 6.2.1 is vulnerable to an easily exploitable flaw in the Engineering Communication Interface component. A low-privileged, authenticated attacker on the host infrastructure can leverage this vulnerability to gain unauthorized access to or modify critical data, with the potential for impact across other products due to a scope change.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87259\n\n## CVE-2026-87260\n\nCVE-2026-87260 is a vulnerability in the Engineering Communication Interface component of Oracle Agile Engineering Data Management version 6.2.1.0. An attacker with access to the physical communication segment can perform unauthorized creation, deletion, or modification of critical data, as well as gain unauthorized access to all accessible data within the application. The vulnerability is considered easily exploitable and carries a CVSS 3.1 base score of 7.3.\n\nAffected products:\n- Agile Engineering Data Management (6.2.1.0)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87260\n\n## CVE-2026-87261\n\nOracle Agile Engineering Data Management version 6.2.1.0 contains a vulnerability in the Engineering Communication Interface component. The flaw is locally exploitable by a low-privileged user with infrastructure access, resulting in a scope change that allows for unauthorized access, modification, or deletion of critical data.\n\nAffected products:\n- Agile Engineering Data Management (6.2.1.0)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87261\n\n## CVE-2026-87262\n\nOracle Agile Engineering Data Management version 6.2.1 is vulnerable to an unauthenticated attack via the Engineering Communication Interface component. An attacker with access to the physical communication segment of the host hardware can achieve unauthorized read, update, insert, or delete access to sensitive product data. The vulnerability is categorized with a CVSS 3.1 score of 7.1, indicating high confidentiality impact.\n\nAffected products:\n- Agile Engineering Data Management (6.2.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87262\n\n## CVE-2026-91499\n\nCVE-2026-91499 is a critical vulnerability in the RDBMS component of Oracle Database Server versions 23.4.0 through 23.26.3. The flaw allows an attacker with low-level privileges (specifically holding the DBMS_VECTOR privilege) to execute network-based attacks via Oracle Net, potentially resulting in a complete compromise (takeover) of the RDBMS. The vulnerability carries a CVSS 3.1 score of 8.8, indicating high confidentiality, integrity, and availability impacts.\n\nAffected products:\n- Database Server (23.4.0-23.26.3)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91499\n\n## CVE-2026-91503\n\nCVE-2026-91503 is a vulnerability in the VPD (Virtual Private Database) component of Oracle Database Server. An attacker with low privileges and the 'Create Table' permission can exploit this flaw via Oracle Net to perform unauthorized actions on critical or VPD-accessible data, including unauthorized modification, deletion, or access to the information.\n\nAffected products:\n- Database Server (19.3-19.32, 21.3-21.23, 23.4.0-23.26.3)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91503\n\n## CVE-2026-91515\n\nA vulnerability in the Product Quality Management component of Oracle Agile Product Lifecycle Management for Process version 6.2.4 allows a low-privileged attacker with network access to compromise the application. The vulnerability is triggered via HTTP and can result in full takeover of the application, impacting confidentiality, integrity, and availability.\n\nAffected products:\n- Agile Product Lifecycle Management for Process (6.2.4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91515\n\n## CVE-2026-91517\n\nCVE-2026-91517 is a vulnerability in the EM Plugin component of the Oracle Management Pack for Oracle GoldenGate. An unauthenticated attacker with access to the physical network segment where the software executes can compromise the application, provided they can facilitate human interaction from a legitimate user. Successful exploitation leads to a full takeover of the Management Pack, impacting confidentiality, integrity, and availability.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91517\n\n## CVE-2026-91527\n\nCVE-2026-91527 is a critical vulnerability in the Oracle ZFS Storage Appliance Kit (Core component), version 8.8. The vulnerability is accessible via HTTP and allows a low-privileged network attacker to achieve a full takeover of the appliance, impacting confidentiality, integrity, and availability.\n\nAffected products:\n- ZFS Storage Appliance Kit (8.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91527\n\n## CVE-2026-83333\n\nOracle Database Server's Oracle Net Services component is vulnerable to an unauthenticated, network-based attack. An attacker can exploit this flaw to cause a hang or a repeatable crash, resulting in a complete denial-of-service (DoS) condition of the Oracle Net Services service.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-83333\n\n## CVE-2026-83349\n\nCVE-2026-83349 is a vulnerability in the Oracle Net Services component of Oracle Database Server that allows an unauthenticated, network-adjacent attacker to trigger a denial-of-service (DoS) condition. By sending specially crafted traffic over Oracle Net, an attacker can cause the service to hang or crash repeatedly, impacting system availability.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-83349\n\n## CVE-2026-83350\n\nThe Oracle Net Services component in Oracle Database Server versions 21.3-21.23 and 23.4.0-23.26.3 is vulnerable to an unauthenticated, network-based attack. An attacker can exploit this flaw to cause a hang or repeatable crash of the service, resulting in a denial-of-service condition.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-83350\n\n## CVE-2026-101826\n\nCVE-2026-101826 is a vulnerability in the Oracle HCM Common Architecture component of the Oracle E-Business Suite. It allows a low-privileged, network-authenticated attacker to potentially take over the affected component via HTTP requests. The vulnerability is rated with a CVSS 3.1 score of 7.5, reflecting significant impact on confidentiality, integrity, and availability.\n\nAffected products:\n- HCM Common Architecture (12.2.3-12.2.15)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101826\n\n## CVE-2026-101827\n\nCVE-2026-101827 is a vulnerability in the Oracle HCM Common Architecture component of Oracle E-Business Suite. A low-privileged attacker with network access via HTTP can compromise the system, leading to unauthorized modification, deletion, or disclosure of critical data, as well as partial denial-of-service conditions.\n\nAffected products:\n- Oracle E-Business Suite (12.2.3-12.2.15)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101827\n\n## CVE-2026-91465\n\nOracle PeopleSoft Enterprise FIN Common Objects Argentina version 9.1 is vulnerable to an unauthenticated, network-based attack via Oracle Net. The vulnerability, which affects the Integration component, allows a remote attacker to gain unauthorized access to sensitive data, resulting in a high confidentiality impact.\n\nAffected products:\n- PeopleSoft Enterprise FIN Common Objects Argentina (9.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91465\n\n## CVE-2026-101769\n\nA vulnerability in Oracle MySQL Cluster (versions 26.7.0 through 26.7.1) allows an unauthenticated, remote attacker to perform unauthorized read, update, insert, or delete operations on data and trigger a denial-of-service condition via a hang or crash. The vulnerability is accessible over the network via TCP, although it requires high attack complexity.\n\nAffected products:\n- MySQL Cluster (26.7.0-26.7.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101769\n\n## CVE-2026-87322\n\nCVE-2026-87322 is a vulnerability in the Oracle VM VirtualBox Core component, specifically affecting version 7.2.20. The flaw allows a high-privileged attacker with access to the physical communication segment of the host hardware to achieve a compromise of the VirtualBox application. The vulnerability carries a CVSS 3.1 base score of 8.4 and involves a scope change, meaning successful exploitation can impact the integrity, confidentiality, and availability of systems beyond the virtual environment.\n\nAffected products:\n- VM VirtualBox (7.2.20)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87322",
+      "description": "## Overview\n\nThis roundup covers 66 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, Java SE, MySQL Cluster, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, VM VirtualBox, ZFS Storage Appliance Kit, iSupport.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-101602](#cve-2026-101602) | Agile Product Lifecycle Management for Process (6.2.4) | High | 8.0 | 0.36% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101602) (authoritative) |\n| [CVE-2026-101719](#cve-2026-101719) | Agile PLM (9.3.6) | High | 7.5 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101719) (authoritative) |\n| [CVE-2026-101739](#cve-2026-101739) | Agile Engineering Data Management (6.2.1.0) | High | 7.0 | 0.14% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101739) (authoritative) |\n| [CVE-2026-101744](#cve-2026-101744) | Agile Engineering Data Management (6.2.1.0) | High | 8.4 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101744) (authoritative) |\n| [CVE-2026-101746](#cve-2026-101746) | Agile Engineering Data Management (6.2.1) | High | 7.3 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101746) (authoritative) |\n| [CVE-2026-91512](#cve-2026-91512) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91512) (authoritative) |\n| [CVE-2026-91520](#cve-2026-91520) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91520) (authoritative) |\n| [CVE-2026-91521](#cve-2026-91521) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91521) (authoritative) |\n| [CVE-2026-91550](#cve-2026-91550) | Agile Product Lifecycle Management for Process (6.2.4) | High | 8.8 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91550) (authoritative) |\n| [CVE-2026-91573](#cve-2026-91573) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91573) (authoritative) |\n| [CVE-2026-91623](#cve-2026-91623) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91623) (authoritative) |\n| [CVE-2026-91625](#cve-2026-91625) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91625) (authoritative) |\n| [CVE-2026-91415](#cve-2026-91415) | Java SE (8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27) | High | 7.0 | 0.24% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91415) (authoritative) |\n| [CVE-2026-91579](#cve-2026-91579) | n/a | High | 8.8 | 0.22% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91579) (authoritative) |\n| [CVE-2026-91608](#cve-2026-91608) | n/a | High | 7.5 | 0.42% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91608) (authoritative) |\n| [CVE-2026-101735](#cve-2026-101735) | n/a | High | 7.1 | 0.30% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101735) (authoritative) |\n| [CVE-2026-101736](#cve-2026-101736) | n/a | High | 7.4 | 0.36% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101736) (authoritative) |\n| [CVE-2026-101757](#cve-2026-101757) | Oracle E-Business Suite (Application Object Library 12.2.3-12.2.15) | High | 7.8 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101757) (authoritative) |\n| [CVE-2026-101768](#cve-2026-101768) | n/a | High | 8.1 | 0.45% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101768) (authoritative) |\n| [CVE-2026-91563](#cve-2026-91563) | n/a | High | 8.8 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91563) (authoritative) |\n| [CVE-2026-91568](#cve-2026-91568) | n/a | High | 7.7 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91568) (authoritative) |\n| [CVE-2026-91604](#cve-2026-91604) | Agile Product Lifecycle Management for Process (6.2.4) | High | 7.5 | 0.30% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91604) (authoritative) |\n| [CVE-2026-83357](#cve-2026-83357) | GraalVM for JDK (17: 23.0.13.1) | High | 8.1 | 0.38% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83357) (authoritative) |\n| [CVE-2026-83368](#cve-2026-83368) | GraalVM for JDK (17: 23.0.13.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83368) (authoritative) |\n| [CVE-2026-87286](#cve-2026-87286) | GraalVM (25.0.4.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87286) (authoritative) |\n| [CVE-2026-87287](#cve-2026-87287) | GraalVM (25.0.4.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87287) (authoritative) |\n| [CVE-2026-87288](#cve-2026-87288) | GraalVM (25.0.4.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87288) (authoritative) |\n| [CVE-2026-83408](#cve-2026-83408) | GraalVM (25.0.4.1) | High | 8.1 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83408) (authoritative) |\n| [CVE-2026-87165](#cve-2026-87165) | n/a | High | 8.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87165) (authoritative) |\n| [CVE-2026-87259](#cve-2026-87259) | n/a | High | 8.4 | 0.13% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87259) (authoritative) |\n| [CVE-2026-87260](#cve-2026-87260) | Agile Engineering Data Management (6.2.1.0) | High | 7.3 | 0.23% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87260) (authoritative) |\n| [CVE-2026-87261](#cve-2026-87261) | Agile Engineering Data Management (6.2.1.0) | High | 7.3 | 0.13% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87261) (authoritative) |\n| [CVE-2026-87262](#cve-2026-87262) | Agile Engineering Data Management (6.2.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87262) (authoritative) |\n| [CVE-2026-91499](#cve-2026-91499) | Database Server (23.4.0-23.26.3) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91499) (authoritative) |\n| [CVE-2026-91503](#cve-2026-91503) | Database Server (19.3-19.32, 21.3-21.23, 23.4.0-23.26.3) | High | 8.1 | 0.25% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91503) (authoritative) |\n| [CVE-2026-91515](#cve-2026-91515) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91515) (authoritative) |\n| [CVE-2026-91517](#cve-2026-91517) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91517) (authoritative) |\n| [CVE-2026-91527](#cve-2026-91527) | ZFS Storage Appliance Kit (8.8) | High | 8.8 | 0.39% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91527) (authoritative) |\n| [CVE-2026-83333](#cve-2026-83333) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83333) (authoritative) |\n| [CVE-2026-83349](#cve-2026-83349) | n/a | High | 7.5 | 0.44% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83349) (authoritative) |\n| [CVE-2026-83350](#cve-2026-83350) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83350) (authoritative) |\n| [CVE-2026-101826](#cve-2026-101826) | HCM Common Architecture (12.2.3-12.2.15) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101826) (authoritative) |\n| [CVE-2026-101827](#cve-2026-101827) | Oracle E-Business Suite (12.2.3-12.2.15) | High | 7.1 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101827) (authoritative) |\n| [CVE-2026-91465](#cve-2026-91465) | PeopleSoft Enterprise FIN Common Objects Argentina (9.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91465) (authoritative) |\n| [CVE-2026-101769](#cve-2026-101769) | MySQL Cluster (26.7.0-26.7.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101769) (authoritative) |\n| [CVE-2026-87322](#cve-2026-87322) | VM VirtualBox (7.2.20) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87322) (authoritative) |\n| [CVE-2026-83417](#cve-2026-83417) | Oracle Communications Cloud Native Core Security Edge Protection Proxy (25.2.201, 26.1.200) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83417) (authoritative) |\n| [CVE-2026-83418](#cve-2026-83418) | n/a | High | 8.2 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83418) (authoritative) |\n| [CVE-2026-83420](#cve-2026-83420) | PeopleSoft Enterprise FIN Engineering Brazil (9.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83420) (authoritative) |\n| [CVE-2026-83425](#cve-2026-83425) | Complex Maintenance, Repair and Overhaul (12.2.12-12.2.15) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83425) (authoritative) |\n| [CVE-2026-83445](#cve-2026-83445) | E-Business Suite (12.2.3-12.2.15) | High | 8.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83445) (authoritative) |\n| [CVE-2026-83489](#cve-2026-83489) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83489) (authoritative) |\n| [CVE-2026-87125](#cve-2026-87125) | Oracle Financials for Asia/Pacific (12.2.8-12.2.15) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87125) (authoritative) |\n| [CVE-2026-87149](#cve-2026-87149) | Contract Lifecycle Management for Public Sector (12.2.8-12.2.15) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87149) (authoritative) |\n| [CVE-2026-87164](#cve-2026-87164) | n/a | High | 8.0 | 0.21% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87164) (authoritative) |\n| [CVE-2026-101813](#cve-2026-101813) | E-Business Suite (12.2.3-12.2.15) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101813) (authoritative) |\n| [CVE-2026-101820](#cve-2026-101820) | General Ledger (12.2.3-12.2.15) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101820) (authoritative) |\n| [CVE-2026-101822](#cve-2026-101822) | n/a | High | 7.2 | 0.26% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101822) (authoritative) |\n| [CVE-2026-101823](#cve-2026-101823) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101823) (authoritative) |\n| [CVE-2026-101847](#cve-2026-101847) | Oracle E-Business Suite (12.2.3 - 12.2.15) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101847) (authoritative) |\n| [CVE-2026-101849](#cve-2026-101849) | E-Business Suite (12.2.3-12.2.15) | High | 7.6 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101849) (authoritative) |\n| [CVE-2026-101851](#cve-2026-101851) | E-Business Suite (12.2.3-12.2.15) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101851) (authoritative) |\n| [CVE-2026-83361](#cve-2026-83361) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83361) (authoritative) |\n| [CVE-2026-83363](#cve-2026-83363) | n/a | High | 8.8 | 0.43% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83363) (authoritative) |\n| [CVE-2026-87301](#cve-2026-87301) | VM VirtualBox (7.2.16) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87301) (authoritative) |\n| [CVE-2026-91338](#cve-2026-91338) | iSupport (12.2.3-12.2.15) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91338) (authoritative) |\n\n\n## By product\n\n- **Agile Engineering Data Management**: [CVE-2026-101739](#cve-2026-101739), [CVE-2026-101744](#cve-2026-101744), [CVE-2026-101746](#cve-2026-101746), [CVE-2026-87260](#cve-2026-87260), [CVE-2026-87261](#cve-2026-87261), [CVE-2026-87262](#cve-2026-87262)\n- **Agile Product Lifecycle Management for Process**: [CVE-2026-101602](#cve-2026-101602), [CVE-2026-91512](#cve-2026-91512), [CVE-2026-91520](#cve-2026-91520), [CVE-2026-91521](#cve-2026-91521), [CVE-2026-91550](#cve-2026-91550), [CVE-2026-91573](#cve-2026-91573), [CVE-2026-91623](#cve-2026-91623), [CVE-2026-91625](#cve-2026-91625), [CVE-2026-91604](#cve-2026-91604), [CVE-2026-91515](#cve-2026-91515)\n- **Database Server**: [CVE-2026-91499](#cve-2026-91499), [CVE-2026-91503](#cve-2026-91503)\n- **E-Business Suite**: [CVE-2026-83445](#cve-2026-83445), [CVE-2026-101813](#cve-2026-101813), [CVE-2026-101849](#cve-2026-101849), [CVE-2026-101851](#cve-2026-101851)\n- **GraalVM**: [CVE-2026-87286](#cve-2026-87286), [CVE-2026-87287](#cve-2026-87287), [CVE-2026-87288](#cve-2026-87288), [CVE-2026-83408](#cve-2026-83408)\n- **GraalVM for JDK**: [CVE-2026-83357](#cve-2026-83357), [CVE-2026-83368](#cve-2026-83368)\n- **Oracle E-Business Suite**: [CVE-2026-101757](#cve-2026-101757), [CVE-2026-101827](#cve-2026-101827), [CVE-2026-101847](#cve-2026-101847)\n- **VM VirtualBox**: [CVE-2026-87322](#cve-2026-87322), [CVE-2026-87301](#cve-2026-87301)\n\n## Recommendation\n\nReview affected products and apply Oracle's December 2026 security updates.\n\n## CVE-2026-101602\n\nOracle Agile Product Lifecycle Management for Process, specifically the Product Quality Management component in version 6.2.4, contains a vulnerability reachable via HTTP. A low-privileged attacker with network access can leverage this flaw to gain full control over the application, though successful exploitation requires human interaction from another user.\n\nAffected products:\n- Agile Product Lifecycle Management for Process (6.2.4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101602\n\n## CVE-2026-101719\n\nOracle Agile PLM version 9.3.6 contains a vulnerability in the Application Server component that can be exploited by an unauthenticated remote attacker via HTTP. Successful exploitation requires user interaction and could lead to a full takeover of the application. The vulnerability is rated with a CVSS base score of 7.5.\n\nAffected products:\n- Agile PLM (9.3.6)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101719\n\n## CVE-2026-101739\n\nA vulnerability in the Engineering Communication Interface component of Oracle Agile Engineering Data Management version 6.2.1.0 allows a low-privileged, authenticated attacker with local access to the infrastructure to compromise the application. Successful exploitation results in full takeover of the system.\n\nAffected products:\n- Agile Engineering Data Management (6.2.1.0)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101739\n\n## CVE-2026-101744\n\nOracle Agile Engineering Data Management version 6.2.1.0 contains a vulnerability in the Engineering Communication Interface that allows a low-privileged network attacker to compromise the application via HTTP. The vulnerability has a high CVSS score of 8.4 and supports scope change, potentially impacting related products. Successful exploitation grants attackers unauthorized access to modify, delete, or exfiltrate critical data, and allows for partial denial-of-service conditions.\n\nAffected products:\n- Agile Engineering Data Management (6.2.1.0)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101744\n\n## CVE-2026-101746\n\nCVE-2026-101746 is a vulnerability in the Oracle Agile Engineering Data Management installation component (version 6.2.1). The vulnerability is exploitable by an unauthenticated attacker with access to the local physical communication segment. A successful exploit requires human interaction and allows the attacker to gain unauthorized access to or modify critical data within the application.\n\nAffected products:\n- Agile Engineering Data Management (6.2.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101746\n\n## CVE-2026-91512\n\nCVE-2026-91512 is a high-severity vulnerability in the Product Quality Management component of Oracle Agile Product Lifecycle Management for Process version 6.2.4. A high-privileged attacker with network access can leverage this vulnerability via HTTP to achieve full system takeover, resulting in complete loss of confidentiality, integrity, and availability.\n\nAffected products:\n- Agile Product Lifecycle Management for Process (6.2.4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91512\n\n## CVE-2026-91520\n\nOracle Agile Product Lifecycle Management for Process version 6.2.4 contains a vulnerability in the Product Quality Management component that allows a low-privileged attacker with network access to achieve a full system compromise via HTTP. The vulnerability is rated with a CVSS 3.1 score of 8.8, indicating significant impact on confidentiality, integrity, and availability.\n\nAffected products:\n- Agile Product Lifecycle Management for Process (6.2.4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91520\n\n## CVE-2026-91521\n\nCVE-2026-91521 is a high-severity vulnerability in the Product Quality Management component of Oracle Agile Product Lifecycle Management for Process version 6.2.4. A low-privileged attacker with network access can exploit this via HTTP to achieve full system compromise (takeover) of the affected application. The vulnerability impacts confidentiality, integrity, and availability.\n\nAffected products:\n- Agile Product Lifecycle Management for Process (6.2.4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91521\n\n## CVE-2026-91550\n\nOracle Agile Product Lifecycle Management for Process version 6.2.4 contains a vulnerability in the Product Quality Management component. An attacker with low privileges can leverage network access via HTTP to fully compromise the application, resulting in impacts to confidentiality, integrity, and availability.\n\nAffected products:\n- Agile Product Lifecycle Management for Process (6.2.4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91550\n\n## CVE-2026-91573\n\nCVE-2026-91573 is an unauthenticated, network-exploitable vulnerability in the Product Quality Management component of Oracle Agile Product Lifecycle Management for Process version 6.2.4. An attacker can leverage HTTP requests to gain unauthorized access to, or modify, critical data within the application. The vulnerability carries a CVSS base score of 8.2 and impacts both confidentiality and integrity.\n\nAffected products:\n- Agile Product Lifecycle Management for Process (6.2.4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91573\n\n## CVE-2026-91623\n\nCVE-2026-91623 is a vulnerability in the Product Quality Management component of Oracle Agile Product Lifecycle Management for Process version 6.2.4. An unauthenticated remote attacker can leverage this issue via HTTP to gain unauthorized access to, modify, or delete critical data within the application. The vulnerability is characterized by a high impact on confidentiality and integrity, though it is considered difficult to exploit.\n\nAffected products:\n- Agile Product Lifecycle Management for Process (6.2.4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91623\n\n## CVE-2026-91625\n\nCVE-2026-91625 is an unauthenticated, network-exploitable vulnerability in the Product Quality Management component of Oracle Agile Product Lifecycle Management for Process version 6.2.4. The flaw allows remote attackers to access, read, or modify sensitive data within the application without authentication. The vulnerability impacts confidentiality and integrity, with a CVSS 3.1 base score of 8.2.\n\nAffected products:\n- Agile Product Lifecycle Management for Process (6.2.4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91625\n\n## CVE-2026-91415\n\nCVE-2026-91415 is a vulnerability in the 2D component of Oracle Java SE, GraalVM for JDK, and GraalVM Enterprise Edition. The flaw allows an unauthenticated, remote attacker to perform unauthorized data modification, data disclosure, and denial-of-service via a system hang or crash. Exploitation can occur through network-accessible APIs or by enticing a user to run untrusted code in a sandboxed Java environment, such as a web applet or Java Web Start application.\n\nAffected products:\n- Java SE (8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27)\n- GraalVM for JDK (17.0.20.1, 21.0.12.1)\n- GraalVM Enterprise Edition (21.3.19.1.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91415\n\n## CVE-2026-91579\n\nCVE-2026-91579 is a vulnerability in the BI Platform Security component of Oracle BI Publisher. The flaw is remotely exploitable over HTTP by an unauthenticated attacker, though it requires human interaction from a legitimate user. Successful exploitation allows for a full compromise (takeover) of the BI Publisher application.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91579\n\n## CVE-2026-91608\n\nCVE-2026-91608 is a vulnerability in the Web Server component of Oracle BI Publisher that allows an unauthenticated attacker to gain unauthorized access to critical data via network-based HTTP requests. The vulnerability is characterized by a high confidentiality impact (CVSS 7.5), enabling potential exposure of all data accessible to the application without requiring user interaction or specific privileges.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91608\n\n## CVE-2026-101735\n\nOracle Primavera Unifier versions 23.12.0 through 23.12.16 contain a vulnerability in the Project Control component that allows a low-privileged network attacker to access, create, delete, or modify critical data via HTTP. The vulnerability is considered easily exploitable and carries a CVSS 3.1 base score of 7.1.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101735\n\n## CVE-2026-101736\n\nOracle Primavera Unifier versions 21.12.0 through 21.12.17 contain a vulnerability in the Core component that allows an unauthenticated, network-adjacent attacker to perform unauthorized data creation, deletion, modification, or access via HTTP requests. The vulnerability is characterized by a CVSS 3.1 base score of 7.4, indicating significant risks to confidentiality and integrity.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101736\n\n## CVE-2026-101757\n\nA vulnerability in the DB Privileges component of Oracle Application Object Library within Oracle E-Business Suite (versions 12.2.3 through 12.2.15) allows a low-privileged authenticated attacker to achieve a full takeover of the library component. The vulnerability is locally exploitable, requiring the attacker to have logon access to the underlying infrastructure.\n\nAffected products:\n- Oracle E-Business Suite (Application Object Library 12.2.3-12.2.15)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101757\n\n## CVE-2026-101768\n\nCVE-2026-101768 is a critical vulnerability in Oracle MySQL Connector/J version 26.7.0. The vulnerability allows an unauthenticated, network-adjacent attacker to perform a full takeover of the affected connector via HTTP. Despite the high CVSS impact scores, exploitation is rated as difficult.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101768\n\n## CVE-2026-91563\n\nA vulnerability in the Oracle OLAP component of the Oracle Database Server allows a low-privileged attacker with the DBMS_AW privilege to compromise the component via network access. Successful exploitation leads to a full takeover of the OLAP component, resulting in high impacts to confidentiality, integrity, and availability.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91563\n\n## CVE-2026-91568\n\nThe RDBMS component of Oracle Database Server versions 23.4.0 through 23.26.3 contains a vulnerability allowing a low-privileged user with 'Create Session' privileges and network access via Oracle Net to compromise the RDBMS. Due to a scope change, this vulnerability can lead to unauthorized access to critical data or complete compromise of all data accessible to the RDBMS.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91568\n\n## CVE-2026-91604\n\nOracle Agile Product Lifecycle Management for Process version 6.2.4 contains a vulnerability in the Product Quality Management component. A low-privileged attacker with network access via HTTP can exploit this vulnerability to achieve a full system takeover, impacting the confidentiality, integrity, and availability of the application. The vulnerability is noted as being difficult to exploit.\n\nAffected products:\n- Agile Product Lifecycle Management for Process (6.2.4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91604\n\n## CVE-2026-83357\n\nCVE-2026-83357 is a critical vulnerability in the Oracle GraalVM Compiler component. An unauthenticated remote attacker with network access via HTTP can exploit this vulnerability to achieve a full system compromise (takeover) of the affected Oracle GraalVM instances. The vulnerability is characterized as difficult to exploit but carries a high impact on confidentiality, integrity, and availability.\n\nAffected products:\n- GraalVM for JDK (17: 23.0.13.1)\n- GraalVM for JDK (21: 23.1.12.1)\n- GraalVM (25.0.4.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-83357\n\n## CVE-2026-83368\n\nOracle GraalVM contains a vulnerability within its Compiler component that can be exploited by an unauthenticated attacker via HTTP. The vulnerability allows for unauthorized access to data, modification of data, and a partial denial-of-service condition. Successful exploitation is rated as difficult.\n\nAffected products:\n- GraalVM for JDK (17: 23.0.13.1)\n- GraalVM for JDK (21: 23.1.12.1)\n- GraalVM Enterprise Edition (21.3.19.1)\n- GraalVM (25.0.4.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-83368\n\n## CVE-2026-87286\n\nOracle GraalVM version 25.0.4.1 contains a vulnerability in the Compiler component that can be exploited by an unauthenticated attacker over the network via HTTP. The vulnerability allows for the potential takeover of the affected system, though it is described as difficult to exploit.\n\nAffected products:\n- GraalVM (25.0.4.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87286\n\n## CVE-2026-87287\n\nA high-severity remote code execution vulnerability exists in the Compiler component of Oracle GraalVM version 25.0.4.1. An unauthenticated attacker with network access can leverage this flaw via HTTP to achieve a full compromise of the GraalVM instance.\n\nAffected products:\n- GraalVM (25.0.4.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87287\n\n## CVE-2026-87288\n\nOracle GraalVM version 25.0.4.1 contains a vulnerability in the Compiler component that allows an unauthenticated, remote attacker to achieve full system takeover via HTTP. The vulnerability is characterized as difficult to exploit but carries a high CVSS 3.1 base score of 8.1, impacting confidentiality, integrity, and availability.\n\nAffected products:\n- GraalVM (25.0.4.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87288\n\n## CVE-2026-83408\n\nCVE-2026-83408 describes a vulnerability in the Compiler component of Oracle GraalVM and Oracle GraalVM for JDK. An unauthenticated remote attacker with network access via HTTP can potentially gain control of the affected product. The vulnerability is rated with a CVSS base score of 8.1, indicating high impacts on confidentiality, integrity, and availability, though it is described as difficult to exploit.\n\nAffected products:\n- GraalVM (25.0.4.1)\n- GraalVM for JDK (23.0.13.1)\n- GraalVM for JDK (23.1.12.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-83408\n\n## CVE-2026-87165\n\nA vulnerability in the Oracle Contract Lifecycle Management for Public Sector component of Oracle E-Business Suite (specifically ECC For Award and IDV) allows a low-privileged network attacker to achieve full compromise (takeover) of the affected application via HTTP. The flaw is rated with a CVSS 3.1 score of 8.8, indicating high impact on confidentiality, integrity, and availability.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87165\n\n## CVE-2026-87259\n\nOracle Agile Engineering Data Management version 6.2.1 is vulnerable to an easily exploitable flaw in the Engineering Communication Interface component. A low-privileged, authenticated attacker on the host infrastructure can leverage this vulnerability to gain unauthorized access to or modify critical data, with the potential for impact across other products due to a scope change.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87259\n\n## CVE-2026-87260\n\nCVE-2026-87260 is a vulnerability in the Engineering Communication Interface component of Oracle Agile Engineering Data Management version 6.2.1.0. An attacker with access to the physical communication segment can perform unauthorized creation, deletion, or modification of critical data, as well as gain unauthorized access to all accessible data within the application. The vulnerability is considered easily exploitable and carries a CVSS 3.1 base score of 7.3.\n\nAffected products:\n- Agile Engineering Data Management (6.2.1.0)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87260\n\n## CVE-2026-87261\n\nOracle Agile Engineering Data Management version 6.2.1.0 contains a vulnerability in the Engineering Communication Interface component. The flaw is locally exploitable by a low-privileged user with infrastructure access, resulting in a scope change that allows for unauthorized access, modification, or deletion of critical data.\n\nAffected products:\n- Agile Engineering Data Management (6.2.1.0)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87261\n\n## CVE-2026-87262\n\nOracle Agile Engineering Data Management version 6.2.1 is vulnerable to an unauthenticated attack via the Engineering Communication Interface component. An attacker with access to the physical communication segment of the host hardware can achieve unauthorized read, update, insert, or delete access to sensitive product data. The vulnerability is categorized with a CVSS 3.1 score of 7.1, indicating high confidentiality impact.\n\nAffected products:\n- Agile Engineering Data Management (6.2.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87262\n\n## CVE-2026-91499\n\nCVE-2026-91499 is a critical vulnerability in the RDBMS component of Oracle Database Server versions 23.4.0 through 23.26.3. The flaw allows an attacker with low-level privileges (specifically holding the DBMS_VECTOR privilege) to execute network-based attacks via Oracle Net, potentially resulting in a complete compromise (takeover) of the RDBMS. The vulnerability carries a CVSS 3.1 score of 8.8, indicating high confidentiality, integrity, and availability impacts.\n\nAffected products:\n- Database Server (23.4.0-23.26.3)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91499\n\n## CVE-2026-91503\n\nCVE-2026-91503 is a vulnerability in the VPD (Virtual Private Database) component of Oracle Database Server. An attacker with low privileges and the 'Create Table' permission can exploit this flaw via Oracle Net to perform unauthorized actions on critical or VPD-accessible data, including unauthorized modification, deletion, or access to the information.\n\nAffected products:\n- Database Server (19.3-19.32, 21.3-21.23, 23.4.0-23.26.3)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91503\n\n## CVE-2026-91515\n\nA vulnerability in the Product Quality Management component of Oracle Agile Product Lifecycle Management for Process version 6.2.4 allows a low-privileged attacker with network access to compromise the application. The vulnerability is triggered via HTTP and can result in full takeover of the application, impacting confidentiality, integrity, and availability.\n\nAffected products:\n- Agile Product Lifecycle Management for Process (6.2.4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91515\n\n## CVE-2026-91517\n\nCVE-2026-91517 is a vulnerability in the EM Plugin component of the Oracle Management Pack for Oracle GoldenGate. An unauthenticated attacker with access to the physical network segment where the software executes can compromise the application, provided they can facilitate human interaction from a legitimate user. Successful exploitation leads to a full takeover of the Management Pack, impacting confidentiality, integrity, and availability.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91517\n\n## CVE-2026-91527\n\nCVE-2026-91527 is a critical vulnerability in the Oracle ZFS Storage Appliance Kit (Core component), version 8.8. The vulnerability is accessible via HTTP and allows a low-privileged network attacker to achieve a full takeover of the appliance, impacting confidentiality, integrity, and availability.\n\nAffected products:\n- ZFS Storage Appliance Kit (8.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91527\n\n## CVE-2026-83333\n\nOracle Database Server's Oracle Net Services component is vulnerable to an unauthenticated, network-based attack. An attacker can exploit this flaw to cause a hang or a repeatable crash, resulting in a complete denial-of-service (DoS) condition of the Oracle Net Services service.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-83333\n\n## CVE-2026-83349\n\nCVE-2026-83349 is a vulnerability in the Oracle Net Services component of Oracle Database Server that allows an unauthenticated, network-adjacent attacker to trigger a denial-of-service (DoS) condition. By sending specially crafted traffic over Oracle Net, an attacker can cause the service to hang or crash repeatedly, impacting system availability.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-83349\n\n## CVE-2026-83350\n\nThe Oracle Net Services component in Oracle Database Server versions 21.3-21.23 and 23.4.0-23.26.3 is vulnerable to an unauthenticated, network-based attack. An attacker can exploit this flaw to cause a hang or repeatable crash of the service, resulting in a denial-of-service condition.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-83350\n\n## CVE-2026-101826\n\nCVE-2026-101826 is a vulnerability in the Oracle HCM Common Architecture component of the Oracle E-Business Suite. It allows a low-privileged, network-authenticated attacker to potentially take over the affected component via HTTP requests. The vulnerability is rated with a CVSS 3.1 score of 7.5, reflecting significant impact on confidentiality, integrity, and availability.\n\nAffected products:\n- HCM Common Architecture (12.2.3-12.2.15)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101826\n\n## CVE-2026-101827\n\nCVE-2026-101827 is a vulnerability in the Oracle HCM Common Architecture component of Oracle E-Business Suite. A low-privileged attacker with network access via HTTP can compromise the system, leading to unauthorized modification, deletion, or disclosure of critical data, as well as partial denial-of-service conditions.\n\nAffected products:\n- Oracle E-Business Suite (12.2.3-12.2.15)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101827\n\n## CVE-2026-91465\n\nOracle PeopleSoft Enterprise FIN Common Objects Argentina version 9.1 is vulnerable to an unauthenticated, network-based attack via Oracle Net. The vulnerability, which affects the Integration component, allows a remote attacker to gain unauthorized access to sensitive data, resulting in a high confidentiality impact.\n\nAffected products:\n- PeopleSoft Enterprise FIN Common Objects Argentina (9.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91465\n\n## CVE-2026-101769\n\nA vulnerability in Oracle MySQL Cluster (versions 26.7.0 through 26.7.1) allows an unauthenticated, remote attacker to perform unauthorized read, update, insert, or delete operations on data and trigger a denial-of-service condition via a hang or crash. The vulnerability is accessible over the network via TCP, although it requires high attack complexity.\n\nAffected products:\n- MySQL Cluster (26.7.0-26.7.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101769\n\n## CVE-2026-87322\n\nCVE-2026-87322 is a vulnerability in the Oracle VM VirtualBox Core component, specifically affecting version 7.2.20. The flaw allows a high-privileged attacker with access to the physical communication segment of the host hardware to achieve a compromise of the VirtualBox application. The vulnerability carries a CVSS 3.1 base score of 8.4 and involves a scope change, meaning successful exploitation can impact the integrity, confidentiality, and availability of systems beyond the virtual environment.\n\nAffected products:\n- VM VirtualBox (7.2.20)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87322\n\n## CVE-2026-83417\n\nCVE-2026-83417 is a vulnerability in Oracle Communications Cloud Native Core Security Edge Protection Proxy (SEPP) that allows an unauthenticated, adjacent attacker with physical access to the network segment to gain unauthorized access to, modify, insert, or delete critical data. The vulnerability has a CVSS base score of 7.1 and is categorized as easily exploitable due to low attack complexity and no user interaction requirements.\n\nAffected products:\n- Oracle Communications Cloud Native Core Security Edge Protection Proxy (25.2.201, 26.1.200)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-83417\n\n## CVE-2026-83418\n\nCVE-2026-83418 is a vulnerability in Oracle Communications Cloud Native Core Security Edge Protection Proxy (SEPP) that allows a low-privileged, network-adjacent attacker to perform unauthorized creation, deletion, or modification of critical data. The vulnerability features a scope change, potentially impacting additional integrated products. It is exploitable via HTTP with high complexity requirements.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-83418\n\n## CVE-2026-83420\n\nOracle PeopleSoft Enterprise FIN Engineering Brazil version 9.1 is vulnerable to a local privilege escalation flaw. An attacker with low-privileged access to the underlying infrastructure can achieve a full compromise (takeover) of the PeopleSoft application component. The vulnerability is characterized by a CVSS 3.1 base score of 7.8, indicating high confidentiality, integrity, and availability impacts.\n\nAffected products:\n- PeopleSoft Enterprise FIN Engineering Brazil (9.1)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-83420\n\n## CVE-2026-83425\n\nOracle Complex Maintenance, Repair and Overhaul, a component of E-Business Suite versions 12.2.12 through 12.2.15, contains a vulnerability that allows a low-privileged attacker with network access to compromise the system via HTTP. The vulnerability has a scope change and may lead to unauthorized access to critical data or a partial denial of service.\n\nAffected products:\n- Complex Maintenance, Repair and Overhaul (12.2.12-12.2.15)\n- E-Business Suite\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-83425\n\n## CVE-2026-83445\n\nCVE-2026-83445 is a high-severity vulnerability in the Oracle Complex Maintenance, Repair and Overhaul component of Oracle E-Business Suite. An attacker with low-level network access via HTTPS can exploit this flaw to achieve a full takeover of the affected component, impacting confidentiality, integrity, and availability. The vulnerability is characterized by a CVSS 3.1 base score of 8.8, indicating it is easily exploitable.\n\nAffected products:\n- E-Business Suite (12.2.3-12.2.15)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-83445\n\n## CVE-2026-83489\n\nCVE-2026-83489 is a critical vulnerability in the Onboarding Batch Processes component of Oracle Banking Origination versions 14.5.0.0.0 through 14.9.0.0.0. The vulnerability allows a low-privileged attacker with network access via HTTP to potentially take over the affected application. The vulnerability requires a high-complexity attack vector but provides full confidentiality, integrity, and availability impact if exploited successfully.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-83489\n\n## CVE-2026-87125\n\nOracle Financials for Asia/Pacific within the Oracle E-Business Suite (versions 12.2.8-12.2.15) contains a vulnerability in the Internal Operations component. A low-privileged attacker with network access via HTTP can exploit this flaw to read, modify, or delete critical data and cause a partial denial of service, as indicated by a CVSS base score of 8.3.\n\nAffected products:\n- Oracle Financials for Asia/Pacific (12.2.8-12.2.15)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87125\n\n## CVE-2026-87149\n\nCVE-2026-87149 is a vulnerability in the Award/PO component of Oracle E-Business Suite's Contract Lifecycle Management for Public Sector (versions 12.2.8-12.2.15). The flaw allows a low-privileged, network-authenticated attacker to perform unauthorized access, updates, insertions, or deletions of data via HTTP. The vulnerability carries a CVSS 3.1 base score of 7.1.\n\nAffected products:\n- Contract Lifecycle Management for Public Sector (12.2.8-12.2.15)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87149\n\n## CVE-2026-87164\n\nCVE-2026-87164 is a high-severity vulnerability in the Oracle Banking Branch product (Reports component). The flaw allows a low-privileged, network-adjacent attacker to perform a full system takeover via HTTP, provided they can successfully induce human interaction from another user. The vulnerability carries a CVSS 3.1 score of 8.0 and involves a scope change, meaning it can impact other integrated products within the environment.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87164\n\n## CVE-2026-101813\n\nOracle E-Business Suite's Engineering component (Change Management) is vulnerable to a network-based attack allowing a low-privileged user to achieve full compromise of the Engineering component. The vulnerability is rated with a CVSS score of 8.8, indicating significant impact on confidentiality, integrity, and availability.\n\nAffected products:\n- E-Business Suite (12.2.3-12.2.15)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101813\n\n## CVE-2026-101820\n\nOracle General Ledger, part of the E-Business Suite, contains a vulnerability in the ADADMIN component affecting versions 12.2.3 through 12.2.15. The vulnerability is network-accessible via HTTP and allows a low-privileged attacker to compromise the application, potentially resulting in a full takeover.\n\nAffected products:\n- General Ledger (12.2.3-12.2.15)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101820\n\n## CVE-2026-101822\n\nOracle Bills of Material in Oracle E-Business Suite versions 12.2.3 through 12.2.15 contains a vulnerability in the Internal Operations component. A high-privileged attacker with network access via HTTP can achieve a scope-changing exploit resulting in unauthorized read/write access to data and partial denial of service. The vulnerability is characterized as difficult to exploit.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101822\n\n## CVE-2026-101823\n\nCVE-2026-101823 is a vulnerability in the Oracle Bills of Material component of Oracle E-Business Suite affecting versions 12.2.3 through 12.2.15. The vulnerability allows a low-privileged attacker with network access via HTTP to potentially take over the component. It is rated with a CVSS 3.1 base score of 7.5, indicating high impact on confidentiality, integrity, and availability, though it is noted as difficult to exploit.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101823\n\n## CVE-2026-101847\n\nOracle E-Business Suite Bills of Material contains an internal operations vulnerability that allows a low-privileged attacker with network access via HTTP to take over the component. Successful exploitation yields full confidentiality, integrity, and availability impacts.\n\nAffected products:\n- Oracle E-Business Suite (12.2.3 - 12.2.15)\n- Oracle Bills of Material (12.2.3 - 12.2.15)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101847\n\n## CVE-2026-101849\n\nOracle E-Business Suite Installed Base component 'Create Item Instance' is vulnerable to a cross-site scripting or similar injection attack requiring human interaction. A low-privileged attacker with network access can leverage this vulnerability to gain unauthorized access to data or perform unauthorized modifications, affecting the confidentiality and integrity of the system with potential scope impact.\n\nAffected products:\n- E-Business Suite (12.2.3-12.2.15)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101849\n\n## CVE-2026-101851\n\nCVE-2026-101851 is a vulnerability in the Data Provider UI component of Oracle E-Business Suite's Installed Base. It allows a low-privileged attacker with network access to leverage HTTP to gain unauthorized access to critical data, or perform unauthorized update, insert, or delete operations on sensitive data within the Installed Base module. The vulnerability is considered easily exploitable with a CVSS 3.1 score of 7.1.\n\nAffected products:\n- E-Business Suite (12.2.3-12.2.15)\n- Installed Base\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101851\n\n## CVE-2026-83361\n\nOracle Contract Lifecycle Management for Public Sector, a component of E-Business Suite versions 12.2.3 through 12.2.15, contains a vulnerability that allows a low-privileged attacker with network access to perform unauthorized creation, deletion, or modification of critical data, as well as unauthorized access to data via HTTP.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-83361\n\n## CVE-2026-83363\n\nOracle Contract Lifecycle Management for Public Sector (part of E-Business Suite) is vulnerable to a remote code execution or complete system takeover via HTTP. The vulnerability is rated with a CVSS score of 8.8, allowing a low-privileged user with network access to compromise the integrity, availability, and confidentiality of the application.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-83363\n\n## CVE-2026-87301\n\nOracle VM VirtualBox version 7.2.16 contains a vulnerability in the Core component that allows a low-privileged local attacker to achieve scope change, gain unauthorized access to critical data, and trigger a complete denial-of-service via a hang or repeatable crash. The vulnerability is rated with a CVSS score of 8.4, highlighting significant confidentiality and availability impacts for the host infrastructure.\n\nAffected products:\n- VM VirtualBox (7.2.16)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-87301\n\n## CVE-2026-91338\n\nCVE-2026-91338 is a vulnerability in the iSupport component of Oracle E-Business Suite (versions 12.2.3 through 12.2.15). The flaw allows a low-privileged attacker with network access to perform unauthorized creation, modification, or deletion of critical data, as well as unauthorized read access, via HTTP requests. The vulnerability is rated with a CVSS 3.1 base score of 7.1.\n\nAffected products:\n- iSupport (12.2.3-12.2.15)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-91338",
       "published": "2026-12-01T15:36:25.000Z",
       "labels": [
         "roundup"
       ],
       "object_refs": [
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "vulnerability--093febc0-7f86-5f59-9f11-289003a02ae5",
         "vulnerability--0d658eb2-f587-52f7-89bc-ee36abc377ba",
         "vulnerability--0d991e10-a400-5ea8-b214-92f7e76f5c69",
         "vulnerability--13e4a4ee-5ce4-54d6-a64d-115b64287cea",
         "vulnerability--1498716c-c35c-58c3-a7f1-d5cac9f48eea",
+        "vulnerability--1aa8842a-65c5-5fce-afe9-9d4607a5e0fd",
         "vulnerability--1ad8a18c-7375-5af5-9a51-a0659dcd11fd",
         "vulnerability--1cb27bc8-5748-58fc-b7e5-557e1534e7cd",
         "vulnerability--1e112057-d7db-5051-91b8-749bbb26c14d",
         "vulnerability--1e43d670-2844-5c59-8ccf-b122e8c75ff8",
+        "vulnerability--249dd2c9-d207-5c87-b9cf-d79acf7fea1b",
         "vulnerability--27759fd6-6271-5b4d-9c10-3e00413f1720",
         "vulnerability--2d476d40-1f06-5a00-92a8-597469f0031b",
         "vulnerability--3217149f-0e48-5563-90ca-6561031b6442",
         "vulnerability--36a10601-63a3-555e-8947-e3b140d23a50",
         "vulnerability--3859ecd0-fb23-5e14-9c1b-f796a23ff325",
         "vulnerability--3f0b1743-63ba-5a89-9fad-04de7e506d65",
+        "vulnerability--463bd51c-642d-52a3-ad1b-801386fef408",
         "vulnerability--47e3aef2-3cd8-5295-adc8-0ace8ef8aa42",
         "vulnerability--484325e1-c740-5260-88a5-854f3e813c91",
+        "vulnerability--4c3b728f-7a2d-59ca-a693-39208abc9900",
         "vulnerability--51f908a4-203b-5890-bed9-76a6e3909596",
+        "vulnerability--54be5255-fb21-5280-9257-74f0a93f5642",
         "vulnerability--5d525076-3b2c-54ea-9d07-b3045c6b5da1",
         "vulnerability--6069bbfe-d85b-52c7-be98-838b9b213f14",
         "vulnerability--607a600d-babb-5ff1-bcc6-f96134402de2",
         "vulnerability--62d4c162-067a-5acb-b28a-b2eb2ae4fcc4",
+        "vulnerability--6b5c71c7-accd-589c-ba28-f8c88f9d1a47",
+        "vulnerability--70741902-180e-5af8-8e77-f48e0dd68108",
         "vulnerability--70c726ee-66fc-5264-a2fc-e90db1de392b",
+        "vulnerability--7395fee0-ea68-516e-9b37-f9fb982efec9",
         "vulnerability--770e50fc-4f5b-5900-b199-ac6a4b2c3611",
         "vulnerability--7d4dc2fe-d5cd-5084-ba2c-c79d9e218ff4",
         "vulnerability--7e24344d-ce5d-569d-ad80-df96a8fd74a7",
@@ -20332,19 +20430,31 @@
         "vulnerability--90b13b9a-946f-52f9-b9cd-51daac5b5e0e",
         "vulnerability--95d83247-5965-5273-8699-2436dcb5769d",
         "vulnerability--9b9c12ef-30bc-5de3-b3ca-aa688fb9d5ea",
+        "vulnerability--a2bc9cf8-a0bf-5661-98e1-7639cb71b3e8",
         "vulnerability--a74e5605-11dd-56fc-aa20-e37b530abe73",
         "vulnerability--a79dd1c5-8de6-516e-8c61-dd8027bd8d26",
+        "vulnerability--b06d756e-41cf-5290-921d-ad5db8b352b4",
+        "vulnerability--b1af96e0-5da2-581f-a7d5-2ba05a62a49b",
+        "vulnerability--b1b242c7-3eed-51eb-b1c1-195c5b1b16d1",
+        "vulnerability--b3bd327f-c40b-5362-a1e4-77283eaf0625",
         "vulnerability--b91bd735-0434-50a5-b1fc-ab84ba1e577d",
         "vulnerability--ba79a12a-9ae9-5021-a190-00880408363b",
         "vulnerability--c838bf19-31a3-5314-b144-c88cd950a4c7",
         "vulnerability--cf23e971-dccf-5414-a035-fe841d1e5970",
         "vulnerability--cf7e43b3-c497-5f75-b60c-b7ad839b07e8",
+        "vulnerability--d1652afa-c611-57d7-816c-0f5d40382caf",
         "vulnerability--d1b7e690-e38c-5495-acf6-55c05594453f",
+        "vulnerability--d2afaa68-f50e-5d50-9a30-a9f9041ed509",
         "vulnerability--d4c854d7-d463-5cd9-b801-b3d717236da9",
         "vulnerability--d4fb7c22-37fc-5c47-b2d2-b8fb6f946ff6",
         "vulnerability--e0ac1770-273a-5537-90ed-20520f7dd21c",
         "vulnerability--e9e94a6a-4902-5623-8fd0-5efc29c92e8f",
-        "vulnerability--eacf3522-34fe-56ad-bdb5-410d8e56d57b"
+        "vulnerability--eacf3522-34fe-56ad-bdb5-410d8e56d57b",
+        "vulnerability--ebc8ee4a-10aa-5784-855e-a0791531abd5",
+        "vulnerability--ed841a6a-392c-5fd6-ade3-2ae0781ebb5e",
+        "vulnerability--f2aa02b8-3992-54c8-a163-bb58ad044b83",
+        "vulnerability--f78166f7-5b26-5b3a-bba3-1faf7d4b472e",
+        "vulnerability--fca3404c-bc51-54c7-bd5a-11e02c054b88"
       ],
       "external_references": [
         {
@@ -20354,15 +20464,15 @@
         },
         {
           "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87322"
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91347"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-oracle-security-updates",
       "x_craftedsignal_event_id": "brief-2026-12-oracle-security-updates",
-      "x_craftedsignal_revision": 20,
+      "x_craftedsignal_revision": 21,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-oracle-security-updates/",
-      "x_craftedsignal_activity_at": "2026-12-02T21:18:58.000Z",
+      "x_craftedsignal_activity_at": "2026-12-02T21:56:15.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
@@ -31059,6 +31169,55 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--dfc80018-71a5-56c2-8cb0-a3ae03374766",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T21:54:42.000Z",
+      "modified": "2026-12-02T21:54:42.000Z",
+      "name": "Vapor JWTKit: Authentication bypass via missing audience validation (CVE-2026-142551)",
+      "description": "## Overview\n\nJWTKit, a Swift library for JSON Web Token signing and verification, contains a vulnerability in its AppleIdentityToken, GoogleIdentityToken, and MicrosoftIdentityToken implementations. The library fails to validate the 'aud' (audience) claim against the application's intended audience. This flaw enables an attacker to obtain a legitimate ID token for an attacker-controlled OAuth or OIDC client and present it to a different application that relies on the provider's keys. If the target application uses JWTKit's default verification without an additional `audience.verifyIntendedAudience()` check, it may incorrectly accept the token, leading to potential authentication bypass or account takeover.\n\n## Impact\n\nSuccessful exploitation can result in authentication bypass or account takeover. Applications that independently validate the intended audience are not affected by this specific issue.\n\n## Recommendation\n\n- Upgrade to Vapor JWTKit 5.8.0 or later.\n- Audit existing authentication logic to ensure explicit verification of the 'aud' claim using `audience.verifyIntendedAudience()` for any integration using Apple, Google, or Microsoft identity tokens.",
+      "published": "2026-12-02T21:54:42.000Z",
+      "labels": [
+        "CVE-2026-142551",
+        "authentication-bypass"
+      ],
+      "object_refs": [
+        "attack-pattern--d1ed5799-980b-5d2c-bc5a-beb8d47d4d92",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--aee71c21-c284-5b12-ab99-4efb216d24a1",
+        "vulnerability--a932e542-cd06-522b-8b40-847a4c4e2479"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-jwtkit-audience-bypass-cve-2026-142551",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-jwtkit-audience-bypass-cve-2026-142551/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142551"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142551"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-jwtkit-audience-bypass-cve-2026-142551",
+      "x_craftedsignal_event_id": "brief-2026-12-02-jwtkit-audience-bypass-cve-2026-142551",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-jwtkit-audience-bypass-cve-2026-142551/",
+      "x_craftedsignal_activity_at": "2026-12-02T21:54:42.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e0f85c11-45d5-571d-bd9d-c0f6e02ae8df",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T09:45:16.000Z",
@@ -34272,6 +34431,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--2710a487-8cac-5a46-bb1c-780d04bddf33",
+      "name": "JWTKit (\u003c 5.8.0)",
+      "vendor": "Vapor"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--274a7288-88f2-5891-b367-12145b304cf9",
       "name": "KNXnet/IP Interface IPS/S3.1.1 (\u003c= 1.0.494)",
       "vendor": "ABB"
@@ -36228,6 +36394,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--aee71c21-c284-5b12-ab99-4efb216d24a1",
+      "name": "JWTKit (4.0.0 through 5.7.9)",
+      "vendor": "Vapor"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--af68e920-f58a-5c4b-b056-28321b1c7e3c",
       "name": "Mongoose (\u003e= 7.21, \u003c 7.24)",
       "vendor": "Cesanta"
@@ -37663,6 +37836,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--07094bc8-84c4-5c5f-9a06-254aab646484",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142550",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142550",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142550"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--0721a6c3-7139-5f17-a669-932883607330",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -37705,6 +37894,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-137287",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137287"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--093febc0-7f86-5f59-9f11-289003a02ae5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-83418",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-83418",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83418"
         }
       ]
     },
@@ -38159,6 +38364,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--1aa8842a-65c5-5fce-afe9-9d4607a5e0fd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-87164",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-87164",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87164"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--1ad8a18c-7375-5af5-9a51-a0659dcd11fd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -38569,6 +38790,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-142212",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142212"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--249dd2c9-d207-5c87-b9cf-d79acf7fea1b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-83420",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-83420",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83420"
         }
       ]
     },
@@ -39567,6 +39804,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--463bd51c-642d-52a3-ad1b-801386fef408",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-87149",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-87149",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87149"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--46e03f18-de94-5694-ac60-f5082dc1f979",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -39855,6 +40108,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--4c3b728f-7a2d-59ca-a693-39208abc9900",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-101849",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-101849",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101849"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--4caa1095-25cf-5fec-ae5e-e50daabb90d7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -40073,6 +40342,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-99845",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99845"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--54be5255-fb21-5280-9257-74f0a93f5642",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-101813",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-101813",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101813"
         }
       ]
     },
@@ -40751,6 +41036,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--6b5c71c7-accd-589c-ba28-f8c88f9d1a47",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-83425",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-83425",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83425"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--6c9912dd-3986-58a0-ab3c-a3fb213dedf4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -40911,6 +41212,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--70741902-180e-5af8-8e77-f48e0dd68108",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-91347",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-91347",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91347"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--708d7a27-9c71-5010-96af-1c3daba47ba0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -41033,6 +41350,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-128855",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128855"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--7395fee0-ea68-516e-9b37-f9fb982efec9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-83489",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-83489",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83489"
         }
       ]
     },
@@ -42575,6 +42908,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--a2bc9cf8-a0bf-5661-98e1-7639cb71b3e8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-101823",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-101823",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101823"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--a2e6a7b4-287b-570c-914c-f047c874b64f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -42793,6 +43142,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-139365",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139365"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--a932e542-cd06-522b-8b40-847a4c4e2479",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142551",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142551",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142551"
         }
       ]
     },
@@ -43055,6 +43420,54 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--b06d756e-41cf-5290-921d-ad5db8b352b4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-101820",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-101820",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101820"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--b1af96e0-5da2-581f-a7d5-2ba05a62a49b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-83361",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-83361",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83361"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--b1b242c7-3eed-51eb-b1c1-195c5b1b16d1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-87125",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-87125",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87125"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--b20ef82e-5496-5fb7-89f8-62a54aa71eb4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -43065,6 +43478,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-141338",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141338"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--b3bd327f-c40b-5362-a1e4-77283eaf0625",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-101847",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-101847",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101847"
         }
       ]
     },
@@ -44063,6 +44492,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--d1652afa-c611-57d7-816c-0f5d40382caf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-91338",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-91338",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91338"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--d19db65a-f553-510b-9217-883036c5876b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -44121,6 +44566,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-100046",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100046"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--d2afaa68-f50e-5d50-9a30-a9f9041ed509",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-83417",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-83417",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83417"
         }
       ]
     },
@@ -44927,6 +45388,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--ebc8ee4a-10aa-5784-855e-a0791531abd5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-83445",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-83445",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83445"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--ec42d4fa-2d59-54e4-93ae-15fc33991983",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -44953,6 +45430,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-136937",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136937"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--ed841a6a-392c-5fd6-ade3-2ae0781ebb5e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-101851",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-101851",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101851"
         }
       ]
     },
@@ -45135,6 +45628,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--f2aa02b8-3992-54c8-a163-bb58ad044b83",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-87301",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-87301",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87301"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--f2e1ed82-0e81-5369-bf7b-4dc6abf8af8d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -45311,6 +45820,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--f78166f7-5b26-5b3a-bba3-1faf7d4b472e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-101822",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-101822",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101822"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--f967e187-cfc2-5817-a5ef-79ac822ad382",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -45401,6 +45926,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-8501",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-8501"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--fca3404c-bc51-54c7-bd5a-11e02c054b88",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-83363",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-83363",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83363"
         }
       ]
     },
