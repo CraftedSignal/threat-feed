@@ -1,5 +1,7 @@
 import importlib.util
 import json
+import subprocess
+import sys
 from pathlib import Path
 import tempfile
 import unittest
@@ -70,6 +72,33 @@ class VendorSubscriptionContracts(unittest.TestCase):
             target.parent.mkdir(parents=True)
             target.write_text("ok", encoding="utf-8")
             self.assertFalse(link_contract.check(root))
+
+    def test_taxonomy_parallel_checks_match_serial_results(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for i in range(130):
+                page = root / "briefs" / str(i) / "index.html"
+                page.parent.mkdir(parents=True)
+                page.write_text(
+                    '<a href="/vendors/known/">Known</a>'
+                    '<a href="/products/missing%20product/">Missing</a>'
+                    '<a href="/subscribe/?vendor=Acme&amp;source=feed">Subscribe</a>'
+                    '<a href="https://example.test/products/other">External</a>', encoding="utf-8"
+                )
+            target = root / "vendors" / "known" / "index.html"
+            target.parent.mkdir(parents=True)
+            target.write_text("ok", encoding="utf-8")
+            script = str(HERE / "check_taxonomy_links.py")
+            serial = subprocess.run([sys.executable, script, str(root), "--workers", "1"], capture_output=True)
+            parallel = subprocess.run([sys.executable, script, str(root), "--workers", "2"], capture_output=True)
+            self.assertEqual(serial.returncode, 1)
+            self.assertEqual((serial.returncode, serial.stdout, serial.stderr),
+                             (parallel.returncode, parallel.stdout, parallel.stderr))
+            self.assertEqual(serial.stderr.count(b"taxonomy link has no generated target"), 130)
+            self.assertEqual(serial.stderr.count(b"vendor subscription link target is missing"), 130)
+            invalid = subprocess.run([sys.executable, script, str(root), "--workers", "0"], capture_output=True)
+            self.assertNotEqual(invalid.returncode, 0)
+            self.assertIn(b"workers must be positive", invalid.stderr)
 
 
 if __name__ == "__main__":
