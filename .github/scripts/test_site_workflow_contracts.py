@@ -59,7 +59,9 @@ class SiteWorkflowContracts(unittest.TestCase):
         self.assertEqual(deploy['timeout-minutes'], 25)
         for name in ['pages', 'id-token', 'actions']:
             self.assertEqual(deploy['permissions'][name], 'write')
-        self.assertEqual(action(deploy, 'actions/deploy-pages')['with']['timeout'], 1200000)
+        # deploy-pages caps its timeout at ten minutes; larger values warn and
+        # have the same effective timeout.
+        self.assertEqual(action(deploy, 'actions/deploy-pages')['with']['timeout'], 600000)
         self.assertEqual(action(build, 'actions/upload-pages-artifact')['with']['retention-days'], 1)
         deploy_index = steps(deploy).index(action(deploy, 'actions/deploy-pages'))
         cleanup_index, cleanup = next((i, s) for i, s in enumerate(steps(deploy))
