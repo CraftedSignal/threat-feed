@@ -1,0 +1,3 @@
+{{- $sha := os.Getenv "GITHUB_SHA" -}}
+{{- if $sha -}}{{- $sha = substr $sha 0 7 -}}{{- else -}}{{- $sha = "dev" -}}{{- end -}}
+{{- dict "version" $sha "built_at" (now.UTC.Format "2006-01-02 15:04 UTC") | jsonify | safeJS -}}

@@ -8,6 +8,7 @@ import {
   updateBriefQuery,
 } from './brief-filters.js';
 import { briefCardHeadingTag, groupBriefs } from './brief-groups.js';
+import { renderBuildInfo } from './build-info.js';
 
 // Theme toggle + Pagefind search + addressable brief filters + mobile menu wiring.
 // Default mode is 'auto' (follow OS); the toggle cycles auto → light → dark.
@@ -777,4 +778,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initTaxonomyFilter();
   initCopyIocs();
   initBriefSidebarToggle();
+  renderBuildInfo(document.querySelector('[data-build-info]'));
 });
