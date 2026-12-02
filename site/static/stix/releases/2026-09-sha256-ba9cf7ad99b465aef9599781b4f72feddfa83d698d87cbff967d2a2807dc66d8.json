@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--71581c23-be9c-5ca8-8cbd-79a90ae077ae",
+  "id": "bundle--a15f9341-9026-5648-90ad-3fc4e5debf82",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1551,22 +1551,6 @@
           "source_name": "mitre-attack",
           "external_id": "T1185",
           "url": "https://attack.mitre.org/techniques/T1185"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--8421e466-d7ca-5323-89f1-e65b71cf62ab",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Gather Victim Identity Information",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1589",
-          "url": "https://attack.mitre.org/techniques/T1589"
         }
       ]
     },
@@ -11937,17 +11921,6 @@
       "relationship_type": "has",
       "source_ref": "software--c87f20ff-3a05-502e-a314-b1579f1142d9",
       "target_ref": "vulnerability--fb0f3c32-0c43-5d68-bba5-24bbeb2453f1"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--2b8fc4f3-1ccf-5be5-b58a-c1600811231b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--97101f94-f996-5dd8-9c14-87d148f98822",
-      "target_ref": "vulnerability--f9e981e7-c220-517e-bbcd-1ad7496f1748"
     },
     {
       "type": "relationship",
@@ -34036,17 +34009,6 @@
       "relationship_type": "uses",
       "source_ref": "report--4202df1e-2403-525a-b0f2-4521782a00e1",
       "target_ref": "attack-pattern--36f75960-21d7-5b18-ab74-397c6325eceb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--b378d695-32ca-566a-9301-410929e3eb6e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-03T03:48:44.000Z",
-      "modified": "2026-09-03T03:48:44.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--51e84505-1c3b-5bca-b827-a9a1c361ff43",
-      "target_ref": "attack-pattern--8421e466-d7ca-5323-89f1-e65b71cf62ab"
     },
     {
       "type": "relationship",
@@ -66536,44 +66498,6 @@
       },
       "x_craftedsignal_cvss_max": 7.2,
       "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--51e84505-1c3b-5bca-b827-a9a1c361ff43",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-03T03:48:44.000Z",
-      "modified": "2026-09-03T03:48:44.000Z",
-      "name": "Unauthenticated Account Takeover in Flowise via CVE-2025-58434",
-      "description": "## Overview\n\nCVE-2025-58434 is a critical vulnerability affecting Flowiseai Flowise versions 3.0.5 and earlier. The vulnerability exists within the application's account management API, specifically the `/api/v1/account/forgot-password` endpoint. When an attacker sends a password reset request to this endpoint with a target user's email address, the server improperly includes a valid `tempToken` within the JSON API response. \n\nThis leak occurs because the application fails to adequately sanitize the response or restrict sensitive information when the request is processed. Because the `tempToken` is returned directly to the requester, an attacker can bypass the intended password reset workflow, which should require access to the user's email inbox. This enables full, unauthenticated account takeover of any user within the target Flowise instance. The vulnerability has a CVSS v3.1 score of 9.8, and multiple functional proof-of-concept exploits have been published publicly, significantly lowering the barrier for exploitation.\n\n## Attack Chain\n\n1. The attacker performs reconnaissance to identify a Flowise instance reachable over the network.\n2. The attacker selects a target email address associated with an account on the target Flowise instance.\n3. The attacker sends an HTTP POST request to the `/api/v1/account/forgot-password` endpoint with the target's email address.\n4. The Flowise server processes the request and generates a `tempToken` for the password reset.\n5. The server returns a 200 OK response containing the `tempToken` in the response body.\n6. The attacker extracts the `tempToken` from the response.\n7. The attacker uses the extracted `tempToken` to interact with the password reset completion endpoint to set a new password.\n8. The attacker gains full control over the compromised account.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated attackers to perform a full account takeover of any user in the Flowise instance. This results in the loss of confidentiality and integrity of all workflows, credentials, and data accessible to that user account. Given the nature of Flowise, this likely includes exposure of API keys, sensitive data processing logs, and control over downstream automated workflows.\n\n## Recommendation\n\n* Immediately upgrade all Flowise instances to version 3.0.6 or later to mitigate CVE-2025-58434.\n* Audit access logs for anomalous POST requests to the `/api/v1/account/forgot-password` endpoint.\n* Monitor web server logs for high volumes of password reset requests from single source IPs, which may indicate automated scanning or exploitation attempts.\n* Deploy the provided detection rule to identify and block potential exploitation attempts targeting this endpoint.\n",
-      "published": "2026-09-03T03:48:44.000Z",
-      "object_refs": [
-        "attack-pattern--8421e466-d7ca-5323-89f1-e65b71cf62ab",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--97101f94-f996-5dd8-9c14-87d148f98822",
-        "vulnerability--f9e981e7-c220-517e-bbcd-1ad7496f1748"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-03-flowise-cve-2025-58434",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-flowise-cve-2025-58434/"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-09-03-flowise-cve-2025-58434",
-      "x_craftedsignal_event_id": "brief-2026-09-03-flowise-cve-2025-58434",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-flowise-cve-2025-58434/",
-      "x_craftedsignal_activity_at": "2026-09-03T03:48:44.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.83819,
-      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -119230,13 +119154,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--97101f94-f996-5dd8-9c14-87d148f98822",
-      "name": "Flowise (\u003c 3.0.6)",
-      "vendor": "Flowiseai"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--972dab95-b8f5-5569-b94e-4392b12b7e26",
       "name": "Server Firmware (FW1120.00-FW1120.01, FW1110.00-FW1110.31, FW1060.00-FW1060.81, FW950.00-FW950.H3)",
       "vendor": "IBM"
@@ -144262,22 +144179,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-89059",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89059"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--f9e981e7-c220-517e-bbcd-1ad7496f1748",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2025-58434",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2025-58434",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-58434"
         }
       ]
     },

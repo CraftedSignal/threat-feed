@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--eb1b88aa-d4d1-5aae-a4f7-f13891cbe767",
+  "id": "bundle--22e390eb-7e1f-5c5d-9b47-e41eacc1f293",
   "objects": [
     {
       "type": "attack-pattern",
@@ -6937,7 +6937,7 @@
       "id": "report--0e96430e-bf19-5fc8-9a9c-d1b3515398ab",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T03:31:29.000Z",
-      "modified": "2026-12-02T03:31:29.000Z",
+      "modified": "2026-12-02T04:23:11.000Z",
       "name": "Uploadcare WordPress Plugin: Arbitrary file upload (CVE-2026-119067)",
       "description": "## Overview\n\nThe Uploadcare File Uploader and Adaptive Delivery plugin for WordPress is vulnerable to arbitrary file uploads in versions up to and including 3.1.0. This flaw stems from a lack of capability validation on the plugin's attachment-registration and cloud-to-local transfer actions. \n\n## Impact\n\nSuccessful exploitation allows an authenticated attacker with Subscriber-level access or higher to upload arbitrary files to the target web server. This file upload capability can be leveraged to achieve remote code execution (RCE) on the server, compromising the integrity and availability of the WordPress environment. The vulnerability has a CVSS v3.1 base score of 8.8.\n\n## Recommendation\n\nThere is currently no disclosed patch or fixed version for this vulnerability in the provided evidence. \n\n- Audit the WordPress site for installations of the \"Uploadcare File Uploader and Adaptive Delivery\" plugin. \n- Monitor for unauthorized file uploads or unusual file creations in the WordPress uploads directory, particularly those with executable extensions (e.g., .php, .phtml). \n- Review administrative logs for suspicious activity originating from accounts with Subscriber-level privileges.",
       "published": "2026-12-02T03:31:29.000Z",
@@ -6960,14 +6960,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119067"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=CVE-2026-119067\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-02-uploadcare-wordpress-rce-cve-2026-119067",
       "x_craftedsignal_event_id": "brief-2026-12-02-uploadcare-wordpress-rce-cve-2026-119067",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-uploadcare-wordpress-rce-cve-2026-119067/",
-      "x_craftedsignal_activity_at": "2026-12-02T03:31:29.000Z",
+      "x_craftedsignal_activity_at": "2026-12-02T04:23:11.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
