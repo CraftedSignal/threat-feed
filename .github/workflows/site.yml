@@ -384,7 +384,7 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
         with:
-          timeout: 1200000
+          timeout: 600000
 
       # The generated site is ~417 MB and production publishes several times
       # per day. Pages has already copied the artifact once deploy-pages exits,
