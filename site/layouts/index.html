@@ -56,7 +56,7 @@
     </div>
     <div class="space-y-3">
       {{ range $latestBriefs }}
-        {{ partial "brief-card.html" . }}
+        {{ partialCached "brief-card.html" . .RelPermalink false }}
       {{ else }}
         <p class="text-sm text-muted">No briefs yet - check back soon.</p>
       {{ end }}

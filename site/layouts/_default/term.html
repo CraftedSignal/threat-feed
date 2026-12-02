@@ -67,7 +67,7 @@
 <section class="px-4 md:px-0 pb-12">
   <div class="max-w-6xl mx-auto space-y-3">
     {{ range $pages }}
-      {{ partial "brief-card.html" . }}
+      {{ partialCached "brief-card.html" . .RelPermalink false }}
     {{ end }}
   </div>
 </section>

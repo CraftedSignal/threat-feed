@@ -17,6 +17,7 @@ test('server list groups adjacent matching products while preserving every link 
     for (const name of ['brief-product-identity.html', 'brief-product-group.html']) await copyFile(join(site, 'layouts/partials', name), join(root, 'layouts/partials', name));
     await copyFile(join(site, 'layouts/briefs/list.html'), join(root, 'layouts/briefs/list.html'));
     await copyFile(join(site, 'layouts/briefs/list.briefindex.json'), join(root, 'layouts/briefs/list.briefindex.json'));
+    await copyFile(join(site, 'layouts/_default/term.html'), join(root, 'layouts/_default/term.html'));
     await writeFile(join(root, 'layouts/partials/search.html'), '');
     await writeFile(join(root, 'layouts/partials/briefs-pagination.html'), '');
     for (const name of ['brief-card.html', 'relative-time.html']) await copyFile(join(site, 'layouts/partials', name), join(root, 'layouts/partials', name));
@@ -25,7 +26,7 @@ test('server list groups adjacent matching products while preserving every link 
       const minute = String(59 - i).padStart(2, '0');
       const vendor = i === 2 ? 'Other' : 'Dell';
       const product = i === 4 ? '' : 'Gateway';
-      const front = { title: `Brief ${i}`, date: `2026-11-30T12:${minute}:00Z`, lastmod: `2026-11-30T12:${minute}:00Z`, vendors: i === 5 ? ['Dell', 'Other'] : [vendor], products: i === 6 ? ['Gateway', 'Other'] : [product] };
+      const front = { title: `Brief ${i}`, date: `2026-11-30T12:${minute}:00Z`, lastmod: `2026-11-30T12:${minute}:00Z`, tags: ['fixture'], vendors: i === 5 ? ['Dell', 'Other'] : [vendor], products: i === 6 ? ['Gateway', 'Other'] : [product] };
       const versionA = 'DiskStation Manager (< 7.3.2-86009-5, < 7.4.1-90080-1)';
       const versionB = 'DiskStation Manager (< 7.3.2-86009-5)';
       if (i >= 7 && i <= 11) {
@@ -41,6 +42,7 @@ test('server list groups adjacent matching products while preserving every link 
     execFileSync('hugo', ['--source', root, '--buildFuture', '--quiet'], { stdio: 'pipe' });
     const page = await readFile(join(root, 'public/briefs/index.html'), 'utf8');
     const page2 = await readFile(join(root, 'public/briefs/page/2/index.html'), 'utf8');
+    const tagPage = await readFile(join(root, 'public/tags/fixture/index.html'), 'utf8');
     const index = JSON.parse(await readFile(join(root, 'public/briefs/index.json'), 'utf8'));
     const titles = page.match(/Brief \d+(?=<\/h[34]>)/g);
     assert.deepEqual(titles, Array.from({ length: 30 }, (_, i) => `Brief ${i}`));
@@ -48,6 +50,10 @@ test('server list groups adjacent matching products while preserving every link 
     assert.equal((page2.match(/class="brief-card /g) || []).length, 2);
     assert.match(page, /class="text-sm font-semibold text-muted break-words"/);
     assert.match(page, /<h4[^>]*>Brief 0<\/h4>/);
+    // The same brief is grouped in the listing but standalone in a taxonomy.
+    // A render cache must preserve the correct heading at both call sites.
+    assert.match(tagPage, /<h3[^>]*>Brief 0<\/h3>/);
+    assert.doesNotMatch(tagPage, /<h4[^>]*>Brief 0<\/h4>/);
     assert.match(page, /<h4[^>]*>Brief 1<\/h4>/);
     assert.match(page, /<h3[^>]*>Brief 2<\/h3>/);
     assert.match(page, /<h3[^>]*>Brief 3<\/h3>/);
