@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--4a46d74c-6785-5208-bde1-4b618881e89c",
+  "id": "bundle--695245e2-eb69-58fb-ae5d-3bc249f22d0d",
   "objects": [
     {
       "type": "attack-pattern",
@@ -19612,6 +19612,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--0eb4d1fa-36e8-5b37-85f7-798eebcbcc3a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T05:16:53.000Z",
+      "modified": "2026-12-02T05:16:53.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--f6ad0bb2-f188-508d-848c-7dc0a145ec61",
+      "target_ref": "attack-pattern--3fc83c04-d94a-5ca3-9a9d-a73dbc36e527"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--0eb9bb88-3328-5ec9-aba1-915c67b87b63",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-29T17:04:30.000Z",
@@ -22138,6 +22149,17 @@
       "relationship_type": "has",
       "source_ref": "software--32cc858b-2270-55d4-89be-2c79255556f5",
       "target_ref": "vulnerability--2f5a436b-f412-5c3a-806d-3c36fe8c211e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--11d23606-2374-5128-9d2f-fd4c1e252cd8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T05:16:40.000Z",
+      "modified": "2026-12-02T05:16:40.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--7d1f1ee3-66fd-503c-9b9f-01e44535d9f2",
+      "target_ref": "attack-pattern--633c0a79-a71b-5eb7-9eca-504796091337"
     },
     {
       "type": "relationship",
@@ -98691,17 +98713,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--7c88c0bb-3a94-59f8-b934-2aa0ec2fc619",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--dc0cb987-2aa4-5cd6-a61e-7a6569b7875e",
-      "target_ref": "vulnerability--b66705cd-5b10-5424-a87b-9be70e100f5a"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--7c88f972-179a-5008-8a16-02602bf79b7e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -145155,6 +145166,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--bdb0a45b-7fab-5ef4-aac2-5b8da4825c51",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T05:16:53.000Z",
+      "modified": "2026-12-02T05:16:53.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--f6ad0bb2-f188-508d-848c-7dc0a145ec61",
+      "target_ref": "attack-pattern--4cb06bc1-a177-59d7-804c-95f4bab7e7e1"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--bdb1cd1a-ee9a-57be-a481-6c98b4e47eb1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:28:55.000Z",
@@ -174598,17 +174620,6 @@
       "relationship_type": "has",
       "source_ref": "software--02091b8b-3d48-54f2-b361-0d74a2675a99",
       "target_ref": "vulnerability--b85f4b91-7f9f-51fb-a982-355d800f6541"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--e841a529-fe06-5b55-a7cf-e4edf171acd7",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--55a130b4-2631-5b5b-a455-022becbda23c",
-      "target_ref": "vulnerability--332c6fb5-06cc-5e6f-8bb6-76087dc1778b"
     },
     {
       "type": "relationship",
@@ -227065,45 +227076,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--2d8430ac-ea22-5098-857b-f711d52e4b2e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-02T05:17:26.000Z",
-      "modified": "2026-11-02T05:17:26.000Z",
-      "name": "Network-AI: AgentVCR path traversal vulnerability (CVE-2026-120312)",
-      "description": "Network-AI from 5.13.4 before 5.15.5 contains a path traversal vulnerability in AgentVCR. Attackers can pass traversal sequences to load() or save() to disclose sensitive JSON data or overwrite policy files such as AuthGuardian trust-level configuration.\n",
-      "published": "2026-11-02T05:17:26.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "vulnerability--676a946b-055c-53ac-9755-3b8e9504be42"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-02-network-ai-path-traversal",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-network-ai-path-traversal/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120312"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-02-network-ai-path-traversal",
-      "x_craftedsignal_event_id": "brief-2026-11-02-network-ai-path-traversal",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-network-ai-path-traversal/",
-      "x_craftedsignal_activity_at": "2026-11-02T05:17:26.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--2da4bf27-103c-566e-bb36-be22df719552",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-11T14:00:58.000Z",
@@ -253912,60 +253884,6 @@
       },
       "x_craftedsignal_cvss_max": 7.8,
       "x_craftedsignal_epss_max": 0.00269,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--49185db1-b929-5e2b-a215-fc5688e235fa",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-02T05:05:00.000Z",
-      "modified": "2026-11-13T21:28:19.000Z",
-      "name": "C-Kermit: Multiple vulnerabilities including RCE",
-      "description": "## Overview\n\nA code quality sweep of C-Kermit has identified three distinct security vulnerabilities. The most critical issue allows for remote code execution when a user interacts with a malicious peer. Additional vulnerabilities include an authentication bypass and TLS certificate spoofing. These issues are currently documented under GitHub Security Advisories; CVE identifiers are pending allocation. Users are advised to monitor the upstream repository for patch releases.\n\n## Impact\n\nSuccessful exploitation of the RCE vulnerability could allow an attacker to achieve remote code execution on the system running C-Kermit by simulating a malicious peer connection. The authentication bypass and TLS spoofing flaws compromise the integrity and confidentiality of communication sessions.\n\n## Recommendation\n\n* Monitor the C-Kermit GitHub repository and security advisories for the release of patched versions.\n* Audit systems running C-Kermit to identify and restrict exposure to untrusted or public peer connections.\n* Until patches are available, avoid connecting C-Kermit to untrusted remote peers, as these interactions facilitate the observed RCE and authentication bypass vectors.\n",
-      "published": "2026-11-02T05:05:00.000Z",
-      "labels": [
-        "authentication-bypass",
-        "rce",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--dc0cb987-2aa4-5cd6-a61e-7a6569b7875e",
-        "vulnerability--b66705cd-5b10-5424-a87b-9be70e100f5a"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-02-c-kermit-vulnerabilities",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-c-kermit-vulnerabilities/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/OpenKermit/ckermit/security/advisories/GHSA-c5px-7h4c-gj8p"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://seclists.org/oss-sec/2026/q4/464"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=CVE-2026-129125\u0026utm_source=rss\u0026utm_medium=rss"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-02-c-kermit-vulnerabilities",
-      "x_craftedsignal_event_id": "brief-2026-11-02-c-kermit-vulnerabilities",
-      "x_craftedsignal_revision": 2,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-c-kermit-vulnerabilities/",
-      "x_craftedsignal_activity_at": "2026-11-13T21:28:19.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 8.1,
-      "x_craftedsignal_epss_max": 0.01031,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -296078,6 +295996,61 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--7d1f1ee3-66fd-503c-9b9f-01e44535d9f2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T05:16:40.000Z",
+      "modified": "2026-12-02T05:16:40.000Z",
+      "name": "Windows Mimikatz binary execution detection",
+      "description": "## Overview\nThis detection rule identifies the execution of the native mimikatz.exe binary or renamed binaries identified by the original file name property. Mimikatz is a credential dumping tool used to extract sensitive authentication data from system memory.\n\n## Attack Chain\nMimikatz is a widely used tool for extracting authentication credentials, posing a severe security risk. The detection focuses on EDR telemetry capturing process creation events.\n\n## Impact\nIf confirmed malicious, this activity enables attackers to obtain credentials, escalate privileges, and move laterally across the network, leading to potential data breaches and system compromise.\n\n## Recommendation\n- Deploy the provided logic to your EDR telemetry feed to identify credential dumping activity.\n- Ensure EDR agents are correctly mapping telemetry to the CIM Endpoint data model to facilitate the detection of both process names and original file names.\n- Investigate alerts triggered by this detection to differentiate between authorized security testing and unauthorized credential harvesting.",
+      "published": "2026-12-02T05:16:40.000Z",
+      "labels": [
+        "credential-dumping",
+        "endpoint",
+        "windows"
+      ],
+      "object_refs": [
+        "attack-pattern--633c0a79-a71b-5eb7-9eca-504796091337",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-mimikatz-detection",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mimikatz-detection/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_mimikatz_binary_execution.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://media.defense.gov/2023/May/24/2003229517/-1/-1/0/CSA_Living_off_the_Land.PDF"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.cisa.gov/uscert/sites/default/files/publications/aa22-320a_joint_csa_iranian_government-sponsored_apt_actors_compromise_federal%20network_deploy_crypto%20miner_credential_harvester.pdf"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.varonis.com/blog/what-is-mimikatz"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-mimikatz-detection",
+      "x_craftedsignal_event_id": "brief-2026-12-02-mimikatz-detection",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mimikatz-detection/",
+      "x_craftedsignal_activity_at": "2026-12-02T05:16:40.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--7d33fbef-1e0f-52a9-ad4a-06e6cb49916d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T23:39:23.000Z",
@@ -299303,47 +299276,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.1,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--807ab68c-259f-531a-a621-3747257b1fd8",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-02T05:17:10.000Z",
-      "modified": "2026-11-02T05:17:10.000Z",
-      "name": "Linksys E8450: Stack-based buffer overflow in portal.cgi (CVE-2026-120283)",
-      "description": "A vulnerability was identified in Linksys E8450 firmware version 1.2.00.360516. The issue involves the `strcpy` function in the file `/www/cgi-bin/portal.cgi`. Manipulation of the `hidden_timezone` argument leads to a stack-based buffer overflow. The attack can be executed remotely. The vendor was contacted regarding this disclosure but did not respond.\n",
-      "published": "2026-11-02T05:17:10.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--55a130b4-2631-5b5b-a455-022becbda23c",
-        "vulnerability--332c6fb5-06cc-5e6f-8bb6-76087dc1778b"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-02-linksys-e8450-rce",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-linksys-e8450-rce/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120283"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-11-02-linksys-e8450-rce",
-      "x_craftedsignal_event_id": "brief-2026-11-02-linksys-e8450-rce",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-linksys-e8450-rce/",
-      "x_craftedsignal_activity_at": "2026-11-02T05:17:10.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.01038,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -398916,6 +398848,62 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--f6ad0bb2-f188-508d-848c-7dc0a145ec61",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T05:16:53.000Z",
+      "modified": "2026-12-02T05:16:53.000Z",
+      "name": "Braodo Stealer network and endpoint behavior correlation",
+      "description": "## Overview\nThis analytic correlates Cisco Secure Firewall Threat Defense Braodo Stealer signature detections with additional risk events associated with the Braodo Stealer analytic story. It identifies systems where both the firewall detection and at least one other distinct Braodo-related analytic produce risk events, grouping related endpoint and network findings for investigation.\n\n## Attack Chain\nThis detection monitors for the coexistence of network-level signatures and endpoint behaviors on a single system, effectively identifying multi-staged activity associated with the Braodo Stealer campaign.\n\n## Impact\nThe correlation identifies systems showing evidence of Braodo Stealer network communication and associated endpoint activity, facilitating investigation of potential command and control or exfiltration stages.\n\n## Recommendation\nEnable the Cisco Secure Firewall Braodo detection and at least one other detection within the Braodo Stealer analytic story to generate necessary system risk events. Configure asset identification to resolve firewall IPs and endpoint hostnames to a shared IP for accurate correlation.",
+      "published": "2026-12-02T05:16:53.000Z",
+      "labels": [
+        "command-and-control",
+        "exfiltration",
+        "malware"
+      ],
+      "object_refs": [
+        "attack-pattern--3fc83c04-d94a-5ca3-9a9d-a73dbc36e527",
+        "attack-pattern--4cb06bc1-a177-59d7-804c-95f4bab7e7e1",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1edfeb55-27e1-5902-b73a-a579755e07c3",
+        "software--9387fe0f-6725-5207-9634-e0b85646932a",
+        "software--e2b5646e-b488-50fe-bd79-8ffd4e160216",
+        "software--e730d7ef-a68c-54b7-8127-7342a4893d8c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-braodo-stealer",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-braodo-stealer/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/network/braodo_stealer_behavior_identified.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.snort.org/advisories/talos-rules-2026-10-28"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.splunk.com/en_us/blog/security/cracking-braodo-stealer-analyzing-python-malware-and-its-obfuscated-loader.html"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-braodo-stealer",
+      "x_craftedsignal_event_id": "brief-2026-12-02-braodo-stealer",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-braodo-stealer/",
+      "x_craftedsignal_activity_at": "2026-12-02T05:16:53.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--f6b0c52b-b0dd-5a8a-a0d2-a8a338315162",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-16T16:57:49.000Z",
@@ -417637,13 +417625,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--55a130b4-2631-5b5b-a455-022becbda23c",
-      "name": "E8450 (1.2.00.360516)",
-      "vendor": "Linksys"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--55a679c1-7909-5e23-b4a7-6b2bba3adca2",
       "name": "X6000R (9.4.0cu.1640_B20260528)",
       "vendor": "TOTOLINK"
@@ -434846,13 +434827,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--dc0cb987-2aa4-5cd6-a61e-7a6569b7875e",
-      "name": "C-Kermit (\u003c 11.1.515)",
-      "vendor": "OpenKermit"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--dc0ea681-3658-5a59-b5ad-d529db16cb35",
       "name": "Spring Data Elasticsearch (6.0.0-6.0.8)",
       "vendor": "Spring"
@@ -436235,6 +436209,12 @@
       "id": "software--e72f52d6-18e9-53d0-a976-1674bfd1fa9d",
       "name": "Grafana",
       "vendor": "Grafana Labs"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--e730d7ef-a68c-54b7-8127-7342a4893d8c",
+      "name": "Cisco Secure Firewall Threat Defense"
     },
     {
       "type": "software",
@@ -457965,22 +457945,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--332c6fb5-06cc-5e6f-8bb6-76087dc1778b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-120283",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-120283",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120283"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--33353bb9-91e6-51c5-8f04-db4e60162a49",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -475687,22 +475651,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-109497",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109497"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--676a946b-055c-53ac-9755-3b8e9504be42",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-120312",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-120312",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120312"
         }
       ]
     },

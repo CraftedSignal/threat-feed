@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--22e390eb-7e1f-5c5d-9b47-e41eacc1f293",
+  "id": "bundle--9649a62b-07d6-513f-b69d-ad9821a1c537",
   "objects": [
     {
       "type": "attack-pattern",
@@ -197,6 +197,22 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
+      "id": "attack-pattern--3fc83c04-d94a-5ca3-9a9d-a73dbc36e527",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Web Protocols",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1071.001",
+          "url": "https://attack.mitre.org/techniques/T1071/001"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
       "id": "attack-pattern--465a38e0-65ed-5b24-b51b-228c2afdc195",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -223,6 +239,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1110.001",
           "url": "https://attack.mitre.org/techniques/T1110/001"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--4cb06bc1-a177-59d7-804c-95f4bab7e7e1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Exfiltration Over C2 Channel",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1041",
+          "url": "https://attack.mitre.org/techniques/T1041"
         }
       ]
     },
@@ -287,6 +319,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1499.001",
           "url": "https://attack.mitre.org/techniques/T1499/001"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--633c0a79-a71b-5eb7-9eca-504796091337",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "OS Credential Dumping",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1003",
+          "url": "https://attack.mitre.org/techniques/T1003"
         }
       ]
     },
@@ -1118,6 +1166,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--0eb4d1fa-36e8-5b37-85f7-798eebcbcc3a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T05:16:53.000Z",
+      "modified": "2026-12-02T05:16:53.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--f6ad0bb2-f188-508d-848c-7dc0a145ec61",
+      "target_ref": "attack-pattern--3fc83c04-d94a-5ca3-9a9d-a73dbc36e527"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--0eec5067-1cca-5761-bc5f-844268851801",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T22:09:38.000Z",
@@ -1169,6 +1228,17 @@
       "relationship_type": "has",
       "source_ref": "software--32cc858b-2270-55d4-89be-2c79255556f5",
       "target_ref": "vulnerability--2f5a436b-f412-5c3a-806d-3c36fe8c211e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--11d23606-2374-5128-9d2f-fd4c1e252cd8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T05:16:40.000Z",
+      "modified": "2026-12-02T05:16:40.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--7d1f1ee3-66fd-503c-9b9f-01e44535d9f2",
+      "target_ref": "attack-pattern--633c0a79-a71b-5eb7-9eca-504796091337"
     },
     {
       "type": "relationship",
@@ -4766,6 +4836,17 @@
       "relationship_type": "has",
       "source_ref": "software--c7abb548-f134-55a9-9afc-b5702fc93a87",
       "target_ref": "vulnerability--40b19b95-6318-541e-819c-7d357e1c9795"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--bdb0a45b-7fab-5ef4-aac2-5b8da4825c51",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T05:16:53.000Z",
+      "modified": "2026-12-02T05:16:53.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--f6ad0bb2-f188-508d-848c-7dc0a145ec61",
+      "target_ref": "attack-pattern--4cb06bc1-a177-59d7-804c-95f4bab7e7e1"
     },
     {
       "type": "relationship",
@@ -12447,6 +12528,61 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--7d1f1ee3-66fd-503c-9b9f-01e44535d9f2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T05:16:40.000Z",
+      "modified": "2026-12-02T05:16:40.000Z",
+      "name": "Windows Mimikatz binary execution detection",
+      "description": "## Overview\nThis detection rule identifies the execution of the native mimikatz.exe binary or renamed binaries identified by the original file name property. Mimikatz is a credential dumping tool used to extract sensitive authentication data from system memory.\n\n## Attack Chain\nMimikatz is a widely used tool for extracting authentication credentials, posing a severe security risk. The detection focuses on EDR telemetry capturing process creation events.\n\n## Impact\nIf confirmed malicious, this activity enables attackers to obtain credentials, escalate privileges, and move laterally across the network, leading to potential data breaches and system compromise.\n\n## Recommendation\n- Deploy the provided logic to your EDR telemetry feed to identify credential dumping activity.\n- Ensure EDR agents are correctly mapping telemetry to the CIM Endpoint data model to facilitate the detection of both process names and original file names.\n- Investigate alerts triggered by this detection to differentiate between authorized security testing and unauthorized credential harvesting.",
+      "published": "2026-12-02T05:16:40.000Z",
+      "labels": [
+        "credential-dumping",
+        "endpoint",
+        "windows"
+      ],
+      "object_refs": [
+        "attack-pattern--633c0a79-a71b-5eb7-9eca-504796091337",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-mimikatz-detection",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mimikatz-detection/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_mimikatz_binary_execution.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://media.defense.gov/2023/May/24/2003229517/-1/-1/0/CSA_Living_off_the_Land.PDF"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.cisa.gov/uscert/sites/default/files/publications/aa22-320a_joint_csa_iranian_government-sponsored_apt_actors_compromise_federal%20network_deploy_crypto%20miner_credential_harvester.pdf"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.varonis.com/blog/what-is-mimikatz"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-mimikatz-detection",
+      "x_craftedsignal_event_id": "brief-2026-12-02-mimikatz-detection",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mimikatz-detection/",
+      "x_craftedsignal_activity_at": "2026-12-02T05:16:40.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--7e7c62fe-9de6-5c83-ad5d-1cc99b557ec5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T19:27:09.000Z",
@@ -18362,6 +18498,62 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--f6ad0bb2-f188-508d-848c-7dc0a145ec61",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T05:16:53.000Z",
+      "modified": "2026-12-02T05:16:53.000Z",
+      "name": "Braodo Stealer network and endpoint behavior correlation",
+      "description": "## Overview\nThis analytic correlates Cisco Secure Firewall Threat Defense Braodo Stealer signature detections with additional risk events associated with the Braodo Stealer analytic story. It identifies systems where both the firewall detection and at least one other distinct Braodo-related analytic produce risk events, grouping related endpoint and network findings for investigation.\n\n## Attack Chain\nThis detection monitors for the coexistence of network-level signatures and endpoint behaviors on a single system, effectively identifying multi-staged activity associated with the Braodo Stealer campaign.\n\n## Impact\nThe correlation identifies systems showing evidence of Braodo Stealer network communication and associated endpoint activity, facilitating investigation of potential command and control or exfiltration stages.\n\n## Recommendation\nEnable the Cisco Secure Firewall Braodo detection and at least one other detection within the Braodo Stealer analytic story to generate necessary system risk events. Configure asset identification to resolve firewall IPs and endpoint hostnames to a shared IP for accurate correlation.",
+      "published": "2026-12-02T05:16:53.000Z",
+      "labels": [
+        "command-and-control",
+        "exfiltration",
+        "malware"
+      ],
+      "object_refs": [
+        "attack-pattern--3fc83c04-d94a-5ca3-9a9d-a73dbc36e527",
+        "attack-pattern--4cb06bc1-a177-59d7-804c-95f4bab7e7e1",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1edfeb55-27e1-5902-b73a-a579755e07c3",
+        "software--9387fe0f-6725-5207-9634-e0b85646932a",
+        "software--e2b5646e-b488-50fe-bd79-8ffd4e160216",
+        "software--e730d7ef-a68c-54b7-8127-7342a4893d8c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-braodo-stealer",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-braodo-stealer/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/splunk/security_content/blob/main/detections/network/braodo_stealer_behavior_identified.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.snort.org/advisories/talos-rules-2026-10-28"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.splunk.com/en_us/blog/security/cracking-braodo-stealer-analyzing-python-malware-and-its-obfuscated-loader.html"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-braodo-stealer",
+      "x_craftedsignal_event_id": "brief-2026-12-02-braodo-stealer",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-braodo-stealer/",
+      "x_craftedsignal_activity_at": "2026-12-02T05:16:53.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--f79960d6-453d-52b0-a85b-feea0cc47835",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T23:30:43.000Z",
@@ -20418,6 +20610,12 @@
       "id": "software--e632a813-1d58-5b0c-971f-7d5f85e66aba",
       "name": "symfony/symfony (\u003c 5.4.56, \u003e= 6.0.0 \u003c 6.4.50, \u003e= 7.0.0 \u003c 7.4.23, \u003e= 8.0.0 \u003c 8.1.11)",
       "vendor": "Symfony"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--e730d7ef-a68c-54b7-8127-7342a4893d8c",
+      "name": "Cisco Secure Firewall Threat Defense"
     },
     {
       "type": "software",
