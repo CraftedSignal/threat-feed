@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--a05ca89f-1a6b-56eb-aef1-0593c947e97b",
+  "id": "bundle--b5bf7943-362d-5da5-a147-2761279687ec",
   "objects": [
     {
       "type": "attack-pattern",
@@ -5003,6 +5003,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--74bae3f2-9d14-5f1b-9a21-cb7b28ba1fd8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e6cfbfd6-115e-537c-9b14-d4d8086eae50",
+      "target_ref": "vulnerability--5133e2b1-b046-51fc-bae4-d310555e9f40"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--76586841-6ea6-57ce-b171-7ca4b0d5f1f7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -7837,6 +7848,17 @@
       "relationship_type": "has",
       "source_ref": "software--8fb2240b-4161-58ed-8791-3bc25cc0b1ce",
       "target_ref": "vulnerability--7f7a5d9c-e8bd-5f9c-a532-de333882b839"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d029f289-3da1-5156-bac1-ef8978cc5b43",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T17:19:51.000Z",
+      "modified": "2026-12-02T17:19:51.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--af8bff72-0d00-5608-b7db-920a174e8c47",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -21965,6 +21987,66 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--af8bff72-0d00-5608-b7db-920a174e8c47",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T17:19:51.000Z",
+      "modified": "2026-12-02T17:19:51.000Z",
+      "name": "Tinyauth: Authentication bypass via header manipulation (CVE-2026-137182)",
+      "description": "## Overview\nTinyauth, an authentication and authorization server, is vulnerable to an authentication bypass via the /api/auth/nginx endpoint (CVE-2026-137182). The vulnerability exists within the logic in internal/controller/proxy_controller.go, where the application incorrectly trusts a client-supplied X-Original-URL header for selecting application access controls. When Nginx or Nginx Proxy Manager configurations fail to overwrite or remove this header, an unauthenticated attacker can supply conflicting forwarded headers to force the system to fall back to a spoofable authentication module, bypassing intended access controls. \n\n## Impact\nAn unauthenticated attacker can achieve unauthorized access to protected applications by forcing the selection of a bypass-enabled auth module. A restricted authenticated user can similarly reference authorized applications to bypass specific security restrictions. A functional proof-of-concept exploit is publicly available.\n\n## Recommendation\n- Upgrade Tinyauth to version 5.2.0 or later, which includes a fix that denies requests containing conflicting authentication module headers.\n- As a temporary mitigation, configure the reverse proxy (Nginx or Nginx Proxy Manager) to explicitly strip or overwrite the X-Original-URL header from incoming client requests before they reach the Tinyauth service.\n- Evaluate the feasibility of disabling the ForwardAuth fallback feature if your environment does not require it, preventing the application from falling back to insecure module selection logic.",
+      "published": "2026-12-02T17:19:51.000Z",
+      "labels": [
+        "authentication-bypass",
+        "cve",
+        "proxy",
+        "vulnerability"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--e6cfbfd6-115e-537c-9b14-d4d8086eae50",
+        "vulnerability--5133e2b1-b046-51fc-bae4-d310555e9f40"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-tinyauth-bypass-cve-2026-137182",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-tinyauth-bypass-cve-2026-137182/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-137182"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/tinyauthapp/tinyauth/commit/847d832"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/tinyauthapp/tinyauth/security/advisories/GHSA-vx8c-f5hh-c8pf"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=10A44EDD-12EC-5D18-887C-9ED7355238B5\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-tinyauth-bypass-cve-2026-137182",
+      "x_craftedsignal_event_id": "brief-2026-12-02-tinyauth-bypass-cve-2026-137182",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-tinyauth-bypass-cve-2026-137182/",
+      "x_craftedsignal_activity_at": "2026-12-02T17:19:51.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.00824,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--b00c08ef-ac58-52a7-b876-4b199aa7bc3d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:42:35.000Z",
@@ -29859,6 +29941,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--e6cfbfd6-115e-537c-9b14-d4d8086eae50",
+      "name": "tinyauth (5.0.5-5.1.x)",
+      "vendor": "tinyauthapp"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--e72f52d6-18e9-53d0-a976-1674bfd1fa9d",
       "name": "Grafana",
       "vendor": "Grafana Labs"
@@ -32027,6 +32116,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-69178",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69178"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--5133e2b1-b046-51fc-bae4-d310555e9f40",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-137182",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137182",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137182"
         }
       ]
     },
