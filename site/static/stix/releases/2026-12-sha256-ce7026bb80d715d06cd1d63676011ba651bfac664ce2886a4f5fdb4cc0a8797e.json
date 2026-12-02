@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--adee3a77-e65a-5a8c-97ab-b5b337fe8712",
+  "id": "bundle--fd6d171d-5ef4-5bfd-bb4a-11dfb488adc0",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1578,6 +1578,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--18092721-5a3f-51df-ade3-266475bbf57b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5fee8769-d720-52ee-8a07-c4e05c734ea8",
+      "target_ref": "vulnerability--e19b0ce3-d9e4-5637-bee2-ef91618e795b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--18431ee8-c0f2-50e5-9551-b6060d8dc123",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -1827,6 +1838,17 @@
       "relationship_type": "has",
       "source_ref": "software--e23cf261-625e-5865-b379-14b5c135d0b6",
       "target_ref": "vulnerability--4f96b67c-4d0d-58f2-b5d3-29633d388d0f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--214f6eb0-480f-533d-a1d9-6d6414371794",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a018a2d9-466f-5af2-b235-718a64b830e7",
+      "target_ref": "vulnerability--4a1d2593-9357-5511-8a5d-496d8bfb6ee8"
     },
     {
       "type": "relationship",
@@ -2619,6 +2641,17 @@
       "relationship_type": "has",
       "source_ref": "software--32deed3a-346b-51ed-83b2-41b41254618d",
       "target_ref": "vulnerability--43cad3a4-ee0f-5d1c-b2b5-56e75cb73ed3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--40037843-118e-51bf-823d-ffb9a2950a62",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--7a46fc08-b80a-504f-9ab0-91a59da2ffbd",
+      "target_ref": "vulnerability--4a1d2593-9357-5511-8a5d-496d8bfb6ee8"
     },
     {
       "type": "relationship",
@@ -4801,6 +4834,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--911a6207-5002-54f4-bdb2-d7b02b5eb823",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--45f4b0eb-3e1d-5693-a6ca-6d2b3cc6cf24",
+      "target_ref": "vulnerability--e19b0ce3-d9e4-5637-bee2-ef91618e795b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--915d403c-6ce4-5fb2-9cb3-ad159d9cc193",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -6704,6 +6748,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--dbd09a86-2259-5408-9fb0-ac83918cfb1b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:28:46.000Z",
+      "modified": "2026-12-02T11:28:46.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--bd1cd9d1-cc0d-55e2-91ab-34de5564fa24",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--dc148c4f-e998-5ad0-9f0e-505d861484cf",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -7646,6 +7701,17 @@
       "relationship_type": "uses",
       "source_ref": "report--f36d19d5-9e54-5ba4-80cc-3556060d7aa1",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ffb10178-3243-5cd6-b8ce-535ce8515436",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f574ec59-50c0-5b9b-80e5-a1f7a272a0ea",
+      "target_ref": "vulnerability--0ba9d452-0ae2-51dd-b7e6-9e8e65b9f482"
     },
     {
       "type": "report",
@@ -16566,6 +16632,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--93827c2d-bbf5-5590-b9ed-0a6ec4425b1b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:29:03.000Z",
+      "modified": "2026-12-02T11:29:03.000Z",
+      "name": "Apache Camel: Netty HTTP component authorization bypass (CVE-2026-105968)",
+      "description": "## Overview\n\nThe Apache Camel Netty HTTP component is vulnerable to an improper authorization flaw identified as CVE-2026-105968. The component incorrectly validates security-constraint roles by using substring matching rather than an exact comparison. Consequently, an authenticated user whose role name is a substring of a required role (e.g., an 'admin' role matching a 'superadmin' requirement) can gain unauthorized access to protected resources.\n\n## Impact\n\nThis vulnerability allows an authenticated attacker to bypass intended authorization controls, resulting in unauthorized access to restricted functionality within the application. The issue is assigned a CVSS v3.1 base score of 7.1.\n\n## Recommendation\n\n- Upgrade Apache Camel to 4.18.6 or later for the 4.18.x LTS release stream.\n- Upgrade Apache Camel to 4.22.2 or later for the 4.22.x LTS release stream.\n- Alternatively, upgrade to version 4.23.0 or later to include the fix.",
+      "published": "2026-12-02T11:29:03.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--7a46fc08-b80a-504f-9ab0-91a59da2ffbd",
+        "software--a018a2d9-466f-5af2-b235-718a64b830e7",
+        "vulnerability--4a1d2593-9357-5511-8a5d-496d8bfb6ee8"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-apache-camel-netty-auth-bypass-cve-2026-105968",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apache-camel-netty-auth-bypass-cve-2026-105968/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-105968"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105968"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-apache-camel-netty-auth-bypass-cve-2026-105968",
+      "x_craftedsignal_event_id": "brief-2026-12-02-apache-camel-netty-auth-bypass-cve-2026-105968",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-camel-netty-auth-bypass-cve-2026-105968/",
+      "x_craftedsignal_activity_at": "2026-12-02T11:29:03.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_epss_max": 0.00875,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--94d571ab-163f-52d4-b473-f3baff85be89",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:04:36.000Z",
@@ -18729,6 +18841,53 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--bd1cd9d1-cc0d-55e2-91ab-34de5564fa24",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:28:46.000Z",
+      "modified": "2026-12-02T11:28:46.000Z",
+      "name": "Linux kernel: SCTP COOKIE_ECHO processing out-of-bounds read (CVE-2026-53246)",
+      "description": "## Overview\n\nThe Linux kernel contains a vulnerability in the SCTP (Stream Control Transmission Protocol) stack that arises during the processing of COOKIE_ECHO chunks. When a listening SCTP server receives this chunk, it parses an embedded cached peer INIT chunk. The kernel fails to validate the chunk header length of this cached INIT chunk against the actual remaining buffer size in the COOKIE_ECHO payload. This lack of validation permits an attacker to provide an inflated length field, causing the subsequent parameter walk via sctp_walk_params() to access memory outside the intended buffer boundaries.\n\n## Attack Chain\n\nThe vulnerability is reached by remote SCTP packets delivered through the IPv4/IPv6 SCTP protocol handlers to a listening SCTP endpoint. In a deployment where SCTP cookie HMAC is disabled, an attacker can obtain a cookie through the normal INIT/INIT_ACK exchange, modify the cached INIT length, and send a forged COOKIE_ECHO. The attack requires no authentication and no victim interaction.\n\n## Impact\n\nSuccessful exploitation can lead to out-of-bounds memory reads, kernel faults, KASAN splats, allocation failure paths, or repeated remote crashes of SCTP processing. The impact is confined to the Linux kernel/network stack security authority and does not cross separate privilege boundaries such as guest-to-host or IOMMU isolation. Attacker-controlled parsing and copies can also corrupt kernel association state.\n\n## Recommendation\n\nAdministrators should monitor vendor-specific security advisories for patches addressing CVE-2026-53246. The vulnerability was addressed in the upstream Linux kernel with the addition of a bounds check in sctp_unpack_cookie().",
+      "published": "2026-12-02T11:28:46.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--45f4b0eb-3e1d-5693-a6ca-6d2b3cc6cf24",
+        "software--5fee8769-d720-52ee-8a07-c4e05c734ea8",
+        "vulnerability--e19b0ce3-d9e4-5637-bee2-ef91618e795b"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-linux-kernel-sctp-init-validation-cve-2026-53246",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-sctp-init-validation-cve-2026-53246/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-53246"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53246"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-linux-kernel-sctp-init-validation-cve-2026-53246",
+      "x_craftedsignal_event_id": "brief-2026-12-02-linux-kernel-sctp-init-validation-cve-2026-53246",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-sctp-init-validation-cve-2026-53246/",
+      "x_craftedsignal_activity_at": "2026-12-02T11:28:46.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.00442,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--bd4b84ed-6098-5fc1-8541-a347b03a2157",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T09:47:35.000Z",
@@ -20318,6 +20477,50 @@
       },
       "x_craftedsignal_cvss_max": 9.8,
       "x_craftedsignal_epss_max": 0.01215,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--dadc1f88-848c-5189-a6cf-cfcde8e492a8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:28:28.000Z",
+      "modified": "2026-12-02T11:28:28.000Z",
+      "name": "Dell Secure Connect Gateway - Virtual Edition algorithm downgrade (CVE-2026-81117)",
+      "description": "## Overview\nDell Secure Connect Gateway - Virtual Edition versions prior to 5.36.00.16 contain an algorithm downgrade vulnerability during negotiation, classified as a 'Selection of Less-Secure Algorithm During Negotiation'. An attacker with low-privilege local access could potentially exploit this vulnerability to gain unauthorized access to the system. The CVSS v3.1 base score is 7.1.\n\n## Impact\nA successful exploit could allow a local, low-privileged attacker to achieve unauthorized access to the affected system.\n\n## Recommendation\nUsers of Dell Secure Connect Gateway - Virtual Edition should identify their current version. As of this advisory, administrators should verify the installed software against current guidance from Dell support to confirm the availability of a patch and the specific remediation path, as the primary advisory does not explicitly confirm a specific fixed release string beyond the affected version range.",
+      "published": "2026-12-02T11:28:28.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f574ec59-50c0-5b9b-80e5-a1f7a272a0ea",
+        "vulnerability--0ba9d452-0ae2-51dd-b7e6-9e8e65b9f482"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-dell-secure-connect-gateway-algorithm-downgrade-cve-2026-81117",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-dell-secure-connect-gateway-algorithm-downgrade-cve-2026-81117/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81117"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81117"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-dell-secure-connect-gateway-algorithm-downgrade-cve-2026-81117",
+      "x_craftedsignal_event_id": "brief-2026-12-02-dell-secure-connect-gateway-algorithm-downgrade-cve-2026-81117",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-dell-secure-connect-gateway-algorithm-downgrade-cve-2026-81117/",
+      "x_craftedsignal_activity_at": "2026-12-02T11:28:28.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.1,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -23130,6 +23333,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--45f4b0eb-3e1d-5693-a6ca-6d2b3cc6cf24",
+      "name": "Linux kernel (\u003e= 2.6.12.1, \u003c 6.18.36)",
+      "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--46ba637e-1cd5-530d-b4b6-8d4287236640",
       "name": "Linux kernel (\u003e= 6.13, \u003c 6.18.42)",
       "vendor": "Linux"
@@ -23412,6 +23622,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--5fee8769-d720-52ee-8a07-c4e05c734ea8",
+      "name": "Linux kernel (\u003e= 6.19, \u003c 7.0.13)",
+      "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--604f15a7-e619-5b6d-8d5e-a0538ee2db06",
       "name": "gremlin-core",
       "vendor": "Apache Software Foundation"
@@ -23575,6 +23792,13 @@
       "id": "software--7a0f385b-4025-5354-b4c0-944eef731208",
       "name": "GS1200-10v3 firmware (\u003c= 1.00(ACPW.4)C0)",
       "vendor": "Zyxel"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--7a46fc08-b80a-504f-9ab0-91a59da2ffbd",
+      "name": "Apache Camel (4.0.0 through 4.18.5)",
+      "vendor": "Apache Software Foundation"
     },
     {
       "type": "software",
@@ -23948,6 +24172,13 @@
       "id": "software--a009cbec-f233-5b70-93e3-2942a15b6a71",
       "name": "TYPO3 Extensions",
       "vendor": "TYPO3"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--a018a2d9-466f-5af2-b235-718a64b830e7",
+      "name": "Apache Camel (4.19.0 through 4.22.1)",
+      "vendor": "Apache Software Foundation"
     },
     {
       "type": "software",
@@ -25048,6 +25279,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-85464",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85464"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--0ba9d452-0ae2-51dd-b7e6-9e8e65b9f482",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-81117",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-81117",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81117"
         }
       ]
     },
@@ -26216,6 +26463,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-135599",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135599"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--4a1d2593-9357-5511-8a5d-496d8bfb6ee8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-105968",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-105968",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105968"
         }
       ]
     },
@@ -29304,6 +29567,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-101735",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101735"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e19b0ce3-d9e4-5637-bee2-ef91618e795b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-53246",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-53246",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53246"
         }
       ]
     },
