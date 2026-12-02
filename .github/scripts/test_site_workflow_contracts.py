@@ -54,9 +54,11 @@ class SiteWorkflowContracts(unittest.TestCase):
                      'site/data/actor_aliases.yml', 'site/hugo.toml',
                      'site/content/about.md', 'site/content/briefs/_index.md',
                      'site/static/fonts/inter.woff2', 'site/static/favicon.svg',
-                     'site/package-lock.json', 'site/tools/hugo/Dockerfile',
+                     'site/package-lock.json', 'site/Makefile', 'site/tools/hugo/Dockerfile',
                      'site/scripts/stage-current-stix-releases.mjs',
-                     '.github/workflows/site.yml', 'site/static/stix.json']:
+                     '.github/workflows/site.yml', '.github/scripts/install-hugo.sh',
+                     '.github/scripts/install-feedcheck.py', '.github/scripts/check_taxonomy_links.py',
+                     '.github/tooling/feedcheck.json', 'site/static/stix.json']:
             with self.subTest(path=path):
                 self.assertTrue(starts_deploy(path))
         for path in ['site/content/briefs/new-brief.md',
@@ -116,6 +118,11 @@ class SiteWorkflowContracts(unittest.TestCase):
         self.assertEqual(self.jobs['build']['needs'], 'changes')
         self.assertIn("needs.changes.outputs.site_changed == 'true'", self.jobs['build']['if'])
         self.assertEqual(self.jobs['notify-subscribers']['needs'], ['changes', 'deploy'])
+        comparison = next(s['run'] for s in steps(changes) if s.get('id') == 'diff')
+        for path in ['.github/workflows/site.yml', '.github/scripts/install-hugo.sh',
+                     '.github/scripts/install-feedcheck.py', '.github/scripts/check_taxonomy_links.py',
+                     '.github/tooling/feedcheck.json']:
+            self.assertIn(path, comparison)
 
     def test_pinned_hugo_is_shared_and_dependabot_managed(self):
         config = yaml.safe_load((ROOT / '.github/dependabot.yml').read_text())
