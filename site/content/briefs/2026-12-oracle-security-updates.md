@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 14
-activity_at: "2026-12-02T16:18:38Z"
+revision: 15
+activity_at: "2026-12-02T18:18:53Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -171,11 +171,29 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-87286
       - https://nvd.nist.gov/vuln/detail/CVE-2026-87287
       - https://nvd.nist.gov/vuln/detail/CVE-2026-87288
+  - revision: 15
+    at: "2026-12-02T18:18:53Z"
+    checksum: sha256:d89f279912df29ca77d938697b18dc4daa8a2770c3384d34dc97701390940127
+    summary: added CVE-2026-91499 +4
+    changed_fields:
+      - content
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91499
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91503
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91515
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91517
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91527
 title: Oracle Security Updates - December 2026
 slug: 2026-12-oracle-security-updates
 description: Roundup of Oracle security advisories published in December 2026.
 date: "2026-12-01T15:36:25Z"
-lastmod: "2026-12-02T16:11:07Z"
+lastmod: "2026-12-02T18:18:07Z"
 type: threat
 types:
   - threat
@@ -191,6 +209,7 @@ cpes:
   - cpe:2.3:a:oracle:bi_publisher:12.2.1.4.0:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:bi_publisher:26.01.0.0.0:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:bi_publisher:8.2.0.0.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:contract_lifecycle_management_for_public_sector:-:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:database_server:*:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:graalvm:21.3.19.1.1:*:*:*:enterprise:*:*:*
   - cpe:2.3:a:oracle:graalvm:25.0.4.1:*:*:*:-:*:*:*
@@ -215,6 +234,7 @@ cpes:
   - cpe:2.3:a:oracle:jre:27:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:mysql_connector\/j:26.7.0:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:primavera_unifier:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:zfs_storage_appliance_kit:8.8:*:*:*:*:*:*:*
 tags:
   - roundup
 vendors:
@@ -232,6 +252,26 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-02T16:11:07.619029113Z
+  CVE-2026-87165:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-02T18:17:51.985382505Z
+  CVE-2026-87259:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-02T18:17:53.617913683Z
+  CVE-2026-87260:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-02T18:17:55.616960814Z
+  CVE-2026-87261:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-02T18:17:57.589531657Z
+  CVE-2026-87262:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-02T18:17:59.388828991Z
   CVE-2026-87286:
     status: verified
     source: cve_program
@@ -248,10 +288,26 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-02T16:11:00.268117872Z
+  CVE-2026-91499:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-02T18:18:01.051385909Z
+  CVE-2026-91503:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-02T18:18:02.746004556Z
   CVE-2026-91512:
     status: verified
     source: cve_program
     checked_at: 2026-12-02T16:11:00.466063718Z
+  CVE-2026-91515:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-02T18:18:04.689351358Z
+  CVE-2026-91517:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-02T18:18:06.372487896Z
   CVE-2026-91520:
     status: verified
     source: cve_program
@@ -260,6 +316,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-02T16:11:00.86682177Z
+  CVE-2026-91527:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-02T18:18:07.829534338Z
   CVE-2026-91550:
     status: verified
     source: cve_program
@@ -446,31 +506,63 @@ cves:
     cvss: 8.1
     epss: 0.00318
     kev_status: "false"
+  - id: CVE-2026-87165
+    cvss: 8.8
+    epss: 0.00307
+    kev_status: "false"
+  - id: CVE-2026-87259
+    cvss: 8.4
+    epss: 0.00133
+    kev_status: "false"
+  - id: CVE-2026-87260
+    product: Agile Engineering Data Management (6.2.1.0)
+    cvss: 7.3
+    epss: 0.0023
+    kev_status: "false"
+  - id: CVE-2026-87261
+    product: Agile Engineering Data Management (6.2.1.0)
+    cvss: 7.3
+    epss: 0.0013
+    kev_status: "false"
+  - id: CVE-2026-87262
+    product: Agile Engineering Data Management (6.2.1)
+    kev_status: "false"
+  - id: CVE-2026-91499
+    product: Database Server (23.4.0-23.26.3)
+    kev_status: "false"
+  - id: CVE-2026-91503
+    product: Database Server (19.3-19.32, 21.3-21.23, 23.4.0-23.26.3)
+    cvss: 8.1
+    epss: 0.00248
+    kev_status: "false"
+  - id: CVE-2026-91515
+    product: Agile Product Lifecycle Management for Process (6.2.4)
+    kev_status: "false"
+  - id: CVE-2026-91517
+    kev_status: "false"
+  - id: CVE-2026-91527
+    cvss: 8.8
+    epss: 0.00389
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-83408
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-91527
 updates:
-  - at: "2026-12-02T15:09:17Z"
+  - at: "2026-12-02T18:18:01Z"
     level: L2
-    summary: added CVE-2026-83368
+    summary: added CVE-2026-91499 +4
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-83368
-  - at: "2026-12-02T16:11:02Z"
-    level: L2
-    summary: added CVE-2026-83408 +3
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-87286
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-87287
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-87288
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-83408
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91499
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91503
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91515
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91517
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91527
 ---
 
 ## Overview
 
-This roundup covers 28 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, GraalVM, GraalVM for JDK, Java SE, Oracle E-Business Suite.
+This roundup covers 37 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Database Server, GraalVM, GraalVM for JDK, Java SE, Oracle E-Business Suite.
 
 ## Summary
 
@@ -504,12 +596,22 @@ This roundup covers 28 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-87287](#cve-2026-87287) | GraalVM (25.0.4.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87287) (authoritative) |
 | [CVE-2026-87288](#cve-2026-87288) | GraalVM (25.0.4.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87288) (authoritative) |
 | [CVE-2026-83408](#cve-2026-83408) | GraalVM (25.0.4.1) | High | 8.1 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83408) (authoritative) |
+| [CVE-2026-87165](#cve-2026-87165) | n/a | High | 8.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87165) (authoritative) |
+| [CVE-2026-87259](#cve-2026-87259) | n/a | High | 8.4 | 0.13% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87259) (authoritative) |
+| [CVE-2026-87260](#cve-2026-87260) | Agile Engineering Data Management (6.2.1.0) | High | 7.3 | 0.23% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87260) (authoritative) |
+| [CVE-2026-87261](#cve-2026-87261) | Agile Engineering Data Management (6.2.1.0) | High | 7.3 | 0.13% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87261) (authoritative) |
+| [CVE-2026-87262](#cve-2026-87262) | Agile Engineering Data Management (6.2.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87262) (authoritative) |
+| [CVE-2026-91499](#cve-2026-91499) | Database Server (23.4.0-23.26.3) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91499) (authoritative) |
+| [CVE-2026-91503](#cve-2026-91503) | Database Server (19.3-19.32, 21.3-21.23, 23.4.0-23.26.3) | High | 8.1 | 0.25% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91503) (authoritative) |
+| [CVE-2026-91515](#cve-2026-91515) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91515) (authoritative) |
+| [CVE-2026-91517](#cve-2026-91517) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91517) (authoritative) |
 
 
 ## By product
 
-- **Agile Engineering Data Management**: [CVE-2026-101739](#cve-2026-101739), [CVE-2026-101744](#cve-2026-101744), [CVE-2026-101746](#cve-2026-101746)
-- **Agile Product Lifecycle Management for Process**: [CVE-2026-101602](#cve-2026-101602), [CVE-2026-91512](#cve-2026-91512), [CVE-2026-91520](#cve-2026-91520), [CVE-2026-91521](#cve-2026-91521), [CVE-2026-91550](#cve-2026-91550), [CVE-2026-91573](#cve-2026-91573), [CVE-2026-91623](#cve-2026-91623), [CVE-2026-91625](#cve-2026-91625), [CVE-2026-91604](#cve-2026-91604)
+- **Agile Engineering Data Management**: [CVE-2026-101739](#cve-2026-101739), [CVE-2026-101744](#cve-2026-101744), [CVE-2026-101746](#cve-2026-101746), [CVE-2026-87260](#cve-2026-87260), [CVE-2026-87261](#cve-2026-87261), [CVE-2026-87262](#cve-2026-87262)
+- **Agile Product Lifecycle Management for Process**: [CVE-2026-101602](#cve-2026-101602), [CVE-2026-91512](#cve-2026-91512), [CVE-2026-91520](#cve-2026-91520), [CVE-2026-91521](#cve-2026-91521), [CVE-2026-91550](#cve-2026-91550), [CVE-2026-91573](#cve-2026-91573), [CVE-2026-91623](#cve-2026-91623), [CVE-2026-91625](#cve-2026-91625), [CVE-2026-91604](#cve-2026-91604), [CVE-2026-91515](#cve-2026-91515)
+- **Database Server**: [CVE-2026-91499](#cve-2026-91499), [CVE-2026-91503](#cve-2026-91503)
 - **GraalVM**: [CVE-2026-87286](#cve-2026-87286), [CVE-2026-87287](#cve-2026-87287), [CVE-2026-87288](#cve-2026-87288), [CVE-2026-83408](#cve-2026-83408)
 - **GraalVM for JDK**: [CVE-2026-83357](#cve-2026-83357), [CVE-2026-83368](#cve-2026-83368)
 
@@ -756,3 +858,75 @@ Affected products:
 - GraalVM for JDK (23.1.12.1)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-83408
+
+## CVE-2026-87165
+
+A vulnerability in the Oracle Contract Lifecycle Management for Public Sector component of Oracle E-Business Suite (specifically ECC For Award and IDV) allows a low-privileged network attacker to achieve full compromise (takeover) of the affected application via HTTP. The flaw is rated with a CVSS 3.1 score of 8.8, indicating high impact on confidentiality, integrity, and availability.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-87165
+
+## CVE-2026-87259
+
+Oracle Agile Engineering Data Management version 6.2.1 is vulnerable to an easily exploitable flaw in the Engineering Communication Interface component. A low-privileged, authenticated attacker on the host infrastructure can leverage this vulnerability to gain unauthorized access to or modify critical data, with the potential for impact across other products due to a scope change.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-87259
+
+## CVE-2026-87260
+
+CVE-2026-87260 is a vulnerability in the Engineering Communication Interface component of Oracle Agile Engineering Data Management version 6.2.1.0. An attacker with access to the physical communication segment can perform unauthorized creation, deletion, or modification of critical data, as well as gain unauthorized access to all accessible data within the application. The vulnerability is considered easily exploitable and carries a CVSS 3.1 base score of 7.3.
+
+Affected products:
+- Agile Engineering Data Management (6.2.1.0)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-87260
+
+## CVE-2026-87261
+
+Oracle Agile Engineering Data Management version 6.2.1.0 contains a vulnerability in the Engineering Communication Interface component. The flaw is locally exploitable by a low-privileged user with infrastructure access, resulting in a scope change that allows for unauthorized access, modification, or deletion of critical data.
+
+Affected products:
+- Agile Engineering Data Management (6.2.1.0)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-87261
+
+## CVE-2026-87262
+
+Oracle Agile Engineering Data Management version 6.2.1 is vulnerable to an unauthenticated attack via the Engineering Communication Interface component. An attacker with access to the physical communication segment of the host hardware can achieve unauthorized read, update, insert, or delete access to sensitive product data. The vulnerability is categorized with a CVSS 3.1 score of 7.1, indicating high confidentiality impact.
+
+Affected products:
+- Agile Engineering Data Management (6.2.1)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-87262
+
+## CVE-2026-91499
+
+CVE-2026-91499 is a critical vulnerability in the RDBMS component of Oracle Database Server versions 23.4.0 through 23.26.3. The flaw allows an attacker with low-level privileges (specifically holding the DBMS_VECTOR privilege) to execute network-based attacks via Oracle Net, potentially resulting in a complete compromise (takeover) of the RDBMS. The vulnerability carries a CVSS 3.1 score of 8.8, indicating high confidentiality, integrity, and availability impacts.
+
+Affected products:
+- Database Server (23.4.0-23.26.3)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91499
+
+## CVE-2026-91503
+
+CVE-2026-91503 is a vulnerability in the VPD (Virtual Private Database) component of Oracle Database Server. An attacker with low privileges and the 'Create Table' permission can exploit this flaw via Oracle Net to perform unauthorized actions on critical or VPD-accessible data, including unauthorized modification, deletion, or access to the information.
+
+Affected products:
+- Database Server (19.3-19.32, 21.3-21.23, 23.4.0-23.26.3)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91503
+
+## CVE-2026-91515
+
+A vulnerability in the Product Quality Management component of Oracle Agile Product Lifecycle Management for Process version 6.2.4 allows a low-privileged attacker with network access to compromise the application. The vulnerability is triggered via HTTP and can result in full takeover of the application, impacting confidentiality, integrity, and availability.
+
+Affected products:
+- Agile Product Lifecycle Management for Process (6.2.4)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91515
+
+## CVE-2026-91517
+
+CVE-2026-91517 is a vulnerability in the EM Plugin component of the Oracle Management Pack for Oracle GoldenGate. An unauthenticated attacker with access to the physical network segment where the software executes can compromise the application, provided they can facilitate human interaction from a legitimate user. Successful exploitation leads to a full takeover of the Management Pack, impacting confidentiality, integrity, and availability.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91517
