@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--69d15609-4dbd-5cc4-b66c-fe7e3dfdb185",
+  "id": "bundle--23179c2a-1efd-5a77-9781-2730feb6fd40",
   "objects": [
     {
       "type": "attack-pattern",
@@ -27678,6 +27678,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--195a70ca-3aa8-5a44-8c21-00c4a3cbb16b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:21:54.000Z",
+      "modified": "2026-12-02T11:21:54.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--51939561-4a2e-5e28-a5cf-2e69a96809b7",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--195d7e71-d859-508c-aff6-1208719be591",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -51807,6 +51818,17 @@
       "modified": "2026-11-12T00:18:26.000Z",
       "relationship_type": "uses",
       "source_ref": "report--e66fa743-5867-5142-998f-8cd952cdf49e",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3ba045d0-6033-53e0-9413-348be11a0cbb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:22:24.000Z",
+      "modified": "2026-12-02T11:22:24.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--8838dc89-27a6-57f2-8482-d2021a03a22c",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
@@ -115835,7 +115857,7 @@
       "id": "relationship--947054e8-c7ff-5b89-8a6b-b69714ce0972",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T19:19:06.000Z",
-      "modified": "2026-11-27T19:19:06.000Z",
+      "modified": "2026-12-02T11:23:06.000Z",
       "relationship_type": "uses",
       "source_ref": "report--9828a859-f80b-5279-b650-89fcf978b13c",
       "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
@@ -191996,6 +192018,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--ff8104cc-fedd-5b57-ba93-63869306fcd5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c0cff9bb-5785-5df6-8651-fbdc35e25732",
+      "target_ref": "vulnerability--f65f393f-9f36-5974-a942-307209892b98"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--ff9618b5-b65d-5637-b951-69a30a83177a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -234302,6 +234335,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--33047523-207b-5a7a-9117-441ea106110a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:22:07.000Z",
+      "modified": "2026-12-02T11:22:07.000Z",
+      "name": "Red Hat Ansible: Information disclosure vulnerability",
+      "description": "## Overview\n\nThe BSI (German Federal Office for Information Security) reports an information disclosure vulnerability in the Ansible automation framework. An attacker must be authenticated to the target environment to exploit this flaw.\n\n## Impact\n\nSuccessful exploitation allows a remote, authenticated attacker to gain unauthorized access to sensitive information.\n\n## Recommendation\n\nOrganizations using Ansible should review the official Red Hat security advisories to identify affected product versions and apply the recommended patches or updates provided by the vendor when available.",
+      "published": "2026-12-02T11:22:07.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--97574f46-9b72-51e6-860e-006aec1c3bc0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-ansible-info-disclosure",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-ansible-info-disclosure/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3587"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-ansible-info-disclosure",
+      "x_craftedsignal_event_id": "brief-2026-12-02-ansible-info-disclosure",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ansible-info-disclosure/",
+      "x_craftedsignal_activity_at": "2026-12-02T11:22:07.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--33258f17-cf33-5e81-b64c-0245fddac615",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-11T22:09:12.000Z",
@@ -261966,6 +262037,45 @@
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_epss_max": 0.02879,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--51939561-4a2e-5e28-a5cf-2e69a96809b7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:21:54.000Z",
+      "modified": "2026-12-02T11:21:54.000Z",
+      "name": "Red Hat Ansible Automation Platform: Local code execution vulnerability",
+      "description": "## Overview\n\nThe BSI has reported a vulnerability in Red Hat Ansible Automation Platform that allows a local attacker to execute arbitrary program code. No CVE identifier or specific affected version information was provided in the advisory.\n\n## Impact\n\nSuccessful exploitation allows a local attacker to execute arbitrary code on the affected system, leading to a compromise of the automation platform.\n\n## Recommendation\n\n- Monitor administrative logs for unauthorized local process execution or privilege elevation attempts on systems hosting the Ansible Automation Platform.\n- Audit local user access and permissions to ensure only authorized individuals have local access to the platform.\n- Consult official Red Hat security advisories to identify the patch status for your specific deployment once an official CVE release is made.",
+      "published": "2026-12-02T11:21:54.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--9661a519-5a1e-5aa6-b930-42864ad4229b"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-ansible-rce",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-ansible-rce/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-2816"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-ansible-rce",
+      "x_craftedsignal_event_id": "brief-2026-12-02-ansible-rce",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ansible-rce/",
+      "x_craftedsignal_activity_at": "2026-12-02T11:21:54.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -307408,6 +307518,83 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--8838dc89-27a6-57f2-8482-d2021a03a22c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:22:24.000Z",
+      "modified": "2026-12-02T11:22:24.000Z",
+      "name": "Red Hat Ansible Tower: Multiple Vulnerabilities",
+      "description": "## Overview\n\nThe BSI has reported multiple vulnerabilities affecting Ansible Tower. These vulnerabilities can be exploited by local or remote attackers to disclose sensitive information or escalate privileges on the target system. Specific CVE identifiers and version-specific technical details were not disclosed in the primary advisory.\n\n## Recommendation\n\n- Inventory all instances of Ansible Tower within the environment.\n- Monitor the Red Hat product security portal for official security advisories and patch releases associated with these vulnerabilities.\n- Apply vendor-supplied security updates as soon as they are made available.",
+      "published": "2026-12-02T11:22:24.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--10e6cf1a-5d8b-5652-b0ae-6fe43e6e9d28"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-ansible-tower-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-ansible-tower-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-1352"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-ansible-tower-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-02-ansible-tower-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ansible-tower-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-02T11:22:24.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--883c97d4-cfa5-5911-923f-6842b0307382",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:21:39.000Z",
+      "modified": "2026-12-02T11:21:39.000Z",
+      "name": "Oracle REST Data Services: Multiple vulnerabilities",
+      "description": "## Overview\n\nThe German BSI has published an advisory regarding multiple vulnerabilities in Oracle REST Data Services. These flaws allow remote attackers, regardless of their authentication status (anonymous or authenticated), to impact the confidentiality, integrity, and availability of the affected services. The advisory currently lacks specific CVE identifiers, technical exploit details, or patch availability information.\n\n## Recommendation\n\n- Monitor the official Oracle Security Alerts for upcoming releases and patches specifically addressing Oracle REST Data Services.\n- Review the BSI portal for future updates regarding these vulnerabilities as more technical details become available.\n- Inventory all instances of Oracle REST Data Services within the environment to facilitate rapid patching once an update is released.",
+      "published": "2026-12-02T11:21:39.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--de6609e3-3ed2-5798-a09b-e011edb8b00e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-oracle-rest-data-services",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-oracle-rest-data-services/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4618"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-oracle-rest-data-services",
+      "x_craftedsignal_event_id": "brief-2026-12-02-oracle-rest-data-services",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-oracle-rest-data-services/",
+      "x_craftedsignal_activity_at": "2026-12-02T11:21:39.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--883f2fdf-8769-557c-aca6-1971ba4a820e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-07T06:07:59.000Z",
@@ -312847,6 +313034,49 @@
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-findstr-gpp-discovery/",
       "x_craftedsignal_activity_at": "2026-11-30T18:14:08.000Z",
       "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8f229672-b632-5eb3-98e1-309337255aba",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:21:11.000Z",
+      "modified": "2026-12-02T11:21:11.000Z",
+      "name": "MediaWiki and Extensions: Multiple Vulnerabilities",
+      "description": "## Overview\n\nThe BSI has identified multiple vulnerabilities within MediaWiki and its extensions. These flaws allow attackers to perform various malicious actions, including the bypass of security measures, takeover of user and administrator accounts, privilege escalation, cross-site scripting (XSS), open redirection to malicious websites, unauthorized data disclosure or manipulation, and the initiation of denial-of-service (DoS) conditions.\n\n## Recommendation\n\n- Immediately audit your MediaWiki installation to identify installed versions and active extensions.\n- Monitor the official MediaWiki release channel for specific security updates that address these vulnerabilities.\n- Review access logs and error logs for suspicious activities, specifically focusing on unexpected administrative account behavior or malformed web requests targeting parameters known to trigger XSS or DoS.\n- Ensure that all MediaWiki extensions are updated to their latest versions concurrently with the core software.",
+      "published": "2026-12-02T11:21:11.000Z",
+      "labels": [
+        "vulnerability",
+        "webserver"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0cdf939f-ced9-5e57-ac33-490362bcf0a4",
+        "software--7f6de334-838d-5c3c-a772-22b1e05922f6"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-mediawiki-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mediawiki-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4788"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-mediawiki-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-02-mediawiki-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mediawiki-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-02T11:21:11.000Z",
+      "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -320750,13 +320980,14 @@
       "id": "report--9828a859-f80b-5279-b650-89fcf978b13c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T19:19:06.000Z",
-      "modified": "2026-11-27T19:19:06.000Z",
+      "modified": "2026-12-02T11:23:06.000Z",
       "name": "libexpat: Denial of service via duplicate attribute declarations (CVE-2026-137992)",
       "description": "## Overview\n\nlibexpat through 2.11.0 contains a denial of service vulnerability in the defineAttribute() function located in lib/xmlparse.c. The parser fails to correctly handle duplicate non-ID #IMPLIED or #REQUIRED attribute declarations. An attacker can provide a crafted XML document containing repeated ATTLIST declarations within an internal DTD subset to trigger excessive CPU usage in the storeAtts() function, leading to a denial of service condition.\n\n## Impact\n\nSuccessful exploitation allows an unauthenticated, remote attacker to exhaust CPU resources, causing a denial of service on applications using the affected libexpat versions to process XML input.\n\n## Recommendation\n\nThere is currently no known patch or fixed version documented in the primary evidence. Detection engineering teams should identify applications using libexpat in their environment and monitor for abnormal CPU spikes associated with XML processing. Defensive teams should monitor for XML documents containing an unusually high number of ATTLIST declarations within an internal DTD subset.",
       "published": "2026-11-27T19:19:06.000Z",
       "object_refs": [
         "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c0cff9bb-5785-5df6-8651-fbdc35e25732",
         "software--e0b445c1-830f-5b1c-9457-e420b9ac05fd",
         "vulnerability--f65f393f-9f36-5974-a942-307209892b98"
       ],
@@ -320773,15 +321004,19 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137992"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4877"
         }
       ],
-      "confidence": 40,
+      "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-11-27-libexpat-dos-cve-2026-137992",
       "x_craftedsignal_event_id": "brief-2026-11-27-libexpat-dos-cve-2026-137992",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-libexpat-dos-cve-2026-137992/",
-      "x_craftedsignal_activity_at": "2026-11-27T19:19:06.000Z",
-      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_activity_at": "2026-12-02T11:23:06.000Z",
+      "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -342291,6 +342526,44 @@
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_epss_max": 0.01244,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b0199353-ce19-5438-953f-cee6874daeaf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:20:34.000Z",
+      "modified": "2026-12-02T11:20:34.000Z",
+      "name": "Red Hat Enterprise Linux: Multiple security vulnerabilities",
+      "description": "## Overview\n\nRed Hat has disclosed multiple vulnerabilities affecting several packages within Red Hat Enterprise Linux, including perl-Net-DNS, libmodulemd, json-glib, libreswan, and idna. Exploitation of these flaws may allow a remote or local attacker to manipulate files, induce a denial-of-service condition, bypass security controls, disclose sensitive information, or perform spoofing and redirection attacks. Potential privilege escalation is also noted as an outcome for certain attack paths. Specific CVE identifiers and technical details for these vulnerabilities are currently missing from the primary advisory.\n\n## Recommendation\n\n- Identify and audit installations of Red Hat Enterprise Linux currently running the vulnerable packages perl-Net-DNS, libmodulemd, json-glib, libreswan, and idna.\n- Monitor the official Red Hat Security Advisory (RHSA) portal for upcoming patch releases and security errata corresponding to these specific packages.\n- Apply security updates as soon as they are made available by Red Hat to mitigate the risk of potential exploitation.",
+      "published": "2026-12-02T11:20:34.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--ff969cac-e979-55c1-8362-dbb91ba4cd7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-02-redhat-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-redhat-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4896"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-02-redhat-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-02-redhat-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-redhat-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-02T11:20:34.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -410133,6 +410406,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0cdf939f-ced9-5e57-ac33-490362bcf0a4",
+      "name": "MediaWiki Extensions",
+      "vendor": "MediaWiki"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--0ce1d86d-3ffc-59e2-bb29-feb70ca3d8a4",
       "name": "jal (\u003c= 2026.11.3)",
       "vendor": "titov-vv"
@@ -410714,6 +410994,13 @@
       "id": "software--10d92f73-8f68-5d0c-81db-df1f19e85e2d",
       "name": "Windows",
       "vendor": "Microsoft"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--10e6cf1a-5d8b-5652-b0ae-6fe43e6e9d28",
+      "name": "Ansible Tower",
+      "vendor": "Red Hat"
     },
     {
       "type": "software",
@@ -424754,6 +425041,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--7f6de334-838d-5c3c-a772-22b1e05922f6",
+      "name": "MediaWiki",
+      "vendor": "MediaWiki"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--7f757d2e-28e9-5d1d-a164-5e4ae3a65805",
       "name": "server",
       "vendor": "music-assistant"
@@ -427923,6 +428217,13 @@
       "id": "software--974f4537-3f42-51e4-acdb-df1082624bac",
       "name": "GS1200-8HPv3 firmware (\u003c= 1.00(ACPV.4)C0)",
       "vendor": "Zyxel"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--97574f46-9b72-51e6-860e-006aec1c3bc0",
+      "name": "Ansible",
+      "vendor": "Red Hat"
     },
     {
       "type": "software",
@@ -433415,6 +433716,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--c0cff9bb-5785-5df6-8651-fbdc35e25732",
+      "name": "libexpat",
+      "vendor": "libexpat"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--c0d6a524-a7c6-5d76-ac22-9decb1a6671e",
       "name": "FrankenPHP (\u003c 1.1.11)"
     },
@@ -437100,6 +437408,13 @@
       "id": "software--de60e758-6347-5844-b5c2-fedd1c220a14",
       "name": "XWEB PRO",
       "vendor": "Copeland"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--de6609e3-3ed2-5798-a09b-e011edb8b00e",
+      "name": "REST Data Services",
+      "vendor": "Oracle"
     },
     {
       "type": "software",

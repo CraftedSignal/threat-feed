@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--5981796b-6b5d-5cb6-b316-bb9997b09ae0",
+  "id": "bundle--1bc342fe-c92a-525a-94a4-b1cd103e7ad2",
   "objects": [
     {
       "type": "attack-pattern",
@@ -113025,7 +113025,7 @@
       "id": "relationship--947054e8-c7ff-5b89-8a6b-b69714ce0972",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T19:19:06.000Z",
-      "modified": "2026-11-27T19:19:06.000Z",
+      "modified": "2026-12-02T11:23:06.000Z",
       "relationship_type": "uses",
       "source_ref": "report--9828a859-f80b-5279-b650-89fcf978b13c",
       "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
@@ -187202,6 +187202,17 @@
       "relationship_type": "has",
       "source_ref": "software--e3c62519-a7bd-5c90-ad0c-443d5c5fb8d7",
       "target_ref": "vulnerability--45e38466-1dd4-574f-9bf1-f6453097fd00"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ff8104cc-fedd-5b57-ba93-63869306fcd5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c0cff9bb-5785-5df6-8651-fbdc35e25732",
+      "target_ref": "vulnerability--f65f393f-9f36-5974-a942-307209892b98"
     },
     {
       "type": "relationship",
@@ -308961,13 +308972,14 @@
       "id": "report--9828a859-f80b-5279-b650-89fcf978b13c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T19:19:06.000Z",
-      "modified": "2026-11-27T19:19:06.000Z",
+      "modified": "2026-12-02T11:23:06.000Z",
       "name": "libexpat: Denial of service via duplicate attribute declarations (CVE-2026-137992)",
       "description": "## Overview\n\nlibexpat through 2.11.0 contains a denial of service vulnerability in the defineAttribute() function located in lib/xmlparse.c. The parser fails to correctly handle duplicate non-ID #IMPLIED or #REQUIRED attribute declarations. An attacker can provide a crafted XML document containing repeated ATTLIST declarations within an internal DTD subset to trigger excessive CPU usage in the storeAtts() function, leading to a denial of service condition.\n\n## Impact\n\nSuccessful exploitation allows an unauthenticated, remote attacker to exhaust CPU resources, causing a denial of service on applications using the affected libexpat versions to process XML input.\n\n## Recommendation\n\nThere is currently no known patch or fixed version documented in the primary evidence. Detection engineering teams should identify applications using libexpat in their environment and monitor for abnormal CPU spikes associated with XML processing. Defensive teams should monitor for XML documents containing an unusually high number of ATTLIST declarations within an internal DTD subset.",
       "published": "2026-11-27T19:19:06.000Z",
       "object_refs": [
         "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c0cff9bb-5785-5df6-8651-fbdc35e25732",
         "software--e0b445c1-830f-5b1c-9457-e420b9ac05fd",
         "vulnerability--f65f393f-9f36-5974-a942-307209892b98"
       ],
@@ -308984,15 +308996,19 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137992"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4877"
         }
       ],
-      "confidence": 40,
+      "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-11-27-libexpat-dos-cve-2026-137992",
       "x_craftedsignal_event_id": "brief-2026-11-27-libexpat-dos-cve-2026-137992",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-libexpat-dos-cve-2026-137992/",
-      "x_craftedsignal_activity_at": "2026-11-27T19:19:06.000Z",
-      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_activity_at": "2026-12-02T11:23:06.000Z",
+      "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -415990,6 +416006,13 @@
       "spec_version": "2.1",
       "id": "software--c0b68ee3-428d-51bd-ab81-fcb1edd6f15d",
       "name": "Red Hat Enterprise Linux 8"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--c0cff9bb-5785-5df6-8651-fbdc35e25732",
+      "name": "libexpat",
+      "vendor": "libexpat"
     },
     {
       "type": "software",
