@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--29f1e5a0-a8e2-5ede-b708-b00250edb7a6",
+  "id": "bundle--358e97ba-ab8f-5ca1-ab0b-7157fdaee6ad",
   "objects": [
     {
       "type": "attack-pattern",
@@ -116657,6 +116657,17 @@
       "relationship_type": "uses",
       "source_ref": "report--10f19738-9f8f-5fb7-9409-1cd9772bc19d",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ebc8c52b-63de-5710-b911-e2835894fa2a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--174e3352-87eb-5e41-b45a-cca5c6fbe7ad",
+      "target_ref": "vulnerability--2b642ccd-2a2d-5141-84bb-9aa1c5dbdeea"
     },
     {
       "type": "relationship",
@@ -266050,6 +266061,49 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--a044699a-0cd4-5c75-a4dc-024c7bc120c1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:35:56.000Z",
+      "modified": "2026-12-03T22:35:56.000Z",
+      "name": "Gammu: LoadBackup buffer overflow (CVE-2026-138161)",
+      "description": "## Overview\n\nGammu versions before 1.45.2 contain a buffer overflow vulnerability in the LoadBackup() function. An attacker can trigger this vulnerability by supplying a crafted backup file containing an overlong MD5 value. The flaw is triggered when files are processed using the convertbackup or restore utilities. \n\n## Impact\n\nSuccessful exploitation allows an attacker to overwrite adjacent phonebook and calendar entry pointers due to an unsafe strcpy() operation into the MD5Original memory buffer. This memory corruption can lead to application crashes or potential arbitrary code execution.\n\n## Recommendation\n\nUpgrade to Gammu version 1.45.2 or later to remediate this vulnerability.",
+      "published": "2026-12-03T22:35:56.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--174e3352-87eb-5e41-b45a-cca5c6fbe7ad",
+        "vulnerability--2b642ccd-2a2d-5141-84bb-9aa1c5dbdeea"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-gammu-buffer-overflow-cve-2026-138161",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-gammu-buffer-overflow-cve-2026-138161/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138161"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138161"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-gammu-buffer-overflow-cve-2026-138161",
+      "x_craftedsignal_event_id": "brief-2026-12-03-gammu-buffer-overflow-cve-2026-138161",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-gammu-buffer-overflow-cve-2026-138161/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:35:56.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--a0609fbb-defa-5305-bf67-24ee51835e84",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-22T18:22:54.000Z",
@@ -398277,6 +398331,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-120353",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120353"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--2b642ccd-2a2d-5141-84bb-9aa1c5dbdeea",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138161",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138161",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138161"
         }
       ]
     },
