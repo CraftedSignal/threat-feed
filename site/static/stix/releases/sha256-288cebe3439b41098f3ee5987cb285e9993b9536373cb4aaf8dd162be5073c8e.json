@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--a3150724-0ff1-583d-a5b8-b792c8dcb5ad",
+  "id": "bundle--719fa20a-ac37-529f-a70d-916054535d1d",
   "objects": [
     {
       "type": "attack-pattern",
@@ -58734,7 +58734,7 @@
       "id": "relationship--6cd46cd1-165b-5321-9664-20dda260abf5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T01:13:07.000Z",
-      "modified": "2026-12-03T01:13:07.000Z",
+      "modified": "2026-12-03T14:30:49.000Z",
       "relationship_type": "uses",
       "source_ref": "report--2903b55b-0c3a-54ca-8cfa-194f3285b7f9",
       "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
@@ -74006,6 +74006,17 @@
       "relationship_type": "has",
       "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
       "target_ref": "vulnerability--00709869-f9c4-51a5-9e8e-092ecafae68f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8e6fe262-34a6-5469-8e3e-dd808946938d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--eb90ed11-1b17-5266-a048-2639981f4ede",
+      "target_ref": "vulnerability--b70bb44b-49bf-5c92-9205-9e136f36eccd"
     },
     {
       "type": "relationship",
@@ -109404,6 +109415,17 @@
       "relationship_type": "has",
       "source_ref": "software--1cdbc607-8dbb-5186-bf63-b2367551dc9f",
       "target_ref": "vulnerability--bb9f8bc9-e74d-5357-93d5-06c298e92315"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--da2c1388-081e-5521-912c-0934e0b02e82",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ab158358-0b83-5a86-8cd6-a13c20f6f1a1",
+      "target_ref": "vulnerability--b70bb44b-49bf-5c92-9205-9e136f36eccd"
     },
     {
       "type": "relationship",
@@ -160752,7 +160774,7 @@
       "id": "report--2903b55b-0c3a-54ca-8cfa-194f3285b7f9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T01:13:07.000Z",
-      "modified": "2026-12-03T01:13:07.000Z",
+      "modified": "2026-12-03T14:30:49.000Z",
       "name": "Apache TinkerPop gremlin-server: Denial of service (CVE-2026-133953)",
       "description": "## Overview\n\nA vulnerability exists in Apache TinkerPop gremlin-server (CVE-2026-133953) where certain graph traversals bypass the configured evaluationTimeout. This results in a failure to release resources, allowing these traversals to persist and consume server resources beyond expected thresholds, creating a potential denial-of-service (DoS) condition.\n\n## Impact\n\nSuccessful exploitation allows an attacker to consume server resources through long-running traversals, which may lead to service degradation or denial of service.\n\n## Recommendation\n\n- Upgrade to Apache TinkerPop gremlin-server 3.7.8 or 3.8.3, as applicable, to mitigate this vulnerability.",
       "published": "2026-12-03T01:13:07.000Z",
@@ -160760,7 +160782,9 @@
         "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--0189de1d-352d-59f0-a10a-b3e3d645704b",
+        "software--ab158358-0b83-5a86-8cd6-a13c20f6f1a1",
         "software--e4865661-84cf-583c-9de9-c80918546fca",
+        "software--eb90ed11-1b17-5266-a048-2639981f4ede",
         "vulnerability--b70bb44b-49bf-5c92-9205-9e136f36eccd"
       ],
       "external_references": [
@@ -160771,15 +160795,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133953"
+        },
+        {
+          "source_name": "reference",
           "url": "https://seclists.org/oss-sec/2026/q4/985"
         }
       ],
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-12-03-apache-tinkerpop-dos-cve-2026-133953",
       "x_craftedsignal_event_id": "brief-2026-12-03-apache-tinkerpop-dos-cve-2026-133953",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-tinkerpop-dos-cve-2026-133953/",
-      "x_craftedsignal_activity_at": "2026-12-03T01:13:07.000Z",
+      "x_craftedsignal_activity_at": "2026-12-03T14:30:49.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -374457,6 +374485,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--ab158358-0b83-5a86-8cd6-a13c20f6f1a1",
+      "name": "gremlin-server (\u003e= 3.4.0, \u003c 3.7.8)",
+      "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--ab2a267e-1503-5efd-abcd-59bc60a20b1d",
       "name": "PowerStore 5000T (\u003c 5.1.0.0-2798105 or 4.3.1.3-2800620)",
       "vendor": "Dell"
@@ -383459,6 +383494,13 @@
       "id": "software--eb7a941e-626d-5514-8192-3f00830012b5",
       "name": "Optimole – Optimize Images | Convert WebP \u0026 AVIF | CDN \u0026 Lazy Load | Image Optimization (\u003c= 4.2.17)",
       "vendor": "Optimole"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--eb90ed11-1b17-5266-a048-2639981f4ede",
+      "name": "gremlin-server (\u003e= 3.8.0, \u003c 3.8.3)",
+      "vendor": "Apache"
     },
     {
       "type": "software",
