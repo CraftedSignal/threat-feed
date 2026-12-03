@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--5fed51cd-3d11-54b9-8c3d-ddc86caf7e0b",
+  "id": "bundle--29f1e5a0-a8e2-5ede-b708-b00250edb7a6",
   "objects": [
     {
       "type": "attack-pattern",
@@ -82194,6 +82194,17 @@
       "relationship_type": "has",
       "source_ref": "software--046f1ac1-ac56-58f5-9ebe-a80fc511019e",
       "target_ref": "vulnerability--2408cb52-6fb0-5b0d-b8fd-55225589e8c3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a0edf811-0eca-5dcb-8dc3-b8ea72bd3cb5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--01e447c1-1aab-57bd-8ae5-8130d7bd9b5a",
+      "target_ref": "vulnerability--64ca54d2-cc93-59fc-9c9d-bbfe8eecae63"
     },
     {
       "type": "relationship",
@@ -196990,6 +197001,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--50ea7eaf-e523-5b2f-82ba-2017b5ee7fb0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:34:13.000Z",
+      "modified": "2026-12-03T22:34:13.000Z",
+      "name": "EUSurvey: Incorrect authorization vulnerability in SettingsController (CVE-2026-101867)",
+      "description": "## Overview\nEUSurvey through 1.6 and versions prior to commit edb5021 contain an incorrect authorization vulnerability in the GET /settings/shareEdit/{shareId} and POST /settings/shares handlers. The ownership check within the SettingsController fails to properly validate access, allowing any authenticated user to interact with unauthorized contact shares.\n\n## Impact\nAn authenticated user without the necessary Contact Management privileges can read contact names and email addresses, rename contact shares, modify access modes, or replace contacts within shares belonging to other users.\n\n## Recommendation\nThere is no fixed release version currently documented for this vulnerability. Users should verify their installed branch against commit edb5021cf7bd43983797b1cd2ca4398978ab7325 and monitor for future vendor guidance.",
+      "published": "2026-12-03T22:34:13.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--01e447c1-1aab-57bd-8ae5-8130d7bd9b5a",
+        "vulnerability--64ca54d2-cc93-59fc-9c9d-bbfe8eecae63"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-eusurvey-auth-bypass-cve-2026-101867",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-eusurvey-auth-bypass-cve-2026-101867/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-101867"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101867"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-eusurvey-auth-bypass-cve-2026-101867",
+      "x_craftedsignal_event_id": "brief-2026-12-03-eusurvey-auth-bypass-cve-2026-101867",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-eusurvey-auth-bypass-cve-2026-101867/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:34:13.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_epss_max": 0.00358,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -415549,6 +415605,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-104184",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104184"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--64ca54d2-cc93-59fc-9c9d-bbfe8eecae63",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-101867",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-101867",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101867"
         }
       ]
     },
