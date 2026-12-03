@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--eaf50b42-6a21-583f-962a-6a080ae59b09",
+  "id": "bundle--b4fad256-70e5-50b3-94f7-5f3064cdf501",
   "objects": [
     {
       "type": "attack-pattern",
@@ -125695,7 +125695,7 @@
       "id": "relationship--ff245019-6c5e-5654-b31a-0451c7d23bcd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-11T20:08:11.000Z",
-      "modified": "2026-11-11T20:08:11.000Z",
+      "modified": "2026-12-03T19:13:29.000Z",
       "relationship_type": "uses",
       "source_ref": "report--8f6a81cc-6fbe-59a0-9e19-5bf0afff5859",
       "target_ref": "attack-pattern--6438e094-8736-5051-84c8-690743a1ce5e"
@@ -251001,7 +251001,7 @@
       "id": "report--8f6a81cc-6fbe-59a0-9e19-5bf0afff5859",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-11T20:08:11.000Z",
-      "modified": "2026-11-11T20:08:11.000Z",
+      "modified": "2026-12-03T19:13:29.000Z",
       "name": "Fider: Multi-tenant authentication bypass (CVE-2026-65840)",
       "description": "## Overview\n\nFider, a feedback portal application, is vulnerable to an authentication bypass in versions prior to 0.36.0 when deployed in multi-tenant mode (HOST_MODE=multi). An attacker can utilize a valid email verification key issued by Tenant A to authenticate as that user on Tenant B. This failure in tenant isolation allows for unauthorized account takeover across the platform. Deployments configured for single-host mode (HOST_MODE=single) are not impacted by this vulnerability.\n\n## Impact\n\nThe vulnerability enables unauthorized access to user accounts on different tenants. Given the CVSS v3.1 score of 9.6, this represents a critical risk to the confidentiality and integrity of multi-tenant environments.\n\n## Recommendation\n\n- Update Fider to version 0.36.0 or later immediately to apply the patch for CVE-2026-65840.\n- Review authentication and access logs for anomalous cross-tenant login patterns or unusual account verification behavior.",
       "published": "2026-11-11T20:08:11.000Z",
@@ -251020,20 +251020,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65840"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=0E8135B4-B594-5ECA-B1FB-1D7625782A22\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-11-11-fider-auth-bypass-cve-2026-65840",
       "x_craftedsignal_event_id": "brief-2026-11-11-fider-auth-bypass-cve-2026-65840",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-fider-auth-bypass-cve-2026-65840/",
-      "x_craftedsignal_activity_at": "2026-11-11T20:08:11.000Z",
+      "x_craftedsignal_activity_at": "2026-12-03T19:13:29.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_epss_max": 0.00297,
+      "x_craftedsignal_cvss_max": 9.6,
+      "x_craftedsignal_epss_max": 0.00326,
       "x_craftedsignal_kev_status": "false"
     },
     {
