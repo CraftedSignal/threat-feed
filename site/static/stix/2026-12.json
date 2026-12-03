@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--96f7eabe-c7dd-540f-b8eb-319a33c007cb",
+  "id": "bundle--f203a241-bb5a-516b-99e0-9bcc1d586fb2",
   "objects": [
     {
       "type": "attack-pattern",
@@ -431,6 +431,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1005",
           "url": "https://attack.mitre.org/techniques/T1005"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--5ee3ab13-ad3c-534b-b2c1-7213321a2238",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Account Manipulation",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1098",
+          "url": "https://attack.mitre.org/techniques/T1098"
         }
       ]
     },
@@ -1349,6 +1365,17 @@
       "relationship_type": "has",
       "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
       "target_ref": "vulnerability--1c79b63e-fc64-533a-8493-1392fb4b5a22"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--00841a38-a4fb-56bb-bbcf-f7e8b4bdd19a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--caafd6b3-6e35-5a44-9fca-cbb76f5e7271",
+      "target_ref": "vulnerability--6d8979d7-c9f3-55ad-be58-a49048d0112c"
     },
     {
       "type": "relationship",
@@ -2603,6 +2630,17 @@
       "relationship_type": "has",
       "source_ref": "software--200f2a86-53d7-5196-aa36-fea0419d288e",
       "target_ref": "vulnerability--28ed15a6-b93b-59cb-bd2e-4ab179aef6bc"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--12b195ff-6a77-5c91-803f-434748aa4d54",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ad24d812-9519-5e99-9a0d-86ac5de3d796",
+      "target_ref": "vulnerability--0b31492c-3190-5ee6-bb40-e6c4f5a69219"
     },
     {
       "type": "relationship",
@@ -3912,6 +3950,17 @@
       "relationship_type": "has",
       "source_ref": "software--61a2c8a6-2555-5c81-8464-0107c99adc44",
       "target_ref": "vulnerability--2aadc74a-f4e0-5837-a152-314e5aa60f62"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--23a84fc5-5e6d-55d4-b641-e307d463e415",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8aa6c47f-a711-512e-afd7-d1df4429146c",
+      "target_ref": "vulnerability--0b31492c-3190-5ee6-bb40-e6c4f5a69219"
     },
     {
       "type": "relationship",
@@ -6930,6 +6979,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--515ba882-ac86-59df-a2fb-bffdc0106048",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:45:17.000Z",
+      "modified": "2026-12-03T22:45:17.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--41753566-d4ff-5371-8638-768a070339d8",
+      "target_ref": "attack-pattern--5ee3ab13-ad3c-534b-b2c1-7213321a2238"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5190552d-cec7-592c-a723-faee61089313",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -9005,6 +9065,17 @@
       "relationship_type": "uses",
       "source_ref": "report--e6a1005d-678e-5011-8a9a-b93a92a96350",
       "target_ref": "attack-pattern--c4489928-de90-5790-a03c-dc56a4c9d32b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6e7090ee-91eb-5ed8-848a-b081bd93e66a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8aa6c47f-a711-512e-afd7-d1df4429146c",
+      "target_ref": "vulnerability--6d8979d7-c9f3-55ad-be58-a49048d0112c"
     },
     {
       "type": "relationship",
@@ -14883,6 +14954,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c2f496f8-9846-57d6-a2b8-1903143d6042",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ad24d812-9519-5e99-9a0d-86ac5de3d796",
+      "target_ref": "vulnerability--6d8979d7-c9f3-55ad-be58-a49048d0112c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c33f53cf-1804-54e1-aae9-8a167f51eeb9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -15253,6 +15335,17 @@
       "relationship_type": "uses",
       "source_ref": "report--cddce3e3-b184-5692-a0b2-a8ce912ffc20",
       "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c8f0e543-5273-571c-846c-6bab43d561c1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--caafd6b3-6e35-5a44-9fca-cbb76f5e7271",
+      "target_ref": "vulnerability--0b31492c-3190-5ee6-bb40-e6c4f5a69219"
     },
     {
       "type": "relationship",
@@ -26721,6 +26814,59 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--41753566-d4ff-5371-8638-768a070339d8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:45:17.000Z",
+      "modified": "2026-12-03T22:45:17.000Z",
+      "name": "Zimbra Collaboration Suite: Authorization vulnerabilities in mailbox permission handlers (CVE-2026-137843, CVE-2026-50054)",
+      "description": "## Overview\nZimbra Collaboration Suite (ZCS) contains authorization vulnerabilities in its GrantRightsRequest and legacy GrantPermissionRequest handlers. These flaws allow an attacker with existing authority over a mailbox to grant the loginAs right to another local account. A successful exploit grants the grantee persistent read, send, modification, and deletion access to the targeted mailbox, which remains active even after password changes or session expiry. \n\n## Impact\nSuccessful exploitation allows an authenticated user to achieve unauthorized persistent access to other local mailboxes. The access grants persistent rights to send, read, modify, and delete mailbox data. This access survives session expiry and password resets.\n\n## Recommendation\n- Upgrade Zimbra Collaboration Suite to address CVE-2026-50054, with ZCS 10.1.20 identified as a fixed release.\n- Monitor ZCS audit logs for unusual use of mailbox permission assignment functions, specifically targeting GrantRightsRequest and the legacy GrantPermissionRequest handler, as exploitation requires an existing, albeit restricted, level of authority.\n- Remediation for CVE-2026-137843 (affecting legacy GrantPermissionRequest in ZCS 10.1.0 through 10.1.21) remains unknown based on current advisory data; implement compensating controls such as restrictive ACL reviews for local accounts with mailbox management privileges.",
+      "published": "2026-12-03T22:45:17.000Z",
+      "object_refs": [
+        "attack-pattern--5ee3ab13-ad3c-534b-b2c1-7213321a2238",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--8aa6c47f-a711-512e-afd7-d1df4429146c",
+        "software--ad24d812-9519-5e99-9a0d-86ac5de3d796",
+        "software--caafd6b3-6e35-5a44-9fca-cbb76f5e7271",
+        "vulnerability--0b31492c-3190-5ee6-bb40-e6c4f5a69219",
+        "vulnerability--6d8979d7-c9f3-55ad-be58-a49048d0112c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-zimbra-authorization-flaw-cve-2026-137843",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-zimbra-authorization-flaw-cve-2026-137843/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-137843"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-50054"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137843"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-zimbra-authorization-flaw-cve-2026-137843",
+      "x_craftedsignal_event_id": "brief-2026-12-03-zimbra-authorization-flaw-cve-2026-137843",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-zimbra-authorization-flaw-cve-2026-137843/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:45:17.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_epss_max": 0.00178,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -55012,6 +55158,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--8aa6c47f-a711-512e-afd7-d1df4429146c",
+      "name": "Zimbra Collaboration Suite (\u003c 10.1.20)",
+      "vendor": "Zimbra"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--8ab1df31-c078-542b-969c-dca7dfad3f1c",
       "name": "Red Hat Discovery 2",
       "vendor": "Red Hat"
@@ -58443,6 +58596,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-142246",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142246"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--0b31492c-3190-5ee6-bb40-e6c4f5a69219",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-50054",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-50054",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50054"
         }
       ]
     },
@@ -63467,6 +63636,22 @@
           "source_name": "cve",
           "external_id": "CVE-2025-10353",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-10353"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--6d8979d7-c9f3-55ad-be58-a49048d0112c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-137843",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137843",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137843"
         }
       ]
     },
