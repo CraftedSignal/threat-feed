@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--3f4015c1-98ed-5779-bde3-0aec255758e1",
+  "id": "bundle--f345ae14-0487-5c02-9d8d-a6f7498269de",
   "objects": [
     {
       "type": "attack-pattern",
@@ -27832,17 +27832,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--9b29d632-5501-5b75-b754-9a6a97dc8b6e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--7d08a61f-767c-5df2-8e08-9c1ea50deb79",
-      "target_ref": "vulnerability--93b8299c-4e55-59c2-9817-7e88bc2dc1ab"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--9b36f064-9c86-5cbf-b55d-3d451708f7c4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -29192,17 +29181,6 @@
       "relationship_type": "uses",
       "source_ref": "report--26958fbc-49db-57b0-834b-029a009db897",
       "target_ref": "indicator--d6ac259c-1dc2-53ee-9668-c55d7c133ab2"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--a314e6d7-5226-59f2-b80a-fdf13304381b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-04T05:24:21.000Z",
-      "modified": "2026-09-04T18:11:39.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--56eee613-3ca2-56a4-973d-a7d02d5cdb40",
-      "target_ref": "attack-pattern--a22493f4-a6a9-597f-b1fe-78e2c4e61694"
     },
     {
       "type": "relationship",
@@ -62654,57 +62632,6 @@
       },
       "x_craftedsignal_cvss_max": 6.1,
       "x_craftedsignal_epss_max": 0.00218,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--56eee613-3ca2-56a4-973d-a7d02d5cdb40",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-04T05:24:21.000Z",
-      "modified": "2026-09-04T18:11:39.000Z",
-      "name": "Local File Inclusion Vulnerability in Divi Ajax Filter",
-      "description": "## Overview\n\nThe Divi Ajax Filter plugin for WordPress contains a critical Local File Inclusion (LFI) vulnerability, tracked as CVE-2026-11613, affecting all versions up to and including 5.1.2. The vulnerability resides in the handling of the 'custom_loop_template' parameter. An unauthenticated attacker can exploit this flaw by setting the 'loop_templates' parameter to 'custom-template', which fails to adequately sanitize user input. If an attacker can successfully upload a malicious PHP file to the server or otherwise gain control over a local file, they can include and execute that file to achieve Remote Code Execution (RCE). This vulnerability poses a severe risk to WordPress installations as it allows for complete site compromise, data exfiltration, and unauthorized access to system resources. Defenders should prioritize updating the plugin immediately upon the release of a patch.\n\n## Impact\n\nSuccessful exploitation of CVE-2026-11613 allows unauthenticated attackers to execute arbitrary PHP code on the target web server. This can lead to total server compromise, unauthorized access to sensitive database content, and the potential to move laterally within the hosting environment. The impact is critical, as it bypasses standard access controls to facilitate RCE.\n\n## Recommendation\n\n- Upgrade the Divi Ajax Filter plugin to the latest available version beyond 5.1.2 immediately to remediate the vulnerable parameter handling.\n- Implement strict file upload restrictions to prevent attackers from placing malicious PHP scripts that could be leveraged by this LFI vulnerability.\n- Deploy Web Application Firewall (WAF) rules to inspect incoming requests for anomalous values in the 'custom_loop_template' and 'loop_templates' parameters.\n- Audit existing WordPress plugins for unauthorized or outdated components that could be targeted via similar LFI vectors.\n",
-      "published": "2026-09-04T05:24:21.000Z",
-      "labels": [
-        "lfi",
-        "rce",
-        "web-application",
-        "wordpress"
-      ],
-      "object_refs": [
-        "attack-pattern--a22493f4-a6a9-597f-b1fe-78e2c4e61694",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--7d08a61f-767c-5df2-8e08-9c1ea50deb79",
-        "vulnerability--93b8299c-4e55-59c2-9817-7e88bc2dc1ab"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-04-cve-2026-11613",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-11613/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-11613"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=80919ABB-B6AA-54DD-989E-87F1DB2C3694\u0026utm_source=rss\u0026utm_medium=rss"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-09-04-cve-2026-11613",
-      "x_craftedsignal_event_id": "brief-2026-09-04-cve-2026-11613",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-11613/",
-      "x_craftedsignal_activity_at": "2026-09-04T18:11:39.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.8,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -108700,13 +108627,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--7d08a61f-767c-5df2-8e08-9c1ea50deb79",
-      "name": "Divi Ajax Filter (\u003c= 5.1.2)",
-      "vendor": "Divi"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--7d662931-1818-53dd-8fa1-e2b02c19e5ed",
       "name": "changedetection.io (\u003c 0.60.1)",
       "vendor": "dgtlmoon"
@@ -124671,22 +124591,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-96257",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96257"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--93b8299c-4e55-59c2-9817-7e88bc2dc1ab",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-11613",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-11613",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-11613"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--721548ab-72b8-5ffe-87b8-368e43281ee8",
+  "id": "bundle--541b67da-8792-53f7-a100-155dcdcfeda8",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2157,6 +2157,17 @@
       "relationship_type": "uses",
       "source_ref": "report--75cef37a-6dd6-5e1d-bd86-83e4d82b36cf",
       "target_ref": "attack-pattern--49352fa6-0e34-56e8-89b7-aa09aee8e00a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1508be0b-4b83-5967-a7ac-0ae3435477bd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8f173885-14d9-5f99-aab5-0b5ab9d7c1ef",
+      "target_ref": "vulnerability--2569f0b1-c55c-5919-8be9-31762358cf7f"
     },
     {
       "type": "relationship",
@@ -4713,6 +4724,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--4deff4db-e604-55ac-8b16-00e43ba1c051",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T05:31:02.000Z",
+      "modified": "2026-12-03T05:31:02.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--00ab0e0d-6fa1-53d5-a684-c71f53f40292",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--4eb17c75-aec4-5084-81a5-7bb1fa745c56",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:52:24.000Z",
@@ -5127,6 +5149,17 @@
       "relationship_type": "has",
       "source_ref": "software--02ec8081-2323-5fc0-8536-321abc514839",
       "target_ref": "vulnerability--c47b8ea5-66e0-566d-941c-f8cea64193e3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5824738b-d5f7-59e0-851a-bbe848c64ce5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T05:31:22.000Z",
+      "modified": "2026-12-03T05:31:22.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--ecd4f774-a7dc-597a-8bb8-fa3f9444aac2",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -6634,6 +6667,17 @@
       "relationship_type": "has",
       "source_ref": "software--96783b9f-7aa7-5874-9800-c60010318010",
       "target_ref": "vulnerability--d3f9b9d9-6aaf-58fe-bdf7-f3a1cf4197f2"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--76037160-d74d-5485-a36f-898d7fdd7e9d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--49dde241-a307-57bc-a4eb-4f41fc41a6aa",
+      "target_ref": "vulnerability--7c55b0ea-c84c-57e6-bf46-2cd214c49905"
     },
     {
       "type": "relationship",
@@ -9421,6 +9465,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--b12f08c8-61b7-5982-bae1-0746e1489ce9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2d4ff10d-e59e-5e7b-acd1-b7604f47577e",
+      "target_ref": "vulnerability--e17dce86-1b45-5911-8e7d-5415902d85de"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--b138df57-04e9-5410-afab-f8cff519dea7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -11874,6 +11929,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--e8dd9e16-4b8f-510c-89c4-e759bc648e1e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T05:31:22.000Z",
+      "modified": "2026-12-03T05:31:22.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--ecd4f774-a7dc-597a-8bb8-fa3f9444aac2",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--e8f2c457-59fd-5a59-8091-014af9f85711",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T21:51:47.000Z",
@@ -12959,6 +13025,51 @@
       "relationship_type": "has",
       "source_ref": "software--f574ec59-50c0-5b9b-80e5-a1f7a272a0ea",
       "target_ref": "vulnerability--0ba9d452-0ae2-51dd-b7e6-9e8e65b9f482"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--00ab0e0d-6fa1-53d5-a684-c71f53f40292",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T05:31:02.000Z",
+      "modified": "2026-12-03T05:31:02.000Z",
+      "name": "IBM Langflow OSS: Arbitrary code execution (CVE-2026-115550)",
+      "description": "## Overview\nIBM Langflow OSS versions 1.0.0 through 1.13.0 are vulnerable to an arbitrary code execution flaw. The vulnerability arises from improper neutralization of special elements used in code, specifically allowing a remote authenticated attacker to perform an in-process sandbox escape via an AST filter bypass. \n\n## Impact\nSuccessful exploitation allows a remote authenticated attacker to achieve arbitrary code execution on the underlying host, with critical impact to confidentiality, integrity, and availability (CVSS 9.9).\n\n## Recommendation\n- Upgrade Langflow OSS to version 1.13.1 immediately.\n- For Python package deployments, run `pip install --upgrade \"langflow==1.13.1\"`.\n- For Docker deployments, use the `langflowai/langflow:1.13.1` image and restart the deployment while preserving persistent data.\n- Prior to upgrading, perform backups of the database, secret key, and any uploaded files as advised by the vendor.\n- Ensure existing user accounts are configured for password-based sign-in if the deployment previously utilized automatic login.",
+      "published": "2026-12-03T05:31:02.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--8f173885-14d9-5f99-aab5-0b5ab9d7c1ef",
+        "vulnerability--2569f0b1-c55c-5919-8be9-31762358cf7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-langflow-rce-cve-2026-115550",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-langflow-rce-cve-2026-115550/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-115550"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115550"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-langflow-rce-cve-2026-115550",
+      "x_craftedsignal_event_id": "brief-2026-12-03-langflow-rce-cve-2026-115550",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-langflow-rce-cve-2026-115550/",
+      "x_craftedsignal_activity_at": "2026-12-03T05:31:02.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -16348,6 +16459,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.7,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2c860924-71a7-556f-8454-af3d267a7eea",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T05:31:10.000Z",
+      "modified": "2026-12-03T05:31:10.000Z",
+      "name": "IBM Langflow OSS Arbitrary Code Execution (CVE-2026-115555)",
+      "description": "## Overview\nIBM Langflow OSS versions 1.0.0 through 1.13.0 contain a vulnerability that may allow a remote authenticated attacker to execute arbitrary code. The vulnerability stems from improper control of code generation during the import of arbitrary Python modules.\n\n## Attack Chain\nThe vulnerability is exploitable by a remote authenticated attacker. No user interaction is required for successful exploitation. The vulnerability results in full compromise of confidentiality, integrity, and availability, as indicated by a CVSS 3.1 base score of 9.9.\n\n## Impact\nSuccessful exploitation allows for arbitrary code execution within the application environment.\n\n## Recommendation\nUpgrade Langflow OSS installations to version 1.13.1. Prior to the upgrade, back up the database, secret key, and uploaded files. If the deployment currently uses automatic login, prepare the existing account for password sign-in as described in the official installation and Docker upgrade instructions. \n- Python package: install Langflow 1.13.1 from PyPI using `pip install --upgrade \"langflow==1.13.1\"`.\n- Docker: use `langflowai/langflow:1.13.1` and follow the Docker upgrade instructions to pull the image and restart the deployment while preserving persistent data.",
+      "published": "2026-12-03T05:31:10.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--49dde241-a307-57bc-a4eb-4f41fc41a6aa",
+        "vulnerability--7c55b0ea-c84c-57e6-bf46-2cd214c49905"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-langflow-rce-cve-2026-115555",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-langflow-rce-cve-2026-115555/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-115555"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115555"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-langflow-rce-cve-2026-115555",
+      "x_craftedsignal_event_id": "brief-2026-12-03-langflow-rce-cve-2026-115555",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-langflow-rce-cve-2026-115555/",
+      "x_craftedsignal_activity_at": "2026-12-03T05:31:10.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.9,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -35101,6 +35256,56 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--ecd4f774-a7dc-597a-8bb8-fa3f9444aac2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T05:31:22.000Z",
+      "modified": "2026-12-03T05:31:22.000Z",
+      "name": "IBM Aspera HTTP Gateway arbitrary command execution (CVE-2026-125618)",
+      "description": "## Overview\n\nIBM Aspera HTTP Gateway versions 1.4.1 through 2.3.5 contain an improper input validation vulnerability that allows an unauthenticated, remote attacker to execute arbitrary commands with elevated privileges on the underlying host system.\n\n## Impact\n\nSuccessful exploitation results in remote code execution (RCE) on the server hosting the Aspera HTTP Gateway with elevated privileges. The vulnerability carries a CVSS v3.1 base score of 9.8.\n\n## Recommendation\n\nIBM recommends that all users upgrade the Aspera HTTP Gateway to version 2.3.6 or later to address this vulnerability.",
+      "published": "2026-12-03T05:31:22.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2d4ff10d-e59e-5e7b-acd1-b7604f47577e",
+        "vulnerability--e17dce86-1b45-5911-8e7d-5415902d85de"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-ibm-aspera-http-gateway-rce-cve-2026-125618",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-ibm-aspera-http-gateway-rce-cve-2026-125618/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-125618"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125618"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.ibm.com/support/fixcentral/swg/downloadFixes"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-ibm-aspera-http-gateway-rce-cve-2026-125618",
+      "x_craftedsignal_event_id": "brief-2026-12-03-ibm-aspera-http-gateway-rce-cve-2026-125618",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ibm-aspera-http-gateway-rce-cve-2026-125618/",
+      "x_craftedsignal_activity_at": "2026-12-03T05:31:22.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--efeb86da-364e-55e1-91b9-a0300ff6868d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:25:02.000Z",
@@ -37393,6 +37598,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--2d4ff10d-e59e-5e7b-acd1-b7604f47577e",
+      "name": "Aspera HTTP Gateway (1.4.1 through 2.3.5)",
+      "vendor": "IBM"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--2ea1d0a9-fc08-570f-9f94-e7e8d3a19a28",
       "name": "magique-ai",
       "vendor": "PyPI"
@@ -37743,6 +37955,13 @@
       "id": "software--49b49c12-83fd-531d-8155-560b36066de7",
       "name": "Video Gallery – Vimeo and YouTube Gallery (\u003c= 1.1.7)",
       "vendor": "origincode"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--49dde241-a307-57bc-a4eb-4f41fc41a6aa",
+      "name": "Langflow OSS (\u003e= 1.0.0, \u003c= 1.13.0)",
+      "vendor": "IBM"
     },
     {
       "type": "software",
@@ -38754,6 +38973,13 @@
       "id": "software--8df17af2-8749-5512-8bfd-ffe33300a13b",
       "name": "webhookd (\u003e= 1.21.0, \u003c 1.22.1)",
       "vendor": "ncarlier"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--8f173885-14d9-5f99-aab5-0b5ab9d7c1ef",
+      "name": "Langflow OSS (1.0.0-1.13.0)",
+      "vendor": "IBM"
     },
     {
       "type": "software",
@@ -41942,6 +42168,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--2569f0b1-c55c-5919-8be9-31762358cf7f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-115550",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-115550",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115550"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--2577bc68-6b0b-54bb-b244-c947af2441a4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -44960,6 +45202,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-137330",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--7c55b0ea-c84c-57e6-bf46-2cd214c49905",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-115555",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-115555",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115555"
         }
       ]
     },
@@ -48592,6 +48850,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-101735",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101735"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e17dce86-1b45-5911-8e7d-5415902d85de",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-125618",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-125618",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125618"
         }
       ]
     },
