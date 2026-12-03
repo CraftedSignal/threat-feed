@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 5
-activity_at: "2026-12-03T20:35:26Z"
+revision: 6
+activity_at: "2026-12-03T20:36:57Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -57,11 +57,23 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-70049
       - https://nvd.nist.gov/vuln/detail/CVE-2026-78439
       - https://nvd.nist.gov/vuln/detail/CVE-2026-81955
+  - revision: 6
+    at: "2026-12-03T20:36:57Z"
+    checksum: sha256:74123b220b70c71ba31a9791102b8d2f3b05c7272dea543afaff3a1dbb6f9789
+    summary: added CVE-2026-109480
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-109480
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-03T20:24:44Z"
+lastmod: "2026-12-03T20:36:29Z"
 type: threat
 types:
   - threat
@@ -131,6 +143,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-03T18:23:59.289552667Z
+  CVE-2026-109480:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-03T20:36:28.804290476Z
 cves:
   - id: CVE-2023-35373
     product: Mono
@@ -166,20 +182,30 @@ cves:
     cvss: 8
     epss: 0.02657
     kev_status: "false"
+  - id: CVE-2026-109480
+    cvss: 9.6
+    epss: 0.01071
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-70049
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-109480
 updates:
-  - at: "2026-12-03T20:24:36Z"
+  - at: "2026-12-03T20:24:38Z"
     level: L2
-    summary: added CVE-2026-102232 +4
+    summary: added CVE-2026-102232 +3
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-78439
       - https://nvd.nist.gov/vuln/detail/CVE-2026-81955
       - https://nvd.nist.gov/vuln/detail/CVE-2026-102232
       - https://nvd.nist.gov/vuln/detail/CVE-2026-69370
       - https://nvd.nist.gov/vuln/detail/CVE-2026-70049
+  - at: "2026-12-03T20:36:29Z"
+    level: L2
+    summary: added CVE-2026-109480
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-109480
 ---
 
 ## Overview
