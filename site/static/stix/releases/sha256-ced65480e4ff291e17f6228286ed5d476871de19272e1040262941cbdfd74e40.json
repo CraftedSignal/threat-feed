@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--681d6a6a-47a1-5f56-8dee-192224290d94",
+  "id": "bundle--5c27fd31-55ea-517a-b802-1c5b7d97e6d6",
   "objects": [
     {
       "type": "attack-pattern",
@@ -19723,17 +19723,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--1739fc8c-3d81-5b3f-accc-20f44371cf45",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-03T11:57:41.000Z",
-      "modified": "2026-11-03T11:57:41.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--033ea30d-7a2f-5e5b-9d5e-96ee0de5d8f7",
-      "target_ref": "attack-pattern--d1ed5799-980b-5d2c-bc5a-beb8d47d4d92"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--175e6502-e6c1-57ea-87ab-6e674bf8344b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T12:04:32.000Z",
@@ -24537,17 +24526,6 @@
       "relationship_type": "has",
       "source_ref": "software--a066b453-c0e6-5e56-82f3-179a9e557f65",
       "target_ref": "vulnerability--26ca4d72-7f63-58a5-885e-a91f06a2c584"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--21ee40ea-1c59-559a-ba3e-ae999be88c04",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--c3d8fdae-0b87-5b2d-9d3d-3b8da026f059",
-      "target_ref": "vulnerability--9f8562ba-8a9f-5de8-85a2-50291a47f64f"
     },
     {
       "type": "relationship",
@@ -36637,17 +36615,6 @@
       "relationship_type": "has",
       "source_ref": "software--02de9049-217e-54a5-bea1-3a6a7032030b",
       "target_ref": "vulnerability--d8e68be3-cd1c-5720-b14a-2e54a95967d8"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--3d64936d-2d8e-5ae6-8437-d309508a0010",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--e5a6b3ee-f9d1-545b-8eee-1fcad748d4d5",
-      "target_ref": "vulnerability--ebf9e65a-ab04-5a57-9fdf-8f44688dd2d7"
     },
     {
       "type": "relationship",
@@ -111419,17 +111386,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--e1aab9fc-82a3-51a7-b919-4834969dba52",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--3cd90b8d-4229-52cc-8245-04a83f2ff97b",
-      "target_ref": "vulnerability--9f8562ba-8a9f-5de8-85a2-50291a47f64f"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--e1abf1b1-a29d-50d3-99be-1d7bb9c0ea10",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -127790,53 +127746,6 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--033ea30d-7a2f-5e5b-9d5e-96ee0de5d8f7",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-03T11:57:41.000Z",
-      "modified": "2026-11-03T11:57:41.000Z",
-      "name": "ManageEngine Key Manager Plus SAML authentication bypass (CVE-2026-77800)",
-      "description": "## Overview\nManageEngine Key Manager Plus versions before 7151 are vulnerable to a SAML authentication bypass flaw. The vulnerability allows an attacker to gain unauthorized access by submitting a valid SAML assertion intended for a different service provider to the Key Manager Plus application. This bypass circumvents standard authentication mechanisms.\n\n## Impact\nSuccessful exploitation allows an unauthenticated attacker to bypass authentication and gain unauthorized access to the Key Manager Plus administrative interface.\n\n## Recommendation\n- Upgrade ManageEngine Key Manager Plus to version 7151 or later immediately to patch CVE-2026-77800.\n- Review authentication logs for successful logins that originated from unusual sources or show inconsistencies in SAML assertion parameters if your environment utilizes SAML integration.\n",
-      "published": "2026-11-03T11:57:41.000Z",
-      "labels": [
-        "authentication-bypass",
-        "saml",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--d1ed5799-980b-5d2c-bc5a-beb8d47d4d92",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--e5a6b3ee-f9d1-545b-8eee-1fcad748d4d5",
-        "vulnerability--ebf9e65a-ab04-5a57-9fdf-8f44688dd2d7"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-03-manageengine-key-manager-plus-saml-bypass",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-manageengine-key-manager-plus-saml-bypass/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77800"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-03-manageengine-key-manager-plus-saml-bypass",
-      "x_craftedsignal_event_id": "brief-2026-11-03-manageengine-key-manager-plus-saml-bypass",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-manageengine-key-manager-plus-saml-bypass/",
-      "x_craftedsignal_activity_at": "2026-11-03T11:57:41.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.7,
-      "x_craftedsignal_epss_max": 0.02232,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -161329,46 +161238,6 @@
         "confidence": "medium"
       },
       "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--2c5a80a6-3226-54ef-bdab-26e5785e05cc",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-03T11:57:35.000Z",
-      "modified": "2026-11-03T11:57:35.000Z",
-      "name": "ManageEngine Key Manager Plus: Two-factor authentication bypass (CVE-2026-77799)",
-      "description": "ManageEngine Key Manager Plus versions before 7150 are vulnerable to a Two-Factor Authentication (2FA) bypass. This vulnerability allows an attacker with valid credentials to log in to the application without providing a secondary verification code. The base CVSS v3.1 score for this vulnerability is 7.4.\n",
-      "published": "2026-11-03T11:57:35.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "vulnerability--0c19263a-4223-516d-a0bf-ed86db313d05"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-03-manageengine-key-manager-plus-2fa-bypass",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-manageengine-key-manager-plus-2fa-bypass/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77799"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-03-manageengine-key-manager-plus-2fa-bypass",
-      "x_craftedsignal_event_id": "brief-2026-11-03-manageengine-key-manager-plus-2fa-bypass",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-manageengine-key-manager-plus-2fa-bypass/",
-      "x_craftedsignal_activity_at": "2026-11-03T11:57:35.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.4,
-      "x_craftedsignal_epss_max": 0.01573,
-      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -346379,48 +346248,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--fecc3fb5-e83b-58c2-bab8-830e9eb6f526",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-03T11:57:47.000Z",
-      "modified": "2026-11-03T11:57:47.000Z",
-      "name": "Zoho ManageEngine Log360 and EventLog Analyzer unauthorized access (CVE-2026-13594)",
-      "description": "CVE-2026-13594 affects Zoho ManageEngine Log360 and EventLog Analyzer versions 13062 and below. The vulnerability allows an adversary to gain unauthorized access to the product.\n",
-      "published": "2026-11-03T11:57:47.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--3cd90b8d-4229-52cc-8245-04a83f2ff97b",
-        "software--c3d8fdae-0b87-5b2d-9d3d-3b8da026f059",
-        "vulnerability--9f8562ba-8a9f-5de8-85a2-50291a47f64f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-03-manageengine-unauth-access",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-manageengine-unauth-access/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13594"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-11-03-manageengine-unauth-access",
-      "x_craftedsignal_event_id": "brief-2026-11-03-manageengine-unauth-access",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-manageengine-unauth-access/",
-      "x_craftedsignal_activity_at": "2026-11-03T11:57:47.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.1,
-      "x_craftedsignal_epss_max": 0.02157,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--ff00995a-e641-5454-9442-af6d8fea0522",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-18T21:28:44.000Z",
@@ -355399,13 +355226,6 @@
       "id": "software--3cd6ac94-7dc6-5c1f-ba86-dc36967dd2f3",
       "name": "ZOSI C519M",
       "vendor": "ZOSI Technology"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--3cd90b8d-4229-52cc-8245-04a83f2ff97b",
-      "name": "ManageEngine EventLog Analyzer (\u003c= 13062)",
-      "vendor": "Zoho"
     },
     {
       "type": "software",
@@ -373964,13 +373784,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--c3d8fdae-0b87-5b2d-9d3d-3b8da026f059",
-      "name": "ManageEngine Log360 (\u003c= 13062)",
-      "vendor": "Zoho"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--c3ec3ac4-f1d0-58d7-9fb1-9576695351cb",
       "name": "BroadWorks Profile Server",
       "vendor": "Cisco"
@@ -378426,13 +378239,6 @@
       "id": "software--e5a6191d-0630-5f24-a361-79fb55e1234f",
       "name": "Spring Cloud Netflix (\u003e= 5.0.0, \u003c 5.0.4)",
       "vendor": "Spring"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--e5a6b3ee-f9d1-545b-8eee-1fcad748d4d5",
-      "name": "Key Manager Plus (\u003c 7151)",
-      "vendor": "ManageEngine"
     },
     {
       "type": "software",
@@ -386245,22 +386051,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-121896",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121896"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--0c19263a-4223-516d-a0bf-ed86db313d05",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-77799",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-77799",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77799"
         }
       ]
     },
@@ -430107,22 +429897,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--9f8562ba-8a9f-5de8-85a2-50291a47f64f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-13594",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-13594",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13594"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--9f94ec65-bec8-5bc9-83f4-5c770b9e9edd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -453749,22 +453523,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-137678",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137678"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--ebf9e65a-ab04-5a57-9fdf-8f44688dd2d7",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-77800",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-77800",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77800"
         }
       ]
     },
