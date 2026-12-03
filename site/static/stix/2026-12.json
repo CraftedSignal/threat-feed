@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--daf7f22b-cf64-5e97-a043-c264789f3c99",
+  "id": "bundle--47fc289c-c106-5276-9834-5ae7e98ea320",
   "objects": [
     {
       "type": "attack-pattern",
@@ -10975,7 +10975,7 @@
       "id": "relationship--bf564db1-ddca-534a-9aaa-f7fcbc5f0499",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T07:30:20.000Z",
-      "modified": "2026-12-03T07:30:20.000Z",
+      "modified": "2026-12-03T08:56:40.000Z",
       "relationship_type": "uses",
       "source_ref": "report--d10003fb-b456-5838-a5b0-3c4a44e8fef5",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -11195,7 +11195,7 @@
       "id": "relationship--c342779f-c7d5-5fab-9bab-c312a4da28b7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T07:30:20.000Z",
-      "modified": "2026-12-03T07:30:20.000Z",
+      "modified": "2026-12-03T08:56:40.000Z",
       "relationship_type": "uses",
       "source_ref": "report--d10003fb-b456-5838-a5b0-3c4a44e8fef5",
       "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
@@ -23084,7 +23084,7 @@
       "id": "report--64b224f5-b932-57b7-aedb-54a0de5a716e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T07:30:46.000Z",
-      "modified": "2026-12-03T07:30:46.000Z",
+      "modified": "2026-12-03T08:56:40.000Z",
       "name": "Synology Central Management System Multiple Vulnerabilities",
       "description": "## Overview\nSynology has released security updates for the Central Management System (CMS) package in DiskStation Manager (DSM) to address several vulnerabilities. These include SQL injection (CVE-2026-18919, CVE-2026-19214, CVE-2026-19215, CVE-2026-19216), missing or incorrect authorization (CVE-2026-13660, CVE-2026-16549, CVE-2026-19690), and path traversal (CVE-2026-19689). \n\n## Impact\nDepending on the specific CVE, these vulnerabilities allow remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks. CVE-2026-19690 additionally permits unauthenticated remote attackers to read arbitrary files and write limited files. CVE-2026-19689 is restricted to remote authenticated users with administrator privileges.\n\n## Recommendation\nUsers should upgrade to the following fixed releases:\n- For DSM 7.4, 7.3, and 7.2: Upgrade to 3.2.1-1259 or later.\n- For DSM 7.1: Upgrade to 3.1.2-1025 or later.\n- For DSM 6.2: Upgrade to 2.1.5-0744 or later.\n- For CVE-2026-13660 specifically, upgrade to 3.2.0-1257 or later.",
       "published": "2026-12-03T07:30:46.000Z",
@@ -23144,15 +23144,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=CVE-2026-16549\u0026utm_source=rss\u0026utm_medium=rss"
+        },
+        {
+          "source_name": "reference",
           "url": "https://www.synology.com/en-global/security/advisory/Synology_SA_26_24"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-03-synology-cms-vulns-cve-2026-19214",
       "x_craftedsignal_event_id": "brief-2026-12-03-synology-cms-vulns-cve-2026-19214",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-synology-cms-vulns-cve-2026-19214/",
-      "x_craftedsignal_activity_at": "2026-12-03T07:30:46.000Z",
+      "x_craftedsignal_activity_at": "2026-12-03T08:56:40.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -34630,7 +34634,7 @@
       "id": "report--d10003fb-b456-5838-a5b0-3c4a44e8fef5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T07:30:20.000Z",
-      "modified": "2026-12-03T07:30:20.000Z",
+      "modified": "2026-12-03T08:56:40.000Z",
       "name": "WP Event Aggregator: Remote Code Execution (CVE-2026-141455)",
       "description": "## Overview\n\nThe WP Event Aggregator plugin for WordPress (versions 1.9.5 and earlier) contains a critical remote code execution (RCE) vulnerability. The flaw stems from insufficient sanitization of the 'atts' parameter in AJAX requests, where the use of sanitize_text_field() and esc_attr() fails to filter the ']' character. This failure allows an attacker to perform a shortcode attribute breakout prior to do_shortcode() execution. While the plugin utilizes a nonce verified via check_ajax_referer() to gate requests, this nonce is exposed to all frontend visitors via wp_localize_script, rendering it ineffective as an authentication mechanism.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated remote attackers to execute arbitrary code on the server hosting the affected WordPress site. The vulnerability is rated with a CVSS v3.1 base score of 9.8.\n\n## Recommendation\n\nAs of the current advisory, no patch or remediation has been confirmed by the vendor. Detection and mitigation teams should inventory all WordPress instances using the 'WP Event Aggregator' plugin. Until a fix is available, consider disabling the plugin or restricting access to the associated AJAX endpoints.",
       "published": "2026-12-03T07:30:20.000Z",
@@ -34654,14 +34658,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=CVE-2026-141455\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-03-wp-event-aggregator-rce-cve-2026-141455",
       "x_craftedsignal_event_id": "brief-2026-12-03-wp-event-aggregator-rce-cve-2026-141455",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-wp-event-aggregator-rce-cve-2026-141455/",
-      "x_craftedsignal_activity_at": "2026-12-03T07:30:20.000Z",
+      "x_craftedsignal_activity_at": "2026-12-03T08:56:40.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
