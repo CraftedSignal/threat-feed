@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--14136f03-6d7f-5c94-a2a0-50b651e84d54",
+  "id": "bundle--7934844c-09c7-5b15-843e-663b17ae8d34",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1818,6 +1818,17 @@
       "relationship_type": "has",
       "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
       "target_ref": "vulnerability--51eb69ee-c017-5768-847f-d5525531568c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--08c1973b-ff61-5b8c-9ea4-13f8044ff8a9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d4c11d19-2286-56a7-a17f-4bde7217cf07",
+      "target_ref": "vulnerability--0067e12f-ed8f-525d-af91-0c38d0326d29"
     },
     {
       "type": "relationship",
@@ -8543,6 +8554,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6febd00b-c043-5040-9aa3-7cabd1059879",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T20:02:18.000Z",
+      "modified": "2026-12-03T20:02:18.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--8a6cf428-4916-5bdb-b913-4750a4020286",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--6ff3f3da-f7d1-5111-9598-a4e87aaaaf9e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -10101,6 +10123,17 @@
       "relationship_type": "uses",
       "source_ref": "report--d55c4adf-4025-5642-b1fa-0497e9f97fb5",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8bc595d1-31b7-5922-b4eb-51878a4ba198",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T20:01:57.000Z",
+      "modified": "2026-12-03T20:01:57.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e3648d9a-b54b-5e81-868c-5a0f9ad850c5",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -13130,6 +13163,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--b840f060-15d7-53ba-9868-52e75f2fd203",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--92fee860-40a5-57ac-863b-665d78863be2",
+      "target_ref": "vulnerability--38f3c333-13d5-55af-9484-d6afff9e2176"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--b8574091-c638-55c0-8f23-648edefaf7d3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -14153,6 +14197,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c6528f22-ef81-5856-bb58-32f94a7fe1a8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d4c11d19-2286-56a7-a17f-4bde7217cf07",
+      "target_ref": "vulnerability--ec739056-f460-52c5-824b-712f943ed39c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c6644ff1-3ef7-5db7-9f16-2cd7982117bd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T12:55:55.000Z",
@@ -14842,6 +14897,17 @@
       "relationship_type": "has",
       "source_ref": "software--b4b1a463-e113-541a-a7cd-1401ef64c81f",
       "target_ref": "vulnerability--9f94ec65-bec8-5bc9-83f4-5c770b9e9edd"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d2b19e92-ed5d-5b71-a627-092676e22264",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d1cb1a46-dbd9-51a9-aaf0-4fbf0927cd36",
+      "target_ref": "vulnerability--8d7240f1-781d-5e89-b763-76ef3d81a350"
     },
     {
       "type": "relationship",
@@ -24001,6 +24067,60 @@
       },
       "x_craftedsignal_cvss_max": 9.9,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--39b133c5-fb2e-5edd-9e76-1993d8526a5d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T19:59:54.000Z",
+      "modified": "2026-12-03T19:59:54.000Z",
+      "name": "Shibboleth Identity Provider: Multiple security vulnerabilities",
+      "description": "## Overview\n\nThe French National Cybersecurity Agency (ANSSI) and the Shibboleth project have announced multiple vulnerabilities affecting the Shibboleth Identity Provider. These vulnerabilities, detailed across four separate security advisories (secadv_20261202, secadv_20261202a, secadv_20261202b, and secadv_20261202c), present risks including arbitrary code execution, unauthorized access to sensitive data (confidentiality loss), and security policy bypasses.\n\n## Impact\n\nSuccessful exploitation could allow an unauthorized attacker to execute arbitrary code on the affected server, access restricted information, or bypass established security policies. The total impact depends on the specific vulnerability exploited.\n\n## Recommendation\n\n- Inventory all deployments of Shibboleth Identity Provider within the environment.\n- Upgrade all instances of Shibboleth Identity Provider to version 5.3.0 or later to remediate the identified vulnerabilities.\n- Review the vendor security advisories linked in the documentation section to determine if specific configuration changes or additional steps are required beyond the version update.",
+      "published": "2026-12-03T19:59:54.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--76ef96e0-91ee-5267-a218-1c05f1b5f556"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-shibboleth-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-shibboleth-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://shibboleth.net/community/advisories/secadv_20261202.txt"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://shibboleth.net/community/advisories/secadv_20261202a.txt"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://shibboleth.net/community/advisories/secadv_20261202b.txt"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://shibboleth.net/community/advisories/secadv_20261202c.txt"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664/"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-shibboleth-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-03-shibboleth-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-shibboleth-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-03T19:59:54.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -34652,6 +34772,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--8a6cf428-4916-5bdb-b913-4750a4020286",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T20:02:18.000Z",
+      "modified": "2026-12-03T20:02:18.000Z",
+      "name": "Symbiote silverstripe-advancedworkflow server-side code execution (CVE-2026-88990)",
+      "description": "## Overview\nThe silverstripe-advancedworkflow module is vulnerable to server-side code execution. When the \"Notify Users\" email template is rendered during a workflow action, an authenticated CMS user with permission to edit workflow definitions can inject arbitrary template code, which is then executed by the server.\n\n## Attack Chain\nAn attacker with CMS user privileges capable of modifying workflow definitions can leverage the \"Notify Users\" action field to input malicious template syntax. This code is rendered server-side when the workflow action is executed.\n\n## Impact\nSuccessful exploitation allows an authenticated user to achieve server-side code execution.\n\n## Recommendation\nRefer to the security advisory for SS-2026-002, as this vulnerability is resolved by the fixes provided in that release. Users are advised to upgrade to 6.4.6 or later for the 6.x branch and 7.2.4 or later for the 7.x branch.",
+      "published": "2026-12-03T20:02:18.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--d1cb1a46-dbd9-51a9-aaf0-4fbf0927cd36",
+        "vulnerability--8d7240f1-781d-5e89-b763-76ef3d81a350"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-rce-silverstripe-ghsa-32cf-mp5x-gv7j",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-rce-silverstripe-ghsa-32cf-mp5x-gv7j/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-32cf-mp5x-gv7j"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.silverstripe.org/download/security-releases/ss-2026-002"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-rce-silverstripe-ghsa-32cf-mp5x-gv7j",
+      "x_craftedsignal_event_id": "brief-2026-12-03-rce-silverstripe-ghsa-32cf-mp5x-gv7j",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-rce-silverstripe-ghsa-32cf-mp5x-gv7j/",
+      "x_craftedsignal_activity_at": "2026-12-03T20:02:18.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--8ab98b1a-e55e-5cd0-9d53-a91af1db7ec0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:36:06.000Z",
@@ -44986,6 +45150,57 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e3648d9a-b54b-5e81-868c-5a0f9ad850c5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T20:01:57.000Z",
+      "modified": "2026-12-03T20:01:57.000Z",
+      "name": "WhoDB: Unauthenticated host file read through forged profile trust",
+      "description": "## Overview\nWhoDB, an open source database management tool, is affected by two vulnerabilities (CVE-2025-24787 and CVE-2026-142651) that allow an unauthenticated attacker to read files on the host machine. By injecting parameters such as `allowAllFiles=true` into database connection URIs, an attacker can manipulate the `github.com/go-sql-driver/mysql` library to execute `LOAD DATA LOCAL INFILE` queries. CVE-2026-142651 specifically involves a bypass of trust boundaries where legacy credential middleware improperly processes attacker-controlled `IsProfile` flags.\n\n## Attack Chain\nThe attack does not require a WhoDB account, an existing session, a CSRF token, or user interaction. An attacker who can reach the WhoDB instance and provide an attacker-controlled MySQL server can force the WhoDB host to read files accessible by the WhoDB process and send them to the attacker-controlled server.\n\n## Impact\nSuccessful exploitation permits unauthenticated disclosure of files readable by the WhoDB process. This may include sensitive information such as configuration files, database credentials, API keys, or other host secrets.\n\n## Recommendation\nFor CVE-2025-24787, upgrade to version 0.45.0 or later. For CVE-2026-142651, upgrade to version 0.134.0 or later. No known workarounds are available.",
+      "published": "2026-12-03T20:01:57.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--d4c11d19-2286-56a7-a17f-4bde7217cf07",
+        "vulnerability--0067e12f-ed8f-525d-af91-0c38d0326d29",
+        "vulnerability--ec739056-f460-52c5-824b-712f943ed39c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-whodb-forged-profile-ghsa-2mwr-p8j5-rm33",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-whodb-forged-profile-ghsa-2mwr-p8j5-rm33/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2025-24787"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142651"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-2mwr-p8j5-rm33"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-whodb-forged-profile-ghsa-2mwr-p8j5-rm33",
+      "x_craftedsignal_event_id": "brief-2026-12-03-whodb-forged-profile-ghsa-2mwr-p8j5-rm33",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-whodb-forged-profile-ghsa-2mwr-p8j5-rm33/",
+      "x_craftedsignal_activity_at": "2026-12-03T20:01:57.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.6,
+      "x_craftedsignal_epss_max": 0.00552,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e3f70bf8-3a56-5be5-9163-11457e662ad6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T17:32:06.000Z",
@@ -48370,13 +48585,14 @@
       "id": "report--ff6c9c53-6332-5bd2-b21c-741b5c2e7148",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T14:04:37.000Z",
-      "modified": "2026-12-03T14:04:37.000Z",
+      "modified": "2026-12-03T20:02:52.000Z",
       "name": "FreeBSD OS: Multiple vulnerabilities",
       "description": "## Overview\n\nThe FreeBSD Project has identified multiple vulnerabilities within the FreeBSD operating system. These flaws may be leveraged by an attacker to achieve privilege escalation, perform unauthorized information disclosure, manipulate data, or trigger a denial-of-service condition.\n\n## Impact\n\nSuccessful exploitation could result in a compromise of system integrity, confidentiality, or availability, depending on the specific vulnerability exploited.\n\n## Recommendation\n\nOrganizations running FreeBSD should monitor official FreeBSD security advisories for patches and updates related to these vulnerabilities. Review the vendor-provided release notes and apply all available security updates to address identified risks in the operating system environment.",
       "published": "2026-12-03T14:04:37.000Z",
       "object_refs": [
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--92fee860-40a5-57ac-863b-665d78863be2"
+        "software--92fee860-40a5-57ac-863b-665d78863be2",
+        "vulnerability--38f3c333-13d5-55af-9484-d6afff9e2176"
       ],
       "external_references": [
         {
@@ -48387,20 +48603,24 @@
         {
           "source_name": "reference",
           "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4945"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665/"
         }
       ],
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-12-03-freebsd-vulnerabilities",
       "x_craftedsignal_event_id": "brief-2026-12-03-freebsd-vulnerabilities",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-freebsd-vulnerabilities/",
-      "x_craftedsignal_activity_at": "2026-12-03T14:04:37.000Z",
+      "x_craftedsignal_activity_at": "2026-12-03T20:02:52.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_kev_status": "unknown"
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -51025,6 +51245,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--76ef96e0-91ee-5267-a218-1c05f1b5f556",
+      "name": "Shibboleth Identity Provider (\u003c 5.3.0)",
+      "vendor": "Shibboleth"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--774cd298-d113-52af-9c95-3304b18e3daf",
       "name": "RabbitMQ Server (4.3.0 \u003c 4.3.8)",
       "vendor": "RabbitMQ"
@@ -53150,6 +53377,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--d1cb1a46-dbd9-51a9-aaf0-4fbf0927cd36",
+      "name": "silverstripe-advancedworkflow",
+      "vendor": "Symbiote"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--d1ed7405-0bfd-5724-bedc-91873b0b39be",
       "name": "@convex-dev/auth (\u003c 0.0.95)",
       "vendor": "Convex"
@@ -53230,6 +53464,13 @@
       "id": "software--d4bda003-edde-52a7-8e6f-3beec68fa411",
       "name": "Spring Integration (\u003e= 7.1.0, \u003c 7.1.3)",
       "vendor": "Spring"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--d4c11d19-2286-56a7-a17f-4bde7217cf07",
+      "name": "whodb",
+      "vendor": "clidey"
     },
     {
       "type": "software",
@@ -54269,6 +54510,22 @@
       "created": "2025-01-01T00:00:00.000Z",
       "modified": "2025-01-01T00:00:00.000Z",
       "name": "Shai-Hulud"
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--0067e12f-ed8f-525d-af91-0c38d0326d29",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142651",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142651",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142651"
+        }
+      ]
     },
     {
       "type": "vulnerability",
@@ -56699,6 +56956,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-75938",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75938"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--38f3c333-13d5-55af-9484-d6afff9e2176",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-127757",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-127757",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127757"
         }
       ]
     },
@@ -60683,6 +60956,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-115422",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115422"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--8d7240f1-781d-5e89-b763-76ef3d81a350",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-88990",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-88990",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88990"
         }
       ]
     },
@@ -64827,6 +65116,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-137835",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137835"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--ec739056-f460-52c5-824b-712f943ed39c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2025-24787",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2025-24787",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-24787"
         }
       ]
     },
