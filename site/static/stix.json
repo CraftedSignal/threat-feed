@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--cbf525ea-f2dc-5032-ab8a-b765df0a4b79",
+  "id": "bundle--a1746353-6ddc-5dc9-9ed3-b7deebc71338",
   "objects": [
     {
       "type": "attack-pattern",
@@ -9687,6 +9687,17 @@
       "relationship_type": "has",
       "source_ref": "software--91e4f579-d449-57dd-a962-be1624a27249",
       "target_ref": "vulnerability--7dcc205b-7119-5f2b-b179-0b9cc9d63784"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--038f056f-2dc9-5e41-850a-b1744d9912ac",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b3d7620d-4907-5239-a8f7-8544b5a4bde8",
+      "target_ref": "vulnerability--0444a9e2-f452-5ac3-8049-0202a263ebd4"
     },
     {
       "type": "relationship",
@@ -47692,6 +47703,17 @@
       "relationship_type": "has",
       "source_ref": "software--b6158109-2e84-5efa-8386-12ed71b915e9",
       "target_ref": "vulnerability--80712777-2cd9-5d30-80cc-6a85c99c1b82"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5576c3b1-b7ae-54fc-825b-dde22f4bb5ad",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--63f2af7d-5ef8-57a1-a31d-8deb2146bcfd",
+      "target_ref": "vulnerability--0444a9e2-f452-5ac3-8049-0202a263ebd4"
     },
     {
       "type": "relationship",
@@ -147924,7 +147946,7 @@
       "id": "report--1a3eb457-2bf5-5ef3-8919-221c66171786",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T19:46:47.000Z",
-      "modified": "2026-12-03T19:46:47.000Z",
+      "modified": "2026-12-03T20:31:44.000Z",
       "name": "Acronis Backup: Improper authorization information disclosure (CVE-2026-87887)",
       "description": "## Overview\n\nAcronis Backup plugin for cPanel \u0026 WHM and Acronis Backup extension for Plesk are affected by an incorrect authorization vulnerability. This flaw enables unauthorized access to sensitive information. CISA has added this vulnerability to its Known Exploited Vulnerabilities (KEV) catalog due to evidence of exploitation in the wild.\n\n## Impact\n\nSuccessful exploitation allows an unauthorized attacker to access sensitive information disclosed by the backup management plugins, potentially exposing data protected by these systems.\n\n## Recommendation\n\n1. Review the Acronis security advisory (SEC-12645) for specific mitigation or update instructions for the affected plugins.\n2. In accordance with CISA Binding Operational Directive (BOD) 26-04, prioritize the remediation of this vulnerability on all internet-facing assets by December 17, 2026.\n3. If official patches are currently unavailable for your specific environment, evaluate the necessity of the plugin's internet exposure and consider restricting access or disabling the service until a secure version is deployed.",
       "published": "2026-12-03T19:46:47.000Z",
@@ -147935,6 +147957,8 @@
       "object_refs": [
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--2f3d1ae5-a148-5f34-9117-3675816a9abd",
+        "software--63f2af7d-5ef8-57a1-a31d-8deb2146bcfd",
+        "software--b3d7620d-4907-5239-a8f7-8544b5a4bde8",
         "software--d2cd948c-00d8-5950-a316-84d27dc5035a",
         "vulnerability--0444a9e2-f452-5ac3-8049-0202a263ebd4"
       ],
@@ -147964,9 +147988,9 @@
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-03-acronis-backup-cve-2026-87887",
       "x_craftedsignal_event_id": "brief-2026-12-03-acronis-backup-cve-2026-87887",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-acronis-backup-cve-2026-87887/",
-      "x_craftedsignal_activity_at": "2026-12-03T19:46:47.000Z",
+      "x_craftedsignal_activity_at": "2026-12-03T20:31:44.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
@@ -363807,6 +363831,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--63f2af7d-5ef8-57a1-a31d-8deb2146bcfd",
+      "name": "Acronis Backup extension for Plesk (\u003c 1.8.12.659)",
+      "vendor": "Acronis"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--642f73b1-730f-5209-b707-f4df9ffed153",
       "name": "erts (\u003e= 17.0, \u003c 17.0.2)",
       "vendor": "Erlang"
@@ -374872,6 +374903,13 @@
       "id": "software--b3cc0c29-7fab-5797-8f19-c82c03095da7",
       "name": "SharpIppNext (\u003c 4.1.0)",
       "vendor": "danielklecha"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--b3d7620d-4907-5239-a8f7-8544b5a4bde8",
+      "name": "Acronis Backup plugin for cPanel \u0026 WHM (\u003c 1.9.3.1031, 1.9.4)",
+      "vendor": "Acronis"
     },
     {
       "type": "software",
