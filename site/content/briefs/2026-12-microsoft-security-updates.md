@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 6
-activity_at: "2026-12-03T20:36:57Z"
+revision: 7
+activity_at: "2026-12-03T20:39:40Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -67,6 +67,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-109480
+  - revision: 7
+    at: "2026-12-03T20:39:40Z"
+    checksum: sha256:30f1fe6ac3ea36a2d853dd8ba106fc05f39b96a4d235583a9b165905728a9d26
+    summary: added CVE-2026-109480
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-109480
 title: Microsoft Security Updates - December 2026
@@ -183,6 +192,7 @@ cves:
     epss: 0.02657
     kev_status: "false"
   - id: CVE-2026-109480
+    product: Profile Data Roaming Service
     cvss: 9.6
     epss: 0.01071
     kev_status: "false"
@@ -210,7 +220,7 @@ updates:
 
 ## Overview
 
-This roundup covers 7 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 8.8. None are reported as actively exploited at the time of release. The issues affect 365 Apps, 365 Copilot, Azure Data Explorer plugin, Configuration Manager, Mono, Visual Studio Code.
+This roundup covers 8 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 9.6. None are reported as actively exploited at the time of release. The issues affect 365 Apps, 365 Copilot, Azure Data Explorer plugin, Configuration Manager, Mono, Profile Data Roaming Service, Visual Studio Code.
 
 ## Summary
 
@@ -223,6 +233,7 @@ This roundup covers 7 Microsoft security vulnerabilities. CVSS base scores range
 | [CVE-2026-102232](#cve-2026-102232) | Visual Studio Code | High | 7.0 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-102232) (authoritative) |
 | [CVE-2026-69370](#cve-2026-69370) | Visual Studio Code | High | 8.8 | 0.88% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69370) (authoritative) |
 | [CVE-2026-70049](#cve-2026-70049) | Configuration Manager | High | 8.0 | 2.66% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70049) (authoritative) |
+| [CVE-2026-109480](#cve-2026-109480) | Profile Data Roaming Service | Critical | 9.6 | 1.07% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109480) (authoritative) |
 
 
 ## By product
@@ -310,3 +321,12 @@ Affected products:
 - Configuration Manager
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-70049
+
+## CVE-2026-109480
+
+CVE-2026-109480 is a Server-Side Request Forgery (SSRF) vulnerability in the Microsoft Profile Data Roaming Service (PDRS). An authorized attacker can leverage this vulnerability to perform unauthorized requests, potentially leading to privilege escalation over a network.
+
+Affected products:
+- Profile Data Roaming Service
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-109480
