@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--667b6404-8c7d-58ea-b59f-0427a4a682a1",
+  "id": "bundle--cbf525ea-f2dc-5032-ab8a-b765df0a4b79",
   "objects": [
     {
       "type": "attack-pattern",
@@ -27929,6 +27929,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--290ec077-9695-526e-9cef-2718e19e80b8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--fcb3dafd-32b0-5944-bc97-27ef9413c6fe",
+      "target_ref": "vulnerability--267947e1-57f7-575c-bc30-55eeb82a6973"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--291d0f10-18e9-52b4-ab3b-52b83c29ef20",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -35702,6 +35713,17 @@
       "relationship_type": "uses",
       "source_ref": "report--bb3aa9ac-1bc2-5e45-97d0-59ffc9f57cd4",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3b0b7cd5-0918-50a5-95aa-258ba0f788b3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--1fa05324-7453-519c-82fa-92963ffef07a",
+      "target_ref": "vulnerability--267947e1-57f7-575c-bc30-55eeb82a6973"
     },
     {
       "type": "relationship",
@@ -53735,6 +53757,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--636d0bb7-7b2a-566b-a8db-058ef61cf88a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c6aa825e-c793-52e2-8548-5003532cc4dc",
+      "target_ref": "vulnerability--8c09aeec-5192-5379-8733-69a5309991bf"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--636e1d33-2b5a-533e-9a12-154b0f2a306a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -54479,6 +54512,17 @@
       "relationship_type": "has",
       "source_ref": "software--4866ff1f-6e9a-5d6a-b487-880ea6c0569a",
       "target_ref": "vulnerability--f520857a-1375-5a4c-b6c1-0e7198b78ee4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--64d333a8-b9ac-5fa3-a5a4-5f9f19dd6959",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T20:28:38.000Z",
+      "modified": "2026-12-03T20:28:38.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--69f03945-1261-583a-a3e3-93e3701e4c5e",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
     },
     {
       "type": "relationship",
@@ -69868,6 +69912,17 @@
       "relationship_type": "has",
       "source_ref": "software--b542acf2-75ac-5dcc-b1e8-66dceca4aadf",
       "target_ref": "vulnerability--05b1e5c5-633a-552b-a541-63278a8cc68f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--85cd6e6d-b3be-52b8-867c-b6ae440ef4fa",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--fcb3dafd-32b0-5944-bc97-27ef9413c6fe",
+      "target_ref": "vulnerability--12226dcd-f73b-5110-93ac-f49c3842ba99"
     },
     {
       "type": "relationship",
@@ -96917,6 +96972,17 @@
       "relationship_type": "uses",
       "source_ref": "report--018979bd-b304-5eb3-923c-eb5616714b3f",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--bfdf275b-850e-5e1d-b3e9-a8ce0304d30e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--1fa05324-7453-519c-82fa-92963ffef07a",
+      "target_ref": "vulnerability--12226dcd-f73b-5110-93ac-f49c3842ba99"
     },
     {
       "type": "relationship",
@@ -129940,6 +130006,52 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--04dd3622-737f-5698-930b-57bb008da0b0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T20:28:12.000Z",
+      "modified": "2026-12-03T20:28:12.000Z",
+      "name": "ImageMagick: Heap buffer overflow in PCL, PDF, PS, and XPS decoders (CVE-2026-140373)",
+      "description": "## Overview\nImageMagick contains a heap buffer overflow vulnerability in the PCL, PDF, PS, and XPS decoders that allows writing past the bounds of a heap buffer when processing crafted input. This vulnerability affects ImageMagick versions before 6.9.13-61 and versions from 7.0.0-0 up to (but excluding) 7.1.2-36.\n\n## Impact\nAn attacker can supply a crafted image for decoding to corrupt heap memory, which can lead to application crashes or unauthorized modification of system data. This vulnerability affects the integrity and availability of the system.\n\n## Recommendation\nUpgrade ImageMagick to 6.9.13-61 or later for the 6.x branch, or upgrade to 7.1.2-36 or later for the 7.x branch.",
+      "published": "2026-12-03T20:28:12.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1fa05324-7453-519c-82fa-92963ffef07a",
+        "software--fcb3dafd-32b0-5944-bc97-27ef9413c6fe",
+        "vulnerability--12226dcd-f73b-5110-93ac-f49c3842ba99"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-imagemagick-buffer-overflow-cve-2026-140373",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-imagemagick-buffer-overflow-cve-2026-140373/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-mqmh-65w8-fgjp"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140373"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-imagemagick-buffer-overflow-cve-2026-140373",
+      "x_craftedsignal_event_id": "brief-2026-12-03-imagemagick-buffer-overflow-cve-2026-140373",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-imagemagick-buffer-overflow-cve-2026-140373/",
+      "x_craftedsignal_activity_at": "2026-12-03T20:28:12.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 6.5,
+      "x_craftedsignal_epss_max": 0.00612,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -218151,6 +218263,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--69f03945-1261-583a-a3e3-93e3701e4c5e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T20:28:38.000Z",
+      "modified": "2026-12-03T20:28:38.000Z",
+      "name": "Cesanta Mongoose: MQTT broker tutorial denial-of-service (CVE-2026-141511)",
+      "description": "## Overview\nThe Mongoose embedded web server and network library contains a memory access vulnerability in its MQTT broker tutorial. Specifically, the mg_mqtt_next_topic() function in `tutorials/mqtt/mqtt-server/main.c` fails to validate the topic-length field against the datagram boundary when processing MQTT SUBSCRIBE packets. This allows an unauthenticated remote MQTT client to trigger an out-of-bounds read, accessing two bytes beyond the `msg-\u003edgram.len` buffer, resulting in a denial-of-service condition where the broker service crashes.\n\n## Impact\nSuccessful exploitation allows an unauthenticated remote attacker to crash the Mongoose MQTT broker service by sending a maliciously crafted MQTT SUBSCRIBE packet. This results in service unavailability.\n\n## Recommendation\nThis issue is fixed in Mongoose 7.22. Users utilizing the MQTT broker tutorial code should update their implementation to the version containing the fix.",
+      "published": "2026-12-03T20:28:38.000Z",
+      "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c6aa825e-c793-52e2-8548-5003532cc4dc",
+        "vulnerability--8c09aeec-5192-5379-8733-69a5309991bf"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-mongoose-mqtt-dos-cve-2026-141511",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mongoose-mqtt-dos-cve-2026-141511/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141511"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141511"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-mongoose-mqtt-dos-cve-2026-141511",
+      "x_craftedsignal_event_id": "brief-2026-12-03-mongoose-mqtt-dos-cve-2026-141511",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mongoose-mqtt-dos-cve-2026-141511/",
+      "x_craftedsignal_activity_at": "2026-12-03T20:28:38.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00725,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--6a0fe301-b90d-5037-9a19-9b245867c959",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-09T11:40:45.000Z",
@@ -218511,6 +218669,52 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6ade7e3e-5d1b-5791-8b99-805ec008913a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T20:27:50.000Z",
+      "modified": "2026-12-03T20:27:50.000Z",
+      "name": "ImageMagick: Heap-based buffer overflow in MAC decoder (CVE-2026-140370)",
+      "description": "## Overview\nImageMagick is susceptible to a heap-based buffer overflow (CWE-122) and an out-of-bounds write (CWE-787) vulnerability in the MAC image decoder. The vulnerability arises when the decoder processes a crafted MAC image, triggering a failure that causes the application to write data past the allocated end of a heap buffer.\n\n## Impact\nSuccessful exploitation can cause an application crash or lead to heap memory corruption. The vulnerability is exploitable over the network, though it requires an attacker to successfully supply a malicious file to a vulnerable ImageMagick instance. The issue was identified through research contributions from Microsoft's Codename MDASH and validated by Microsoft Security FORGE Lab.\n\n## Recommendation\n- Upgrade to ImageMagick version 6.9.13-61 or later for the 6.x release branch.\n- Upgrade to ImageMagick version 7.1.2-36 or later for the 7.x release branch.\n- Audit systems using ImageMagick for processing untrusted image inputs and prioritize patching internet-facing or automated file-processing pipelines.",
+      "published": "2026-12-03T20:27:50.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1fa05324-7453-519c-82fa-92963ffef07a",
+        "software--fcb3dafd-32b0-5944-bc97-27ef9413c6fe",
+        "vulnerability--267947e1-57f7-575c-bc30-55eeb82a6973"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-imagemagick-buffer-overflow-cve-2026-140370",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-imagemagick-buffer-overflow-cve-2026-140370/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-8c8r-vjh3-j578"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140370"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-imagemagick-buffer-overflow-cve-2026-140370",
+      "x_craftedsignal_event_id": "brief-2026-12-03-imagemagick-buffer-overflow-cve-2026-140370",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-imagemagick-buffer-overflow-cve-2026-140370/",
+      "x_craftedsignal_activity_at": "2026-12-03T20:27:50.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 4.8,
+      "x_craftedsignal_epss_max": 0.00462,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -354231,6 +354435,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--1fa05324-7453-519c-82fa-92963ffef07a",
+      "name": "ImageMagick (\u003c 6.9.13-61)",
+      "vendor": "ImageMagick"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--1fa260f1-5139-597c-812f-bbdd33061195",
       "name": "Spring Security (\u003e= 7.1.0, \u003c 7.1.2.1)",
       "vendor": "Spring"
@@ -377389,6 +377600,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--c6aa825e-c793-52e2-8548-5003532cc4dc",
+      "name": "Mongoose (\u003c 7.22)",
+      "vendor": "Cesanta"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--c6bfa217-36cc-52d6-ab7e-3de63b471e9a",
       "name": "Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support (glib2: 2.56.4-10.el8_4.7 or later)"
     },
@@ -384841,6 +385059,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--fcb3dafd-32b0-5944-bc97-27ef9413c6fe",
+      "name": "ImageMagick (\u003e= 7.0.0-0, \u003c 7.1.2-36)",
+      "vendor": "ImageMagick"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--fcb79522-abec-5b66-833e-0572b86d7c44",
       "name": "Metabase"
     },
@@ -390917,6 +391142,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--12226dcd-f73b-5110-93ac-f49c3842ba99",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-140373",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-140373",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140373"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--12324cec-3457-5cb7-b4d3-d3356cd44392",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -396623,6 +396864,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-143977",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143977"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--267947e1-57f7-575c-bc30-55eeb82a6973",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-140370",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-140370",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140370"
         }
       ]
     },
@@ -427551,6 +427808,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-53998",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53998"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--8c09aeec-5192-5379-8733-69a5309991bf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-141511",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-141511",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141511"
         }
       ]
     },
