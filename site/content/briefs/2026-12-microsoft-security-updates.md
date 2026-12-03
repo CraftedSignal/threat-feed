@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 3
-activity_at: "2026-12-03T18:34:18Z"
+revision: 4
+activity_at: "2026-12-03T20:25:55Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -26,11 +26,29 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-106473
+  - revision: 4
+    at: "2026-12-03T20:25:55Z"
+    checksum: sha256:d5e69b4fe345f9842b314b17f7d376a15d407615a2b8536693b8081d3beef213
+    summary: added CVE-2026-102232 +4
+    changed_fields:
+      - content
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-102232
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-69370
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-70049
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-78439
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-81955
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-03T18:23:59Z"
+lastmod: "2026-12-03T20:24:44Z"
 type: threat
 types:
   - threat
@@ -39,7 +57,34 @@ severities:
 exploitation_evidence:
   status: unknown
 cpes:
+  - cpe:2.3:a:microsoft:365_apps:-:*:*:*:enterprise:*:x64:*
+  - cpe:2.3:a:microsoft:365_copilot:*:*:*:*:*:android:*:*
+  - cpe:2.3:a:microsoft:configuration_manager_2503:-:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:configuration_manager_2509:-:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:configuration_manager_2603:-:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:microsoft_365:-:*:*:*:*:macos:*:*
   - cpe:2.3:a:microsoft:mono:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:office_2016:-:*:*:*:-:*:x64:*
+  - cpe:2.3:a:microsoft:office_2019:-:*:*:*:*:*:x64:*
+  - cpe:2.3:a:microsoft:office_2021:-:*:*:*:ltsc:-:x64:*
+  - cpe:2.3:a:microsoft:office_2021:-:*:*:*:ltsc:macos:-:*
+  - cpe:2.3:a:microsoft:office_2024:-:*:*:*:ltsc:-:x64:*
+  - cpe:2.3:a:microsoft:office_2024:-:*:*:*:ltsc:macos:-:*
+  - cpe:2.3:a:microsoft:visual_studio_code:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:microsoft:windows_10_1607:*:*:*:*:*:*:x64:*
+  - cpe:2.3:o:microsoft:windows_10_1809:*:*:*:*:*:*:x64:*
+  - cpe:2.3:o:microsoft:windows_10_21h2:*:*:*:*:*:*:arm64:*
+  - cpe:2.3:o:microsoft:windows_10_22h2:*:*:*:*:*:*:arm64:*
+  - cpe:2.3:o:microsoft:windows_11_23h2:*:*:*:*:*:*:arm64:*
+  - cpe:2.3:o:microsoft:windows_11_24h2:*:*:*:*:*:*:arm64:*
+  - cpe:2.3:o:microsoft:windows_11_25h2:*:*:*:*:*:*:arm64:*
+  - cpe:2.3:o:microsoft:windows_11_26h1:*:*:*:*:*:*:arm64:*
+  - cpe:2.3:o:microsoft:windows_server_2012:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:microsoft:windows_server_2012:r2:*:*:*:*:*:*:*
+  - cpe:2.3:o:microsoft:windows_server_2016:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:microsoft:windows_server_2019:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:microsoft:windows_server_2022:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:microsoft:windows_server_2025:*:*:*:*:*:*:*:*
 tags:
   - roundup
 vendors:
@@ -49,6 +94,26 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-03T18:23:59.045247772Z
+  CVE-2026-69370:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-03T20:24:42.6751334Z
+  CVE-2026-70049:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-03T20:24:44.709745142Z
+  CVE-2026-78439:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-03T20:24:36.787435111Z
+  CVE-2026-81955:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-03T20:24:38.775273074Z
+  CVE-2026-102232:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-03T20:24:40.882025204Z
   CVE-2026-106473:
     status: verified
     source: nvd
@@ -63,28 +128,49 @@ cves:
     product: Azure Data Explorer plugin (< 8.0.0)
     cvss: 7.7
     kev_status: "false"
+  - id: CVE-2026-78439
+    product: 365 Copilot
+    cvss: 8.8
+    epss: 0.00759
+    kev_status: "false"
+  - id: CVE-2026-81955
+    product: 365 Apps
+    cvss: 8.8
+    epss: 0.00842
+    kev_status: "false"
+  - id: CVE-2026-102232
+    product: Visual Studio Code
+    cvss: 7
+    epss: 0.00342
+    kev_status: "false"
+  - id: CVE-2026-69370
+    product: Visual Studio Code
+    cvss: 8.8
+    epss: 0.00877
+    kev_status: "false"
+  - id: CVE-2026-70049
+    cvss: 8
+    epss: 0.02657
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-106473
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-70049
 updates:
-  - at: "2026-12-01T09:46:13Z"
-    level: L1
-    summary: posted roundup
-    sources:
-      - msrc
-    source_urls:
-      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373
-  - at: "2026-12-03T18:23:59Z"
+  - at: "2026-12-03T20:24:36Z"
     level: L2
-    summary: added CVE-2026-106473
+    summary: added CVE-2026-102232 +4
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-106473
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-78439
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-81955
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-102232
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-69370
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-70049
 ---
 
 ## Overview
 
-This roundup covers 2 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 7.7. None are reported as actively exploited at the time of release. The issues affect Azure Data Explorer plugin, Mono.
+This roundup covers 6 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 8.8. None are reported as actively exploited at the time of release. The issues affect 365 Apps, 365 Copilot, Azure Data Explorer plugin, Mono, Visual Studio Code.
 
 ## Summary
 
@@ -92,7 +178,15 @@ This roundup covers 2 Microsoft security vulnerabilities. CVSS base scores range
 |-----|---------|----------|------|------|-----|--------|
 | [CVE-2023-35373](#cve-2023-35373) | Mono | Medium | 5.3 | 0.80% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373) (authoritative) |
 | [CVE-2026-106473](#cve-2026-106473) | Azure Data Explorer plugin (< 8.0.0) | High | 7.7 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-106473) (authoritative) |
+| [CVE-2026-78439](#cve-2026-78439) | 365 Copilot | High | 8.8 | 0.76% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-78439) (authoritative) |
+| [CVE-2026-81955](#cve-2026-81955) | 365 Apps | High | 8.8 | 0.84% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-81955) (authoritative) |
+| [CVE-2026-102232](#cve-2026-102232) | Visual Studio Code | High | 7.0 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-102232) (authoritative) |
+| [CVE-2026-69370](#cve-2026-69370) | Visual Studio Code | High | 8.8 | 0.88% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69370) (authoritative) |
 
+
+## By product
+
+- **Visual Studio Code**: [CVE-2026-102232](#cve-2026-102232), [CVE-2026-69370](#cve-2026-69370)
 
 ## Recommendation
 
@@ -115,3 +209,54 @@ Affected products:
 - Azure Data Explorer plugin (< 8.0.0)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-106473
+
+## CVE-2026-78439
+
+CVE-2026-78439 is a stack-based buffer overflow vulnerability in the Microsoft Graphics Component. An unauthorized remote attacker could leverage this flaw to execute arbitrary code on affected versions of Microsoft 365 and Office software running on macOS or Android platforms.
+
+Affected products:
+- 365 Copilot
+- Microsoft 365
+- Office 2021
+- Office 2024
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-78439
+
+## CVE-2026-81955
+
+CVE-2026-81955 describes a heap-based buffer overflow vulnerability within the Microsoft Graphics Component. This flaw allows an unauthorized attacker to achieve remote code execution over a network. The vulnerability impacts a wide range of current and legacy Microsoft Office versions and Windows operating systems.
+
+Affected products:
+- 365 Apps
+- Microsoft 365
+- Office 2016
+- Office 2019
+- Office 2021
+- Office 2024
+- Windows 10
+- Windows 11
+- Windows Server 2012
+- Windows Server 2016
+- Windows Server 2019
+- Windows Server 2022
+- Windows Server 2025
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-81955
+
+## CVE-2026-102232
+
+An incorrect authorization vulnerability exists in Visual Studio Code that permits a local unauthorized attacker to bypass security features.
+
+Affected products:
+- Visual Studio Code
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-102232
+
+## CVE-2026-69370
+
+CVE-2026-69370 is a command injection vulnerability in Visual Studio Code that allows an unauthorized attacker to execute arbitrary code over a network. The vulnerability exists due to improper neutralization of special elements used in commands, potentially allowing remote code execution if an attacker can leverage the flaw.
+
+Affected products:
+- Visual Studio Code
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-69370
