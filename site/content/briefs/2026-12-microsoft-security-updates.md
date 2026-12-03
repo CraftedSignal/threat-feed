@@ -1,13 +1,27 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 1
-activity_at: "2026-12-01T09:46:13Z"
+revision: 2
+activity_at: "2026-12-03T18:26:40Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-03T18:26:40Z"
+    checksum: sha256:d343f28109d0d04a167409e5fb858e691491bc50a440493319afd77c7d1a819d
+    summary: added CVE-2026-106473
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-106473
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-01T09:46:13Z"
+lastmod: "2026-12-03T18:23:59Z"
 type: threat
 types:
   - threat
@@ -15,16 +29,32 @@ severities:
   - high
 exploitation_evidence:
   status: unknown
+cpes:
+  - cpe:2.3:a:microsoft:mono:*:*:*:*:*:*:*:*
 tags:
   - roundup
 vendors:
   - Microsoft
+cve_verification:
+  CVE-2023-35373:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-03T18:23:59.045247772Z
+  CVE-2026-106473:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-03T18:23:59.289552667Z
 cves:
   - id: CVE-2023-35373
     product: Mono
-    kev_status: unknown
+    cvss: 5.3
+    epss: 0.00805
+    kev_status: "false"
+  - id: CVE-2026-106473
+    cvss: 7.7
+    kev_status: "false"
 references:
-  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-106473
 updates:
   - at: "2026-12-01T09:46:13Z"
     level: L1
@@ -33,6 +63,13 @@ updates:
       - msrc
     source_urls:
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373
+  - at: "2026-12-03T18:23:59Z"
+    level: L2
+    summary: added CVE-2026-106473
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-106473
 ---
 
 ## Overview
