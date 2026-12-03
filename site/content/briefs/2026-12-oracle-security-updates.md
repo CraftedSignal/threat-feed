@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 25
-activity_at: "2026-12-03T22:32:53Z"
+revision: 26
+activity_at: "2026-12-03T22:48:53Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -319,6 +319,18 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-87404
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91377
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91478
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91484
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91610
+  - revision: 26
+    at: "2026-12-03T22:48:53Z"
+    checksum: sha256:e433c1968dbb844715e4551ff1795c00fb90e258759f4fab2aa3529c5f7b47e9
+    summary: added CVE-2026-87404 +4
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-87404
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91377
@@ -1084,7 +1096,7 @@ updates:
 
 ## Overview
 
-This roundup covers 87 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, Java SE, MySQL Cluster, MySQL Router, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iSupport.
+This roundup covers 88 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, Java SE, MySQL Cluster, MySQL Router, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iSupport.
 
 ## Summary
 
@@ -1177,6 +1189,7 @@ This roundup covers 87 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-91377](#cve-2026-91377) | n/a | High | 7.5 | 0.30% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91377) (authoritative) |
 | [CVE-2026-91478](#cve-2026-91478) | PeopleSoft Enterprise SCM Strategic Sourcing (9.2) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91478) (authoritative) |
 | [CVE-2026-91484](#cve-2026-91484) | Java SE (8u503, 8u503-perf) | High | 7.5 | 0.11% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91484) (authoritative) |
+| [CVE-2026-91610](#cve-2026-91610) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91610) (authoritative) |
 
 
 ## By product
@@ -1909,3 +1922,9 @@ Affected products:
 - Java SE (8u503, 8u503-perf)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91484
+
+## CVE-2026-91610
+
+Oracle REST Data Services versions 24.2.0 through 26.2.2 contain a critical vulnerability that allows a low-privileged attacker with network access to compromise the service via HTTP. The vulnerability has a CVSS score of 8.8 and can lead to a full takeover of the affected component.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91610
