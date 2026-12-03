@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--1b5e4ae6-0731-5c3f-96c7-fe91bf040c85",
+  "id": "bundle--6d5e1220-2107-57ff-9301-d03eca9dfcba",
   "objects": [
     {
       "type": "attack-pattern",
@@ -42716,7 +42716,7 @@
       "id": "relationship--4b633023-e2b4-58c8-a7a2-11c42192dd20",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T18:09:37.000Z",
-      "modified": "2026-12-02T18:09:37.000Z",
+      "modified": "2026-12-03T11:08:33.000Z",
       "relationship_type": "uses",
       "source_ref": "report--77f6c42c-7461-5b34-8f15-d1e7b35c3ecd",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -227664,7 +227664,7 @@
       "id": "report--77f6c42c-7461-5b34-8f15-d1e7b35c3ecd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T18:09:37.000Z",
-      "modified": "2026-12-02T18:09:37.000Z",
+      "modified": "2026-12-03T11:08:33.000Z",
       "name": "vBulletin: PHP object injection remote code execution (CVE-2026-137330)",
       "description": "## Overview\nvBulletin versions before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1, and 6.2.4 Patch Level 1 contain a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. \n\n## Attack Chain\nUnauthenticated attackers can send an [ATTACH=CONFIG] tag containing a serialized object chain that is passed to the unserialize() function. This allows the invocation of arbitrary PHP functions and the execution of operating system commands.\n\n## Impact\nSuccessful exploitation results in remote code execution, which can lead to a full compromise of the target system.\n\n## Recommendation\nRemediation status is unknown as the provided source does not specify fixed releases; verify current vendor security advisories to determine the appropriate patch or version for your specific branch.",
       "published": "2026-12-02T18:09:37.000Z",
@@ -227687,14 +227687,22 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=F2E76E94-A815-5FFE-ACFC-E5DF22FA4A64\u0026utm_source=rss\u0026utm_medium=rss"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://watchtowr.com/intelligence/vbulletin2shell-vbulletin-cve-2026-137330-faq/"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-02-vbulletin-php-object-injection-cve-2026-137330",
       "x_craftedsignal_event_id": "brief-2026-12-02-vbulletin-php-object-injection-cve-2026-137330",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-vbulletin-php-object-injection-cve-2026-137330/",
-      "x_craftedsignal_activity_at": "2026-12-02T18:09:37.000Z",
+      "x_craftedsignal_activity_at": "2026-12-03T11:08:33.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
