@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 13
-activity_at: "2026-12-02T00:13:16Z"
+revision: 14
+activity_at: "2026-12-03T18:30:34Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -135,11 +135,24 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58889
+  - revision: 14
+    at: "2026-12-03T18:30:34Z"
+    checksum: sha256:4f6c9202681406dc5630964c1a5c157ef54a29500d45732d498d9266e69d8024
+    summary: added CVE-2026-58849
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58849
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-02T00:10:02Z"
+lastmod: "2026-12-03T18:29:43Z"
 type: threat
 types:
   - threat
@@ -147,6 +160,8 @@ severities:
   - high
 exploitation_evidence:
   status: unknown
+cpes:
+  - cpe:2.3:o:google:android:17.0:qpr2:*:*:*:*:*:*
 tags:
   - roundup
 vendors:
@@ -155,78 +170,87 @@ cve_verification:
   CVE-2026-28592:
     status: verified
     source: nvd
-    checked_at: 2026-12-01T23:40:49.465556129Z
+    checked_at: 2026-12-03T18:29:41.272167564Z
   CVE-2026-28646:
     status: verified
     source: nvd
-    checked_at: 2026-12-01T23:55:46.469569237Z
+    checked_at: 2026-12-03T18:29:41.849866053Z
   CVE-2026-45530:
     status: verified
     source: nvd
-    checked_at: 2026-12-02T00:02:49.261878033Z
+    checked_at: 2026-12-03T07:44:58.389774464Z
   CVE-2026-49936:
     status: verified
     source: nvd
-    checked_at: 2026-12-01T23:40:50.056055987Z
+    checked_at: 2026-12-03T18:29:42.097540858Z
   CVE-2026-55296:
     status: verified
     source: nvd
-    checked_at: 2026-12-01T23:42:01.350585017Z
+    checked_at: 2026-12-03T18:29:42.327707134Z
+  CVE-2026-58849:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-03T18:29:42.602878088Z
   CVE-2026-58887:
     status: verified
     source: nvd
-    checked_at: 2026-12-02T00:04:08.705486459Z
+    checked_at: 2026-12-03T18:29:42.936809391Z
   CVE-2026-58889:
     status: verified
     source: nvd
-    checked_at: 2026-12-02T00:10:01.866364007Z
+    checked_at: 2026-12-03T18:29:43.280082515Z
   CVE-2026-59041:
     status: verified
     source: nvd
-    checked_at: 2026-12-01T23:50:04.492483586Z
+    checked_at: 2026-12-03T18:29:43.740675436Z
 cves:
   - id: CVE-2026-28592
     product: Android
     cvss: 8.4
+    epss: 0.00177
     kev_status: "false"
   - id: CVE-2026-49936
     product: Android (<= 17 QPR2)
     cvss: 7.5
+    epss: 0.00598
     kev_status: "false"
   - id: CVE-2026-55296
     product: Android (17 QPR2)
     cvss: 8.4
+    epss: 0.00177
     kev_status: "false"
   - id: CVE-2026-59041
     product: Android (17 QPR2)
     cvss: 8.4
+    epss: 0.00173
     kev_status: "false"
   - id: CVE-2026-28646
     product: Android
     cvss: 8.4
+    epss: 0.00193
     kev_status: "false"
   - id: CVE-2026-45530
     product: Android
     cvss: 8.4
+    epss: 0.00184
     kev_status: "false"
   - id: CVE-2026-58887
     product: Android (17 QPR2)
     cvss: 8.4
+    epss: 0.00184
     kev_status: "false"
   - id: CVE-2026-58889
     product: Android
     cvss: 8.4
+    epss: 0.00166
+    kev_status: "false"
+  - id: CVE-2026-58849
+    cvss: 8.4
+    epss: 0.00177
     kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-58889
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-58849
 updates:
-  - at: "2026-12-01T23:50:04Z"
-    level: L2
-    summary: added CVE-2026-59041
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-59041
   - at: "2026-12-01T23:55:46Z"
     level: L2
     summary: added CVE-2026-28646
@@ -255,6 +279,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58889
+  - at: "2026-12-03T18:29:43Z"
+    level: L2
+    summary: added CVE-2026-58849
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58849
 ---
 
 ## Overview
