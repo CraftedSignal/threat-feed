@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--bf0082fb-0afb-5085-b5a4-c895bec0f53f",
+  "id": "bundle--64b25be3-8e99-52db-99e0-e91abc6f42a8",
   "objects": [
     {
       "type": "attack-pattern",
@@ -255,6 +255,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1059.001",
           "url": "https://attack.mitre.org/techniques/T1059/001"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--3c04b764-6b09-51ea-ae12-ed05d4e6b3bd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Transmitted Data Manipulation",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1565.002",
+          "url": "https://attack.mitre.org/techniques/T1565/002"
         }
       ]
     },
@@ -1799,6 +1815,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--07b74169-db7b-5ddf-9748-aeb9aad070fc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--11016426-0cf1-5772-9b2b-0cc1143514e7",
+      "target_ref": "vulnerability--4afd165a-0856-5e78-81dc-5799025e605b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--07f7adf6-717d-5c18-9644-2e1536cf0ad1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:34:44.000Z",
@@ -1894,6 +1921,17 @@
       "relationship_type": "has",
       "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
       "target_ref": "vulnerability--51eb69ee-c017-5768-847f-d5525531568c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--08c0e566-9e90-5f01-8dfb-776f48debb4a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0378cdfe-b2d6-5a9c-abbf-592de7c09b70",
+      "target_ref": "vulnerability--1e055942-3e02-5c79-979a-66f54c9cb1af"
     },
     {
       "type": "relationship",
@@ -2206,6 +2244,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--0d8ba192-fca6-5018-ade0-4987ea93e588",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--64b805b2-f9cc-5151-970c-dbc4633d49f7",
+      "target_ref": "vulnerability--dec1c7c7-e09f-53dd-8434-defeed52fa61"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--0db0f5df-0889-5673-9ee2-06725964ea79",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2257,6 +2306,17 @@
       "relationship_type": "has",
       "source_ref": "software--1bdb9b07-6035-523b-9f88-53becf8aca23",
       "target_ref": "vulnerability--c5d5d2ff-2353-52e2-a319-34191c705995"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0e8309f1-8469-50fb-a25f-07bfd98867f1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5e1c245c-85c9-56c2-ba88-9e0c266313d7",
+      "target_ref": "vulnerability--4afd165a-0856-5e78-81dc-5799025e605b"
     },
     {
       "type": "relationship",
@@ -2426,6 +2486,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--117592d3-5d15-5b51-a8e7-8fdf426cc86b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5e1c245c-85c9-56c2-ba88-9e0c266313d7",
+      "target_ref": "vulnerability--dec1c7c7-e09f-53dd-8434-defeed52fa61"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--118c4330-49d0-5a7c-a578-a0b8b07793d0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T18:14:37.000Z",
@@ -2470,6 +2541,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--1204332c-8116-5a8b-a21b-467c331e7271",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5d364f43-ee4c-50d2-af7e-9e26c88fc2cf",
+      "target_ref": "vulnerability--1e055942-3e02-5c79-979a-66f54c9cb1af"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--12407a30-d53f-5287-8339-c88998baddd0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T16:19:54.000Z",
@@ -2499,6 +2581,17 @@
       "relationship_type": "has",
       "source_ref": "software--8322fa8b-23b1-50f2-8b59-5ed5598acc1b",
       "target_ref": "vulnerability--8f4ed507-4c16-5b55-8d03-e74431a34029"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--128eb39a-8791-5ff3-80bd-23f451ad0c1a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a741dfd5-575e-5faa-bf45-2c9c0614965c",
+      "target_ref": "vulnerability--c16e79b1-8ecd-5adc-b3b3-0fc0d45f4050"
     },
     {
       "type": "relationship",
@@ -2895,6 +2988,17 @@
       "relationship_type": "has",
       "source_ref": "software--5fee8769-d720-52ee-8a07-c4e05c734ea8",
       "target_ref": "vulnerability--e19b0ce3-d9e4-5637-bee2-ef91618e795b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--18356529-5148-5bcb-af6e-3499c7ac960d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:26:30.000Z",
+      "modified": "2026-12-03T22:26:30.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--c722d9d8-20f8-592f-bff9-5fbf23e22fb6",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -3372,6 +3476,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--1e48521d-0901-5854-a8d9-1d87ddf5af0a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d1c53858-95ff-570c-ba7f-d75e16f9c774",
+      "target_ref": "vulnerability--4afd165a-0856-5e78-81dc-5799025e605b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--1e5ef06a-2ea1-53ba-a36a-b4f826694901",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T14:27:04.000Z",
@@ -3702,6 +3817,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--22e51ac9-47b9-524d-8038-4f05f333bf6d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--64b805b2-f9cc-5151-970c-dbc4633d49f7",
+      "target_ref": "vulnerability--4afd165a-0856-5e78-81dc-5799025e605b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--23084710-ca3d-50d0-8a27-4098db882d4d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -3966,6 +4092,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--25d6b319-284c-54ea-86cf-16563fb3f240",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--470c5597-64da-5879-8875-d5361ce4c21b",
+      "target_ref": "vulnerability--dec1c7c7-e09f-53dd-8434-defeed52fa61"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--26030986-8a34-5a9a-90c0-c0743daec9d7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -4116,6 +4253,17 @@
       "relationship_type": "has",
       "source_ref": "software--0c9be255-af99-5e3b-926f-33152e1e0fb2",
       "target_ref": "vulnerability--2e6b48cf-61d2-5552-8901-0cb1dce1daa8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--280e206f-1803-588f-90c8-d73de257e6eb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e8295381-a370-5891-9258-14768c76c231",
+      "target_ref": "vulnerability--4afd165a-0856-5e78-81dc-5799025e605b"
     },
     {
       "type": "relationship",
@@ -4296,6 +4444,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--2ac11fb0-1364-5777-94d3-23b79707f6e9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--84ffca39-4ee6-5f5e-8a6e-cc96be8bcd55",
+      "target_ref": "vulnerability--6751bffe-2bc8-5a5a-ac31-153b787b6180"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--2ada9ec9-c87c-5fdb-a269-3555d0d84971",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -4468,6 +4627,17 @@
       "relationship_type": "has",
       "source_ref": "software--9d2c11c4-edbb-5744-b405-ac494efb2775",
       "target_ref": "vulnerability--3e367e53-9e5b-5ead-aa01-caca3b597481"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2c783195-841d-5c4a-bcc2-4c92b026ff17",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c7d7208e-2b74-5d21-bb32-37088ee31142",
+      "target_ref": "vulnerability--4afd165a-0856-5e78-81dc-5799025e605b"
     },
     {
       "type": "relationship",
@@ -4787,6 +4957,17 @@
       "relationship_type": "uses",
       "source_ref": "report--87731ef0-35ea-5896-a8f0-d2141f4e70b6",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3546ee2b-a886-5801-b097-7bde00808b4a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:28:28.000Z",
+      "modified": "2026-12-03T22:28:28.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d09736a9-1885-5e69-9642-2da5b3209a7b",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -5759,6 +5940,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--41c518fb-e425-5c5c-9563-5a1dee0df8cd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e8295381-a370-5891-9258-14768c76c231",
+      "target_ref": "vulnerability--dec1c7c7-e09f-53dd-8434-defeed52fa61"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--420d4269-cc24-545f-9ff6-594a0b4aed82",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -6254,6 +6446,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--4a4722d3-f4d6-5104-821c-d2c8c70c1f12",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--1df818c2-b7e1-51ea-a81d-2b44d7ce11e6",
+      "target_ref": "vulnerability--4afd165a-0856-5e78-81dc-5799025e605b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--4a49e2e4-b5b2-52dc-b0e4-d03ea0908f82",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T23:16:18.000Z",
@@ -6371,6 +6574,17 @@
       "relationship_type": "has",
       "source_ref": "software--d661d1c7-6a7d-5b4a-ae84-61f00d58dfb0",
       "target_ref": "vulnerability--7c59907d-5d7e-56d3-9f16-943e89d9199d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4bccc390-1ae2-523a-8282-7295a02f6330",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--470c5597-64da-5879-8875-d5361ce4c21b",
+      "target_ref": "vulnerability--4afd165a-0856-5e78-81dc-5799025e605b"
     },
     {
       "type": "relationship",
@@ -8091,6 +8305,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--65adc75a-6e68-5edf-a837-5274221b6b60",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:29:29.000Z",
+      "modified": "2026-12-03T22:29:29.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--4d94bce6-bde8-58c3-b8c2-f3c42bb32b32",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--65c292b6-d403-53d5-a1e2-1fd6b20786c3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -8696,6 +8921,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6d655c0e-7002-5811-8ec4-b6cec0ed30cc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--1df818c2-b7e1-51ea-a81d-2b44d7ce11e6",
+      "target_ref": "vulnerability--dec1c7c7-e09f-53dd-8434-defeed52fa61"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--6d72bd73-0d0d-53d5-9a92-df977cc4c87d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -9180,6 +9416,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--7616b75b-3524-5702-ba04-e0de0f77a477",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--6b5637d1-5914-5633-b564-e49b62b8d5c2",
+      "target_ref": "vulnerability--e62e820e-50d2-539e-a0cb-e6fd6e30e0af"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--76586841-6ea6-57ce-b171-7ca4b0d5f1f7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -9488,6 +9735,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--7a1939fa-428d-5a32-8cad-3170afee27f7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--52756fb0-d924-55b7-841e-5713c5597e5f",
+      "target_ref": "vulnerability--fa3c527d-93ab-54f6-8748-71916c880676"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--7ab852e3-6694-5a24-8e55-683ec519c9c4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T12:57:23.000Z",
@@ -9627,6 +9885,17 @@
       "relationship_type": "uses",
       "source_ref": "report--ffeefd71-6e93-5541-8e8e-dc48aa0db634",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7c159a62-0e04-5212-b069-5f5b22724ad9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--104970fc-3b30-5201-b287-5a8a0c8a2e14",
+      "target_ref": "vulnerability--1e055942-3e02-5c79-979a-66f54c9cb1af"
     },
     {
       "type": "relationship",
@@ -9803,6 +10072,28 @@
       "relationship_type": "uses",
       "source_ref": "report--d55c4adf-4025-5642-b1fa-0497e9f97fb5",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7f98e513-cde5-52c8-8073-1a0fb60a53f9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3d512971-42db-57bc-bd76-aa17aec03c50",
+      "target_ref": "vulnerability--dec1c7c7-e09f-53dd-8434-defeed52fa61"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--800557ed-d0f5-5f04-965e-c0b876c56e0e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:28:20.000Z",
+      "modified": "2026-12-03T22:28:20.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--53cb778b-e837-573b-9cc6-347721b1045d",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -10016,6 +10307,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--852c54df-1e29-5eea-9a52-1702200bf691",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d278c706-829d-546b-9205-84015e86e0de",
+      "target_ref": "vulnerability--1e055942-3e02-5c79-979a-66f54c9cb1af"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--85629659-1445-5c94-aba9-b3d194d41847",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T06:33:33.000Z",
@@ -10177,6 +10479,17 @@
       "relationship_type": "uses",
       "source_ref": "report--3e6781fe-9f12-54d5-b1db-90c3729c647c",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--87dd5204-3714-54a2-b5b4-0cf1c57e91a0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d1c53858-95ff-570c-ba7f-d75e16f9c774",
+      "target_ref": "vulnerability--dec1c7c7-e09f-53dd-8434-defeed52fa61"
     },
     {
       "type": "relationship",
@@ -10500,6 +10813,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--8d3443e6-c255-59f8-9d9b-9ebb395add8f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c7d7208e-2b74-5d21-bb32-37088ee31142",
+      "target_ref": "vulnerability--dec1c7c7-e09f-53dd-8434-defeed52fa61"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--8d700c5f-409b-5b7c-a193-8a6a308bd535",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T21:42:22.000Z",
@@ -10654,6 +10978,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--8f30bd88-7c7f-5905-9176-4c70b67a7d09",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:27:56.000Z",
+      "modified": "2026-12-03T22:27:56.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--75d9ab5f-280e-5c2e-a2fc-d61c73eac0b0",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--8f6ec27f-aa9d-593b-9164-60e749486e97",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -10672,6 +11007,17 @@
       "relationship_type": "has",
       "source_ref": "software--f227d6b9-b4b9-5232-bea7-d1900db4297b",
       "target_ref": "vulnerability--a537464b-32b2-5a83-aa60-0dd6596036d9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8fac4c3d-a629-5df2-9188-0bbec6384840",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--314ff3b3-bb4d-5838-8c3d-e68b6581f9db",
+      "target_ref": "vulnerability--275dd7c8-a506-5b6e-8459-91131a73c790"
     },
     {
       "type": "relationship",
@@ -11600,6 +11946,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--9c4e13c9-bc66-5376-bd66-42980cb49136",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--94ce168b-48ee-5209-84d4-2581e309c6de",
+      "target_ref": "vulnerability--dec1c7c7-e09f-53dd-8434-defeed52fa61"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--9c56aac3-98e5-506d-b89f-b64b7f82fbaf",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T09:55:02.000Z",
@@ -11970,6 +12327,17 @@
       "relationship_type": "has",
       "source_ref": "software--f0a5e493-2bac-5b01-adc0-b63335319efc",
       "target_ref": "vulnerability--1cb1e822-604d-569d-b27b-f16c0e814eee"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a0f4d01a-2614-5016-9fc5-1099dd08dbce",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3834ac59-725e-5038-8408-b7470e2b69b5",
+      "target_ref": "vulnerability--4afd165a-0856-5e78-81dc-5799025e605b"
     },
     {
       "type": "relationship",
@@ -12590,6 +12958,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a9fde9c3-600e-5164-b012-296098631cfc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2550016e-3990-5f0a-9a66-c7d1085a13ca",
+      "target_ref": "vulnerability--4afd165a-0856-5e78-81dc-5799025e605b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--aa7548e2-2c2a-5c51-aba6-cb13818d648a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -13162,6 +13541,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--b22149bf-75b0-52dd-a72b-0dc8fe4fe7da",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:27:20.000Z",
+      "modified": "2026-12-03T22:27:20.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d2ea3934-e139-5f39-9bec-d45632942a30",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--b27d3107-9afa-539a-a368-e1872ade23b4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T02:21:27.000Z",
@@ -13180,6 +13570,17 @@
       "relationship_type": "has",
       "source_ref": "software--fede3d0f-7ac9-53dd-81e0-288a915a2304",
       "target_ref": "vulnerability--5076310b-7e98-5416-8ab2-f7cc82ae07c2"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b2b03fd4-2673-5517-adbc-b68b261d0b3d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--455292fe-5750-55d1-b64a-2e4aa662a1f5",
+      "target_ref": "vulnerability--8317a2e8-6d18-58fd-b91e-bad51b082c51"
     },
     {
       "type": "relationship",
@@ -13488,6 +13889,17 @@
       "relationship_type": "has",
       "source_ref": "software--cab5e2a6-b422-550d-ad72-e4aba1c0490b",
       "target_ref": "vulnerability--2b8fe16d-c5cf-54dd-917c-959f11c66c59"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b8029d96-c44f-5c4f-a9e9-38efed06a01a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--52756fb0-d924-55b7-841e-5713c5597e5f",
+      "target_ref": "vulnerability--2084cdc7-e293-564a-93d2-fb4462cac8ee"
     },
     {
       "type": "relationship",
@@ -13811,6 +14223,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--bbaf7649-13d1-592a-9554-7c0ebf246e6c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--52756fb0-d924-55b7-841e-5713c5597e5f",
+      "target_ref": "vulnerability--a3f8dd70-7e17-5fb9-b40d-16a0b9ef3438"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--bbe85715-727d-5b66-92aa-5ceda111125d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -13829,6 +14252,17 @@
       "relationship_type": "has",
       "source_ref": "software--3e9ca53f-d4d0-53aa-bcc9-535433d6e9aa",
       "target_ref": "vulnerability--5dd9ee1c-2299-5814-81d8-f324e0d991ec"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--bc65a47a-ccc3-52bb-a295-b1633429c3a9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a741dfd5-575e-5faa-bf45-2c9c0614965c",
+      "target_ref": "vulnerability--9759dcc5-3a2e-5e47-85d7-df333ce29eaa"
     },
     {
       "type": "relationship",
@@ -14548,6 +14982,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c5e81afb-30f2-518c-940f-6c6630e6220f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:27:48.000Z",
+      "modified": "2026-12-03T22:27:48.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--ed12cb5e-7c29-5642-85a7-c11201b7ec38",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c6113bd2-e724-55f7-b83b-a436d13bb77e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -14896,6 +15341,17 @@
       "relationship_type": "has",
       "source_ref": "software--0189de1d-352d-59f0-a10a-b3e3d645704b",
       "target_ref": "vulnerability--b70bb44b-49bf-5c92-9205-9e136f36eccd"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--cc9b3188-9568-53d3-8af1-c4895c921d70",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--11016426-0cf1-5772-9b2b-0cc1143514e7",
+      "target_ref": "vulnerability--dec1c7c7-e09f-53dd-8434-defeed52fa61"
     },
     {
       "type": "relationship",
@@ -15336,6 +15792,17 @@
       "relationship_type": "has",
       "source_ref": "software--8ab1df31-c078-542b-969c-dca7dfad3f1c",
       "target_ref": "vulnerability--db8a13db-1b02-5351-b10c-34027204a0be"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d4a02527-c324-534f-88b5-053b44c9024e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--4ba5a028-b1e0-5306-8133-418535143a7b",
+      "target_ref": "vulnerability--275dd7c8-a506-5b6e-8459-91131a73c790"
     },
     {
       "type": "relationship",
@@ -15824,6 +16291,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--dabd3ae5-0466-5c98-8762-404fff2db90f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a1477dd6-0fdf-56a6-80f9-378d63b8fcbc",
+      "target_ref": "vulnerability--b8dfac72-a0aa-5e96-9473-98b4aca78f75"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--db4af17a-8e0a-56e6-bf3b-e9268ad76af1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T20:26:17.000Z",
@@ -16231,6 +16709,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--e0f5b8f4-a681-5dd2-a576-4af469b65a00",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--94ce168b-48ee-5209-84d4-2581e309c6de",
+      "target_ref": "vulnerability--4afd165a-0856-5e78-81dc-5799025e605b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--e136c2e5-c6dd-5032-a417-b028b4e8556f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -16286,6 +16775,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--e2558438-558b-529e-8c45-57e18948c5e6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--bdd1035d-47fd-5634-b756-684aba09d2f3",
+      "target_ref": "vulnerability--61691fe6-bf75-53ad-a8a3-dd367712378f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--e255f247-5228-521b-afb3-c1e6102f83c8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -16293,6 +16793,17 @@
       "relationship_type": "has",
       "source_ref": "software--89f4f5c6-d1aa-5a6d-96d6-697acc4db41e",
       "target_ref": "vulnerability--9e859b25-495e-56cc-9b09-cc43bce415ef"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e283bf92-6ace-5fce-83d2-ec777b52b918",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3d512971-42db-57bc-bd76-aa17aec03c50",
+      "target_ref": "vulnerability--4afd165a-0856-5e78-81dc-5799025e605b"
     },
     {
       "type": "relationship",
@@ -16546,6 +17057,17 @@
       "relationship_type": "uses",
       "source_ref": "report--2acee55d-b53b-52f1-96cc-486cd0725a1d",
       "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e67904f6-6bb6-59cd-b7cf-0445d08abf8a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:27:12.000Z",
+      "modified": "2026-12-03T22:27:12.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--23651941-8c69-5fc8-a532-2dbafd0a8d00",
+      "target_ref": "attack-pattern--3c04b764-6b09-51ea-ae12-ed05d4e6b3bd"
     },
     {
       "type": "relationship",
@@ -17133,6 +17655,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--eeb68b3a-5496-56eb-b74b-4799539d9938",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2550016e-3990-5f0a-9a66-c7d1085a13ca",
+      "target_ref": "vulnerability--dec1c7c7-e09f-53dd-8434-defeed52fa61"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--eed94edf-bb56-5921-84ac-f2ff0067218c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -17272,6 +17805,17 @@
       "relationship_type": "has",
       "source_ref": "software--37ba9886-ca4c-5b47-aa01-16e8f92794c4",
       "target_ref": "vulnerability--f4aa773c-25d2-5e10-a143-790f5f20809f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f046c804-aff5-5d7a-b183-f830d989f082",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ba68f82e-2442-5e92-9017-80e7e0cf02ed",
+      "target_ref": "vulnerability--0ee31556-d25b-55a6-9cbc-dd9186291fe1"
     },
     {
       "type": "relationship",
@@ -18145,6 +18689,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--fade96da-5e26-5b87-9434-2023e65b54f7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3834ac59-725e-5038-8408-b7470e2b69b5",
+      "target_ref": "vulnerability--dec1c7c7-e09f-53dd-8434-defeed52fa61"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--fae2f5dc-c9e9-57eb-a722-42a815428959",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -18339,6 +18894,17 @@
       "relationship_type": "uses",
       "source_ref": "report--2b3c19ca-f1a5-510a-b31a-1d359cec6b92",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ff5c1959-816a-545c-801e-e426aca38d76",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a28eb8a4-afef-5a20-bd81-0102fc119e03",
+      "target_ref": "vulnerability--e62e820e-50d2-539e-a0cb-e6fd6e30e0af"
     },
     {
       "type": "relationship",
@@ -22303,6 +22869,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--23651941-8c69-5fc8-a532-2dbafd0a8d00",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:27:12.000Z",
+      "modified": "2026-12-03T22:27:12.000Z",
+      "name": "Medusa: Prototype pollution in buildOrder (CVE-2026-144441)",
+      "description": "## Overview\nMedusa 1.8.0 through 1.20.11 and 2.8.5 before 2.18.0 contains a prototype pollution vulnerability in the buildOrder() function located in packages/core/utils/src/common/build-query.ts. The vulnerability occurs because the function splits each order key on dots and walks the segments without rejecting __proto__, constructor, or prototype properties. An attacker can use this to set a property on Object.prototype, which persists across the application lifecycle until the server process restarts.\n\n## Impact\nUnauthenticated attackers can send a single request with a crafted 'order' parameter to specific Store API list endpoints (e.g., /store/products) that lack an allowed-field list. This action allows the attacker to inject an arbitrary property into Object.prototype. This polluted key is subsequently copied into later queries via functions like toRemoteQuery(), resulting in broken API responses for all users until the server process is restarted. In older 1.x versions, the same code is accessible through the Admin API list endpoints and the unauthenticated /store/regions endpoint.\n\n## Recommendation\n- Upgrade Medusa to 2.18.0 or later to resolve the vulnerability in the 2.x branch.\n- For 1.x installations, note that this branch is end-of-life and remains vulnerable; prioritize migrating to a supported version.\n- Audit existing deployments for unusual 'order' parameter structures in requests to /store/products, /store/regions, or Admin API list endpoints that may indicate exploitation attempts.",
+      "published": "2026-12-03T22:27:12.000Z",
+      "object_refs": [
+        "attack-pattern--3c04b764-6b09-51ea-ae12-ed05d4e6b3bd",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--314ff3b3-bb4d-5838-8c3d-e68b6581f9db",
+        "software--4ba5a028-b1e0-5306-8133-418535143a7b",
+        "vulnerability--275dd7c8-a506-5b6e-8459-91131a73c790"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-medusa-prototype-pollution-cve-2026-144441",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-medusa-prototype-pollution-cve-2026-144441/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144441"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144441"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-medusa-prototype-pollution-cve-2026-144441",
+      "x_craftedsignal_event_id": "brief-2026-12-03-medusa-prototype-pollution-cve-2026-144441",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-medusa-prototype-pollution-cve-2026-144441/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:27:12.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--241f3eba-a0dc-5bfa-8689-b1d8d57aef26",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T18:13:58.000Z",
@@ -22470,6 +23082,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--25c28eec-7652-5fe7-b7ee-4d9b795ebc9c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:26:02.000Z",
+      "modified": "2026-12-03T22:26:02.000Z",
+      "name": "PAPPL: Integer overflow in papplJobFilterImage (CVE-2026-144438)",
+      "description": "## Overview\nPAPPL versions 1.2.0 through 1.4.13 contain an integer overflow vulnerability in the papplJobFilterImage() function within the file pappl/job-filter.c. This flaw is triggered when computing source rows for fill-scaled images. An unauthenticated remote attacker can exploit this by submitting an IPP Print-Job containing a specially crafted tall, narrow PNG or JPEG file with the 'print-scaling=fill' attribute. This action leads to an out-of-bounds heap read, resulting in a crash of the printer application.\n\n## Impact\nSuccessful exploitation results in a denial-of-service (DoS) condition, as the attacker can crash the printer application remotely without authentication.\n\n## Recommendation\n- Identify all systems running PAPPL within the affected range (1.2.0 through 1.4.13).\n- Monitor vendor security channels for official patches or remediation guidance, as a fixed version is not yet provided in current advisory evidence.\n- Restrict access to IPP printer services to trusted network segments to minimize exposure to unauthenticated requests.",
+      "published": "2026-12-03T22:26:02.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--bdd1035d-47fd-5634-b756-684aba09d2f3",
+        "vulnerability--61691fe6-bf75-53ad-a8a3-dd367712378f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-pappl-integer-overflow-cve-2026-144438",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-pappl-integer-overflow-cve-2026-144438/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144438"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144438"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-pappl-integer-overflow-cve-2026-144438",
+      "x_craftedsignal_event_id": "brief-2026-12-03-pappl-integer-overflow-cve-2026-144438",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-pappl-integer-overflow-cve-2026-144438/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:26:02.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -23113,6 +23769,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2b3756ea-2070-5220-a9ab-7824c0d89981",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:28:37.000Z",
+      "modified": "2026-12-03T22:28:37.000Z",
+      "name": "Kiteworks Core: Stored SQL injection (CVE-2026-102098)",
+      "description": "## Overview\nKiteworks Core before version 9.5.0 is vulnerable to a stored SQL injection flaw within an administrative reporting feature. The vulnerability requires an existing, authenticated administrative account with access to the affected reporting function to exploit.\n\n## Impact\nAn authenticated administrator can exploit this vulnerability to read sensitive data from the underlying database and negatively impact the availability of the service. The vulnerability has a CVSS v3.1 base score of 7.2.\n\n## Recommendation\n- Verify the installed product version against current vendor guidance.\n- Restrict administrative access to the reporting feature to the minimum number of users necessary.",
+      "published": "2026-12-03T22:28:37.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--52756fb0-d924-55b7-841e-5713c5597e5f",
+        "vulnerability--a3f8dd70-7e17-5fb9-b40d-16a0b9ef3438"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-kiteworks-core-sql-injection-cve-2026-102098",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-kiteworks-core-sql-injection-cve-2026-102098/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-102098"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102098"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-kiteworks-core-sql-injection-cve-2026-102098",
+      "x_craftedsignal_event_id": "brief-2026-12-03-kiteworks-core-sql-injection-cve-2026-102098",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-kiteworks-core-sql-injection-cve-2026-102098/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:28:37.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.00999,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -25941,6 +26642,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--43d97eca-4e1b-5dbc-bd27-c89f18c8c0fc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:27:32.000Z",
+      "modified": "2026-12-03T22:27:32.000Z",
+      "name": "Kiteworks Email Protection Gateway path traversal (CVE-2026-102089)",
+      "description": "## Overview\nKiteworks Email Protection Gateway versions before 9.5.0 are vulnerable to a path traversal flaw (CWE-22) within an administrative import function. The vulnerability arises from improper validation of input used to construct file paths, which permits an authenticated administrator to write files to arbitrary locations on the server. Successful exploitation can lead to arbitrary code execution on the affected system.\n\n## Impact\nAn attacker with administrative privileges can overwrite system files or place malicious files on the server to achieve remote code execution. This impacts the confidentiality, integrity, and availability of the Email Protection Gateway.\n\n## Recommendation\n- Upgrade the Kiteworks Email Protection Gateway to version 9.5.0 or later immediately.\n- Restrict administrative access to the Email Protection Gateway to authorized personnel only to minimize the risk of abuse of administrative functions.",
+      "published": "2026-12-03T22:27:32.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a741dfd5-575e-5faa-bf45-2c9c0614965c",
+        "vulnerability--c16e79b1-8ecd-5adc-b3b3-0fc0d45f4050"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-kiteworks-email-gateway-path-traversal-cve-2026-102089",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-kiteworks-email-gateway-path-traversal-cve-2026-102089/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/kiteworks/security-advisories/security/advisories/GHSA-p853-p65q-2vc8"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102089"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-kiteworks-email-gateway-path-traversal-cve-2026-102089",
+      "x_craftedsignal_event_id": "brief-2026-12-03-kiteworks-email-gateway-path-traversal-cve-2026-102089",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-kiteworks-email-gateway-path-traversal-cve-2026-102089/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:27:32.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.01547,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--445726ba-0801-5da5-91fb-dce4d164621e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T03:27:42.000Z",
@@ -27425,6 +28171,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--4d94bce6-bde8-58c3-b8c2-f3c42bb32b32",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:29:29.000Z",
+      "modified": "2026-12-03T22:29:29.000Z",
+      "name": "Kiteworks Email Protection Gateway: Server-side request forgery (CVE-2026-102103)",
+      "description": "## Overview\nKiteworks Email Protection Gateway before version 9.5.0 contains a Server-Side Request Forgery (SSRF) vulnerability. An unauthenticated remote attacker can induce the gateway to issue crafted requests to internal or otherwise unintended network destinations while the gateway retrieves a certificate revocation list (CRL) from an inbound message.\n\n## Impact\nDepending on the services reachable from the gateway, this vulnerability could disclose sensitive internal information or disrupt gateway operation.\n\n## Recommendation\nThe CVE source identifies version 9.5.0 as unaffected; however, specific remediation guidance is not provided. Verify the installed branch against current vendor guidance.",
+      "published": "2026-12-03T22:29:29.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a1477dd6-0fdf-56a6-80f9-378d63b8fcbc",
+        "vulnerability--b8dfac72-a0aa-5e96-9473-98b4aca78f75"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-kiteworks-ssrf-cve-2026-102103",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-kiteworks-ssrf-cve-2026-102103/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-102103"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102103"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-kiteworks-ssrf-cve-2026-102103",
+      "x_craftedsignal_event_id": "brief-2026-12-03-kiteworks-ssrf-cve-2026-102103",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-kiteworks-ssrf-cve-2026-102103/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:29:29.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.00715,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--4de29900-2b8b-5f52-8742-3f93b9363040",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T06:32:58.000Z",
@@ -28079,6 +28871,52 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--53cb778b-e837-573b-9cc6-347721b1045d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:28:20.000Z",
+      "modified": "2026-12-03T22:28:20.000Z",
+      "name": "Kiteworks Core OS command injection (CVE-2026-102096)",
+      "description": "## Overview\nKiteworks Core versions prior to 9.5.0 contain an OS command injection vulnerability (CWE-78). The flaw exists because the system does not sufficiently validate inputs within a configuration package before processing. An authenticated administrator can upload a crafted package to trigger the execution of arbitrary operating-system commands on the underlying appliance, potentially with elevated privileges.\n\n## Impact\nSuccessful exploitation allows an authenticated administrator to execute arbitrary commands on the affected appliance. This could lead to full system compromise, data exfiltration, or modification of internal system integrity.\n\n## Recommendation\nUpgrade Kiteworks Core to version 9.5.0 or later to apply the necessary input validation fixes. Inventory all deployed Kiteworks Core appliances to identify versions below 9.5.0.",
+      "published": "2026-12-03T22:28:20.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--ba68f82e-2442-5e92-9017-80e7e0cf02ed",
+        "vulnerability--0ee31556-d25b-55a6-9cbc-dd9186291fe1"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-kiteworks-core-cve-2026-102096",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-kiteworks-core-cve-2026-102096/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/kiteworks/security-advisories/security/advisories/GHSA-c3wx-5mx6-2qpg"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102096"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-kiteworks-core-cve-2026-102096",
+      "x_craftedsignal_event_id": "brief-2026-12-03-kiteworks-core-cve-2026-102096",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-kiteworks-core-cve-2026-102096/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:28:20.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.03332,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -32934,6 +33772,52 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--75d9ab5f-280e-5c2e-a2fc-d61c73eac0b0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:27:56.000Z",
+      "modified": "2026-12-03T22:27:56.000Z",
+      "name": "Kiteworks Core: Improper privilege management (CVE-2026-102093)",
+      "description": "## Overview\nKiteworks Core versions earlier than 9.5.0 contain a vulnerability in role assignment (CWE-269) that arises from a failure to correctly enforce restrictions. An authenticated administrative user, despite having limited, non-Sysadmin role-management permissions, can elevate other users to full system-administrator status. This vulnerability was addressed in version 9.5.0.\n\n## Impact\nA successful exploit enables an authenticated user with restricted administrative access to grant themselves or other users full system-administrator privileges, potentially leading to total compromise of the Kiteworks Core platform. \n\n## Recommendation\nUpgrade all instances of Kiteworks Core to version 9.5.0 or later to remediate this vulnerability.",
+      "published": "2026-12-03T22:27:56.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--52756fb0-d924-55b7-841e-5713c5597e5f",
+        "vulnerability--2084cdc7-e293-564a-93d2-fb4462cac8ee"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-kiteworks-core-privilege-management-cve-2026-102093",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-kiteworks-core-privilege-management-cve-2026-102093/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/kiteworks/security-advisories/security/advisories/GHSA-mq6c-p42h-75j5"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102093"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-kiteworks-core-privilege-management-cve-2026-102093",
+      "x_craftedsignal_event_id": "brief-2026-12-03-kiteworks-core-privilege-management-cve-2026-102093",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-kiteworks-core-privilege-management-cve-2026-102093/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:27:56.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.0103,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -40177,6 +41061,95 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--acfef41c-8632-5474-bd24-89f03cdc59ef",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:26:37.000Z",
+      "modified": "2026-12-03T22:26:37.000Z",
+      "name": "Vue I18n: Prototype pollution vulnerability (CVE-2026-144409)",
+      "description": "## Overview\nVue I18n is an internationalization plugin for Vue.js. In versions 7.0.0 through 11.4.13 and 12.0.0-alpha.1 through 12.0.0-alpha.4, the library fails to sanitize locale names used in merge and setter APIs, allowing them to be overridden via properties inherited from Object.prototype. An attacker can leverage the special double-underscore proto accessor to write into Object.prototype or replace the prototype of shared message/format containers. This vulnerability is fixed in versions 11.4.14 and 12.0.0-alpha.5.\n\n## Impact\nSuccessful exploitation can lead to prototype pollution, potentially resulting in denial of service, modification of built-in application behavior, bypass of security checks, or stronger effects via gadget-dependent code execution if an application passes untrusted user input to these locale-keyed functions.\n\n## Recommendation\n- Upgrade to Vue I18n version 11.4.14 or later for the 11.x branch.\n- Upgrade to Vue I18n version 12.0.0-alpha.5 or later for the 12.0.0-alpha branch.\n- Audit applications for instances where untrusted user input is passed as a locale value or used as a key in locale-indexed resource objects.",
+      "published": "2026-12-03T22:26:37.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--6b5637d1-5914-5633-b564-e49b62b8d5c2",
+        "software--a28eb8a4-afef-5a20-bd81-0102fc119e03",
+        "vulnerability--e62e820e-50d2-539e-a0cb-e6fd6e30e0af"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-vue-i18n-prototype-pollution-cve-2026-144409",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-vue-i18n-prototype-pollution-cve-2026-144409/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144409"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144409"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-vue-i18n-prototype-pollution-cve-2026-144409",
+      "x_craftedsignal_event_id": "brief-2026-12-03-vue-i18n-prototype-pollution-cve-2026-144409",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-vue-i18n-prototype-pollution-cve-2026-144409/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:26:37.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ad42bc54-9822-5d26-b9d0-e29756251249",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:26:08.000Z",
+      "modified": "2026-12-03T22:26:08.000Z",
+      "name": "OpenBMB Internet of Agents authentication bypass (CVE-2026-143869)",
+      "description": "## Overview\n\nA vulnerability exists in the OpenBMB Internet of Agents up to commit 9d78e88e47160eb42ee1ee8538c05e1c2c47877a. The flaw is located in the 'websocket_chatlist' function within 'im_server/app.py' of the Frontend WebSocket Handler component. This vulnerability allows remote, unauthenticated attackers to bypass authentication checks. Public exploit code is available for this issue. The project utilizes a rolling release model, and no official fix has been confirmed by the vendor at this time.\n\n## Impact\n\nThe vulnerability allows remote attackers to bypass authentication. This could lead to unauthorized access to chat information or other functionality exposed by the affected WebSocket handler.\n\n## Recommendation\n\n- Immediately audit network access to the Frontend WebSocket Handler of the Internet of Agents.\n- Restrict access to the service using firewall rules or authentication proxies until a patch is provided by the OpenBMB project.\n- Monitor the project's issue tracker or repository for updates regarding a fix for this vulnerability.",
+      "published": "2026-12-03T22:26:08.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--455292fe-5750-55d1-b64a-2e4aa662a1f5",
+        "vulnerability--8317a2e8-6d18-58fd-b91e-bad51b082c51"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-openbmb-internet-of-agents-auth-bypass-cve-2026-143869",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-openbmb-internet-of-agents-auth-bypass-cve-2026-143869/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-143869"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143869"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-openbmb-internet-of-agents-auth-bypass-cve-2026-143869",
+      "x_craftedsignal_event_id": "brief-2026-12-03-openbmb-internet-of-agents-auth-bypass-cve-2026-143869",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-openbmb-internet-of-agents-auth-bypass-cve-2026-143869/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:26:08.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--ae65f068-b237-53f4-b365-d789cf25a43f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T03:31:45.000Z",
@@ -42929,6 +43902,54 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--c722d9d8-20f8-592f-bff9-5fbf23e22fb6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:26:30.000Z",
+      "modified": "2026-12-03T22:26:30.000Z",
+      "name": "Intlify Vue I18n stored cross-site scripting (CVE-2026-144408)",
+      "description": "## Overview\n\nVue I18n, an internationalization plugin for Vue.js, is vulnerable to stored cross-site scripting (XSS) in its server-side rendering (SSR) process. The vulnerability exists within the sanitizeTranslatedHtml() function located in packages/shared/src/sanitize.ts. When the 'escapeParameter' configuration is enabled, the sanitization logic fails to properly inspect 'javascript:' URLs if an attacker-controlled translation ends with an unterminated 'href' or 'src' attribute. This permits the browser to continue tokenizing the string into subsequent page markup, resulting in the execution of injected code upon rendering. Client-side innerHTML fragment parsing is unaffected as the incomplete tag is dropped.\n\n## Impact\n\nSuccessful exploitation allows for stored XSS within the application origin. This includes an iframe-based variant that requires no user interaction, potentially leading to unauthorized script execution in the context of the user's session.\n\n## Recommendation\n\n- Update the Vue I18n plugin to version 11.4.19 or 12.0.0-alpha.10, where this vulnerability is resolved.\n- Audit applications using Vue I18n with the 'escapeParameter' configuration enabled to identify instances where translation strings may be sourced from untrusted inputs.\n- Prioritize remediation for applications performing server-side rendering (SSR) of translation content.",
+      "published": "2026-12-03T22:26:30.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0378cdfe-b2d6-5a9c-abbf-592de7c09b70",
+        "software--104970fc-3b30-5201-b287-5a8a0c8a2e14",
+        "software--5d364f43-ee4c-50d2-af7e-9e26c88fc2cf",
+        "software--d278c706-829d-546b-9205-84015e86e0de",
+        "vulnerability--1e055942-3e02-5c79-979a-66f54c9cb1af"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-vue-i18n-xss-cve-2026-144408",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-vue-i18n-xss-cve-2026-144408/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144408"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144408"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-vue-i18n-xss-cve-2026-144408",
+      "x_craftedsignal_event_id": "brief-2026-12-03-vue-i18n-xss-cve-2026-144408",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-vue-i18n-xss-cve-2026-144408/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:26:30.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--c72f08a4-dbcf-58c4-8900-81d39b2141aa",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:58:41.000Z",
@@ -43974,6 +44995,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--d09736a9-1885-5e69-9642-2da5b3209a7b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:28:28.000Z",
+      "modified": "2026-12-03T22:28:28.000Z",
+      "name": "Kiteworks Email Protection Gateway remote code execution (CVE-2026-102097)",
+      "description": "## Overview\nKiteworks Email Protection Gateway (EPG) versions earlier than 9.5.0 contain a vulnerability that allows an authenticated administrator to execute arbitrary code on the affected gateway. The flaw exists due to insufficient validation of imported configuration files, which can be manipulated to trigger path traversal (CWE-22) and improper control of code generation (CWE-94) during processing. This vulnerability requires high privileges to exploit.\n\n## Impact\nSuccessful exploitation allows an authenticated administrator to execute arbitrary commands on the underlying appliance. This could lead to a full compromise of the gateway, potentially exposing sensitive email metadata or content handled by the system.\n\n## Recommendation\nUpgrade all instances of Kiteworks Email Protection Gateway to version 9.5.0 or later to address this vulnerability. Ensure that administrative access to the gateway interface is restricted to authorized personnel only, following the principle of least privilege, to mitigate the risk from compromised administrator credentials.",
+      "published": "2026-12-03T22:28:28.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a741dfd5-575e-5faa-bf45-2c9c0614965c",
+        "vulnerability--9759dcc5-3a2e-5e47-85d7-df333ce29eaa"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-kiteworks-epg-rce-cve-2026-102097",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-kiteworks-epg-rce-cve-2026-102097/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/kiteworks/security-advisories/security/advisories/GHSA-465g-wpvm-8qmr"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102097"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-kiteworks-epg-rce-cve-2026-102097",
+      "x_craftedsignal_event_id": "brief-2026-12-03-kiteworks-epg-rce-cve-2026-102097",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-kiteworks-epg-rce-cve-2026-102097/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:28:28.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.02168,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--d10003fb-b456-5838-a5b0-3c4a44e8fef5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T07:30:20.000Z",
@@ -44116,6 +45183,73 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d2ea3934-e139-5f39-9bec-d45632942a30",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:27:20.000Z",
+      "modified": "2026-12-03T22:27:20.000Z",
+      "name": "Red Hat OpenShift: OAuth server denial-of-service (CVE-2026-49329)",
+      "description": "## Overview\n\nRed Hat OpenShift Container Platform contains a denial-of-service (DoS) vulnerability in its OAuth server component. The flaw arises because the OAuth login and error endpoints pass the unauthenticated `Accept-Language` header to the `golang.org/x/text/language.ParseAcceptLanguage()` function without adequate validation. \n\nThis issue stems from a bypass of a previous mitigation for CVE-2022-32149. The upstream guard mechanism only accounts for hyphen ('-') characters, while the internal BCP 47 scanner treats underscore ('_') characters as aliases for hyphens. An unauthenticated attacker can craft a malicious header using '_' separators to trigger quadratic-time parsing, leading to high CPU usage and potential denial of authentication services for cluster users.\n\n## Impact\n\nSuccessful exploitation results in a high consumption of CPU resources, effectively denying authentication services to all cluster users. This is a network-based attack that requires no authentication or user interaction.\n\n## Recommendation\n\n* Update to the latest available Red Hat OpenShift version containing the official vendor patch.\n* If a patch is not immediately available, deploy an external WAF or load balancer that terminates TLS in front of the OAuth endpoint. Configure the proxy to reject requests containing an `Accept-Language` header larger than 4 KiB or containing more than 32 combined '-' and '_' separators.\n* The external proxy must re-establish TLS to the OAuth route, maintain the original hostname/SNI, and validate the backend certificate. Do not disable TLS verification.\n* Rate-limit unauthenticated requests directed at the OAuth login and error endpoints.\n* If an external TLS-terminating control cannot be deployed, consider restricting access to the OAuth endpoint to trusted networks, noting that this may impact legitimate user access.",
+      "published": "2026-12-03T22:27:20.000Z",
+      "labels": [
+        "denial-of-service",
+        "openshift",
+        "webserver"
+      ],
+      "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--11016426-0cf1-5772-9b2b-0cc1143514e7",
+        "software--1df818c2-b7e1-51ea-a81d-2b44d7ce11e6",
+        "software--2550016e-3990-5f0a-9a66-c7d1085a13ca",
+        "software--3834ac59-725e-5038-8408-b7470e2b69b5",
+        "software--3d512971-42db-57bc-bd76-aa17aec03c50",
+        "software--470c5597-64da-5879-8875-d5361ce4c21b",
+        "software--5e1c245c-85c9-56c2-ba88-9e0c266313d7",
+        "software--64b805b2-f9cc-5151-970c-dbc4633d49f7",
+        "software--94ce168b-48ee-5209-84d4-2581e309c6de",
+        "software--c7d7208e-2b74-5d21-bb32-37088ee31142",
+        "software--d1c53858-95ff-570c-ba7f-d75e16f9c774",
+        "software--e8295381-a370-5891-9258-14768c76c231",
+        "vulnerability--4afd165a-0856-5e78-81dc-5799025e605b",
+        "vulnerability--dec1c7c7-e09f-53dd-8434-defeed52fa61"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-openshift-oauth-dos-cve-2026-49329",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-openshift-oauth-dos-cve-2026-49329/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2022-32149"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-49329"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49329"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-openshift-oauth-dos-cve-2026-49329",
+      "x_craftedsignal_event_id": "brief-2026-12-03-openshift-oauth-dos-cve-2026-49329",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-openshift-oauth-dos-cve-2026-49329/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:27:20.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01841,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -47934,6 +49068,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--ed12cb5e-7c29-5642-85a7-c11201b7ec38",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:27:48.000Z",
+      "modified": "2026-12-03T22:27:48.000Z",
+      "name": "Kiteworks Core Stored Cross-Site Scripting (CVE-2026-102092)",
+      "description": "## Overview\nKiteworks Core versions prior to 9.5.0 are vulnerable to stored cross-site scripting (XSS), identified as CVE-2026-102092. The vulnerability arises from improper neutralization of user-controllable input before it is rendered on a web page. An authenticated user can store malicious JavaScript within the application, which is then executed when another user previews shared content.\n\n## Impact\nSuccessful exploitation could allow an attacker to execute arbitrary JavaScript within the session of another user. This may lead to unauthorized actions performed on behalf of the victim, session compromise, or full account takeover.\n\n## Recommendation\n- Immediately upgrade Kiteworks Core to version 9.5.0 or later as specified in the vendor security advisory.\n- Audit shared content logs for unusual or unexpected script-like patterns stored by users.\n- Review access control policies for authenticated users to limit potential exposure to malicious content.",
+      "published": "2026-12-03T22:27:48.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--52756fb0-d924-55b7-841e-5713c5597e5f",
+        "vulnerability--fa3c527d-93ab-54f6-8748-71916c880676"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-kiteworks-core-xss-cve-2026-102092",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-kiteworks-core-xss-cve-2026-102092/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/kiteworks/security-advisories/security/advisories/GHSA-mhw9-vrqq-m434"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102092"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-kiteworks-core-xss-cve-2026-102092",
+      "x_craftedsignal_event_id": "brief-2026-12-03-kiteworks-core-xss-cve-2026-102092",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-kiteworks-core-xss-cve-2026-102092/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:27:48.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.7,
+      "x_craftedsignal_epss_max": 0.0033,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--ed9611b7-2583-542e-8d6f-8f7c795c79a2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T18:24:08.000Z",
@@ -49460,6 +50640,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--fb6ec0bc-1233-56f9-afa8-60fcf6d188e9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:27:02.000Z",
+      "modified": "2026-12-03T22:27:02.000Z",
+      "name": "Zephyr RTOS I2S System Call Use-After-Free (CVE-2026-86092)",
+      "description": "## Overview\nA vulnerability exists in the Zephyr RTOS I2S system call verifier, z_vrfy_i2s_configure(), located in drivers/i2s/i2s_handlers.c. The system call uses K_SYSCALL_OBJ() to perform a point-in-time check on a user-supplied struct k_mem_slab * without ensuring the object's lifetime, allowing it to be freed after validation.\n\n## Attack Chain\nAn unprivileged user thread can pass a dynamically allocated memory slab to the I2S configuration system call. Because the kernel fails to prevent the object from being freed while it remains in use by the driver, a user thread holding the last permission on the slab can trigger a deallocation. Subsequent operations by the driver - such as i2s_buf_write(), i2s_buf_read(), or DMA/ISR completion - operate on a stale pointer that may have been repurposed for other kernel objects.\n\n## Impact\nThis vulnerability results in a supervisor-mode use-after-free condition that undermines the isolation provided by CONFIG_USERSPACE. Exploitation requires CONFIG_USERSPACE and CONFIG_DYNAMIC_OBJECTS to be enabled. Builds utilizing only statically declared memory slabs (K_MEM_SLAB_DEFINE) are not affected.\n\n## Recommendation\nUpgrade to Zephyr RTOS version 4.5.0 or later. The fix replaces the vulnerable validation with K_SYSCALL_OBJ_STATIC(), which rejects objects carrying K_OBJ_FLAG_ALLOC, ensuring that only memory slabs that cannot be dynamically freed are accepted by the driver.",
+      "published": "2026-12-03T22:27:02.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--84ffca39-4ee6-5f5e-8a6e-cc96be8bcd55",
+        "vulnerability--6751bffe-2bc8-5a5a-ac31-153b787b6180"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-zephyr-i2s-use-after-free-cve-2026-86092",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-zephyr-i2s-use-after-free-cve-2026-86092/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-86092"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86092"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-zephyr-i2s-use-after-free-cve-2026-86092",
+      "x_craftedsignal_event_id": "brief-2026-12-03-zephyr-i2s-use-after-free-cve-2026-86092",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-zephyr-i2s-use-after-free-cve-2026-86092/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:27:02.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--fbdfcf40-25b9-53b1-83ed-3f319a3cc436",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T03:27:56.000Z",
@@ -49996,6 +51220,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0378cdfe-b2d6-5a9c-abbf-592de7c09b70",
+      "name": "Vue I18n (12.0.0-alpha.4 - 12.0.0-alpha.9)",
+      "vendor": "Intlify"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--037b7c15-3a66-5c4b-aa2e-f1971f2fa3ad",
       "name": "Apache Struts (2.5.12 through 2.5.33)",
       "vendor": "Apache"
@@ -50286,6 +51517,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--104970fc-3b30-5201-b287-5a8a0c8a2e14",
+      "name": "Vue I18n (10.0.8)",
+      "vendor": "Intlify"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--104a2efc-da48-51fb-b268-87efb82f6481",
       "name": "Linux kernel (6.14)",
       "vendor": "Linux"
@@ -50316,6 +51554,13 @@
       "spec_version": "2.1",
       "id": "software--10e6cf1a-5d8b-5652-b0ae-6fe43e6e9d28",
       "name": "Ansible Tower",
+      "vendor": "Red Hat"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--11016426-0cf1-5772-9b2b-0cc1143514e7",
+      "name": "Red Hat OpenShift Container Platform 4.13",
       "vendor": "Red Hat"
     },
     {
@@ -50610,6 +51855,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--1df818c2-b7e1-51ea-a81d-2b44d7ce11e6",
+      "name": "Red Hat OpenShift Container Platform 4.17",
+      "vendor": "Red Hat"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--1e5ccb20-6b6d-59e4-8556-7d73aaf5c1fb",
       "name": "Red Hat Ceph Storage 9",
       "vendor": "Red Hat"
@@ -50763,6 +52015,13 @@
       "spec_version": "2.1",
       "id": "software--251da007-92c9-50c6-89b7-a2be236179cc",
       "name": "streams for Apache Kafka 3",
+      "vendor": "Red Hat"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--2550016e-3990-5f0a-9a66-c7d1085a13ca",
+      "name": "Red Hat OpenShift Container Platform 4.15",
       "vendor": "Red Hat"
     },
     {
@@ -51039,6 +52298,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--314ff3b3-bb4d-5838-8c3d-e68b6581f9db",
+      "name": "Medusa (1.8.0 through 1.20.11)",
+      "vendor": "MedusaJS"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--315b43bc-fd2a-58e0-98e8-470a59dd62db",
       "name": "Kibana (\u003e= 9.5.0, \u003c= 9.5.4)",
       "vendor": "Elastic"
@@ -51155,6 +52421,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--3834ac59-725e-5038-8408-b7470e2b69b5",
+      "name": "Red Hat OpenShift Container Platform 4.20",
+      "vendor": "Red Hat"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--388a996b-54a6-5fc0-b065-156096b9ee20",
       "name": "pafex"
     },
@@ -51257,6 +52530,13 @@
       "id": "software--3d4fdfb6-36de-5b64-8cfc-3eaf5894928b",
       "name": "Spring Security (7.0.0-7.0.8.1)",
       "vendor": "Spring"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--3d512971-42db-57bc-bd76-aa17aec03c50",
+      "name": "Red Hat OpenShift Container Platform 4.12",
+      "vendor": "Red Hat"
     },
     {
       "type": "software",
@@ -51418,6 +52698,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--455292fe-5750-55d1-b64a-2e4aa662a1f5",
+      "name": "Internet of Agents (up to 9d78e88e47160eb42ee1ee8538c05e1c2c47877a)",
+      "vendor": "OpenBMB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--456f5b88-b965-533a-888d-385d3cec1984",
       "name": "FLORIDA-L03 Firmware (\u003c 9.1.0.154(c605e7r1p2t8))"
     },
@@ -51460,6 +52747,13 @@
       "id": "software--4707e6a1-025a-5184-98f1-aaaca5b23f43",
       "name": "WISE-6610 (\u003c 1.2.6)",
       "vendor": "Advantech"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--470c5597-64da-5879-8875-d5361ce4c21b",
+      "name": "Red Hat OpenShift Container Platform 4.18",
+      "vendor": "Red Hat"
     },
     {
       "type": "software",
@@ -51610,6 +52904,13 @@
       "id": "software--4b606a55-f7c9-599c-ac2f-57cd673950f4",
       "name": "Red Hat Directory Server 12",
       "vendor": "Red Hat"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--4ba5a028-b1e0-5306-8133-418535143a7b",
+      "name": "Medusa (2.8.5 before 2.18.0)",
+      "vendor": "MedusaJS"
     },
     {
       "type": "software",
@@ -51794,6 +53095,13 @@
       "id": "software--52424db5-c996-5485-936b-18926bb1940e",
       "name": "SALT (\u003e= 3006.0, \u003c 3006.31)",
       "vendor": "VMware"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--52756fb0-d924-55b7-841e-5713c5597e5f",
+      "name": "Kiteworks Core (\u003c 9.5.0)",
+      "vendor": "Kiteworks"
     },
     {
       "type": "software",
@@ -52044,6 +53352,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--5d364f43-ee4c-50d2-af7e-9e26c88fc2cf",
+      "name": "Vue I18n (9.14.5)",
+      "vendor": "Intlify"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--5d3e6e6b-0c27-51db-885f-21b5667e5aba",
       "name": "jackson-dataformat-avro (2.19.0-2.21.7)",
       "vendor": "FasterXML"
@@ -52081,6 +53396,13 @@
       "id": "software--5e0793a8-939a-547a-8616-166ffe0d770f",
       "name": "TYPO3 CMS (\u003e= 14.2.0, \u003c 14.3.7)",
       "vendor": "TYPO3"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--5e1c245c-85c9-56c2-ba88-9e0c266313d7",
+      "name": "Red Hat OpenShift Container Platform 4.19",
+      "vendor": "Red Hat"
     },
     {
       "type": "software",
@@ -52262,6 +53584,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--64b805b2-f9cc-5151-970c-dbc4633d49f7",
+      "name": "Red Hat OpenShift Container Platform 4.16",
+      "vendor": "Red Hat"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--65ff04d5-daa6-55cf-ac65-7bb982f23d22",
       "name": "Spring Framework (\u003e= 6.2.0, \u003c 6.2.21)",
       "vendor": "Spring"
@@ -52365,6 +53694,13 @@
       "spec_version": "2.1",
       "id": "software--6b3e74c2-0980-58d6-bf39-ab317568214b",
       "name": "RabbitMQ 4.1.0 (before 4.1.17)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--6b5637d1-5914-5633-b564-e49b62b8d5c2",
+      "name": "vue-i18n (\u003e= 7.0.0, \u003c 11.4.14)",
+      "vendor": "intlify"
     },
     {
       "type": "software",
@@ -52851,6 +54187,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--84ffca39-4ee6-5f5e-8a6e-cc96be8bcd55",
+      "name": "zephyr (\u003e= 1.14.0, \u003c 4.5.0)",
+      "vendor": "zephyrproject"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--855d2a67-27b4-58bc-b1d5-4628dcd5ecef",
       "name": "Coconut (\u003c= 3.3.0)",
       "vendor": "evhub"
@@ -53219,6 +54562,13 @@
       "id": "software--949ed951-7814-566b-bc61-b2e7a4a8095c",
       "name": "UpdraftPlus: WP Backup \u0026 Migration Plugin (\u003e= 2.0.0, \u003c 2.26.16.26)",
       "vendor": "UpdraftPlus"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--94ce168b-48ee-5209-84d4-2581e309c6de",
+      "name": "Red Hat OpenShift Container Platform 4.22",
+      "vendor": "Red Hat"
     },
     {
       "type": "software",
@@ -53601,6 +54951,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--a1477dd6-0fdf-56a6-80f9-378d63b8fcbc",
+      "name": "Kiteworks Email Protection Gateway (\u003c 9.5.0)",
+      "vendor": "Kiteworks"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--a16fa906-4fe2-5ef5-a697-42ca390b0ccd",
       "name": "Red Hat JBoss Enterprise Application Platform Expansion Pack",
       "vendor": "Red Hat"
@@ -53667,6 +55024,13 @@
       "id": "software--a1e2d55c-6eca-5796-a808-73610e7a79aa",
       "name": "GS1200-5HPv3 firmware (\u003c= 1.00(ACPU.4)C0)",
       "vendor": "Zyxel"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--a28eb8a4-afef-5a20-bd81-0102fc119e03",
+      "name": "vue-i18n (\u003e= 12.0.0-alpha.1, \u003c 12.0.0-alpha.5)",
+      "vendor": "intlify"
     },
     {
       "type": "software",
@@ -53778,6 +55142,13 @@
       "spec_version": "2.1",
       "id": "software--a71c6f35-60e4-5fb3-b9eb-52c2ce69fd5a",
       "name": "LELAND-AL10B Firmware (\u003c 9.1.0.130(c00e112r2p10t8))"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--a741dfd5-575e-5faa-bf45-2c9c0614965c",
+      "name": "Email Protection Gateway (\u003c 9.5.0)",
+      "vendor": "Kiteworks"
     },
     {
       "type": "software",
@@ -54260,6 +55631,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--ba68f82e-2442-5e92-9017-80e7e0cf02ed",
+      "name": "Kiteworks Core (\u003c 9.5.0)",
+      "vendor": "Accellion"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--ba8da44a-3f01-5626-bf35-957e7d279a86",
       "name": "Crypt::JWT (\u003c 0.024)"
     },
@@ -54345,6 +55723,13 @@
       "id": "software--bd56f008-0f42-57fa-a45b-ad198f419cf8",
       "name": "RabbitMQ Server (4.1.0 \u003c 4.1.18)",
       "vendor": "RabbitMQ"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--bdd1035d-47fd-5634-b756-684aba09d2f3",
+      "name": "pappl (1.2.0 through 1.4.13)",
+      "vendor": "michaelrsweet"
     },
     {
       "type": "software",
@@ -54516,6 +55901,13 @@
       "id": "software--c7abb548-f134-55a9-9afc-b5702fc93a87",
       "name": "Jpom (\u003c= 2.11.13)",
       "vendor": "Dromara"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--c7d7208e-2b74-5d21-bb32-37088ee31142",
+      "name": "Red Hat OpenShift Container Platform 4.21",
+      "vendor": "Red Hat"
     },
     {
       "type": "software",
@@ -54739,6 +56131,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--d1c53858-95ff-570c-ba7f-d75e16f9c774",
+      "name": "Red Hat OpenShift Container Platform 4.14",
+      "vendor": "Red Hat"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--d1cb1a46-dbd9-51a9-aaf0-4fbf0927cd36",
       "name": "silverstripe-advancedworkflow",
       "vendor": "Symbiote"
@@ -54770,6 +56169,13 @@
       "id": "software--d256a349-8e32-53b0-8c39-2e57a5129b96",
       "name": "Kotlin (\u003c 2.5.0)",
       "vendor": "JetBrains"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--d278c706-829d-546b-9205-84015e86e0de",
+      "name": "Vue I18n (11.1.10 - 11.4.18)",
+      "vendor": "Intlify"
     },
     {
       "type": "software",
@@ -55330,6 +56736,13 @@
       "id": "software--e8097bb8-42e3-5974-8093-aa9ebfbe2a2d",
       "name": "VLC media player",
       "vendor": "VideoLAN"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--e8295381-a370-5891-9258-14768c76c231",
+      "name": "golang.org/x/text/language (\u003c 0.3.8)",
+      "vendor": "Red Hat"
     },
     {
       "type": "software",
@@ -56482,6 +57895,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--0ee31556-d25b-55a6-9cbc-dd9186291fe1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-102096",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-102096",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102096"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--0ef26d47-5a24-50a0-8f75-862bd1e82975",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -57186,6 +58615,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--1e055942-3e02-5c79-979a-66f54c9cb1af",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-144408",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-144408",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144408"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--1e112057-d7db-5051-91b8-749bbb26c14d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -57292,6 +58737,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-140001",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140001"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--2084cdc7-e293-564a-93d2-fb4462cac8ee",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-102093",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-102093",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102093"
         }
       ]
     },
@@ -57580,6 +59041,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-107561",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107561"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--275dd7c8-a506-5b6e-8459-91131a73c790",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-144441",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-144441",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144441"
         }
       ]
     },
@@ -59346,6 +60823,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--4afd165a-0856-5e78-81dc-5799025e605b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-49329",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-49329",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49329"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--4ba44a39-6aa1-5c28-8918-1df01b9d25b3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -60386,6 +61879,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--61691fe6-bf75-53ad-a8a3-dd367712378f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-144438",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-144438",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144438"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--61ad9206-d22c-5997-94cb-a88dcb80dab9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -60732,6 +62241,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-121883",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121883"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--6751bffe-2bc8-5a5a-ac31-153b787b6180",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-86092",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-86092",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86092"
         }
       ]
     },
@@ -61986,6 +63511,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--8317a2e8-6d18-58fd-b91e-bad51b082c51",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-143869",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-143869",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143869"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--8387596c-eddf-5c69-99ae-32aa8c2d75f5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -62914,6 +64455,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--9759dcc5-3a2e-5e47-85d7-df333ce29eaa",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-102097",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-102097",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102097"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--9828dc37-aae4-56b8-82b5-ea01e229d54a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -63532,6 +65089,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-70094",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-70094"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--a3f8dd70-7e17-5fb9-b40d-16a0b9ef3438",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-102098",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-102098",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102098"
         }
       ]
     },
@@ -64498,6 +66071,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--b8dfac72-a0aa-5e96-9473-98b4aca78f75",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-102103",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-102103",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102103"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--b8ecde5a-ee0a-546f-a777-e119e56189af",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -64876,6 +66465,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-121834",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121834"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--c16e79b1-8ecd-5adc-b3b3-0fc0d45f4050",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-102089",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-102089",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102089"
         }
       ]
     },
@@ -66194,6 +67799,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--dec1c7c7-e09f-53dd-8434-defeed52fa61",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2022-32149",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2022-32149",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32149"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--df5ff11f-3d06-538e-871d-6866e74bca9d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -66444,6 +68065,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-139598",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139598"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e62e820e-50d2-539e-a0cb-e6fd6e30e0af",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-144409",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-144409",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144409"
         }
       ]
     },
@@ -67468,6 +69105,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-142095",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142095"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--fa3c527d-93ab-54f6-8748-71916c880676",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-102092",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-102092",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102092"
         }
       ]
     },
