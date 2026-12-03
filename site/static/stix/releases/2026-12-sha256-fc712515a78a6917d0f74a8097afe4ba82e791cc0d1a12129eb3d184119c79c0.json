@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--a952d039-62da-532e-a36d-de48b2950aa4",
+  "id": "bundle--396de983-8591-5d3a-84e8-2d26339082d2",
   "objects": [
     {
       "type": "attack-pattern",
@@ -3686,6 +3686,17 @@
       "relationship_type": "has",
       "source_ref": "software--4452093a-5ea6-5593-876a-ad7d80d6d1d2",
       "target_ref": "vulnerability--587922e9-bdeb-5ab9-9b3f-7b4352158504"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--32569a1c-1633-545f-869d-9f44f78c3c13",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--46888cb6-b5f9-59cd-b556-405387efbc67",
+      "target_ref": "vulnerability--cb8e947a-9627-58fc-84f5-476920648dcd"
     },
     {
       "type": "relationship",
@@ -8614,6 +8625,17 @@
       "relationship_type": "has",
       "source_ref": "software--ac97cd03-1927-5746-8cb2-f37d8a868e80",
       "target_ref": "vulnerability--86630056-2ca1-5393-a864-7337eb7afb58"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--96f5fd96-1507-5956-91ff-85c8c906f14a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T06:45:22.000Z",
+      "modified": "2026-12-03T06:45:22.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--1ac949e2-b622-548f-90db-b11d2d90ccf6",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -16145,6 +16167,56 @@
       },
       "x_craftedsignal_cvss_max": 8.6,
       "x_craftedsignal_epss_max": 0.00312,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1ac949e2-b622-548f-90db-b11d2d90ccf6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T06:45:22.000Z",
+      "modified": "2026-12-03T06:45:22.000Z",
+      "name": "Squid: Heap buffer overflow in URN processing (CVE-2025-54574)",
+      "description": "## Overview\nSquid Proxy versions 6.3 and earlier contain a heap buffer overflow vulnerability (CVE-2025-54574) triggered when processing URN (Uniform Resource Name) responses. The flaw stems from incorrect buffer management, which allows a remote, unauthenticated attacker to corrupt memory. Exploitation can lead to service disruption (DoS) or arbitrary code execution. Proof-of-concept exploit scripts for this vulnerability are publicly available.\n\n## Impact\nSuccessful exploitation allows an unauthenticated network-based attacker to crash the Squid process or potentially execute arbitrary code on the host system. The vulnerability is rated as critical (CVSS 9.3).\n\n## Recommendation\n- Upgrade all Squid Proxy installations to version 6.4 or later immediately.\n- If an immediate upgrade is not possible, disable URN access permissions in the Squid configuration (`squid.conf`) as a temporary mitigation.\n- Monitor proxy logs for abnormal traffic patterns or malformed HTTP requests targeting URN functionality.\n- Ensure all configuration changes are validated via `squid -k parse` before reloading the service.",
+      "published": "2026-12-03T06:45:22.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--46888cb6-b5f9-59cd-b556-405387efbc67",
+        "vulnerability--cb8e947a-9627-58fc-84f5-476920648dcd"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-squid-proxy-cve-2025-54574",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-squid-proxy-cve-2025-54574/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2025-54574"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GMH5225-BLACKASH-CVE-2025-54574"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GMH5225-BLACKASH-CVE-2025-54574\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-squid-proxy-cve-2025-54574",
+      "x_craftedsignal_event_id": "brief-2026-12-03-squid-proxy-cve-2025-54574",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-squid-proxy-cve-2025-54574/",
+      "x_craftedsignal_activity_at": "2026-12-03T06:45:22.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.3,
+      "x_craftedsignal_epss_max": 0.22133,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -39736,6 +39808,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--46888cb6-b5f9-59cd-b556-405387efbc67",
+      "name": "Squid (\u003c 6.4)",
+      "vendor": "Squid-cache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--46a8a935-0982-54b3-a843-b23ca210aadf",
       "name": "BARCA-AL00 Firmware (\u003c 8.0.0.377(c00))"
     },
@@ -50521,6 +50600,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-142062",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142062"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--cb8e947a-9627-58fc-84f5-476920648dcd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2025-54574",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2025-54574",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54574"
         }
       ]
     },
