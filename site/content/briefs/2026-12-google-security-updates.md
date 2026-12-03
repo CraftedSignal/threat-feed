@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 14
-activity_at: "2026-12-03T18:30:34Z"
+revision: 15
+activity_at: "2026-12-03T18:34:18Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -148,6 +148,15 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58849
+  - revision: 15
+    at: "2026-12-03T18:34:18Z"
+    checksum: sha256:97a4e605afd937c12bf7551bfc98b5342d4b5d86805fbe7dc1a2964ad9dd30b1
+    summary: added CVE-2026-58849
+    changed_fields:
+      - content
+      - cves
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58849
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
@@ -245,6 +254,7 @@ cves:
     epss: 0.00166
     kev_status: "false"
   - id: CVE-2026-58849
+    product: Android (17.0.qpr2)
     cvss: 8.4
     epss: 0.00177
     kev_status: "false"
@@ -290,25 +300,26 @@ updates:
 
 ## Overview
 
-This roundup covers 8 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
+This roundup covers 9 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
-| [CVE-2026-28592](#cve-2026-28592) | Android | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28592) (authoritative) |
-| [CVE-2026-49936](#cve-2026-49936) | Android (<= 17 QPR2) | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-49936) (authoritative) |
-| [CVE-2026-55296](#cve-2026-55296) | Android (17 QPR2) | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55296) (authoritative) |
-| [CVE-2026-59041](#cve-2026-59041) | Android (17 QPR2) | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59041) (authoritative) |
-| [CVE-2026-28646](#cve-2026-28646) | Android | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28646) (authoritative) |
-| [CVE-2026-45530](#cve-2026-45530) | Android | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-45530) (authoritative) |
-| [CVE-2026-58887](#cve-2026-58887) | Android (17 QPR2) | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58887) (authoritative) |
-| [CVE-2026-58889](#cve-2026-58889) | Android | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58889) (authoritative) |
+| [CVE-2026-28592](#cve-2026-28592) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28592) (authoritative) |
+| [CVE-2026-49936](#cve-2026-49936) | Android (<= 17 QPR2) | High | 7.5 | 0.60% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-49936) (authoritative) |
+| [CVE-2026-55296](#cve-2026-55296) | Android (17 QPR2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55296) (authoritative) |
+| [CVE-2026-59041](#cve-2026-59041) | Android (17 QPR2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59041) (authoritative) |
+| [CVE-2026-28646](#cve-2026-28646) | Android | High | 8.4 | 0.19% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28646) (authoritative) |
+| [CVE-2026-45530](#cve-2026-45530) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-45530) (authoritative) |
+| [CVE-2026-58887](#cve-2026-58887) | Android (17 QPR2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58887) (authoritative) |
+| [CVE-2026-58889](#cve-2026-58889) | Android | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58889) (authoritative) |
+| [CVE-2026-58849](#cve-2026-58849) | Android (17.0.qpr2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58849) (authoritative) |
 
 
 ## By product
 
-- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889)
+- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889), [CVE-2026-58849](#cve-2026-58849)
 
 ## Recommendation
 
@@ -385,3 +396,12 @@ Affected products:
 - Android
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58889
+
+## CVE-2026-58849
+
+A privilege escalation vulnerability exists in the WifiServiceImpl.java component of the Android 17 QPR2 operating system. The vulnerability, caused by a missing permission check in the addOrUpdatePasspointConfiguration function, allows a local attacker to escalate privileges without requiring additional execution privileges or user interaction.
+
+Affected products:
+- Android (17.0.qpr2)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58849

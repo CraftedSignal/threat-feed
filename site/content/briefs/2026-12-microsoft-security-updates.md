@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 2
-activity_at: "2026-12-03T18:26:40Z"
+revision: 3
+activity_at: "2026-12-03T18:34:18Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -15,6 +15,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-106473
+  - revision: 3
+    at: "2026-12-03T18:34:18Z"
+    checksum: sha256:2fe7a50b317e4c5774696676ec6fcf177d25069ba375cbc7865a2b5ed2f3eaf4
+    summary: added CVE-2026-106473
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-106473
 title: Microsoft Security Updates - December 2026
@@ -51,6 +60,7 @@ cves:
     epss: 0.00805
     kev_status: "false"
   - id: CVE-2026-106473
+    product: Azure Data Explorer plugin (< 8.0.0)
     cvss: 7.7
     kev_status: "false"
 references:
@@ -74,13 +84,14 @@ updates:
 
 ## Overview
 
-This roundup covers 1 Microsoft security vulnerabilities. None are reported as actively exploited at the time of release. The issues affect Mono.
+This roundup covers 2 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 7.7. None are reported as actively exploited at the time of release. The issues affect Azure Data Explorer plugin, Mono.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
-| [CVE-2023-35373](#cve-2023-35373) | Mono |  |  |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373) (authoritative) |
+| [CVE-2023-35373](#cve-2023-35373) | Mono | Medium | 5.3 | 0.80% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373) (authoritative) |
+| [CVE-2026-106473](#cve-2026-106473) | Azure Data Explorer plugin (< 8.0.0) | High | 7.7 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-106473) (authoritative) |
 
 
 ## Recommendation
@@ -95,3 +106,12 @@ Affected products:
 - Mono
 
 Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373
+
+## CVE-2026-106473
+
+The Azure Data Explorer plugin is vulnerable to server-side request forgery (SSRF) due to improper validation of the cluster URL. An authenticated user with query access can manipulate the cluster URL in a resource request, forcing the plugin to send internal requests and sensitive Azure access tokens to an attacker-controlled host.
+
+Affected products:
+- Azure Data Explorer plugin (< 8.0.0)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-106473

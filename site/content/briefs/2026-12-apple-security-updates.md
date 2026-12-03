@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 2
-activity_at: "2026-12-03T18:26:40Z"
+revision: 3
+activity_at: "2026-12-03T18:34:18Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -16,6 +16,18 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112465
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112603
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-113953
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-114025
+  - revision: 3
+    at: "2026-12-03T18:34:18Z"
+    checksum: sha256:493572b0f23df9ae40b0e1549403c617b49df931cb91a39f2d85a34482e0cbf4
+    summary: added CVE-2026-112465 +3
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-112465
       - https://nvd.nist.gov/vuln/detail/CVE-2026-112603
@@ -87,6 +99,7 @@ cves:
     epss: 0.00272
     kev_status: "false"
   - id: CVE-2026-114025
+    product: iPadOS (< 26.7.2, < 27.2)
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-114025
@@ -112,7 +125,7 @@ updates:
 
 ## Overview
 
-This roundup covers 4 Apple security vulnerabilities. CVSS base scores range from 7.5 to 7.8. None are reported as actively exploited at the time of release. The issues affect Xcode, iOS, iPadOS.
+This roundup covers 5 Apple security vulnerabilities. CVSS base scores range from 7.5 to 7.8. None are reported as actively exploited at the time of release. The issues affect Xcode, iOS, iPadOS.
 
 ## Summary
 
@@ -122,11 +135,13 @@ This roundup covers 4 Apple security vulnerabilities. CVSS base scores range fro
 | [CVE-2026-112465](#cve-2026-112465) | iPadOS (< 27.2) | High | 7.5 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112465) (authoritative) |
 | [CVE-2026-112603](#cve-2026-112603) | Xcode (< 27.2) | High | 7.8 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112603) (authoritative) |
 | [CVE-2026-113953](#cve-2026-113953) | iOS (< 27.2) | High | 7.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113953) (authoritative) |
+| [CVE-2026-114025](#cve-2026-114025) | iPadOS (< 26.7.2, < 27.2) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-114025) (authoritative) |
 
 
 ## By product
 
 - **iOS**: [CVE-2026-113954](#cve-2026-113954), [CVE-2026-113953](#cve-2026-113953)
+- **iPadOS**: [CVE-2026-112465](#cve-2026-112465), [CVE-2026-114025](#cve-2026-114025)
 
 ## Recommendation
 
@@ -178,3 +193,15 @@ Affected products:
 - visionOS (< 27.2)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-113953
+
+## CVE-2026-114025
+
+CVE-2026-114025 is an out-of-bounds write vulnerability in multiple Apple operating systems caused by improper input validation. An attacker can leverage this flaw to trigger application crashes (denial of service) or potentially achieve arbitrary code execution on the affected device.
+
+Affected products:
+- iPadOS (< 26.7.2, < 27.2)
+- iPhone OS (< 26.7.2, < 27.2)
+- macOS (< 27.2, < 15.8.2, < 26.7.2)
+- tvOS (< 27.2)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-114025
