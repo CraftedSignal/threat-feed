@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--58b31566-638a-5c1a-9c39-90815a880a4d",
+  "id": "bundle--9ed5bcec-c917-5b80-9369-06b175c90a0e",
   "objects": [
     {
       "type": "attack-pattern",
@@ -3690,6 +3690,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--24ae16f1-d7d3-5350-a802-4500c6006fc7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--7b03745c-9909-5ec7-b6e1-841de43177ac",
+      "target_ref": "vulnerability--8bc94c62-fe92-54ea-85ba-2328e55922a6"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--24c20539-4f7f-5ccb-9187-7129fb6f3866",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -4621,6 +4632,17 @@
       "relationship_type": "uses",
       "source_ref": "report--32bf9fdd-8fae-5ffe-a90b-180b61e8287b",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3761f14d-61ca-533e-b51e-e54093707af8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ac017ffa-593e-5dfa-93ec-53c4568197ee",
+      "target_ref": "vulnerability--3a4fea9e-dea6-5570-b1b9-152a041c2046"
     },
     {
       "type": "relationship",
@@ -6469,6 +6491,17 @@
       "relationship_type": "has",
       "source_ref": "software--4b606a55-f7c9-599c-ac2f-57cd673950f4",
       "target_ref": "vulnerability--62ee8c91-beef-56c1-bb9f-11426b02eb27"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--54f5a099-a3bc-5cb8-9f84-fed0520f0bec",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--7f40da85-46ed-5b2b-9051-7a6702ae5d07",
+      "target_ref": "vulnerability--6ad66d18-b1d2-5bd4-a6c9-8455c3c7b748"
     },
     {
       "type": "relationship",
@@ -8706,6 +8739,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--788a45ca-0a66-563a-a168-f7f6d69852c1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T15:55:02.000Z",
+      "modified": "2026-12-03T15:55:02.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d202ad61-0058-5247-93d8-0331296b62e6",
+      "target_ref": "attack-pattern--119922bc-1709-5c39-a91d-5cfccacef48a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--789d3dab-c072-5735-b570-55a9300caf6e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -10297,6 +10341,17 @@
       "relationship_type": "has",
       "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
       "target_ref": "vulnerability--2a58ade7-f3f1-5444-b606-c1e7c1cd53c1"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--95ed2edc-603a-5c2d-8247-03ed4b7108f1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--4e247b2a-06b9-51d5-a70d-b9a9b95e2594",
+      "target_ref": "vulnerability--35efaa21-bca4-5a95-8392-45ab09cab888"
     },
     {
       "type": "relationship",
@@ -15823,6 +15878,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--ec27e643-ff53-5897-838b-1988c1c317f1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T15:54:39.000Z",
+      "modified": "2026-12-03T15:54:39.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e5d67dfe-bc4e-57c3-9b39-bddf25989565",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--ec567af0-ee5e-5862-98c8-b06ade3ddf3e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T23:29:39.000Z",
@@ -17500,6 +17566,49 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0342b16e-e0bd-5021-8047-412e9715c2cc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T15:54:45.000Z",
+      "modified": "2026-12-03T15:54:45.000Z",
+      "name": "Apache Knox: Open redirect in KnoxSSO (CVE-2026-93920)",
+      "description": "## Overview\n\nApache Knox versions 1.1.0 through 2.1.0 are affected by an open redirect vulnerability in the KnoxSSO service (CVE-2026-93920). An attacker can redirect authenticated users to arbitrary external websites by injecting malicious userinfo into the originalUrl parameter, which successfully bypasss the intended redirect whitelist.\n\n## Impact\n\nRemote attackers can abuse this vulnerability to redirect users to untrusted, malicious domains after they have successfully authenticated with the KnoxSSO service. This may facilitate phishing or other social engineering attacks against authenticated users.\n\n## Recommendation\n\nUpgrade Apache Knox to version 2.1.1 or 3.0.0, which contain the security fix for this issue.",
+      "published": "2026-12-03T15:54:45.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--4e247b2a-06b9-51d5-a70d-b9a9b95e2594",
+        "vulnerability--35efaa21-bca4-5a95-8392-45ab09cab888"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-apache-knox-open-redirect-cve-2026-93920",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apache-knox-open-redirect-cve-2026-93920/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-93920"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/994"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-apache-knox-open-redirect-cve-2026-93920",
+      "x_craftedsignal_event_id": "brief-2026-12-03-apache-knox-open-redirect-cve-2026-93920",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-knox-open-redirect-cve-2026-93920/",
+      "x_craftedsignal_activity_at": "2026-12-03T15:54:45.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -22247,6 +22356,45 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3309827e-0195-5e07-b0ea-ddd2f4aa11ba",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T15:54:12.000Z",
+      "modified": "2026-12-03T15:54:12.000Z",
+      "name": "OpenStack Nova: Unauthorized volume access after failed rebuild (CVE-2026-132810)",
+      "description": "## Overview\nJan Wasilewski from Atman reported a security vulnerability in OpenStack Nova where a failed rebuild of a volume-backed instance can result in unauthorized volume access.\n\n## Impact\nAn authenticated user may obtain unauthorized access to volumes associated with a volume-backed instance if the instance rebuild operation fails.\n\n## Recommendation\nAdministrators should upgrade to the following fixed releases:\n- For the 26.0.0-32.x branch: upgrade to 32.2.2 or later.\n- For the 33.0.0-33.x branch: upgrade to 33.0.3 or later.\n- For the 34.0.0-34.x branch: upgrade to 34.0.1 or later.",
+      "published": "2026-12-03T15:54:12.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--7b03745c-9909-5ec7-b6e1-841de43177ac",
+        "vulnerability--8bc94c62-fe92-54ea-85ba-2328e55922a6"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-nova-rebuild-vulnerability-cve-2026-132810",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-nova-rebuild-vulnerability-cve-2026-132810/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/998"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-nova-rebuild-vulnerability-cve-2026-132810",
+      "x_craftedsignal_event_id": "brief-2026-12-03-nova-rebuild-vulnerability-cve-2026-132810",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-nova-rebuild-vulnerability-cve-2026-132810/",
+      "x_craftedsignal_activity_at": "2026-12-03T15:54:12.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -40999,6 +41147,54 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--d202ad61-0058-5247-93d8-0331296b62e6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T15:55:02.000Z",
+      "modified": "2026-12-03T15:55:02.000Z",
+      "name": "Apache Knox: KnoxToken endpoint authorization bypass (CVE-2026-93874)",
+      "description": "## Overview\n\nApache Knox versions 1.6.0 through 2.1.0 are affected by a missing authorization vulnerability in the KnoxToken service's `getUserTokens` endpoint. This flaw permits any authenticated user to retrieve token metadata belonging to other users. The vulnerability was reported by Andrew Rukin.\n\n## Impact\n\nAuthenticated attackers can enumerate and access token metadata belonging to other users. This may lead to unauthorized access or facilitate further credential compromise within the environment.\n\n## Recommendation\n\nUpgrade Apache Knox to version 2.1.1 or 3.0.0 to remediate the vulnerability.",
+      "published": "2026-12-03T15:55:02.000Z",
+      "labels": [
+        "cve",
+        "vulnerability"
+      ],
+      "object_refs": [
+        "attack-pattern--119922bc-1709-5c39-a91d-5cfccacef48a",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--7f40da85-46ed-5b2b-9051-7a6702ae5d07",
+        "vulnerability--6ad66d18-b1d2-5bd4-a6c9-8455c3c7b748"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-apache-knox-authorization-cve-2026-93874",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apache-knox-authorization-cve-2026-93874/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-93874"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/992"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-apache-knox-authorization-cve-2026-93874",
+      "x_craftedsignal_event_id": "brief-2026-12-03-apache-knox-authorization-cve-2026-93874",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-knox-authorization-cve-2026-93874/",
+      "x_craftedsignal_activity_at": "2026-12-03T15:55:02.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--d36a24a3-3487-5f56-9ae3-f62122412fd9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:25:38.000Z",
@@ -43371,6 +43567,56 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.6,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e5d67dfe-bc4e-57c3-9b39-bddf25989565",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T15:54:39.000Z",
+      "modified": "2026-12-03T15:54:39.000Z",
+      "name": "Apache Knox: LDAP injection in KnoxLdapRealm (CVE-2026-97633)",
+      "description": "## Overview\n\nApache Knox versions 0.5.0 through 2.1.0 are affected by an LDAP injection vulnerability in the KnoxLdapRealm (CVE-2026-97633). The flaw exists when user search (userSearchAttributeName or userSearchFilter) is configured. Improper neutralization of input in the login username field allows an unauthenticated attacker to inject LDAP filter syntax, potentially causing the service to authenticate a request against an unintended directory entry.\n\n## Impact\n\nSuccessful exploitation allows an unauthenticated attacker to manipulate authentication logic, potentially bypassing intended access controls or causing the system to authenticate against the wrong user record within the directory.\n\n## Recommendation\n\n* Upgrade to Apache Knox version 2.1.1 or 3.0.0, which contain the fix for this vulnerability.\n* Audit Apache Knox configurations to identify instances where userSearchAttributeName or userSearchFilter is enabled, as these environments are specifically exposed to this injection vector.",
+      "published": "2026-12-03T15:54:39.000Z",
+      "labels": [
+        "apache-knox",
+        "cve",
+        "vulnerability",
+        "webserver"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--ac017ffa-593e-5dfa-93ec-53c4568197ee",
+        "vulnerability--3a4fea9e-dea6-5570-b1b9-152a041c2046"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-apache-knox-ldap-injection-cve-2026-97633",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apache-knox-ldap-injection-cve-2026-97633/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-97633"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/995"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-apache-knox-ldap-injection-cve-2026-97633",
+      "x_craftedsignal_event_id": "brief-2026-12-03-apache-knox-ldap-injection-cve-2026-97633",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-knox-ldap-injection-cve-2026-97633/",
+      "x_craftedsignal_activity_at": "2026-12-03T15:54:39.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -47859,6 +48105,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--4e247b2a-06b9-51d5-a70d-b9a9b95e2594",
+      "name": "Apache Knox (1.1.0 through 2.1.0)",
+      "vendor": "Apache Software Foundation"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--4e954190-10c0-5675-942a-3c5500c70c38",
       "name": "mbNET.mini (\u003e= 3.0.0, \u003c 3.0.4)"
     },
@@ -48755,6 +49008,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--7b03745c-9909-5ec7-b6e1-841de43177ac",
+      "name": "Nova",
+      "vendor": "OpenStack"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--7b6b3038-ef07-5ce4-a579-99d88989ccf6",
       "name": "LimeSurvey (6.16.0 through 7.9.x)",
       "vendor": "LimeSurvey"
@@ -48830,6 +49090,13 @@
       "id": "software--7f31d6fe-1bbd-5d01-99f0-700b43fdb66e",
       "name": "Apache TinkerPop (\u003e= 3.8.0, \u003c= 3.8.1)",
       "vendor": "Apache Software Foundation"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--7f40da85-46ed-5b2b-9051-7a6702ae5d07",
+      "name": "Apache Knox (1.6.0 through 2.1.0)",
+      "vendor": "Apache"
     },
     {
       "type": "software",
@@ -49947,6 +50214,13 @@
       "id": "software--abf0374b-6662-5836-99f6-54c9a9be108c",
       "name": "Kibana (\u003e= 9.4.0, \u003c= 9.4.7)",
       "vendor": "Elastic"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--ac017ffa-593e-5dfa-93ec-53c4568197ee",
+      "name": "Apache Knox (0.5.0 through 2.1.0)",
+      "vendor": "Apache"
     },
     {
       "type": "software",
@@ -53794,6 +54068,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--35efaa21-bca4-5a95-8392-45ab09cab888",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-93920",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-93920",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93920"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--3640bf11-24fa-5a58-8126-a4f058f55755",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -54028,6 +54318,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-47810",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47810"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--3a4fea9e-dea6-5570-b1b9-152a041c2046",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-97633",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-97633",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97633"
         }
       ]
     },
@@ -56210,6 +56516,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--6ad66d18-b1d2-5bd4-a6c9-8455c3c7b748",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-93874",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-93874",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93874"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--6b5c71c7-accd-589c-ba28-f8c88f9d1a47",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -57628,6 +57950,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-142098",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142098"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--8bc94c62-fe92-54ea-85ba-2328e55922a6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-132810",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-132810",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132810"
         }
       ]
     },
