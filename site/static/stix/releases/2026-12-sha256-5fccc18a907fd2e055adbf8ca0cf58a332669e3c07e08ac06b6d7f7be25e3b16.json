@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--2d93a4e0-354f-5057-b53a-b943efb2f0b7",
+  "id": "bundle--721548ab-72b8-5ffe-87b8-368e43281ee8",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1710,6 +1710,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--0b007ba5-f06d-5d3c-ac0b-9d9edd9f347f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ee6d8606-e03f-5a33-9c4e-f21bd96656f8",
+      "target_ref": "vulnerability--a989fc65-835e-5777-9e05-0a97ab2c725c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--0bf257c5-21f7-51c7-85ee-cfc80e7a9f2c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2553,6 +2564,17 @@
       "relationship_type": "has",
       "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
       "target_ref": "vulnerability--7139c200-9c96-5d2d-975a-5e02b7c6b2ca"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1c3c7419-d268-56ae-a8cc-5caacce832aa",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T05:17:45.000Z",
+      "modified": "2026-12-03T05:17:45.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--bc0061d7-b169-51b8-a878-2c6b0f55d137",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -3910,6 +3932,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3d4e3e3f-260e-5525-9e7c-79f8534ca98e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T05:17:53.000Z",
+      "modified": "2026-12-03T05:17:53.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--3e6781fe-9f12-54d5-b1db-90c3729c647c",
+      "target_ref": "attack-pattern--6b03145b-7498-5541-90f0-417695744f7a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--3dcc8672-df63-5dc9-b2fa-790994f1dcde",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -4522,6 +4555,17 @@
       "relationship_type": "has",
       "source_ref": "software--5348f4ae-5f05-53fd-b163-bbab59748aae",
       "target_ref": "vulnerability--2ca5676e-b490-5d7f-b305-e75da8accb16"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4ad7ff57-173c-594b-90ff-4c12f1d18cd9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3a6112e9-ac93-5e0e-92a1-8cac55e3999c",
+      "target_ref": "vulnerability--45473eea-9af5-5911-9387-8e75398259f0"
     },
     {
       "type": "relationship",
@@ -6088,6 +6132,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6b1db33f-4252-507d-87ab-dcd5ed0e9076",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ee6d8606-e03f-5a33-9c4e-f21bd96656f8",
+      "target_ref": "vulnerability--47f69db0-f77f-5a77-8aa2-c01ebaef9ef6"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--6b22dd3c-fe63-52e0-adec-02909829bcb4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -7316,6 +7371,17 @@
       "relationship_type": "has",
       "source_ref": "software--7ea3ed62-a266-5891-820f-882125ef1111",
       "target_ref": "vulnerability--28ed15a6-b93b-59cb-bd2e-4ab179aef6bc"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--87cf0154-3872-5d33-890d-197f28e0a8be",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T05:17:53.000Z",
+      "modified": "2026-12-03T05:17:53.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--3e6781fe-9f12-54d5-b1db-90c3729c647c",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -12776,6 +12842,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--fabc90ea-cdce-5298-8558-aaabacbdb63c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--48d1c38d-48ce-5a1b-8b77-5eebe5fdb118",
+      "target_ref": "vulnerability--2577bc68-6b0b-54bb-b244-c947af2441a4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--fac738fc-34c5-5369-a46f-b1404efa4f3d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -17546,6 +17623,57 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--3e6781fe-9f12-54d5-b1db-90c3729c647c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T05:17:53.000Z",
+      "modified": "2026-12-03T05:17:53.000Z",
+      "name": "Eclipse Theia: Request-service RPC server-side request forgery (CVE-2026-10055)",
+      "description": "## Overview\n\nEclipse Theia contains a server-side request forgery (SSRF) vulnerability in its backend /services/request-service RPC. The backend lacks validation or allowlisting for attacker-supplied URLs, permitting any client connected to the standard /services messaging endpoint to initiate HTTP requests from the server. This vulnerability affects Eclipse Theia versions 1.26.0 through 1.72.x.\n\n## Attack Chain\n\nAn attacker with access to the Theia service connection can invoke the /services/request-service RPC, causing the backend to perform an HTTP request on their behalf. The backend returns the full response body, base64-encoded, to the caller. No special configuration is required to expose the affected RPC; it is reachable through the standard frontend/backend connection.\n\n## Impact\n\nA remote attacker can issue server-side HTTP requests to localhost or other backend-reachable hosts, including internal administrative interfaces, cloud instance metadata services, and internal APIs. This allows for the reading of responses from internal resources otherwise isolated from the browser network boundary, as well as probing internal network topology.\n\n## Recommendation\n\n- Update to version 1.73.0 or later.\n- If patching is not feasible, restrict network access to the Theia backend; place it behind authentication; block the /services/request-service RPC at the reverse proxy layer; or use host-level firewall rules to limit backend egress.",
+      "published": "2026-12-03T05:17:53.000Z",
+      "labels": [
+        "cve-2026-10055",
+        "ssrf"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--6b03145b-7498-5541-90f0-417695744f7a",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--3a6112e9-ac93-5e0e-92a1-8cac55e3999c",
+        "vulnerability--45473eea-9af5-5911-9387-8e75398259f0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-eclipse-theia-ssrf-ghsa-2m57-xxmh-v696",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-eclipse-theia-ssrf-ghsa-2m57-xxmh-v696/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-10055"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-2m57-xxmh-v696"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-eclipse-theia-ssrf-ghsa-2m57-xxmh-v696",
+      "x_craftedsignal_event_id": "brief-2026-12-03-eclipse-theia-ssrf-ghsa-2m57-xxmh-v696",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-eclipse-theia-ssrf-ghsa-2m57-xxmh-v696/",
+      "x_craftedsignal_activity_at": "2026-12-03T05:17:53.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.5,
+      "x_craftedsignal_epss_max": 0.00297,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--3f773968-f08a-5489-bc65-421fa2306731",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:20:38.000Z",
@@ -21280,7 +21408,7 @@
       "id": "report--656966e6-a06d-5944-8827-570edc15c6fe",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:53:11.000Z",
-      "modified": "2026-12-01T09:53:11.000Z",
+      "modified": "2026-12-03T05:18:46.000Z",
       "name": "websocket-driver: Memory exhaustion vulnerability (CVE-2026-140000)",
       "description": "## Overview\n\nwebsocket-driver is a WebSocket protocol handler that is vulnerable to a memory exhaustion issue in versions prior to 0.8.2. The issue stems from the `StreamReader.read()` method using `Buffer.slice()` for small reads, which can cause fragmented message frames to retain references to large TCP input buffer objects. In versions prior to 0.8.1, these buffers are held until the message is complete or reaches `maxLength`. Version 0.8.1 introduced a compaction process after 1,000,000 fragments, but this still allows for significant memory retention. An unauthenticated remote client can trigger this behavior to cause substantial memory inflation and potential denial of service on the server.\n\n## Impact\n\nAn unauthenticated remote attacker can cause substantial memory inflation, which may lead to a denial of service by exhausting server memory resources.\n\n## Recommendation\n\nUpgrade the `websocket-driver` library to version 0.8.2 or later to mitigate this vulnerability.",
       "published": "2026-12-01T09:53:11.000Z",
@@ -21301,21 +21429,26 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-j7r2-xppq-m353"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140000"
         }
       ],
       "confidence": 40,
       "x_craftedsignal_brief_id": "brief-2026-12-01-websocket-driver-memory-exhaustion-cve-2026-140000",
       "x_craftedsignal_event_id": "brief-2026-12-01-websocket-driver-memory-exhaustion-cve-2026-140000",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-websocket-driver-memory-exhaustion-cve-2026-140000/",
-      "x_craftedsignal_activity_at": "2026-12-01T09:53:11.000Z",
+      "x_craftedsignal_activity_at": "2026-12-03T05:18:46.000Z",
       "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00621,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -23250,6 +23383,56 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--758a435b-80a3-5195-ba4c-08f551c29e1e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T05:17:26.000Z",
+      "modified": "2026-12-03T05:17:26.000Z",
+      "name": "Trail of Bits Fickling dangerous library import bypasses (CVE-2026-14534, CVE-2026-22607)",
+      "description": "## Overview\nFickling, a Python pickling decompiler and static analyzer, fails to identify specific standard library modules as unsafe. CVE-2026-22607 identifies that versions 0.1.6 and earlier do not treat 'cProfile' as unsafe, allowing malicious pickles using 'cProfile.run()' to be classified as 'SUSPICIOUS' instead of 'OVERTLY_MALICIOUS'. CVE-2026-14534 identifies that versions prior to 0.1.11 do not block '_posixsubprocess', 'site', and 'atexit', allowing malicious pickle payloads leveraging these modules to be misclassified as 'LIKELY_SAFE'. \n\n## Impact\nIf Fickling is used as a security gate to evaluate untrusted pickle files, an attacker can bypass security checks and achieve arbitrary code execution. The impact includes potential full system compromise depending on the privileges of the deserialization process.\n\n## Recommendation\n- Upgrade Fickling to version 0.1.7 or later to address the vulnerability documented in CVE-2026-22607.\n- Upgrade Fickling to version 0.1.11 or later to address the vulnerabilities documented in CVE-2026-14534.\n- Audit all workflows utilizing Fickling as a security filter to ensure they are updated.",
+      "published": "2026-12-03T05:17:26.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--ee6d8606-e03f-5a33-9c4e-f21bd96656f8",
+        "vulnerability--47f69db0-f77f-5a77-8aa2-c01ebaef9ef6",
+        "vulnerability--a989fc65-835e-5777-9e05-0a97ab2c725c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-fickling-safety-bypass-ghsa-m6fh-58r7-x697",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-fickling-safety-bypass-ghsa-m6fh-58r7-x697/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-14534"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-22607"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-m6fh-58r7-x697"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-fickling-safety-bypass-ghsa-m6fh-58r7-x697",
+      "x_craftedsignal_event_id": "brief-2026-12-03-fickling-safety-bypass-ghsa-m6fh-58r7-x697",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-fickling-safety-bypass-ghsa-m6fh-58r7-x697/",
+      "x_craftedsignal_activity_at": "2026-12-03T05:17:26.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.00522,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -27528,7 +27711,7 @@
       "id": "report--9a2e65d9-a215-5b56-be61-4013c7c06d66",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T16:10:16.000Z",
-      "modified": "2026-12-02T16:10:16.000Z",
+      "modified": "2026-12-03T05:18:46.000Z",
       "name": "TastyIgniter: Stripe webhook signature authentication bypass (CVE-2026-69180)",
       "description": "## Overview\nTastyIgniter is an open-source online ordering, table reservation, and restaurant management system. In versions from 4.0.0 to before 4.3.1, the Stripe payment gateway webhook handler fails to perform signature verification when the webhook secret is not configured. Because the webhook secret is an optional field, an unauthenticated attacker can send a crafted payment_intent.succeeded webhook.\n\n## Impact\nAn unauthenticated attacker can mark any order as paid without making an actual payment.\n\n## Recommendation\n- Upgrade to version 4.3.1 or later to apply the patch for this issue.",
       "published": "2026-12-02T16:10:16.000Z",
@@ -27549,15 +27732,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-v7c9-gjc9-fv7g"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69180"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-02-tastyigniter-stripe-webhook-cve-2026-69180",
       "x_craftedsignal_event_id": "brief-2026-12-02-tastyigniter-stripe-webhook-cve-2026-69180",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-tastyigniter-stripe-webhook-cve-2026-69180/",
-      "x_craftedsignal_activity_at": "2026-12-02T16:10:16.000Z",
+      "x_craftedsignal_activity_at": "2026-12-03T05:18:46.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -30247,6 +30434,45 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--bc0061d7-b169-51b8-a878-2c6b0f55d137",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T05:17:45.000Z",
+      "modified": "2026-12-03T05:17:45.000Z",
+      "name": "CredSweeper GitHub Action argument injection and remote code execution",
+      "description": "## Overview\n\nThe CredSweeper GitHub Action (v1.11.6 through v1.16.0) is vulnerable to argument injection, which leads to arbitrary command execution on GitHub Actions runners. The action improperly passes user-provided input fields as raw CLI tokens to the underlying CredSweeper Python tool. By manipulating these inputs, an attacker can inject the --log_config argument to point to a malicious YAML configuration file. Because the application processes this file using logging.config.dictConfig, it triggers the instantiation of arbitrary callables specified in the configuration, such as subprocess.Popen.\n\n## Attack Chain\n\n1. Attacker identifies a CI/CD pipeline using the vulnerable CredSweeper GitHub Action.\n2. Attacker gains influence over the action inputs, typically by submitting a pull request that triggers the workflow.\n3. Attacker crafts a malicious logging configuration file and ensures it is present on the runner (e.g., as part of the repository).\n4. Attacker injects `--log_config` and the path to the malicious configuration file into the action's `error` or `hashed` input parameters.\n5. The GitHub Action runner executes the CredSweeper CLI with the injected command-line arguments.\n6. The CredSweeper tool initializes its logger using the attacker-supplied YAML configuration.\n7. The `dictConfig` function parses the configuration and invokes the malicious callable (e.g., `subprocess.Popen`), executing the attacker's command.\n\n## Impact\n\nSuccessful exploitation results in arbitrary command execution on the CI/CD runner. Attackers can leverage this to steal repository secrets, exfiltrate CI environment tokens, modify build artifacts, or conduct lateral movement from the runner.\n\n## Recommendation\n\n1. Update to CredSweeper GitHub Action version 1.17.0 or later immediately.\n2. In GitHub Action wrappers, replace generic raw argument passthrough inputs with strict boolean or allowlisted flags.\n3. Ensure that sensitive configuration-loading functionality, such as `--log_config`, is not accessible via user-controlled action inputs.",
+      "published": "2026-12-03T05:17:45.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--47b11400-cb3c-5c73-b9fb-7d2ff70fd63e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-credsweeper-injection-ghsa-q5pw-pp6j-mvfc",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-credsweeper-injection-ghsa-q5pw-pp6j-mvfc/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-q5pw-pp6j-mvfc"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-credsweeper-injection-ghsa-q5pw-pp6j-mvfc",
+      "x_craftedsignal_event_id": "brief-2026-12-03-credsweeper-injection-ghsa-q5pw-pp6j-mvfc",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-credsweeper-injection-ghsa-q5pw-pp6j-mvfc/",
+      "x_craftedsignal_activity_at": "2026-12-03T05:17:45.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--bc4c512e-2eb2-5616-ab0a-93257c9a35eb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T09:45:05.000Z",
@@ -32225,6 +32451,55 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d1fbeab6-d59a-5ed7-8889-b216dd286554",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T05:18:17.000Z",
+      "modified": "2026-12-03T05:18:17.000Z",
+      "name": "Trail of Bits fickling MLAllowlist analysis bypass (CVE-2026-14535)",
+      "description": "## Overview\n\nTrail of Bits fickling versions 0.1.4 through 0.1.11 contain a vulnerability (CVE-2026-14535) where the AnalysisContext object shares mutable state across independent analysis passes. Specifically, the UnsafeImportsML analyzer unconditionally registers shortened code representations in a shared set, which causes the subsequent MLAllowlist analyzer to falsely identify imports as already reported. This leads the MLAllowlist analyzer to skip its evaluation, effectively rendering it dead code in common analysis pipelines. As a result, standard library modules that are not explicitly denylisted may be evaluated as LIKELY_SAFE by check_safety(), allowing potentially malicious pickled payloads to be deserialized and executed by the fickling.load() API.\n\n## Impact\n\nIf an application uses fickling with the default analysis pipeline, an attacker can craft a pickled payload using standard library modules to bypass security gates. The vulnerability leads to an incorrect safety verdict of LIKELY_SAFE, permitting the deserialization of untrusted input that would otherwise be blocked.\n\n## Recommendation\n\n- Update fickling to version 0.1.12 or later to resolve the shared state management issue.\n- For applications that require an import allowlist, update calls to check_safety() to explicitly instantiate and pass the MLAllowlist analyzer in the analyzer parameter, ensuring it is configured for the specific analysis context.",
+      "published": "2026-12-03T05:18:17.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--48d1c38d-48ce-5a1b-8b77-5eebe5fdb118",
+        "vulnerability--2577bc68-6b0b-54bb-b244-c947af2441a4"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-fickling-ml-allowlist-analysis-ghsa-cffv-grgg-g429",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-fickling-ml-allowlist-analysis-ghsa-cffv-grgg-g429/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-14535"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-cffv-grgg-g429"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/trailofbits/fickling/commit/41ce7cb01edd97072994039574a2301ebb3f463d"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-fickling-ml-allowlist-analysis-ghsa-cffv-grgg-g429",
+      "x_craftedsignal_event_id": "brief-2026-12-03-fickling-ml-allowlist-analysis-ghsa-cffv-grgg-g429",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-fickling-ml-allowlist-analysis-ghsa-cffv-grgg-g429/",
+      "x_craftedsignal_activity_at": "2026-12-03T05:18:17.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.00332,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -37250,6 +37525,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--3a6112e9-ac93-5e0e-92a1-8cac55e3999c",
+      "name": "Eclipse Theia (\u003e= 1.26.0, \u003c 1.73.0)",
+      "vendor": "Eclipse Foundation"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--3b08ba4a-aace-59f1-b033-b9e970cf8e29",
       "name": "CubeWP Framework (\u003c= 1.1.33)",
       "vendor": "CubeWP"
@@ -37423,6 +37705,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--47b11400-cb3c-5c73-b9fb-7d2ff70fd63e",
+      "name": "CredSweeper (\u003e= 1.11.6, \u003c 1.17.0)",
+      "vendor": "Samsung"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--4866ff1f-6e9a-5d6a-b487-880ea6c0569a",
       "name": "Red Hat Enterprise Linux 9",
       "vendor": "Red Hat"
@@ -37433,6 +37722,13 @@
       "id": "software--48a7cd75-6029-5952-98df-c7a5ae354063",
       "name": "Linux kernel (\u003e= 5.6, \u003c 5.10.265)",
       "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--48d1c38d-48ce-5a1b-8b77-5eebe5fdb118",
+      "name": "fickling (\u003e= 0.1.4, \u003c 0.1.12)",
+      "vendor": "Trail of Bits"
     },
     {
       "type": "software",
@@ -40099,6 +40395,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--ee6d8606-e03f-5a33-9c4e-f21bd96656f8",
+      "name": "fickling",
+      "vendor": "Trail of Bits"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--eec5646d-4bfc-5c41-8d54-5e99908e167d",
       "name": "Visual Studio Code (\u003c 1.145.3)",
       "vendor": "Microsoft"
@@ -41639,6 +41942,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--2577bc68-6b0b-54bb-b244-c947af2441a4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-14535",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-14535",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-14535"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--2654bc4a-67ac-50f4-9e73-e3555741e6f3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -42647,6 +42966,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--45473eea-9af5-5911-9387-8e75398259f0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-10055",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-10055",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-10055"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--45a9bd8d-2229-5686-b9f6-95329fb17652",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -42737,6 +43072,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-91520",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91520"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--47f69db0-f77f-5a77-8aa2-c01ebaef9ef6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-22607",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-22607",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22607"
         }
       ]
     },
@@ -46321,6 +46672,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-140009",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140009"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--a989fc65-835e-5777-9e05-0a97ab2c725c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-14534",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-14534",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-14534"
         }
       ]
     },
