@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--f909d1d4-5304-571c-abb3-77f575692757",
+  "id": "bundle--eec87ccb-92bb-5dc2-b4b4-6ef42a66fb34",
   "objects": [
     {
       "type": "attack-pattern",
@@ -639,6 +639,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1572",
           "url": "https://attack.mitre.org/techniques/T1572"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a5bc0f33-ef58-5323-a61c-2016fbebf975",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Transport Agent",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1505.002",
+          "url": "https://attack.mitre.org/techniques/T1505/002"
         }
       ]
     },
@@ -5099,6 +5115,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--5da5118f-c47d-5e87-baad-3c2b9c2851f6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e37ba69c-d148-5acd-bf09-8c851f70d72b",
+      "target_ref": "vulnerability--f45d9a23-e71e-5ee1-919c-8473117ac48b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5e176401-bb1b-5e59-9492-bb81eb4df3c0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -6045,6 +6072,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--705f334e-0cb9-5125-9ab4-40f3f0c6ddb9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2a7a950e-1c53-577a-b8c4-ed6b3511f27d",
+      "target_ref": "vulnerability--cb195199-c5ef-5fb0-8737-b5e377869d67"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--706b1216-7276-5232-9b72-acee481a3915",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -6573,6 +6611,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--7b8d6cba-4b9e-5f19-a0e9-6190c8dff0f4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T00:17:12.000Z",
+      "modified": "2026-12-03T00:17:12.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--2f515bff-172c-5aff-b3b1-11e9a9552121",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--7baa32b7-b8b2-5821-8777-df77cc6a9f0c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -7086,6 +7135,17 @@
       "relationship_type": "has",
       "source_ref": "software--c880f8d1-59dd-531d-8827-3562dc5c3b1c",
       "target_ref": "vulnerability--1161faf2-1154-5980-844d-9d261fc1e758"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8a212588-a5a3-5ab6-9108-b70c54c617c9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c801c893-d359-5232-ab77-3d5eb7ab6c0e",
+      "target_ref": "vulnerability--a59bdcd7-166f-524d-8bb7-de86da665fb1"
     },
     {
       "type": "relationship",
@@ -9352,6 +9412,17 @@
       "relationship_type": "has",
       "source_ref": "software--8c0cdfea-a674-53f0-994a-163eab88c10d",
       "target_ref": "vulnerability--93994e7b-b2bd-5a67-a5db-bbb3b9e5b1aa"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--bb8b1902-1213-5bfb-a9fd-f8e417d87370",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T00:17:04.000Z",
+      "modified": "2026-12-03T00:17:04.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--f197b7d0-146b-5ba8-83a2-cff16f803667",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
     },
     {
       "type": "relationship",
@@ -11816,6 +11887,17 @@
       "relationship_type": "has",
       "source_ref": "software--d6e32892-3a6c-5ba1-bcac-1b6b34cd6319",
       "target_ref": "vulnerability--0721a6c3-7139-5f17-a669-932883607330"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f5cb50db-19aa-50b1-815e-3a16521e7be4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T00:16:55.000Z",
+      "modified": "2026-12-03T00:16:55.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--ccbd5518-4dda-5deb-be5e-beca58965545",
+      "target_ref": "attack-pattern--a5bc0f33-ef58-5323-a61c-2016fbebf975"
     },
     {
       "type": "relationship",
@@ -15523,6 +15605,55 @@
       },
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_epss_max": 0.00304,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2f515bff-172c-5aff-b3b1-11e9a9552121",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T00:17:12.000Z",
+      "modified": "2026-12-03T00:17:12.000Z",
+      "name": "Shenzhen Hugsun Technology OTT OTA Management Platform: Missing Authentication (CVE-2026-142472)",
+      "description": "## Overview\nShenzhen Hugsun Technology OTT OTA Management Platform version 2026.11 is vulnerable to a missing authentication issue located in the Administrative REST API, specifically within the /api/v1/admin/device-model-options endpoint. This vulnerability allows an unauthenticated, remote attacker to interact with the component. The vendor was notified of this vulnerability but has not provided a response or a remediation path.\n\n## Impact\nSuccessful exploitation allows an unauthenticated remote attacker to access and potentially manipulate administrative settings on the device management platform. A public proof-of-concept exploit is available, increasing the risk of unauthorized access.\n\n## Recommendation\n- Audit all internet-facing instances of the Shenzhen Hugsun Technology OTT OTA Management Platform for exposure.\n- Restrict network access to the Administrative REST API endpoint (/api/v1/admin/device-model-options) via network-level controls (e.g., firewall, VPN, or reverse proxy authentication) until an official patch is available.\n- Monitor logs for unauthorized HTTP requests directed at the /api/v1/admin/ device-model-options path.",
+      "published": "2026-12-03T00:17:12.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--e37ba69c-d148-5acd-bf09-8c851f70d72b",
+        "vulnerability--f45d9a23-e71e-5ee1-919c-8473117ac48b"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-hugsun-ota-auth-cve-2026-142472",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hugsun-ota-auth-cve-2026-142472/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142472"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=CVE-2026-142472\u0026utm_source=rss\u0026utm_medium=rss"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://vuldb.com/vuln/447919"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-hugsun-ota-auth-cve-2026-142472",
+      "x_craftedsignal_event_id": "brief-2026-12-03-hugsun-ota-auth-cve-2026-142472",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hugsun-ota-auth-cve-2026-142472/",
+      "x_craftedsignal_activity_at": "2026-12-03T00:17:12.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -30433,6 +30564,60 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--ccbd5518-4dda-5deb-be5e-beca58965545",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T00:16:55.000Z",
+      "modified": "2026-12-03T00:16:55.000Z",
+      "name": "Xboard: Path traversal arbitrary file write and RCE (CVE-2026-128457)",
+      "description": "## Overview\n\nXboard, a self-hosted Laravel panel, contains a path traversal vulnerability in the theme upload endpoint (`POST /api/v2/{secure_path}/theme/upload`) that permits arbitrary file writes. The application fails to validate the `name` field within the uploaded theme package's `config.json` file. This value is concatenated directly to the destination path, allowing an attacker to escape the intended `storage/theme/` directory.\n\n## Impact\n\n- Arbitrary file overwrite or creation across the application tree (e.g., `/www`, `.env`, `bootstrap/cache`, `resources/views`).\n- Remote Code Execution (RCE) on deployments using Nginx + PHP-FPM or the PHP built-in server by overwriting PHP files in the web root.\n- RCE on Docker/Octane deployments by overwriting Blade template files or included class files.\n- Information disclosure through credential and key access via overwritten configuration files.\n\n## Recommendation\n\n- Upgrade to a patched version or implement the suggested remediation if available from the vendor.\n- Validate the theme name in `config.json` using a regex whitelist, rejecting `.` and `..` characters.\n- Resolve the absolute target path using `realpath()` and verify the target resides within the intended directory.\n- Sanitize ZIP archive entry names before extraction to mitigate ZIP-slip attacks.\n- Restrict access to the theme upload endpoint to highly trusted administrative roles.",
+      "published": "2026-12-03T00:16:55.000Z",
+      "labels": [
+        "CVE-2026-128457",
+        "Path Traversal",
+        "RCE",
+        "Xboard"
+      ],
+      "object_refs": [
+        "attack-pattern--a5bc0f33-ef58-5323-a61c-2016fbebf975",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2a7a950e-1c53-577a-b8c4-ed6b3511f27d",
+        "vulnerability--cb195199-c5ef-5fb0-8737-b5e377869d67"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-xboard-path-traversal-cve-2026-128457",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-xboard-path-traversal-cve-2026-128457/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/cedar2025/Xboard"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=D23506FD-7969-5241-B827-2FD7E4D0BB2D"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=D23506FD-7969-5241-B827-2FD7E4D0BB2D\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-xboard-path-traversal-cve-2026-128457",
+      "x_craftedsignal_event_id": "brief-2026-12-03-xboard-path-traversal-cve-2026-128457",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-xboard-path-traversal-cve-2026-128457/",
+      "x_craftedsignal_activity_at": "2026-12-03T00:16:55.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--cd2a9e49-b7da-576b-b8e6-6ab98b4de131",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T12:59:22.000Z",
@@ -33278,6 +33463,69 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--f197b7d0-146b-5ba8-83a2-cff16f803667",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T00:17:04.000Z",
+      "modified": "2026-12-03T00:17:04.000Z",
+      "name": "node-tar: Denial of service via uncaught exception (CVE-2026-140241)",
+      "description": "## Overview\nnode-tar (versions 7.5.22 through 7.x) is vulnerable to an uncaught TypeError when automatically detecting zstd compression. On Node.js runtimes that do not natively support zstd, the `ZstdDecompress` constructor throws a synchronous exception within an asynchronous callback. Because this exception is not routed through the stream's error event, the process encounters an uncaught exception and terminates. A specially crafted file beginning with the zstd magic bytes (0x28, 0xB5, 0x2F, 0xFD) is sufficient to trigger the crash. This vulnerability is addressed in node-tar version 8.0.0.\n\n## Impact\nSuccessful exploitation causes an immediate, unauthenticated denial of service by terminating the Node.js process. The impact is most significant on environments running Node.js versions earlier than 22.15 or 23.8, which do not include native zstd bindings.\n\n## Recommendation\n- Upgrade node-tar to version 8.0.0 or later.\n- Audit applications for dependencies on node-tar, specifically those performing asynchronous file extraction or listing of untrusted user-supplied archives.\n- If patching is not immediately feasible, evaluate Node.js runtime upgrades to versions 22.15+ or 23.8+ to provide native zstd binding support, which alters the code path to a catchable error.",
+      "published": "2026-12-03T00:17:04.000Z",
+      "labels": [
+        "cve-2026-140241",
+        "denial-of-service",
+        "node-tar",
+        "node.js"
+      ],
+      "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c801c893-d359-5232-ab77-3d5eb7ab6c0e",
+        "vulnerability--a59bdcd7-166f-524d-8bb7-de86da665fb1"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-node-tar-dos-cve-2026-140241",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-node-tar-dos-cve-2026-140241/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-140241"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/isaacs/node-tar/commit/73b352e0"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/isaacs/node-tar/security/advisories/GHSA-72fp-85cc-g945"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=2AF24998-57A5-5386-A5C2-BC8C77F158BC"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=2AF24998-57A5-5386-A5C2-BC8C77F158BC\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-node-tar-dos-cve-2026-140241",
+      "x_craftedsignal_event_id": "brief-2026-12-03-node-tar-dos-cve-2026-140241",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-node-tar-dos-cve-2026-140241/",
+      "x_craftedsignal_activity_at": "2026-12-03T00:17:04.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_epss_max": 0.00774,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--f1b06fe6-0f9e-5714-b945-c530d3538081",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T11:26:09.000Z",
@@ -35164,6 +35412,13 @@
       "id": "software--2a5e0d6f-793d-5ca9-bf60-0204d25ccec7",
       "name": "BigFix Service Management (v27)",
       "vendor": "HCL"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--2a7a950e-1c53-577a-b8c4-ed6b3511f27d",
+      "name": "Xboard (commits a951640 through 935522d)",
+      "vendor": "cedar2025"
     },
     {
       "type": "software",
@@ -37469,6 +37724,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--c801c893-d359-5232-ab77-3d5eb7ab6c0e",
+      "name": "node-tar (\u003e= 7.5.22, \u003c 8.0.0)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--c833d5df-dd4a-5752-9c1b-7cb9bfe32bf9",
       "name": "Spring Cloud Gateway (\u003e= 4.2.0, \u003c 4.2.11)",
       "vendor": "Spring"
@@ -37902,6 +38163,13 @@
       "id": "software--e340cc1b-1a7a-566a-a069-ccead49ddfdf",
       "name": "Spring LDAP (\u003c 2.4.7)",
       "vendor": "Spring"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--e37ba69c-d148-5acd-bf09-8c851f70d72b",
+      "name": "OTT OTA Management Platform (2026.11)",
+      "vendor": "Shenzhen Hugsun Technology"
     },
     {
       "type": "software",
@@ -43826,6 +44094,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--a59bdcd7-166f-524d-8bb7-de86da665fb1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-140241",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-140241",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140241"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--a6cd2c24-bbe5-5350-a1d6-b796b844f1d2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -45084,6 +45368,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-137285",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137285"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--cb195199-c5ef-5fb0-8737-b5e377869d67",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-128457",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-128457",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128457"
         }
       ]
     },
@@ -46572,6 +46872,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-139637",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139637"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f45d9a23-e71e-5ee1-919c-8473117ac48b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142472",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142472",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142472"
         }
       ]
     },
