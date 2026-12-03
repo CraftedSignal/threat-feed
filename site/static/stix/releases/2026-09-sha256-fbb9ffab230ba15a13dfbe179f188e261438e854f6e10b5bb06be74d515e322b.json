@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--f27e1f20-fdbd-58f8-aadf-32c889f01468",
+  "id": "bundle--526236f5-03cc-59d5-97d9-dc817ebfbe67",
   "objects": [
     {
       "type": "attack-pattern",
@@ -7955,17 +7955,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--17c5cfe6-070b-5291-b6c5-75a14382460b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-04T11:25:15.000Z",
-      "modified": "2026-09-04T11:25:15.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--d7562474-2f28-5f99-82d1-7e72cd5bc235",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--17cfdad1-d4f7-52ce-abf5-80bf201ea4ae",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -8886,17 +8875,6 @@
       "relationship_type": "has",
       "source_ref": "software--7af597cb-3f32-5b32-a5f4-ef0f608d67c7",
       "target_ref": "vulnerability--03b36975-6a03-566b-9969-d1b38a14b472"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--1e0a6c9e-0566-5cc8-948c-ac925cfe88de",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-04T11:25:24.000Z",
-      "modified": "2026-09-06T18:47:14.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--cb3ee95e-e0ea-586d-b65a-da6b07ddd0f2",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -17224,17 +17202,6 @@
       "relationship_type": "uses",
       "source_ref": "report--b3100f6a-7833-5b23-9c06-7dc02269d090",
       "target_ref": "indicator--4dbcec54-175d-5488-ae0f-f42ffc2f4ea7"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--54059c75-384c-5ffc-9ac4-d37f9264bf12",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--6d6ada1c-9ab9-5bf2-8115-9de349ee4fd7",
-      "target_ref": "vulnerability--5a2e197e-aa0a-5d6c-af26-24a21021136b"
     },
     {
       "type": "relationship",
@@ -27762,17 +27729,6 @@
       "relationship_type": "uses",
       "source_ref": "report--fcb9e495-91ba-5b56-b1c9-961899b4843a",
       "target_ref": "attack-pattern--67193ec2-dec7-586e-a385-cc0f1baa8526"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--9b1e6a7f-b05f-5d0a-8278-9f9c0f19767d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--b131079b-3da5-5d32-ad38-6f17b7025cab",
-      "target_ref": "vulnerability--2b215262-7ea8-5562-b294-bfef29ab1bd9"
     },
     {
       "type": "relationship",
@@ -89734,56 +89690,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--cb3ee95e-e0ea-586d-b65a-da6b07ddd0f2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-04T11:25:24.000Z",
-      "modified": "2026-09-06T18:47:14.000Z",
-      "name": "Authorization Bypass in SourceCodester Class and Exam Timetabling System",
-      "description": "## Overview\n\nSourceCodester Class and Exam Timetabling System version 1.0 contains a critical missing authorization vulnerability identified as CVE-2026-85512. The flaw resides within the /admin/session.php file, where the ID argument is insufficiently validated. This vulnerability allows remote, unauthenticated attackers to bypass access controls and perform actions intended for administrative users. With exploit code currently available in the public domain, this vulnerability poses a significant risk to any organization deploying this specific version of the system. Defenders should prioritize identifying instances of this software within their environments and restricting access to administrative endpoints while awaiting a vendor patch or remediation.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated remote attackers to bypass authorization, potentially leading to unauthorized data access, system configuration changes, or full administrative compromise of the affected Class and Exam Timetabling System instance.\n\n## Recommendation\n\n- Audit network assets to identify instances of SourceCodester Class and Exam Timetabling System version 1.0.\n- Restrict access to the /admin/ directory and session.php files to trusted administrative IP addresses via firewall rules.\n- Monitor web server access logs for anomalous GET or POST requests targeting /admin/session.php containing manipulated ID parameters.\n",
-      "published": "2026-09-04T11:25:24.000Z",
-      "labels": [
-        "sql-injection",
-        "vulnerability",
-        "web-application"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--6d6ada1c-9ab9-5bf2-8115-9de349ee4fd7",
-        "vulnerability--5a2e197e-aa0a-5d6c-af26-24a21021136b"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-04-class-exam-timetabling-auth-bypass",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-class-exam-timetabling-auth-bypass/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85512"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86220"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-04-class-exam-timetabling-auth-bypass",
-      "x_craftedsignal_event_id": "brief-2026-09-04-class-exam-timetabling-auth-bypass",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-class-exam-timetabling-auth-bypass/",
-      "x_craftedsignal_activity_at": "2026-09-06T18:47:14.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.3,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--cb46a5c9-7cbb-5c25-80dd-82603aa87186",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-10T18:56:38.000Z",
@@ -92486,51 +92392,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.1,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--d7562474-2f28-5f99-82d1-7e72cd5bc235",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-04T11:25:15.000Z",
-      "modified": "2026-09-04T11:25:15.000Z",
-      "name": "SQL Injection Vulnerability in DreamMaker",
-      "description": "## Overview\n\nInterinfo's DreamMaker application contains a SQL injection vulnerability tracked as CVE-2026-85540. This flaw allows an authenticated remote attacker to supply malicious input to the application, which is then processed by the underlying database without sufficient sanitization. By injecting arbitrary SQL commands, an attacker can bypass standard application logic to read, modify, or delete sensitive information stored within the database. The vulnerability carries a CVSS v3.1 base score of 8.8, indicating a high level of impact on the confidentiality, integrity, and availability of the affected system. Given the nature of SQL injection, defenders should focus on monitoring for unusual database query patterns and unauthorized administrative operations initiated through the web application.\n\n## Impact\n\nSuccessful exploitation of this vulnerability permits authenticated users to compromise the integrity and confidentiality of the application database. Potential outcomes include the theft of sensitive business or user data, unauthorized modification of records, and the permanent deletion of database contents, leading to significant operational disruption and data loss.\n\n## Recommendation\n\n1. Coordinate with the vendor, Interinfo, to obtain the security patch or update addressing CVE-2026-85540.\n2. Implement strict input validation and parameterized queries for all database interactions within the DreamMaker environment.\n3. Review web application logs for suspicious HTTP requests containing common SQL syntax characters (e.g., UNION, SELECT, OR, --) originating from authenticated sessions.\n4. Apply the principle of least privilege to the database service account used by DreamMaker to minimize the impact of potential query injection.\n",
-      "published": "2026-09-04T11:25:15.000Z",
-      "labels": [
-        "sqli",
-        "web-vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--b131079b-3da5-5d32-ad38-6f17b7025cab",
-        "vulnerability--2b215262-7ea8-5562-b294-bfef29ab1bd9"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-04-dreammaker-sqli",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-dreammaker-sqli/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85540"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-04-dreammaker-sqli",
-      "x_craftedsignal_event_id": "brief-2026-09-04-dreammaker-sqli",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-dreammaker-sqli/",
-      "x_craftedsignal_activity_at": "2026-09-04T11:25:15.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -107683,13 +107544,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--6d6ada1c-9ab9-5bf2-8115-9de349ee4fd7",
-      "name": "Class and Exam Timetabling System (1.0)",
-      "vendor": "SourceCodester"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--6dbea029-c40c-577c-9449-07d86870a8ee",
       "name": "AWS CloudWatch"
     },
@@ -110569,13 +110423,6 @@
       "id": "software--b0edcbf7-ecf9-548c-a9ac-998e94d2750e",
       "name": "Docker Engine",
       "vendor": "Docker"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--b131079b-3da5-5d32-ad38-6f17b7025cab",
-      "name": "DreamMaker",
-      "vendor": "Interinfo"
     },
     {
       "type": "software",
@@ -117066,22 +116913,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--2b215262-7ea8-5562-b294-bfef29ab1bd9",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-85540",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-85540",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85540"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--2b298bfa-3955-58b1-87e9-0573dfb20478",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -120404,22 +120235,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-83593",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83593"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--5a2e197e-aa0a-5d6c-af26-24a21021136b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-85512",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-85512",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85512"
         }
       ]
     },
