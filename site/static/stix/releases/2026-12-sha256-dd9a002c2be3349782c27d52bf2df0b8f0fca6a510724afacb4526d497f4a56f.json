@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--94fde548-6bde-5a92-8862-2c7cee9ed9ef",
+  "id": "bundle--08b248a5-4bb5-550a-b0a4-7b0114261dc4",
   "objects": [
     {
       "type": "attack-pattern",
@@ -7546,6 +7546,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--5a156e83-e60d-5828-b17a-b873f4a27eb3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--df4111c2-a77d-5dcf-a38d-f7815ec7b7bf",
+      "target_ref": "vulnerability--f4e5b834-1ae8-52a7-a1bd-ad82721f6968"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5a2bdaa5-8251-5e01-969f-6e6cde1eea7d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -9225,6 +9236,17 @@
       "relationship_type": "has",
       "source_ref": "software--ff1eb297-ce72-52f3-8a19-2237ceaa71ef",
       "target_ref": "vulnerability--2654bc4a-67ac-50f4-9e73-e3555741e6f3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--71c560ec-0bee-561a-bdb9-883738d53262",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--267efb5e-c94c-595b-9c57-7032727c2a5b",
+      "target_ref": "vulnerability--f4e5b834-1ae8-52a7-a1bd-ad82721f6968"
     },
     {
       "type": "relationship",
@@ -25389,6 +25411,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--377ee48a-908c-5901-a6c8-caa14a1bf2c4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:41:36.000Z",
+      "modified": "2026-12-03T22:41:36.000Z",
+      "name": "Laravel: Denial-of-service via numeric validation (CVE-2026-142610)",
+      "description": "## Overview\nLaravel is vulnerable to a denial-of-service condition affecting the `multiple_of` validation rule, as well as the `gt`, `gte`, `lt`, and `lte` rules when comparing against another numeric field. The framework utilizes arbitrary-precision arithmetic to process numeric inputs without bounding exponents. An attacker can provide crafted numeric values, such as scientific notation with extreme exponents, to trigger excessive CPU and memory consumption, potentially leading to PHP memory limit exhaustion.\n\nApplications are only impacted when these rules are applied to an unbounded numeric field without a preceding `min`, `max`, or `between` rule combined with `bail`. Comparisons against literal numbers or use of `min`, `max`, `between`, and `size` validation rules remain unaffected.\n\n## Impact\nSuccessful exploitation can cause excessive memory and CPU utilization, resulting in a denial-of-service condition for the application. The CVSS 3.1 base score is 7.5 (AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H).\n\n## Recommendation\nUpgrade the Laravel framework to version 12.74.0 or 13.44.1 or later to address this vulnerability. For environments where immediate patching is not possible, review validation logic to ensure that numeric fields are bounded by rules like `min`, `max`, or `between` in conjunction with the `bail` rule.",
+      "published": "2026-12-03T22:41:36.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--267efb5e-c94c-595b-9c57-7032727c2a5b",
+        "software--df4111c2-a77d-5dcf-a38d-f7815ec7b7bf",
+        "vulnerability--f4e5b834-1ae8-52a7-a1bd-ad82721f6968"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-laravel-validation-dos-cve-2026-142610",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-laravel-validation-dos-cve-2026-142610/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142610"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142610"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-laravel-validation-dos-cve-2026-142610",
+      "x_craftedsignal_event_id": "brief-2026-12-03-laravel-validation-dos-cve-2026-142610",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-laravel-validation-dos-cve-2026-142610/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:41:36.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -57090,6 +57157,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--df4111c2-a77d-5dcf-a38d-f7815ec7b7bf",
+      "name": "Laravel (\u003e= 13.0.0, \u003c 13.44.1)",
+      "vendor": "Laravel"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--df4a8de6-1e5f-5a93-8a51-e69c21ee9d79",
       "name": "UVA",
       "vendor": "Honeywell International Inc."
@@ -70080,6 +70154,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-140395",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140395"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f4e5b834-1ae8-52a7-a1bd-ad82721f6968",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142610",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142610",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142610"
         }
       ]
     },
