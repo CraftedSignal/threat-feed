@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--9716b4aa-33db-57d5-875b-f5ba4b178f97",
+  "id": "bundle--3fd06ee8-25c0-5213-bfa9-287ab5d3d430",
   "objects": [
     {
       "type": "attack-pattern",
@@ -75297,6 +75297,17 @@
       "relationship_type": "has",
       "source_ref": "software--ebd64342-42fa-5766-8905-64a92aae4491",
       "target_ref": "vulnerability--ee089d5f-493d-583e-bbf2-9d46effa9c6d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9214f699-ebb7-53a9-a935-211955922bcc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f963afde-2c6d-5248-8701-c6bf6ffcc4b5",
+      "target_ref": "vulnerability--9804d1a0-196d-5bba-a73e-6689238027fc"
     },
     {
       "type": "relationship",
@@ -337705,13 +337716,14 @@
       "id": "report--f1dfde12-2f63-5fc3-95a1-65e94280444e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T13:55:54.000Z",
-      "modified": "2026-12-03T13:55:54.000Z",
+      "modified": "2026-12-03T22:43:36.000Z",
       "name": "SaltStack Salt: Multiple vulnerabilities",
       "description": "## Overview\n\nThe BSI has published a security advisory regarding multiple vulnerabilities in SaltStack Salt. These vulnerabilities may allow a remote attacker to manipulate files, perform a denial of service attack, disclose information, bypass security controls, and execute arbitrary code.\n\n## Recommendation\n\nMonitor official SaltStack security advisories for patches or remediation guidance. Perform an inventory of all systems running SaltStack Salt and evaluate the exposure of the management interface. Ensure that systems are running the latest version of Salt and restrict access to the Salt master service to authorized networks only.",
       "published": "2026-12-03T13:55:54.000Z",
       "object_refs": [
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--f963afde-2c6d-5248-8701-c6bf6ffcc4b5"
+        "software--f963afde-2c6d-5248-8701-c6bf6ffcc4b5",
+        "vulnerability--9804d1a0-196d-5bba-a73e-6689238027fc"
       ],
       "external_references": [
         {
@@ -337721,21 +337733,26 @@
         },
         {
           "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47806"
+        },
+        {
+          "source_name": "reference",
           "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4932"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-03-saltstack-vulnerabilities",
       "x_craftedsignal_event_id": "brief-2026-12-03-saltstack-vulnerabilities",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-saltstack-vulnerabilities/",
-      "x_craftedsignal_activity_at": "2026-12-03T13:55:54.000Z",
+      "x_craftedsignal_activity_at": "2026-12-03T22:43:36.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_kev_status": "unknown"
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -432099,6 +432116,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-125211",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125211"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--9804d1a0-196d-5bba-a73e-6689238027fc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-47806",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-47806",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47806"
         }
       ]
     },
