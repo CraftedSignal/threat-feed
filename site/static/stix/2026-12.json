@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--0827d5fe-bb25-5829-acda-05d09e3d5d9b",
+  "id": "bundle--7a6d5ffb-d70b-5eff-a669-bee60f5d26f2",
   "objects": [
     {
       "type": "attack-pattern",
@@ -79,6 +79,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1070.003",
           "url": "https://attack.mitre.org/techniques/T1070/003"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--06c109c8-8e07-5b04-b7b8-bf0681292f05",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Adversary-in-the-Middle",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1557",
+          "url": "https://attack.mitre.org/techniques/T1557"
         }
       ]
     },
@@ -3893,6 +3909,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--2d664560-86b6-5019-97b4-29756f9e43c7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T01:26:38.000Z",
+      "modified": "2026-12-03T13:58:29.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--759b14c8-49bb-512c-9f9d-9514ea2e5aa3",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--2dd8ddf0-caea-54be-9c96-afd948ed1095",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -6731,6 +6758,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--645e7bd2-e12d-5959-baef-86b56fd6cad0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--49ed18d2-91c7-51d0-b827-b4def6737ba0",
+      "target_ref": "vulnerability--885573e3-451d-501a-bada-79e81507d9e9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--647bdbaa-ec1d-5a02-a696-54ea2fbfb4e3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -8223,6 +8261,17 @@
       "relationship_type": "has",
       "source_ref": "software--3368f724-7f44-5de1-a916-146747977b66",
       "target_ref": "vulnerability--ee5202fa-ff14-5a67-af2b-4cd36b9168cd"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7e808e78-a7bd-56df-aa10-e0f964b8d95d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T13:57:42.000Z",
+      "modified": "2026-12-03T13:57:42.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--3348e6b6-cec3-56b8-92a6-cbb9edbded8a",
+      "target_ref": "attack-pattern--06c109c8-8e07-5b04-b7b8-bf0681292f05"
     },
     {
       "type": "relationship",
@@ -13422,7 +13471,7 @@
       "id": "relationship--d9ba136e-de4c-527a-aa0b-3f89cb89fcdb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T01:26:38.000Z",
-      "modified": "2026-12-03T01:26:38.000Z",
+      "modified": "2026-12-03T13:58:29.000Z",
       "relationship_type": "uses",
       "source_ref": "report--759b14c8-49bb-512c-9f9d-9514ea2e5aa3",
       "target_ref": "attack-pattern--6321d9e8-1495-5cee-9dc7-66574584ff1b"
@@ -15696,6 +15745,46 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--00750ff1-01de-5562-9399-49f3abdfd402",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T13:56:04.000Z",
+      "modified": "2026-12-03T13:56:04.000Z",
+      "name": "MongoDB Drivers and Libraries: Multiple security vulnerabilities",
+      "description": "## Overview\n\nThe BSI has reported the existence of multiple vulnerabilities affecting various MongoDB drivers, libraries, and integration components. Exploitation of these flaws may enable a remote or local attacker to bypass security measures, manipulate or disclose sensitive information, or cause the application to crash, resulting in a denial-of-service condition.\n\nSpecific CVE identifiers and product versions were not disclosed in the initial advisory. Users and administrators are advised to monitor official MongoDB security channels for patch availability and specific component guidance.\n\n## Recommendation\n\n- Inventory all applications and services utilizing MongoDB drivers or integration libraries.\n- Monitor the official MongoDB security advisory page (https://www.mongodb.com/security) for updates related to these components.\n- Apply patches as soon as they are released by MongoDB for the identified affected libraries.",
+      "published": "2026-12-03T13:56:04.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--80ad294e-8284-51eb-9b87-21152f0595fc",
+        "software--e25d01ae-146d-5a92-bfb8-9b256484bd8d",
+        "software--fc5e5054-de75-5db6-8ee9-2f96e0c32ac7"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-mongodb-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mongodb-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4819"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-mongodb-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-03-mongodb-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mongodb-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-03T13:56:04.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--00ab0e0d-6fa1-53d5-a684-c71f53f40292",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T05:31:02.000Z",
@@ -17406,6 +17495,44 @@
       },
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--12bae882-c1a5-5572-baae-94c0d4854229",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T13:57:01.000Z",
+      "modified": "2026-12-03T13:57:01.000Z",
+      "name": "win.rar WinRAR: Multiple remote code execution vulnerabilities",
+      "description": "## Overview\n\nMultiple vulnerabilities in WinRAR have been identified that allow a remote, anonymous attacker to execute arbitrary code on an affected system. As of this advisory, specific CVE identifiers and technical exploitation details remain undisclosed.\n\n## Recommendation\n\nMonitor official vendor communications from win.rar for patch availability and security updates. Evaluate the current version of WinRAR installed within the environment and prepare for an immediate upgrade once a fixed version is released.",
+      "published": "2026-12-03T13:57:01.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--bc320a6e-7ee3-58f2-aa80-080f3fcf1a79"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-winrar-code-execution",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-winrar-code-execution/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-2093"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-winrar-code-execution",
+      "x_craftedsignal_event_id": "brief-2026-12-03-winrar-code-execution",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-winrar-code-execution/",
+      "x_craftedsignal_activity_at": "2026-12-03T13:57:01.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -20365,6 +20492,45 @@
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ansible-info-disclosure/",
       "x_craftedsignal_activity_at": "2026-12-02T11:22:07.000Z",
       "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3348e6b6-cec3-56b8-92a6-cbb9edbded8a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T13:57:42.000Z",
+      "modified": "2026-12-03T13:57:42.000Z",
+      "name": "Pidgin: Man-in-the-middle vulnerability",
+      "description": "## Overview\n\nA vulnerability in the Pidgin instant messaging client enables an attacker to conduct a man-in-the-middle (MitM) attack. An attacker located in the network path between the client and the server may intercept or modify communications.\n\n## Recommendation\n\n- Monitor official Pidgin security channels for patch releases and version updates.\n- Ensure users operate the client on secure, trusted networks whenever possible until a fix is available.",
+      "published": "2026-12-03T13:57:42.000Z",
+      "object_refs": [
+        "attack-pattern--06c109c8-8e07-5b04-b7b8-bf0681292f05",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a36d9725-77a1-5479-872d-b2778fbf5c05"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-pidgin-mitm",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-pidgin-mitm/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-0121"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-pidgin-mitm",
+      "x_craftedsignal_event_id": "brief-2026-12-03-pidgin-mitm",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-pidgin-mitm/",
+      "x_craftedsignal_activity_at": "2026-12-03T13:57:42.000Z",
+      "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -27670,15 +27836,17 @@
       "id": "report--759b14c8-49bb-512c-9f9d-9514ea2e5aa3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T01:26:38.000Z",
-      "modified": "2026-12-03T01:26:38.000Z",
+      "modified": "2026-12-03T13:58:29.000Z",
       "name": "Laravel: JSON request resource exhaustion denial-of-service (CVE-2026-142612)",
       "description": "## Overview\nLaravel contains a vulnerability where a specially crafted JSON request can lead to excessive CPU and memory consumption. An unauthenticated attacker can send a small number of these requests simultaneously to exhaust available PHP workers, resulting in a denial-of-service condition for the application. This issue is fixed in versions 13.38.0 and 12.74.0.\n\n## Impact\nSuccessful exploitation results in service unavailability, as the application cannot process legitimate requests once all PHP workers are exhausted.\n\n## Recommendation\n- Upgrade Laravel framework to version 13.38.0 or 12.74.0 to remediate this vulnerability.\n- If patching is not immediately feasible, monitor web server logs for a surge in high-latency or high-resource-consuming requests associated with JSON-heavy endpoints.",
       "published": "2026-12-03T01:26:38.000Z",
       "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
         "attack-pattern--6321d9e8-1495-5cee-9dc7-66574584ff1b",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--0872cdcc-12ce-5e2d-9651-eeb130a2c647",
         "software--267efb5e-c94c-595b-9c57-7032727c2a5b",
+        "software--49ed18d2-91c7-51d0-b827-b4def6737ba0",
         "vulnerability--885573e3-451d-501a-bada-79e81507d9e9"
       ],
       "external_references": [
@@ -27694,15 +27862,23 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142612"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4736"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4792"
         }
       ],
-      "confidence": 40,
+      "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-12-03-laravel-denial-of-service-cve-2026-142612",
       "x_craftedsignal_event_id": "brief-2026-12-03-laravel-denial-of-service-cve-2026-142612",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-laravel-denial-of-service-cve-2026-142612/",
-      "x_craftedsignal_activity_at": "2026-12-03T01:26:38.000Z",
-      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_activity_at": "2026-12-03T13:58:29.000Z",
+      "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -30714,6 +30890,44 @@
       },
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8bce9da9-d93d-5124-8681-ea5054a7342a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T13:57:06.000Z",
+      "modified": "2026-12-03T13:57:06.000Z",
+      "name": "Red Hat Single Sign-On: Cross-Site Scripting and Denial-of-Service vulnerabilities",
+      "description": "## Overview\n\nRed Hat Single Sign-On contains multiple vulnerabilities that may be exploited by a remote, unauthenticated attacker. Successful exploitation can lead to Cross-Site Scripting (XSS) or Denial-of-Service (DoS) conditions.\n\n## Recommendation\n\nMonitor the official Red Hat security advisory portal for the specific release versions associated with this notice. Identify all instances of Red Hat Single Sign-On in your environment and prepare to apply patches as soon as the vendor provides the specific remediation instructions and corrected versions.",
+      "published": "2026-12-03T13:57:06.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--90fbc38d-a475-569b-8e9e-9fefcebd896c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-red-hat-sso-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-red-hat-sso-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-1584"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-red-hat-sso-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-03-red-hat-sso-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-red-hat-sso-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-03T13:57:06.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -40710,6 +40924,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--f1dfde12-2f63-5fc3-95a1-65e94280444e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T13:55:54.000Z",
+      "modified": "2026-12-03T13:55:54.000Z",
+      "name": "SaltStack Salt: Multiple vulnerabilities",
+      "description": "## Overview\n\nThe BSI has published a security advisory regarding multiple vulnerabilities in SaltStack Salt. These vulnerabilities may allow a remote attacker to manipulate files, perform a denial of service attack, disclose information, bypass security controls, and execute arbitrary code.\n\n## Recommendation\n\nMonitor official SaltStack security advisories for patches or remediation guidance. Perform an inventory of all systems running SaltStack Salt and evaluate the exposure of the management interface. Ensure that systems are running the latest version of Salt and restrict access to the Salt master service to authorized networks only.",
+      "published": "2026-12-03T13:55:54.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f963afde-2c6d-5248-8701-c6bf6ffcc4b5"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-saltstack-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-saltstack-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4932"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-saltstack-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-03-saltstack-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-saltstack-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-03T13:55:54.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--f221e48c-06b4-59fe-9813-3f3d431c577d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:52:49.000Z",
@@ -43549,6 +43801,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--49ed18d2-91c7-51d0-b827-b4def6737ba0",
+      "name": "Laravel",
+      "vendor": "Laravel"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--49ef3a96-40b3-59f9-bd1f-5b0778390534",
       "name": "bacnet-stack (\u003c 1.4.6)",
       "vendor": "bacnet-stack"
@@ -44566,6 +44825,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--80ad294e-8284-51eb-9b87-21152f0595fc",
+      "name": "MongoDB Integrations",
+      "vendor": "MongoDB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--814dbef4-afca-5c87-acbc-fcc0ba90e3f9",
       "name": "Linux Kernel (version 6.13)",
       "vendor": "Linux"
@@ -44899,6 +45165,13 @@
       "id": "software--90e4b10a-6f32-50db-abbe-c4b22826ba05",
       "name": "jackson-dataformat-avro (3.0.0-3.1.7)",
       "vendor": "FasterXML"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--90fbc38d-a475-569b-8e9e-9fefcebd896c",
+      "name": "Red Hat Single Sign-On",
+      "vendor": "Red Hat"
     },
     {
       "type": "software",
@@ -45372,6 +45645,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--a36d9725-77a1-5479-872d-b2778fbf5c05",
+      "name": "Pidgin",
+      "vendor": "Pidgin"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--a37cdad9-b91e-5e9e-8de1-e234c72ddb4a",
       "name": "CN100 (520.2 through 520.2 TCU11, 530 through 530 TCU6)",
       "vendor": "Honeywell International Inc."
@@ -45837,6 +46117,13 @@
       "id": "software--bb43e12d-8345-5f0f-b75f-d7cf4b0c6f24",
       "name": "Spring Boot (\u003e= 4.1.0, \u003c 4.1.2.1)",
       "vendor": "Spring"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--bc320a6e-7ee3-58f2-aa80-080f3fcf1a79",
+      "name": "WinRAR",
+      "vendor": "win.rar"
     },
     {
       "type": "software",
@@ -46572,6 +46859,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--e25d01ae-146d-5a92-bfb8-9b256484bd8d",
+      "name": "MongoDB Libraries",
+      "vendor": "MongoDB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--e2b5646e-b488-50fe-bd79-8ffd4e160216",
       "name": "Splunk Enterprise"
     },
@@ -47030,6 +47324,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--f963afde-2c6d-5248-8701-c6bf6ffcc4b5",
+      "name": "Salt",
+      "vendor": "SaltStack"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--fa10c71b-c7c8-5899-adfe-cb3af64fe768",
       "name": "node-cross-spawn (\u003c 6.0.8)",
       "vendor": "moxystudio"
@@ -47074,6 +47375,13 @@
       "id": "software--fc29a121-d341-508c-93bb-8b0dc49bfb6a",
       "name": "Simple Donation For Woo Lite (\u003c 1.0.1)",
       "vendor": "I Thirteen Web Solution"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--fc5e5054-de75-5db6-8ee9-2f96e0c32ac7",
+      "name": "MongoDB Drivers",
+      "vendor": "MongoDB"
     },
     {
       "type": "software",

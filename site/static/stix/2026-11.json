@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--8382ec2c-9a97-58bb-a71f-21e3f6527cfa",
+  "id": "bundle--0c29b9b8-4a92-5983-952c-b229454b5330",
   "objects": [
     {
       "type": "attack-pattern",
@@ -40803,6 +40803,17 @@
       "relationship_type": "uses",
       "source_ref": "report--28cd85d5-26e3-5796-8160-e9233168ff3b",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2cae84c6-efcf-5d22-b4aa-fac15942c41f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ad7ef0e1-afe4-5bf5-b3d5-625b426be0dd",
+      "target_ref": "vulnerability--24092d95-4576-523f-8b30-4e928ca64a65"
     },
     {
       "type": "relationship",
@@ -91462,6 +91473,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--75c0f948-e2f2-555c-be91-e5566d7c2264",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c9ab29d6-febd-5b6f-b890-c3e0ac61d35c",
+      "target_ref": "vulnerability--cea6936d-3761-599c-a76e-0f015ebca65d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--75c19299-f444-5ade-bb62-e225f42d1986",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-23T09:10:17.000Z",
@@ -97119,7 +97141,7 @@
       "id": "relationship--7d1ab46b-7ff9-5bd9-b4b9-77ede08f3c4d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T19:06:57.000Z",
-      "modified": "2026-11-26T19:06:57.000Z",
+      "modified": "2026-12-03T13:58:29.000Z",
       "relationship_type": "uses",
       "source_ref": "report--dd28559e-34d6-5e2b-83de-481e68f4e401",
       "target_ref": "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653"
@@ -97882,6 +97904,17 @@
       "relationship_type": "has",
       "source_ref": "software--3bc07276-85ba-5a70-b9c1-d883f0504cd9",
       "target_ref": "vulnerability--35ebd5a2-3c1e-52b6-9636-7717a4a2890e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7e428adb-6c32-5722-a175-a3f316efc689",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a1430d02-e2a8-5764-9f4c-f8f7d62338e5",
+      "target_ref": "vulnerability--e65ccf2d-9413-543b-9b85-071789b4b90d"
     },
     {
       "type": "relationship",
@@ -151382,7 +151415,7 @@
       "id": "relationship--cadeced9-bae1-58e2-8346-50db80ba519c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T20:56:46.000Z",
-      "modified": "2026-11-26T20:56:46.000Z",
+      "modified": "2026-12-03T13:58:29.000Z",
       "relationship_type": "uses",
       "source_ref": "report--a4abf020-c39b-54d1-933c-1566d938aaad",
       "target_ref": "attack-pattern--da9f21b3-a4eb-5207-a56d-5c817f7f9765"
@@ -221841,7 +221874,7 @@
       "id": "report--2d47c8b3-7558-5da7-aa41-110ee9fcfe97",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T18:49:49.000Z",
-      "modified": "2026-11-26T18:49:49.000Z",
+      "modified": "2026-12-03T13:58:29.000Z",
       "name": "OpenProject: Externally controlled method selection vulnerability (CVE-2026-136632)",
       "description": "## Overview\nOpenProject versions 17.2.0 through 17.9.6 contain an externally controlled method selection vulnerability in the InplaceEditFieldsController. The issue arises from an unvalidated 'attribute' parameter, which permits authenticated users with project viewing permissions to invoke unauthorized methods, including the 'destroy' action, leading to potential project deletion and unauthorized access to restricted data.\n\n## Impact\nSuccessful exploitation allows an authenticated user to delete projects, subprojects, or access sensitive data that should otherwise be restricted based on their privilege level. The vulnerability carries a CVSS v3.1 base score of 8.3.\n\n## Recommendation\nUpgrade OpenProject to the earliest available fixed version based on the current installation branch:\n- For branch 17.2.x, upgrade to 17.5.2 or later.\n- For branch 17.6.x, upgrade to 17.6.1 or later.\n- For branch 17.7.x, upgrade to 17.7.3 or later.\n- For branch 17.8.x, upgrade to 17.8.2 or later.\n- For branch 17.9.x, upgrade to 17.9.7 or later.",
       "published": "2026-11-26T18:49:49.000Z",
@@ -221850,6 +221883,7 @@
         "software--4cc0b510-bfea-520e-9806-66f5f4b08194",
         "software--4cec181b-6a61-531f-9835-bec1b1ab32e0",
         "software--a189efba-3d08-5a0c-b0b1-c9263486db5c",
+        "software--c9ab29d6-febd-5b6f-b890-c3e0ac61d35c",
         "software--da211223-bad1-5266-99e9-8ed503f69c8b",
         "software--dffae5e0-e09a-5357-a945-6dddb1449816",
         "vulnerability--cea6936d-3761-599c-a76e-0f015ebca65d"
@@ -221867,14 +221901,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136632"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4981"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-26-openproject-method-selection-cve-2026-136632",
       "x_craftedsignal_event_id": "brief-2026-11-26-openproject-method-selection-cve-2026-136632",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-openproject-method-selection-cve-2026-136632/",
-      "x_craftedsignal_activity_at": "2026-11-26T18:49:49.000Z",
+      "x_craftedsignal_activity_at": "2026-12-03T13:58:29.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -320531,7 +320569,7 @@
       "id": "report--a4abf020-c39b-54d1-933c-1566d938aaad",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T20:56:46.000Z",
-      "modified": "2026-11-26T20:56:46.000Z",
+      "modified": "2026-12-03T13:58:29.000Z",
       "name": "Red Hat Satellite: Personal access token arithmetic overflow (CVE-2023-4320)",
       "description": "## Overview\n\nRed Hat Satellite contains an arithmetic overflow vulnerability triggered during the creation of a new personal access token. An authenticated attacker can leverage this flaw to generate tokens that do not expire, potentially allowing for persistent, unauthorized access to the system.\n\n## Impact\n\nExploitation of this vulnerability permits the creation of personal access tokens with an indefinite validity period. This compromises the integrity of the affected system by bypassing session expiration controls, as detailed in CWE-613.\n\n## Recommendation\n\nInventory all instances of Red Hat Satellite within the environment. Consult the Red Hat CVE database for specific version impact and remediation guidance, as Red Hat often backports fixes to older package versions to maintain stability without rebasing. Utilize approved vulnerability scanners certified by the Red Hat Vulnerability Scanner Certification program to identify affected installations.",
       "published": "2026-11-26T20:56:46.000Z",
@@ -320543,6 +320581,7 @@
         "attack-pattern--da9f21b3-a4eb-5207-a56d-5c817f7f9765",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--0fded5cb-b2a5-594b-a4d5-e02f4e69b6e3",
+        "software--a1430d02-e2a8-5764-9f4c-f8f7d62338e5",
         "vulnerability--e65ccf2d-9413-543b-9b85-071789b4b90d"
       ],
       "external_references": [
@@ -320558,14 +320597,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-4320"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-1143"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-26-satellite-arithmetic-overflow-cve-2023-4320",
       "x_craftedsignal_event_id": "brief-2026-11-26-satellite-arithmetic-overflow-cve-2023-4320",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-satellite-arithmetic-overflow-cve-2023-4320/",
-      "x_craftedsignal_activity_at": "2026-11-26T20:56:46.000Z",
+      "x_craftedsignal_activity_at": "2026-12-03T13:58:29.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -342633,7 +342676,7 @@
       "id": "report--c2a2fdc2-951e-5b85-9fc2-33376526395d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T21:47:21.000Z",
-      "modified": "2026-11-26T21:47:21.000Z",
+      "modified": "2026-12-03T13:58:29.000Z",
       "name": "Oracle Fusion Middleware: Multiple vulnerabilities",
       "description": "## Overview\n\nOracle has disclosed the existence of multiple vulnerabilities affecting its Fusion Middleware platform. These vulnerabilities can be exploited by remote attackers who are either anonymous or authenticated to the system. Successful exploitation may lead to a compromise of confidentiality, integrity, and availability of the affected system.\n\n## Recommendation\n\nIdentify all instances of Oracle Fusion Middleware within your environment and monitor the official Oracle security advisory portal for upcoming patch releases and further technical details concerning these vulnerabilities.",
       "published": "2026-11-26T21:47:21.000Z",
@@ -342649,15 +342692,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-0899"
+        },
+        {
+          "source_name": "reference",
           "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1203"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-26-oracle-fusion-vulnerabilities",
       "x_craftedsignal_event_id": "brief-2026-11-26-oracle-fusion-vulnerabilities",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-oracle-fusion-vulnerabilities/",
-      "x_craftedsignal_activity_at": "2026-11-26T21:47:21.000Z",
+      "x_craftedsignal_activity_at": "2026-12-03T13:58:29.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -364708,7 +364755,7 @@
       "id": "report--dd28559e-34d6-5e2b-83de-481e68f4e401",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T19:06:57.000Z",
-      "modified": "2026-11-26T19:06:57.000Z",
+      "modified": "2026-12-03T13:58:29.000Z",
       "name": "m2crypto: TLS RSA key exchange decryption flaw (CVE-2023-50781)",
       "description": "## Overview\n\nA flaw in the m2crypto library (CVE-2023-50781) impacts TLS servers that utilize RSA key exchanges. An attacker can perform cryptanalytic attacks on intercepted TLS traffic to decrypt the data, potentially leading to the exposure of confidential or sensitive information. The issue carries a CVSS base score of 7.5.\n\n## Impact\n\nSuccessful exploitation allows a remote attacker to decrypt captured messages in TLS servers that use RSA key exchanges. This exposes encrypted traffic, which may include sensitive data, credentials, or session tokens.\n\n## Recommendation\n\n- Inventory all applications and services utilizing the m2crypto library.\n- Review vendor-specific advisories for Red Hat Enterprise Linux 6, 7, and Red Hat Update Infrastructure 4 to identify if patches or configuration mitigations are available.\n- Transition from RSA key exchange mechanisms to modern Forward Secrecy (FS) ciphers (e.g., ECDHE) in your TLS server configurations to mitigate the risk of retrospective decryption if an RSA private key is compromised or the exchange is vulnerable to specific cryptanalytic flaws.\n- Monitor network traffic for suspicious TLS negotiation patterns or unexpected increases in volume from untrusted sources targeting critical TLS-enabled services.",
       "published": "2026-11-26T19:06:57.000Z",
@@ -364717,6 +364764,7 @@
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--2da2ff4d-ad70-5b36-befd-d9eab47fe3ad",
         "software--8f2d2f0e-1a64-533a-a994-9f09937d1c33",
+        "software--ad7ef0e1-afe4-5bf5-b3d5-625b426be0dd",
         "software--eca65687-9ad2-53f5-8916-b9477b8e54a9",
         "software--f31220a9-ed3e-519a-a6c7-06356e3d68d7",
         "vulnerability--24092d95-4576-523f-8b30-4e928ca64a65"
@@ -364734,14 +364782,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-50781"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-2922"
         }
       ],
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-11-26-m2crypto-tls-decryption-cve-2023-50781",
       "x_craftedsignal_event_id": "brief-2026-11-26-m2crypto-tls-decryption-cve-2023-50781",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-m2crypto-tls-decryption-cve-2023-50781/",
-      "x_craftedsignal_activity_at": "2026-11-26T19:06:57.000Z",
+      "x_craftedsignal_activity_at": "2026-12-03T13:58:29.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -412036,6 +412088,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--a1430d02-e2a8-5764-9f4c-f8f7d62338e5",
+      "name": "Satellite",
+      "vendor": "Red Hat"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--a14ba777-0d21-5b13-9231-585c1292ad4c",
       "name": "Enterprise Sonic Distribution (\u003c 4.6.1)",
       "vendor": "Dell"
@@ -413595,6 +413654,12 @@
       "id": "software--ad7c57bf-d6b0-5087-a842-8602469d5d45",
       "name": "SIMATIC Management Agent (\u003c V9.1 SP1 Upd8)",
       "vendor": "Siemens"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--ad7ef0e1-afe4-5bf5-b3d5-625b426be0dd",
+      "name": "Enterprise Linux"
     },
     {
       "type": "software",
@@ -417296,6 +417361,13 @@
       "id": "software--c9a8d5ca-2ea4-594b-b79c-629243354d21",
       "name": "EOS (4.35.x \u003c 4.35.7M)",
       "vendor": "Arista"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--c9ab29d6-febd-5b6f-b890-c3e0ac61d35c",
+      "name": "OpenProject",
+      "vendor": "OpenProject"
     },
     {
       "type": "software",
