@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 4
-activity_at: "2026-12-03T20:25:55Z"
+revision: 5
+activity_at: "2026-12-03T20:35:26Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -38,6 +38,19 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-102232
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-69370
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-70049
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-78439
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-81955
+  - revision: 5
+    at: "2026-12-03T20:35:26Z"
+    checksum: sha256:9e583cc8a543cdc2b431f8f1d53aac3de5cb47b7b91ce2c6b69f8119a88c82c1
+    summary: added CVE-2026-102232 +4
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-102232
       - https://nvd.nist.gov/vuln/detail/CVE-2026-69370
@@ -149,6 +162,7 @@ cves:
     epss: 0.00877
     kev_status: "false"
   - id: CVE-2026-70049
+    product: Configuration Manager
     cvss: 8
     epss: 0.02657
     kev_status: "false"
@@ -170,7 +184,7 @@ updates:
 
 ## Overview
 
-This roundup covers 6 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 8.8. None are reported as actively exploited at the time of release. The issues affect 365 Apps, 365 Copilot, Azure Data Explorer plugin, Mono, Visual Studio Code.
+This roundup covers 7 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 8.8. None are reported as actively exploited at the time of release. The issues affect 365 Apps, 365 Copilot, Azure Data Explorer plugin, Configuration Manager, Mono, Visual Studio Code.
 
 ## Summary
 
@@ -182,6 +196,7 @@ This roundup covers 6 Microsoft security vulnerabilities. CVSS base scores range
 | [CVE-2026-81955](#cve-2026-81955) | 365 Apps | High | 8.8 | 0.84% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-81955) (authoritative) |
 | [CVE-2026-102232](#cve-2026-102232) | Visual Studio Code | High | 7.0 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-102232) (authoritative) |
 | [CVE-2026-69370](#cve-2026-69370) | Visual Studio Code | High | 8.8 | 0.88% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69370) (authoritative) |
+| [CVE-2026-70049](#cve-2026-70049) | Configuration Manager | High | 8.0 | 2.66% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70049) (authoritative) |
 
 
 ## By product
@@ -260,3 +275,12 @@ Affected products:
 - Visual Studio Code
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-69370
+
+## CVE-2026-70049
+
+CVE-2026-70049 describes an SQL injection vulnerability in Microsoft Configuration Manager that allows an authorized attacker on an adjacent network to achieve privilege escalation.
+
+Affected products:
+- Configuration Manager
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-70049
