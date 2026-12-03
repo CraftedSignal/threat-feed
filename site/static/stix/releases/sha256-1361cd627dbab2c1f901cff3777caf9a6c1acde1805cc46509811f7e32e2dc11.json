@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--5f9bae2c-62d3-5ea1-a0b5-515df37b0ef4",
+  "id": "bundle--e698b650-5e88-5b52-9cff-2878536dc183",
   "objects": [
     {
       "type": "attack-pattern",
@@ -24200,17 +24200,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--213f11a8-4667-55f1-90d9-9cfcc8053c52",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--64b02788-6874-5ea6-8d2d-c5fa058b2733",
-      "target_ref": "vulnerability--5301c98a-a5ac-5cc5-8aa7-2055c1ed4175"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--21446531-9fae-5eaa-8b5a-e7554e770997",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T23:30:43.000Z",
@@ -31027,17 +31016,6 @@
       "relationship_type": "uses",
       "source_ref": "report--cb4aef11-fd61-534b-a147-6ba29a4a42d5",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--2fcdfe26-4867-5bd1-a319-b98567ff6598",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--3139f731-4931-5320-80df-442d8b45d50a",
-      "target_ref": "vulnerability--5301c98a-a5ac-5cc5-8aa7-2055c1ed4175"
     },
     {
       "type": "relationship",
@@ -40674,17 +40652,6 @@
       "relationship_type": "has",
       "source_ref": "software--ac13bdc6-b83f-526c-ac36-26041c7fb8de",
       "target_ref": "vulnerability--aa971226-261f-507b-9b2a-2111299272ab"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--46cde8c8-f13c-5cdf-959b-295855c5149c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--38bc149e-62ed-5fdc-b034-5ff59c5c407f",
-      "target_ref": "vulnerability--5301c98a-a5ac-5cc5-8aa7-2055c1ed4175"
     },
     {
       "type": "relationship",
@@ -144215,6 +144182,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--17b3ed3d-358c-51e5-afb5-260ff256364a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T13:54:06.000Z",
+      "modified": "2026-12-03T13:54:06.000Z",
+      "name": "TeamViewer: Multiple vulnerabilities",
+      "description": "## Overview\n\nMultiple vulnerabilities have been identified in TeamViewer. Successful exploitation of these vulnerabilities allows an attacker to perform several actions, including:\n\n- Gaining administrator privileges.\n- Executing arbitrary code in the context of the current user.\n- Manipulating files.\n- Information disclosure.\n- Triggering a denial-of-service (DoS) condition.\n\n## Recommendation\n\n- Monitor the official TeamViewer security portal for specific version updates and patch releases.\n- Identify and inventory all instances of TeamViewer across the enterprise to ensure readiness for remediation once updates are available.\n- Apply security updates immediately upon release by the vendor.",
+      "published": "2026-12-03T13:54:06.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--618a0d7a-81aa-5d8a-96a6-043f55017e07"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-teamviewer-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-teamviewer-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4982"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-teamviewer-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-03-teamviewer-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-teamviewer-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-03T13:54:06.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--17c18881-7d99-5b90-8858-14753b8e7017",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T20:26:35.000Z",
@@ -155658,6 +155663,44 @@
       },
       "x_craftedsignal_cvss_max": 7.1,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--24c84b89-9767-5594-927b-7e18c9c950cd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T13:54:00.000Z",
+      "modified": "2026-12-03T13:54:00.000Z",
+      "name": "Coolify: Multiple vulnerabilities",
+      "description": "## Overview\n\nThe BSI has reported multiple vulnerabilities in Coolify that may allow a remote attacker to bypass security measures, obtain sensitive information, and hijack user accounts. No specific CVE identifiers or technical details on the exploitation mechanism have been released at this time.\n\n## Recommendation\n\n- Monitor the official Coolify documentation and security advisories for patches.\n- Audit all administrative and user account activity within the Coolify dashboard for unauthorized changes or suspicious access patterns.\n- Restrict access to the Coolify management interface to trusted networks only.",
+      "published": "2026-12-03T13:54:00.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--79a3232d-ec74-5e30-a06e-bbddd6ee058a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-coolify-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-coolify-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4983"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-coolify-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-03-coolify-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-coolify-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-03T13:54:00.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -210370,58 +210413,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.1,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--62f24be8-a458-5c98-8d88-803c447a4c50",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-03T13:09:43.000Z",
-      "modified": "2026-11-19T16:15:02.000Z",
-      "name": "Android November 2026 Security Updates",
-      "description": "## Overview\n\nGoogle has released security updates for Android for November 2026, addressing over 200 vulnerabilities, including more than two dozen critical-severity issues. The updates are split into two patch levels: 2026-11-01 and 2026-11-05. The most severe vulnerability is CVE-2026-58868, a critical-severity remote code execution (RCE) flaw in the Android Framework that does not require user interaction or elevated privileges. Additional critical vulnerabilities were addressed in System, Bluetooth, pKVM, HID, and various third-party vendor components.\n\n## Impact\n\nSuccessful exploitation of the identified vulnerabilities, particularly CVE-2026-58868, could allow an unauthenticated attacker to achieve remote code execution on affected Android devices without requiring user interaction.\n\n## Recommendation\n\n- Prioritize the deployment of the 2026-11-05 security patch level across all organizational Android, Android XR, and Wear OS devices.\n- Verify that mobile device management (MDM) policies enforce the latest available security patch level for all corporate-managed handsets.\n- Monitor for unauthorized or anomalous system process behavior on mobile endpoints, as the vulnerability affects core Framework and System components.\n",
-      "published": "2026-11-03T13:09:43.000Z",
-      "labels": [
-        "android",
-        "mobile",
-        "rce",
-        "vulnerability-patch"
-      ],
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--3139f731-4931-5320-80df-442d8b45d50a",
-        "software--38bc149e-62ed-5fdc-b034-5ff59c5c407f",
-        "software--64b02788-6874-5ea6-8d2d-c5fa058b2733",
-        "vulnerability--5301c98a-a5ac-5cc5-8aa7-2055c1ed4175"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-03-android-november-updates",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-android-november-updates/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=8CFE2949-F78E-5F56-8EAD-288908CD4C78\u0026utm_source=rss\u0026utm_medium=rss"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.securityweek.com/androids-november-2026-updates-patch-over-200-vulnerabilities/"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-11-03-android-november-updates",
-      "x_craftedsignal_event_id": "brief-2026-11-03-android-november-updates",
-      "x_craftedsignal_revision": 3,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-android-november-updates/",
-      "x_craftedsignal_activity_at": "2026-11-19T16:15:02.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_epss_max": 0.07508,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -353401,12 +353392,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--3139f731-4931-5320-80df-442d8b45d50a",
-      "name": "Android XR"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--3153550b-caac-5286-ba9c-a624dde7f51f",
       "name": "pgjdbc (\u003e= 9.4.1208, \u003c 42.7.15)",
       "vendor": "pgjdbc"
@@ -354389,12 +354374,6 @@
       "id": "software--38baa450-8ef3-560f-b5d5-07bba2ca2baf",
       "name": "R15 (= 1.7)",
       "vendor": "D-Link"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--38bc149e-62ed-5fdc-b034-5ff59c5c407f",
-      "name": "Wear OS"
     },
     {
       "type": "software",
@@ -360070,6 +360049,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--618a0d7a-81aa-5d8a-96a6-043f55017e07",
+      "name": "TeamViewer",
+      "vendor": "TeamViewer"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--618a900f-fab4-59f4-a2e7-b95fc576b402",
       "name": "SeaTunnel Web (1.0.2)",
       "vendor": "Apache"
@@ -363175,6 +363161,13 @@
       "id": "software--7983e565-60b0-58fc-9054-14cef3413099",
       "name": "Apache Iggy (\u003c 0.9.0)",
       "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--79a3232d-ec74-5e30-a06e-bbddd6ee058a",
+      "name": "Coolify",
+      "vendor": "Coolify"
     },
     {
       "type": "software",
@@ -406228,22 +406221,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-68118",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68118"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--5301c98a-a5ac-5cc5-8aa7-2055c1ed4175",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-58868",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-58868",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58868"
         }
       ]
     },
