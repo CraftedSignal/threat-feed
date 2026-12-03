@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-adobe-security-updates
 event_id: brief-2026-12-adobe-security-updates
-revision: 5
-activity_at: "2026-12-02T15:19:21Z"
+revision: 6
+activity_at: "2026-12-03T16:30:11Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:29:15Z"
@@ -49,11 +49,29 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-113516
+  - revision: 6
+    at: "2026-12-03T16:30:11Z"
+    checksum: sha256:647f6b2f43b88c9f4a028e58dadd194dd4934ca2332e8e77f06f29141f53d4b6
+    summary: added CVE-2026-123723 +4
+    changed_fields:
+      - content
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-123723
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-123986
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-125675
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-125676
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-125716
 title: Adobe Security Updates - December 2026
 slug: 2026-12-adobe-security-updates
 description: Roundup of Adobe security advisories published in December 2026.
 date: "2026-12-01T19:27:09Z"
-lastmod: "2026-12-02T15:14:48Z"
+lastmod: "2026-12-03T16:29:17Z"
 type: threat
 types:
   - threat
@@ -63,6 +81,11 @@ exploitation_evidence:
   status: unknown
 cpes:
   - cpe:2.3:a:adobe:after_effects:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:adobe:campaign:*:*:*:*:classic:*:*:*
+  - cpe:2.3:a:adobe:campaign:7.4.4:9400:*:*:classic:*:*:*
+  - cpe:2.3:a:adobe:campaign:7.4.4:9401:*:*:classic:*:*:*
+  - cpe:2.3:a:adobe:campaign:7.4.4:9402:*:*:classic:*:*:*
+  - cpe:2.3:a:adobe:campaign:7.4.5:9420:*:*:classic:*:*:*
   - cpe:2.3:a:adobe:connect:*:*:*:*:*:-:*:*
   - cpe:2.3:a:adobe:connect:12.10.e:*:*:*:*:-:*:*
   - cpe:2.3:a:adobe:connect:12.10:*:*:*:*:-:*:*
@@ -82,19 +105,43 @@ cve_verification:
   CVE-2026-113516:
     status: verified
     source: nvd
-    checked_at: 2026-12-02T15:14:40.153303495Z
+    checked_at: 2026-12-03T16:29:07.520432299Z
   CVE-2026-121900:
     status: verified
     source: nvd
-    checked_at: 2026-12-02T15:14:43.485549432Z
+    checked_at: 2026-12-03T16:29:08.209716446Z
   CVE-2026-121913:
     status: verified
     source: nvd
-    checked_at: 2026-12-02T15:14:46.18804404Z
+    checked_at: 2026-12-03T16:29:08.454298751Z
   CVE-2026-123256:
     status: verified
     source: nvd
-    checked_at: 2026-12-02T15:14:48.406648958Z
+    checked_at: 2026-12-03T16:29:08.739644815Z
+  CVE-2026-123722:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-03T16:29:09.047877849Z
+  CVE-2026-123723:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-03T16:29:10.727321727Z
+  CVE-2026-123986:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-03T16:29:12.529010672Z
+  CVE-2026-125675:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-03T16:29:14.1673397Z
+  CVE-2026-125676:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-03T16:29:15.66826385Z
+  CVE-2026-125716:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-03T16:29:16.946851975Z
 cves:
   - id: CVE-2026-121900
     product: Connect
@@ -116,42 +163,54 @@ cves:
     cvss: 7.8
     epss: 0.00272
     kev_status: "false"
+  - id: CVE-2026-123722
+    product: Campaign Classic (<= 7.4.5:9420)
+    cvss: 9.9
+    epss: 0.01059
+    kev_status: "false"
+  - id: CVE-2026-123723
+    product: Campaign Classic (<= 7.4.5:9420)
+    cvss: 9.9
+    epss: 0.01059
+    kev_status: "false"
+  - id: CVE-2026-123986
+    product: Campaign Classic
+    cvss: 9.9
+    epss: 0.00886
+    kev_status: "false"
+  - id: CVE-2026-125675
+    product: Campaign Classic (<= 7.4.5:9420)
+    cvss: 9.9
+    epss: 0.01059
+    kev_status: "false"
+  - id: CVE-2026-125676
+    product: Campaign Classic (* < 7.4.5:9420)
+    cvss: 9.9
+    epss: 0.01059
+    kev_status: "false"
+  - id: CVE-2026-125716
+    cvss: 9.3
+    epss: 0.01151
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-113516
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-125716
 updates:
-  - at: "2026-12-01T19:27:09Z"
-    level: L1
-    summary: posted roundup
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-121900
-  - at: "2026-12-01T19:27:11Z"
+  - at: "2026-12-03T16:29:10Z"
     level: L2
-    summary: added CVE-2026-121913
+    summary: added CVE-2026-123723 +4
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-121913
-  - at: "2026-12-01T19:28:58Z"
-    level: L2
-    summary: added CVE-2026-123256
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-123256
-  - at: "2026-12-02T15:14:48Z"
-    level: L2
-    summary: added CVE-2026-113516
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-113516
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-123723
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-123986
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-125675
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-125676
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-125716
 ---
 
 ## Overview
 
-This roundup covers 4 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 8.8. None are reported as actively exploited at the time of release. The issues affect After Effects, Connect, Experience Manager.
+This roundup covers 9 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 9.9. None are reported as actively exploited at the time of release. The issues affect After Effects, Campaign Classic, Connect, Experience Manager.
 
 ## Summary
 
@@ -161,10 +220,16 @@ This roundup covers 4 Adobe security vulnerabilities. CVSS base scores range fro
 | [CVE-2026-121913](#cve-2026-121913) | Connect | High | 8.8 | 0.87% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121913) (authoritative) |
 | [CVE-2026-123256](#cve-2026-123256) | Experience Manager | High | 7.1 | 0.58% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123256) (authoritative) |
 | [CVE-2026-113516](#cve-2026-113516) | After Effects (<= 26.5) | High | 7.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113516) (authoritative) |
+| [CVE-2026-123722](#cve-2026-123722) | Campaign Classic (<= 7.4.5:9420) | Critical | 9.9 | 1.06% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123722) (authoritative) |
+| [CVE-2026-123723](#cve-2026-123723) | Campaign Classic (<= 7.4.5:9420) | Critical | 9.9 | 1.06% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123723) (authoritative) |
+| [CVE-2026-123986](#cve-2026-123986) | Campaign Classic | Critical | 9.9 | 0.89% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123986) (authoritative) |
+| [CVE-2026-125675](#cve-2026-125675) | Campaign Classic (<= 7.4.5:9420) | Critical | 9.9 | 1.06% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125675) (authoritative) |
+| [CVE-2026-125676](#cve-2026-125676) | Campaign Classic (* < 7.4.5:9420) | Critical | 9.9 | 1.06% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125676) (authoritative) |
 
 
 ## By product
 
+- **Campaign Classic**: [CVE-2026-123722](#cve-2026-123722), [CVE-2026-123723](#cve-2026-123723), [CVE-2026-123986](#cve-2026-123986), [CVE-2026-125675](#cve-2026-125675), [CVE-2026-125676](#cve-2026-125676)
 - **Connect**: [CVE-2026-121900](#cve-2026-121900), [CVE-2026-121913](#cve-2026-121913)
 
 ## Recommendation
@@ -207,3 +272,48 @@ Affected products:
 - After Effects (<= 25.6.6)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-113516
+
+## CVE-2026-123722
+
+Adobe Campaign Classic is vulnerable to improper control of code generation, allowing a low-privileged attacker to execute arbitrary code without user interaction. The vulnerability involves a changed scope and carries a high CVSS severity, suggesting that successful exploitation could facilitate remote code execution in the context of the running application user.
+
+Affected products:
+- Campaign Classic (<= 7.4.5:9420)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-123722
+
+## CVE-2026-123723
+
+Adobe Campaign Classic (ACC) is vulnerable to code injection, allowing a low-privileged attacker to execute arbitrary code without user interaction. The vulnerability is characterized by improper control of code generation and carries a CVSS base score of 9.9, indicating critical severity due to the potential for unauthenticated or low-privilege remote execution.
+
+Affected products:
+- Campaign Classic (<= 7.4.5:9420)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-123723
+
+## CVE-2026-123986
+
+Adobe Campaign Classic (ACC) is vulnerable to a code injection vulnerability that allows low-privileged, unauthenticated attackers to execute arbitrary code with the privileges of the current user. The vulnerability does not require user interaction and involves a scope change, presenting a high risk for remote code execution within affected environments.
+
+Affected products:
+- Campaign Classic
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-123986
+
+## CVE-2026-125675
+
+Adobe Campaign Classic (ACC) is vulnerable to a code injection flaw that allows a low-privileged attacker to execute arbitrary code without user interaction. The vulnerability results in a change of scope, indicating a significant impact on system integrity and confidentiality.
+
+Affected products:
+- Campaign Classic (<= 7.4.5:9420)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-125675
+
+## CVE-2026-125676
+
+Adobe Campaign Classic is vulnerable to an improper control of generation of code (code injection) flaw, allowing low-privileged authenticated attackers to execute arbitrary code within the context of the current user. The vulnerability does not require user interaction for exploitation and results in a change of scope.
+
+Affected products:
+- Campaign Classic (* < 7.4.5:9420)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-125676

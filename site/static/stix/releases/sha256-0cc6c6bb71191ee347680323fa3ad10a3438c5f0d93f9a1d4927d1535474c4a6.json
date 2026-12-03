@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--dcba0dd8-ec9e-559f-a079-dd9f14a30bc9",
+  "id": "bundle--0b37481d-7144-5ace-a96a-3fda0823d9c9",
   "objects": [
     {
       "type": "attack-pattern",
@@ -25129,6 +25129,17 @@
       "relationship_type": "has",
       "source_ref": "software--586e55eb-ca77-50a5-8c7b-8167e335734b",
       "target_ref": "vulnerability--946b2484-3585-53ed-a634-252e867d8153"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--233cb939-7e4e-5bb0-9655-0e769663754e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d38ed4d9-253a-5e7f-9550-900f8492120a",
+      "target_ref": "vulnerability--fe728f13-79eb-53a3-927a-f3457f0112f5"
     },
     {
       "type": "relationship",
@@ -235998,17 +236009,23 @@
       "id": "report--7e7c62fe-9de6-5c83-ad5d-1cc99b557ec5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T19:27:09.000Z",
-      "modified": "2026-12-02T15:19:21.000Z",
+      "modified": "2026-12-03T16:30:11.000Z",
       "name": "Adobe Security Updates - December 2026",
-      "description": "## Overview\n\nThis roundup covers 4 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 8.8. None are reported as actively exploited at the time of release. The issues affect After Effects, Connect, Experience Manager.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-121900](#cve-2026-121900) | Connect | High | 8.3 | 0.96% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121900) (authoritative) |\n| [CVE-2026-121913](#cve-2026-121913) | Connect | High | 8.8 | 0.87% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121913) (authoritative) |\n| [CVE-2026-123256](#cve-2026-123256) | Experience Manager | High | 7.1 | 0.58% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123256) (authoritative) |\n| [CVE-2026-113516](#cve-2026-113516) | After Effects (\u003c= 26.5) | High | 7.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113516) (authoritative) |\n\n\n## By product\n\n- **Connect**: [CVE-2026-121900](#cve-2026-121900), [CVE-2026-121913](#cve-2026-121913)\n\n## Recommendation\n\nReview affected products and apply Adobe's December 2026 security updates.\n\n## CVE-2026-121900\n\nAdobe Connect is vulnerable to SQL injection, which could allow a low-privileged attacker to execute arbitrary SQL commands and potentially lead to arbitrary code execution in the context of the application user. This vulnerability does not require user interaction for exploitation.\n\nAffected products:\n- Connect\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-121900\n\n## CVE-2026-121913\n\nAdobe Connect is vulnerable to an incorrect authorization flaw that allows a low-privileged attacker to escalate their privileges to access sensitive information or restricted functionality without requiring user interaction.\n\nAffected products:\n- Connect\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-121913\n\n## CVE-2026-123256\n\nAdobe Experience Manager contains an incorrect authorization vulnerability that allows a low-privileged attacker to bypass security controls and obtain unauthorized write access to the system. The vulnerability does not require user interaction for exploitation.\n\nAffected products:\n- Experience Manager\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-123256\n\n## CVE-2026-113516\n\nAdobe released a security update addressing multiple vulnerabilities in After Effects, including out-of-bounds writes, buffer overflows, path traversal, and input validation issues. These vulnerabilities could lead to arbitrary code execution, denial-of-service, or memory exposure if a user is tricked into opening a malicious file. There are no reports of active exploitation in the wild.\n\nAffected products:\n- After Effects (\u003c= 26.5)\n- After Effects (\u003c= 25.6.6)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-113516",
+      "description": "## Overview\n\nThis roundup covers 9 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 9.9. None are reported as actively exploited at the time of release. The issues affect After Effects, Campaign Classic, Connect, Experience Manager.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-121900](#cve-2026-121900) | Connect | High | 8.3 | 0.96% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121900) (authoritative) |\n| [CVE-2026-121913](#cve-2026-121913) | Connect | High | 8.8 | 0.87% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121913) (authoritative) |\n| [CVE-2026-123256](#cve-2026-123256) | Experience Manager | High | 7.1 | 0.58% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123256) (authoritative) |\n| [CVE-2026-113516](#cve-2026-113516) | After Effects (\u003c= 26.5) | High | 7.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113516) (authoritative) |\n| [CVE-2026-123722](#cve-2026-123722) | Campaign Classic (\u003c= 7.4.5:9420) | Critical | 9.9 | 1.06% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123722) (authoritative) |\n| [CVE-2026-123723](#cve-2026-123723) | Campaign Classic (\u003c= 7.4.5:9420) | Critical | 9.9 | 1.06% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123723) (authoritative) |\n| [CVE-2026-123986](#cve-2026-123986) | Campaign Classic | Critical | 9.9 | 0.89% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123986) (authoritative) |\n| [CVE-2026-125675](#cve-2026-125675) | Campaign Classic (\u003c= 7.4.5:9420) | Critical | 9.9 | 1.06% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125675) (authoritative) |\n| [CVE-2026-125676](#cve-2026-125676) | Campaign Classic (* \u003c 7.4.5:9420) | Critical | 9.9 | 1.06% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125676) (authoritative) |\n\n\n## By product\n\n- **Campaign Classic**: [CVE-2026-123722](#cve-2026-123722), [CVE-2026-123723](#cve-2026-123723), [CVE-2026-123986](#cve-2026-123986), [CVE-2026-125675](#cve-2026-125675), [CVE-2026-125676](#cve-2026-125676)\n- **Connect**: [CVE-2026-121900](#cve-2026-121900), [CVE-2026-121913](#cve-2026-121913)\n\n## Recommendation\n\nReview affected products and apply Adobe's December 2026 security updates.\n\n## CVE-2026-121900\n\nAdobe Connect is vulnerable to SQL injection, which could allow a low-privileged attacker to execute arbitrary SQL commands and potentially lead to arbitrary code execution in the context of the application user. This vulnerability does not require user interaction for exploitation.\n\nAffected products:\n- Connect\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-121900\n\n## CVE-2026-121913\n\nAdobe Connect is vulnerable to an incorrect authorization flaw that allows a low-privileged attacker to escalate their privileges to access sensitive information or restricted functionality without requiring user interaction.\n\nAffected products:\n- Connect\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-121913\n\n## CVE-2026-123256\n\nAdobe Experience Manager contains an incorrect authorization vulnerability that allows a low-privileged attacker to bypass security controls and obtain unauthorized write access to the system. The vulnerability does not require user interaction for exploitation.\n\nAffected products:\n- Experience Manager\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-123256\n\n## CVE-2026-113516\n\nAdobe released a security update addressing multiple vulnerabilities in After Effects, including out-of-bounds writes, buffer overflows, path traversal, and input validation issues. These vulnerabilities could lead to arbitrary code execution, denial-of-service, or memory exposure if a user is tricked into opening a malicious file. There are no reports of active exploitation in the wild.\n\nAffected products:\n- After Effects (\u003c= 26.5)\n- After Effects (\u003c= 25.6.6)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-113516\n\n## CVE-2026-123722\n\nAdobe Campaign Classic is vulnerable to improper control of code generation, allowing a low-privileged attacker to execute arbitrary code without user interaction. The vulnerability involves a changed scope and carries a high CVSS severity, suggesting that successful exploitation could facilitate remote code execution in the context of the running application user.\n\nAffected products:\n- Campaign Classic (\u003c= 7.4.5:9420)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-123722\n\n## CVE-2026-123723\n\nAdobe Campaign Classic (ACC) is vulnerable to code injection, allowing a low-privileged attacker to execute arbitrary code without user interaction. The vulnerability is characterized by improper control of code generation and carries a CVSS base score of 9.9, indicating critical severity due to the potential for unauthenticated or low-privilege remote execution.\n\nAffected products:\n- Campaign Classic (\u003c= 7.4.5:9420)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-123723\n\n## CVE-2026-123986\n\nAdobe Campaign Classic (ACC) is vulnerable to a code injection vulnerability that allows low-privileged, unauthenticated attackers to execute arbitrary code with the privileges of the current user. The vulnerability does not require user interaction and involves a scope change, presenting a high risk for remote code execution within affected environments.\n\nAffected products:\n- Campaign Classic\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-123986\n\n## CVE-2026-125675\n\nAdobe Campaign Classic (ACC) is vulnerable to a code injection flaw that allows a low-privileged attacker to execute arbitrary code without user interaction. The vulnerability results in a change of scope, indicating a significant impact on system integrity and confidentiality.\n\nAffected products:\n- Campaign Classic (\u003c= 7.4.5:9420)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-125675\n\n## CVE-2026-125676\n\nAdobe Campaign Classic is vulnerable to an improper control of generation of code (code injection) flaw, allowing low-privileged authenticated attackers to execute arbitrary code within the context of the current user. The vulnerability does not require user interaction for exploitation and results in a change of scope.\n\nAffected products:\n- Campaign Classic (* \u003c 7.4.5:9420)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-125676",
       "published": "2026-12-01T19:27:09.000Z",
       "labels": [
         "roundup"
       ],
       "object_refs": [
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "vulnerability--05a554dc-2487-59df-aaec-83a3083377b7",
+        "vulnerability--15553be0-7c52-5d71-8f1c-1f1ab45797a0",
+        "vulnerability--1c612caa-2571-5974-bf13-2af71d896d71",
         "vulnerability--4caa1095-25cf-5fec-ae5e-e50daabb90d7",
+        "vulnerability--55466bb2-a315-550b-86a7-e98f4c107f89",
+        "vulnerability--60cacba2-6939-5612-b297-336c312128f7",
         "vulnerability--a1c067b0-6dd5-5d6a-b8a3-b6ea578e36ae",
+        "vulnerability--a2aa9b6d-8a3d-5df7-897c-28f8f69669f0",
         "vulnerability--cd8829ec-af06-5f62-8756-a2f38a9e4bef",
         "vulnerability--d4a2091d-88ac-5037-839a-76f2c9739d6f"
       ],
@@ -236020,22 +236037,22 @@
         },
         {
           "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113516"
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125716"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-adobe-security-updates",
       "x_craftedsignal_event_id": "brief-2026-12-adobe-security-updates",
-      "x_craftedsignal_revision": 5,
+      "x_craftedsignal_revision": 6,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-adobe-security-updates/",
-      "x_craftedsignal_activity_at": "2026-12-02T15:19:21.000Z",
+      "x_craftedsignal_activity_at": "2026-12-03T16:30:11.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.0096,
+      "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_epss_max": 0.01151,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -320747,6 +320764,53 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--df45e8a2-2d58-5eaf-b10d-024833fcb2c9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T16:29:30.000Z",
+      "modified": "2026-12-03T16:29:30.000Z",
+      "name": "Drupal Content Synchronizer: DOM-based Cross-site scripting (CVE-2026-118566)",
+      "description": "## Overview\n\nThe Content Synchronizer module for Drupal contains a DOM-based Cross-site scripting (XSS) vulnerability. The flaw exists because the module does not sufficiently sanitize input passed to its client-side code when processing archive files exported or imported between Drupal sites. This vulnerability is documented as CVE-2026-118566 with a CVSS v3.1 base score of 7.4.\n\n## Impact\n\nSuccessful exploitation allows an attacker to execute malicious scripts in the context of a user's session, potentially leading to unauthorized actions or data access within the affected Drupal site.\n\n## Recommendation\n\nUpgrade the Content Synchronizer module to version 4.1.1 or later to remediate the vulnerability as specified in the vendor security advisory SA-CONTRIB-2026-294.",
+      "published": "2026-12-03T16:29:30.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--d38ed4d9-253a-5e7f-9550-900f8492120a",
+        "vulnerability--fe728f13-79eb-53a3-927a-f3457f0112f5"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-drupal-content-synchronizer-xss-cve-2026-118566",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-drupal-content-synchronizer-xss-cve-2026-118566/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-118566"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118566"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.drupal.org/sa-contrib-2026-294"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-drupal-content-synchronizer-xss-cve-2026-118566",
+      "x_craftedsignal_event_id": "brief-2026-12-03-drupal-content-synchronizer-xss-cve-2026-118566",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-drupal-content-synchronizer-xss-cve-2026-118566/",
+      "x_craftedsignal_activity_at": "2026-12-03T16:29:30.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--df4cedbd-c681-5eae-8a98-65ba489f8ff8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-09T10:25:22.000Z",
@@ -379090,6 +379154,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--d38ed4d9-253a-5e7f-9550-900f8492120a",
+      "name": "Content Synchronizer (\u003c 4.1.1)",
+      "vendor": "Drupal"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--d393caf3-1d8d-5bed-9d7e-9b685d57166a",
       "name": "DI-8100 (= 16.07.26A1)",
       "vendor": "D-Link"
@@ -387327,6 +387398,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--05a554dc-2487-59df-aaec-83a3083377b7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-123723",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-123723",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123723"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--05b1e5c5-633a-552b-a541-63278a8cc68f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -391727,6 +391814,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--15553be0-7c52-5d71-8f1c-1f1ab45797a0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-125676",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-125676",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125676"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--155ff8a7-8f81-5ff7-9128-741e579ed205",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -393561,6 +393664,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-134844",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134844"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--1c612caa-2571-5974-bf13-2af71d896d71",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-125675",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-125675",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125675"
         }
       ]
     },
@@ -410479,6 +410598,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--55466bb2-a315-550b-86a7-e98f4c107f89",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-123722",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-123722",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123722"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--5553cb02-e51a-5d03-aebe-aec4bd10dfb6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -413801,6 +413936,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-99395",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99395"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--60cacba2-6939-5612-b297-336c312128f7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-125716",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-125716",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125716"
         }
       ]
     },
@@ -434617,6 +434768,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-138091",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138091"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--a2aa9b6d-8a3d-5df7-897c-28f8f69669f0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-123986",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-123986",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123986"
         }
       ]
     },
@@ -463305,6 +463472,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-126849",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126849"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--fe728f13-79eb-53a3-927a-f3457f0112f5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-118566",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-118566",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118566"
         }
       ]
     },
