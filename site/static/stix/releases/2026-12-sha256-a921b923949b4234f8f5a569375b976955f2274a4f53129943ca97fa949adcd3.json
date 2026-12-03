@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--dbef620e-adb9-5c27-b59c-69343b10afcb",
+  "id": "bundle--3cc1671f-a588-5599-9316-f35b015a6d99",
   "objects": [
     {
       "type": "attack-pattern",
@@ -5457,6 +5457,17 @@
       "relationship_type": "has",
       "source_ref": "software--502576be-b78e-527b-ad47-7d33ef8089e1",
       "target_ref": "vulnerability--770834bb-bee1-5ba8-b742-ff2cc839cb4d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--42224cea-3066-5e87-b3d8-a4605f0102d2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--73fc63ae-19c1-5383-9ee2-ef9612e190a6",
+      "target_ref": "vulnerability--3a4fea9e-dea6-5570-b1b9-152a041c2046"
     },
     {
       "type": "relationship",
@@ -14877,6 +14888,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--da0ab412-c1fc-554d-a2ad-24ffa7d4cafe",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--7b7aae29-9f1f-5600-a001-beac34b8e3a4",
+      "target_ref": "vulnerability--35efaa21-bca4-5a95-8392-45ab09cab888"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--da2c1388-081e-5521-912c-0934e0b02e82",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -16013,7 +16035,7 @@
       "id": "relationship--ec27e643-ff53-5897-838b-1988c1c317f1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T15:54:39.000Z",
-      "modified": "2026-12-03T15:54:39.000Z",
+      "modified": "2026-12-03T16:33:04.000Z",
       "relationship_type": "uses",
       "source_ref": "report--e5d67dfe-bc4e-57c3-9b39-bddf25989565",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -17717,13 +17739,14 @@
       "id": "report--0342b16e-e0bd-5021-8047-412e9715c2cc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T15:54:45.000Z",
-      "modified": "2026-12-03T15:54:45.000Z",
+      "modified": "2026-12-03T16:33:04.000Z",
       "name": "Apache Knox: Open redirect in KnoxSSO (CVE-2026-93920)",
       "description": "## Overview\n\nApache Knox versions 1.1.0 through 2.1.0 are affected by an open redirect vulnerability in the KnoxSSO service (CVE-2026-93920). An attacker can redirect authenticated users to arbitrary external websites by injecting malicious userinfo into the originalUrl parameter, which successfully bypasss the intended redirect whitelist.\n\n## Impact\n\nRemote attackers can abuse this vulnerability to redirect users to untrusted, malicious domains after they have successfully authenticated with the KnoxSSO service. This may facilitate phishing or other social engineering attacks against authenticated users.\n\n## Recommendation\n\nUpgrade Apache Knox to version 2.1.1 or 3.0.0, which contain the security fix for this issue.",
       "published": "2026-12-03T15:54:45.000Z",
       "object_refs": [
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--4e247b2a-06b9-51d5-a70d-b9a9b95e2594",
+        "software--7b7aae29-9f1f-5600-a001-beac34b8e3a4",
         "vulnerability--35efaa21-bca4-5a95-8392-45ab09cab888"
       ],
       "external_references": [
@@ -17738,15 +17761,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93920"
+        },
+        {
+          "source_name": "reference",
           "url": "https://seclists.org/oss-sec/2026/q4/994"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-03-apache-knox-open-redirect-cve-2026-93920",
       "x_craftedsignal_event_id": "brief-2026-12-03-apache-knox-open-redirect-cve-2026-93920",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-knox-open-redirect-cve-2026-93920/",
-      "x_craftedsignal_activity_at": "2026-12-03T15:54:45.000Z",
+      "x_craftedsignal_activity_at": "2026-12-03T16:33:04.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -44067,7 +44094,7 @@
       "id": "report--e5d67dfe-bc4e-57c3-9b39-bddf25989565",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T15:54:39.000Z",
-      "modified": "2026-12-03T15:54:39.000Z",
+      "modified": "2026-12-03T16:33:04.000Z",
       "name": "Apache Knox: LDAP injection in KnoxLdapRealm (CVE-2026-97633)",
       "description": "## Overview\n\nApache Knox versions 0.5.0 through 2.1.0 are affected by an LDAP injection vulnerability in the KnoxLdapRealm (CVE-2026-97633). The flaw exists when user search (userSearchAttributeName or userSearchFilter) is configured. Improper neutralization of input in the login username field allows an unauthenticated attacker to inject LDAP filter syntax, potentially causing the service to authenticate a request against an unintended directory entry.\n\n## Impact\n\nSuccessful exploitation allows an unauthenticated attacker to manipulate authentication logic, potentially bypassing intended access controls or causing the system to authenticate against the wrong user record within the directory.\n\n## Recommendation\n\n* Upgrade to Apache Knox version 2.1.1 or 3.0.0, which contain the fix for this vulnerability.\n* Audit Apache Knox configurations to identify instances where userSearchAttributeName or userSearchFilter is enabled, as these environments are specifically exposed to this injection vector.",
       "published": "2026-12-03T15:54:39.000Z",
@@ -44080,6 +44107,7 @@
       "object_refs": [
         "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--73fc63ae-19c1-5383-9ee2-ef9612e190a6",
         "software--ac017ffa-593e-5dfa-93ec-53c4568197ee",
         "vulnerability--3a4fea9e-dea6-5570-b1b9-152a041c2046"
       ],
@@ -44095,15 +44123,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97633"
+        },
+        {
+          "source_name": "reference",
           "url": "https://seclists.org/oss-sec/2026/q4/995"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-03-apache-knox-ldap-injection-cve-2026-97633",
       "x_craftedsignal_event_id": "brief-2026-12-03-apache-knox-ldap-injection-cve-2026-97633",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-knox-ldap-injection-cve-2026-97633/",
-      "x_craftedsignal_activity_at": "2026-12-03T15:54:39.000Z",
+      "x_craftedsignal_activity_at": "2026-12-03T16:33:04.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -49464,6 +49496,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--73fc63ae-19c1-5383-9ee2-ef9612e190a6",
+      "name": "Knox (0.5.0 through 2.1.0)",
+      "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--7489d1c2-416f-5c4c-b00a-97e3b4bd3f2b",
       "name": "Pale Moon (\u003e= 34.3.0, \u003c 35.0.3)",
       "vendor": "Moonchild Productions"
@@ -49576,6 +49615,13 @@
       "id": "software--7b6b3038-ef07-5ce4-a579-99d88989ccf6",
       "name": "LimeSurvey (6.16.0 through 7.9.x)",
       "vendor": "LimeSurvey"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--7b7aae29-9f1f-5600-a001-beac34b8e3a4",
+      "name": "Knox (1.1.0 through 2.1.0)",
+      "vendor": "Apache Software Foundation"
     },
     {
       "type": "software",
