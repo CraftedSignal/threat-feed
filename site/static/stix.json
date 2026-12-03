@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--d540bd3e-8708-50ff-bf09-1529b265d7cf",
+  "id": "bundle--545ad1d9-dafa-5051-8273-bc7ddaadb485",
   "objects": [
     {
       "type": "attack-pattern",
@@ -76513,7 +76513,7 @@
       "id": "relationship--97b38f44-ab73-5dca-9777-0944768b4173",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T12:59:22.000Z",
-      "modified": "2026-12-02T12:59:22.000Z",
+      "modified": "2026-12-03T07:46:54.000Z",
       "relationship_type": "uses",
       "source_ref": "report--cd2a9e49-b7da-576b-b8e6-6ab98b4de131",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -300098,7 +300098,7 @@
       "id": "report--cd2a9e49-b7da-576b-b8e6-6ab98b4de131",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T12:59:22.000Z",
-      "modified": "2026-12-02T12:59:22.000Z",
+      "modified": "2026-12-03T07:46:54.000Z",
       "name": "WP Directory Kit: SQL injection in 'map_infowindow' action (CVE-2026-135273)",
       "description": "## Overview\n\nThe WP Directory Kit plugin for WordPress is vulnerable to SQL Injection via the 'post_id' parameter of the 'map_infowindow' action, triggered through the 'wdk_public_action' AJAX handler. This vulnerability affects all plugin versions up to and including 1.6.3. The flaw arises because user-supplied input is inadequately sanitized and is directly concatenated into a SQL query executed by $wpdb-\u003equery() without utilizing $wpdb-\u003eprepare(). This allows unauthenticated attackers to append arbitrary SQL commands to existing queries, which can lead to sensitive information disclosure.\n\n## Impact\n\nSuccessful exploitation allows an unauthenticated attacker to execute arbitrary SQL commands against the WordPress database, enabling the extraction of sensitive information stored within the site's database tables.\n\n## Recommendation\n\n- Immediately audit site logs for suspicious activity targeting the 'wdk_public_action' action.\n- Disable the WP Directory Kit plugin if a patch is not yet available, as the vulnerability is confirmed present in all versions through 1.6.3.\n- Monitor vendor security bulletins for the release of a patched version of WP Directory Kit.",
       "published": "2026-12-02T12:59:22.000Z",
@@ -300121,14 +300121,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135273"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=545E7350-A39F-5478-94AB-7E2FE56E19B0\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-02-wp-directory-kit-sqli-cve-2026-135273",
       "x_craftedsignal_event_id": "brief-2026-12-02-wp-directory-kit-sqli-cve-2026-135273",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-wp-directory-kit-sqli-cve-2026-135273/",
-      "x_craftedsignal_activity_at": "2026-12-02T12:59:22.000Z",
+      "x_craftedsignal_activity_at": "2026-12-03T07:46:54.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
