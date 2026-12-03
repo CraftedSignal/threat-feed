@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--5556929e-97b9-5abd-a3db-e16098a4e13c",
+  "id": "bundle--58b31566-638a-5c1a-9c39-90815a880a4d",
   "objects": [
     {
       "type": "attack-pattern",
@@ -40342,6 +40342,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--cb038a56-e1f1-5d17-a8d9-d09c64f079d8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T15:10:17.000Z",
+      "modified": "2026-12-03T15:10:17.000Z",
+      "name": "Google Android: Multiple Component Vulnerabilities",
+      "description": "## Overview\n\nGoogle has identified multiple security vulnerabilities within several Android system components, including the UriGrantsManagerService and WifiServiceImpl. These vulnerabilities stem from issues such as memory management errors and improper access control. The vulnerabilities are rated as having a medium risk of exploitation.\n\n## Impact\n\nSuccessful exploitation could allow an attacker to gain unauthorized privileges, access protected sensitive information, or cause device instability leading to a crash. Some vulnerabilities may be exploitable remotely without user interaction. No active exploitation has been observed to date, and no public exploit code is currently available.\n\n## Recommendation\n\nInstall the latest security updates provided by Google as soon as possible. Organizations should verify the Android version on managed devices and contact device vendors or IT service providers if the update status is unclear.",
+      "published": "2026-12-03T15:10:17.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a0c400cf-8e63-5f5a-882a-80331a674f97"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-android-components",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-android-components/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-android-componenten-update-zo-snel-mogelijk"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-android-components",
+      "x_craftedsignal_event_id": "brief-2026-12-03-android-components",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-android-components/",
+      "x_craftedsignal_activity_at": "2026-12-03T15:10:17.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--cc6e8602-d436-5c00-91b7-ed8744bc0e5b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T20:26:46.000Z",
@@ -49612,6 +49650,13 @@
       "id": "software--a0c214f3-fea5-5791-9cef-e0886908116d",
       "name": "Optima Express (n/a - 9.0.2)",
       "vendor": "iHomefinder, Inc."
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--a0c400cf-8e63-5f5a-882a-80331a674f97",
+      "name": "Android",
+      "vendor": "Google"
     },
     {
       "type": "software",
