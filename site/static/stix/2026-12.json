@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--725bf1ae-b7ca-57a5-9c2d-85f10c03094b",
+  "id": "bundle--9a84e848-9e62-5156-a9aa-4c5ee4d130b3",
   "objects": [
     {
       "type": "attack-pattern",
@@ -3010,6 +3010,17 @@
       "relationship_type": "has",
       "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
       "target_ref": "vulnerability--fb10779a-a63d-5368-b150-ddbc709492bc"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--186a71d3-4d9c-5c64-9335-6acf40fc5d4c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2547a457-f5c9-5a8c-92e2-ac570993d8ec",
+      "target_ref": "vulnerability--17d67ce2-0d78-59b7-a8bb-c06232391748"
     },
     {
       "type": "relationship",
@@ -12888,6 +12899,17 @@
       "relationship_type": "has",
       "source_ref": "software--b5b3dafb-beaf-5c78-ad81-dce9850ac98b",
       "target_ref": "vulnerability--ac525f00-fc6e-542e-bbf7-c4ee46c93d29"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a8aa334b-c72f-563b-9572-c82aebd16632",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--6532ef34-0ae5-51f0-a31b-9a84af47e3f4",
+      "target_ref": "vulnerability--4270a218-189d-56e6-a312-29d6f84ddfcf"
     },
     {
       "type": "relationship",
@@ -24372,6 +24394,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2f81a93c-5ecc-5efa-8734-dd2461ea93cb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:37:48.000Z",
+      "modified": "2026-12-03T22:37:48.000Z",
+      "name": "Apache Submarine: Improper authentication vulnerability (CVE-2026-129817)",
+      "description": "## Overview\n\nApache Submarine is affected by an improper authentication vulnerability (CVE-2026-129817) that allows attackers to bypass API authorization rules. This vulnerability impacts all versions of the software. Because the Apache Submarine project has been retired, the maintainers have confirmed that no security updates or patches will be released to address this issue.\n\n## Impact\n\nThe vulnerability is assigned a CVSS v3.1 base score of 9.8. Successful exploitation allows unauthorized access to API functionality by bypassing existing authorization rules.\n\n## Recommendation\n\n- Immediately restrict network access to any remaining instances of Apache Submarine to trusted users only.\n- Assess organizational dependency on the product and plan for migration to an active, maintained alternative, as the software is no longer supported.",
+      "published": "2026-12-03T22:37:48.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2547a457-f5c9-5a8c-92e2-ac570993d8ec",
+        "vulnerability--17d67ce2-0d78-59b7-a8bb-c06232391748"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-apache-submarine-auth-bypass-cve-2026-129817",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apache-submarine-auth-bypass-cve-2026-129817/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-129817"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129817"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-apache-submarine-auth-bypass-cve-2026-129817",
+      "x_craftedsignal_event_id": "brief-2026-12-03-apache-submarine-auth-bypass-cve-2026-129817",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-submarine-auth-bypass-cve-2026-129817/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:37:48.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.00426,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -45161,6 +45228,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--cfa89906-6474-51ec-bcf3-208ffa251c38",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:37:31.000Z",
+      "modified": "2026-12-03T22:37:31.000Z",
+      "name": "FreeRDP: Client smartcard channel out-of-bounds read (CVE-2026-137454)",
+      "description": "## Overview\nFreeRDP before 3.33.0 contains an out-of-bounds read in the client smartcard channel. The issue occurs because the SCARD_IOCTL_LISTREADERSW decoding accepts an odd cBytes value, leaving the mszGroups wide-string buffer without an aligned NUL terminator. \n\n## Attack Chain\n1. A remote peer that has completed the RDP handshake is connected to a client started with /smartcard.\n2. The peer announces an SCARD device.\n3. The peer sends a crafted IRP_MJ_DEVICE_CONTROL request with the IoControlCode SCARD_IOCTL_LISTREADERSW (0x0009002C) where the cBytes value is odd.\n4. The client processes the request, resulting in an out-of-bounds read beyond a heap allocation.\n\n## Impact\nThe client process reads beyond a heap allocation, which can crash the client. The bytes that are read are used locally as a substring filter for reader names and are not returned to the peer; there is no documented information-disclosure gain.\n\n## Recommendation\nUpgrade FreeRDP to 3.33.0 or later.",
+      "published": "2026-12-03T22:37:31.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--6532ef34-0ae5-51f0-a31b-9a84af47e3f4",
+        "vulnerability--4270a218-189d-56e6-a312-29d6f84ddfcf"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-freerdp-smartcard-oob-read-cve-2026-137454",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-freerdp-smartcard-oob-read-cve-2026-137454/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-r664-f94r-rgg6"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137454"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-freerdp-smartcard-oob-read-cve-2026-137454",
+      "x_craftedsignal_event_id": "brief-2026-12-03-freerdp-smartcard-oob-read-cve-2026-137454",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-freerdp-smartcard-oob-read-cve-2026-137454/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:37:31.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "not_observed"
+      },
+      "x_craftedsignal_cvss_max": 5.3,
+      "x_craftedsignal_epss_max": 0.0056,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--cfe00207-4766-59bd-ba68-3f73480eec08",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T21:37:50.000Z",
@@ -52288,6 +52400,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--2547a457-f5c9-5a8c-92e2-ac570993d8ec",
+      "name": "Apache Submarine",
+      "vendor": "Apache Software Foundation"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--2550016e-3990-5f0a-9a66-c7d1085a13ca",
       "name": "Red Hat OpenShift Container Platform 4.15",
       "vendor": "Red Hat"
@@ -53862,6 +53981,13 @@
       "id": "software--64b805b2-f9cc-5151-970c-dbc4633d49f7",
       "name": "Red Hat OpenShift Container Platform 4.16",
       "vendor": "Red Hat"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--6532ef34-0ae5-51f0-a31b-9a84af47e3f4",
+      "name": "FreeRDP (\u003c 3.33.0)",
+      "vendor": "FreeRDP"
     },
     {
       "type": "software",
@@ -58513,6 +58639,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--17d67ce2-0d78-59b7-a8bb-c06232391748",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-129817",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-129817",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129817"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--18349090-0872-56d5-b0e6-9cc8676aa8ee",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -60747,6 +60889,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-142194",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142194"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--4270a218-189d-56e6-a312-29d6f84ddfcf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-137454",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137454",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137454"
         }
       ]
     },
