@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--7a6d5ffb-d70b-5eff-a669-bee60f5d26f2",
+  "id": "bundle--46ad2968-6ca1-5dc3-98d2-031f3bba0f17",
   "objects": [
     {
       "type": "attack-pattern",
@@ -4517,7 +4517,7 @@
       "id": "relationship--3ba045d0-6033-53e0-9413-348be11a0cbb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T11:22:24.000Z",
-      "modified": "2026-12-02T11:26:59.000Z",
+      "modified": "2026-12-03T14:02:43.000Z",
       "relationship_type": "uses",
       "source_ref": "report--8838dc89-27a6-57f2-8482-d2021a03a22c",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
@@ -13765,6 +13765,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--de8d0571-79a1-5a1a-a1f1-a55c8b7d5807",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2d3cb404-5634-5350-bec5-dc05ae27a982",
+      "target_ref": "vulnerability--6e6ff155-98dd-599e-8219-bfcdbe26b185"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--deb1e838-1402-503d-a21f-f3d4b325b090",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -15576,6 +15587,17 @@
       "relationship_type": "has",
       "source_ref": "software--de1e1a07-da6f-537f-a408-f266d73abe8f",
       "target_ref": "vulnerability--ee089d5f-493d-583e-bbf2-9d46effa9c6d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--fb31cf3e-2105-5c1a-8c63-49e94dc84443",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-02T11:22:24.000Z",
+      "modified": "2026-12-03T14:02:43.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--8838dc89-27a6-57f2-8482-d2021a03a22c",
+      "target_ref": "attack-pattern--e45ab8fc-efb0-5498-ad7e-0b8b432b8de2"
     },
     {
       "type": "relationship",
@@ -20890,6 +20912,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--38b5887c-d355-5e4e-9a90-719e96fde493",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T14:01:55.000Z",
+      "modified": "2026-12-03T14:01:55.000Z",
+      "name": "Django: Multiple vulnerabilities (WID-SEC-2026-4959)",
+      "description": "## Overview\n\nThe BSI has published an advisory detailing multiple vulnerabilities in the Django framework. An attacker could potentially exploit these flaws to achieve remote code execution with the privileges of the web service, conduct cross-site scripting (XSS) or SQL injection attacks, cause a denial-of-service (DoS) condition, or perform unauthorized data manipulation and disclosure.\n\n## Recommendation\n\n- Monitor the Django project's official security releases to identify the specific patched versions for these vulnerabilities.\n- Audit existing Django deployments to identify the currently installed version.\n- Apply security patches or upgrade to the latest supported Django release as soon as it becomes available.\n- Review access logs for abnormal request patterns targeting common injection vectors if you are operating an unpatched environment.",
+      "published": "2026-12-03T14:01:55.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--9efdfebd-3f35-5ff0-b1ae-4e2aa7d1bdd0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-django-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-django-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4959"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-django-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-03-django-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-django-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-03T14:01:55.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--390efb6f-3b78-5c60-a6fe-7117dfc19c59",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:32:00.000Z",
@@ -21311,6 +21371,44 @@
       "x_craftedsignal_cvss_max": 5.5,
       "x_craftedsignal_epss_max": 0.00287,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3db3e088-b808-5dd7-98f6-f271f01a8030",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T14:01:11.000Z",
+      "modified": "2026-12-03T14:01:11.000Z",
+      "name": "Apache Camel: Multiple vulnerabilities",
+      "description": "## Overview\n\nApache Camel is vulnerable to multiple security flaws. An attacker can exploit these vulnerabilities to bypass security controls, manipulate or disclose sensitive data, hijack sessions, and perform spoofing. These issues may also enable the execution of arbitrary code or unauthorized privilege escalation.\n\n## Recommendation\n\nInventory all deployments of Apache Camel and await official security updates from the Apache Software Foundation. Review existing integration configurations for adherence to the principle of least privilege, specifically around endpoint access and data handling.",
+      "published": "2026-12-03T14:01:11.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--5663f0bd-98b1-5f11-9487-0c146195d640"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-apache-camel-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apache-camel-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4966"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-apache-camel-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-03-apache-camel-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-camel-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-03T14:01:11.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -26817,12 +26915,13 @@
       "id": "report--6e1d0886-f66c-50e6-b34c-9a80d07da821",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T20:26:00.000Z",
-      "modified": "2026-12-02T20:26:00.000Z",
+      "modified": "2026-12-03T14:02:43.000Z",
       "name": "Fortra GoAnywhere MFT: Stored Cross-Site Scripting (CVE-2026-18543)",
       "description": "## Overview\nFortra GoAnywhere MFT contains a stored cross-site scripting (XSS) vulnerability in the 'Recent Web User Logins' dashboard gadget. An unauthenticated attacker can supply crafted input that is stored and later rendered to an administrator without proper neutralization, resulting in arbitrary JavaScript execution in the administrator's browser session.\n\n## Impact\nSuccessful exploitation allows an unauthenticated attacker to execute arbitrary JavaScript in the context of an administrator session. This vulnerability is assigned a CVSS v3.1 base score of 9.3.\n\n## Recommendation\nUpgrade to GoAnywhere MFT version 7.10.3 or later to remediate the vulnerability.",
       "published": "2026-12-02T20:26:00.000Z",
       "object_refs": [
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2d3cb404-5634-5350-bec5-dc05ae27a982",
         "software--d521571b-c614-5873-9dae-3700b830499e",
         "vulnerability--6e6ff155-98dd-599e-8219-bfcdbe26b185"
       ],
@@ -26839,14 +26938,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18543"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4957"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-02-goanywhere-mft-xss-cve-2026-18543",
       "x_craftedsignal_event_id": "brief-2026-12-02-goanywhere-mft-xss-cve-2026-18543",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-goanywhere-mft-xss-cve-2026-18543/",
-      "x_craftedsignal_activity_at": "2026-12-02T20:26:00.000Z",
+      "x_craftedsignal_activity_at": "2026-12-03T14:02:43.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -30288,12 +30391,13 @@
       "id": "report--8838dc89-27a6-57f2-8482-d2021a03a22c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T11:22:24.000Z",
-      "modified": "2026-12-02T11:26:59.000Z",
+      "modified": "2026-12-03T14:02:43.000Z",
       "name": "Red Hat Ansible Tower: Multiple Vulnerabilities",
       "description": "## Overview\n\nThe BSI has reported multiple vulnerabilities affecting Ansible Tower. These vulnerabilities can be exploited by local or remote attackers to disclose sensitive information or escalate privileges on the target system. Specific CVE identifiers and version-specific technical details were not disclosed in the primary advisory.\n\n## Recommendation\n\n- Inventory all instances of Ansible Tower within the environment.\n- Monitor the Red Hat product security portal for official security advisories and patch releases associated with these vulnerabilities.\n- Apply vendor-supplied security updates as soon as they are made available.",
       "published": "2026-12-02T11:22:24.000Z",
       "object_refs": [
         "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "attack-pattern--e45ab8fc-efb0-5498-ad7e-0b8b432b8de2",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--10e6cf1a-5d8b-5652-b0ae-6fe43e6e9d28"
       ],
@@ -30302,6 +30406,10 @@
           "source_name": "craftedsignal",
           "external_id": "brief-2026-12-02-ansible-tower-vulnerabilities",
           "url": "https://feed.craftedsignal.io/briefs/2026-12-ansible-tower-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-0806"
         },
         {
           "source_name": "reference",
@@ -30315,9 +30423,9 @@
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-02-ansible-tower-vulnerabilities",
       "x_craftedsignal_event_id": "brief-2026-12-02-ansible-tower-vulnerabilities",
-      "x_craftedsignal_revision": 2,
+      "x_craftedsignal_revision": 3,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ansible-tower-vulnerabilities/",
-      "x_craftedsignal_activity_at": "2026-12-02T11:26:59.000Z",
+      "x_craftedsignal_activity_at": "2026-12-03T14:02:43.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -38522,6 +38630,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--dc85152f-6d0f-5aea-b60a-f59dc2dacdf1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T14:00:07.000Z",
+      "modified": "2026-12-03T14:00:07.000Z",
+      "name": "KDE Kmail: Information disclosure vulnerability",
+      "description": "## Overview\n\nA vulnerability exists in the Kmail email client that permits a remote, anonymous attacker to exploit the application and cause the disclosure of sensitive information. The source, BSI, indicates that users should monitor security updates provided by their Linux distribution maintainers to obtain the necessary remediation when available.\n\n## Recommendation\n\n- Monitor security bulletins from your Linux distribution vendor (e.g., Debian, Fedora, openSUSE) for Kmail-specific security updates.\n- Apply patches as soon as they are made available by the distribution maintainers.",
+      "published": "2026-12-03T14:00:07.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--4e04582f-a3af-56fa-a8b4-89c3ca119661"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-kmail-info-disclosure",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-kmail-info-disclosure/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4976"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-kmail-info-disclosure",
+      "x_craftedsignal_event_id": "brief-2026-12-03-kmail-info-disclosure",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-kmail-info-disclosure/",
+      "x_craftedsignal_activity_at": "2026-12-03T14:00:07.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--dce6264d-412f-5676-a576-84a1b8c20059",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T21:37:05.000Z",
@@ -38564,6 +38710,44 @@
       },
       "x_craftedsignal_cvss_max": 8,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ddf28fcf-e3d6-5713-bac2-534bacbca444",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T13:59:58.000Z",
+      "modified": "2026-12-03T13:59:58.000Z",
+      "name": "Red Hat JBoss Enterprise Application Platform: Multiple Vulnerabilities",
+      "description": "## Overview\n\nRed Hat has reported multiple vulnerabilities affecting the JBoss Enterprise Application Platform. These flaws can be leveraged by remote, unauthenticated attackers to perform several malicious actions, including remote code execution (RCE), information disclosure, security bypass, or causing a denial of service (DoS). Specific CVEs and affected version strings remain undisclosed in the primary advisory. Users are encouraged to monitor vendor channels for the release of security updates.\n\n## Recommendation\n\n- Identify all instances of Red Hat JBoss Enterprise Application Platform within the environment to prepare for patching.\n- Monitor the Red Hat official security advisories for the publication of specific CVEs and fixed version numbers related to JBoss Enterprise Application Platform.",
+      "published": "2026-12-03T13:59:58.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--b331c19d-a601-54fd-9f5a-038da0e46552"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-red-hat-jboss-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-red-hat-jboss-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-1912"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-red-hat-jboss-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-03-red-hat-jboss-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-red-hat-jboss-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-03T13:59:58.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -43301,6 +43485,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--2d3cb404-5634-5350-bec5-dc05ae27a982",
+      "name": "GoAnywhere MFT",
+      "vendor": "Fortra"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--2d4ff10d-e59e-5e7b-acd1-b7604f47577e",
       "name": "Aspera HTTP Gateway (1.4.1 through 2.3.5)",
       "vendor": "IBM"
@@ -43896,6 +44087,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--4e04582f-a3af-56fa-a8b4-89c3ca119661",
+      "name": "Kmail",
+      "vendor": "KDE"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--4e954190-10c0-5675-942a-3c5500c70c38",
       "name": "mbNET.mini (\u003e= 3.0.0, \u003c 3.0.4)"
     },
@@ -44063,6 +44261,13 @@
       "id": "software--564ba225-078b-521b-856a-7849fc2d95b7",
       "name": "llama.cpp (up to 0.8.0)",
       "vendor": "ggml-org"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--5663f0bd-98b1-5f11-9487-0c146195d640",
+      "name": "Camel",
+      "vendor": "Apache"
     },
     {
       "type": "software",
@@ -45526,6 +45731,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--9efdfebd-3f35-5ff0-b1ae-4e2aa7d1bdd0",
+      "name": "Django",
+      "vendor": "Django Software Foundation"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--9f0a03d0-4e9f-5322-bfb3-2f6760110e23",
       "name": "Red Hat build of Apache Camel for Spring Boot 4",
       "vendor": "Red Hat"
@@ -45954,6 +46166,13 @@
       "id": "software--b29a6e7e-2f78-593c-ba77-8420d4309cc2",
       "name": "swoole (\u003e= 6.2.0, \u003c 6.2.7)",
       "vendor": "swoole"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--b331c19d-a601-54fd-9f5a-038da0e46552",
+      "name": "JBoss Enterprise Application Platform",
+      "vendor": "Red Hat"
     },
     {
       "type": "software",

@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-02-ansible-tower-vulnerabilities
 event_id: brief-2026-12-02-ansible-tower-vulnerabilities
-revision: 2
-activity_at: "2026-12-02T11:26:59Z"
+revision: 3
+activity_at: "2026-12-03T14:02:43Z"
 revision_history:
   - revision: 2
     at: "2026-12-02T11:26:59Z"
@@ -16,11 +16,23 @@ revision_history:
       - updates
     source_urls:
       - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4912
+  - revision: 3
+    at: "2026-12-03T14:02:43Z"
+    checksum: sha256:d320edd48c0d580fed76007f1def1d13f8ad9243de5f3385302ba0c6ffa5c6a9
+    summary: added coverage for Ansible Tower
+    changed_fields:
+      - action_plan
+      - lastmod
+      - references
+      - ttps
+      - updates
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-0806
 title: 'Red Hat Ansible Tower: Multiple Vulnerabilities'
 slug: 2026-12-ansible-tower-vulnerabilities
 description: Red Hat Ansible Tower contains multiple vulnerabilities allowing local or remote attackers to perform information disclosure or privilege escalation.
 date: "2026-12-02T11:22:24Z"
-lastmod: "2026-12-02T11:25:00Z"
+lastmod: "2026-12-03T13:59:54Z"
 type: advisory
 types:
   - advisory
@@ -46,9 +58,16 @@ mitre_ttps:
     technique_name: Exploitation for Privilege Escalation
     evidence: Ein lokaler oder entfernter Angreifer kann mehrere Schwachstellen in Ansible Tower ausnutzen, um Informationen offenzulegen oder seine Privilegien zu erweitern.
     confidence_band: high
+  - tactic_id: TA0001
+    tactic_name: Initial Access
+    technique_id: T1189
+    technique_name: Drive-by Compromise
+    evidence: A remote, unauthenticated attacker can exploit a vulnerability in Ansible Tower to perform a Cross-Site Scripting attack.
+    confidence_band: high
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-1352
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4912
+  - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-0806
 action_plan:
   priority: elevated
   owners:
@@ -64,6 +83,10 @@ action_plan:
       owner: IT Operations
       due: 48h
       evidence: Source identifies Ansible Tower as the affected product.
+    - action: Inventory all public-facing Ansible Tower instances.
+      owner: IT Operations
+      due: 24h
+      evidence: Vulnerability requires remote access for exploitation.
   enrichment_needed:
     - item: CVE identifiers associated with WID-SEC-2026-4912
       owner: CTI
@@ -86,6 +109,11 @@ action_plan:
       owner: IT Operations
       addresses: Ansible Tower
       evidence: Source confirms vulnerabilities in the product that require remediation.
+    - priority: short_term
+      action: Restrict access to the Ansible Tower web interface to authorized internal networks or via VPN only.
+      owner: IT Operations
+      addresses: Red Hat Ansible Tower
+      evidence: Mitigation recommended to reduce attack surface for remote-exploitable web vulnerabilities.
   gaps:
     - Missing CVE metadata, affected version ranges, and specific remediation patches.
 updates:
@@ -96,6 +124,13 @@ updates:
       - bsi
     source_urls:
       - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4912
+  - at: "2026-12-03T13:59:54Z"
+    level: L1
+    summary: added coverage for Ansible Tower
+    sources:
+      - bsi
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-0806
 ---
 
 ## Overview
