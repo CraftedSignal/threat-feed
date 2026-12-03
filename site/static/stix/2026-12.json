@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--0b94f76e-a11b-5f6b-8681-792837be36d5",
+  "id": "bundle--bf0082fb-0afb-5085-b5a4-c895bec0f53f",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1315,6 +1315,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--00451b6a-a944-53b4-9669-314e016b93c6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--1d1d4e60-a644-5a4d-97dc-51553d20a2df",
+      "target_ref": "vulnerability--c3edabaf-11ce-516d-80c4-5b7521895fd0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--00477f08-61ec-511b-a4bc-9017968763a4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -1454,6 +1465,17 @@
       "relationship_type": "has",
       "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
       "target_ref": "vulnerability--e372722e-b2cb-5fe9-9cbc-5cc454a64e4b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--02c64f02-1468-520f-a24f-5fe795701db9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:24:16.000Z",
+      "modified": "2026-12-03T22:24:16.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--11796068-69fc-5902-a64c-493e779a61c7",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -4802,6 +4824,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--362d86e2-ecfa-5e34-a613-d8b527448a17",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--38ab82ff-098c-5de1-861a-8b839bac6903",
+      "target_ref": "vulnerability--d5d208ab-26d1-5668-bd92-7bae13d2bbf0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--3670d91e-4fff-5274-a9ae-5ffe471de32e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -4941,6 +4974,17 @@
       "relationship_type": "has",
       "source_ref": "software--23154926-5ad8-5bae-93f5-6c4689658fb2",
       "target_ref": "vulnerability--355d8d26-3abe-540c-ba99-4cf5841eeea6"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3870da86-8a1b-58af-98f0-1df3f99c4080",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2261dd4b-a15d-5df3-9dd3-9be43332e32b",
+      "target_ref": "vulnerability--e7216299-395c-51d3-880e-77bd985d6fa8"
     },
     {
       "type": "relationship",
@@ -6041,6 +6085,17 @@
       "relationship_type": "uses",
       "source_ref": "report--db4db7e7-f7f1-530c-a6f6-2426d28066d7",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--47f8500e-c476-5fc1-b6b6-531b33576b70",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c3952f72-31b0-58b1-ac29-3a8450159c13",
+      "target_ref": "vulnerability--e7216299-395c-51d3-880e-77bd985d6fa8"
     },
     {
       "type": "relationship",
@@ -8432,6 +8487,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6aff4ea4-3596-5a5e-a47e-71c523eea780",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b4ee8ce5-dcb1-50c3-bdf6-0e11ca20ec21",
+      "target_ref": "vulnerability--e7216299-395c-51d3-880e-77bd985d6fa8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--6b1db33f-4252-507d-87ab-dcd5ed0e9076",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -9891,6 +9957,17 @@
       "relationship_type": "has",
       "source_ref": "software--7cc0a6f1-196b-5e3e-82b7-1af11e650784",
       "target_ref": "vulnerability--770834bb-bee1-5ba8-b742-ff2cc839cb4d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--83eefd84-caa1-5568-adaf-fb2895fe9dbf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:23:35.000Z",
+      "modified": "2026-12-03T22:23:35.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--97bec0f8-3e67-5b6e-ab88-b02db56586a1",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -11633,6 +11710,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--9da8d098-dd10-51af-8aea-698431af7966",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--94205620-a311-52e8-a9d3-cc2acb713dad",
+      "target_ref": "vulnerability--e7216299-395c-51d3-880e-77bd985d6fa8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--9db75d3b-c8bb-5702-9b6b-24bf8eb70e0c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -12751,6 +12839,17 @@
       "relationship_type": "has",
       "source_ref": "software--709d4524-ae03-5c1b-907d-52d3407c824d",
       "target_ref": "vulnerability--db8a13db-1b02-5351-b10c-34027204a0be"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--acd4cc1c-0077-56d9-b08e-9a1a4e90a6be",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:24:16.000Z",
+      "modified": "2026-12-03T22:24:16.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--11796068-69fc-5902-a64c-493e779a61c7",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -16260,6 +16359,17 @@
       "relationship_type": "has",
       "source_ref": "software--eb696475-bf41-5f1e-9c86-0ba79b0ba900",
       "target_ref": "vulnerability--d094f4a8-be78-5c9d-a937-124b7a25c783"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e3bbcbd3-b4dd-508f-abc7-dd194deff914",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--1d1d4e60-a644-5a4d-97dc-51553d20a2df",
+      "target_ref": "vulnerability--dbb90d8c-c110-5d0a-a98e-0654a9a4ca22"
     },
     {
       "type": "relationship",
@@ -20263,6 +20373,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--11796068-69fc-5902-a64c-493e779a61c7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:24:16.000Z",
+      "modified": "2026-12-03T22:24:16.000Z",
+      "name": "Edimax BR-6208AC: Web-based configuration interface OS command injection (CVE-2026-143935)",
+      "description": "## Overview\n\nA critical OS command injection vulnerability exists in the Edimax BR-6208AC (version 1.03) within its Web-based Configuration Interface. The issue resides in the function formWlbasic within the file /goform/formWlbasic. Manipulation of the rootAPmac argument allows for OS command injection. While the vendor was contacted, they have not responded to this disclosure. Publicly available exploit code for this vulnerability exists.\n\n## Attack Chain\n\nAn attacker can launch the attack remotely. According to the CVE vectors, exploitation requires High privileges (PR:H), meaning the attacker must be authenticated to the administrative interface to trigger the vulnerability.\n\n## Impact\n\nSuccessful exploitation results in the execution of arbitrary OS commands on the vulnerable device. This allows for full compromise of the router, affecting confidentiality, integrity, and availability.\n\n## Recommendation\n\nNo vendor-supplied fix is currently available. It is recommended to restrict access to the Web-based Configuration Interface to trusted management networks or disable the interface if it is not required for operations.",
+      "published": "2026-12-03T22:24:16.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1d1d4e60-a644-5a4d-97dc-51553d20a2df",
+        "vulnerability--c3edabaf-11ce-516d-80c4-5b7521895fd0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-edimax-br-6208ac-command-injection-cve-2026-143935",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-edimax-br-6208ac-command-injection-cve-2026-143935/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-143935"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143935"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-edimax-br-6208ac-command-injection-cve-2026-143935",
+      "x_craftedsignal_event_id": "brief-2026-12-03-edimax-br-6208ac-command-injection-cve-2026-143935",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-edimax-br-6208ac-command-injection-cve-2026-143935/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:24:16.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--11e22356-f75d-55c0-b461-d56fe4858032",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T21:54:34.000Z",
@@ -21390,6 +21546,57 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1c8c549f-e6a4-57b8-aad8-cd0e410c7b4a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:24:07.000Z",
+      "modified": "2026-12-03T22:24:07.000Z",
+      "name": "IBM i: Advanced Job Scheduler command execution (CVE-2026-108183)",
+      "description": "## Overview\nIBM i versions 7.3, 7.4, 7.5, and 7.6 contain a critical vulnerability in the Advanced Job Scheduler for i. An unauthenticated remote attacker can leverage this vulnerability by sending specially crafted network requests to the service, resulting in the execution of arbitrary operating system commands. IBM indicates that the application of specific PTF patches will restrict certain Advanced Job Scheduler operations.\n\n## Impact\nThis vulnerability carries a CVSS v3.1 base score of 9.8. Successful exploitation allows an unauthenticated remote attacker to execute arbitrary system commands, potentially leading to full system compromise.\n\n## Recommendation\nAdministrators should immediately apply PTF SJ12224 to IBM i releases 7.3, 7.4, 7.5, and 7.6. Review the associated PTF cover letters for operational impact, as applying this patch restricts some Advanced Job Scheduler functionality. Users on unsupported versions should upgrade to a supported release where this vulnerability is remediated.",
+      "published": "2026-12-03T22:24:07.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2261dd4b-a15d-5df3-9dd3-9be43332e32b",
+        "software--94205620-a311-52e8-a9d3-cc2acb713dad",
+        "software--b4ee8ce5-dcb1-50c3-bdf6-0e11ca20ec21",
+        "software--c3952f72-31b0-58b1-ac29-3a8450159c13",
+        "vulnerability--e7216299-395c-51d3-880e-77bd985d6fa8"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-ibm-i-command-execution-cve-2026-108183",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-ibm-i-command-execution-cve-2026-108183/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-108183"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108183"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.ibm.com/mysupport/s/fix-information?legacy=SJ12224"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-ibm-i-command-execution-cve-2026-108183",
+      "x_craftedsignal_event_id": "brief-2026-12-03-ibm-i-command-execution-cve-2026-108183",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ibm-i-command-execution-cve-2026-108183/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:24:07.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -37407,6 +37614,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--97bec0f8-3e67-5b6e-ab88-b02db56586a1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:23:35.000Z",
+      "modified": "2026-12-03T22:23:35.000Z",
+      "name": "Edimax BR-6208AC: OS Command Injection in Web Configuration Interface",
+      "description": "## Overview\n\nA flaw has been identified in the Edimax BR-6208AC router, specifically in version 1.03. The vulnerability exists within the `formAccept` function of the `/goform/formAccept` file in the Web-based Configuration Interface. By manipulating the `submit-url` argument, an attacker can trigger OS command injection. The attack can be initiated remotely.\n\n## Impact\n\nSuccessful exploitation allows for the execution of arbitrary operating system commands. Public exploit code for this vulnerability is available.\n\n## Recommendation\n\nNo vendor-provided fix is currently available as the vendor has not responded to disclosure attempts. Users should restrict network access to the web-based management interface of the affected devices.",
+      "published": "2026-12-03T22:23:35.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1d1d4e60-a644-5a4d-97dc-51553d20a2df",
+        "vulnerability--dbb90d8c-c110-5d0a-a98e-0654a9a4ca22"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-edimax-br-6208ac-command-injection-cve-2026-143883",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-edimax-br-6208ac-command-injection-cve-2026-143883/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-143883"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143883"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-edimax-br-6208ac-command-injection-cve-2026-143883",
+      "x_craftedsignal_event_id": "brief-2026-12-03-edimax-br-6208ac-command-injection-cve-2026-143883",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-edimax-br-6208ac-command-injection-cve-2026-143883/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:23:35.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--9821b769-e3e8-5532-aecb-def91c31b55e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T05:28:22.000Z",
@@ -44693,6 +44945,54 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--daa86dce-ef9c-5ac8-8fed-6961517c8dab",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T22:23:46.000Z",
+      "modified": "2026-12-03T22:23:46.000Z",
+      "name": "IBM Financial Transaction Manager: Arbitrary code execution (CVE-2026-18155)",
+      "description": "## Overview\nIBM Financial Transaction Manager (FTM) is vulnerable to arbitrary code execution through the deserialization of untrusted data. The vulnerability is assigned a CVSS v3.1 base score of 9.6, indicating critical severity.\n\n## Attack Chain\nThe vulnerability is exploitable by a remote attacker with no privileges (PR:N) over an adjacent network (AV:A). It involves no user interaction (UI:N) and results in full impact to confidentiality, integrity, and availability (C:H/I:H/A:H) in a changed scope (S:C).\n\n## Impact\nSuccessful exploitation allows a remote attacker to execute arbitrary code on the affected deployment.\n\n## Recommendation\nIBM provides remediation for the affected products. Users should upgrade to version 4.0.11.2 or later as specified in the official IBM support guidance: https://www.ibm.com/support/pages/node/7285662#40112.",
+      "published": "2026-12-03T22:23:46.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--38ab82ff-098c-5de1-861a-8b839bac6903",
+        "vulnerability--d5d208ab-26d1-5668-bd92-7bae13d2bbf0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-ibm-ftm-deserialization-cve-2026-18155",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-ibm-ftm-deserialization-cve-2026-18155/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-18155"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18155"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.ibm.com/support/pages/node/7285662#40112"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-ibm-ftm-deserialization-cve-2026-18155",
+      "x_craftedsignal_event_id": "brief-2026-12-03-ibm-ftm-deserialization-cve-2026-18155",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ibm-ftm-deserialization-cve-2026-18155/",
+      "x_craftedsignal_activity_at": "2026-12-03T22:23:46.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.6,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--dadc1f88-848c-5189-a6cf-cfcde8e492a8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T11:28:28.000Z",
@@ -50289,6 +50589,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--1d1d4e60-a644-5a4d-97dc-51553d20a2df",
+      "name": "BR-6208AC (= 1.03)",
+      "vendor": "Edimax"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--1d1ff13b-c704-5109-bc66-0ff891619f3f",
       "name": "Apache Camel (4.0.0 through 4.18.5)",
       "vendor": "Apache"
@@ -50850,6 +51157,13 @@
       "spec_version": "2.1",
       "id": "software--388a996b-54a6-5fc0-b065-156096b9ee20",
       "name": "pafex"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--38ab82ff-098c-5de1-861a-8b839bac6903",
+      "name": "Financial Transaction Manager (FTM)",
+      "vendor": "IBM"
     },
     {
       "type": "software",
@@ -64680,6 +64994,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--c3edabaf-11ce-516d-80c4-5b7521895fd0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-143935",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-143935",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143935"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--c47b8ea5-66e0-566d-941c-f8cea64193e3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -65512,6 +65842,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--d5d208ab-26d1-5668-bd92-7bae13d2bbf0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-18155",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-18155",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18155"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--d6736bf4-b86b-5d1e-a2ad-e7b418e71a29",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -65698,6 +66044,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-142596",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142596"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--dbb90d8c-c110-5d0a-a98e-0654a9a4ca22",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-143883",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-143883",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143883"
         }
       ]
     },
@@ -66130,6 +66492,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-142692",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142692"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e7216299-395c-51d3-880e-77bd985d6fa8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-108183",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-108183",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108183"
         }
       ]
     },
