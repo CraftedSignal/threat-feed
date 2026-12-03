@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 23
-activity_at: "2026-12-03T16:27:11Z"
+revision: 24
+activity_at: "2026-12-03T16:36:15Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -297,6 +297,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-87408
+  - revision: 24
+    at: "2026-12-03T16:36:15Z"
+    checksum: sha256:6932862881cf1e2cb851b825131c4c29dfe00c10c49ef412f11c7ee5b6d8de1f
+    summary: added CVE-2026-87408
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-87408
 title: Oracle Security Updates - December 2026
@@ -908,7 +916,7 @@ updates:
 
 ## Overview
 
-This roundup covers 67 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, Java SE, MySQL Cluster, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, VM VirtualBox, ZFS Storage Appliance Kit, iSupport.
+This roundup covers 68 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, Java SE, MySQL Cluster, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, VM VirtualBox, ZFS Storage Appliance Kit, iSupport.
 
 ## Summary
 
@@ -920,7 +928,7 @@ This roundup covers 67 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-101744](#cve-2026-101744) | Agile Engineering Data Management (6.2.1.0) | High | 8.4 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101744) (authoritative) |
 | [CVE-2026-101746](#cve-2026-101746) | Agile Engineering Data Management (6.2.1) | High | 7.3 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101746) (authoritative) |
 | [CVE-2026-91512](#cve-2026-91512) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91512) (authoritative) |
-| [CVE-2026-91520](#cve-2026-91520) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91520) (authoritative) |
+| [CVE-2026-91520](#cve-2026-91520) | Agile Product Lifecycle Management for Process (6.2.4) | High | 8.8 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91520) (authoritative) |
 | [CVE-2026-91521](#cve-2026-91521) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91521) (authoritative) |
 | [CVE-2026-91550](#cve-2026-91550) | Agile Product Lifecycle Management for Process (6.2.4) | High | 8.8 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91550) (authoritative) |
 | [CVE-2026-91573](#cve-2026-91573) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91573) (authoritative) |
@@ -976,11 +984,12 @@ This roundup covers 67 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-101847](#cve-2026-101847) | Oracle E-Business Suite (12.2.3 - 12.2.15) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101847) (authoritative) |
 | [CVE-2026-101849](#cve-2026-101849) | E-Business Suite (12.2.3-12.2.15) | High | 7.6 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101849) (authoritative) |
 | [CVE-2026-101851](#cve-2026-101851) | E-Business Suite (12.2.3-12.2.15) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101851) (authoritative) |
-| [CVE-2026-83361](#cve-2026-83361) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83361) (authoritative) |
+| [CVE-2026-83361](#cve-2026-83361) | n/a | High | 8.1 | 0.36% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83361) (authoritative) |
 | [CVE-2026-83363](#cve-2026-83363) | n/a | High | 8.8 | 0.43% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83363) (authoritative) |
 | [CVE-2026-87301](#cve-2026-87301) | VM VirtualBox (7.2.16) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87301) (authoritative) |
 | [CVE-2026-91338](#cve-2026-91338) | iSupport (12.2.3-12.2.15) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91338) (authoritative) |
 | [CVE-2026-91347](#cve-2026-91347) | n/a | High | 8.5 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91347) (authoritative) |
+| [CVE-2026-87408](#cve-2026-87408) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87408) (authoritative) |
 
 
 ## By product
@@ -1549,3 +1558,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91338
 Oracle E-Business Suite iSupport component contains a vulnerability in the Service Requests module affecting versions 12.2.3 through 12.2.15. The vulnerability allows a low-privileged attacker with network access via HTTP to compromise the system, enabling unauthorized modification, deletion, or creation of critical data, as well as causing a partial denial-of-service. The vulnerability has an impact on the scope (S:C), suggesting potential cross-product compromise.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91347
+
+## CVE-2026-87408
+
+CVE-2026-87408 is a high-severity vulnerability in the Oracle Applications Framework component of Oracle E-Business Suite that allows a low-privileged attacker to compromise the application via HTTP. The vulnerability requires user interaction to execute, resulting in unauthorized data access, modification, or deletion across the affected framework. The flaw involves a scope change and poses significant confidentiality and integrity risks.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-87408
