@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--eec87ccb-92bb-5dc2-b4b4-6ef42a66fb34",
+  "id": "bundle--9a2471bc-21fb-51a1-9a4c-c6d7cd7c9cce",
   "objects": [
     {
       "type": "attack-pattern",
@@ -4114,6 +4114,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--4648518f-1053-514d-a25c-1fdc3f48475b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3959aca7-289e-5d35-980f-afd61038dce9",
+      "target_ref": "vulnerability--5044f8ff-c0c4-5859-9e7c-edb6ec83071b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--467817cf-8264-5b3c-bec1-2844ec2a6253",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -5643,6 +5654,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--66d48774-6b17-5c2c-94a6-2fcf5ff0c174",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--9576e258-5102-5f75-95e8-a663d5d6f5fd",
+      "target_ref": "vulnerability--5044f8ff-c0c4-5859-9e7c-edb6ec83071b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--66fab68f-8a33-5b6a-afcb-3e52ed789abf",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -5936,6 +5958,17 @@
       "relationship_type": "has",
       "source_ref": "software--a0e5b03e-f9c1-58b6-8165-9e50d44905fd",
       "target_ref": "vulnerability--8501b1f1-a58c-5373-94b9-81d26db5305f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6cd46cd1-165b-5321-9664-20dda260abf5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T01:13:07.000Z",
+      "modified": "2026-12-03T01:13:07.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--2903b55b-0c3a-54ca-8cfa-194f3285b7f9",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
     },
     {
       "type": "relationship",
@@ -10109,6 +10142,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--cc610aa9-2156-5d8e-9def-86f9a7d68df8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0189de1d-352d-59f0-a10a-b3e3d645704b",
+      "target_ref": "vulnerability--b70bb44b-49bf-5c92-9205-9e136f36eccd"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--ccf388e2-74a6-545c-b72b-9921b0030157",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -10787,6 +10831,17 @@
       "relationship_type": "has",
       "source_ref": "software--9f0a03d0-4e9f-5322-bfb3-2f6760110e23",
       "target_ref": "vulnerability--ee5202fa-ff14-5a67-af2b-4cd36b9168cd"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--dd9f0bef-f414-5871-9258-8467431e5de4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e4865661-84cf-583c-9de9-c80918546fca",
+      "target_ref": "vulnerability--b70bb44b-49bf-5c92-9205-9e136f36eccd"
     },
     {
       "type": "relationship",
@@ -15242,6 +15297,47 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2903b55b-0c3a-54ca-8cfa-194f3285b7f9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T01:13:07.000Z",
+      "modified": "2026-12-03T01:13:07.000Z",
+      "name": "Apache TinkerPop gremlin-server: Denial of service (CVE-2026-133953)",
+      "description": "## Overview\n\nA vulnerability exists in Apache TinkerPop gremlin-server (CVE-2026-133953) where certain graph traversals bypass the configured evaluationTimeout. This results in a failure to release resources, allowing these traversals to persist and consume server resources beyond expected thresholds, creating a potential denial-of-service (DoS) condition.\n\n## Impact\n\nSuccessful exploitation allows an attacker to consume server resources through long-running traversals, which may lead to service degradation or denial of service.\n\n## Recommendation\n\n- Upgrade to Apache TinkerPop gremlin-server 3.7.8 or 3.8.3, as applicable, to mitigate this vulnerability.",
+      "published": "2026-12-03T01:13:07.000Z",
+      "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0189de1d-352d-59f0-a10a-b3e3d645704b",
+        "software--e4865661-84cf-583c-9de9-c80918546fca",
+        "vulnerability--b70bb44b-49bf-5c92-9205-9e136f36eccd"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-apache-tinkerpop-dos-cve-2026-133953",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apache-tinkerpop-dos-cve-2026-133953/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/985"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-apache-tinkerpop-dos-cve-2026-133953",
+      "x_craftedsignal_event_id": "brief-2026-12-03-apache-tinkerpop-dos-cve-2026-133953",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-tinkerpop-dos-cve-2026-133953/",
+      "x_craftedsignal_activity_at": "2026-12-03T01:13:07.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -26773,6 +26869,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--9e5aad00-0f7e-5de6-aa0e-c82f188836db",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T01:13:17.000Z",
+      "modified": "2026-12-03T01:13:17.000Z",
+      "name": "OpenStack Ironic: Deployment cleaning bypass (CVE-2026-74250)",
+      "description": "## Overview\nOpenStack Ironic is affected by a vulnerability (CVE-2026-74250) where the autodetect deploy interface may fail to initiate the mandatory first cleaning step when a node is enrolled or when the interface is changed. This issue was reported by Jed Preist.\n\n## Impact\nThis flaw may result in nodes failing to undergo the required sanitization processes typically performed during the initial cleaning sequence. The vulnerability carries a CVSS 3.1 base score of 6.3, characterized by an attack vector of network, high attack complexity, and low privileges required, with a changed scope affecting confidentiality.\n\n## Recommendation\nUsers should upgrade to fixed releases where available. For Ironic, upgrade to version 35.0.2 or later for affected versions in the 32.0.0 branch (less than 35.0.2), or upgrade to 38.0.1 or later for affected versions in the 36.0.0 branch (less than 38.0.1).",
+      "published": "2026-12-03T01:13:17.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--3959aca7-289e-5d35-980f-afd61038dce9",
+        "software--9576e258-5102-5f75-95e8-a663d5d6f5fd",
+        "vulnerability--5044f8ff-c0c4-5859-9e7c-edb6ec83071b"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-03-ironic-cleaning-bypass-cve-2026-74250",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-ironic-cleaning-bypass-cve-2026-74250/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-74250"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/984"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-03-ironic-cleaning-bypass-cve-2026-74250",
+      "x_craftedsignal_event_id": "brief-2026-12-03-ironic-cleaning-bypass-cve-2026-74250",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ironic-cleaning-bypass-cve-2026-74250/",
+      "x_craftedsignal_activity_at": "2026-12-03T01:13:17.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 6.3,
+      "x_craftedsignal_epss_max": 0.00254,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--9e71f4e5-b80c-54f5-ab33-a97e3d4f213f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T13:00:41.000Z",
@@ -34778,6 +34920,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0189de1d-352d-59f0-a10a-b3e3d645704b",
+      "name": "gremlin-server (3.4.0 through 3.7.7)",
+      "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--02ec8081-2323-5fc0-8536-321abc514839",
       "name": "Spring Cloud Netflix (\u003e= 5.0.0, \u003c 5.0.3.1)",
       "vendor": "Spring"
@@ -35579,6 +35728,13 @@
       "id": "software--37ba9886-ca4c-5b47-aa01-16e8f92794c4",
       "name": "Ability™ APM Predict (through 25.2.1)",
       "vendor": "ABB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--3959aca7-289e-5d35-980f-afd61038dce9",
+      "name": "Ironic (\u003e= 36.0.0, \u003c 38.0.1)",
+      "vendor": "OpenStack"
     },
     {
       "type": "software",
@@ -36852,6 +37008,13 @@
       "id": "software--955bec94-5ae2-5579-9b77-08ff84c09058",
       "name": "Tangible: Loops \u0026 Logic (\u003c= 4.3.3)",
       "vendor": "tangibleinc"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--9576e258-5102-5f75-95e8-a663d5d6f5fd",
+      "name": "Ironic (\u003e= 32.0.0, \u003c 35.0.2)",
+      "vendor": "OpenStack"
     },
     {
       "type": "software",
@@ -38177,6 +38340,13 @@
       "id": "software--e42c28d5-6a6f-5016-be06-c8a376e86d63",
       "name": "Linux Kernel (\u003e= 6.12, \u003c 6.12.101; \u003e= 6.13, \u003c 6.18.42; \u003e= 6.19, \u003c 7.1.6)",
       "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--e4865661-84cf-583c-9de9-c80918546fca",
+      "name": "gremlin-server (3.8.0 through 3.8.2)",
+      "vendor": "Apache"
     },
     {
       "type": "software",
@@ -41208,6 +41378,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-139361",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139361"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--5044f8ff-c0c4-5859-9e7c-edb6ec83071b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-74250",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-74250",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-74250"
         }
       ]
     },
@@ -44696,6 +44882,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-139168",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139168"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--b70bb44b-49bf-5c92-9205-9e136f36eccd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-133953",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-133953",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133953"
         }
       ]
     },
