@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--8a753e7b-8d29-5182-a079-8c25775e2a56",
+  "id": "bundle--b210bc4f-c0b1-51f8-bb8d-3d3aa4080831",
   "objects": [
     {
       "type": "attack-pattern",
@@ -19921,7 +19921,7 @@
       "id": "relationship--0f2d1366-f830-5f1c-bba3-3fa0031894a0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T23:26:20.000Z",
-      "modified": "2026-11-26T23:26:20.000Z",
+      "modified": "2026-12-03T02:27:18.000Z",
       "relationship_type": "uses",
       "source_ref": "report--a72aefa5-72b1-5906-99a2-973f09ed235c",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -322237,7 +322237,7 @@
       "id": "report--a72aefa5-72b1-5906-99a2-973f09ed235c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T23:26:20.000Z",
-      "modified": "2026-11-26T23:26:20.000Z",
+      "modified": "2026-12-03T02:27:18.000Z",
       "name": "Pion DTLS authentication bypass (CVE-2026-135389)",
       "description": "## Overview\nPion DTLS is a Go implementation of Datagram Transport Layer Security. A vulnerability exists where a server with a SessionStore saves the session ID and master secret after a ClientKeyExchange, but before receiving a valid Finished message or enforcing configured client-authentication checks. A remote client can omit its Certificate message, send a ClientKeyExchange, terminate the handshake prematurely, and subsequently resume the cached session using the master secret learned during the exchange.\n\n## Attack Chain\nThe attack requires the server to use a SessionStore and negotiate a certificate-based cipher suite. The attacker bypasses client certificate requirements (specifically RequireAnyClientCert, RequireAndVerifyClientCert, or a rejecting VerifyConnection callback) by leaving the initial handshake unfinished and resuming the session with the cached credentials.\n\n## Impact\nThe abbreviated handshake can allow unauthorized access to application data. WebRTC users are not affected.\n\n## Recommendation\nUpgrade to version 3.1.14 or later to address the vulnerability.",
       "published": "2026-11-26T23:26:20.000Z",
@@ -322260,21 +322260,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135389"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=53A7CC95-3212-5208-A2EB-386A7CD51A84\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-11-26-pion-dtls-auth-bypass-cve-2026-135389",
       "x_craftedsignal_event_id": "brief-2026-11-26-pion-dtls-auth-bypass-cve-2026-135389",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-pion-dtls-auth-bypass-cve-2026-135389/",
-      "x_craftedsignal_activity_at": "2026-11-26T23:26:20.000Z",
+      "x_craftedsignal_activity_at": "2026-12-03T02:27:18.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
-      "x_craftedsignal_epss_max": 0.00642,
+      "x_craftedsignal_epss_max": 0.00735,
       "x_craftedsignal_kev_status": "false"
     },
     {
