@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--7055af3a-b28b-5099-9615-1dd70d1cc581",
+  "id": "bundle--3f4015c1-98ed-5779-bde3-0aec255758e1",
   "objects": [
     {
       "type": "attack-pattern",
@@ -14027,17 +14027,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--3d9f5bab-0dcc-553a-a7e8-3ad5e9c02608",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-04T03:24:20.000Z",
-      "modified": "2026-09-04T03:24:35.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--7601b1cb-be65-54e5-96a5-e48736ecb3d6",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--3da2f3f6-fca6-5d64-911e-a2274b33aa48",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -27799,17 +27788,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--9ad9d050-b61a-5853-8aa5-bb35567cbcb8",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--51d4ae4d-9b48-57ba-81ad-3c2512135291",
-      "target_ref": "vulnerability--070f4b8e-2c69-533b-8b7f-5dc5ac41cb85"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--9af1c896-b5bf-5221-8ca5-3cbb547f69a9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -32767,17 +32745,6 @@
       "relationship_type": "uses",
       "source_ref": "report--ac26e413-059a-5efe-95a5-381b01a7174a",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--ba8583af-e00b-582b-a7c1-83081766deba",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-04T03:24:07.000Z",
-      "modified": "2026-09-04T03:24:07.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--15048f5c-033d-5d7c-941a-5b94cf99a226",
-      "target_ref": "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653"
     },
     {
       "type": "relationship",
@@ -42121,17 +42088,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--f42981d0-8895-5768-96ad-85e5f7eb7ed9",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--fdd69a10-3a26-5cd1-a8eb-93f50d79a356",
-      "target_ref": "vulnerability--1949116e-7b68-5640-89cf-246e20563336"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--f433ea59-07b4-50a3-ace8-f5fef7f4cf42",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-13T11:25:30.000Z",
@@ -48622,52 +48578,6 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--15048f5c-033d-5d7c-941a-5b94cf99a226",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-04T03:24:07.000Z",
-      "modified": "2026-09-04T03:24:07.000Z",
-      "name": "Hard-coded Credentials in SmartIT Desktop Manager",
-      "description": "## Overview\n\nLightstar SmartIT Desktop Manager is affected by a hard-coded credentials vulnerability (CVE-2026-85146). The vulnerability stems from the inclusion of SSH service account credentials directly within the application's source code. An unauthenticated remote attacker with access to the application binary or source code can extract these hard-coded secrets. Once obtained, the attacker can leverage these credentials to authenticate via SSH to any endpoint running the SmartIT Agent, potentially leading to full administrative control over the affected infrastructure. Given the critical nature of these credentials, this vulnerability poses a significant risk to organizations using the SmartIT Desktop Manager, as it provides a clear path for lateral movement and system compromise without requiring prior authentication.\n\n## Impact\n\nSuccessful exploitation of this vulnerability allows unauthenticated attackers to gain unauthorized SSH access to internal systems managed by SmartIT Agents. This can result in complete system compromise, data exfiltration, and the ability to persist within the environment, impacting any organization utilizing the SmartIT Desktop Manager platform.\n\n## Recommendation\n\n- Identify all instances of SmartIT Desktop Manager and SmartIT Agent within the environment.\n- Contact Lightstar support to determine if a security update exists to remove hard-coded credentials.\n- If no patch is available, isolate systems running the SmartIT Agent from untrusted networks and restrict SSH access to authorized management segments.\n- Implement strict ingress filtering for SSH (TCP/22) to prevent unauthorized remote access using the exposed service account credentials.\n",
-      "published": "2026-09-04T03:24:07.000Z",
-      "labels": [
-        "credential-exposure",
-        "remote-access",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--51d4ae4d-9b48-57ba-81ad-3c2512135291",
-        "vulnerability--070f4b8e-2c69-533b-8b7f-5dc5ac41cb85"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-04-smartit-hardcoded-creds",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-smartit-hardcoded-creds/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85146"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-09-04-smartit-hardcoded-creds",
-      "x_craftedsignal_event_id": "brief-2026-09-04-smartit-hardcoded-creds",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-smartit-hardcoded-creds/",
-      "x_craftedsignal_activity_at": "2026-09-04T03:24:07.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.8,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -69907,58 +69817,6 @@
       "x_craftedsignal_cvss_max": 9.9,
       "x_craftedsignal_epss_max": 0.00382,
       "x_craftedsignal_kev_status": "true"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--7601b1cb-be65-54e5-96a5-e48736ecb3d6",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-04T03:24:20.000Z",
-      "modified": "2026-09-04T03:24:35.000Z",
-      "name": "SQL Injection Vulnerability in Hospital Information System 1.0",
-      "description": "## Overview\n\nHospital Information System version 1.0 contains a critical SQL injection vulnerability identified as CVE-2026-85397. The flaw resides in the findBySearch function within the addReq.php file. An unauthenticated remote attacker can exploit this by injecting malicious SQL payloads into the Search argument processed by the web application. Successful exploitation could lead to unauthorized database access, data exfiltration, or complete database compromise. As the exploit has been publicly disclosed and is available for use, the risk to organizations running this specific version is significant. Defenders must prioritize identifying and securing any internet-facing instances of this legacy software.\n\n## Attack Chain\n\n1. Attacker performs reconnaissance to identify web servers running Hospital Information System 1.0.\n2. Attacker probes for the addReq.php file on the target server.\n3. Attacker identifies the Search parameter as a target for injection.\n4. Attacker crafts a malicious HTTP GET or POST request containing SQL injection syntax in the Search field.\n5. The application passes the unsanitized input to the database query engine.\n6. The database executes the injected SQL command.\n7. Attacker retrieves unauthorized data or modifies database records.\n\n## Impact\n\nThe vulnerability affects instances of the Hospital Information System 1.0, typically used within healthcare-related information management contexts. Successful exploitation enables unauthorized access to sensitive healthcare data stored within the backend database. Given the nature of hospital information systems, this could result in widespread exposure of patient records, violation of data privacy regulations, and operational disruption.\n\n## Recommendation\n\n* Identify all deployments of Hospital Information System 1.0 within the environment.\n* Implement a Web Application Firewall (WAF) rule to inspect and block requests containing SQL syntax or common injection patterns (such as ' or -- or UNION SELECT) directed at addReq.php.\n* Deploy the Sigma rule below to detect potential exploitation attempts via web server logs.\n* If a patch is not available from the vendor, isolate the affected application behind an authenticated reverse proxy or disable access to the addReq.php file.\n",
-      "published": "2026-09-04T03:24:20.000Z",
-      "labels": [
-        "cve-2026-85397",
-        "sql-injection",
-        "vulnerability",
-        "web",
-        "web-application-vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--fdd69a10-3a26-5cd1-a8eb-93f50d79a356",
-        "vulnerability--1949116e-7b68-5640-89cf-246e20563336"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-04-cve-2026-85397-sql-injection",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-85397-sql-injection/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85397"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85399"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-04-cve-2026-85397-sql-injection",
-      "x_craftedsignal_event_id": "brief-2026-09-04-cve-2026-85397-sql-injection",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-85397-sql-injection/",
-      "x_craftedsignal_activity_at": "2026-09-04T03:24:35.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.3,
-      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -106967,13 +106825,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--51d4ae4d-9b48-57ba-81ad-3c2512135291",
-      "name": "SmartIT Desktop Manager",
-      "vendor": "Lightstar"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--51ee6cbf-b899-56ea-b222-89e96700e9b6",
       "name": "mpxj (\u003e= 5.5.5, \u003c 16.4.1)",
       "vendor": "MPXJ"
@@ -114313,13 +114164,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--fdd69a10-3a26-5cd1-a8eb-93f50d79a356",
-      "name": "Hospital Information System (1.0)",
-      "vendor": "code-projects"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--fe5281de-0e1e-5090-8c5b-a8c1f8047d17",
       "name": "libheif (\u003c 1.23.2)"
     },
@@ -115163,22 +115007,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-18351",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18351"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--070f4b8e-2c69-533b-8b7f-5dc5ac41cb85",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-85146",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-85146",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85146"
         }
       ]
     },
@@ -116571,22 +116399,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-78997",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78997"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--1949116e-7b68-5640-89cf-246e20563336",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-85397",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-85397",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85397"
         }
       ]
     },
