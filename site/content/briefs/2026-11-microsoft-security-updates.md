@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-11-microsoft-security-updates
 event_id: brief-2026-11-microsoft-security-updates
-revision: 5
-activity_at: "2026-12-03T18:43:59Z"
+revision: 6
+activity_at: "2026-12-03T18:49:46Z"
 revision_history:
   - revision: 2
     at: "2026-11-11T09:46:57Z"
@@ -81,11 +81,20 @@ revision_history:
       - title
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-111306
+  - revision: 6
+    at: "2026-12-03T18:49:46Z"
+    checksum: sha256:09d01a2fc56e83ad21614c831d580a0318f1ed1bf4eecad6fcaa0b73aedb0134
+    summary: OS 32-bit systems; OS x64-based systems
+    changed_fields:
+      - content
+      - lastmod
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-111306
 title: Microsoft Security Updates - November 2026
 slug: 2026-11-microsoft-security-updates
 description: Historical index of CVE records grouped under Microsoft security updates for November 2026. Consult each record and the vendor for current applicability.
 date: "2026-11-02T21:54:23Z"
-lastmod: "2026-12-03T18:41:11Z"
+lastmod: "2026-12-03T18:48:40Z"
 type: advisory
 types:
   - advisory
@@ -6761,7 +6770,7 @@ updates:
 
 ## Overview
 
-This historical index contains 1,090 CVE records grouped under Microsoft security updates for November 2026. A prior version displayed details for unrelated records; the links below lead to the individual CVE records. Inclusion does not establish that a vulnerability affects every Microsoft product. Check the vendor advisory and the CVE record for current affected versions, exploitation status, and fixes.
+This historical index contains 1,090 CVE records grouped under Microsoft security updates for November 2026. A previous version presented this roundup as a single vulnerability; the links below lead to the individual CVE records. Inclusion does not establish that a vulnerability affects every Microsoft product. Check the vendor advisory and the CVE record for current affected versions, exploitation status, and fixes.
 
 ## CVE records
 
