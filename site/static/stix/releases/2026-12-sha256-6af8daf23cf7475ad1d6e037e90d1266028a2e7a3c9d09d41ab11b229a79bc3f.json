@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--283f4b4f-f279-50e5-a793-6a97d4aabf38",
+  "id": "bundle--32fff024-a28d-51c7-a346-b3967f8c0822",
   "objects": [
     {
       "type": "attack-pattern",
@@ -4697,6 +4697,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--289448d8-40c8-506a-93e8-c8abe3901abf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3e5a2447-9346-5e4d-8de5-f22fe295a788",
+      "target_ref": "vulnerability--f0c3058c-46c5-5b08-a40d-3853ca3d7cae"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--28b2bf1e-76bc-5e29-88b1-bbf747371b2c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -8261,6 +8272,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--57ea9d7e-355d-52cf-a1e3-91b60a29e153",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a6357d9a-0539-5a7b-a1ab-0c09cbcbb5ce",
+      "target_ref": "vulnerability--fbfcab58-e4c5-5f77-ad8c-a7f687668438"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5824738b-d5f7-59e0-851a-bbe848c64ce5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T05:31:22.000Z",
@@ -8499,6 +8521,17 @@
       "relationship_type": "uses",
       "source_ref": "report--66549e5b-d5a7-5e60-b690-d7ddb62555b1",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5b2f871d-a525-5d38-8903-aa3179861c25",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3e5a2447-9346-5e4d-8de5-f22fe295a788",
+      "target_ref": "vulnerability--96884cc7-99f2-55ca-852a-c3624c1693b2"
     },
     {
       "type": "relationship",
@@ -11006,6 +11039,17 @@
       "modified": "2026-12-02T12:56:34.000Z",
       "relationship_type": "uses",
       "source_ref": "report--8b70476c-ad1b-50af-9c62-86779ec36407",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7adfae9c-f1ce-5b3d-8121-49dec0c164fb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T14:25:53.000Z",
+      "modified": "2026-12-04T14:25:53.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--5df3f31d-67c0-5fdb-b7e4-36fb411f83ee",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
@@ -19052,6 +19096,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--e667adbb-5a00-5df1-b441-5e557fc65b3f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T14:25:43.000Z",
+      "modified": "2026-12-04T14:25:43.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--db6f0a09-9d95-561b-bda7-61d23d4f85dc",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--e67904f6-6bb6-59cd-b7cf-0445d08abf8a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T22:27:12.000Z",
@@ -24830,6 +24885,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1c3c050f-e991-5e9d-88ad-6d4a9c4b52ad",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T14:25:34.000Z",
+      "modified": "2026-12-04T14:25:34.000Z",
+      "name": "TÜBİTAK BİLGEM Liderahenk authorization bypass (CVE-2026-139866)",
+      "description": "## Overview\n\nLiderahenk versions prior to 3.5.7 are affected by an authorization bypass vulnerability. The issue stems from the use of user-controlled keys, which allows for the exploitation of incorrectly configured access control security levels. Successful exploitation could allow a low-privileged user to gain unauthorized access or perform actions outside their intended permissions.\n\n## Impact\n\nThe vulnerability is rated with a CVSS v3.1 base score of 8.8 (High). An attacker with low-level privileges can potentially exploit this configuration to achieve unauthorized access to functions or data protected by access control mechanisms.\n\n## Recommendation\n\n- Upgrade Liderahenk to version 3.5.7 or later to resolve this vulnerability.\n- Inventory all instances of Liderahenk to identify versions currently running below 3.5.7 and prioritize patching.",
+      "published": "2026-12-04T14:25:34.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--3e5a2447-9346-5e4d-8de5-f22fe295a788",
+        "vulnerability--f0c3058c-46c5-5b08-a40d-3853ca3d7cae"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-liderahenk-auth-bypass-cve-2026-139866",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-liderahenk-auth-bypass-cve-2026-139866/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-139866"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139866"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-liderahenk-auth-bypass-cve-2026-139866",
+      "x_craftedsignal_event_id": "brief-2026-12-04-liderahenk-auth-bypass-cve-2026-139866",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-liderahenk-auth-bypass-cve-2026-139866/",
+      "x_craftedsignal_activity_at": "2026-12-04T14:25:34.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -34122,6 +34221,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5df3f31d-67c0-5fdb-b7e4-36fb411f83ee",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T14:25:53.000Z",
+      "modified": "2026-12-04T14:25:53.000Z",
+      "name": "Dolibarr ERP CRM EventAttendees REST API broken object-level authorization (CVE-2026-144944)",
+      "description": "## Overview\nDolibarr ERP CRM versions 22.0.0 through 24.0.3 contain a broken object-level authorization (BOLA) vulnerability in the EventAttendees REST API. The create, update, and delete methods of this API incorrectly pass a project ID of 0 to the authorization check, which the application mistakenly treats as authorized. This flaw allows authenticated users with generic project permissions, but without specific project access, to bypass authorization and manipulate event attendee records in private projects. Successful exploitation leads to unauthorized data disclosure, unauthorized modification, and deletion of project data.\n\n## Impact\nAttackers possessing a valid low-privilege API token can interact with private projects they are not assigned to. This includes modifying or deleting attendee records and moving attendees into projects accessible to the attacker, potentially exposing private notes associated with those records.\n\n## Recommendation\nUpgrade to Dolibarr ERP CRM version 24.0.4 or later to remediate this vulnerability.",
+      "published": "2026-12-04T14:25:53.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a6357d9a-0539-5a7b-a1ab-0c09cbcbb5ce",
+        "vulnerability--fbfcab58-e4c5-5f77-ad8c-a7f687668438"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-dolibarr-bola-cve-2026-144944",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-dolibarr-bola-cve-2026-144944/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144944"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144944"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-dolibarr-bola-cve-2026-144944",
+      "x_craftedsignal_event_id": "brief-2026-12-04-dolibarr-bola-cve-2026-144944",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-dolibarr-bola-cve-2026-144944/",
+      "x_craftedsignal_activity_at": "2026-12-04T14:25:53.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -52847,6 +52991,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--db6f0a09-9d95-561b-bda7-61d23d4f85dc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T14:25:43.000Z",
+      "modified": "2026-12-04T14:25:43.000Z",
+      "name": "TÜBİTAK BİLGEM Liderahenk LDAP injection (CVE-2026-139828)",
+      "description": "## Overview\n\nTÜBİTAK BİLGEM Yazılım Teknolojileri Araştırma Enstitüsü Liderahenk is affected by an LDAP injection vulnerability due to improper neutralization of special elements in LDAP queries. This vulnerability allows an unauthenticated, network-based attacker to influence LDAP query execution, which may result in unauthorized data access or impacts on integrated directory services. This issue affects all versions prior to 3.5.7.\n\n## Impact\n\nThe vulnerability is assigned a CVSS v3.1 base score of 8.2 (High). The lack of required privileges and user interaction, combined with network-accessible exploitation, confirms a significant risk to the integrity and confidentiality of directory data.\n\n## Recommendation\n\nUpgrade all Liderahenk instances to version 3.5.7 or later to address this vulnerability.",
+      "published": "2026-12-04T14:25:43.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--3e5a2447-9346-5e4d-8de5-f22fe295a788",
+        "vulnerability--96884cc7-99f2-55ca-852a-c3624c1693b2"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-liderahenk-ldap-injection-cve-2026-139828",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-liderahenk-ldap-injection-cve-2026-139828/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-139828"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139828"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-liderahenk-ldap-injection-cve-2026-139828",
+      "x_craftedsignal_event_id": "brief-2026-12-04-liderahenk-ldap-injection-cve-2026-139828",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-liderahenk-ldap-injection-cve-2026-139828/",
+      "x_craftedsignal_activity_at": "2026-12-04T14:25:43.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--db7fb680-9033-5c4f-9cda-7e630d7cd4d9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T14:17:45.000Z",
@@ -59964,6 +60153,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--3e5a2447-9346-5e4d-8de5-f22fe295a788",
+      "name": "Liderahenk (\u003c 3.5.7)",
+      "vendor": "TÜBİTAK BİLGEM Yazılım Teknolojileri Araştırma Enstitüsü"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--3e730d90-cba9-573e-90f6-68a7abf2210d",
       "name": "BLA-L29C Firmware (\u003c 9.1.0.300(c432e4r1p11t8))"
     },
@@ -62767,6 +62963,13 @@
       "id": "software--a5e71874-cbf9-5595-b360-301c7f7e649c",
       "name": "HS86Pro14 (E1010.667.FE)",
       "vendor": "Shenzhen Hugsun Technology"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--a6357d9a-0539-5a7b-a1ab-0c09cbcbb5ce",
+      "name": "Dolibarr ERP CRM (22.0.0 through 24.0.3)",
+      "vendor": "Dolibarr"
     },
     {
       "type": "software",
@@ -73444,6 +73647,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--96884cc7-99f2-55ca-852a-c3624c1693b2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-139828",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-139828",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139828"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--9759dcc5-3a2e-5e47-85d7-df333ce29eaa",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -78468,6 +78687,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--f0c3058c-46c5-5b08-a40d-3853ca3d7cae",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-139866",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-139866",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139866"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--f13db27d-1d9a-54cf-86dc-a2f5816f2d76",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -79166,6 +79401,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-144603",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144603"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--fbfcab58-e4c5-5f77-ad8c-a7f687668438",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-144944",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-144944",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144944"
         }
       ]
     },
