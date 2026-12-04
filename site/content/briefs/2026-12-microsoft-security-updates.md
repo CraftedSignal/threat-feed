@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 10
-activity_at: "2026-12-04T06:22:15Z"
+revision: 11
+activity_at: "2026-12-04T06:25:07Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -113,6 +113,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2020-17141
+  - revision: 11
+    at: "2026-12-04T06:25:07Z"
+    checksum: sha256:966278a5caccc52157afa879e986968a4ab194dba506d1ff4c222e18854957fa
+    summary: added CVE-2020-17141
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2020-17141
 title: Microsoft Security Updates - December 2026
@@ -274,6 +283,7 @@ cves:
     cvss: 9.8
     kev_status: "false"
   - id: CVE-2020-17141
+    product: Exchange Server (2016 CU17, 2016 CU18, 2019 CU6, 2019 CU7)
     cvss: 8.4
     epss: 0.06633
     kev_status: "false"
@@ -307,7 +317,7 @@ updates:
 
 ## Overview
 
-This roundup covers 12 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. None are reported as actively exploited at the time of release. The issues affect 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure Portal, Configuration Manager, Copilot, Mono, Profile Data Roaming Service, Visual Studio Code.
+This roundup covers 13 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. None are reported as actively exploited at the time of release. The issues affect 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure Portal, Configuration Manager, Copilot, Exchange Server, Mono, Profile Data Roaming Service, Visual Studio Code.
 
 ## Summary
 
@@ -325,6 +335,7 @@ This roundup covers 12 Microsoft security vulnerabilities. CVSS base scores rang
 | [CVE-2026-133300](#cve-2026-133300) | Azure Center for SAP Solutions | Critical | 10.0 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300) (authoritative) |
 | [CVE-2026-118743](#cve-2026-118743) | Copilot | Critical | 9.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743) (authoritative) |
 | [CVE-2026-139934](#cve-2026-139934) | Azure API Management | Critical | 9.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934) (authoritative) |
+| [CVE-2020-17141](#cve-2020-17141) | Exchange Server (2016 CU17, 2016 CU18, 2019 CU6, 2019 CU7) | High | 8.4 | 6.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-17141) (authoritative) |
 
 
 ## By product
@@ -457,3 +468,12 @@ Affected products:
 - Azure API Management
 
 Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934
+
+## CVE-2020-17141
+
+CVE-2020-17141 is a remote code execution vulnerability in Microsoft Exchange Server. It affects specific cumulative updates of Exchange Server 2016 and 2019, potentially allowing an authenticated attacker to execute arbitrary code on the server.
+
+Affected products:
+- Exchange Server (2016 CU17, 2016 CU18, 2019 CU6, 2019 CU7)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2020-17141
