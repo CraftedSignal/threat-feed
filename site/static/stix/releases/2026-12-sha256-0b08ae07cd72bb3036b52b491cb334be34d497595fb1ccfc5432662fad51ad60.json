@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--c86c87d9-a0cb-5e10-b080-597e6a0ee085",
+  "id": "bundle--3e1e3a91-f408-5382-87ba-40bdf8f9cda6",
   "objects": [
     {
       "type": "attack-pattern",
@@ -48316,6 +48316,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--bd5b1816-ae47-5ce8-b80f-c74f3a8d2286",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T13:51:38.000Z",
+      "modified": "2026-12-04T13:51:38.000Z",
+      "name": "Qt: Denial of Service vulnerability",
+      "description": "## Overview\n\nQt contains a vulnerability that allows a remote, unauthenticated attacker to trigger a denial-of-service condition. The impact of this vulnerability is limited to service disruption. Further details regarding the specific components or vectors are currently undisclosed in the primary advisory.\n\n## Impact\n\nSuccessful exploitation results in a denial-of-service, rendering the affected application or service unavailable.\n\n## Recommendation\n\nMonitor the official Qt Group security advisories for patches and update information. Inventory applications that utilize the Qt framework to prepare for deployment of forthcoming updates.",
+      "published": "2026-12-04T13:51:38.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--6156f721-ddad-54f2-9437-af18d044740b"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-qt-dos",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-qt-dos/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5006"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-qt-dos",
+      "x_craftedsignal_event_id": "brief-2026-12-04-qt-dos",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-qt-dos/",
+      "x_craftedsignal_activity_at": "2026-12-04T13:51:38.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--be324b1a-3709-5f2d-a47e-4995482b4742",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:18:25.000Z",
@@ -60403,6 +60441,13 @@
       "spec_version": "2.1",
       "id": "software--61290e7d-76b2-5a8a-9168-aa798742ceb1",
       "name": "STANFORD-L09 Firmware (\u003c 9.1.0.211(c635e2r1p4t8))"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--6156f721-ddad-54f2-9437-af18d044740b",
+      "name": "Qt",
+      "vendor": "Qt Group"
     },
     {
       "type": "software",
