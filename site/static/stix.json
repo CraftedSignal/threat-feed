@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--58747600-7e04-5a90-89ca-5c329ee98965",
+  "id": "bundle--92728c85-7b5b-548b-a2df-d129a453c18b",
   "objects": [
     {
       "type": "attack-pattern",
@@ -52151,6 +52151,17 @@
       "relationship_type": "uses",
       "source_ref": "report--317eed9b-4dd9-5d57-8619-36a819965560",
       "target_ref": "attack-pattern--4d0af17a-0cf5-5449-9b4f-3f03ed5f77f1"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5e6146dc-b519-5567-98e0-4bc28d774ea2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0812e49a-25e0-5222-8bc8-6f9f181e9f97",
+      "target_ref": "vulnerability--4b8b73b2-10ef-5ec4-92f3-9c129c0c44f6"
     },
     {
       "type": "relationship",
@@ -116886,6 +116897,17 @@
       "relationship_type": "uses",
       "source_ref": "report--b17fbc94-17cd-5009-8e2c-0e0e9fa10dec",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ea1ace91-1379-5fee-b18d-d40e369fbfff",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--32cc858b-2270-55d4-89be-2c79255556f5",
+      "target_ref": "vulnerability--4a2e67c2-38dc-5dc8-b23f-dda1d7ce9b26"
     },
     {
       "type": "relationship",
@@ -246642,6 +246664,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--885393f1-0773-5c4c-b554-4de083cacdf9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T04:32:31.000Z",
+      "modified": "2026-12-04T04:32:31.000Z",
+      "name": "Linux Kernel: OverlayFS nfs_export with data-only layers (CVE-2026-143048)",
+      "description": "## Overview\n\nA vulnerability exists in the Linux kernel OverlayFS (ovl) filesystem where the combination of 'nfs_export=on' and the use of data-only layers is permitted. This configuration flaw allows the decoding of file handles for lower metacopy files to bypass intended data-only layer redirects. Consequently, the kernel may read data from the incorrect underlying layer (the metacopy file instead of the data-only layer). If a write operation (e.g., SETATTR or WRITE) occurs, the metacopy body may be incorrectly written to the upper layer, resulting in data corruption.\n\n## Impact\n\nSuccessful exploitation allows a remote user to read incorrect file data or trigger a permanent replacement of a file's content in the overlay. The issue manifests when an NFS client uses a file handle that causes an inode construction error within the kernel's OverlayFS logic. This does not lead to kernel crashes or memory corruption, but it results in an inconsistent state regarding file data integrity.\n\n## Recommendation\n\nAdministrators should review OverlayFS configurations and ensure that 'nfs_export=on' is not used in environments leveraging data-only layers. Since the vulnerability is tied to specific kernel commits, organizations should audit their kernel versions against vendor-supplied patches and apply updates that incorporate the fix to disable 'nfs_export' in the presence of data-only layers.\n\n## Source-listed unaffected kernel releases\n\n- CVE-2026-143048: Linux 6.18.66 through 6.18.* is listed as unaffected.\n- CVE-2026-143048: Linux 7.3.7 through 7.3.* is listed as unaffected.\n",
+      "published": "2026-12-04T04:32:31.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0812e49a-25e0-5222-8bc8-6f9f181e9f97",
+        "vulnerability--4b8b73b2-10ef-5ec4-92f3-9c129c0c44f6"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-linux-kernel-ovl-nfs-export-cve-2026-143048",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-ovl-nfs-export-cve-2026-143048/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-143048"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143048"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-linux-kernel-ovl-nfs-export-cve-2026-143048",
+      "x_craftedsignal_event_id": "brief-2026-12-04-linux-kernel-ovl-nfs-export-cve-2026-143048",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-ovl-nfs-export-cve-2026-143048/",
+      "x_craftedsignal_activity_at": "2026-12-04T04:32:31.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--8863774f-edbc-5f09-bc3e-035a8cdc3fee",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-24T01:19:01.000Z",
@@ -278042,6 +278108,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--aab85f6a-c127-5abe-94aa-07457b876194",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T04:30:03.000Z",
+      "modified": "2026-12-04T04:30:03.000Z",
+      "name": "Linux Kernel: vmw_vmci race condition (CVE-2026-143002)",
+      "description": "## Overview\nA use-after-free vulnerability exists in the Linux kernel within the vmw_vmci driver, resulting from insufficient synchronization in the event unsubscription path. The vmci_event_unsubscribe() function fails to ensure that all callbacks have completed before freeing the subscription, allowing a concurrent event_deliver() call to access a struct vmci_transport that has already been freed.\n\n## Attack Chain\nAn attacker can trigger this vulnerability by concurrently closing an AF_VSOCK socket and inducing a peer detach event. The race condition occurs when vmci_transport_free_resources() unsubscribes from VMCI_EVENT_QP_PEER_DETACH and frees the vmci_transport structure while the concurrent event_deliver() process attempts to lock and dereference the same structure during a callback. This allows a local user to potentially influence kernel operations.\n\n## Impact\nSuccessful exploitation can lead to local privilege escalation or a denial-of-service condition within the kernel, as an attacker may reclaim memory to influence the callback dereference or cause a kernel oops.\n\n## Recommendation\nAdministrators should review their distribution's security advisories regarding CVE-2026-143002 to determine if their specific kernel branch requires an update. Fixed releases are not universally defined by the available source; apply patches provided by your Linux distribution vendor that specifically incorporate the re-introduction of synchronize_rcu() to vmci_event_unsubscribe().",
+      "published": "2026-12-04T04:30:03.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--32cc858b-2270-55d4-89be-2c79255556f5",
+        "vulnerability--4a2e67c2-38dc-5dc8-b23f-dda1d7ce9b26"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-linux-vmw-vmci-race-cve-2026-143002",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-vmw-vmci-race-cve-2026-143002/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-143002"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143002"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-linux-vmw-vmci-race-cve-2026-143002",
+      "x_craftedsignal_event_id": "brief-2026-12-04-linux-vmw-vmci-race-cve-2026-143002",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-vmw-vmci-race-cve-2026-143002/",
+      "x_craftedsignal_activity_at": "2026-12-04T04:30:03.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -354033,6 +354143,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0812e49a-25e0-5222-8bc8-6f9f181e9f97",
+      "name": "Linux kernel (6.16)",
+      "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--082b2f40-979e-5413-a54c-7e3093fa824f",
       "name": "verifier.rs"
     },
@@ -411135,6 +411252,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--4a2e67c2-38dc-5dc8-b23f-dda1d7ce9b26",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-143002",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-143002",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143002"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--4a395a0e-7ddb-561f-b9f0-934f1397ddd8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -411449,6 +411582,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-137518",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137518"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--4b8b73b2-10ef-5ec4-92f3-9c129c0c44f6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-143048",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-143048",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143048"
         }
       ]
     },
