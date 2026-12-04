@@ -1,13 +1,36 @@
 ---
+brief_id: brief-2026-07-facturascripts-path-traversal
+event_id: brief-2026-07-facturascripts-path-traversal
+revision: 2
+activity_at: "2026-12-04T18:47:16Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-04T18:47:16Z"
+    checksum: sha256:3f7faaed66fc1d1eceb33be6c526964301c45a31c4139211209891411a9d7d5d
+    summary: added CVE-2026-45693
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-45693
 title: FacturaScripts Unauthenticated Path Traversal Vulnerability (CVE-2026-45693)
 slug: 2026-07-facturascripts-path-traversal
 description: FacturaScripts contains an unauthenticated path traversal vulnerability (CVE-2026-45693) in its static file controllers, allowing attackers to bypass authorization by manipulating URLs with `../` segments to read sensitive files like invoices and database backups from the application's filesystem without authentication.
 date: "2026-07-14T19:24:20Z"
+lastmod: "2026-12-04T18:44:55Z"
 type: advisory
 types:
   - advisory
 severities:
   - high
+exploitation_evidence:
+  status: unknown
+cpes:
+  - cpe:2.3:a:facturascripts:facturascripts:*:*:*:*:*:*:*:*
 tags:
   - path-traversal
   - web-application
@@ -16,7 +39,10 @@ tags:
 vendors:
   - FacturaScripts
 products:
-  - FacturaScripts (<= 2026.2)
+  - FacturaScripts
+product_versions:
+  - product: FacturaScripts
+    range: <= 2026.2
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -30,8 +56,18 @@ mitre_ttps:
     technique_name: Data from Local System
     evidence: 'This makes any file inside the FacturaScripts installation readable...In practice this leaks the documents the application is specifically designed to protect: customer invoices, supplier invoices, document attachments and database backups stored under `MyFiles/Private/` and other non-public subfolders.'
     confidence_band: high
+cve_verification:
+  CVE-2026-45693:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-04T18:44:55.682736567Z
+cves:
+  - id: CVE-2026-45693
+    cvss: 7.5
+    kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-cv65-7cg8-r623
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-45693
 rules:
   - title: Detects CVE-2026-45693 Exploitation - Path Traversal via /Plugins/
     description: Detects CVE-2026-45693 exploitation - unauthenticated path traversal attempts targeting FacturaScripts via the /Plugins/ route, indicated by '..' or URL-encoded variants in the URI after '/Plugins/'.
@@ -54,7 +90,17 @@ rules:
     data_sources:
       - webserver
 rules_count: 2
+updates:
+  - at: "2026-12-04T18:44:55Z"
+    level: L2
+    summary: added CVE-2026-45693
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-45693
 ---
+
+## Overview
 
 FacturaScripts versions up to and including v2026.2 are vulnerable to an unauthenticated path traversal (CVE-2026-45693) in its static file controllers, specifically `Core/Controller/Files.php` and `Core/Controller/Myfiles.php`. This vulnerability allows attackers to read sensitive files from the FacturaScripts installation without authentication. The flaw arises because the application's controllers incorrectly authorize file access based on URL string prefixes rather than resolving the canonical filesystem path. By injecting path traversal sequences like `../` into URLs that begin with allow-listed folders (e.g., `/Plugins/` or `/MyFiles/Public/`), an attacker can access files outside the intended directories. This can lead to the unauthorized disclosure of confidential data such as customer invoices, supplier invoices, document attachments, and database backups stored under `MyFiles/Private/` and other non-public subfolders. The vulnerability was confirmed on commit `de01369` (master, 2026-05-11) and tag `v2026.2` using PHP 8.0.30 on Apache 2.4.56.
 

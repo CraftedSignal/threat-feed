@@ -1,13 +1,37 @@
 ---
+brief_id: brief-2026-07-facturascripts-sql-injection
+event_id: brief-2026-07-facturascripts-sql-injection
+revision: 2
+activity_at: "2026-12-04T18:47:16Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-04T18:47:16Z"
+    checksum: sha256:1182ee4566581781dade25811ab2eedb65e60f7ff4a31276d49e34401e66170e
+    summary: added CVE-2026-45262
+    changed_fields:
+      - cpes
+      - cves
+      - iocs
+      - lastmod
+      - references
+      - ttps
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-45262
 title: FacturaScripts Authenticated SQL Injection via Parenthesis Bypass
 slug: 2026-07-facturascripts-sql-injection
 description: An authenticated SQL injection vulnerability exists in the FacturaScripts REST API, specifically in the `filter` parameter of endpoints like `/api/3/clientes` and `/api/3/attachedfiles`. This flaw arises because the `Where::sqlColumn()` function bypasses identifier escaping for strings containing both parentheses, allowing an attacker to inject arbitrary SQL, which enables an attacker with a low-privileged API key to extract sensitive data like admin password hashes and session cookies (`logkey`) from any database table, leading to full account takeover and administrative access.
 date: "2026-07-14T19:17:37Z"
+lastmod: "2026-12-04T18:44:52Z"
 type: advisory
 types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
+cpes:
+  - cpe:2.3:a:facturascripts:facturascripts:*:*:*:*:*:*:*:*
 tags:
   - sql-injection
   - web-application
@@ -24,6 +48,8 @@ mitre_ttps:
     tactic_name: Execution
     technique_id: T1059
     technique_name: Command and Scripting Interpreter
+    subtechnique_id: T1059.006
+    subtechnique_name: Python
     evidence: The attacker sends a crafted GET request with a malicious SQL injection payload in the `filter` parameter that allows arbitrary SQL to be executed, such as `UNION SELECT` or `SLEEP(2)`.
     confidence_band: high
   - tactic_id: TA0006
@@ -44,15 +70,13 @@ mitre_ttps:
     technique_name: Valid Accounts
     evidence: An attacker with a low-privileged API key is able to gain full administrative control of the FacturaScripts application by leveraging stolen administrator credentials.
     confidence_band: high
+cves:
+  - id: CVE-2026-45262
+    cvss: 9.9
+    kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-5qmh-x653-g8qj
-iocs:
-  - type: value
-    value: $2y$12$sLfA/XCqnjqLmYJwK.2V7eUHrHTHcQfkTYYfs1.lxX3OHrsmmkMGO
-  - type: value
-    value: HyZJB2eEyo5eC9Eyhn96qxbQkFDqHJss1d1lED0HEHE2ujoPPGRnUstsWd3kS25CieoLkHvsN4X1YGUt1iqXh1ZFMP0jgHFmeBW
-ioc_counts:
-  value: 2
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-45262
 rules:
   - title: Detect FacturaScripts Authenticated SQL Injection Attempt
     description: Detects authenticated SQL injection attempts targeting FacturaScripts REST API `filter` parameter by looking for parenthesis-bypassing injection patterns (e.g., UNION SELECT or SLEEP) in webserver logs.
@@ -69,7 +93,17 @@ rules:
     data_sources:
       - webserver
 rules_count: 1
+updates:
+  - at: "2026-12-04T18:44:52Z"
+    level: L2
+    summary: added CVE-2026-45262
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-45262
 ---
+
+## Overview
 
 A critical authenticated SQL injection vulnerability (GHSA-5qmh-x653-g8qj) has been discovered in FacturaScripts, a popular ERP/CRM system, specifically impacting its REST API endpoints such as `/api/3/clientes` and `/api/3/attachedfiles`. This flaw stems from an insecure design in the `Where::sqlColumn()` function which fails to escape SQL identifiers that contain both opening and closing parentheses, allowing an attacker to inject arbitrary SQL into the `filter` parameter of API requests. An attacker with a legitimate, even low-privileged, API key (e.g., read-only access to a single resource) can leverage this vulnerability to bypass intended access controls. The exploit was verified on 2026-04-30 against a stock FacturaScripts master instance, demonstrating the ability to leak sensitive information such as admin password hashes and session cookies (`logkey`), ultimately leading to full administrative account takeover without requiring CSRF protection or two-factor authentication bypasses. This vulnerability poses a significant risk to the confidentiality and integrity of FacturaScripts deployments.
 
