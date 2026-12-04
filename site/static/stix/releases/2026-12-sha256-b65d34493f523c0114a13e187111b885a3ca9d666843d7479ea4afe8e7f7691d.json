@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--32fff024-a28d-51c7-a346-b3967f8c0822",
+  "id": "bundle--ff0f0991-37fd-558d-93b6-365d08cca6d6",
   "objects": [
     {
       "type": "attack-pattern",
@@ -9793,7 +9793,7 @@
       "id": "relationship--6a8234e0-8bd7-58b6-9aa5-31f39d9f14b5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T06:21:22.000Z",
-      "modified": "2026-12-04T06:21:22.000Z",
+      "modified": "2026-12-04T15:09:13.000Z",
       "relationship_type": "uses",
       "source_ref": "report--d6006ab8-a551-5220-bbb4-809ee82180dd",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -52393,7 +52393,7 @@
       "id": "report--d6006ab8-a551-5220-bbb4-809ee82180dd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T06:21:22.000Z",
-      "modified": "2026-12-04T06:21:22.000Z",
+      "modified": "2026-12-04T15:09:13.000Z",
       "name": "ThemeComplete Extra Product Options \u0026 Add-Ons for WooCommerce arbitrary file upload (CVE-2026-136988)",
       "description": "## Overview\n\nThe Extra Product Options \u0026 Add-Ons for WooCommerce plugin for WordPress is vulnerable to an arbitrary file upload vulnerability. Unauthenticated attackers can leverage this flaw to upload files of any extension, including PHP scripts, to the web server by triggering the `upload_file()` function via the `wc_bookings_calculate_costs` AJAX action. This occurs because the plugin's file validation checks are bypassed when using the `adjust_booking_cost()` method in conjunction with the WooCommerce Bookings or Easy Booking plugins.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated remote attackers to upload arbitrary files to the `wp-content/uploads/extra_product_options/` directory. This bypasses WordPress core filetype checks, which may facilitate remote code execution on the affected server. Exploitation requires that WooCommerce Bookings or Easy Booking is active and that at least one bookable product is configured with an EPO file-upload element.\n\n## Recommendation\n\n* Inventory all WordPress installations currently running the \"Extra Product Options \u0026 Add-Ons for WooCommerce\" plugin.\n* Until a patch is released by ThemeComplete, disable the plugin or restrict access to AJAX actions that trigger the vulnerable `wc_bookings_calculate_costs` path if feasible.\n* Monitor web server upload directories (specifically `wp-content/uploads/extra_product_options/`) for the presence of unexpected file types or unauthorized scripts.",
       "published": "2026-12-04T06:21:22.000Z",
@@ -52412,14 +52412,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136988"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=81302165-CF51-5B1C-B725-919E00665082\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-04-woocommerce-plugin-arbitrary-file-upload-cve-2026-136988",
       "x_craftedsignal_event_id": "brief-2026-12-04-woocommerce-plugin-arbitrary-file-upload-cve-2026-136988",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-woocommerce-plugin-arbitrary-file-upload-cve-2026-136988/",
-      "x_craftedsignal_activity_at": "2026-12-04T06:21:22.000Z",
+      "x_craftedsignal_activity_at": "2026-12-04T15:09:13.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
