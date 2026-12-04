@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--24a2584d-3d57-5bbf-83ac-6259c7f032c7",
+  "id": "bundle--283f4b4f-f279-50e5-a793-6a97d4aabf38",
   "objects": [
     {
       "type": "attack-pattern",
@@ -6827,6 +6827,17 @@
       "relationship_type": "uses",
       "source_ref": "report--5302b54d-0172-519b-af35-73faaa6021e8",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--452daa7b-0085-5e78-9289-7d2e8ae352fa",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b04f8cd0-c861-544b-876d-792f53314218",
+      "target_ref": "vulnerability--8090701a-3af8-54a6-849a-6295defce8af"
     },
     {
       "type": "relationship",
@@ -18080,6 +18091,17 @@
       "relationship_type": "has",
       "source_ref": "software--7b7aae29-9f1f-5600-a001-beac34b8e3a4",
       "target_ref": "vulnerability--35efaa21-bca4-5a95-8392-45ab09cab888"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--da154322-1928-574f-a1d6-923ce0e67c52",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T14:16:39.000Z",
+      "modified": "2026-12-04T14:16:39.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--b6cb1a19-f8ad-5f3d-ab94-3c01836558f4",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -47596,6 +47618,46 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--b6cb1a19-f8ad-5f3d-ab94-3c01836558f4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T14:16:39.000Z",
+      "modified": "2026-12-04T14:16:39.000Z",
+      "name": "CVE-2026-55109: Missing Authorization in Apache Ozone Recon",
+      "description": "## Overview\nApache Ozone Recon contains a missing authorization vulnerability. The component exposes a state-changing administrative endpoint, PUT /api/v1/datanodes/remove, which can be accessed by any authenticated, non-administrative user.\n\n## Impact\nAn authenticated, non-administrative user can invoke the vulnerable administrative endpoint, potentially allowing the removal of datanodes from the cluster.\n\n## Recommendation\nUpgrade Apache Ozone Recon to version 2.0.1 or 2.1.2 to resolve this vulnerability.",
+      "published": "2026-12-04T14:16:39.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--b04f8cd0-c861-544b-876d-792f53314218",
+        "vulnerability--8090701a-3af8-54a6-849a-6295defce8af"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-apache-ozone-recon-auth-cve-2026-55109",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apache-ozone-recon-auth-cve-2026-55109/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/1008"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-apache-ozone-recon-auth-cve-2026-55109",
+      "x_craftedsignal_event_id": "brief-2026-12-04-apache-ozone-recon-auth-cve-2026-55109",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-ozone-recon-auth-cve-2026-55109/",
+      "x_craftedsignal_activity_at": "2026-12-04T14:16:39.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--b733f20a-8ac3-5e92-86a8-5c399b642da8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:23:22.000Z",
@@ -62981,6 +63043,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--b04f8cd0-c861-544b-876d-792f53314218",
+      "name": "Apache Ozone Recon",
+      "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--b0514e1c-cfbe-5969-ab14-27de817c3797",
       "name": "fogproject (\u003e= 1.6.0-alpha.1328, \u003c 1.6.0-beta.2341)",
       "vendor": "FOGProject"
@@ -72233,6 +72302,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-91573",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91573"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--8090701a-3af8-54a6-849a-6295defce8af",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-55109",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-55109",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-55109"
         }
       ]
     },
