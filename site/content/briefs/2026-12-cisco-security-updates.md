@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-cisco-security-updates
 event_id: brief-2026-12-cisco-security-updates
-revision: 3
-activity_at: "2026-12-04T20:38:19Z"
+revision: 4
+activity_at: "2026-12-04T20:54:22Z"
 revision_history:
   - revision: 2
     at: "2026-12-04T19:04:31Z"
@@ -26,6 +26,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2024-20289
+  - revision: 4
+    at: "2026-12-04T20:54:22Z"
+    checksum: sha256:61db256b1ce943108a8ce95da076c31a147ae51b17c26b4c862e8db86d97f3f1
+    summary: added CVE-2024-20289
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2024-20289
 title: Cisco Security Updates - December 2026
@@ -108,6 +117,7 @@ cves:
     epss: 0.00291
     kev_status: "false"
   - id: CVE-2024-20289
+    product: NX-OS
     cvss: 4.4
     epss: 0.00418
     kev_status: "false"
@@ -141,7 +151,7 @@ updates:
 
 ## Overview
 
-This roundup covers 4 Cisco security vulnerabilities. CVSS base scores range from 7.4 to 8.6. None are reported as actively exploited at the time of release. The issues affect IOS Software, NX-OS Software, Nexus 3000 Series Switches.
+This roundup covers 5 Cisco security vulnerabilities. CVSS base scores range from 4.4 to 8.6. None are reported as actively exploited at the time of release. The issues affect IOS Software, NX-OS, NX-OS Software, Nexus 3000 Series Switches.
 
 ## Summary
 
@@ -151,6 +161,7 @@ This roundup covers 4 Cisco security vulnerabilities. CVSS base scores range fro
 | [CVE-2025-20111](#cve-2025-20111) | Nexus 3000 Series Switches | High | 7.4 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2025-20111) (authoritative) |
 | [CVE-2025-20191](#cve-2025-20191) | IOS Software | High | 7.4 | 0.25% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2025-20191) (authoritative) |
 | [CVE-2025-20241](#cve-2025-20241) | Nexus 3000 Series Switches | High | 7.4 | 0.29% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2025-20241) (authoritative) |
+| [CVE-2024-20289](#cve-2024-20289) | NX-OS | Medium | 4.4 | 0.42% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2024-20289) (authoritative) |
 
 
 ## By product
@@ -201,3 +212,12 @@ Affected products:
 - Nexus 9000 Series Switches
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2025-20241
+
+## CVE-2024-20289
+
+CVE-2024-20289 is a command injection vulnerability in Cisco NX-OS Software caused by insufficient input validation within the Command Line Interface (CLI). An authenticated, local, low-privileged attacker can exploit this by providing crafted arguments to a specific command, leading to arbitrary command execution on the underlying operating system with the privileges of the currently logged-in user.
+
+Affected products:
+- NX-OS
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2024-20289
