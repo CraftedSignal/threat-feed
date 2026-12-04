@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--65f044f6-b885-51df-b805-211e866a59bf",
+  "id": "bundle--24a2584d-3d57-5bbf-83ac-6259c7f032c7",
   "objects": [
     {
       "type": "attack-pattern",
@@ -11806,7 +11806,7 @@
       "id": "relationship--88adcf25-8c71-5372-8b37-90761986a6a3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T20:22:01.000Z",
-      "modified": "2026-12-03T20:22:01.000Z",
+      "modified": "2026-12-04T14:05:42.000Z",
       "relationship_type": "uses",
       "source_ref": "report--0180e481-bdae-56f9-b954-25e8fef94550",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
@@ -14725,6 +14725,17 @@
       "relationship_type": "uses",
       "source_ref": "report--fbdfcf40-25b9-53b1-83ed-3f319a3cc436",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ac81bb0a-b398-5cbe-9747-ea5dadf02b1c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--6355f9c5-9b58-54bb-b3a2-7abcf9a5512d",
+      "target_ref": "vulnerability--eb3e1753-b47c-558f-a21f-b7c5efd2e5b4"
     },
     {
       "type": "relationship",
@@ -17816,6 +17827,17 @@
       "relationship_type": "has",
       "source_ref": "software--10832030-324f-550d-b67b-128f454b1fe1",
       "target_ref": "vulnerability--50c6356b-422d-548c-beae-8fe37c4d0f92"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d7870207-d787-50f8-9bbd-3c1c62f7061b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5188e64f-0da7-5061-9f4f-ac319800309c",
+      "target_ref": "vulnerability--267947e1-57f7-575c-bc30-55eeb82a6973"
     },
     {
       "type": "relationship",
@@ -21429,7 +21451,7 @@
       "id": "report--0180e481-bdae-56f9-b954-25e8fef94550",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T20:22:01.000Z",
-      "modified": "2026-12-03T20:22:01.000Z",
+      "modified": "2026-12-04T14:05:42.000Z",
       "name": "IBM i: Privilege escalation via unqualified library call (CVE-2026-124158)",
       "description": "## Overview\nIBM i versions 7.3, 7.4, 7.5, and 7.6 contain a privilege escalation vulnerability (CVE-2026-124158) stemming from an unqualified library call. An authenticated attacker can exploit this flaw to execute user-controlled code with administrator privileges.\n\n## Impact\nSuccessful exploitation allows an authenticated user with low privileges to escalate to administrator privileges on the affected IBM i system, potentially resulting in full system compromise (CVSS 3.1 base score 8.8).\n\n## Recommendation\n- Apply the relevant Program Temporary Fix (PTF) for your specific IBM i release as follows:\n - For IBM i 7.6: Apply PTF SJ12402, SJ12378, or SJ12391.\n - For IBM i 7.5: Apply PTF SJ12401, SJ12388, SJ12392, or SJ12397.\n - For IBM i 7.4: Apply PTF SJ12389, SJ12393, or SJ12396.\n - For IBM i 7.3: Apply PTF SJ12390, SJ12394, or SJ12395.\n- For systems on unsupported versions, upgrade to a supported and fixed version immediately.",
       "published": "2026-12-03T20:22:01.000Z",
@@ -21437,6 +21459,7 @@
         "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--2261dd4b-a15d-5df3-9dd3-9be43332e32b",
+        "software--6355f9c5-9b58-54bb-b3a2-7abcf9a5512d",
         "software--94205620-a311-52e8-a9d3-cc2acb713dad",
         "software--b4ee8ce5-dcb1-50c3-bdf6-0e11ca20ec21",
         "software--c3952f72-31b0-58b1-ac29-3a8450159c13",
@@ -21455,14 +21478,22 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124158"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4797"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5011"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-03-ibm-i-privilege-escalation-cve-2026-124158",
       "x_craftedsignal_event_id": "brief-2026-12-03-ibm-i-privilege-escalation-cve-2026-124158",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ibm-i-privilege-escalation-cve-2026-124158/",
-      "x_craftedsignal_activity_at": "2026-12-03T20:22:01.000Z",
+      "x_craftedsignal_activity_at": "2026-12-04T14:05:42.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -23288,6 +23319,44 @@
       },
       "x_craftedsignal_cvss_max": 7.4,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--11432d99-8d53-57e9-ad03-0e648b8f2e16",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T14:03:42.000Z",
+      "modified": "2026-12-04T14:03:42.000Z",
+      "name": "OpenVPN: Multiple vulnerabilities",
+      "description": "## Overview\n\nMultiple vulnerabilities have been identified in OpenVPN that may allow a remote attacker to trigger a denial-of-service (DoS) condition or perform unspecified attacks. Specific CVE identifiers and affected version ranges have not been disclosed in the primary advisory.\n\n## Recommendation\n\nMonitor the official OpenVPN security portal and vendor release announcements for patches addressing these vulnerabilities. Inventory all instances of OpenVPN within the environment to facilitate rapid patching once fixed versions are made available.",
+      "published": "2026-12-04T14:03:42.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f3c9b025-4edf-5ad1-96cd-7ac3ba2af495"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-openvpn-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-openvpn-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4986"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-openvpn-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-04-openvpn-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-openvpn-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-04T14:03:42.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -28693,6 +28762,45 @@
       },
       "x_craftedsignal_cvss_max": 7.8,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3ae9708f-f4ec-5f3a-b46d-cc9ea706f41e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T14:03:27.000Z",
+      "modified": "2026-12-04T14:03:27.000Z",
+      "name": "Mitel MiCollab and MiVoice Connect: Critical vulnerability with unspecified impact",
+      "description": "## Overview\n\nMitel has disclosed a critical vulnerability affecting the MiCollab and MiVoice Connect platforms. No technical details regarding the vulnerability type, exploit vector, or potential impact have been publicly released by the vendor at this time. Organizations should monitor the Mitel security advisory portal for upcoming updates.\n\n## Recommendation\n\n- Inventory all instances of Mitel MiCollab and MiVoice Connect within the organization.\n- Monitor official Mitel communication channels for the release of security patches or specific configuration guidance.\n- Ensure that these management interfaces are not exposed to the public internet until patches are applied.",
+      "published": "2026-12-04T14:03:27.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--80f86610-3748-512a-864e-add1e5169b31",
+        "software--881686ab-0fe7-5775-82cf-d5688123b908"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-mitel-micollab-vulnerability",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mitel-micollab-vulnerability/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4990"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-mitel-micollab-vulnerability",
+      "x_craftedsignal_event_id": "brief-2026-12-04-mitel-micollab-vulnerability",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mitel-micollab-vulnerability/",
+      "x_craftedsignal_activity_at": "2026-12-04T14:03:27.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -35957,13 +36065,14 @@
       "id": "report--6ade7e3e-5d1b-5791-8b99-805ec008913a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T20:27:50.000Z",
-      "modified": "2026-12-03T20:27:50.000Z",
+      "modified": "2026-12-04T14:05:42.000Z",
       "name": "ImageMagick: Heap-based buffer overflow in MAC decoder (CVE-2026-140370)",
       "description": "## Overview\nImageMagick is susceptible to a heap-based buffer overflow (CWE-122) and an out-of-bounds write (CWE-787) vulnerability in the MAC image decoder. The vulnerability arises when the decoder processes a crafted MAC image, triggering a failure that causes the application to write data past the allocated end of a heap buffer.\n\n## Impact\nSuccessful exploitation can cause an application crash or lead to heap memory corruption. The vulnerability is exploitable over the network, though it requires an attacker to successfully supply a malicious file to a vulnerable ImageMagick instance. The issue was identified through research contributions from Microsoft's Codename MDASH and validated by Microsoft Security FORGE Lab.\n\n## Recommendation\n- Upgrade to ImageMagick version 6.9.13-61 or later for the 6.x release branch.\n- Upgrade to ImageMagick version 7.1.2-36 or later for the 7.x release branch.\n- Audit systems using ImageMagick for processing untrusted image inputs and prioritize patching internet-facing or automated file-processing pipelines.",
       "published": "2026-12-03T20:27:50.000Z",
       "object_refs": [
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--1fa05324-7453-519c-82fa-92963ffef07a",
+        "software--5188e64f-0da7-5061-9f4f-ac319800309c",
         "software--fcb3dafd-32b0-5944-bc97-27ef9413c6fe",
         "vulnerability--267947e1-57f7-575c-bc30-55eeb82a6973"
       ],
@@ -35980,14 +36089,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140370"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2888"
         }
       ],
       "confidence": 40,
       "x_craftedsignal_brief_id": "brief-2026-12-03-imagemagick-buffer-overflow-cve-2026-140370",
       "x_craftedsignal_event_id": "brief-2026-12-03-imagemagick-buffer-overflow-cve-2026-140370",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-imagemagick-buffer-overflow-cve-2026-140370/",
-      "x_craftedsignal_activity_at": "2026-12-03T20:27:50.000Z",
+      "x_craftedsignal_activity_at": "2026-12-04T14:05:42.000Z",
       "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -57436,6 +57549,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--faa3247a-fc9a-532f-a2cd-c7f1c5a282ff",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T14:03:33.000Z",
+      "modified": "2026-12-04T14:03:33.000Z",
+      "name": "Veeam ONE: Multiple vulnerabilities",
+      "description": "## Overview\n\nThe German Federal Office for Information Security (BSI) reports multiple vulnerabilities in Veeam ONE. A local attacker can exploit these issues to execute arbitrary code, bypass security controls, manipulate files, access unauthorized information, or escalate privileges.\n\n## Recommendation\n\nMonitor official Veeam security advisories for patches and remediation guidance. Inventory all instances of Veeam ONE within your environment to facilitate rapid deployment once updates become available.",
+      "published": "2026-12-04T14:03:33.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c5e97394-7b55-5435-a4c2-67d7c2e72f9d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-veeam-one-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-veeam-one-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4989"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-veeam-one-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-04-veeam-one-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-veeam-one-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-04T14:03:33.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--faf9c5e6-c091-5831-9307-6f24b975bec3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T09:49:31.000Z",
@@ -60294,6 +60445,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--5188e64f-0da7-5061-9f4f-ac319800309c",
+      "name": "ImageMagick",
+      "vendor": "ImageMagick"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--518a4224-3139-5936-8983-cc06afaad3a0",
       "name": "XenServer (8.4, 9)",
       "vendor": "Citrix"
@@ -60825,6 +60983,13 @@
       "id": "software--6225de76-b5db-5bb2-afdc-0db50145a0cb",
       "name": "Wren:AM (\u003c 15.3.1)",
       "vendor": "Wren Security"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--6355f9c5-9b58-54bb-b3a2-7abcf9a5512d",
+      "name": "IBM i",
+      "vendor": "IBM"
     },
     {
       "type": "software",
@@ -61447,6 +61612,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--80f86610-3748-512a-864e-add1e5169b31",
+      "name": "MiCollab",
+      "vendor": "Mitel"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--8126d89e-f0af-57ec-8f3a-5366db5a3e49",
       "name": "confext (0.7.2)"
     },
@@ -61580,6 +61752,13 @@
       "id": "software--87842896-1df8-52c1-bde4-a3a25ce5fcaf",
       "name": "Blog Floating Button (\u003c= 1.4.21)",
       "vendor": "1meril"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--881686ab-0fe7-5775-82cf-d5688123b908",
+      "name": "MiVoice Connect",
+      "vendor": "Mitel"
     },
     {
       "type": "software",
@@ -63327,6 +63506,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--c5e97394-7b55-5435-a4c2-67d7c2e72f9d",
+      "name": "Veeam ONE",
+      "vendor": "Veeam"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--c6030483-64bb-5c3a-9013-4e9c498f7362",
       "name": "Acronis Backup plugin for cPanel and WHM (\u003c 1.9.3.1031)",
       "vendor": "Acronis"
@@ -64557,6 +64743,13 @@
       "id": "software--f3b33083-0e85-5931-9832-507a3d151a25",
       "name": "UZ801 4G LTE USB Dongle",
       "vendor": "Elinktek"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--f3c9b025-4edf-5ad1-96cd-7ac3ba2af495",
+      "name": "OpenVPN",
+      "vendor": "OpenVPN"
     },
     {
       "type": "software",
