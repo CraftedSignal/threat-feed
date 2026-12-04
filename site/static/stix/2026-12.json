@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--76564d63-4281-537b-b796-3329af3a6574",
+  "id": "bundle--eae4f9c9-4fac-5473-9607-2e9bc6c6245d",
   "objects": [
     {
       "type": "attack-pattern",
@@ -15585,17 +15585,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--a06dcfce-2c46-5ebf-b192-50f331f87861",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--61fcc9d4-7306-501d-b8ec-a5acc3950cd7",
-      "target_ref": "vulnerability--be3d2e21-db8c-5f71-8a4c-6c7e9380d750"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--a0b4a3d2-3b9d-53d9-815a-789b5a1d8e42",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -20289,6 +20278,17 @@
       "relationship_type": "uses",
       "source_ref": "report--2d146bcf-2efe-53a8-84c0-0e5bc3be6ae9",
       "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d98ff10b-d7ca-5d8a-8c61-d58e7c264066",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f05a4788-e8f0-5b54-bf32-b26ac555c0ca",
+      "target_ref": "vulnerability--be3d2e21-db8c-5f71-8a4c-6c7e9380d750"
     },
     {
       "type": "relationship",
@@ -63264,13 +63264,13 @@
       "id": "report--f3206475-5301-5dd1-85ad-958983185662",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T20:15:57.000Z",
-      "modified": "2026-12-04T20:15:57.000Z",
+      "modified": "2026-12-04T22:45:21.000Z",
       "name": "Apache Polaris: Improper verification of table metadata (CVE-2026-130019)",
       "description": "## Overview\nApache Polaris versions 0.9.0-incubating through 1.8.0 contain a vulnerability regarding the verification of table metadata. When a table is loaded or committed, the application reads the metadata file from the table's own storage and uses the 'location', 'write.data.path', and 'write.metadata.path' values contained therein without performing verification or comparison.\n\n## Impact\nThe vulnerability is assigned a CVSS 4.0 score of 8.7. The source document does not provide a functional breakdown of the specific impact resulting from this metadata handling issue.\n\n## Recommendation\nUpgrade to Apache Polaris 1.9.0 or later.",
       "published": "2026-12-04T20:15:57.000Z",
       "object_refs": [
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--61fcc9d4-7306-501d-b8ec-a5acc3950cd7",
+        "software--f05a4788-e8f0-5b54-bf32-b26ac555c0ca",
         "vulnerability--be3d2e21-db8c-5f71-8a4c-6c7e9380d750"
       ],
       "external_references": [
@@ -63281,15 +63281,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130019"
+        },
+        {
+          "source_name": "reference",
           "url": "https://seclists.org/oss-sec/2026/q4/1017"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-04-apache-polaris-metadata-vulnerability-cve-2026-130019",
       "x_craftedsignal_event_id": "brief-2026-12-04-apache-polaris-metadata-vulnerability-cve-2026-130019",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-polaris-metadata-vulnerability-cve-2026-130019/",
-      "x_craftedsignal_activity_at": "2026-12-04T20:15:57.000Z",
+      "x_craftedsignal_activity_at": "2026-12-04T22:45:21.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -68481,13 +68485,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--61fcc9d4-7306-501d-b8ec-a5acc3950cd7",
-      "name": "Apache Polaris",
-      "vendor": "Apache"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--6225de76-b5db-5bb2-afdc-0db50145a0cb",
       "name": "Wren:AM (\u003c 15.3.1)",
       "vendor": "Wren Security"
@@ -72820,6 +72817,13 @@
       "spec_version": "2.1",
       "id": "software--f04af142-504f-5c39-9917-298ef83ba26a",
       "name": "AFF Baseboard Management Controller Firmware"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--f05a4788-e8f0-5b54-bf32-b26ac555c0ca",
+      "name": "Apache Polaris (\u003c 1.9.0)",
+      "vendor": "Apache"
     },
     {
       "type": "software",
