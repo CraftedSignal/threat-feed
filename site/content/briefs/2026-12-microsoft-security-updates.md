@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 11
-activity_at: "2026-12-04T06:25:07Z"
+revision: 12
+activity_at: "2026-12-04T20:07:12Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -124,18 +124,33 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2020-17141
+  - revision: 12
+    at: "2026-12-04T20:07:12Z"
+    checksum: sha256:c766a8ef2709d7934e986c614683a2cbdc9c48b575c17ebf9da77c5f70b6da69
+    summary: exploited:true; KEV CVE-2026-139934
+    changed_fields:
+      - cves
+      - exploitation_evidence
+      - lastmod
+      - updates
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-04T06:21:36Z"
+lastmod: "2026-12-04T20:06:26Z"
 type: threat
 types:
   - threat
 severities:
   - high
+exploited: true
 exploitation_evidence:
-  status: unknown
+  status: confirmed_active
+  source_url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  observed_at: "2026-12-04T00:00:00Z"
+  confidence: high
 cpes:
   - cpe:2.3:a:microsoft:365_apps:-:*:*:*:enterprise:*:x64:*
   - cpe:2.3:a:microsoft:365_copilot:*:*:*:*:*:android:*:*
@@ -281,7 +296,8 @@ cves:
   - id: CVE-2026-139934
     product: Azure API Management
     cvss: 9.8
-    kev_status: "false"
+    kev: true
+    kev_status: "true"
   - id: CVE-2020-17141
     product: Exchange Server (2016 CU17, 2016 CU18, 2019 CU6, 2019 CU7)
     cvss: 8.4
@@ -290,13 +306,12 @@ cves:
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2020-17141
 updates:
-  - at: "2026-12-04T01:50:55Z"
+  - at: "2026-12-04T01:50:58Z"
     level: L2
-    summary: added CVE-2026-133300, CVE-2026-69515
+    summary: added CVE-2026-133300
     sources:
       - msrc
     source_urls:
-      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300
   - at: "2026-12-04T01:51:01Z"
     level: L2
@@ -313,6 +328,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2020-17141
+  - at: "2026-12-04T20:06:26Z"
+    level: L3
+    summary: exploited:true; KEV CVE-2026-139934
+    sources:
+      - cisa-kev
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 ---
 
 ## Overview
