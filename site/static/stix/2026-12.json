@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--c8e49a7e-cc30-5227-8e74-4b6e44d68957",
+  "id": "bundle--662a58d4-56b8-52c6-adbf-777e7e189b3c",
   "objects": [
     {
       "type": "attack-pattern",
@@ -9747,6 +9747,17 @@
       "relationship_type": "has",
       "source_ref": "software--8cb26b87-3e56-53ef-b2b5-1aeec97fc99e",
       "target_ref": "vulnerability--cf54dd0c-89c1-5a46-bbbf-f4268b14672a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--64901256-c443-5543-bc25-d17428deb4e0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--4d43c42c-ed97-5ba1-bd3e-4199adbca5aa",
+      "target_ref": "vulnerability--e6008d6e-7072-58f5-b07e-2f6d18e9e99f"
     },
     {
       "type": "relationship",
@@ -20069,6 +20080,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--e2113a75-ed31-5cd1-b441-36f348da3e94",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f6b4d360-ac9e-550f-96c8-e5fa7850c76d",
+      "target_ref": "vulnerability--e6008d6e-7072-58f5-b07e-2f6d18e9e99f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--e2558438-558b-529e-8c45-57e18948c5e6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -22034,6 +22056,17 @@
       "relationship_type": "uses",
       "source_ref": "report--65bef09e-19db-57b6-9885-c6749fd02617",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f837d562-0a52-58b0-954f-ddefd147e615",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T20:28:41.000Z",
+      "modified": "2026-12-04T20:28:41.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--c9582b66-4276-54d8-9954-1b2e278b6a09",
+      "target_ref": "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a"
     },
     {
       "type": "relationship",
@@ -53738,6 +53771,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--c9582b66-4276-54d8-9954-1b2e278b6a09",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T20:28:41.000Z",
+      "modified": "2026-12-04T20:28:41.000Z",
+      "name": "osTicket: Unauthenticated stored cross-site scripting (CVE-2026-144337)",
+      "description": "## Overview\nosTicket before 1.17.9 and 1.18.0 before 1.18.5 contains an unauthenticated stored cross-site scripting vulnerability. The flaw exists because User::fromVars() applies Format::htmldecode() after Format::sanitize(), allowing a double-encoded HTML payload in a To or Cc display name to bypass sanitization. The staff ticket preview (ticket-preview.tmpl.php) then renders the name via getName() without escaping.\n\n## Attack Chain\nAn attacker can send a crafted inbound email to execute arbitrary JavaScript in an administrator's session when the administrator previews the ticket.\n\n## Impact\nSuccessful exploitation allows an attacker to execute arbitrary JavaScript in an administrator's browser session, which can be used to read the CSRF token and create a persistent, attacker-controlled administrator account.\n\n## Recommendation\nUpgrade to version 1.17.9 or later, or 1.18.5 or later.",
+      "published": "2026-12-04T20:28:41.000Z",
+      "object_refs": [
+        "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--4d43c42c-ed97-5ba1-bd3e-4199adbca5aa",
+        "software--f6b4d360-ac9e-550f-96c8-e5fa7850c76d",
+        "vulnerability--e6008d6e-7072-58f5-b07e-2f6d18e9e99f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-osticket-xss-cve-2026-144337",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-osticket-xss-cve-2026-144337/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144337"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144337"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-osticket-xss-cve-2026-144337",
+      "x_craftedsignal_event_id": "brief-2026-12-04-osticket-xss-cve-2026-144337",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-osticket-xss-cve-2026-144337/",
+      "x_craftedsignal_activity_at": "2026-12-04T20:28:41.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--c9cac61c-a155-5d8e-9649-c6ab258edd25",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:05:25.000Z",
@@ -64673,6 +64752,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--4d43c42c-ed97-5ba1-bd3e-4199adbca5aa",
+      "name": "osTicket (\u003e= 1.9.3, \u003c 1.17.9)",
+      "vendor": "osTicket"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--4d8cfdbf-ee7b-533b-b964-1fadf9cd9ba2",
       "name": "Papermerge Core (\u003e= 3.6.0a5, \u003c= 3.6.0a16)",
       "vendor": "papermerge"
@@ -69680,6 +69766,13 @@
       "id": "software--f6ae78ba-9c2d-5cba-819d-019b266a6809",
       "name": "Netdata",
       "vendor": "Netdata"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--f6b4d360-ac9e-550f-96c8-e5fa7850c76d",
+      "name": "osTicket (\u003e= 1.18.0, \u003c 1.18.5)",
+      "vendor": "osTicket"
     },
     {
       "type": "software",
@@ -83523,6 +83616,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-139598",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139598"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e6008d6e-7072-58f5-b07e-2f6d18e9e99f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-144337",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-144337",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144337"
         }
       ]
     },
