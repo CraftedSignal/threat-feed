@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 8
-activity_at: "2026-12-04T01:51:32Z"
+revision: 9
+activity_at: "2026-12-04T01:54:24Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -89,6 +89,16 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934
+  - revision: 9
+    at: "2026-12-04T01:54:24Z"
+    checksum: sha256:b66558110455a9566fcfd792d8f296f674134959f3efde201259a34d9007b66f
+    summary: added CVE-2026-118743, CVE-2026-139934
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934
@@ -239,6 +249,7 @@ cves:
     cvss: 9.6
     kev_status: "false"
   - id: CVE-2026-139934
+    product: Azure API Management
     cvss: 9.8
     kev_status: "false"
 references:
@@ -271,7 +282,7 @@ updates:
 
 ## Overview
 
-This roundup covers 11 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. None are reported as actively exploited at the time of release. The issues affect 365 Apps, 365 Copilot, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure Portal, Configuration Manager, Copilot, Mono, Profile Data Roaming Service, Visual Studio Code.
+This roundup covers 12 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. None are reported as actively exploited at the time of release. The issues affect 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure Portal, Configuration Manager, Copilot, Mono, Profile Data Roaming Service, Visual Studio Code.
 
 ## Summary
 
@@ -288,6 +299,7 @@ This roundup covers 11 Microsoft security vulnerabilities. CVSS base scores rang
 | [CVE-2026-69515](#cve-2026-69515) | Azure Portal | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515) (authoritative) |
 | [CVE-2026-133300](#cve-2026-133300) | Azure Center for SAP Solutions | Critical | 10.0 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300) (authoritative) |
 | [CVE-2026-118743](#cve-2026-118743) | Copilot | Critical | 9.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743) (authoritative) |
+| [CVE-2026-139934](#cve-2026-139934) | Azure API Management | Critical | 9.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934) (authoritative) |
 
 
 ## By product
@@ -411,3 +423,12 @@ Affected products:
 - Copilot
 
 Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743
+
+## CVE-2026-139934
+
+Microsoft has identified an elevation of privilege vulnerability in Azure API Management due to incorrect authorization checks. An unauthorized, remote attacker could exploit this flaw over the network to gain elevated privileges within the service environment.
+
+Affected products:
+- Azure API Management
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934
