@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--ff0f0991-37fd-558d-93b6-365d08cca6d6",
+  "id": "bundle--4dd32b52-732f-5f3c-9374-b060a469c11f",
   "objects": [
     {
       "type": "attack-pattern",
@@ -10142,6 +10142,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6e4f5d83-2e14-5e39-b4d4-41491dd8e4e8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T16:12:06.000Z",
+      "modified": "2026-12-04T16:12:06.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--09972097-b97c-51d0-b397-c934636ee5e9",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--6e5d2c3f-e6b3-523f-ba3e-ac55320d3018",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T21:37:59.000Z",
@@ -14443,6 +14454,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a8367009-9d0c-5ca8-9868-555e5c7b65e7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d3a99981-e06a-5db4-b41d-b365664764bb",
+      "target_ref": "vulnerability--f4e5b834-1ae8-52a7-a1bd-ad82721f6968"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a854c53b-a6d8-5804-a938-b3c80e7a60f6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T18:29:16.000Z",
@@ -17798,6 +17820,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--d63cbb09-071d-5765-b369-e4b8a6dcadec",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T16:12:06.000Z",
+      "modified": "2026-12-04T16:12:06.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--09972097-b97c-51d0-b397-c934636ee5e9",
+      "target_ref": "attack-pattern--745c9492-77e4-5572-9132-308959464536"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--d64093dd-8100-5aca-b76a-0d6cb5d84687",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -18674,6 +18707,17 @@
       "relationship_type": "has",
       "source_ref": "software--6b6906ea-92de-5d5c-869d-ca397fd75874",
       "target_ref": "vulnerability--ee089d5f-493d-583e-bbf2-9d46effa9c6d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e0b71abb-bebd-5ed4-aaa2-56f789f334ad",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0b56f00f-6b5d-5707-9870-d7e20fbfa962",
+      "target_ref": "vulnerability--838be85e-3847-584b-aadb-4c69b825abfb"
     },
     {
       "type": "relationship",
@@ -22235,6 +22279,57 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--09972097-b97c-51d0-b397-c934636ee5e9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T16:12:06.000Z",
+      "modified": "2026-12-04T16:12:06.000Z",
+      "name": "Maccms 8.x: Unauthenticated Remote Code Execution (CVE-2017-17733)",
+      "description": "## Overview\nMaccms 8.x is vulnerable to unauthenticated remote code execution via the 'wd' parameter of index.php?m=vod-search. The application's template parser (inc/common/template.php, ifex()) processes '{if-A:...}' tags using an insecure '@eval()' call, allowing for the execution of arbitrary PHP code or system commands.\n\n## Attack Chain\nAn attacker sends a GET request to 'index.php?m=vod-search' with a 'wd' parameter containing a crafted '{if-A:}' tag. The server-side template parser executes the injected PHP code, which may lead to command execution via functions like system or exec.\n\n## Impact\nSuccessful exploitation results in unauthenticated remote code execution, potentially leading to full system compromise.\n\n## Recommendation\nThere is no remediation currently established in the available source. Users should monitor vendor communication regarding maintenance releases for the 8.x line.",
+      "published": "2026-12-04T16:12:06.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--745c9492-77e4-5572-9132-308959464536",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0b56f00f-6b5d-5707-9870-d7e20fbfa962",
+        "vulnerability--838be85e-3847-584b-aadb-4c69b825abfb"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-maccms-rce-cve-2017-17733",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-maccms-rce-cve-2017-17733/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/magicblack/maccms8"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-17733"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=BC850358-36E7-58D2-A67C-B8C09C419ACC\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-maccms-rce-cve-2017-17733",
+      "x_craftedsignal_event_id": "brief-2026-12-04-maccms-rce-cve-2017-17733",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-maccms-rce-cve-2017-17733/",
+      "x_craftedsignal_activity_at": "2026-12-04T16:12:06.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.67252,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -28393,13 +28488,14 @@
       "id": "report--377ee48a-908c-5901-a6c8-caa14a1bf2c4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T22:41:36.000Z",
-      "modified": "2026-12-03T22:41:36.000Z",
+      "modified": "2026-12-04T16:12:49.000Z",
       "name": "Laravel: Denial-of-service via numeric validation (CVE-2026-142610)",
       "description": "## Overview\nLaravel is vulnerable to a denial-of-service condition affecting the `multiple_of` validation rule, as well as the `gt`, `gte`, `lt`, and `lte` rules when comparing against another numeric field. The framework utilizes arbitrary-precision arithmetic to process numeric inputs without bounding exponents. An attacker can provide crafted numeric values, such as scientific notation with extreme exponents, to trigger excessive CPU and memory consumption, potentially leading to PHP memory limit exhaustion.\n\nApplications are only impacted when these rules are applied to an unbounded numeric field without a preceding `min`, `max`, or `between` rule combined with `bail`. Comparisons against literal numbers or use of `min`, `max`, `between`, and `size` validation rules remain unaffected.\n\n## Impact\nSuccessful exploitation can cause excessive memory and CPU utilization, resulting in a denial-of-service condition for the application. The CVSS 3.1 base score is 7.5 (AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H).\n\n## Recommendation\nUpgrade the Laravel framework to version 12.74.0 or 13.44.1 or later to address this vulnerability. For environments where immediate patching is not possible, review validation logic to ensure that numeric fields are bounded by rules like `min`, `max`, or `between` in conjunction with the `bail` rule.",
       "published": "2026-12-03T22:41:36.000Z",
       "object_refs": [
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--267efb5e-c94c-595b-9c57-7032727c2a5b",
+        "software--d3a99981-e06a-5db4-b41d-b365664764bb",
         "software--df4111c2-a77d-5dcf-a38d-f7815ec7b7bf",
         "vulnerability--f4e5b834-1ae8-52a7-a1bd-ad82721f6968"
       ],
@@ -28416,14 +28512,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142610"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=BC5684C7-2AB7-541F-A812-6B18BC8BCAE8\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 40,
       "x_craftedsignal_brief_id": "brief-2026-12-03-laravel-validation-dos-cve-2026-142610",
       "x_craftedsignal_event_id": "brief-2026-12-03-laravel-validation-dos-cve-2026-142610",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-laravel-validation-dos-cve-2026-142610/",
-      "x_craftedsignal_activity_at": "2026-12-03T22:41:36.000Z",
+      "x_craftedsignal_activity_at": "2026-12-04T16:12:49.000Z",
       "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -58886,6 +58986,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0b56f00f-6b5d-5707-9870-d7e20fbfa962",
+      "name": "Maccms 8.x",
+      "vendor": "Maccms"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--0bcd1602-410f-5c3f-90cd-229fad0b068e",
       "name": "IntellectKindergarten_Managamenet_System (up to e01c2d383d08e78a4b96a923d6e7952f16829210)",
       "vendor": "ngzxing"
@@ -64165,6 +64272,13 @@
       "id": "software--d38ed4d9-253a-5e7f-9550-900f8492120a",
       "name": "Content Synchronizer (\u003c 4.1.1)",
       "vendor": "Drupal"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--d3a99981-e06a-5db4-b41d-b365664764bb",
+      "name": "Laravel Framework",
+      "vendor": "Laravel"
     },
     {
       "type": "software",
@@ -72669,6 +72783,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-86154",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86154"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--838be85e-3847-584b-aadb-4c69b825abfb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2017-17733",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2017-17733",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-17733"
         }
       ]
     },
