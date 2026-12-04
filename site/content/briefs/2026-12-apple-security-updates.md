@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 3
-activity_at: "2026-12-03T18:34:18Z"
+revision: 4
+activity_at: "2026-12-04T16:34:17Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -33,11 +33,26 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-112603
       - https://nvd.nist.gov/vuln/detail/CVE-2026-113953
       - https://nvd.nist.gov/vuln/detail/CVE-2026-114025
+  - revision: 4
+    at: "2026-12-04T16:34:17Z"
+    checksum: sha256:2b2623801d61838292efedc320d56ec807b076c9efa6fe18c148703ef85d1839
+    summary: added CVE-2026-113969, CVE-2026-113970
+    changed_fields:
+      - content
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-113969
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-113970
 title: Apple Security Updates - December 2026
 slug: 2026-12-apple-security-updates
 description: Roundup of Apple security advisories published in December 2026.
 date: "2026-12-02T20:32:07Z"
-lastmod: "2026-12-03T18:25:48Z"
+lastmod: "2026-12-04T16:32:25Z"
 type: threat
 types:
   - threat
@@ -47,11 +62,13 @@ exploitation_evidence:
   status: unknown
 cpes:
   - cpe:2.3:a:apple:xcode:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:apple:homeview_software:*:*:*:*:*:*:*:*
   - cpe:2.3:o:apple:ipados:*:*:*:*:*:*:*:*
   - cpe:2.3:o:apple:iphone_os:*:*:*:*:*:*:*:*
   - cpe:2.3:o:apple:macos:*:*:*:*:*:*:*:*
   - cpe:2.3:o:apple:tvos:*:*:*:*:*:*:*:*
   - cpe:2.3:o:apple:visionos:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:apple:watchos:*:*:*:*:*:*:*:*
 tags:
   - roundup
 vendors:
@@ -73,6 +90,14 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-03T18:25:38.612732886Z
+  CVE-2026-113969:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-04T16:32:20.202882176Z
+  CVE-2026-113970:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-04T16:32:25.256976581Z
   CVE-2026-114025:
     status: verified
     source: cve_program
@@ -101,31 +126,40 @@ cves:
   - id: CVE-2026-114025
     product: iPadOS (< 26.7.2, < 27.2)
     kev_status: "false"
+  - id: CVE-2026-113969
+    product: HomeView Software (< 27.2)
+    cvss: 7.5
+    epss: 0.00951
+    kev_status: "false"
+  - id: CVE-2026-113970
+    cvss: 8.8
+    epss: 0.00589
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-114025
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-113970
 updates:
-  - at: "2026-12-02T20:32:07Z"
-    level: L1
-    summary: posted roundup
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-113954
-  - at: "2026-12-03T18:25:38Z"
+  - at: "2026-12-03T18:25:40Z"
     level: L2
-    summary: added CVE-2026-112465 +3
+    summary: added CVE-2026-112603, CVE-2026-113953, CVE-2026-114025
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-112465
       - https://nvd.nist.gov/vuln/detail/CVE-2026-112603
       - https://nvd.nist.gov/vuln/detail/CVE-2026-113953
       - https://nvd.nist.gov/vuln/detail/CVE-2026-114025
+  - at: "2026-12-04T16:32:20Z"
+    level: L2
+    summary: added CVE-2026-113969, CVE-2026-113970
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-113969
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-113970
 ---
 
 ## Overview
 
-This roundup covers 5 Apple security vulnerabilities. CVSS base scores range from 7.5 to 7.8. None are reported as actively exploited at the time of release. The issues affect Xcode, iOS, iPadOS.
+This roundup covers 6 Apple security vulnerabilities. CVSS base scores range from 7.5 to 7.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
 
 ## Summary
 
@@ -136,6 +170,7 @@ This roundup covers 5 Apple security vulnerabilities. CVSS base scores range fro
 | [CVE-2026-112603](#cve-2026-112603) | Xcode (< 27.2) | High | 7.8 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112603) (authoritative) |
 | [CVE-2026-113953](#cve-2026-113953) | iOS (< 27.2) | High | 7.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113953) (authoritative) |
 | [CVE-2026-114025](#cve-2026-114025) | iPadOS (< 26.7.2, < 27.2) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-114025) (authoritative) |
+| [CVE-2026-113969](#cve-2026-113969) | HomeView Software (< 27.2) | High | 7.5 | 0.95% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113969) (authoritative) |
 
 
 ## By product
@@ -205,3 +240,18 @@ Affected products:
 - tvOS (< 27.2)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-114025
+
+## CVE-2026-113969
+
+A logic vulnerability in Apple's AirPlay implementation allows an attacker on the same local network to bypass rate limiting for pairing code attempts. This could potentially facilitate brute-force attacks against AirPlay authentication mechanisms.
+
+Affected products:
+- HomeView Software (< 27.2)
+- iOS (< 18.7.12, < 26.7.3, < 27.2.1)
+- iPadOS (< 18.7.12, < 26.7.3, < 27.2.1)
+- macOS (< 27.2.1, < 15.8.3, < 26.7.3)
+- tvOS (< 27.2.1)
+- visionOS (< 27.2.1)
+- watchOS (< 26.6.1, < 27.2.1)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-113969
