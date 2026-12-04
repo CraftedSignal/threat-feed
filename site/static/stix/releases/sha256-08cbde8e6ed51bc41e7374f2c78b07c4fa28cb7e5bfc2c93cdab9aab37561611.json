@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--f081a139-f9ba-5a47-a989-fb18e78c6b09",
+  "id": "bundle--c3639496-1384-5260-aea1-14bda8b997f1",
   "objects": [
     {
       "type": "attack-pattern",
@@ -33004,6 +33004,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3433733e-1833-5b97-955e-d6515b170974",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f6ae78ba-9c2d-5cba-819d-019b266a6809",
+      "target_ref": "vulnerability--cee4938d-b865-525a-be7b-c54fa18fa0bd"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--3439f23c-13e2-59f8-b3a9-7fe6a06263a5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -65307,6 +65318,17 @@
       "relationship_type": "has",
       "source_ref": "software--e036696f-530e-529e-b5ed-ca9f06cbae49",
       "target_ref": "vulnerability--c8f2c805-7aaa-5a26-960b-970827b69720"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7a3c6a6f-cb01-5c2c-8ab9-99e15b834f27",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c6030483-64bb-5c3a-9013-4e9c498f7362",
+      "target_ref": "vulnerability--0444a9e2-f452-5ac3-8049-0202a263ebd4"
     },
     {
       "type": "relationship",
@@ -149275,7 +149297,7 @@
       "id": "report--1a3eb457-2bf5-5ef3-8919-221c66171786",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T19:46:47.000Z",
-      "modified": "2026-12-03T20:31:44.000Z",
+      "modified": "2026-12-04T05:02:50.000Z",
       "name": "Acronis Backup: Improper authorization information disclosure (CVE-2026-87887)",
       "description": "## Overview\n\nAcronis Backup plugin for cPanel \u0026 WHM and Acronis Backup extension for Plesk are affected by an incorrect authorization vulnerability. This flaw enables unauthorized access to sensitive information. CISA has added this vulnerability to its Known Exploited Vulnerabilities (KEV) catalog due to evidence of exploitation in the wild.\n\n## Impact\n\nSuccessful exploitation allows an unauthorized attacker to access sensitive information disclosed by the backup management plugins, potentially exposing data protected by these systems.\n\n## Recommendation\n\n1. Review the Acronis security advisory (SEC-12645) for specific mitigation or update instructions for the affected plugins.\n2. In accordance with CISA Binding Operational Directive (BOD) 26-04, prioritize the remediation of this vulnerability on all internet-facing assets by December 17, 2026.\n3. If official patches are currently unavailable for your specific environment, evaluate the necessity of the plugin's internet exposure and consider restricting access or disabling the service until a secure version is deployed.",
       "published": "2026-12-03T19:46:47.000Z",
@@ -149288,6 +149310,7 @@
         "software--2f3d1ae5-a148-5f34-9117-3675816a9abd",
         "software--63f2af7d-5ef8-57a1-a31d-8deb2146bcfd",
         "software--b3d7620d-4907-5239-a8f7-8544b5a4bde8",
+        "software--c6030483-64bb-5c3a-9013-4e9c498f7362",
         "software--d2cd948c-00d8-5950-a316-84d27dc5035a",
         "vulnerability--0444a9e2-f452-5ac3-8049-0202a263ebd4"
       ],
@@ -149307,6 +149330,10 @@
         },
         {
           "source_name": "reference",
+          "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+        },
+        {
+          "source_name": "reference",
           "url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk"
         },
         {
@@ -149317,9 +149344,9 @@
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-03-acronis-backup-cve-2026-87887",
       "x_craftedsignal_event_id": "brief-2026-12-03-acronis-backup-cve-2026-87887",
-      "x_craftedsignal_revision": 2,
+      "x_craftedsignal_revision": 3,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-acronis-backup-cve-2026-87887/",
-      "x_craftedsignal_activity_at": "2026-12-03T20:31:44.000Z",
+      "x_craftedsignal_activity_at": "2026-12-04T05:02:50.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
@@ -232785,6 +232812,55 @@
       },
       "x_craftedsignal_cvss_max": 9.8,
       "x_craftedsignal_epss_max": 0.00213,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--78e02d3a-ba0b-5872-8a40-03bacbdfdac4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T05:01:31.000Z",
+      "modified": "2026-12-04T05:01:31.000Z",
+      "name": "Netdata Local Privilege Escalation (CVE-2026-83603)",
+      "description": "## Overview\nNetdata is an open source observability tool. A local privilege escalation vulnerability exists in the setuid-root ndsudo helper command 'fail2ban-client-status-socket'. The command accepts a caller-controlled '--socket_path' from the low-privileged netdata service account, allowing it to direct the root-run fail2ban-client to a malicious UNIX socket. The client uses pickle.loads() on the data received from this socket, which can lead to attacker-controlled code execution as root on systems where fail2ban-client is installed.\n\n## Attack Chain\nAn attacker with access to the low-privileged netdata service account can interact with the ndsudo helper to redirect the fail2ban-client to a malicious UNIX socket, triggering arbitrary code execution via insecure deserialization.\n\n## Impact\nSuccessful exploitation allows the execution of arbitrary code with root privileges.\n\n## Recommendation\n- Upgrade to Netdata version 2.10.4 or later.\n- Users on the nightly branch should update to version 2.10.0-782-nightly or later.",
+      "published": "2026-12-04T05:01:31.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f6ae78ba-9c2d-5cba-819d-019b266a6809",
+        "vulnerability--cee4938d-b865-525a-be7b-c54fa18fa0bd"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-netdata-lpe-cve-2026-83603",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-netdata-lpe-cve-2026-83603/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-83603"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=5D4D6D2F-FFBD-5A44-89DA-358BCF2809A4"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=5D4D6D2F-FFBD-5A44-89DA-358BCF2809A4\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-netdata-lpe-cve-2026-83603",
+      "x_craftedsignal_event_id": "brief-2026-12-04-netdata-lpe-cve-2026-83603",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-netdata-lpe-cve-2026-83603/",
+      "x_craftedsignal_activity_at": "2026-12-04T05:01:31.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.4,
+      "x_craftedsignal_epss_max": 0.0032,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -381142,6 +381218,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--c6030483-64bb-5c3a-9013-4e9c498f7362",
+      "name": "Acronis Backup plugin for cPanel and WHM (\u003c 1.9.3.1031)",
+      "vendor": "Acronis"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--c6063632-65c5-5620-a0a9-b8faa2372e23",
       "name": "tusd (\u003c 2.10.3)",
       "vendor": "tus"
@@ -387891,6 +387974,13 @@
       "id": "software--f66b5da0-482a-5964-8fe0-4dbb299cb0d7",
       "name": "DSL-2640B (= 3.0.6.0.41)",
       "vendor": "D-Link"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--f6ae78ba-9c2d-5cba-819d-019b266a6809",
+      "name": "Netdata",
+      "vendor": "Netdata"
     },
     {
       "type": "software",
@@ -453666,6 +453756,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-114880",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114880"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--cee4938d-b865-525a-be7b-c54fa18fa0bd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-83603",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-83603",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83603"
         }
       ]
     },
