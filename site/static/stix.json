@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--2e1e5ea8-2daa-5b3c-8234-da48492af698",
+  "id": "bundle--8dff11c5-8f92-57e8-89ec-6846bf3ad3a8",
   "objects": [
     {
       "type": "attack-pattern",
@@ -46715,7 +46715,7 @@
       "id": "relationship--53629bcf-b444-5666-8365-8596714603de",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T22:50:30.000Z",
-      "modified": "2026-11-26T22:50:30.000Z",
+      "modified": "2026-12-04T00:14:59.000Z",
       "relationship_type": "uses",
       "source_ref": "report--fa3d14e6-4534-5f27-bf87-c677d8486ab2",
       "target_ref": "attack-pattern--da9f21b3-a4eb-5207-a56d-5c817f7f9765"
@@ -49443,7 +49443,7 @@
       "id": "relationship--5913afca-f781-50c2-acda-11af327e596c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T22:50:30.000Z",
-      "modified": "2026-11-26T22:50:30.000Z",
+      "modified": "2026-12-04T00:14:59.000Z",
       "relationship_type": "uses",
       "source_ref": "report--fa3d14e6-4534-5f27-bf87-c677d8486ab2",
       "target_ref": "attack-pattern--d1ed5799-980b-5d2c-bc5a-beb8d47d4d92"
@@ -116866,6 +116866,17 @@
       "relationship_type": "uses",
       "source_ref": "report--f7377575-fd3e-5699-80d0-7d30afdde47d",
       "target_ref": "indicator--24ee8ee5-5eab-5f7a-8bb9-7c43a4228de3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ebb06e49-0df5-587d-acd3-a01cc94170b7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--173667cd-ec94-5a30-9101-25986c689a09",
+      "target_ref": "vulnerability--6555cda0-32d9-5cc1-9fde-a8d62fdf7fb1"
     },
     {
       "type": "relationship",
@@ -345131,7 +345142,7 @@
       "id": "report--fa3d14e6-4534-5f27-bf87-c677d8486ab2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T22:50:30.000Z",
-      "modified": "2026-11-26T22:50:30.000Z",
+      "modified": "2026-12-04T00:14:59.000Z",
       "name": "Xen Orchestra: REST authentication bypass (CVE-2026-133469)",
       "description": "## Overview\n\nXen Orchestra is susceptible to an authentication bypass vulnerability (CVE-2026-133469) due to insecure REST cookie parsing. By submitting a crafted cookie (e.g., authenticationToken=j:%7B%7D), an attacker can force the system to perform an unfiltered token lookup. This results in the application returning the first available session token, allowing the attacker to authenticate as that token's owner. This vulnerability is reported to be under active exploitation in the wild.\n\n## Attack Chain\n\n1. Attacker sends an HTTP request with a crafted cookie (authenticationToken=j:%7B%7D) to the REST API.\n2. The application's REST cookie parsing logic incorrectly interprets the object input.\n3. The authentication process passes the parsed object to the token provider.\n4. The provider performs an unfiltered lookup on the token collection, returning the first available token.\n5. The attacker gains the permissions of the token's owner.\n6. The attacker invokes the /rest/v0/users/me/authentication_tokens endpoint to retrieve reusable login token IDs.\n\n## Impact\n\nSuccessful exploitation results in unauthorized authentication as an arbitrary user, allowing access to administrative capabilities and the potential for long-term persistence via harvested login token IDs. This issue is rated as critical (CVSS 9.8).\n\n## Recommendation\n\n- Update Xen Orchestra server instances to versions 6.9.2 or 6.10.1 (or later) immediately to mitigate the vulnerability.\n- Monitor for unauthorized access to the /rest/v0/users/me/authentication_tokens route.\n- Audit existing authentication tokens for signs of unauthorized creation or usage.",
       "published": "2026-11-26T22:50:30.000Z",
@@ -345144,6 +345155,7 @@
         "attack-pattern--d1ed5799-980b-5d2c-bc5a-beb8d47d4d92",
         "attack-pattern--da9f21b3-a4eb-5207-a56d-5c817f7f9765",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--173667cd-ec94-5a30-9101-25986c689a09",
         "software--5d4ad528-a7fe-5c66-b205-3e7f7dc237f1",
         "software--c4972e68-b729-5dc8-9da4-428bf548c96a",
         "vulnerability--6555cda0-32d9-5cc1-9fde-a8d62fdf7fb1"
@@ -345160,15 +345172,27 @@
         },
         {
           "source_name": "reference",
+          "url": "https://docs.vates.tech/security-advisories/advisories/2026/vates-sa-2026-062/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/vatesfr/xen-orchestra/security/advisories/GHSA-2r3w-c2vx-fv5g"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://pwn.watch/i/xen-orchestra-auth-bypass-empty-json-token-cve-2026-133469"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-11-26-xen-orchestra-auth-bypass-cve-2026-133469",
       "x_craftedsignal_event_id": "brief-2026-11-26-xen-orchestra-auth-bypass-cve-2026-133469",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-xen-orchestra-auth-bypass-cve-2026-133469/",
-      "x_craftedsignal_activity_at": "2026-11-26T22:50:30.000Z",
+      "x_craftedsignal_activity_at": "2026-12-04T00:14:59.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
@@ -345178,7 +345202,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.33324,
+      "x_craftedsignal_epss_max": 0.31768,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -353867,6 +353891,13 @@
       "id": "software--172910c2-cd6e-501a-a755-5eea675be9f5",
       "name": "Valkey \u003c 7.2.16",
       "vendor": "Valkey"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--173667cd-ec94-5a30-9101-25986c689a09",
+      "name": "Xen Orchestra (xo-server \u003c 5.211.2, \u003e= 5.213.0, \u003c 5.213.1)",
+      "vendor": "Vates"
     },
     {
       "type": "software",
