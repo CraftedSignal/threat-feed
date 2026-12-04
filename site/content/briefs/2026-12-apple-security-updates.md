@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 4
-activity_at: "2026-12-04T16:34:17Z"
+revision: 5
+activity_at: "2026-12-04T16:43:14Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -45,6 +45,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-113969
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-113970
+  - revision: 5
+    at: "2026-12-04T16:43:14Z"
+    checksum: sha256:be4ce04a09f5a264e3f4b944830a754081ffb9534d9aa282c2ba31d0ab79cc7a
+    summary: added CVE-2026-113969, CVE-2026-113970
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-113969
       - https://nvd.nist.gov/vuln/detail/CVE-2026-113970
@@ -159,7 +168,7 @@ updates:
 
 ## Overview
 
-This roundup covers 6 Apple security vulnerabilities. CVSS base scores range from 7.5 to 7.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
+This roundup covers 7 Apple security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
 
 ## Summary
 
@@ -171,6 +180,7 @@ This roundup covers 6 Apple security vulnerabilities. CVSS base scores range fro
 | [CVE-2026-113953](#cve-2026-113953) | iOS (< 27.2) | High | 7.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113953) (authoritative) |
 | [CVE-2026-114025](#cve-2026-114025) | iPadOS (< 26.7.2, < 27.2) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-114025) (authoritative) |
 | [CVE-2026-113969](#cve-2026-113969) | HomeView Software (< 27.2) | High | 7.5 | 0.95% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113969) (authoritative) |
+| [CVE-2026-113970](#cve-2026-113970) | n/a | High | 8.8 | 0.59% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113970) (authoritative) |
 
 
 ## By product
@@ -255,3 +265,9 @@ Affected products:
 - watchOS (< 26.6.1, < 27.2.1)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-113969
+
+## CVE-2026-113970
+
+A use-after-free vulnerability in various Apple software products allows a local attacker within Bluetooth range to corrupt process memory. This could potentially lead to arbitrary code execution or system instability. Users should update to the patched versions specified by Apple to mitigate this risk.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-113970
