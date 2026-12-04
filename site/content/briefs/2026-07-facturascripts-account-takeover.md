@@ -1,13 +1,38 @@
 ---
+brief_id: brief-2026-07-facturascripts-account-takeover
+event_id: brief-2026-07-facturascripts-account-takeover
+revision: 2
+activity_at: "2026-12-04T19:01:15Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-04T19:01:15Z"
+    checksum: sha256:e372646cea08083839c37c65203264f8ce33819434cbc5ad8cb33a868e803cb4
+    summary: added CVE-2026-47677
+    changed_fields:
+      - affected_products
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - ttps
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-47677
 title: 'FacturaScripts: Account takeover of any 2FA-enabled user due to authentication bypass'
 slug: 2026-07-facturascripts-account-takeover
 description: An authentication bypass vulnerability (CVE-2026-47677) in FacturaScripts' `/login?action=two-factor-validation` endpoint allows unauthenticated attackers to conduct a brute-force attack against Time-based One-Time Passwords (TOTP) for any 2FA-enabled user, including administrators, due to the absence of password verification, CSRF protection, and rate-limiting, leading to complete account takeover with high confidentiality and integrity impact, as well as potential denial of service via account lockout.
 date: "2026-07-13T23:36:54Z"
+lastmod: "2026-12-04T19:00:47Z"
 type: advisory
 types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
+cpes:
+  - cpe:2.3:a:facturascripts:facturascripts:*:*:*:*:*:*:*:*
 tags:
   - authentication-bypass
   - brute-force
@@ -18,7 +43,12 @@ tags:
 vendors:
   - FacturaScripts
 products:
-  - facturascripts (<= 2026.2)
+  - facturascripts
+product_versions:
+  - product: FacturaScripts
+    range: < 2026.3
+  - product: facturascripts
+    range: <= 2026.2
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -30,6 +60,8 @@ mitre_ttps:
     tactic_name: Credential Access
     technique_id: T1110
     technique_name: Brute Force
+    subtechnique_id: T1110.004
+    subtechnique_name: Credential Stuffing
     evidence: The endpoint therefore has no rate-limiting at all.
     confidence_band: high
   - tactic_id: TA0003
@@ -38,8 +70,17 @@ mitre_ttps:
     technique_name: Valid Accounts
     evidence: If the TOTP value matches, the server issues a full `fsNick` + `fsLogkey` session cookie pair.
     confidence_band: high
+cve_verification:
+  CVE-2026-47677:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-04T19:00:47.292010454Z
+cves:
+  - id: CVE-2026-47677
+    kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-c67f-gmxw-mj93
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-47677
 rules:
   - title: Detects CVE-2026-47677 Exploitation - FacturaScripts 2FA Endpoint Access
     description: Detects HTTP POST requests targeting the vulnerable two-factor authentication validation endpoint in FacturaScripts (`/login?action=two-factor-validation`), which is susceptible to brute-force attacks due to lack of rate-limiting, password verification, and CSRF protection. This rule identifies interaction with the vulnerable component.
@@ -55,7 +96,17 @@ rules:
     data_sources:
       - webserver
 rules_count: 1
+updates:
+  - at: "2026-12-04T19:00:47Z"
+    level: L2
+    summary: added CVE-2026-47677
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-47677
 ---
+
+## Overview
 
 Unauthenticated attackers can exploit an authentication bypass vulnerability, identified as CVE-2026-47677, in FacturaScripts' two-factor authentication (2FA) validation endpoint (`/login?action=two-factor-validation`). This flaw affects FacturaScripts versions up to and including 2026.2. The endpoint is designed to accept Time-based One-Time Passwords (TOTP) but critically lacks password verification, Cross-Site Request Forgery (CSRF) protection, and effective rate-limiting. This combination renders TOTP codes susceptible to brute-force attacks. Due to a lenient `VERIFICATION_WINDOW = 8`, approximately 17 distinct six-digit TOTP codes are simultaneously valid for a given user, significantly reducing the search space. A public Proof of Concept (PoC) demonstrates that an attacker, knowing only a target user's nickname (e.g., 'admin'), can successfully brute-force a valid TOTP code in minutes to an hour from a single IP address, leading to complete account takeover. This vulnerability grants attackers full access to compromised accounts, enabling high confidentiality and integrity impacts, and can also result in denial of service by locking legitimate users out of their accounts.
 
