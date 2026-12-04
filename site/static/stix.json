@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--782c7cd8-476e-5030-b8c8-b746a77a4b07",
+  "id": "bundle--1a0b5d70-2fab-571c-a1d6-25f8130fd83e",
   "objects": [
     {
       "type": "attack-pattern",
@@ -22880,6 +22880,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--1e037fc6-9ac8-5197-a337-6123c2021c16",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T23:20:44.000Z",
+      "modified": "2026-12-04T23:20:44.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--1ef05c9f-723c-5b01-b9d6-8ab2151e57b1",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--1e0662a2-1937-5f5f-a632-04cd53591f7e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -44832,6 +44843,17 @@
       "relationship_type": "has",
       "source_ref": "software--b88ed930-c64e-58c0-9b0d-e49e46c25c77",
       "target_ref": "vulnerability--091aa920-0a43-5940-92ce-4576a868141b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4da983d7-d59a-50cd-9b98-547e5e60f160",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e459e6be-1a50-5160-a75b-788db7c6a61b",
+      "target_ref": "vulnerability--cecca4bb-905d-5c04-82b4-0b11de03b882"
     },
     {
       "type": "relationship",
@@ -69311,6 +69333,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--8151d14b-f8e5-55b8-894a-71f0a5906dcc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T23:20:44.000Z",
+      "modified": "2026-12-04T23:20:44.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--1ef05c9f-723c-5b01-b9d6-8ab2151e57b1",
+      "target_ref": "attack-pattern--745c9492-77e4-5572-9132-308959464536"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--81693793-7be1-5f34-9f16-4536fff0142f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-18T16:13:23.000Z",
@@ -70649,6 +70682,17 @@
       "relationship_type": "uses",
       "source_ref": "report--e3e69498-94b7-5895-b105-238a949342d5",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--84664c28-5985-5d58-9408-0c72073537bd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--059191d7-5746-5e7a-8ac0-d855d0c181cb",
+      "target_ref": "vulnerability--cecca4bb-905d-5c04-82b4-0b11de03b882"
     },
     {
       "type": "relationship",
@@ -77088,6 +77132,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--92ee87c9-c0fc-5e27-99ef-a7520e924ab2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--916447e7-c83b-5ded-a5ae-d5e7863f54bf",
+      "target_ref": "vulnerability--cecca4bb-905d-5c04-82b4-0b11de03b882"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--92ef7ef8-7d80-504c-b47b-b4657386ba70",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -78173,6 +78228,17 @@
       "relationship_type": "uses",
       "source_ref": "report--ffa39e71-ae22-5137-b77e-724dda0cd209",
       "target_ref": "attack-pattern--67193ec2-dec7-586e-a385-cc0f1baa8526"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--95819afb-489d-5f4e-a4e8-e4ed1b76e00d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b37ca5f8-6a69-5fea-b45b-6e3e1c86c38c",
+      "target_ref": "vulnerability--cecca4bb-905d-5c04-82b4-0b11de03b882"
     },
     {
       "type": "relationship",
@@ -102417,6 +102483,17 @@
       "relationship_type": "uses",
       "source_ref": "report--ba0d1fba-9f72-5768-9012-479c43380ecb",
       "target_ref": "attack-pattern--774b44f6-f5e9-5901-9ac5-a40f754345e5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c7823e98-9e31-5ffe-96cb-6e4190fcdc14",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--9c139fd0-bc02-514b-a899-5a69a5421099",
+      "target_ref": "vulnerability--cecca4bb-905d-5c04-82b4-0b11de03b882"
     },
     {
       "type": "relationship",
@@ -155151,6 +155228,65 @@
         "status": "unknown"
       },
       "x_craftedsignal_epss_max": 0.00635,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1ef05c9f-723c-5b01-b9d6-8ab2151e57b1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T23:20:44.000Z",
+      "modified": "2026-12-04T23:20:44.000Z",
+      "name": "SugarCRM: Remote Code Execution via PHP Object Injection (CVE-2025-25034)",
+      "description": "## Overview\nA PHP object injection vulnerability (CVE-2025-25034) exists in SugarCRM due to the improper validation of the rest_data parameter in the SugarRestSerialize.php script. The vulnerability allows an unauthenticated attacker to supply a crafted serialized payload that is passed to unserialize(), leading to arbitrary code execution. This issue persists despite prior security advisories, as previous hardening attempts failed to sanitize all serialized input vectors, specifically failing to account for leading '+' signs in length fields.\n\n## Attack Chain\n1. An attacker sends a crafted POST request to /service/v4/rest.php containing a malicious serialized object within the rest_data parameter.\n2. The application deserializes the input, triggering a gadget chain using the SugarCacheFile class.\n3. The gadget writes a PHP shell to a file within the web-accessible directory (e.g., /custom/.php).\n4. The attacker sends a second request to access the newly created PHP file, executing arbitrary code within the application context.\n\n## Impact\nSuccessful exploitation allows unauthenticated remote code execution within the SugarCRM application context. Shadowserver Foundation observed exploitation evidence on 2024-09-13.\n\n## Recommendation\nUpgrade SugarCRM to the fixed releases listed below to ensure the hardening of the unserialize() function correctly rejects malicious payloads.\n- 6.5.24 or later\n- 6.7.13 or later\n- 7.5.2.5 or later\n- 7.6.2.2 or later\n- 7.7.1.0 or later",
+      "published": "2026-12-04T23:20:44.000Z",
+      "labels": [
+        "cve",
+        "rce",
+        "web-vulnerability"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--745c9492-77e4-5572-9132-308959464536",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--059191d7-5746-5e7a-8ac0-d855d0c181cb",
+        "software--916447e7-c83b-5ded-a5ae-d5e7863f54bf",
+        "software--9c139fd0-bc02-514b-a899-5a69a5421099",
+        "software--b37ca5f8-6a69-5fea-b45b-6e3e1c86c38c",
+        "software--e459e6be-1a50-5160-a75b-788db7c6a61b",
+        "vulnerability--cecca4bb-905d-5c04-82b4-0b11de03b882"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-sugar-rce-cve-2025-25034",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-sugar-rce-cve-2025-25034/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2025-25034"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=9510AD83-F057-5A45-B5D1-08DDB7A2BA83"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=9510AD83-F057-5A45-B5D1-08DDB7A2BA83\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-sugar-rce-cve-2025-25034",
+      "x_craftedsignal_event_id": "brief-2026-12-04-sugar-rce-cve-2025-25034",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-sugar-rce-cve-2025-25034/",
+      "x_craftedsignal_activity_at": "2026-12-04T23:20:44.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_epss_max": 0.04968,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -358194,6 +358330,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--059191d7-5746-5e7a-8ac0-d855d0c181cb",
+      "name": "SugarCRM (\u003e= 7.7.0 \u003c 7.7.1.0)",
+      "vendor": "SugarCRM"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--05953a8f-178f-5273-b088-7dd57cd5876b",
       "name": "Apache Struts (6.0.0 through 6.12.0, 7.0.0 through 7.4.0)",
       "vendor": "Apache"
@@ -377865,6 +378008,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--916447e7-c83b-5ded-a5ae-d5e7863f54bf",
+      "name": "SugarCRM (\u003e= 7.5.0 \u003c 7.5.2.5)",
+      "vendor": "SugarCRM"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--916db54d-0213-5393-9a75-886d4f0f2388",
       "name": "GitHub Enterprise Managed User",
       "vendor": "GitHub"
@@ -379354,6 +379504,13 @@
       "id": "software--9c0e74a3-fd4b-57f0-b541-ec05a8ff174f",
       "name": "Struts (2.5.0 - 2.5.33)",
       "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--9c139fd0-bc02-514b-a899-5a69a5421099",
+      "name": "SugarCRM (\u003e= 7.6.0 \u003c 7.6.2.2)",
+      "vendor": "SugarCRM"
     },
     {
       "type": "software",
@@ -382718,6 +382875,13 @@
       "id": "software--b37869f4-6320-5972-b9d7-e7b922f9b32b",
       "name": "Air 5444 (\u003c= 2026-11-19)",
       "vendor": "AirTies"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--b37ca5f8-6a69-5fea-b45b-6e3e1c86c38c",
+      "name": "SugarCRM (\u003e= 6.7.0 \u003c 6.7.13)",
+      "vendor": "SugarCRM"
     },
     {
       "type": "software",
@@ -389564,6 +389728,13 @@
       "id": "software--e447fa97-97de-5b03-8da8-7b990624ee47",
       "name": "Langflow OSS (1.0.0 through 1.12.2)",
       "vendor": "IBM"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--e459e6be-1a50-5160-a75b-788db7c6a61b",
+      "name": "SugarCRM (\u003e= 6.5.0 \u003c 6.5.24)",
+      "vendor": "SugarCRM"
     },
     {
       "type": "software",
@@ -458755,6 +458926,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-122009",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122009"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--cecca4bb-905d-5c04-82b4-0b11de03b882",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2025-25034",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2025-25034",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-25034"
         }
       ]
     },
