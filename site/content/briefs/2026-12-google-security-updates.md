@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 15
-activity_at: "2026-12-03T18:34:18Z"
+revision: 16
+activity_at: "2026-12-04T18:57:15Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -157,11 +157,23 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58849
+  - revision: 16
+    at: "2026-12-04T18:57:15Z"
+    checksum: sha256:9c90ef1584f7c90c4ae5790e9b1e458875e22cb94bcbe306a989d0084c4e1a80
+    summary: added CVE-2026-58999
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58999
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-03T18:29:43Z"
+lastmod: "2026-12-04T18:56:48Z"
 type: threat
 types:
   - threat
@@ -179,39 +191,43 @@ cve_verification:
   CVE-2026-28592:
     status: verified
     source: nvd
-    checked_at: 2026-12-03T18:29:41.272167564Z
+    checked_at: 2026-12-04T18:56:46.51914978Z
   CVE-2026-28646:
     status: verified
     source: nvd
-    checked_at: 2026-12-03T18:29:41.849866053Z
+    checked_at: 2026-12-04T18:56:47.080983829Z
   CVE-2026-45530:
     status: verified
     source: nvd
-    checked_at: 2026-12-03T07:44:58.389774464Z
+    checked_at: 2026-12-04T07:46:26.497667961Z
   CVE-2026-49936:
     status: verified
     source: nvd
-    checked_at: 2026-12-03T18:29:42.097540858Z
+    checked_at: 2026-12-04T18:56:47.320044304Z
   CVE-2026-55296:
     status: verified
     source: nvd
-    checked_at: 2026-12-03T18:29:42.327707134Z
+    checked_at: 2026-12-04T18:56:47.55436189Z
   CVE-2026-58849:
     status: verified
     source: nvd
-    checked_at: 2026-12-03T18:29:42.602878088Z
+    checked_at: 2026-12-04T18:56:47.788395865Z
   CVE-2026-58887:
     status: verified
     source: nvd
-    checked_at: 2026-12-03T18:29:42.936809391Z
+    checked_at: 2026-12-04T18:56:48.015231201Z
   CVE-2026-58889:
     status: verified
     source: nvd
-    checked_at: 2026-12-03T18:29:43.280082515Z
+    checked_at: 2026-12-04T18:56:48.280982016Z
+  CVE-2026-58999:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-04T18:56:48.512662322Z
   CVE-2026-59041:
     status: verified
     source: nvd
-    checked_at: 2026-12-03T18:29:43.740675436Z
+    checked_at: 2026-12-04T18:56:48.738638687Z
 cves:
   - id: CVE-2026-28592
     product: Android
@@ -258,16 +274,13 @@ cves:
     cvss: 8.4
     epss: 0.00177
     kev_status: "false"
+  - id: CVE-2026-58999
+    cvss: 8.4
+    epss: 0.00173
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-58849
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-58999
 updates:
-  - at: "2026-12-01T23:55:46Z"
-    level: L2
-    summary: added CVE-2026-28646
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-28646
   - at: "2026-12-02T00:02:49Z"
     level: L2
     summary: added CVE-2026-45530
@@ -296,6 +309,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58849
+  - at: "2026-12-04T18:56:48Z"
+    level: L2
+    summary: added CVE-2026-58999
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58999
 ---
 
 ## Overview
