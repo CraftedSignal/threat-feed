@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-10-23-apache-camel-xxe
 event_id: brief-2026-10-23-apache-camel-xxe
-revision: 3
-activity_at: "2026-10-30T04:30:44Z"
+revision: 4
+activity_at: "2026-12-04T22:12:12Z"
 revision_history:
   - revision: 2
     at: "2026-10-30T02:29:34Z"
@@ -40,11 +40,26 @@ revision_history:
       - updates
     source_urls:
       - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-OSCERD-CVE-2026-40860&utm_source=rss&utm_medium=rss
+  - revision: 4
+    at: "2026-12-04T22:12:12Z"
+    checksum: sha256:4d97bb8cb3a0182fae84eb14a18cb8d8481f293d4a5ab2d65057123ab72c5009
+    summary: poc_available
+    changed_fields:
+      - affected_products
+      - cve_verification
+      - cves
+      - has_poc
+      - lastmod
+      - poc_references
+      - references
+      - updates
+    source_urls:
+      - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-OSCERD-CVE-2026-90885&utm_source=rss&utm_medium=rss
 title: 'Apache Camel: XML External Entity Injection in Saxon Component (CVE-2026-90885)'
 slug: 2026-10-apache-camel-xxe
 description: The Apache Camel Saxon component is affected by an Improper Restriction of XML External Entity Reference vulnerability. The issue occurs when XQueryBuilder parses a message body that is already a javax.xml.transform.Source, causing the component to use Saxon's default parser settings, which resolve external entities.
 date: "2026-10-23T13:38:47Z"
-lastmod: "2026-10-30T04:29:49Z"
+lastmod: "2026-12-04T22:11:30Z"
 type: advisory
 types:
   - advisory
@@ -63,6 +78,9 @@ qa_status:
 cpes:
   - cpe:2.3:a:apache:camel:*:*:*:*:*:*:*:*
   - cpe:2.3:a:apache:camel:4.19.0:*:*:*:*:*:*:*
+has_poc: true
+poc_references:
+  - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-OSCERD-CVE-2026-90885&utm_source=rss&utm_medium=rss
 tags:
   - apache-camel
   - rce
@@ -71,13 +89,22 @@ tags:
 vendors:
   - Apache
 products:
-  - Apache Camel (org.apache.camel:camel-saxon) 4.0.0 before 4.18.5
-  - Apache Camel (org.apache.camel:camel-saxon) 4.19.0 before 4.22.2
+  - Apache Camel
   - Apache Camel (4.0.0 <= 4.18.4, 4.19.0 <= 4.22.1)
   - Apache Camel (< 4.14.8, 4.18.3, 4.21.0)
-  - Apache Camel (3.0.0-4.14.6)
-  - Apache Camel (4.15.0-4.18.1)
-  - Apache Camel (4.19.0-4.19.x)
+  - Apache Camel (org.apache.camel:camel-saxon) 4.0.0
+  - Apache Camel (org.apache.camel:camel-saxon) 4.19.0
+product_versions:
+  - product: Apache Camel
+    range: 3.0.0-4.14.6
+  - product: Apache Camel
+    range: 4.15.0-4.18.1
+  - product: Apache Camel
+    range: 4.19.0-4.19.x
+  - product: Apache Camel (org.apache.camel:camel-saxon) 4.0.0
+    range: before 4.18.5
+  - product: Apache Camel (org.apache.camel:camel-saxon) 4.19.0
+    range: before 4.22.2
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -93,17 +120,31 @@ mitre_ttps:
     subtechnique_name: Windows Command Shell
     evidence: Unsafe deserialization of JMS ObjectMessage in camel-jms via getObject() enabling RCE.
     confidence_band: high
+cve_verification:
+  CVE-2026-40860:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-04T22:11:29.247855323Z
+  CVE-2026-49099:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-04T22:11:29.860619831Z
+  CVE-2026-90885:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-04T22:11:30.111489507Z
 cves:
   - id: CVE-2026-90885
     cvss: 7.5
+    epss: 0.00702
     kev_status: "false"
   - id: CVE-2026-49099
     cvss: 5.3
-    epss: 0.0052
+    epss: 0.00466
     kev_status: "false"
   - id: CVE-2026-40860
     cvss: 9.8
-    epss: 0.01739
+    epss: 0.01766
     kev_status: "false"
 references:
   - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-90885
@@ -116,6 +157,7 @@ references:
   - https://camel.apache.org/security/CVE-2026-40860.html
   - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-OSCERD-CVE-2026-40860
   - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-OSCERD-CVE-2026-40860&utm_source=rss&utm_medium=rss
+  - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-OSCERD-CVE-2026-90885&utm_source=rss&utm_medium=rss
 action_plan:
   priority: elevated
   owners:
@@ -183,6 +225,13 @@ updates:
       - sploitus
     source_urls:
       - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-OSCERD-CVE-2026-40860&utm_source=rss&utm_medium=rss
+  - at: "2026-12-04T22:11:30Z"
+    level: L2
+    summary: poc_available
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-OSCERD-CVE-2026-90885&utm_source=rss&utm_medium=rss
 ---
 
 Apache Camel's `camel-saxon` component is vulnerable to an Improper Restriction of XML External Entity Reference vulnerability. In affected versions, the `XQueryBuilder` parses a message body that is already a `javax.xml.transform.Source` using Saxon's default parser settings, which results in the resolution of external entities declared in the body.
