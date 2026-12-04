@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--1c0a11a5-1720-5bc4-951b-27df8354fc68",
+  "id": "bundle--04e35cd0-ae0f-530b-ab07-02663075df12",
   "objects": [
     {
       "type": "attack-pattern",
@@ -40218,6 +40218,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--440322d2-1fa0-5026-b640-0ffe6419a67a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b5fece37-9739-5c92-bf9e-9062350b68c7",
+      "target_ref": "vulnerability--ae5bb2e8-afd9-5a42-8821-15c52c0a37c3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--4404fca7-ebca-5228-92e8-5eed7ea2b4ff",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -67010,6 +67021,17 @@
       "relationship_type": "uses",
       "source_ref": "report--84094049-8997-5720-8be7-f3ba6fb76d32",
       "target_ref": "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7cb4533b-6955-519f-a489-72083f17f166",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--bea8ff4b-c380-5867-be21-21365daba626",
+      "target_ref": "vulnerability--ae5bb2e8-afd9-5a42-8821-15c52c0a37c3"
     },
     {
       "type": "relationship",
@@ -114739,6 +114761,17 @@
       "relationship_type": "has",
       "source_ref": "software--c19d4fea-a448-5637-8252-81803f4a5b88",
       "target_ref": "vulnerability--c7d066fd-81ab-53be-ba1e-1ec2c93c5bce"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e3ba945a-7dd2-59c8-bb57-8e6c500beb1d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--57eff927-1865-5da0-9b13-5e57e9871b4f",
+      "target_ref": "vulnerability--ae5bb2e8-afd9-5a42-8821-15c52c0a37c3"
     },
     {
       "type": "relationship",
@@ -300586,6 +300619,53 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--c385532a-efa8-59e9-b8d0-22afd18ae191",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T18:48:56.000Z",
+      "modified": "2026-12-04T18:48:56.000Z",
+      "name": "Argo Workflows: Path Traversal in Artifact Drivers (CVE-2026-137566)",
+      "description": "## Overview\nArgo Workflows versions 3.0.0 through 3.7.18, 4.0.0 before 4.0.12, and 4.1.0 before 4.1.4 contain a path traversal vulnerability in the S3, GCS, and Azure Blob artifact drivers. Attackers who can write bucket objects or supply malicious artifact sources can use object keys containing '../' sequences to write arbitrary files in the executor pod.\n\n## Impact\nSuccessful exploitation allows for arbitrary file writes within the executor pod, leading to arbitrary code execution. The vulnerability is assigned a CVSS v3.1 base score of 8.8 and a CVSS v4.0 base score of 8.7, with exploitation requiring low privileges and no user interaction.\n\n## Recommendation\n- Upgrade to 4.0.12 or later for the 4.0.x branch.\n- Upgrade to 4.1.4 or later for the 4.1.x branch.\n- Remediation for versions 3.0.0 through 3.7.18 is unknown.",
+      "published": "2026-12-04T18:48:56.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--57eff927-1865-5da0-9b13-5e57e9871b4f",
+        "software--b5fece37-9739-5c92-bf9e-9062350b68c7",
+        "software--bea8ff4b-c380-5867-be21-21365daba626",
+        "vulnerability--ae5bb2e8-afd9-5a42-8821-15c52c0a37c3"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-argo-workflows-path-traversal-cve-2026-137566",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-argo-workflows-path-traversal-cve-2026-137566/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-137566"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137566"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-argo-workflows-path-traversal-cve-2026-137566",
+      "x_craftedsignal_event_id": "brief-2026-12-04-argo-workflows-path-traversal-cve-2026-137566",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-argo-workflows-path-traversal-cve-2026-137566/",
+      "x_craftedsignal_activity_at": "2026-12-04T18:48:56.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.00891,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--c38ae303-2565-5a65-86fd-4ac8d826030c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-18T19:24:18.000Z",
@@ -368085,6 +368165,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--57eff927-1865-5da0-9b13-5e57e9871b4f",
+      "name": "argo-workflows (\u003e= 4.1.0, \u003c 4.1.4)",
+      "vendor": "argoproj"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--57f6f032-1405-5b6e-9156-966764980950",
       "name": "snap7 (= 1.4.2)",
       "vendor": "davenardella"
@@ -381244,6 +381331,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--b5fece37-9739-5c92-bf9e-9062350b68c7",
+      "name": "argo-workflows (\u003e= 4.0.0, \u003c 4.0.12)",
+      "vendor": "argoproj"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--b6019f2c-1d61-5353-8d3a-d4c4a3e7b908",
       "name": "Limit Login Attempts Security (\u003c 3.4.1)",
       "vendor": "Limit Login Attempts Reloaded"
@@ -382364,6 +382458,13 @@
       "id": "software--bea8f92f-1e8e-5196-a4e2-52ae32cf2391",
       "name": "OpenAM (\u003c 16.1.1)",
       "vendor": "Open Identity Platform"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--bea8ff4b-c380-5867-be21-21365daba626",
+      "name": "argo-workflows (\u003e= 3.0.0, \u003c= 3.7.18)",
+      "vendor": "argoproj"
     },
     {
       "type": "software",
@@ -446262,6 +446363,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-114494",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114494"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--ae5bb2e8-afd9-5a42-8821-15c52c0a37c3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-137566",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137566",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137566"
         }
       ]
     },
