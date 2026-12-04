@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--f01a2928-a56e-5671-a863-97ddcf3dede5",
+  "id": "bundle--0b29bbb5-3a08-5878-8bfb-adfcc39d0cc4",
   "objects": [
     {
       "type": "attack-pattern",
@@ -19118,17 +19118,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--6a917b63-74e4-54b2-891d-d3e3720ad2c2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-05T18:03:08.000Z",
-      "modified": "2026-09-05T18:03:08.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--e4088fbd-885b-5b02-8917-781aa837684e",
-      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--6a99f906-d60d-5c92-9f65-eae2956095f7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T19:11:10.000Z",
@@ -24625,17 +24614,6 @@
       "relationship_type": "uses",
       "source_ref": "report--feab389c-88de-53f7-be36-d0869d5b08ab",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--9148b018-6661-5224-86d4-56b7203b9327",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-05T18:02:59.000Z",
-      "modified": "2026-10-05T12:36:14.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--5004c2ec-34cf-5900-a462-6632492e3c84",
-      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -56552,52 +56530,6 @@
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-mcp-atlassian-ssrf/",
       "x_craftedsignal_activity_at": "2026-09-23T01:58:02.000Z",
       "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--5004c2ec-34cf-5900-a462-6632492e3c84",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-05T18:02:59.000Z",
-      "modified": "2026-10-05T12:36:14.000Z",
-      "name": "Detection of Browser-Spawned Unix Shells with External Connectivity",
-      "description": "## Overview\n\nThis threat brief focuses on detecting anomalous process execution chains on Linux and macOS systems where a web browser acts as a parent process to a Unix shell (e.g., bash, zsh, sh) that subsequently initiates an outbound connection to an external, non-private network destination. Observed through Cisco Network Visibility Module (NVM) flow data, this behavior frequently signals the exploitation of browser vulnerabilities, malicious drive-by downloads, or the abuse of browser extensions to establish command and control (C2). Defenders should monitor these patterns as they often represent the initial stages of post-exploitation, allowing attackers to leverage a browser's existing network context to bypass perimeter controls or perform lateral movement within the environment.\n\n## Attack Chain\n\n1. An attacker gains initial access through a malicious website, drive-by download, or compromised browser extension.\n2. The browser process (e.g., Chrome, Firefox, Brave) invokes a system shell (e.g., /bin/bash, /bin/zsh) through an exploitation routine or malformed payload.\n3. The spawned shell inherits the browser's process context and environmental variables.\n4. The shell initiates an outbound connection to an attacker-controlled external IP address or domain.\n5. The attacker utilizes this connection to establish a C2 tunnel or download further malicious artifacts.\n6. The shell executes secondary commands for reconnaissance or local data exfiltration.\n\n## Impact\n\nSuccessful exploitation allows an attacker to achieve remote code execution (RCE) on the victim's host, bypassing standard browser sandboxing protections. Impact includes potential unauthorized access to local sensitive data, identity theft, or the use of the compromised machine as a staging point for broader enterprise network penetration.\n\n## Recommendation\n\nDetection engineering teams should focus on visibility into process parent-child relationships and associated network flow metadata.\n\n* Deploy detection logic to monitor for Unix shell execution (bash, csh, dash, fish, sh, tcsh, zsh) where the parent process is a known browser.\n* Use network flow data to filter out connections to RFC1918 or internal CIDR blocks to minimize false positives, as recommended in the detection logic provided.\n* Integrate Cisco NVM logs into the SIEM via the Splunk Add-on for Cisco Endpoint Security Analytics (CESA).\n* Establish a baseline for automated browser behavior (such as update checkers or SSO helpers) to reduce alert fatigue for known benign administrative or development workflows.\n",
-      "published": "2026-09-05T18:02:59.000Z",
-      "labels": [
-        "browser-security",
-        "cisco-nvm",
-        "endpoint",
-        "execution",
-        "linux",
-        "macos"
-      ],
-      "object_refs": [
-        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-cisco-nvm-browser-shell",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-cisco-nvm-browser-shell/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/splunk/security_content/blob/main/detections/endpoint/cisco_nvm___browser_spawned_unix_shell_with_external_connection.yml"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-cisco-nvm-browser-shell",
-      "x_craftedsignal_event_id": "brief-2026-09-cisco-nvm-browser-shell",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-cisco-nvm-browser-shell/",
-      "x_craftedsignal_activity_at": "2026-10-05T12:36:14.000Z",
-      "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -89429,58 +89361,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--e4088fbd-885b-5b02-8917-781aa837684e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-05T18:03:08.000Z",
-      "modified": "2026-09-05T18:03:08.000Z",
-      "name": "Abuse of macOS AppleScript Utilities for Execution",
-      "description": "## Overview\n\nAdversaries targeting macOS systems frequently abuse built-in scripting utilities to facilitate post-exploitation activities. Specifically, the 'osascript' and 'osacompile' binaries are used to interact with the AppleScript engine. 'osascript' allows for the direct execution of AppleScript code, including the 'do shell script' command, which enables the execution of arbitrary shell commands with the privileges of the script runner. 'osacompile' is used to compile AppleScript into executable script formats, serving as a staging mechanism for secondary payloads. By monitoring these utilities for the presence of 'do shell script' syntax, security teams can identify attempts to achieve persistence, execute reconnaissance commands, or stage malicious scripts on the host. This activity is a common component of macOS post-exploitation workflows and provides a clear signal for detecting unauthorized script-based execution.\n\n## Attack Chain\n\n1. Adversary gains initial access to a macOS system via phishing or other delivery vectors.\n2. Attacker writes a malicious AppleScript file containing a 'do shell script' command to a local directory.\n3. Attacker uses 'osacompile' to convert the AppleScript into a compiled binary format to bypass basic string-based detections.\n4. Attacker executes the compiled script using 'osascript' to initiate the shell command.\n5. The 'do shell script' command spawns a shell process (e.g., /bin/sh or /bin/bash).\n6. The spawned shell process executes the payload (e.g., downloading secondary malware or exfiltrating data).\n7. The process hierarchy reflects 'osascript' as the parent of the shell process, facilitating detection.\n\n## Impact\n\nSuccessful abuse of these utilities enables attackers to execute arbitrary commands, bypass security controls, and establish persistence on compromised macOS endpoints. This technique is frequently observed as part of broader post-exploitation campaigns where attackers move to expand access, download additional malware, or steal sensitive user data.\n\n## Recommendation\n\nPrioritize visibility into AppleScript-based execution patterns to identify potentially malicious shell activity.\n- Implement process monitoring for 'osascript' and 'osacompile' executions that utilize the 'do shell script' argument string.\n- Deploy the provided Sigma rule to your SIEM/EDR platform to alert on these specific process patterns.\n- Utilize osquery or Endpoint Security (ES) frameworks to ensure process-level command-line telemetry is captured and ingested into your security monitoring infrastructure.\n- Tune the detection logic to account for known administrative automation scripts within your environment to reduce false-positive noise.\n",
-      "published": "2026-09-05T18:03:08.000Z",
-      "labels": [
-        "execution",
-        "macos",
-        "post-exploitation",
-        "scripting"
-      ],
-      "object_refs": [
-        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-macos-applescript-abuse",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-macos-applescript-abuse/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://attack.mitre.org/techniques/T1059/002/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://redcanary.com/threat-detection-report/techniques/applescript/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.loobins.io/binaries/osascript/"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-macos-applescript-abuse",
-      "x_craftedsignal_event_id": "brief-2026-09-macos-applescript-abuse",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-macos-applescript-abuse/",
-      "x_craftedsignal_activity_at": "2026-09-05T18:03:08.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
       "x_craftedsignal_kev_status": "unknown"
     },
     {
