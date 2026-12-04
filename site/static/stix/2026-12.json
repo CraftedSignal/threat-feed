@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--8ed185b0-0784-5241-89c6-a749ea36a64f",
+  "id": "bundle--a8d05398-3c30-5b37-b1e9-02cfaac97acc",
   "objects": [
     {
       "type": "attack-pattern",
@@ -4692,6 +4692,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--29a2d8cc-77ab-53a7-93da-d40df9733b63",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3f80b3a8-80ee-5289-8a3c-b462b5456299",
+      "target_ref": "vulnerability--31779789-514b-5963-9a47-b40e378ecca2"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--29f67deb-5096-56b8-b7ed-bff23babadee",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:24:46.000Z",
@@ -5748,6 +5759,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--398c145e-96ea-579a-9da9-438eea05bccb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--32cc858b-2270-55d4-89be-2c79255556f5",
+      "target_ref": "vulnerability--5f18ca81-0819-5fbe-ab76-f2593f394703"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--399d26fe-b72b-52c7-a5c1-5f22ef90880d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -5876,6 +5898,17 @@
       "relationship_type": "has",
       "source_ref": "software--518a4224-3139-5936-8983-cc06afaad3a0",
       "target_ref": "vulnerability--4ba44a39-6aa1-5c28-8918-1df01b9d25b3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3b021977-83a6-5396-8d5c-b82fb1458ff2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--32cc858b-2270-55d4-89be-2c79255556f5",
+      "target_ref": "vulnerability--f3d9bd42-9eda-5dd2-b68c-68617dd6e15a"
     },
     {
       "type": "relationship",
@@ -15109,6 +15142,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--b6bc2293-a14c-5b48-8782-d93f5a2ebeec",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T04:43:43.000Z",
+      "modified": "2026-12-04T04:43:43.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--ad1583af-5ebf-5887-bbf8-20a5a97fa877",
+      "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--b6ddfae1-8fdb-5fbf-8d52-b16bd1949bb3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -16953,6 +16997,17 @@
       "relationship_type": "uses",
       "source_ref": "report--2e1bbdc7-fab6-5937-95bf-e863be184a1b",
       "target_ref": "attack-pattern--65c46ec0-1d8a-5475-ac40-da65faef6306"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d00c8921-c889-5578-a7aa-f8665fe0b06e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--cfa96390-c466-58c4-96fb-6f8d061c2fee",
+      "target_ref": "vulnerability--a5e95209-4d26-5a63-89a4-1fcc50a94768"
     },
     {
       "type": "relationship",
@@ -31218,6 +31273,49 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--4e7c869c-e39e-5c87-be90-25e81aceca01",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T04:46:34.000Z",
+      "modified": "2026-12-04T04:46:34.000Z",
+      "name": "Linux kernel: DRM/XE driver stale memory mapping vulnerability (CVE-2026-143248)",
+      "description": "## Overview\n\nA vulnerability (CVE-2026-143248) exists in the Linux kernel's DRM/XE graphics driver. The issue arises when Buffer Objects (BOs) are evicted from a VM before the first Long-Running (LR) execution queue is initialized. In this state, no preempt fence is active to trigger necessary revalidation. When an LR queue is subsequently added, its preempt fence is not triggered, and the execution IOCTL fails to validate or rebind the BOs. This allows subsequent GPU operations to consume stale memory mappings, potentially leading to privilege escalation or unauthorized memory access on affected systems.\n\n## Attack Chain\n\n1. Attacker initializes a VM with LR mode enabled using DRM_XE_VM_CREATE_FLAG_LR_MODE.\n2. Attacker performs VRAM allocations to force the eviction of existing Buffer Objects.\n3. Attacker creates an LR execution queue via DRM_IOCTL_XE_EXEC_QUEUE_CREATE.\n4. Due to the driver flaw, the preempt fence is not enabled, and the rebind worker remains idle.\n5. Attacker executes a command batch via DRM_IOCTL_XE_EXEC, which processes operations using the stale memory mappings.\n6. Attacker reads from or writes to the stale VRAM, potentially corrupting kernel page tables or accessing sensitive data.\n\n## Impact\n\nSuccessful exploitation allows a local, unprivileged user with access to the render node (/dev/dri/renderD*) to read and write arbitrary data within the GPU's address space. This can lead to local privilege escalation or system instability by corrupting kernel structures, including page tables.\n\n## Recommendation\n\n* Monitor system logs for unexpected GPU faults or kernel-level memory management errors related to the DRM/XE driver.\n* Restrict access to DRM render nodes (/dev/dri/renderD*) to authorized users only.\n* Update to the latest stable Linux kernel release that incorporates the fix for commit 928ee5d4fb1f211aa361524801c15b54603fae52.\n\n## Source-listed unaffected kernel releases\n\n- CVE-2026-143248: Linux 6.12.120 through 6.12.* is listed as unaffected.\n- CVE-2026-143248: Linux 6.18.66 through 6.18.* is listed as unaffected.\n- CVE-2026-143248: Linux 7.3.7 through 7.3.* is listed as unaffected.\n",
+      "published": "2026-12-04T04:46:34.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--3f80b3a8-80ee-5289-8a3c-b462b5456299",
+        "vulnerability--31779789-514b-5963-9a47-b40e378ecca2"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-linux-kernel-drm-xe-vulnerability-cve-2026-143248",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-drm-xe-vulnerability-cve-2026-143248/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-143248"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143248"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-linux-kernel-drm-xe-vulnerability-cve-2026-143248",
+      "x_craftedsignal_event_id": "brief-2026-12-04-linux-kernel-drm-xe-vulnerability-cve-2026-143248",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-drm-xe-vulnerability-cve-2026-143248/",
+      "x_craftedsignal_activity_at": "2026-12-04T04:46:34.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--4e9e3568-0117-5410-bd72-cf119d1808d7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:31:48.000Z",
@@ -45442,6 +45540,47 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--ad1583af-5ebf-5887-bbf8-20a5a97fa877",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T04:43:43.000Z",
+      "modified": "2026-12-04T04:43:43.000Z",
+      "name": "Linux Kernel: mac80211 mesh networking use-after-free (CVE-2026-143216)",
+      "description": "## Overview\n\nA vulnerability exists in the Linux kernel's mac80211 subsystem related to how it handles mesh socket buffers (SKBs). When mesh fast-xmit is unavailable because aggregation is not yet fully configured, the kernel unnecessarily triggers `skb_linearize`. This process calls `pskb_expand_head`, which can free the SKB head while the `eth` pointer remains dangling. A subsequent read of this freed head in the kernel's RX path causes a kernel oops, resulting in a denial-of-service.\n\n## Attack Chain\n\n1. The attacker, located within radio range of a mesh point, transmits a mesh peering open/confirm sequence.\n2. The attacker installs their device as a next hop via a specifically crafted HWMP PREP frame.\n3. The attacker ignores the subsequent ADDBA request to prevent the transition to an operational state, leaving `tid_tx` set and `HT_AGG_STATE_OPERATIONAL` clear.\n4. The attacker transmits a mesh QoS data frame that exceeds the RX linear head size.\n5. The kernel initiates `skb_linearize`, triggering `pskb_expand_head` and freeing the head memory.\n6. The kernel subsequently accesses the freed head memory while attempting to fill mesh addresses, leading to a kernel crash.\n\n## Impact\n\nThe vulnerability allows a remote attacker within radio range to trigger a kernel panic (Denial of Service). Because the interaction occurs within the kernel's RX softirq path, the vulnerability does not cross isolation boundaries such as guests or sandboxes. Impact is primarily availability; exploitation results in kernel stability failure.\n\n## Recommendation\n\nInventory systems running Linux kernel versions affected by the mac80211 mesh configuration. As of the current disclosure, upstream fixes have been identified; verify your specific distribution kernel version against vendor-provided security updates that incorporate the patch identified by the kernel community (referenced by the fix-commit `40bc4b25f779ae13e2dd681a93c1861c3a559a38` or equivalent). Monitor for unexpected kernel crashes or system reboots on devices utilizing wireless mesh networking features.\n\n## Source-listed unaffected kernel releases\n\n- CVE-2026-143216: Linux 6.12.120 through 6.12.* is listed as unaffected.\n- CVE-2026-143216: Linux 6.18.66 through 6.18.* is listed as unaffected.\n- CVE-2026-143216: Linux 7.3.7 through 7.3.* is listed as unaffected.\n",
+      "published": "2026-12-04T04:43:43.000Z",
+      "object_refs": [
+        "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--cfa96390-c466-58c4-96fb-6f8d061c2fee",
+        "vulnerability--a5e95209-4d26-5a63-89a4-1fcc50a94768"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-linux-kernel-mac80211-uaf-cve-2026-143216",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-mac80211-uaf-cve-2026-143216/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143216"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-linux-kernel-mac80211-uaf-cve-2026-143216",
+      "x_craftedsignal_event_id": "brief-2026-12-04-linux-kernel-mac80211-uaf-cve-2026-143216",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-mac80211-uaf-cve-2026-143216/",
+      "x_craftedsignal_activity_at": "2026-12-04T04:43:43.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.6,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--ad42bc54-9822-5d26-b9d0-e29756251249",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T22:26:08.000Z",
@@ -46310,6 +46449,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b5db432c-fa95-57bd-bcf7-1e0e92794783",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T04:42:45.000Z",
+      "modified": "2026-12-04T04:42:45.000Z",
+      "name": "Linux Kernel: Use-After-Free in TCP Stack (CVE-2026-143203)",
+      "description": "## Overview\nA use-after-free vulnerability exists in the Linux kernel due to the incorrect resurrection of a former listener socket into a new reuseport group when using SO_ATTACH_REUSEPORT_[CE]BPF after listen() and shutdown(). This flaw can lead to a use-after-free in espintcp_destruct() when the socket is subsequently closed and cloned.\n\n## Attack Chain\nAn attacker can trigger this vulnerability by performing the following steps:\n1. Unshare user and network namespaces to gain CAP_NET_ADMIN.\n2. Listen on a socket with SO_REUSEPORT and leave a TCP_NEW_SYN_RECV request outstanding.\n3. Shutdown the socket, then attach a reuseport filter and set the TCP_ULP to espintcp.\n4. Close the socket and send an ACK to trigger reuseport_migrate_sock(), causing inet_csk_clone_lock() to clone the dead socket. \n5. The child inherits stale pointers leading to use-after-free in espintcp_destruct().\n\n## Impact\nSuccessful exploitation allows for local kernel memory corruption, which may result in unauthorized control flow modification or a kernel oops (denial-of-service).\n\n## Recommendation\nThe provided CVE evidence does not specify a fixed release for all environments. Users should verify their kernel branch against official vendor guidance and apply available security patches.",
+      "published": "2026-12-04T04:42:45.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--32cc858b-2270-55d4-89be-2c79255556f5",
+        "vulnerability--f3d9bd42-9eda-5dd2-b68c-68617dd6e15a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-linux-kernel-tcp-use-after-free-cve-2026-143203",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-tcp-use-after-free-cve-2026-143203/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-143203"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143203"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-linux-kernel-tcp-use-after-free-cve-2026-143203",
+      "x_craftedsignal_event_id": "brief-2026-12-04-linux-kernel-tcp-use-after-free-cve-2026-143203",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-tcp-use-after-free-cve-2026-143203/",
+      "x_craftedsignal_activity_at": "2026-12-04T04:42:45.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -56611,6 +56794,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--ffd95eed-dd83-5505-8ce4-bdb531febe5f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T04:44:03.000Z",
+      "modified": "2026-12-04T04:44:03.000Z",
+      "name": "Linux Kernel: Use-after-free in negative destination advice (CVE-2026-143219)",
+      "description": "## Overview\nA use-after-free vulnerability exists in the Linux kernel's networking subsystem related to the handling of negative destination advice via SO_CNX_ADVICE. Concurrent operations can invalidate or replace the cached destination pointer (sk_dst_cache) without the socket lock, allowing an RCU callback to destroy a destination entry while it is being accessed as a borrowed pointer. This can cause a use-after-free while accessing dst-\u003eops or invoking the negative_advice callback.\n\n## Impact\nThe vulnerability can lead to kernel memory corruption, arbitrary kernel reads, or system panics.\n\n## Recommendation\nAdministrators should track updates for their specific Linux distribution to identify and apply the relevant security patches. The primary vulnerability record provides Git commit-level changes and identifies specific kernel versions as unaffected, but does not specify a singular fixed release across all branches. Verify the installed kernel version against current vendor guidance.",
+      "published": "2026-12-04T04:44:03.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--32cc858b-2270-55d4-89be-2c79255556f5",
+        "vulnerability--5f18ca81-0819-5fbe-ab76-f2593f394703"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-linux-kernel-use-after-free-cve-2026-143219",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-use-after-free-cve-2026-143219/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-143219"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143219"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-linux-kernel-use-after-free-cve-2026-143219",
+      "x_craftedsignal_event_id": "brief-2026-12-04-linux-kernel-use-after-free-cve-2026-143219",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-use-after-free-cve-2026-143219/",
+      "x_craftedsignal_activity_at": "2026-12-04T04:44:03.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--ffeefd71-6e93-5541-8e8e-dc48aa0db634",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T11:26:15.000Z",
@@ -58239,6 +58466,13 @@
       "id": "software--3f7105bc-4fbd-59a8-be79-710aef5a13b4",
       "name": "Red Hat Quay 3 (quay/quay-operator-bundle)",
       "vendor": "Red Hat"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--3f80b3a8-80ee-5289-8a3c-b462b5456299",
+      "name": "Linux kernel (6.8 and later)",
+      "vendor": "Linux"
     },
     {
       "type": "software",
@@ -61953,6 +62187,13 @@
       "id": "software--cf436b2a-a120-5e76-8867-9afc7123dec0",
       "name": "SupportCandy – Helpdesk, Support Ticket System \u0026 AI Chatbot (\u003c= 3.5.6)",
       "vendor": "psmplugins"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--cfa96390-c466-58c4-96fb-6f8d061c2fee",
+      "name": "Linux Kernel (6.4+)",
+      "vendor": "Linux"
     },
     {
       "type": "software",
@@ -65762,6 +66003,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--31779789-514b-5963-9a47-b40e378ecca2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-143248",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-143248",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143248"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--3179f0a5-2f87-5ba1-a5cd-4ff49c329217",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -68268,6 +68525,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-134023",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134023"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--5f18ca81-0819-5fbe-ab76-f2593f394703",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-143219",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-143219",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143219"
         }
       ]
     },
@@ -72300,6 +72573,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-140241",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140241"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--a5e95209-4d26-5a63-89a4-1fcc50a94768",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-143216",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-143216",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143216"
         }
       ]
     },
@@ -76508,6 +76797,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-118499",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118499"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f3d9bd42-9eda-5dd2-b68c-68617dd6e15a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-143203",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-143203",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143203"
         }
       ]
     },
