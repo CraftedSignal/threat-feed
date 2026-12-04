@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--910a639a-a91d-5f8f-9b54-98cde095316a",
+  "id": "bundle--bcad5a3b-a4a2-597f-8adf-3b21ef5a3fb8",
   "objects": [
     {
       "type": "attack-pattern",
@@ -7632,7 +7632,7 @@
       "id": "relationship--515ba882-ac86-59df-a2fb-bffdc0106048",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T22:45:17.000Z",
-      "modified": "2026-12-03T22:45:17.000Z",
+      "modified": "2026-12-04T07:59:27.000Z",
       "relationship_type": "uses",
       "source_ref": "report--41753566-d4ff-5371-8638-768a070339d8",
       "target_ref": "attack-pattern--5ee3ab13-ad3c-534b-b2c1-7213321a2238"
@@ -22539,6 +22539,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.23529,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -23080,6 +23081,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01187,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -23426,6 +23428,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01096,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -27850,6 +27853,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.2,
+      "x_craftedsignal_epss_max": 0.01051,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -28925,6 +28929,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01193,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -29203,7 +29208,7 @@
       "id": "report--41753566-d4ff-5371-8638-768a070339d8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T22:45:17.000Z",
-      "modified": "2026-12-03T22:45:17.000Z",
+      "modified": "2026-12-04T07:59:27.000Z",
       "name": "Zimbra Collaboration Suite: Authorization vulnerabilities in mailbox permission handlers (CVE-2026-137843, CVE-2026-50054)",
       "description": "## Overview\nZimbra Collaboration Suite (ZCS) contains authorization vulnerabilities in its GrantRightsRequest and legacy GrantPermissionRequest handlers. These flaws allow an attacker with existing authority over a mailbox to grant the loginAs right to another local account. A successful exploit grants the grantee persistent read, send, modification, and deletion access to the targeted mailbox, which remains active even after password changes or session expiry. \n\n## Impact\nSuccessful exploitation allows an authenticated user to achieve unauthorized persistent access to other local mailboxes. The access grants persistent rights to send, read, modify, and delete mailbox data. This access survives session expiry and password resets.\n\n## Recommendation\n- Upgrade Zimbra Collaboration Suite to address CVE-2026-50054, with ZCS 10.1.20 identified as a fixed release.\n- Monitor ZCS audit logs for unusual use of mailbox permission assignment functions, specifically targeting GrantRightsRequest and the legacy GrantPermissionRequest handler, as exploitation requires an existing, albeit restricted, level of authority.\n- Remediation for CVE-2026-137843 (affecting legacy GrantPermissionRequest in ZCS 10.1.0 through 10.1.21) remains unknown based on current advisory data; implement compensating controls such as restrictive ACL reviews for local accounts with mailbox management privileges.",
       "published": "2026-12-03T22:45:17.000Z",
@@ -29233,14 +29238,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137843"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
         }
       ],
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-12-03-zimbra-authorization-flaw-cve-2026-137843",
       "x_craftedsignal_event_id": "brief-2026-12-03-zimbra-authorization-flaw-cve-2026-137843",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-zimbra-authorization-flaw-cve-2026-137843/",
-      "x_craftedsignal_activity_at": "2026-12-03T22:45:17.000Z",
+      "x_craftedsignal_activity_at": "2026-12-04T07:59:27.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -29575,6 +29584,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01129,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -30035,6 +30045,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.03277,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -30936,6 +30947,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8,
+      "x_craftedsignal_epss_max": 0.01513,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -31115,6 +31127,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01517,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -33363,6 +33376,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01035,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -33813,6 +33827,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.02254,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -34436,6 +34451,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_epss_max": 0.0137,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -34935,6 +34951,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.01726,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -36723,6 +36740,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.02663,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -36767,6 +36785,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01175,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -37824,6 +37843,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01025,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -38045,6 +38065,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_epss_max": 0.01734,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -39095,6 +39116,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.2,
+      "x_craftedsignal_epss_max": 0.04016,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -39910,6 +39932,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.02092,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -40279,6 +40302,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.02129,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -40498,6 +40522,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_epss_max": 0.0104,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -40878,6 +40903,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01666,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -42600,6 +42626,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_epss_max": 0.01142,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -44888,6 +44915,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.02524,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -45929,6 +45957,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01193,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -47334,6 +47363,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.03277,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -48488,6 +48518,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.01004,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -49375,6 +49406,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.02885,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -50518,6 +50550,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.0169,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -51781,6 +51814,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.0207,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -52275,6 +52309,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01944,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -56097,6 +56132,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01584,
       "x_craftedsignal_kev_status": "false"
     },
     {
