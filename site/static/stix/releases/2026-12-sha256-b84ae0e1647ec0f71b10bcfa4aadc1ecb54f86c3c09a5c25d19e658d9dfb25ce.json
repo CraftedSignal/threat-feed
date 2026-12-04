@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--3e1e3a91-f408-5382-87ba-40bdf8f9cda6",
+  "id": "bundle--65f044f6-b885-51df-b805-211e866a59bf",
   "objects": [
     {
       "type": "attack-pattern",
@@ -7194,6 +7194,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--49f9502c-3626-55f3-90a5-51387ff4195f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T13:59:16.000Z",
+      "modified": "2026-12-04T13:59:16.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--b095b16e-90f9-5104-98c1-b9bde4823035",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--4a126190-48bc-5e8e-96fb-acd52c4bedb6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -9511,6 +9522,17 @@
       "relationship_type": "uses",
       "source_ref": "report--1c046805-aba3-5597-b08e-2edcd9ca6069",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6734d0e2-12dd-58ea-806c-03344a2de807",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T14:00:45.000Z",
+      "modified": "2026-12-04T14:00:45.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--8373ecbe-0d38-5044-9a97-2283038c8b1a",
+      "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
     },
     {
       "type": "relationship",
@@ -12320,6 +12342,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--8fba689f-a675-5fde-8fb6-afc75fd4ca38",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T14:00:52.000Z",
+      "modified": "2026-12-04T14:00:52.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--00871a69-b5e6-5a89-8aa8-652d3790a304",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--8fbb4cb6-3ed6-5953-89ff-345ca71b2039",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T09:54:33.000Z",
@@ -13295,6 +13328,17 @@
       "relationship_type": "has",
       "source_ref": "software--d88d667c-2489-5263-a58f-56d104407e93",
       "target_ref": "vulnerability--fbcaef95-921a-598c-ab7e-51c7a7bd66e3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9b6e135e-a6e4-55ad-8592-95b732617fa6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T14:00:26.000Z",
+      "modified": "2026-12-04T14:00:26.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--3ebac2e2-65fd-58f1-b4f2-489ff28bad07",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
     },
     {
       "type": "relationship",
@@ -21051,6 +21095,45 @@
       "x_craftedsignal_revision": 1,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mongodb-vulnerabilities/",
       "x_craftedsignal_activity_at": "2026-12-03T13:56:04.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--00871a69-b5e6-5a89-8aa8-652d3790a304",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T14:00:52.000Z",
+      "modified": "2026-12-04T14:00:52.000Z",
+      "name": "XWiki: Remote code execution vulnerability",
+      "description": "## Overview\n\nThe German Federal Office for Information Security (BSI) has reported a vulnerability in XWiki that enables remote code execution. A remote, authenticated attacker can exploit this flaw to execute arbitrary code on the affected XWiki instance. No further technical details, specific CVEs, or affected versions are disclosed in the current advisory.\n\n## Recommendation\n\n- Monitor official XWiki security announcements for patch availability and version guidance.\n- Review current XWiki installations and ensure administrative access controls are strictly enforced to prevent exploitation by unauthorized or low-privileged authenticated users.\n- Audit existing XWiki instances for signs of suspicious or unauthorized code execution activity.",
+      "published": "2026-12-04T14:00:52.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--8927ec8a-6e08-5c52-9321-55e8ad478aaa"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-xwiki-rce",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-xwiki-rce/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4999"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-xwiki-rce",
+      "x_craftedsignal_event_id": "brief-2026-12-04-xwiki-rce",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-xwiki-rce/",
+      "x_craftedsignal_activity_at": "2026-12-04T14:00:52.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -29001,6 +29084,45 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--3ebac2e2-65fd-58f1-b4f2-489ff28bad07",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T14:00:26.000Z",
+      "modified": "2026-12-04T14:00:26.000Z",
+      "name": "MariaDB: Denial of Service and Memory Corruption Vulnerabilities",
+      "description": "## Overview\n\nThe BSI has identified multiple vulnerabilities in MariaDB that can be exploited by a remote, authenticated attacker. Successful exploitation of these flaws enables the attacker to trigger a Denial of Service (DoS) condition or induce memory corruption, which may lead to service instability.\n\n## Impact\n\n- Denial of Service (availability impact)\n- Potential memory corruption (integrity/stability impact)\n\n## Recommendation\n\n- Monitor the vendor's security advisory portal for upcoming updates and patch releases.\n- Inventory all MariaDB installations and restrict database access to authorized users to mitigate the risk from remote, authenticated attackers.",
+      "published": "2026-12-04T14:00:26.000Z",
+      "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--5d6de4d8-f772-500d-838a-607b44bf3c1e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-mariadb-dos",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mariadb-dos/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5003"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-mariadb-dos",
+      "x_craftedsignal_event_id": "brief-2026-12-04-mariadb-dos",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mariadb-dos/",
+      "x_craftedsignal_activity_at": "2026-12-04T14:00:26.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--3f773968-f08a-5489-bc65-421fa2306731",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:20:38.000Z",
@@ -34712,6 +34834,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--64bb8664-2578-5b04-8798-e0a606aab5e4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T13:59:53.000Z",
+      "modified": "2026-12-04T13:59:53.000Z",
+      "name": "PHPMailer: Multiple vulnerabilities",
+      "description": "## Overview\n\nPHPMailer is affected by multiple vulnerabilities that can be exploited by a remote attacker. These issues may allow an attacker to bypass security controls, disclose sensitive information, manipulate data, redirect emails to attacker-controlled domains, conduct spoofing and phishing attacks, or cause a denial-of-service (DoS) condition. The source does not provide specific CVE identifiers or version information at this time.",
+      "published": "2026-12-04T13:59:53.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--b19d447d-cde7-5c98-8650-73d8d8bed2e6"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-phpmailer-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-phpmailer-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5012"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-phpmailer-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-04-phpmailer-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-phpmailer-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-04T13:59:53.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--650fa3a2-42c9-583d-884f-4a5ff1e6e6d5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T03:25:56.000Z",
@@ -40150,6 +40310,45 @@
       },
       "x_craftedsignal_cvss_max": 7.8,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8373ecbe-0d38-5044-9a97-2283038c8b1a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T14:00:45.000Z",
+      "modified": "2026-12-04T14:00:45.000Z",
+      "name": "OPNsense: Multiple vulnerabilities",
+      "description": "## Overview\n\nOPNsense contains multiple security vulnerabilities. An attacker can exploit these flaws to perform a denial-of-service (DoS) attack or execute cross-site scripting (XSS) in the context of the affected product.\n\n## Impact\n\nSuccessful exploitation can lead to a denial-of-service condition or the execution of unauthorized client-side scripts via XSS.",
+      "published": "2026-12-04T14:00:45.000Z",
+      "object_refs": [
+        "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--17697fb6-478f-549f-b9da-babbd39425db"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-opnsense-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-opnsense-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5001"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-opnsense-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-04-opnsense-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-opnsense-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-04T14:00:45.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -46741,6 +46940,45 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--b095b16e-90f9-5104-98c1-b9bde4823035",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T13:59:16.000Z",
+      "modified": "2026-12-04T13:59:16.000Z",
+      "name": "libTIFF: Local Denial of Service vulnerability",
+      "description": "## Overview\n\nThe German Federal Office for Information Security (BSI) reports a vulnerability in libTIFF that can be exploited by a local attacker to cause a denial-of-service. No further technical details, such as affected versions or a CVE identifier, were provided in the advisory.\n\n## Impact\n\nSuccessful exploitation allows a local attacker to cause a denial-of-service condition, potentially resulting in application or system instability.\n\n## Recommendation\n\n1. Inventory systems and applications within the organization that utilize the libTIFF library.\n2. Monitor vendor security notices for updates regarding this libTIFF vulnerability.\n3. Implement standard hardening measures for local system access to restrict untrusted users from triggering application-level processing of malicious files.",
+      "published": "2026-12-04T13:59:16.000Z",
+      "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--fe549350-e61f-5f1a-bae3-fbe8a7cf3fe5"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-libtiff-dos",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-libtiff-dos/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1700"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-libtiff-dos",
+      "x_craftedsignal_event_id": "brief-2026-12-04-libtiff-dos",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-libtiff-dos/",
+      "x_craftedsignal_activity_at": "2026-12-04T13:59:16.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--b0adfbd0-bd0d-50dd-a131-416d8b124f88",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:51:24.000Z",
@@ -47672,6 +47910,44 @@
       "x_craftedsignal_cvss_max": 7.6,
       "x_craftedsignal_epss_max": 0.00383,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b9bde89b-d69c-51d7-908d-201fcd65458d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T14:00:10.000Z",
+      "modified": "2026-12-04T14:00:10.000Z",
+      "name": "Snipe-IT: Multiple vulnerabilities",
+      "description": "## Overview\n\nMultiple security vulnerabilities have been identified in Snipe-IT. Successful exploitation by an unauthenticated or authenticated attacker can result in access control bypass, account takeover, unauthorized escalation to superuser privileges, sensitive data disclosure and manipulation, cross-site scripting (XSS), or a denial-of-service (DoS) condition.\n\n## Recommendation\n\n- Immediately review the official Snipe-IT security advisories to identify affected versions and apply the corresponding patches as recommended by the vendor.\n- Audit user roles and permissions within the Snipe-IT application for signs of unauthorized privilege escalation or unexpected superuser assignments.\n- Monitor web server logs for anomalous patterns such as high-frequency requests to specific endpoints (potential DoS) or unusual query parameters (potential XSS or injection attempts).",
+      "published": "2026-12-04T14:00:10.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--aeaa067d-a94c-5d5b-9fa4-fd653a9af63b"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-snipe-it-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-snipe-it-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5008"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-snipe-it-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-04-snipe-it-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-snipe-it-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-04T14:00:10.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -54958,6 +55234,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e810024e-8dfb-5571-a24b-0975e612b2a1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T13:59:47.000Z",
+      "modified": "2026-12-04T13:59:47.000Z",
+      "name": "OpenTofu: Security bypass vulnerability",
+      "description": "## Overview\n\nThe German Federal Office for Information Security (BSI) reports a vulnerability in OpenTofu that allows a remote, anonymous attacker to bypass security mechanisms. Successful exploitation may result in unauthorized file manipulation or sensitive information disclosure within infrastructure-as-code deployments.\n\n## Recommendation\n\n- Monitor the official OpenTofu security advisories and project repository for patch releases.\n- Restrict access to OpenTofu configuration files and execution environments to authorized users only.\n- Implement strict network segmentation and audit logging for systems where OpenTofu is deployed to detect unauthorized execution or access patterns.",
+      "published": "2026-12-04T13:59:47.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--186aa308-62d7-5d99-bd70-b14b2358fbe0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-opentofu-security-bypass",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-opentofu-security-bypass/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5013"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-opentofu-security-bypass",
+      "x_craftedsignal_event_id": "brief-2026-12-04-opentofu-security-bypass",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-opentofu-security-bypass/",
+      "x_craftedsignal_activity_at": "2026-12-04T13:59:47.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e8c7a0de-a11d-5215-add7-103b3e50d99d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T19:25:00.000Z",
@@ -58481,6 +58795,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--17697fb6-478f-549f-b9da-babbd39425db",
+      "name": "OPNsense",
+      "vendor": "OPNsense"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--1772b403-531f-516c-9382-5b1489cd55a3",
       "name": "ws (5.2.8, 6.2.7, 7.5.14, 8.23.0)",
       "vendor": "ws"
@@ -58512,6 +58833,13 @@
       "id": "software--1839e01c-14bc-5a32-9ba8-c5ae63611f30",
       "name": "Janssen Project (\u003c 2.2.0)",
       "vendor": "JanssenProject"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--186aa308-62d7-5d99-bd70-b14b2358fbe0",
+      "name": "OpenTofu",
+      "vendor": "OpenTofu"
     },
     {
       "type": "software",
@@ -60317,6 +60645,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--5d6de4d8-f772-500d-838a-607b44bf3c1e",
+      "name": "MariaDB",
+      "vendor": "MariaDB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--5dbde731-8897-5a95-9d79-113810bac643",
       "name": "FOG Project (\u003c 1.5.10.2149)",
       "vendor": "FOG Project"
@@ -61259,6 +61594,13 @@
       "id": "software--88cddd45-8f03-5d17-b1f5-9099c8d32c3a",
       "name": "Grafana Enterprise (\u003e= 13.3.0, \u003c 13.3.2)",
       "vendor": "Grafana Labs"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--8927ec8a-6e08-5c52-9321-55e8ad478aaa",
+      "name": "XWiki",
+      "vendor": "XWiki"
     },
     {
       "type": "software",
@@ -62399,6 +62741,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--aeaa067d-a94c-5d5b-9fa4-fd653a9af63b",
+      "name": "Snipe-IT",
+      "vendor": "Snipe-IT"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--aee68301-34f4-57c5-93a9-68e9d1dcf28c",
       "name": "bacnet-stack (\u003c 1.4.5)",
       "vendor": "bacnet-stack"
@@ -62463,6 +62812,13 @@
       "id": "software--b13b426b-d791-529c-8390-0e26a8024bf1",
       "name": "expo-jwt (\u003c 1.8.3)",
       "vendor": "blake-simpson"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--b19d447d-cde7-5c98-8650-73d8d8bed2e6",
+      "name": "PHPMailer",
+      "vendor": "PHPMailer"
     },
     {
       "type": "software",
@@ -64515,6 +64871,13 @@
       "id": "software--fe051d02-2c4e-56e7-b5e4-d16afb542a32",
       "name": "Mongoose (\u003e= 9.0.0, \u003c 9.12.2)",
       "vendor": "Automattic"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--fe549350-e61f-5f1a-bae3-fbe8a7cf3fe5",
+      "name": "libTIFF",
+      "vendor": "LibTIFF"
     },
     {
       "type": "software",
