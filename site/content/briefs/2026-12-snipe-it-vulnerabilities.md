@@ -1,12 +1,28 @@
 ---
 brief_id: brief-2026-12-04-snipe-it-vulnerabilities
 event_id: brief-2026-12-04-snipe-it-vulnerabilities
-revision: 1
-activity_at: "2026-12-04T14:00:10Z"
+revision: 2
+activity_at: "2026-12-04T18:42:54Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-04T18:42:54Z"
+    checksum: sha256:7f830ddc75993592e0b064b961aa4f153c78e9a67c541034c49905abba331223
+    summary: added CVE-2026-145088; snipe-it version >= 8.8.0, < 8.8.1
+    changed_fields:
+      - affected_products
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-145088
 title: 'Snipe-IT: Multiple vulnerabilities'
 slug: 2026-12-snipe-it-vulnerabilities
 description: Multiple vulnerabilities in Snipe-IT allow attackers to bypass access controls, perform account takeover, escalate privileges, disclose or manipulate data, perform XSS, or cause a denial-of-service condition.
 date: "2026-12-04T14:00:10Z"
+lastmod: "2026-12-04T18:41:33Z"
 type: advisory
 types:
   - advisory
@@ -22,12 +38,29 @@ source_assessment:
 qa_status:
   verdict: pass
   validation_status: Content is verified against the provided BSI advisory. No concrete attacker behavior or IOCs were provided; therefore, no Sigma rules are generated.
+cpes:
+  - cpe:2.3:a:snipe_it:snipe_it:*:*:*:*:*:*:*:*
 vendors:
   - Snipe-IT
 products:
   - Snipe-IT
+product_versions:
+  - product: Snipe-IT
+    range: < 8.8.1
+  - product: Snipe-IT
+    range: '>= 8.8.0, < 8.8.1'
+cve_verification:
+  CVE-2026-145088:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-04T18:41:33.769293364Z
+cves:
+  - id: CVE-2026-145088
+    cvss: 8.1
+    kev_status: "false"
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5008
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-145088
 action_plan:
   priority: elevated
   owners:
@@ -52,6 +85,14 @@ action_plan:
       owner: IT Operations
       addresses: Multiple vulnerabilities
       evidence: Source identifies multiple vulnerabilities in Snipe-IT.
+updates:
+  - at: "2026-12-04T18:41:33Z"
+    level: L2
+    summary: added CVE-2026-145088; snipe-it version >= 8.8.0, < 8.8.1
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-145088
 ---
 
 ## Overview
