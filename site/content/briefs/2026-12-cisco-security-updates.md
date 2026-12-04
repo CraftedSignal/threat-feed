@@ -1,8 +1,20 @@
 ---
 brief_id: brief-2026-12-cisco-security-updates
 event_id: brief-2026-12-cisco-security-updates
-revision: 1
-activity_at: "2026-12-04T18:45:51Z"
+revision: 2
+activity_at: "2026-12-04T19:04:31Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-04T19:04:31Z"
+    checksum: sha256:acbca3731ccae44d7883cb25830beb82b401dd627ecc49f85b5c15a2ab22c382
+    summary: added CVE-2025-20111, CVE-2025-20191, CVE-2025-20241
+    changed_fields:
+      - content
+      - cves
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2025-20111
+      - https://nvd.nist.gov/vuln/detail/CVE-2025-20191
+      - https://nvd.nist.gov/vuln/detail/CVE-2025-20241
 title: Cisco Security Updates - December 2026
 slug: 2026-12-cisco-security-updates
 description: Roundup of Cisco security advisories published in December 2026.
@@ -53,6 +65,7 @@ cves:
     epss: 0.00248
     kev_status: "false"
   - id: CVE-2025-20241
+    product: Nexus 3000 Series Switches
     cvss: 7.4
     epss: 0.00291
     kev_status: "false"
@@ -79,7 +92,7 @@ updates:
 
 ## Overview
 
-This roundup covers 3 Cisco security vulnerabilities. CVSS base scores range from 7.4 to 8.6. None are reported as actively exploited at the time of release. The issues affect IOS Software, NX-OS Software, Nexus 3000 Series Switches.
+This roundup covers 4 Cisco security vulnerabilities. CVSS base scores range from 7.4 to 8.6. None are reported as actively exploited at the time of release. The issues affect IOS Software, NX-OS Software, Nexus 3000 Series Switches.
 
 ## Summary
 
@@ -88,7 +101,12 @@ This roundup covers 3 Cisco security vulnerabilities. CVSS base scores range fro
 | [CVE-2024-20446](#cve-2024-20446) | NX-OS Software | High | 8.6 | 0.78% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2024-20446) (authoritative) |
 | [CVE-2025-20111](#cve-2025-20111) | Nexus 3000 Series Switches | High | 7.4 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2025-20111) (authoritative) |
 | [CVE-2025-20191](#cve-2025-20191) | IOS Software | High | 7.4 | 0.25% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2025-20191) (authoritative) |
+| [CVE-2025-20241](#cve-2025-20241) | Nexus 3000 Series Switches | High | 7.4 | 0.29% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2025-20241) (authoritative) |
 
+
+## By product
+
+- **Nexus 3000 Series Switches**: [CVE-2025-20111](#cve-2025-20111), [CVE-2025-20241](#cve-2025-20241)
 
 ## Recommendation
 
@@ -124,3 +142,13 @@ Affected products:
 - AireOS Software
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2025-20191
+
+## CVE-2025-20241
+
+CVE-2025-20241 is a denial-of-service vulnerability in the IS-IS routing protocol feature of Cisco NX-OS Software. An unauthenticated, adjacent attacker can trigger an unexpected restart of the IS-IS process and a device reload by sending a specially crafted IS-IS packet, due to insufficient input validation during parsing.
+
+Affected products:
+- Nexus 3000 Series Switches
+- Nexus 9000 Series Switches
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2025-20241

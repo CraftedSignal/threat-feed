@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 16
-activity_at: "2026-12-04T18:57:15Z"
+revision: 17
+activity_at: "2026-12-04T19:04:31Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -169,6 +169,15 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58999
+  - revision: 17
+    at: "2026-12-04T19:04:31Z"
+    checksum: sha256:81c8df8080a1b744fa7afcddd93b10e084edeb6c7ba401fe158799cb80e85f20
+    summary: added CVE-2026-58999
+    changed_fields:
+      - content
+      - cves
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58999
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
@@ -275,6 +284,7 @@ cves:
     epss: 0.00177
     kev_status: "false"
   - id: CVE-2026-58999
+    product: Android (17.0:qpr2)
     cvss: 8.4
     epss: 0.00173
     kev_status: "false"
@@ -320,7 +330,7 @@ updates:
 
 ## Overview
 
-This roundup covers 9 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
+This roundup covers 10 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
 
 ## Summary
 
@@ -335,11 +345,12 @@ This roundup covers 9 Google security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-58887](#cve-2026-58887) | Android (17 QPR2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58887) (authoritative) |
 | [CVE-2026-58889](#cve-2026-58889) | Android | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58889) (authoritative) |
 | [CVE-2026-58849](#cve-2026-58849) | Android (17.0.qpr2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58849) (authoritative) |
+| [CVE-2026-58999](#cve-2026-58999) | Android (17.0:qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58999) (authoritative) |
 
 
 ## By product
 
-- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889), [CVE-2026-58849](#cve-2026-58849)
+- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889), [CVE-2026-58849](#cve-2026-58849), [CVE-2026-58999](#cve-2026-58999)
 
 ## Recommendation
 
@@ -425,3 +436,12 @@ Affected products:
 - Android (17.0.qpr2)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58849
+
+## CVE-2026-58999
+
+CVE-2026-58999 is a security vulnerability in the Android Framework categorized as an elevation of privilege (EoP). The issue stems from a 'confused deputy' problem in multiple locations, allowing a local attacker to bypass permissions and escalate privileges without requiring additional execution privileges or user interaction.
+
+Affected products:
+- Android (17.0:qpr2)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58999
