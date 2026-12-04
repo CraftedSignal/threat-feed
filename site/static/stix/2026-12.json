@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--d8780c69-898b-5f61-a93c-f64512abfd9f",
+  "id": "bundle--5ba76272-78af-58a0-a609-b3898905e680",
   "objects": [
     {
       "type": "attack-pattern",
@@ -15152,6 +15152,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a50ad5c3-a9ad-5370-86c3-fa94dcc607c4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T18:58:30.000Z",
+      "modified": "2026-12-04T18:58:30.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--269c30b0-c527-5c92-94e2-520e5f8ccc97",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a5108f83-6fd8-529a-accb-bc3971e15875",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T21:52:26.000Z",
@@ -17084,6 +17095,17 @@
       "relationship_type": "has",
       "source_ref": "software--1993bef0-a7d6-5080-a0ee-30b12362b38d",
       "target_ref": "vulnerability--1c7b7baf-2735-5bab-a652-97bd8e1e5dc9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--bdd628c4-ff75-5c99-86cc-2c15cbfe39f0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--1c09f8f1-7759-5b99-95aa-b138dd3d0c8d",
+      "target_ref": "vulnerability--d259c0dc-3fcd-562d-8a6e-576f62757bd8"
     },
     {
       "type": "relationship",
@@ -27787,6 +27809,52 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--269c30b0-c527-5c92-94e2-520e5f8ccc97",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T18:58:30.000Z",
+      "modified": "2026-12-04T18:58:30.000Z",
+      "name": "Weborf: WebDAV path traversal and authentication bypass (CVE-2026-142488)",
+      "description": "## Overview\nWeborf before 1.8 contains a missing authentication and path traversal vulnerability in the WebDAV copy_move() function. This allows unauthenticated remote attackers to send COPY or MOVE requests with \"../\" sequences in the Destination header to overwrite or relocate files writable by the server.\n\n## Impact\nSuccessful exploitation allows unauthenticated remote attackers to write files outside the share, which may potentially enable code execution.\n\n## Recommendation\nUpgrade Weborf to version 1.8 or later.",
+      "published": "2026-12-04T18:58:30.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1c09f8f1-7759-5b99-95aa-b138dd3d0c8d",
+        "vulnerability--d259c0dc-3fcd-562d-8a6e-576f62757bd8"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-weborf-webdav-path-traversal-cve-2026-142488",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-weborf-webdav-path-traversal-cve-2026-142488/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142488"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142488"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-weborf-webdav-path-traversal-cve-2026-142488",
+      "x_craftedsignal_event_id": "brief-2026-12-04-weborf-webdav-path-traversal-cve-2026-142488",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-weborf-webdav-path-traversal-cve-2026-142488/",
+      "x_craftedsignal_activity_at": "2026-12-04T18:58:30.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.02244,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -81635,6 +81703,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-100046",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100046"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--d259c0dc-3fcd-562d-8a6e-576f62757bd8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142488",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142488",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142488"
         }
       ]
     },
