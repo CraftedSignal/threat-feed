@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 17
-activity_at: "2026-12-04T19:04:31Z"
+revision: 18
+activity_at: "2026-12-04T19:06:24Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -178,11 +178,23 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58999
+  - revision: 18
+    at: "2026-12-04T19:06:24Z"
+    checksum: sha256:0d963092c87fcf86fe29b31ea42ca9c039da49c1b4e68970bdbe69ce329f16dc
+    summary: added CVE-2026-55267
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-55267
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-04T18:56:48Z"
+lastmod: "2026-12-04T19:05:44Z"
 type: threat
 types:
   - threat
@@ -213,6 +225,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-04T18:56:47.320044304Z
+  CVE-2026-55267:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-04T19:05:44.24306963Z
   CVE-2026-55296:
     status: verified
     source: nvd
@@ -288,16 +304,13 @@ cves:
     cvss: 8.4
     epss: 0.00173
     kev_status: "false"
+  - id: CVE-2026-55267
+    cvss: 8.4
+    epss: 0.00177
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-58999
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-55267
 updates:
-  - at: "2026-12-02T00:02:49Z"
-    level: L2
-    summary: added CVE-2026-45530
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-45530
   - at: "2026-12-02T00:04:08Z"
     level: L2
     summary: added CVE-2026-58887
@@ -326,6 +339,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58999
+  - at: "2026-12-04T19:05:44Z"
+    level: L2
+    summary: added CVE-2026-55267
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-55267
 ---
 
 ## Overview
