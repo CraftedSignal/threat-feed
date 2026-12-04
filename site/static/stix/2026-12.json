@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--593ac172-c8b0-5c11-954b-99ad2edff6d2",
+  "id": "bundle--75fca331-e02e-58c1-aba2-bf27932893f7",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2608,6 +2608,17 @@
       "relationship_type": "has",
       "source_ref": "software--9dd86995-ece8-52ce-99be-084cf24ff46c",
       "target_ref": "vulnerability--47b62aae-b13f-5e73-8e51-a2c22cef27dc"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0f9f981a-2fb2-5716-bec5-a404c28d015b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--99837e20-7806-5895-9955-eb8eda263fe6",
+      "target_ref": "vulnerability--914885ab-1f7f-50aa-a7f6-f437880ca7e0"
     },
     {
       "type": "relationship",
@@ -10197,6 +10208,17 @@
       "modified": "2026-12-04T15:09:13.000Z",
       "relationship_type": "uses",
       "source_ref": "report--d6006ab8-a551-5220-bbb4-809ee82180dd",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6a89b5d9-3114-59cc-963d-3798cead0a15",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T18:50:43.000Z",
+      "modified": "2026-12-04T18:50:43.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--5bbc0e60-7aa8-5dce-b2f1-b7f0c704df2c",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
@@ -35475,6 +35497,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5bbc0e60-7aa8-5dce-b2f1-b7f0c704df2c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T18:50:43.000Z",
+      "modified": "2026-12-04T18:50:43.000Z",
+      "name": "Budibase: Query injection vulnerability in server (CVE-2026-137491)",
+      "description": "## Overview\nBudibase versions earlier than 4.0.0 are affected by a query injection vulnerability. By providing unescaped parameters to ArangoDB and Snowflake queries, low-privilege or anonymous users can inject arbitrary AQL or SQL commands. This flaw may allow attackers to bypass established filters, exfiltrate entire datasets, or perform unauthorized modification and deletion of stored records.\n\n## Impact\nSuccessful exploitation grants attackers the ability to read, modify, or delete data within connected ArangoDB and Snowflake datasources. CVSS v3.1 base score is 8.1.\n\n## Recommendation\n- Upgrade Budibase server to version 4.0.0 or later to remediate CVE-2026-137491.",
+      "published": "2026-12-04T18:50:43.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--99837e20-7806-5895-9955-eb8eda263fe6",
+        "vulnerability--914885ab-1f7f-50aa-a7f6-f437880ca7e0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-budibase-query-injection-cve-2026-137491",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-budibase-query-injection-cve-2026-137491/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-137491"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137491"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-budibase-query-injection-cve-2026-137491",
+      "x_craftedsignal_event_id": "brief-2026-12-04-budibase-query-injection-cve-2026-137491",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-budibase-query-injection-cve-2026-137491/",
+      "x_craftedsignal_activity_at": "2026-12-04T18:50:43.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -65680,6 +65746,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--99837e20-7806-5895-9955-eb8eda263fe6",
+      "name": "Budibase server (\u003c 4.0.0)",
+      "vendor": "Budibase"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--99982969-d6d4-5efe-846c-710676e1b061",
       "name": "Hibernate ORM (8.0.0.Alpha1 through 8.0.0.CR1)",
       "vendor": "Hibernate"
@@ -77170,6 +77243,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-140040",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140040"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--914885ab-1f7f-50aa-a7f6-f437880ca7e0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-137491",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137491",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137491"
         }
       ]
     },
