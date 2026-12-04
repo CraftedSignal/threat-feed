@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--7e3b5d3a-84b3-50ce-9242-4c8e3e80e035",
+  "id": "bundle--c8e49a7e-cc30-5227-8e74-4b6e44d68957",
   "objects": [
     {
       "type": "attack-pattern",
@@ -14844,6 +14844,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a06dcfce-2c46-5ebf-b192-50f331f87861",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--61fcc9d4-7306-501d-b8ec-a5acc3950cd7",
+      "target_ref": "vulnerability--be3d2e21-db8c-5f71-8a4c-6c7e9380d750"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a0b4a3d2-3b9d-53d9-815a-789b5a1d8e42",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -21473,6 +21484,17 @@
       "relationship_type": "uses",
       "source_ref": "report--b733f20a-8ac3-5e92-86a8-5c399b642da8",
       "target_ref": "attack-pattern--b0dd820e-398f-5fe4-9ad0-f166cccad91f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f2f80f27-60c8-5a75-a35d-1a3af551dd54",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--30d8fdf5-c7a0-5fde-aa5e-a8697c4789a0",
+      "target_ref": "vulnerability--e0db47b9-a77b-59b0-b280-8d592bf64941"
     },
     {
       "type": "relationship",
@@ -44649,6 +44671,45 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--8d56b029-2161-5af3-8e99-9d7e4db4bd9c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T20:16:11.000Z",
+      "modified": "2026-12-04T20:16:11.000Z",
+      "name": "Apache Polaris: Incorrect authorization in location overlap validation (CVE-2026-130015)",
+      "description": "## Overview\n\nApache Polaris contains an incorrect authorization vulnerability (CVE-2026-130015) in its location overlap validation logic. The vulnerability affects versions 0.9.0-incubating through 1.8.0. An Iceberg table may retain data or metadata outside of its intended base location when utilizing the write.data.path and write.metadata.path properties. Consequently, storage credentials vended for the table may inadvertently cover these unintended paths, presenting a potential authorization concern.\n\n## Recommendation\n\nUsers of Apache Polaris are advised to upgrade to version 1.9.0 or later, which contains the fix for this issue.",
+      "published": "2026-12-04T20:16:11.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--30d8fdf5-c7a0-5fde-aa5e-a8697c4789a0",
+        "vulnerability--e0db47b9-a77b-59b0-b280-8d592bf64941"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-apache-polaris-auth-issue-cve-2026-130015",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apache-polaris-auth-issue-cve-2026-130015/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/1015"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-apache-polaris-auth-issue-cve-2026-130015",
+      "x_craftedsignal_event_id": "brief-2026-12-04-apache-polaris-auth-issue-cve-2026-130015",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-polaris-auth-issue-cve-2026-130015/",
+      "x_craftedsignal_activity_at": "2026-12-04T20:16:11.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--8dac5b39-ee98-5c0c-ac0a-4f320e9cfec3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T02:26:01.000Z",
@@ -60424,6 +60485,45 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--f3206475-5301-5dd1-85ad-958983185662",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T20:15:57.000Z",
+      "modified": "2026-12-04T20:15:57.000Z",
+      "name": "Apache Polaris: Improper verification of table metadata (CVE-2026-130019)",
+      "description": "## Overview\nApache Polaris versions 0.9.0-incubating through 1.8.0 contain a vulnerability regarding the verification of table metadata. When a table is loaded or committed, the application reads the metadata file from the table's own storage and uses the 'location', 'write.data.path', and 'write.metadata.path' values contained therein without performing verification or comparison.\n\n## Impact\nThe vulnerability is assigned a CVSS 4.0 score of 8.7. The source document does not provide a functional breakdown of the specific impact resulting from this metadata handling issue.\n\n## Recommendation\nUpgrade to Apache Polaris 1.9.0 or later.",
+      "published": "2026-12-04T20:15:57.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--61fcc9d4-7306-501d-b8ec-a5acc3950cd7",
+        "vulnerability--be3d2e21-db8c-5f71-8a4c-6c7e9380d750"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-apache-polaris-metadata-vulnerability-cve-2026-130019",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apache-polaris-metadata-vulnerability-cve-2026-130019/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/1017"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-apache-polaris-metadata-vulnerability-cve-2026-130019",
+      "x_craftedsignal_event_id": "brief-2026-12-04-apache-polaris-metadata-vulnerability-cve-2026-130019",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-polaris-metadata-vulnerability-cve-2026-130019/",
+      "x_craftedsignal_activity_at": "2026-12-04T20:15:57.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--f332ccbc-8fd2-5e8a-87c5-fa78f29f115c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T11:25:53.000Z",
@@ -63748,6 +63848,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--30d8fdf5-c7a0-5fde-aa5e-a8697c4789a0",
+      "name": "Polaris (0.9.0-incubating through 1.8.0)",
+      "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--312d5565-ace1-54cb-addf-3fe700236e60",
       "name": "SUSE Linux Enterprise Real Time 15 SP6",
       "vendor": "SUSE"
@@ -65295,6 +65402,13 @@
       "id": "software--61c015e2-7dfa-56ea-91d9-e2aa49d82bc9",
       "name": "Linux Kernel (\u003e= 6.13 and \u003c 6.18.42)",
       "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--61fcc9d4-7306-501d-b8ec-a5acc3950cd7",
+      "name": "Apache Polaris",
+      "vendor": "Apache"
     },
     {
       "type": "software",
@@ -81191,6 +81305,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--be3d2e21-db8c-5f71-8a4c-6c7e9380d750",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-130019",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-130019",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130019"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--be7b81cf-a435-5e96-8de1-8d943788e880",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -83153,6 +83283,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-101735",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101735"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e0db47b9-a77b-59b0-b280-8d592bf64941",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-130015",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-130015",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130015"
         }
       ]
     },
