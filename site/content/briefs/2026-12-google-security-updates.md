@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 21
-activity_at: "2026-12-04T19:13:50Z"
+revision: 22
+activity_at: "2026-12-04T19:15:43Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -220,11 +220,24 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-59036
+  - revision: 22
+    at: "2026-12-04T19:15:43Z"
+    checksum: sha256:a9cc37e26843cf0314cec4f450df6d3ca68cd13d25de269825e4da4310552457
+    summary: added CVE-2026-59038
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-59038
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-04T19:10:24Z"
+lastmod: "2026-12-04T19:15:13Z"
 type: threat
 types:
   - threat
@@ -275,6 +288,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-04T18:56:48.280982016Z
+  CVE-2026-58948:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-04T19:14:58.238415287Z
   CVE-2026-58999:
     status: verified
     source: nvd
@@ -283,6 +300,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-04T19:10:24.374629734Z
+  CVE-2026-59038:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-04T19:15:13.772921596Z
   CVE-2026-59041:
     status: verified
     source: nvd
@@ -348,23 +369,18 @@ cves:
     cvss: 8.4
     epss: 0.00173
     kev_status: "false"
+  - id: CVE-2026-58948
+    product: Android
+    cvss: 8.4
+    epss: 0.00176
+    kev_status: "false"
+  - id: CVE-2026-59038
+    cvss: 8.4
+    epss: 0.00188
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-59036
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-59038
 updates:
-  - at: "2026-12-02T00:10:02Z"
-    level: L2
-    summary: added CVE-2026-58889
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-58889
-  - at: "2026-12-03T18:29:43Z"
-    level: L2
-    summary: added CVE-2026-58849
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-58849
   - at: "2026-12-04T18:56:48Z"
     level: L2
     summary: added CVE-2026-58999
@@ -386,11 +402,25 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-59036
+  - at: "2026-12-04T19:14:58Z"
+    level: L2
+    summary: added CVE-2026-58948
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58948
+  - at: "2026-12-04T19:15:13Z"
+    level: L2
+    summary: added CVE-2026-59038
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-59038
 ---
 
 ## Overview
 
-This roundup covers 12 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
+This roundup covers 13 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
 
 ## Summary
 
@@ -408,11 +438,12 @@ This roundup covers 12 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-58999](#cve-2026-58999) | Android (17.0:qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58999) (authoritative) |
 | [CVE-2026-55267](#cve-2026-55267) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55267) (authoritative) |
 | [CVE-2026-59036](#cve-2026-59036) | Android (17.0:qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59036) (authoritative) |
+| [CVE-2026-58948](#cve-2026-58948) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58948) (authoritative) |
 
 
 ## By product
 
-- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889), [CVE-2026-58849](#cve-2026-58849), [CVE-2026-58999](#cve-2026-58999), [CVE-2026-55267](#cve-2026-55267), [CVE-2026-59036](#cve-2026-59036)
+- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889), [CVE-2026-58849](#cve-2026-58849), [CVE-2026-58999](#cve-2026-58999), [CVE-2026-55267](#cve-2026-55267), [CVE-2026-59036](#cve-2026-59036), [CVE-2026-58948](#cve-2026-58948)
 
 ## Recommendation
 
@@ -525,3 +556,12 @@ Affected products:
 - Android (17.0:qpr2)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-59036
+
+## CVE-2026-58948
+
+A privilege escalation vulnerability exists in the IccPhoneBookInterfaceManager.java component of the Android framework. The issue, identified in the getAdnRecordsInEf function, arises from improper input validation, allowing a local attacker to bypass permissions and escalate privileges without requiring user interaction or additional execution permissions.
+
+Affected products:
+- Android
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58948
