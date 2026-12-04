@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-cisco-security-updates
 event_id: brief-2026-12-cisco-security-updates
-revision: 2
-activity_at: "2026-12-04T19:04:31Z"
+revision: 3
+activity_at: "2026-12-04T20:38:19Z"
 revision_history:
   - revision: 2
     at: "2026-12-04T19:04:31Z"
@@ -15,11 +15,24 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2025-20111
       - https://nvd.nist.gov/vuln/detail/CVE-2025-20191
       - https://nvd.nist.gov/vuln/detail/CVE-2025-20241
+  - revision: 3
+    at: "2026-12-04T20:38:19Z"
+    checksum: sha256:1e490b407813829b1e04466a1f4c366fb4e10a37c2592ac290db396b3f9c5780
+    summary: added CVE-2024-20289
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2024-20289
 title: Cisco Security Updates - December 2026
 slug: 2026-12-cisco-security-updates
 description: Roundup of Cisco security advisories published in December 2026.
 date: "2026-12-04T18:45:51Z"
-lastmod: "2026-12-04T18:46:21Z"
+lastmod: "2026-12-04T20:36:58Z"
 type: threat
 types:
   - threat
@@ -27,11 +40,36 @@ severities:
   - high
 exploitation_evidence:
   status: unknown
+cpes:
+  - cpe:2.3:o:cisco:nx-os:10.1\(1\):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:10.1\(2\):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:10.1\(2t\):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:10.2(2a):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:10.2\(1\):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:10.2\(1q\):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:10.2\(2\):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:10.2\(3\):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:10.2\(3t\):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:10.2\(3v\):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:10.2\(4\):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:10.2\(5\):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:10.2\(6\):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:10.3(3o):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:10.3(3p):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:10.3(3q):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:10.3(3r):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:10.3(3w):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:10.3(3x):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:10.3(4):*:*:*:*:*:*:*
 tags:
   - roundup
 vendors:
   - Cisco
 cve_verification:
+  CVE-2024-20289:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-04T20:36:58.259303511Z
   CVE-2024-20446:
     status: verified
     source: nvd
@@ -69,8 +107,12 @@ cves:
     cvss: 7.4
     epss: 0.00291
     kev_status: "false"
+  - id: CVE-2024-20289
+    cvss: 4.4
+    epss: 0.00418
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2025-20241
+  - https://nvd.nist.gov/vuln/detail/CVE-2024-20289
 updates:
   - at: "2026-12-04T18:45:51Z"
     level: L1
@@ -88,6 +130,13 @@ updates:
       - https://nvd.nist.gov/vuln/detail/CVE-2025-20111
       - https://nvd.nist.gov/vuln/detail/CVE-2025-20191
       - https://nvd.nist.gov/vuln/detail/CVE-2025-20241
+  - at: "2026-12-04T20:36:58Z"
+    level: L2
+    summary: added CVE-2024-20289
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2024-20289
 ---
 
 ## Overview
