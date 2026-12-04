@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--c924a8c9-d8bd-53ac-b29b-1ee557dcb99e",
+  "id": "bundle--241de4f2-a381-5f2d-bcf7-4c44260da713",
   "objects": [
     {
       "type": "attack-pattern",
@@ -26323,7 +26323,7 @@
       "id": "relationship--28a089b7-25d6-556b-a3e0-9762b93b6765",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-30T11:21:00.000Z",
-      "modified": "2026-11-30T11:21:00.000Z",
+      "modified": "2026-12-04T11:00:46.000Z",
       "relationship_type": "uses",
       "source_ref": "report--5e16bb59-363b-53bd-bc3b-5357b948c504",
       "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
@@ -48939,7 +48939,7 @@
       "id": "relationship--6067b64b-c86e-5398-89a3-828a0d698309",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-30T11:21:00.000Z",
-      "modified": "2026-11-30T11:21:00.000Z",
+      "modified": "2026-12-04T11:00:46.000Z",
       "relationship_type": "uses",
       "source_ref": "report--5e16bb59-363b-53bd-bc3b-5357b948c504",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -192454,7 +192454,7 @@
       "id": "report--5e16bb59-363b-53bd-bc3b-5357b948c504",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-30T11:21:00.000Z",
-      "modified": "2026-11-30T11:21:00.000Z",
+      "modified": "2026-12-04T11:00:46.000Z",
       "name": "CODESYS Control Runtime System out-of-bounds write (CVE-2026-127148)",
       "description": "## Overview\n\nThe CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system perform improper length checking when handling online service packets. This vulnerability results in an out-of-bounds write condition.\n\n## Attack Chain\n\nAn unauthenticated remote attacker can send a specially crafted packet to an affected CODESYS Control runtime product to exploit this flaw, which may result in the execution of arbitrary code.\n\n## Impact\n\nSuccessful exploitation of this vulnerability allows for arbitrary code execution on the target system.\n\n## Recommendation\n\nUsers should identify affected products and update to the specified fixed versions:\n\n- Upgrade to 3.5.22.50 or later: Control RTE (SL), Control RTE (for Beckhoff CX) SL, Control Win (SL), Runtime Toolkit, Embedded Target Visu Toolkit, Remote Target Visu, Safety SIL2, Gateway, Edge Gateway for Windows, HMI (SL), OPC DA Server SL, PLCHandler, and Development System 3.\n- Upgrade to 4.24.0.0 or later: Control for BeagleBone SL, Control for emPC-A/iMX6 SL, Control for IOT2000 SL, Control for Linux ARM SL, Control for Linux SL, Control for PFC100 SL, Control for PFC200 SL, Control for PLCnext SL, Control for Raspberry Pi SL, Control for WAGO Touch Panels 600 SL, Virtual Control SL, Edge Gateway for Linux, and TargetVisu for Linux SL.",
       "published": "2026-11-30T11:21:00.000Z",
@@ -192503,20 +192503,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127148"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=C7465A18-086C-554E-8BBF-D6AD368C706D\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-11-30-codesys-runtime-oob-write-cve-2026-127148",
       "x_craftedsignal_event_id": "brief-2026-11-30-codesys-runtime-oob-write-cve-2026-127148",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-codesys-runtime-oob-write-cve-2026-127148/",
-      "x_craftedsignal_activity_at": "2026-11-30T11:21:00.000Z",
+      "x_craftedsignal_activity_at": "2026-12-04T11:00:46.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.00965,
       "x_craftedsignal_kev_status": "false"
     },
     {
