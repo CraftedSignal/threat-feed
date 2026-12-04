@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--fb7e0f9a-3c37-54a2-9c27-412bb754ffc8",
+  "id": "bundle--01438338-3473-5029-a260-2c5dc78822f6",
   "objects": [
     {
       "type": "attack-pattern",
@@ -13449,7 +13449,7 @@
       "id": "relationship--a8e913b1-d909-5118-bc16-aaf1b3e8931a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T18:09:49.000Z",
-      "modified": "2026-12-02T18:09:49.000Z",
+      "modified": "2026-12-04T00:49:50.000Z",
       "relationship_type": "uses",
       "source_ref": "report--627fc3d9-eb5c-5c40-ba00-e6d599b717f1",
       "target_ref": "attack-pattern--03c2c1be-ce3f-5edf-b12c-7326679223a6"
@@ -32246,7 +32246,7 @@
       "id": "report--627fc3d9-eb5c-5c40-ba00-e6d599b717f1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T18:09:49.000Z",
-      "modified": "2026-12-02T18:09:49.000Z",
+      "modified": "2026-12-04T00:49:50.000Z",
       "name": "vBulletin: Missing authorization in AJAX API (CVE-2026-137328)",
       "description": "## Overview\nvBulletin versions before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1, and 6.2.4 Patch Level 1 contain a missing authorization vulnerability in the AJAX API. This flaw allows unauthenticated guests to read private messages via paths lacking sentto checks.\n\n## Attack Chain\nAttackers can leverage the guest security token to read messages by node ID or bypass the json2criteria filter using a channel value suffixed with a letter.\n\n## Impact\nSuccessful exploitation exposes private conversations, including message bodies, recipient information, and attachment metadata.\n\n## Recommendation\nRemediation status is unknown as the provided source documentation does not specify available patches or update procedures.",
       "published": "2026-12-02T18:09:49.000Z",
@@ -32269,14 +32269,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137328"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=C73DEB54-4A51-5D68-9B85-C6EFCB5A249A\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-02-vbulletin-missing-auth-cve-2026-137328",
       "x_craftedsignal_event_id": "brief-2026-12-02-vbulletin-missing-auth-cve-2026-137328",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-vbulletin-missing-auth-cve-2026-137328/",
-      "x_craftedsignal_activity_at": "2026-12-02T18:09:49.000Z",
+      "x_craftedsignal_activity_at": "2026-12-04T00:49:50.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
