@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--91c224fa-d551-5254-a4ac-44a34f999c64",
+  "id": "bundle--93bae24f-1ef7-52b7-9289-8c3da6740201",
   "objects": [
     {
       "type": "attack-pattern",
@@ -3060,6 +3060,17 @@
       "relationship_type": "has",
       "source_ref": "software--a1957a4f-9c1f-5fa8-946f-441a5df7dd4d",
       "target_ref": "vulnerability--3174ffd3-3e7a-5add-85e7-c2ba668edcde"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--16e4ba95-f92e-5977-b115-201a233bd32f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e9770f5a-3b13-5df6-b36e-46ea244d79b2",
+      "target_ref": "vulnerability--6bc8d4f4-f134-5a53-a7b8-fd00397f7e42"
     },
     {
       "type": "relationship",
@@ -7805,6 +7816,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--53caea84-9f06-59f7-87b9-fcc10dcd9bf2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--04a0df59-3245-54b4-936e-9ce05dd23a54",
+      "target_ref": "vulnerability--02eefcb1-8d6e-5a20-aeb9-f1c8e7b09f64"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--53cc2154-cfa1-5a26-878e-590b130edfd2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T21:38:11.000Z",
@@ -8439,6 +8461,17 @@
       "relationship_type": "has",
       "source_ref": "software--3f7105bc-4fbd-59a8-be79-710aef5a13b4",
       "target_ref": "vulnerability--0b4c8aef-258b-5f67-8652-4d5387b7af53"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5d0af684-67f7-594d-a8fa-8075f46e6215",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T06:21:30.000Z",
+      "modified": "2026-12-04T06:21:30.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--8480e7aa-966c-5e3a-ab0d-0a5f07e619fe",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -9550,6 +9583,17 @@
       "relationship_type": "has",
       "source_ref": "software--83b71658-1496-5a9f-bb9b-a2218b1ce93d",
       "target_ref": "vulnerability--b8d1b615-874f-575b-abdb-07a32e20b001"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6a8234e0-8bd7-58b6-9aa5-31f39d9f14b5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T06:21:22.000Z",
+      "modified": "2026-12-04T06:21:22.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d6006ab8-a551-5220-bbb4-809ee82180dd",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -30615,7 +30659,7 @@
       "id": "report--497f74e3-a139-5408-8e8e-2928517f4074",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:46:13.000Z",
-      "modified": "2026-12-04T01:54:24.000Z",
+      "modified": "2026-12-04T06:22:15.000Z",
       "name": "Microsoft Security Updates - December 2026",
       "description": "## Overview\n\nThis roundup covers 12 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. None are reported as actively exploited at the time of release. The issues affect 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure Portal, Configuration Manager, Copilot, Mono, Profile Data Roaming Service, Visual Studio Code.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2023-35373](#cve-2023-35373) | Mono | Medium | 5.3 | 0.80% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373) (authoritative) |\n| [CVE-2026-106473](#cve-2026-106473) | Azure Data Explorer plugin (\u003c 8.0.0) | High | 7.7 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-106473) (authoritative) |\n| [CVE-2026-78439](#cve-2026-78439) | 365 Copilot | High | 8.8 | 0.76% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-78439) (authoritative) |\n| [CVE-2026-81955](#cve-2026-81955) | 365 Apps | High | 8.8 | 0.84% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-81955) (authoritative) |\n| [CVE-2026-102232](#cve-2026-102232) | Visual Studio Code | High | 7.0 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-102232) (authoritative) |\n| [CVE-2026-69370](#cve-2026-69370) | Visual Studio Code | High | 8.8 | 0.88% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69370) (authoritative) |\n| [CVE-2026-70049](#cve-2026-70049) | Configuration Manager | High | 8.0 | 2.66% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70049) (authoritative) |\n| [CVE-2026-109480](#cve-2026-109480) | Profile Data Roaming Service | Critical | 9.6 | 1.07% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109480) (authoritative) |\n| [CVE-2026-69515](#cve-2026-69515) | Azure Portal | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515) (authoritative) |\n| [CVE-2026-133300](#cve-2026-133300) | Azure Center for SAP Solutions | Critical | 10.0 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300) (authoritative) |\n| [CVE-2026-118743](#cve-2026-118743) | Copilot | Critical | 9.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743) (authoritative) |\n| [CVE-2026-139934](#cve-2026-139934) | Azure API Management | Critical | 9.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934) (authoritative) |\n\n\n## By product\n\n- **Visual Studio Code**: [CVE-2026-102232](#cve-2026-102232), [CVE-2026-69370](#cve-2026-69370)\n\n## Recommendation\n\nReview affected products and apply Microsoft's December 2026 security updates.\n\n## CVE-2023-35373\n\nCVE-2023-35373 describes a spoofing vulnerability in Microsoft's implementation of Mono related to Authenticode signature validation. An attacker could exploit this issue to bypass security features that rely on the integrity of Authenticode signatures.\n\nAffected products:\n- Mono\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373\n\n## CVE-2026-106473\n\nThe Azure Data Explorer plugin is vulnerable to server-side request forgery (SSRF) due to improper validation of the cluster URL. An authenticated user with query access can manipulate the cluster URL in a resource request, forcing the plugin to send internal requests and sensitive Azure access tokens to an attacker-controlled host.\n\nAffected products:\n- Azure Data Explorer plugin (\u003c 8.0.0)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-106473\n\n## CVE-2026-78439\n\nCVE-2026-78439 is a stack-based buffer overflow vulnerability in the Microsoft Graphics Component. An unauthorized remote attacker could leverage this flaw to execute arbitrary code on affected versions of Microsoft 365 and Office software running on macOS or Android platforms.\n\nAffected products:\n- 365 Copilot\n- Microsoft 365\n- Office 2021\n- Office 2024\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-78439\n\n## CVE-2026-81955\n\nCVE-2026-81955 describes a heap-based buffer overflow vulnerability within the Microsoft Graphics Component. This flaw allows an unauthorized attacker to achieve remote code execution over a network. The vulnerability impacts a wide range of current and legacy Microsoft Office versions and Windows operating systems.\n\nAffected products:\n- 365 Apps\n- Microsoft 365\n- Office 2016\n- Office 2019\n- Office 2021\n- Office 2024\n- Windows 10\n- Windows 11\n- Windows Server 2012\n- Windows Server 2016\n- Windows Server 2019\n- Windows Server 2022\n- Windows Server 2025\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-81955\n\n## CVE-2026-102232\n\nAn incorrect authorization vulnerability exists in Visual Studio Code that permits a local unauthorized attacker to bypass security features.\n\nAffected products:\n- Visual Studio Code\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-102232\n\n## CVE-2026-69370\n\nCVE-2026-69370 is a command injection vulnerability in Visual Studio Code that allows an unauthorized attacker to execute arbitrary code over a network. The vulnerability exists due to improper neutralization of special elements used in commands, potentially allowing remote code execution if an attacker can leverage the flaw.\n\nAffected products:\n- Visual Studio Code\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-69370\n\n## CVE-2026-70049\n\nCVE-2026-70049 describes an SQL injection vulnerability in Microsoft Configuration Manager that allows an authorized attacker on an adjacent network to achieve privilege escalation.\n\nAffected products:\n- Configuration Manager\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-70049\n\n## CVE-2026-109480\n\nCVE-2026-109480 is a Server-Side Request Forgery (SSRF) vulnerability in the Microsoft Profile Data Roaming Service (PDRS). An authorized attacker can leverage this vulnerability to perform unauthorized requests, potentially leading to privilege escalation over a network.\n\nAffected products:\n- Profile Data Roaming Service\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-109480\n\n## CVE-2026-69515\n\nCVE-2026-69515 is an elevation of privilege vulnerability in Azure Portal caused by improper input validation, allowing an authorized attacker to escalate their privileges over a network.\n\nAffected products:\n- Azure Portal\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515\n\n## CVE-2026-133300\n\nMicrosoft has disclosed a Remote Code Execution (RCE) vulnerability in Azure Center for SAP Solutions (CVE-2026-133300) resulting from incorrect authorization. An unauthorized attacker could leverage this flaw to execute arbitrary code over a network environment.\n\nAffected products:\n- Azure Center for SAP Solutions\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300\n\n## CVE-2026-118743\n\nMicrosoft Copilot contains a server-side request forgery (SSRF) vulnerability that allows an authorized attacker to achieve privilege escalation over a network.\n\nAffected products:\n- Copilot\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743\n\n## CVE-2026-139934\n\nMicrosoft has identified an elevation of privilege vulnerability in Azure API Management due to incorrect authorization checks. An unauthorized, remote attacker could exploit this flaw over the network to gain elevated privileges within the service environment.\n\nAffected products:\n- Azure API Management\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
       "published": "2026-12-01T09:46:13.000Z",
@@ -30635,6 +30679,7 @@
         "vulnerability--8ea5a7fc-6f19-50df-87f0-7bdc45734d37",
         "vulnerability--bd1c2441-c2b1-5ffd-ac15-e1ddb3f21b51",
         "vulnerability--cd45a688-d1e9-551b-a60d-c87d2acd7bab",
+        "vulnerability--e868b757-3fb7-59c4-9ab8-822edac13acf",
         "vulnerability--fbb8dd44-d4f7-51ad-b43c-5f0dc1893a70"
       ],
       "external_references": [
@@ -30645,22 +30690,22 @@
         },
         {
           "source_name": "reference",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934"
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-17141"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-microsoft-security-updates",
       "x_craftedsignal_event_id": "brief-2026-12-microsoft-security-updates",
-      "x_craftedsignal_revision": 9,
+      "x_craftedsignal_revision": 10,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-microsoft-security-updates/",
-      "x_craftedsignal_activity_at": "2026-12-04T01:54:24.000Z",
+      "x_craftedsignal_activity_at": "2026-12-04T06:22:15.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.02657,
+      "x_craftedsignal_epss_max": 0.06633,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -39914,6 +39959,54 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8480e7aa-966c-5e3a-ab0d-0a5f07e619fe",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T06:21:30.000Z",
+      "modified": "2026-12-04T06:21:30.000Z",
+      "name": "Discourse: Improper input validation in user signup fields (CVE-2026-144510)",
+      "description": "## Overview\nDiscourse versions up to 2026.10.1 contain a vulnerability in the UserCreator.assign_signup_fields function within the file lib/user_creator.rb. The vulnerability exists in the User Signup Custom User Field Handler component. A remote attacker can manipulate the user_fields argument, leading to dynamically-determined object attributes. Public exploit code for this issue is available.\n\n## Impact\nSuccessful exploitation allows an attacker to manipulate object attributes, which may lead to unauthorized data modification or logic bypass within the application. The vulnerability is remotely exploitable without authentication.\n\n## Recommendation\nUpgrade Discourse to version 2026.10.2 or later to mitigate this vulnerability. The patch is identified by the commit hash de73bfc87b0170783fa9c577d7f814e64a212219.",
+      "published": "2026-12-04T06:21:30.000Z",
+      "labels": [
+        "CVE-2026-144510"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--04a0df59-3245-54b4-936e-9ce05dd23a54",
+        "vulnerability--02eefcb1-8d6e-5a20-aeb9-f1c8e7b09f64"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-discourse-vulnerability-cve-2026-144510",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-discourse-vulnerability-cve-2026-144510/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144510"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144510"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-discourse-vulnerability-cve-2026-144510",
+      "x_craftedsignal_event_id": "brief-2026-12-04-discourse-vulnerability-cve-2026-144510",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-discourse-vulnerability-cve-2026-144510/",
+      "x_craftedsignal_activity_at": "2026-12-04T06:21:30.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -51093,6 +51186,47 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--d6006ab8-a551-5220-bbb4-809ee82180dd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T06:21:22.000Z",
+      "modified": "2026-12-04T06:21:22.000Z",
+      "name": "ThemeComplete Extra Product Options \u0026 Add-Ons for WooCommerce arbitrary file upload (CVE-2026-136988)",
+      "description": "## Overview\n\nThe Extra Product Options \u0026 Add-Ons for WooCommerce plugin for WordPress is vulnerable to an arbitrary file upload vulnerability. Unauthenticated attackers can leverage this flaw to upload files of any extension, including PHP scripts, to the web server by triggering the `upload_file()` function via the `wc_bookings_calculate_costs` AJAX action. This occurs because the plugin's file validation checks are bypassed when using the `adjust_booking_cost()` method in conjunction with the WooCommerce Bookings or Easy Booking plugins.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated remote attackers to upload arbitrary files to the `wp-content/uploads/extra_product_options/` directory. This bypasses WordPress core filetype checks, which may facilitate remote code execution on the affected server. Exploitation requires that WooCommerce Bookings or Easy Booking is active and that at least one bookable product is configured with an EPO file-upload element.\n\n## Recommendation\n\n* Inventory all WordPress installations currently running the \"Extra Product Options \u0026 Add-Ons for WooCommerce\" plugin.\n* Until a patch is released by ThemeComplete, disable the plugin or restrict access to AJAX actions that trigger the vulnerable `wc_bookings_calculate_costs` path if feasible.\n* Monitor web server upload directories (specifically `wp-content/uploads/extra_product_options/`) for the presence of unexpected file types or unauthorized scripts.",
+      "published": "2026-12-04T06:21:22.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--e9770f5a-3b13-5df6-b36e-46ea244d79b2",
+        "vulnerability--6bc8d4f4-f134-5a53-a7b8-fd00397f7e42"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-woocommerce-plugin-arbitrary-file-upload-cve-2026-136988",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-woocommerce-plugin-arbitrary-file-upload-cve-2026-136988/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136988"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-woocommerce-plugin-arbitrary-file-upload-cve-2026-136988",
+      "x_craftedsignal_event_id": "brief-2026-12-04-woocommerce-plugin-arbitrary-file-upload-cve-2026-136988",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-woocommerce-plugin-arbitrary-file-upload-cve-2026-136988/",
+      "x_craftedsignal_activity_at": "2026-12-04T06:21:22.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--d687f4de-d0bd-5707-b27c-12b3a855814b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:35:29.000Z",
@@ -57150,6 +57284,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--04a0df59-3245-54b4-936e-9ce05dd23a54",
+      "name": "Discourse (\u003c= 2026.10.1)",
+      "vendor": "Discourse"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--050cbbf7-c23b-5efb-9714-74714d19cd7c",
       "name": "Apache TinkerPop: gremlin-server (\u003e= 3.8.0, \u003c 3.8.2)",
       "vendor": "Apache Software Foundation"
@@ -63048,6 +63189,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--e9770f5a-3b13-5df6-b36e-46ea244d79b2",
+      "name": "Extra Product Options \u0026 Add-Ons for WooCommerce (\u003c= 7.6.2)",
+      "vendor": "ThemeComplete"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--e998aada-9420-57f5-84d7-ad50ce464360",
       "name": "Jave Driver (\u003e= 3.5.0, \u003c 5.16.0)",
       "vendor": "MongoDB"
@@ -63742,6 +63890,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-137849",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137849"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--02eefcb1-8d6e-5a20-aeb9-f1c8e7b09f64",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-144510",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-144510",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144510"
         }
       ]
     },
@@ -69518,6 +69682,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-119106",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119106"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--6bc8d4f4-f134-5a53-a7b8-fd00397f7e42",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-136988",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-136988",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136988"
         }
       ]
     },
@@ -76222,6 +76402,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-59416",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59416"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e868b757-3fb7-59c4-9ab8-822edac13acf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2020-17141",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2020-17141",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-17141"
         }
       ]
     },

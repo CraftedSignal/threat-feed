@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 9
-activity_at: "2026-12-04T01:54:24Z"
+revision: 10
+activity_at: "2026-12-04T06:22:15Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -102,11 +102,24 @@ revision_history:
     source_urls:
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934
+  - revision: 10
+    at: "2026-12-04T06:22:15Z"
+    checksum: sha256:358e1473ba4dab1373a3f3807036fa852900fc7c37881dc89ae3c09cdfc10b11
+    summary: added CVE-2020-17141
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2020-17141
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-04T01:51:04Z"
+lastmod: "2026-12-04T06:21:36Z"
 type: threat
 types:
   - threat
@@ -120,6 +133,10 @@ cpes:
   - cpe:2.3:a:microsoft:configuration_manager_2503:-:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:configuration_manager_2509:-:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:configuration_manager_2603:-:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_17:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_18:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_6:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_7:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:microsoft_365:-:*:*:*:*:macos:*:*
   - cpe:2.3:a:microsoft:mono:*:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:office_2016:-:*:*:*:-:*:x64:*
@@ -148,6 +165,10 @@ tags:
 vendors:
   - Microsoft
 cve_verification:
+  CVE-2020-17141:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-04T06:21:36.568187356Z
   CVE-2023-35373:
     status: verified
     source: nvd
@@ -252,16 +273,13 @@ cves:
     product: Azure API Management
     cvss: 9.8
     kev_status: "false"
+  - id: CVE-2020-17141
+    cvss: 8.4
+    epss: 0.06633
+    kev_status: "false"
 references:
-  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934
+  - https://nvd.nist.gov/vuln/detail/CVE-2020-17141
 updates:
-  - at: "2026-12-03T20:36:29Z"
-    level: L2
-    summary: added CVE-2026-109480
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-109480
   - at: "2026-12-04T01:50:55Z"
     level: L2
     summary: added CVE-2026-133300, CVE-2026-69515
@@ -278,6 +296,13 @@ updates:
     source_urls:
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934
+  - at: "2026-12-04T06:21:36Z"
+    level: L2
+    summary: added CVE-2020-17141
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2020-17141
 ---
 
 ## Overview
