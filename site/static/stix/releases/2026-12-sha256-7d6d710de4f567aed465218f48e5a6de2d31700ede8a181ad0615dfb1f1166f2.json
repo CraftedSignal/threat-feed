@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--894a8cca-ec31-50b0-a184-d9fb84b07274",
+  "id": "bundle--6b9fb3f0-0083-5a85-85dc-d76a1e976b84",
   "objects": [
     {
       "type": "attack-pattern",
@@ -7249,6 +7249,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--4a068b8c-c29c-51f6-b7fb-d50b708a6e07",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e33a62b6-c7f1-5212-931a-94376ac29662",
+      "target_ref": "vulnerability--c7d066fd-81ab-53be-ba1e-1ec2c93c5bce"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--4a126190-48bc-5e8e-96fb-acd52c4bedb6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -7740,6 +7751,17 @@
       "relationship_type": "has",
       "source_ref": "software--c1359c8d-c651-5e20-8075-c0e522c96f7e",
       "target_ref": "vulnerability--bd74553d-8695-5747-b1c8-e3e5df52c196"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4fe9026f-f322-5706-9274-cee3ab75493e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c6d8d822-ee1f-5682-85e5-136083f82012",
+      "target_ref": "vulnerability--c7d066fd-81ab-53be-ba1e-1ec2c93c5bce"
     },
     {
       "type": "relationship",
@@ -12012,6 +12034,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--88b841aa-4442-58f5-bc7c-735795d25ee2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--fac9ad85-3c23-5156-babf-f0853f7a3a1a",
+      "target_ref": "vulnerability--c7d066fd-81ab-53be-ba1e-1ec2c93c5bce"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--88ddb874-94de-5592-9d14-e0d0076196a8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T20:21:51.000Z",
@@ -12041,6 +12074,17 @@
       "relationship_type": "has",
       "source_ref": "software--d5063df7-4f96-5dde-89f1-bdbcb8d77fcf",
       "target_ref": "vulnerability--37f75e14-4c52-5b2b-9709-b483ebaf1c60"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--896d66bd-bbf7-539e-85a4-7f16bc17f46d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3ce48be8-9b90-5d75-be18-d25fca584e35",
+      "target_ref": "vulnerability--c7d066fd-81ab-53be-ba1e-1ec2c93c5bce"
     },
     {
       "type": "relationship",
@@ -13533,7 +13577,7 @@
       "id": "relationship--9b6e135e-a6e4-55ad-8592-95b732617fa6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T14:00:26.000Z",
-      "modified": "2026-12-04T14:00:26.000Z",
+      "modified": "2026-12-04T16:39:06.000Z",
       "relationship_type": "uses",
       "source_ref": "report--3ebac2e2-65fd-58f1-b4f2-489ff28bad07",
       "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
@@ -15869,6 +15913,17 @@
       "relationship_type": "has",
       "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
       "target_ref": "vulnerability--d541c7b1-dce4-5ae4-a51e-ff721ab32a61"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b9af0c2f-ea96-519d-8d51-33fc71dda48c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5d6de4d8-f772-500d-838a-607b44bf3c1e",
+      "target_ref": "vulnerability--c7d066fd-81ab-53be-ba1e-1ec2c93c5bce"
     },
     {
       "type": "relationship",
@@ -19092,6 +19147,17 @@
       "relationship_type": "has",
       "source_ref": "software--eb696475-bf41-5f1e-9c86-0ba79b0ba900",
       "target_ref": "vulnerability--d094f4a8-be78-5c9d-a937-124b7a25c783"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e3b93486-049e-5967-94ed-432182380ecd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c19d4fea-a448-5637-8252-81803f4a5b88",
+      "target_ref": "vulnerability--c7d066fd-81ab-53be-ba1e-1ec2c93c5bce"
     },
     {
       "type": "relationship",
@@ -29731,14 +29797,20 @@
       "id": "report--3ebac2e2-65fd-58f1-b4f2-489ff28bad07",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T14:00:26.000Z",
-      "modified": "2026-12-04T14:00:26.000Z",
-      "name": "MariaDB: Denial of Service and Memory Corruption Vulnerabilities",
-      "description": "## Overview\n\nThe BSI has identified multiple vulnerabilities in MariaDB that can be exploited by a remote, authenticated attacker. Successful exploitation of these flaws enables the attacker to trigger a Denial of Service (DoS) condition or induce memory corruption, which may lead to service instability.\n\n## Impact\n\n- Denial of Service (availability impact)\n- Potential memory corruption (integrity/stability impact)\n\n## Recommendation\n\n- Monitor the vendor's security advisory portal for upcoming updates and patch releases.\n- Inventory all MariaDB installations and restrict database access to authorized users to mitigate the risk from remote, authenticated attackers.",
+      "modified": "2026-12-04T16:39:06.000Z",
+      "name": "MariaDB Server: Stack-based buffer overflow in InnoDB storage engine (CVE-2026-144663)",
+      "description": "## Overview\nMariaDB Server contains a stack-based buffer overflow in the `wsrep_store_key_val_for_row()` function within `storage/innobase/handler/ha_innodb.cc`. The issue occurs when building Galera write-set certification keys with WSREP protocol version 2 or later. The function incorrectly advances the destination pointer, which may lead to an overflow of the 3500-byte key buffer on the stack of `ha_innobase::wsrep_append_keys()`.\n\n## Attack Chain\nAuthenticated users capable of inserting or updating rows in an InnoDB table on a Galera cluster node can trigger this behavior if the table contains a key (primary, unique, foreign, or any key in a table without a primary key) with a long BLOB, TEXT, or GEOMETRY prefix that WSREP serializes. This allows an attacker to write approximately 3 KB of attacker-controlled data past the end of the buffer.\n\n## Impact\nSuccessful exploitation can result in a server crash or corruption of stack memory.\n\n## Recommendation\nUpgrade MariaDB Server to the following fixed versions:\n- 10.6.25\n- 10.11.16\n- 11.4.10\n- 11.8.6\n- 12.2.2",
       "published": "2026-12-04T14:00:26.000Z",
       "object_refs": [
         "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--5d6de4d8-f772-500d-838a-607b44bf3c1e"
+        "software--3ce48be8-9b90-5d75-be18-d25fca584e35",
+        "software--5d6de4d8-f772-500d-838a-607b44bf3c1e",
+        "software--c19d4fea-a448-5637-8252-81803f4a5b88",
+        "software--c6d8d822-ee1f-5682-85e5-136083f82012",
+        "software--e33a62b6-c7f1-5212-931a-94376ac29662",
+        "software--fac9ad85-3c23-5156-babf-f0853f7a3a1a",
+        "vulnerability--c7d066fd-81ab-53be-ba1e-1ec2c93c5bce"
       ],
       "external_references": [
         {
@@ -29748,21 +29820,30 @@
         },
         {
           "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144663"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144663"
+        },
+        {
+          "source_name": "reference",
           "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5003"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-04-mariadb-dos",
       "x_craftedsignal_event_id": "brief-2026-12-04-mariadb-dos",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mariadb-dos/",
-      "x_craftedsignal_activity_at": "2026-12-04T14:00:26.000Z",
+      "x_craftedsignal_activity_at": "2026-12-04T16:39:06.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_kev_status": "unknown"
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -60758,6 +60839,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--3ce48be8-9b90-5d75-be18-d25fca584e35",
+      "name": "MariaDB Server (\u003e= 11.0.0, \u003c 11.4.10)",
+      "vendor": "MariaDB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--3ce6cb4c-14ae-509f-b9c1-2e4f0444321a",
       "name": "http4s-ember-core_2.13 (\u003c 0.23.35)",
       "vendor": "http4s"
@@ -64407,6 +64495,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--c19d4fea-a448-5637-8252-81803f4a5b88",
+      "name": "MariaDB Server (\u003e= 10.7.0, \u003c 10.11.16)",
+      "vendor": "MariaDB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--c1aa345a-21ee-50a2-a4d9-8ee930f7185f",
       "name": "ITFlow (\u003c= 26.12)",
       "vendor": "ITFlow"
@@ -64512,6 +64607,13 @@
       "id": "software--c6aa825e-c793-52e2-8548-5003532cc4dc",
       "name": "Mongoose (\u003c 7.22)",
       "vendor": "Cesanta"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--c6d8d822-ee1f-5682-85e5-136083f82012",
+      "name": "MariaDB Server (\u003e= 11.5.0, \u003c 11.8.6)",
+      "vendor": "MariaDB"
     },
     {
       "type": "software",
@@ -65289,6 +65391,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--e33a62b6-c7f1-5212-931a-94376ac29662",
+      "name": "MariaDB Server (\u003c 10.6.25)",
+      "vendor": "MariaDB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--e340cc1b-1a7a-566a-a069-ccead49ddfdf",
       "name": "Spring LDAP (\u003c 2.4.7)",
       "vendor": "Spring"
@@ -65952,6 +66061,13 @@
       "id": "software--fabcf8fa-9188-5f0f-ac60-30d9ea59d8f6",
       "name": "Salt (3007.0 to \u003c3007.18)",
       "vendor": "VMware"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--fac9ad85-3c23-5156-babf-f0853f7a3a1a",
+      "name": "MariaDB Server (\u003e= 12.0.0, \u003c 12.2.2)",
+      "vendor": "MariaDB"
     },
     {
       "type": "software",
@@ -77380,6 +77496,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-140256",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140256"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--c7d066fd-81ab-53be-ba1e-1ec2c93c5bce",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-144663",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-144663",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144663"
         }
       ]
     },
