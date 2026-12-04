@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--8d2b8f71-6f25-5bdf-a71e-08551fde9061",
+  "id": "bundle--0951fa92-bdab-518b-9f5d-4fbe6979737d",
   "objects": [
     {
       "type": "attack-pattern",
@@ -53209,6 +53209,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--5fd15064-bbd9-5b0c-a47a-aaca23ba34fe",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-25T15:33:21.000Z",
+      "modified": "2026-12-04T20:43:56.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--54409b4a-7e57-5ec0-83ab-baabdb522b57",
+      "target_ref": "attack-pattern--94afc18a-e28b-5cfc-8590-dcc0c02113cb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5fda6154-1f8e-5e29-add8-a2cb8d0adbbf",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-06T21:14:33.000Z",
@@ -80148,6 +80159,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--99185089-a7a2-57d3-85de-e64b11f8e332",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-25T15:33:21.000Z",
+      "modified": "2026-12-04T20:43:56.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--54409b4a-7e57-5ec0-83ab-baabdb522b57",
+      "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--9919a90b-39a2-54de-90ed-d59900189425",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -103849,6 +103871,17 @@
       "relationship_type": "has",
       "source_ref": "software--fc8f864b-c94c-5e97-ab79-33b27a732e73",
       "target_ref": "vulnerability--a70d2c9e-b8f4-529c-82c5-c7f6ab61496a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ca042c68-e885-50ef-b2b8-51dda977f204",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--aaa4da6f-37dd-5e9f-929a-1efeb8215d2f",
+      "target_ref": "vulnerability--7a4d43df-133e-5bf9-8e64-670b5a7e5e65"
     },
     {
       "type": "relationship",
@@ -203894,6 +203927,65 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--54409b4a-7e57-5ec0-83ab-baabdb522b57",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-25T15:33:21.000Z",
+      "modified": "2026-12-04T20:43:56.000Z",
+      "name": "FontForge: Heap out-of-bounds write in PcfReadEncodingsNames (CVE-2026-135295)",
+      "description": "## Overview\nFontForge through version 20251009 is affected by a heap out-of-bounds write vulnerability in the PcfReadEncodingsNames() function. An attacker can exploit this flaw by providing a maliciously crafted .pcf font file. The issue arises from handling negative glyph indices within truncated PCF encodings tables, allowing a write operation to occur before the encs array in memory.\n\n## Impact\nSuccessful exploitation can result in application crashes or potentially arbitrary code execution. The vulnerability is reachable via the application GUI or the scripting Import() command. The vulnerability requires a user to open or import the malicious file (passive interaction).\n\n## Recommendation\n- Verify your current version of FontForge. \n- Monitor official FontForge releases for a security patch addressing CVE-2026-135295.\n- Restrict the import of font files from untrusted sources in FontForge environments to mitigate the risk of processing malicious .pcf files.\n- If a patch is not yet available, utilize sandboxing or isolated environments for processing untrusted font files.",
+      "published": "2026-11-25T15:33:21.000Z",
+      "object_refs": [
+        "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
+        "attack-pattern--94afc18a-e28b-5cfc-8590-dcc0c02113cb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--aaa4da6f-37dd-5e9f-929a-1efeb8215d2f",
+        "vulnerability--7a4d43df-133e-5bf9-8e64-670b5a7e5e65"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-25-fontforge-oob-cve-2026-135295",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-fontforge-oob-cve-2026-135295/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-135295"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/fontforge/fontforge/commit/65e80b5dfb6691a1c8a532cfbb8ec905949e0c9a"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135295"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=7F926029-1F50-55DD-8D0B-111710733D0F"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=7F926029-1F50-55DD-8D0B-111710733D0F\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-25-fontforge-oob-cve-2026-135295",
+      "x_craftedsignal_event_id": "brief-2026-11-25-fontforge-oob-cve-2026-135295",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-fontforge-oob-cve-2026-135295/",
+      "x_craftedsignal_activity_at": "2026-12-04T20:43:56.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_epss_max": 0.00196,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -381464,6 +381556,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--aaa4da6f-37dd-5e9f-929a-1efeb8215d2f",
+      "name": "FontForge (\u003c= 20251009)",
+      "vendor": "FontForge"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--aaad69ef-c286-5d88-885b-19014b072f55",
       "name": "Linux kernel \u003e= 5.11, \u003c 5.15.210",
       "vendor": "Linux"
@@ -431419,6 +431518,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-130081",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130081"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--7a4d43df-133e-5bf9-8e64-670b5a7e5e65",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-135295",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-135295",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135295"
         }
       ]
     },
