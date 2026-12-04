@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 7
-activity_at: "2026-12-03T20:39:40Z"
+revision: 8
+activity_at: "2026-12-04T01:51:32Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -78,11 +78,25 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-109480
+  - revision: 8
+    at: "2026-12-04T01:51:32Z"
+    checksum: sha256:30612b17b2e596b4056208c03ccdcaa7dd896b28c22f3f30d0eaaf1ea46d26a9
+    summary: added CVE-2026-118743, CVE-2026-139934
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-03T20:36:29Z"
+lastmod: "2026-12-04T01:51:04Z"
 type: threat
 types:
   - threat
@@ -132,6 +146,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-03T20:24:42.6751334Z
+  CVE-2026-69515:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-04T01:50:55.818643454Z
   CVE-2026-70049:
     status: verified
     source: nvd
@@ -156,6 +174,18 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-03T20:36:28.804290476Z
+  CVE-2026-118743:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-04T01:51:01.600322289Z
+  CVE-2026-133300:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-04T01:50:58.723060486Z
+  CVE-2026-139934:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-04T01:51:04.559437629Z
 cves:
   - id: CVE-2023-35373
     product: Mono
@@ -196,19 +226,24 @@ cves:
     cvss: 9.6
     epss: 0.01071
     kev_status: "false"
+  - id: CVE-2026-69515
+    product: Azure Portal
+    cvss: 6.8
+    kev_status: "false"
+  - id: CVE-2026-133300
+    product: Azure Center for SAP Solutions
+    cvss: 10
+    kev_status: "false"
+  - id: CVE-2026-118743
+    product: Copilot
+    cvss: 9.6
+    kev_status: "false"
+  - id: CVE-2026-139934
+    cvss: 9.8
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-109480
+  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934
 updates:
-  - at: "2026-12-03T20:24:38Z"
-    level: L2
-    summary: added CVE-2026-102232 +3
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-81955
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-102232
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-69370
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-70049
   - at: "2026-12-03T20:36:29Z"
     level: L2
     summary: added CVE-2026-109480
@@ -216,11 +251,27 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-109480
+  - at: "2026-12-04T01:50:55Z"
+    level: L2
+    summary: added CVE-2026-133300, CVE-2026-69515
+    sources:
+      - msrc
+    source_urls:
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300
+  - at: "2026-12-04T01:51:01Z"
+    level: L2
+    summary: added CVE-2026-118743, CVE-2026-139934
+    sources:
+      - msrc
+    source_urls:
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934
 ---
 
 ## Overview
 
-This roundup covers 8 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 9.6. None are reported as actively exploited at the time of release. The issues affect 365 Apps, 365 Copilot, Azure Data Explorer plugin, Configuration Manager, Mono, Profile Data Roaming Service, Visual Studio Code.
+This roundup covers 11 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. None are reported as actively exploited at the time of release. The issues affect 365 Apps, 365 Copilot, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure Portal, Configuration Manager, Copilot, Mono, Profile Data Roaming Service, Visual Studio Code.
 
 ## Summary
 
@@ -234,6 +285,9 @@ This roundup covers 8 Microsoft security vulnerabilities. CVSS base scores range
 | [CVE-2026-69370](#cve-2026-69370) | Visual Studio Code | High | 8.8 | 0.88% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69370) (authoritative) |
 | [CVE-2026-70049](#cve-2026-70049) | Configuration Manager | High | 8.0 | 2.66% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70049) (authoritative) |
 | [CVE-2026-109480](#cve-2026-109480) | Profile Data Roaming Service | Critical | 9.6 | 1.07% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109480) (authoritative) |
+| [CVE-2026-69515](#cve-2026-69515) | Azure Portal | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515) (authoritative) |
+| [CVE-2026-133300](#cve-2026-133300) | Azure Center for SAP Solutions | Critical | 10.0 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300) (authoritative) |
+| [CVE-2026-118743](#cve-2026-118743) | Copilot | Critical | 9.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743) (authoritative) |
 
 
 ## By product
@@ -330,3 +384,30 @@ Affected products:
 - Profile Data Roaming Service
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-109480
+
+## CVE-2026-69515
+
+CVE-2026-69515 is an elevation of privilege vulnerability in Azure Portal caused by improper input validation, allowing an authorized attacker to escalate their privileges over a network.
+
+Affected products:
+- Azure Portal
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515
+
+## CVE-2026-133300
+
+Microsoft has disclosed a Remote Code Execution (RCE) vulnerability in Azure Center for SAP Solutions (CVE-2026-133300) resulting from incorrect authorization. An unauthorized attacker could leverage this flaw to execute arbitrary code over a network environment.
+
+Affected products:
+- Azure Center for SAP Solutions
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300
+
+## CVE-2026-118743
+
+Microsoft Copilot contains a server-side request forgery (SSRF) vulnerability that allows an authorized attacker to achieve privilege escalation over a network.
+
+Affected products:
+- Copilot
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743
