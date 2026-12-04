@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--73175033-cec0-5c8f-86ff-b5f01f45a5fc",
+  "id": "bundle--f081a139-f9ba-5a47-a989-fb18e78c6b09",
   "objects": [
     {
       "type": "attack-pattern",
@@ -123226,6 +123226,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--f67d9098-6293-5153-92ee-ef30a365946b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
+      "target_ref": "vulnerability--066b0bf4-17f5-5315-8379-6a5f5657c0f9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--f67dfa5c-705b-5888-81e2-67ee7a8442ec",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-15T15:24:53.000Z",
@@ -202454,6 +202465,50 @@
       },
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_epss_max": 0.01727,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--54738cbf-3195-54be-a0ea-97b62a012de9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T04:53:44.000Z",
+      "modified": "2026-12-04T04:53:44.000Z",
+      "name": "Linux kernel: virtio-blk incorrect zone append sector reporting (CVE-2026-143296)",
+      "description": "## Overview\n\nA vulnerability exists in the Linux kernel virtio-blk driver where the batched completion path, used during I/O polling, fails to update the sector information for zone append operations. When a zone append is completed via the batched path (e.g., when utilizing io_uring IORING_SETUP_IOPOLL), the driver fails to record the device-reported sector, instead retaining the original submission-time sector. This results in the filesystem or application mapping data to an incorrect Logical Block Address (LBA).\n\n## Impact\n\nThe defect leads to incorrect data placement within the filesystem. Because the kernel maps the inode using the stale, incorrect sector rather than the physical write pointer, file extents can become aliased. This can result in data loss for the affected write and potential corruption where subsequent file operations read the incorrect data from the affected zone-start area. The vulnerability requires local access and write permissions to the targeted file.\n\n## Recommendation\n\n- Identify systems running Linux kernel versions that utilize virtio-blk with zone-append and batched I/O polling (e.g., using io_uring and O_DIRECT).\n- Monitor vendor security bulletins for the official backported fixes corresponding to your distribution's kernel version. The fix involves moving the sector update logic into a helper function accessible by both the standard and batched completion paths.\n- Given the complexity of backported kernel fixes, prioritize updating to kernels explicitly patched by your distribution maintainer for CVE-2026-143296.\n\n## Source-listed unaffected kernel releases\n\n- CVE-2026-143296: Linux 6.12.120 through 6.12.* is listed as unaffected.\n- CVE-2026-143296: Linux 6.18.66 through 6.18.* is listed as unaffected.\n- CVE-2026-143296: Linux 7.3.7 through 7.3.* is listed as unaffected.\n",
+      "published": "2026-12-04T04:53:44.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
+        "vulnerability--066b0bf4-17f5-5315-8379-6a5f5657c0f9"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-linux-virtio-blk-zone-append-cve-2026-143296",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-virtio-blk-zone-append-cve-2026-143296/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-143296"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143296"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-linux-virtio-blk-zone-append-cve-2026-143296",
+      "x_craftedsignal_event_id": "brief-2026-12-04-linux-virtio-blk-zone-append-cve-2026-143296",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-virtio-blk-zone-append-cve-2026-143296/",
+      "x_craftedsignal_activity_at": "2026-12-04T04:53:44.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -391563,6 +391618,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-123122",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123122"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--066b0bf4-17f5-5315-8379-6a5f5657c0f9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-143296",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-143296",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143296"
         }
       ]
     },
