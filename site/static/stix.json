@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--88143265-7100-566d-9e6b-518fd0d88efe",
+  "id": "bundle--b085bcab-a345-5923-9d8f-d20a9add31a5",
   "objects": [
     {
       "type": "attack-pattern",
@@ -9737,6 +9737,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--039af814-fcf8-58fb-add1-cd4584f41fe9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e4feef49-9368-5583-b630-efb28f1be06b",
+      "target_ref": "vulnerability--28ba3127-2185-56e2-bfe8-4664a2f3606b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--039f8a22-0aad-50cb-90af-55fd9234a7e5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -11713,6 +11724,17 @@
       "relationship_type": "has",
       "source_ref": "software--5d1d7179-4d5b-58d4-be0f-b43fc1cd728c",
       "target_ref": "vulnerability--4d9ee3d6-5222-5c9e-82b2-08171615d89d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0743e84e-f061-58fe-a57e-667cd37f63f1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T20:47:55.000Z",
+      "modified": "2026-12-04T20:47:55.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--bf4ad5b6-899d-5356-a92a-1f5903e0c844",
+      "target_ref": "attack-pattern--fe1e140b-0e35-5f0d-a990-f0c9146cacb3"
     },
     {
       "type": "relationship",
@@ -298971,6 +298993,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--bf4ad5b6-899d-5356-a92a-1f5903e0c844",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T20:47:55.000Z",
+      "modified": "2026-12-04T20:47:55.000Z",
+      "name": "cnpmcore: Information disclosure in registry endpoints (CVE-2026-136181)",
+      "description": "## Overview\ncnpmcore versions 3.46.0 through 3.84.2 and 4.0.0 through 4.37.2 contain an information disclosure vulnerability (CVE-2026-136181). The vulnerability stems from the lack of `AdminAccess` middleware on the `/-/registry` and `/-/registry/:id` endpoints, allowing unauthenticated remote attackers to retrieve upstream registry `authTokens`.\n\n## Impact\nAttackers who successfully retrieve these tokens can replay them as Bearer credentials against upstream registries. This allows unauthorized parties to perform actions including the enumeration, downloading, or publication of packages to the upstream registry.\n\n## Recommendation\n- Upgrade cnpmcore to version 3.84.3 or later for the 3.x branch, or version 4.37.3 or later for the 4.x branch.\n- Audit upstream registry logs for unauthorized access or suspicious package activity originating from the compromised registry's credentials.\n- Rotate credentials for all upstream registries if a breach is suspected.",
+      "published": "2026-12-04T20:47:55.000Z",
+      "object_refs": [
+        "attack-pattern--fe1e140b-0e35-5f0d-a990-f0c9146cacb3",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--e4feef49-9368-5583-b630-efb28f1be06b",
+        "vulnerability--28ba3127-2185-56e2-bfe8-4664a2f3606b"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-cnpmcore-token-disclosure-cve-2026-136181",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-cnpmcore-token-disclosure-cve-2026-136181/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-136181"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136181"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-cnpmcore-token-disclosure-cve-2026-136181",
+      "x_craftedsignal_event_id": "brief-2026-12-04-cnpmcore-token-disclosure-cve-2026-136181",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-cnpmcore-token-disclosure-cve-2026-136181/",
+      "x_craftedsignal_activity_at": "2026-12-04T20:47:55.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.0092,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--bf56a026-0bad-56b3-8d9a-404c07ae146a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-09T21:58:20.000Z",
@@ -390188,6 +390256,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--e4feef49-9368-5583-b630-efb28f1be06b",
+      "name": "cnpmcore (3.46.0 \u003c= version \u003c 3.84.3, 4.0.0 \u003c= version \u003c 4.37.3)",
+      "vendor": "cnpm"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--e507adc4-b681-524d-9672-694de636678e",
       "name": "Red Hat build of Apache Camel 3.20.7 for Spring Boot",
       "vendor": "Red Hat"
@@ -406638,6 +406713,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-135266",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135266"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--28ba3127-2185-56e2-bfe8-4664a2f3606b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-136181",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-136181",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136181"
         }
       ]
     },
