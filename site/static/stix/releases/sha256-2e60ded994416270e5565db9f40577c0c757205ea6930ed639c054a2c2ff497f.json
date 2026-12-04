@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--5354a929-3266-5610-8a27-8ef3171ac413",
+  "id": "bundle--34356655-45f1-5022-b9a3-1bf134b932f3",
   "objects": [
     {
       "type": "attack-pattern",
@@ -54778,6 +54778,17 @@
       "relationship_type": "has",
       "source_ref": "software--4f0b9ade-7090-5267-ac6b-d6dc318b8d12",
       "target_ref": "vulnerability--a862e26d-abb8-51ae-8cda-4998d4e36807"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--63806956-47a0-506c-a68d-78c18dbca181",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--83f83450-5c74-5478-9f43-a5ff17ff18b9",
+      "target_ref": "vulnerability--8e4ed921-fbd9-5042-9b11-f50b83f54da9"
     },
     {
       "type": "relationship",
@@ -344633,6 +344644,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--f28d7363-04e6-5b4e-86b6-34e5185e43c2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-04T20:40:05.000Z",
+      "modified": "2026-12-04T20:40:05.000Z",
+      "name": "Weblate: Account takeover via Unicode email mismatch (CVE-2026-134838)",
+      "description": "## Overview\nWeblate versions prior to 2026.11 contain an account takeover vulnerability in the `reset_password` view. An unauthenticated attacker can reset a victim's password by abusing case-insensitive Unicode email matching, such as using variants like a dotless 'i'. When an attacker provides such a lookalike mailbox, the system sends the password reset link to the attacker-controlled address instead of the victim's intended mailbox.\n\n## Impact\nAn unauthenticated attacker can reset victim passwords, resulting in unauthorized account access.\n\n## Recommendation\nUpgrade to Weblate 2026.11 or later to remediate the vulnerability.",
+      "published": "2026-12-04T20:40:05.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--83f83450-5c74-5478-9f43-a5ff17ff18b9",
+        "vulnerability--8e4ed921-fbd9-5042-9b11-f50b83f54da9"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-04-weblate-account-takeover-cve-2026-134838",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-weblate-account-takeover-cve-2026-134838/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-134838"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134838"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-04-weblate-account-takeover-cve-2026-134838",
+      "x_craftedsignal_event_id": "brief-2026-12-04-weblate-account-takeover-cve-2026-134838",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-weblate-account-takeover-cve-2026-134838/",
+      "x_craftedsignal_activity_at": "2026-12-04T20:40:05.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.4,
+      "x_craftedsignal_epss_max": 0.01074,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--f292e610-9c78-5f8a-b96d-ddc870b1c95d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T16:53:21.000Z",
@@ -375595,6 +375651,13 @@
       "id": "software--83e913ea-0088-59f0-8b21-36af941e389b",
       "name": "ESP-IDF (\u003e= 5.5.0, \u003c 5.5.6)",
       "vendor": "Espressif"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--83f83450-5c74-5478-9f43-a5ff17ff18b9",
+      "name": "Weblate (\u003c 2026.11)",
+      "vendor": "Weblate"
     },
     {
       "type": "software",
@@ -437625,6 +437688,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-131215",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131215"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--8e4ed921-fbd9-5042-9b11-f50b83f54da9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-134838",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-134838",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134838"
         }
       ]
     },
