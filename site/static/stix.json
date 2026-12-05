@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--3fe9f63e-762e-5c49-94a7-1b0ad9f5b46c",
+  "id": "bundle--f303a29d-6dd5-5165-85f3-6a8b31b00d57",
   "objects": [
     {
       "type": "attack-pattern",
@@ -20709,6 +20709,17 @@
       "relationship_type": "has",
       "source_ref": "software--57830612-9d97-57a3-a479-36e05a779f0b",
       "target_ref": "vulnerability--7f7a5d9c-e8bd-5f9c-a532-de333882b839"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1999cc4f-8ac1-52b9-85dc-cf41b2b06f6f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--437f8357-1c3e-58d5-a2bd-a38fc6336eed",
+      "target_ref": "vulnerability--a066acac-bb22-5d96-895a-06a3b5c7f096"
     },
     {
       "type": "relationship",
@@ -72919,6 +72930,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--89d79f37-dbad-5f77-a8ba-26295ade6d69",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T02:13:53.000Z",
+      "modified": "2026-12-05T02:13:53.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--78e4a9e9-f122-5a5d-8c34-eae668571e50",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--89ddb5ae-2995-57d3-892f-44e07a64938e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T10:18:27.000Z",
@@ -75093,6 +75115,17 @@
       "relationship_type": "has",
       "source_ref": "software--0c44b798-e95d-5c3d-a2ef-fd5a79d70c34",
       "target_ref": "vulnerability--21673c79-0b7a-50a0-a495-fab153ce2927"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8e915081-3108-5963-895e-e05dbe2f584c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--bb96192b-a6de-5dcc-9608-566566ff50a1",
+      "target_ref": "vulnerability--a066acac-bb22-5d96-895a-06a3b5c7f096"
     },
     {
       "type": "relationship",
@@ -85125,6 +85158,17 @@
       "relationship_type": "has",
       "source_ref": "software--6673cabb-e544-50e0-840b-fc80cf57c856",
       "target_ref": "vulnerability--2408cb52-6fb0-5b0d-b8fd-55225589e8c3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a3bbed08-1b2c-5fad-a0dc-b15b4a2df42b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--65259050-f1f6-53ad-ad1e-6125332e2d01",
+      "target_ref": "vulnerability--a066acac-bb22-5d96-895a-06a3b5c7f096"
     },
     {
       "type": "relationship",
@@ -101218,6 +101262,17 @@
       "relationship_type": "has",
       "source_ref": "software--b5ec34b1-d3d0-5136-8003-5933575bcf38",
       "target_ref": "vulnerability--1a5d8772-87da-5f55-ae3a-7165b1e20004"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c53b96fc-eb65-5d49-9845-e35864458e0a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T02:13:53.000Z",
+      "modified": "2026-12-05T02:13:53.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--78e4a9e9-f122-5a5d-8c34-eae668571e50",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -234427,6 +234482,65 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--78e4a9e9-f122-5a5d-8c34-eae668571e50",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T02:13:53.000Z",
+      "modified": "2026-12-05T02:13:53.000Z",
+      "name": "ZoneMinder: Authenticated OS Command Injection (CVE-2026-30971)",
+      "description": "## Overview\nZoneMinder is susceptible to an OS command injection vulnerability (CVE-2026-30971) due to improper input validation in the Device field of Local-type monitors. An authenticated attacker with sufficient privileges to create or edit a monitor can inject shell metacharacters that are processed by the application's PHP and Perl control paths, resulting in remote code execution with web-server privileges.\n\n## Attack Chain\n1. Authenticate to the ZoneMinder web interface.\n2. Request an API token via `/api/host/login.json`.\n3. Create a Local-type monitor via `POST /api/monitors.json` containing the malicious payload in the `Device` parameter.\n4. Trigger the vulnerability by updating the monitor's `Function` to `Modect` via `POST /api/monitors/{id}.json`.\n5. The application processes the tainted `Device` field during the start of the capture process.\n6. Arbitrary commands execute with the privileges of the web-server user.\n\n## Recommendation\n- Upgrade ZoneMinder to version 1.36.40, 1.38.2, 1.39.2, or later.\n- If patching is not immediately feasible, restrict monitor management permissions to trusted users only and isolate the ZoneMinder instance via network segmentation.\n- Audit existing monitors to ensure the Device field follows expected path patterns (starting with `/dev/`).",
+      "published": "2026-12-05T02:13:53.000Z",
+      "labels": [
+        "command-injection",
+        "cve",
+        "rce",
+        "web-application"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--437f8357-1c3e-58d5-a2bd-a38fc6336eed",
+        "software--65259050-f1f6-53ad-ad1e-6125332e2d01",
+        "software--bb96192b-a6de-5dcc-9608-566566ff50a1",
+        "vulnerability--a066acac-bb22-5d96-895a-06a3b5c7f096"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-05-zoneminder-rce-cve-2026-30971",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-zoneminder-rce-cve-2026-30971/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-30971"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-30971"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=0F1E8CE0-8794-5EC5-A892-58F880CEABDF\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-05-zoneminder-rce-cve-2026-30971",
+      "x_craftedsignal_event_id": "brief-2026-12-05-zoneminder-rce-cve-2026-30971",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-zoneminder-rce-cve-2026-30971/",
+      "x_craftedsignal_activity_at": "2026-12-05T02:13:53.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01065,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--78f17fd6-63ce-54ba-b5f3-6594f09808cb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-13T16:34:23.000Z",
@@ -282571,7 +282685,7 @@
       "id": "report--acfef41c-8632-5474-bd24-89f03cdc59ef",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T22:26:37.000Z",
-      "modified": "2026-12-03T22:26:37.000Z",
+      "modified": "2026-12-05T02:14:26.000Z",
       "name": "Vue I18n: Prototype pollution vulnerability (CVE-2026-144409)",
       "description": "## Overview\nVue I18n is an internationalization plugin for Vue.js. In versions 7.0.0 through 11.4.13 and 12.0.0-alpha.1 through 12.0.0-alpha.4, the library fails to sanitize locale names used in merge and setter APIs, allowing them to be overridden via properties inherited from Object.prototype. An attacker can leverage the special double-underscore proto accessor to write into Object.prototype or replace the prototype of shared message/format containers. This vulnerability is fixed in versions 11.4.14 and 12.0.0-alpha.5.\n\n## Impact\nSuccessful exploitation can lead to prototype pollution, potentially resulting in denial of service, modification of built-in application behavior, bypass of security checks, or stronger effects via gadget-dependent code execution if an application passes untrusted user input to these locale-keyed functions.\n\n## Recommendation\n- Upgrade to Vue I18n version 11.4.14 or later for the 11.x branch.\n- Upgrade to Vue I18n version 12.0.0-alpha.5 or later for the 12.0.0-alpha branch.\n- Audit applications for instances where untrusted user input is passed as a locale value or used as a key in locale-indexed resource objects.",
       "published": "2026-12-03T22:26:37.000Z",
@@ -282594,14 +282708,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144409"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=865970F1-D3CB-52D4-8861-4493377B4C1A\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-03-vue-i18n-prototype-pollution-cve-2026-144409",
       "x_craftedsignal_event_id": "brief-2026-12-03-vue-i18n-prototype-pollution-cve-2026-144409",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-vue-i18n-prototype-pollution-cve-2026-144409/",
-      "x_craftedsignal_activity_at": "2026-12-03T22:26:37.000Z",
+      "x_craftedsignal_activity_at": "2026-12-05T02:14:26.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -366163,6 +366281,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--437f8357-1c3e-58d5-a2bd-a38fc6336eed",
+      "name": "ZoneMinder (\u003c 1.36.40)",
+      "vendor": "ZoneMinder"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--43844409-0d1c-585c-a302-0e99a92edb42",
       "name": "Red Hat Enterprise Linux 9.0"
     },
@@ -371092,6 +371217,13 @@
       "id": "software--65229209-6003-5882-ac0e-0e1abf0d9217",
       "name": "Jenkins Warnings Plugin (\u003e= 13.10251.va_452d3553728, \u003c= 13.10365.v85cd7a_c8110b_)",
       "vendor": "Jenkins Project"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--65259050-f1f6-53ad-ad1e-6125332e2d01",
+      "name": "ZoneMinder (\u003e= 1.39.0, \u003c 1.39.2)",
+      "vendor": "ZoneMinder"
     },
     {
       "type": "software",
@@ -383353,6 +383485,13 @@
       "id": "software--bb7aacd3-10d8-5d11-a006-b69dbbc38fb9",
       "name": "mpp (\u003e= 0.3.0, \u003c 0.6.3)",
       "vendor": "ZenHive"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--bb96192b-a6de-5dcc-9608-566566ff50a1",
+      "name": "ZoneMinder (\u003e= 1.38.0, \u003c 1.38.2)",
+      "vendor": "ZoneMinder"
     },
     {
       "type": "software",
@@ -443145,6 +443284,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-101218",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101218"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--a066acac-bb22-5d96-895a-06a3b5c7f096",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-30971",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-30971",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-30971"
         }
       ]
     },
