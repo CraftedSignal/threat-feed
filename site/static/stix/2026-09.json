@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--c64819ab-e1a2-5c63-85c7-cb4f82083af8",
+  "id": "bundle--6b3bbeab-3717-5bf9-b473-bb372fe9afb2",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1359,22 +1359,6 @@
           "source_name": "mitre-attack",
           "external_id": "T1202",
           "url": "https://attack.mitre.org/techniques/T1202"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--7c46b9d0-e088-590a-8734-3aa395dfed0d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Input Capture",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1056",
-          "url": "https://attack.mitre.org/techniques/T1056"
         }
       ]
     },
@@ -17522,17 +17506,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--615acc22-2469-5b49-82ef-d7e880947130",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T22:54:20.000Z",
-      "modified": "2026-09-06T22:54:20.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--2e4ced86-7d09-5b58-aa36-9b8ab369181e",
-      "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--6168c53b-4c7e-5872-9811-170ad7e68600",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-10T23:13:47.000Z",
@@ -19084,17 +19057,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--6d9fd1ad-1b89-5496-b1c6-4a05d633cec0",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T22:41:20.000Z",
-      "modified": "2026-09-06T22:41:20.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--1fcd7179-862c-5961-867c-31ff79a179f7",
-      "target_ref": "attack-pattern--7c46b9d0-e088-590a-8734-3aa395dfed0d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--6dbb2e65-95de-523f-ad42-4a08feb8dfe5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T19:48:33.000Z",
@@ -19744,17 +19706,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--7190048d-c5b4-520d-ab6b-69ebd1932a34",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T22:41:29.000Z",
-      "modified": "2026-09-06T22:41:29.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--d243926c-5112-515b-97fc-aac06243e249",
-      "target_ref": "attack-pattern--fef861e9-3ac4-50b1-aa1a-3ff772ca094e"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--71b67c39-1e22-5aa1-ad84-3d467479d6bf",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-11T09:12:39.000Z",
@@ -20147,17 +20098,6 @@
       "relationship_type": "uses",
       "source_ref": "report--5f66eb42-ea88-5077-86cd-b6f25582f5b0",
       "target_ref": "attack-pattern--da9f21b3-a4eb-5207-a56d-5c817f7f9765"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--74659de1-c479-5b0c-9b96-1a07e826b869",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--96c86e9c-09fd-52b8-99bc-2d8ceda94df5",
-      "target_ref": "vulnerability--093957e8-8113-50f7-bae7-39a8c0a76f5e"
     },
     {
       "type": "relationship",
@@ -21665,17 +21605,6 @@
       "relationship_type": "has",
       "source_ref": "software--8fd3df26-6ee5-5114-be10-2b3c78527a18",
       "target_ref": "vulnerability--2b9cee66-a361-56c7-884c-5e01f014ded2"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--7f6c4ed4-3463-552e-b7ee-682b28d6abf0",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T22:41:29.000Z",
-      "modified": "2026-09-06T22:41:29.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--d243926c-5112-515b-97fc-aac06243e249",
-      "target_ref": "attack-pattern--5817493e-ef12-5a84-adbd-e6ff66112ecd"
     },
     {
       "type": "relationship",
@@ -24155,17 +24084,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--91535af7-c62e-59ff-b66b-d662fa0b3f58",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T22:54:20.000Z",
-      "modified": "2026-09-06T22:54:20.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--2e4ced86-7d09-5b58-aa36-9b8ab369181e",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--91c146e3-3efa-59a3-881e-7137c9fcacbc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -25009,17 +24927,6 @@
       "relationship_type": "has",
       "source_ref": "software--70d64406-91ab-5ff4-a4ef-3b33b7e8c961",
       "target_ref": "vulnerability--bcb042d7-22f6-56ca-9896-eda920074067"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--977585a8-f34d-5c84-bd13-b271fb0576c5",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--96c86e9c-09fd-52b8-99bc-2d8ceda94df5",
-      "target_ref": "vulnerability--c0382344-9fb2-53cd-a789-e16af7bf0ac2"
     },
     {
       "type": "relationship",
@@ -33472,17 +33379,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--d52ca6ba-bb3c-577e-883d-41f5f58e9f62",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--10d92f73-8f68-5d0c-81db-df1f19e85e2d",
-      "target_ref": "vulnerability--3f7a7a7f-58e9-5e7a-9653-47e0ad24c87f"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--d5328316-1b39-5b3a-81df-91bf9370f809",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-17T19:05:59.000Z",
@@ -35393,17 +35289,6 @@
       "relationship_type": "has",
       "source_ref": "software--9408acc8-f167-5396-9aac-6a0868a780ac",
       "target_ref": "vulnerability--f7b2741e-63f9-5090-a043-1e63a12eff1d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--df830e32-2a6c-5fc6-9751-9fa54be38116",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T22:41:20.000Z",
-      "modified": "2026-09-06T22:41:20.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--1fcd7179-862c-5961-867c-31ff79a179f7",
-      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -46647,41 +46532,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--1fcd7179-862c-5961-867c-31ff79a179f7",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T22:41:20.000Z",
-      "modified": "2026-09-06T22:41:20.000Z",
-      "name": "Abuse of osascript for Deceptive UI Prompts on macOS",
-      "description": "## Overview\n\nAdversaries are leveraging the native macOS osascript utility to conduct social engineering campaigns by displaying fake system alerts and credential-harvesting dialogs. By executing AppleScript commands through osascript, attackers can create professional-looking pop-up windows that mimic legitimate macOS system messages or security update notifications. These prompts use deceptive keywords such as \"authentication,\" \"security update,\" \"system error,\" and \"password\" to create a sense of urgency, pressuring the user to enter sensitive information or credentials. This technique is a documented method for credential theft and potential privilege escalation, as users may be tricked into performing actions that grant the attacker unauthorized access or elevated permissions. Defenders should monitor for suspicious command-line arguments passed to osascript that match these UI-centric patterns.\n\n## Impact\n\nThe abuse of osascript for deceptive prompts allows adversaries to bypass traditional defenses by manipulating the end-user rather than exploiting software vulnerabilities. If successful, this can lead to the harvesting of plaintext credentials, unauthorized MFA tokens, or user-approved execution of malicious payloads, potentially resulting in full compromise of the local macOS endpoint.\n\n## Recommendation\n\n- Deploy process-level monitoring on macOS endpoints to capture the full command line of all osascript executions.\n- Implement the detection rule below in your SIEM to flag suspicious osascript command arguments.\n- Review the parent process and the identity of the user executing osascript to differentiate between malicious social engineering and legitimate administrative or MDM-driven alerts.\n- Integrate osquery telemetry with the organization's security data models to provide consistent visibility into process-creation events across macOS assets.\n",
-      "published": "2026-09-06T22:41:20.000Z",
-      "object_refs": [
-        "attack-pattern--7c46b9d0-e088-590a-8734-3aa395dfed0d",
-        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-macos-osascript-spoofing",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-macos-osascript-spoofing/"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-macos-osascript-spoofing",
-      "x_craftedsignal_event_id": "brief-2026-09-macos-osascript-spoofing",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-macos-osascript-spoofing/",
-      "x_craftedsignal_activity_at": "2026-09-06T22:41:20.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--1fe03c1f-c9dd-55db-839f-4b1c08420f7e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T19:46:39.000Z",
@@ -49122,59 +48972,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--2e4ced86-7d09-5b58-aa36-9b8ab369181e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T22:54:20.000Z",
-      "modified": "2026-09-06T22:54:20.000Z",
-      "name": "MediaWiki Remote Code Execution via PHP Deserialization",
-      "description": "## Overview\n\nCVE-2026-58025 is a critical deserialization vulnerability in MediaWiki affecting versions prior to 1.43.9, 1.44.6, 1.45.4, and 1.46.0. The vulnerability resides in the `LogEntryBase::extractParams()` method, which improperly calls PHP's `unserialize()` function on user-controlled `log_params` data without implementing class restrictions. An attacker possessing 'import' or 'importupload' privileges (typically members of the 'sysop' group) can supply a crafted XML file containing serialized PHP objects via the `Special:Import` interface. When MediaWiki processes these log items, it triggers the instantiation of malicious objects, enabling a gadget chain that leads to remote code execution. This issue, tracked under Phabricator T422244, also necessitated a fix for a related information disclosure/injection vulnerability, CVE-2026-58037, regarding raw HTML parameter formatting in log entries. Organizations should immediately update to the patched versions released by the Wikimedia Foundation.\n\n## Attack Chain\n\n1. Attacker authenticates to a MediaWiki instance with an account holding 'import' or 'importupload' privileges.\n2. Attacker generates a malicious XML export file containing a crafted `\u0026lt;params\u003e` field within a `\u0026lt;logitem\u003e` element.\n3. The `\u0026lt;params\u003e` field contains a serialized PHP object payload designed to trigger a known gadget chain.\n4. Attacker uploads the malicious XML file via the `Special:Import` endpoint (POST `/wiki/Special:Import`).\n5. MediaWiki `WikiImporter` processes the XML and stores the malicious `log_params` payload into the database via `WikiRevision::importLogItem`.\n6. Subsequent access to the log entry (e.g., via `RecentChange::parseParams` or database log reading) triggers `LogEntryBase::extractParams`.\n7. The application executes `unserialize()` on the malicious blob without class validation.\n8. PHP instantiates the malicious object, executing the gadget chain and achieving remote code execution as the web server user.\n\n## Impact\n\nSuccessful exploitation allows for full remote code execution on the underlying server, granting attackers the ability to compromise the MediaWiki application, access sensitive database content, or pivot further into the internal network. Given the high privileges required for the attack (sysop access), the vulnerability provides an escalation path for already-authenticated administrative users to take complete control of the web server.\n\n## Recommendation\n\nPrioritize patching MediaWiki instances to versions 1.43.9, 1.44.6, 1.45.4, or 1.46.0 immediately. If patching is not immediately feasible, restrict access to `Special:Import` or revoke 'import' and 'importupload' permissions from non-essential accounts. Enable rigorous monitoring of web server logs for POST requests to `Special:Import` from non-administrative or anomalous user sessions.\n",
-      "published": "2026-09-06T22:54:20.000Z",
-      "labels": [
-        "deserialization",
-        "mediawiki",
-        "remote-code-execution"
-      ],
-      "object_refs": [
-        "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--96c86e9c-09fd-52b8-99bc-2d8ceda94df5",
-        "vulnerability--093957e8-8113-50f7-bae7-39a8c0a76f5e",
-        "vulnerability--c0382344-9fb2-53cd-a789-e16af7bf0ac2"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-mediawiki-rce",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-mediawiki-rce/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/wikimedia/mediawiki/commit/60f154d4618063ac4d5832285fc246b8fcd7c72c"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://phabricator.wikimedia.org/T422244"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-09-mediawiki-rce",
-      "x_craftedsignal_event_id": "brief-2026-09-mediawiki-rce",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-mediawiki-rce/",
-      "x_craftedsignal_activity_at": "2026-09-06T22:54:20.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.00503,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -82177,7 +81974,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.81695,
+      "x_craftedsignal_epss_max": 0.86352,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -83474,62 +83271,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.6,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--d243926c-5112-515b-97fc-aac06243e249",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T22:41:29.000Z",
-      "modified": "2026-09-06T22:41:29.000Z",
-      "name": "Detection of Renaming Windows Built-in Accounts",
-      "description": "## Overview\n\nAttackers often rename Windows built-in accounts, such as Administrator, Guest, or krbtgt, to evade detection mechanisms that specifically alert on these well-known account names. By changing the account name while retaining the underlying Security Identifier (SID) associated with reserved RIDs (500-504), an attacker can maintain full system privileges and persistence while blending in with legitimate user account naming conventions. This behavior is highly irregular in standard production environments and is often indicative of malicious activity, including persistence establishment, privilege escalation, or attempts to bypass security-information-and-event-management (SIEM) alerts that flag specific, hardcoded account names. Defenders must monitor Windows Security Event ID 4781 to detect these unauthorized modifications, which may also be associated with broader exploitation efforts such as CVE-2026-47301.\n\n## Attack Chain\n\n1. Attacker gains administrative access to a Windows host.\n2. Attacker enumerates built-in accounts to identify the RID-500 Administrator or other high-privileged targets.\n3. Attacker uses the net user command or administrative interfaces to rename the account.\n4. The operating system generates Event ID 4781 to record the account name change.\n5. Attacker proceeds to perform post-exploitation tasks, such as credential dumping or lateral movement, under the renamed account context.\n6. Attacker leverages the modified account to maintain persistent access that evades static account-name-based detection rules.\n\n## Impact\n\nRenaming built-in accounts allows attackers to persist undetected in an environment with elevated privileges. This technique can lead to complete host compromise, unauthorized access to sensitive data, and the ability to conduct further malicious actions across the network while circumventing traditional monitoring that triggers on standard names like 'Administrator'.\n\n## Recommendation\n\n- Deploy the provided Sigma rule to monitor Windows Security logs for Event ID 4781.\n- Implement a process to validate any renaming of built-in accounts against authorized change control windows.\n- Investigate any Event ID 4781 that involves accounts with SIDs ending in -500, -501, -502, -503, or -504.\n- Patch systems against CVE-2026-47301 if relevant to the environment, as this technique is frequently observed in post-exploitation scenarios following broader system compromise.\n",
-      "published": "2026-09-06T22:41:29.000Z",
-      "labels": [
-        "defense-evasion",
-        "persistence",
-        "windows"
-      ],
-      "object_refs": [
-        "attack-pattern--5817493e-ef12-5a84-adbd-e6ff66112ecd",
-        "attack-pattern--fef861e9-3ac4-50b1-aa1a-3ff772ca094e",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--10d92f73-8f68-5d0c-81db-df1f19e85e2d",
-        "vulnerability--3f7a7a7f-58e9-5e7a-9653-47e0ad24c87f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-windows-builtin-rename",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-windows-builtin-rename/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://attack.mitre.org/techniques/T1078/003/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4781"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-47301"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-windows-builtin-rename",
-      "x_craftedsignal_event_id": "brief-2026-09-windows-builtin-rename",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-windows-builtin-rename/",
-      "x_craftedsignal_activity_at": "2026-09-06T22:41:29.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.00964,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -91605,7 +91346,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.28048,
+      "x_craftedsignal_epss_max": 0.34676,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -100475,13 +100216,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--96c86e9c-09fd-52b8-99bc-2d8ceda94df5",
-      "name": "MediaWiki (\u003c 1.43.9, \u003c 1.44.6, \u003c 1.45.4, \u003c 1.46.0)",
-      "vendor": "Wikimedia"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--96cd8259-eba0-5589-b0ad-f7474b09633e",
       "name": "Secure Firewall Adaptive Security Appliance",
       "vendor": "Cisco"
@@ -105340,22 +105074,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--093957e8-8113-50f7-bae7-39a8c0a76f5e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-58025",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-58025",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58025"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--094c11f1-7736-5e5a-ac5a-4377e875f66d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -108806,22 +108524,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-6223",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-6223"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--3f7a7a7f-58e9-5e7a-9653-47e0ad24c87f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-47301",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-47301",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47301"
         }
       ]
     },
@@ -116934,22 +116636,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-83031",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83031"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--c0382344-9fb2-53cd-a789-e16af7bf0ac2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-58037",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-58037",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58037"
         }
       ]
     },
