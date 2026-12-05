@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--65b2c312-274c-5805-8f79-19eebb54e3eb",
+  "id": "bundle--f4240fe9-ddad-542d-87ac-2940dd5b2ea9",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2941,6 +2941,17 @@
       "relationship_type": "has",
       "source_ref": "software--c3e94dc4-9bae-59c6-a3d3-95c2c7de9ca6",
       "target_ref": "vulnerability--770834bb-bee1-5ba8-b742-ff2cc839cb4d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--115b25d5-7b18-592a-8e2e-d53b01955791",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T07:28:21.000Z",
+      "modified": "2026-12-05T07:28:21.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--f2bff338-c502-5c1f-9af8-4d6494b8146f",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -6923,6 +6934,17 @@
       "relationship_type": "has",
       "source_ref": "software--0e305c83-99ee-5c55-b886-fb4b4bda4d42",
       "target_ref": "vulnerability--7511a090-04d7-5b6a-8c00-13d05411d906"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3d075205-a5e6-5527-a0f7-08b8ba6eac16",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--df7631b2-3fb6-5f62-a11a-7310600bc791",
+      "target_ref": "vulnerability--48510b78-2e4d-58df-a43b-24766e266f9f"
     },
     {
       "type": "relationship",
@@ -64080,6 +64102,57 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--f2bff338-c502-5c1f-9af8-4d6494b8146f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T07:28:21.000Z",
+      "modified": "2026-12-05T07:28:21.000Z",
+      "name": "Authentication Bypass in Kunbus Revolution Pi webstatus",
+      "description": "## Overview\nKunbus Revolution Pi webstatus versions 2.4.5 and earlier are vulnerable to an authentication bypass. An unauthorized remote attacker can exploit an incorrect type conversion in the software to bypass authentication, potentially leading to full compromise of the device.\n\n## Impact\nSuccessful exploitation allows an unauthorized remote attacker to bypass authentication and achieve full compromise of the device.\n\n## Recommendation\nThe provided CVE source indicates that remediation information is currently unknown. Users are advised to monitor for official updates from Kunbus and restrict network access to the web interface as a precautionary measure.",
+      "published": "2026-12-05T07:28:21.000Z",
+      "labels": [
+        "cve",
+        "ot",
+        "vulnerability"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--df7631b2-3fb6-5f62-a11a-7310600bc791",
+        "vulnerability--48510b78-2e4d-58df-a43b-24766e266f9f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-05-revpi-auth-bypass-cve-2025-41646",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-revpi-auth-bypass-cve-2025-41646/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2025-41646"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GREENFORCENETWORKS-CVE-2025-41646---CRITICAL-AUTHENTICATION-BYPASS-\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-05-revpi-auth-bypass-cve-2025-41646",
+      "x_craftedsignal_event_id": "brief-2026-12-05-revpi-auth-bypass-cve-2025-41646",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-revpi-auth-bypass-cve-2025-41646/",
+      "x_craftedsignal_activity_at": "2026-12-05T07:28:21.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.5122,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--f3206475-5301-5dd1-85ad-958983185662",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T20:15:57.000Z",
@@ -73159,6 +73232,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--df7631b2-3fb6-5f62-a11a-7310600bc791",
+      "name": "Revolution Pi webstatus (\u003e= 0.0.0, \u003c= 2.4.5)",
+      "vendor": "Kunbus"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--e00e0a46-568d-5cdb-9c8f-ffc7a74d7664",
       "name": "RSVP and Event Management (\u003c 2.7.19)"
     },
@@ -78560,6 +78640,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-91604",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91604"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--48510b78-2e4d-58df-a43b-24766e266f9f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2025-41646",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2025-41646",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-41646"
         }
       ]
     },
