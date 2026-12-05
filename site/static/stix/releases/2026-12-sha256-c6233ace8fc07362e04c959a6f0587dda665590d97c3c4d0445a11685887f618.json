@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--32fd5745-09c7-5bbb-b219-bf209aa85bf0",
+  "id": "bundle--7c516ad6-761e-5b39-969b-37e0fb8ad967",
   "objects": [
     {
       "type": "attack-pattern",
@@ -23870,7 +23870,7 @@
       "id": "relationship--f837d562-0a52-58b0-954f-ddefd147e615",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T20:28:41.000Z",
-      "modified": "2026-12-04T20:28:41.000Z",
+      "modified": "2026-12-05T12:29:41.000Z",
       "relationship_type": "uses",
       "source_ref": "report--c9582b66-4276-54d8-9954-1b2e278b6a09",
       "target_ref": "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a"
@@ -58074,7 +58074,7 @@
       "id": "report--c9582b66-4276-54d8-9954-1b2e278b6a09",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T20:28:41.000Z",
-      "modified": "2026-12-04T20:28:41.000Z",
+      "modified": "2026-12-05T12:29:41.000Z",
       "name": "osTicket: Unauthenticated stored cross-site scripting (CVE-2026-144337)",
       "description": "## Overview\nosTicket before 1.17.9 and 1.18.0 before 1.18.5 contains an unauthenticated stored cross-site scripting vulnerability. The flaw exists because User::fromVars() applies Format::htmldecode() after Format::sanitize(), allowing a double-encoded HTML payload in a To or Cc display name to bypass sanitization. The staff ticket preview (ticket-preview.tmpl.php) then renders the name via getName() without escaping.\n\n## Attack Chain\nAn attacker can send a crafted inbound email to execute arbitrary JavaScript in an administrator's session when the administrator previews the ticket.\n\n## Impact\nSuccessful exploitation allows an attacker to execute arbitrary JavaScript in an administrator's browser session, which can be used to read the CSRF token and create a persistent, attacker-controlled administrator account.\n\n## Recommendation\nUpgrade to version 1.17.9 or later, or 1.18.5 or later.",
       "published": "2026-12-04T20:28:41.000Z",
@@ -58098,14 +58098,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144337"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=C3A12105-A3EE-59C1-AECA-E2F6729B6EE4\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-04-osticket-xss-cve-2026-144337",
       "x_craftedsignal_event_id": "brief-2026-12-04-osticket-xss-cve-2026-144337",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-osticket-xss-cve-2026-144337/",
-      "x_craftedsignal_activity_at": "2026-12-04T20:28:41.000Z",
+      "x_craftedsignal_activity_at": "2026-12-05T12:29:41.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
