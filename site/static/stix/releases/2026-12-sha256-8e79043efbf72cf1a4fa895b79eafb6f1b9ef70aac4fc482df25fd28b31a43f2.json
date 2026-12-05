@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--f4240fe9-ddad-542d-87ac-2940dd5b2ea9",
+  "id": "bundle--ba2699da-56c9-5b56-b814-910032c7171b",
   "objects": [
     {
       "type": "attack-pattern",
@@ -23845,6 +23845,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--fbb4772b-42b0-5e27-b22d-487e9be5ea77",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T08:33:52.000Z",
+      "modified": "2026-12-05T08:33:52.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--7867fdb4-0a34-59e9-b0db-028ff36d7639",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--fbe2b284-47c7-5dc3-baab-b54d1cd25d2a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -23907,6 +23918,17 @@
       "relationship_type": "has",
       "source_ref": "software--709d4524-ae03-5c1b-907d-52d3407c824d",
       "target_ref": "vulnerability--9c72e24d-e63f-549f-bbca-661cd2790f14"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--fcfcf760-f139-5f2d-86eb-ebe87072a1ec",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e758653b-7c63-5e25-b66c-9ae10a22588b",
+      "target_ref": "vulnerability--3383a1b4-e2f3-5935-9b98-da36b2b597d5"
     },
     {
       "type": "relationship",
@@ -24239,6 +24261,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_epss_max": 0.01127,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -25089,6 +25112,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.01234,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -26713,6 +26737,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.0382,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -27931,6 +27956,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01841,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -28405,6 +28431,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01198,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -28537,6 +28564,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01108,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -29538,6 +29566,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01366,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -29894,6 +29923,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01523,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -30124,6 +30154,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.3,
+      "x_craftedsignal_epss_max": 0.01428,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -30863,6 +30894,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_epss_max": 0.01083,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -31990,6 +32022,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01324,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -33269,6 +33302,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.0104,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -33943,6 +33977,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_epss_max": 0.01174,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -37817,6 +37852,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01083,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -38096,6 +38132,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01272,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -40948,6 +40985,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.2,
+      "x_craftedsignal_epss_max": 0.01041,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -41756,6 +41794,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01048,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -42694,6 +42733,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.01234,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -43518,6 +43558,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--7867fdb4-0a34-59e9-b0db-028ff36d7639",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T08:33:52.000Z",
+      "modified": "2026-12-05T08:33:52.000Z",
+      "name": "SourceCodester Online Clothing Store SQL injection (CVE-2026-144912)",
+      "description": "## Overview\nSourceCodester Online Clothing Store version 1.0 contains a SQL injection vulnerability within the check.php file. An attacker can perform a remote attack by manipulating the hello parameter. Publicly available exploit code exists for this vulnerability.\n\n## Impact\nSuccessful exploitation allows an attacker to manipulate SQL queries, which can lead to unauthorized data access, modification, or potential database disruption.\n\n## Recommendation\n- Inventory all instances of SourceCodester Online Clothing Store.\n- Restrict access to the affected file check.php until a vendor patch is provided.\n- Review database access logs for suspicious input patterns involving the check.php script and the hello argument.",
+      "published": "2026-12-05T08:33:52.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--e758653b-7c63-5e25-b66c-9ae10a22588b",
+        "vulnerability--3383a1b4-e2f3-5935-9b98-da36b2b597d5"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-05-sourcecodester-clothing-sql-injection-cve-2026-144912",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-sourcecodester-clothing-sql-injection-cve-2026-144912/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144912"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144912"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-05-sourcecodester-clothing-sql-injection-cve-2026-144912",
+      "x_craftedsignal_event_id": "brief-2026-12-05-sourcecodester-clothing-sql-injection-cve-2026-144912",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-sourcecodester-clothing-sql-injection-cve-2026-144912/",
+      "x_craftedsignal_activity_at": "2026-12-05T08:33:52.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--78e02d3a-ba0b-5872-8a40-03bacbdfdac4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T05:01:31.000Z",
@@ -43840,6 +43925,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01214,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -48112,6 +48198,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01069,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -48968,6 +49055,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.03344,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -49156,6 +49244,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01033,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -51847,6 +51936,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01372,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -52922,6 +53012,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01273,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -53466,6 +53557,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01083,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -57608,6 +57700,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01023,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -62735,6 +62828,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01324,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -63094,6 +63188,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.069,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -63184,6 +63279,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01083,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -63550,6 +63646,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01043,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -73588,6 +73685,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--e758653b-7c63-5e25-b66c-9ae10a22588b",
+      "name": "Online Clothing Store (1.0)",
+      "vendor": "SourceCodester"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--e787af03-e381-5061-9e4a-37eabeae98e7",
       "name": "Hibernate ORM (7.0.0.Beta2 through 7.2.25.Final)",
       "vendor": "Hibernate"
@@ -77328,6 +77432,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-138703",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138703"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--3383a1b4-e2f3-5935-9b98-da36b2b597d5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-144912",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-144912",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144912"
         }
       ]
     },
