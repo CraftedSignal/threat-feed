@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--fd5610a7-8ce0-5158-a329-e78092add13e",
+  "id": "bundle--52d991a1-c866-5cb7-a5f4-62e1669660ad",
   "objects": [
     {
       "type": "attack-pattern",
@@ -8617,6 +8617,17 @@
       "relationship_type": "has",
       "source_ref": "software--63ca6728-ecf4-5eec-bc61-e8dcbf46c44c",
       "target_ref": "vulnerability--7eb56436-fb68-55c9-a583-d1a5e7f3476f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4aeaea13-dce3-543e-943a-cca3e7c8cb3a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T18:47:46.000Z",
+      "modified": "2026-12-05T18:47:46.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--3f3e8a03-9e20-5f5f-a72e-ff23e05bc11f",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -23119,6 +23130,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--e32ab424-f2b4-5019-84f4-f77cee36324d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T18:47:46.000Z",
+      "modified": "2026-12-05T18:47:46.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--3f3e8a03-9e20-5f5f-a72e-ff23e05bc11f",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--e34677cb-17a3-5f4e-a00e-6565a4e1d293",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -23797,6 +23819,17 @@
       "relationship_type": "has",
       "source_ref": "software--d107b23a-bd84-5ca6-9f9c-844f183f6d91",
       "target_ref": "vulnerability--a2c4a085-03f0-50a2-908f-b98dea7a0b1c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e951299e-5a8b-5e1d-93cb-a3d97ad90a9c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f8ee903d-2bf3-5c7d-806d-92cf16ab930c",
+      "target_ref": "vulnerability--3061dce2-debf-5e15-bcc4-1774d1a77277"
     },
     {
       "type": "relationship",
@@ -36601,6 +36634,52 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3f3e8a03-9e20-5f5f-a72e-ff23e05bc11f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T18:47:46.000Z",
+      "modified": "2026-12-05T18:47:46.000Z",
+      "name": "TOTOLINK CA1200-PoE OS command injection (CVE-2026-144994)",
+      "description": "## Overview\nA remote OS command injection vulnerability has been identified in TOTOLINK CA1200-PoE version 5.9c.3994_B20190326. The issue affects an unknown functionality within the file web_cste/cgi-bin/downloadFlile.cgi. By manipulating the QUERY_STRING argument, an attacker can perform OS command injection remotely. Public exploit code for this vulnerability has been released.\n\n## Impact\nSuccessful exploitation allows for remote OS command injection. The vulnerability is rated as critical.\n\n## Recommendation\nRemediation for this vulnerability is currently unknown as the source provides no fixed version information. Users should monitor vendor support channels for future updates.",
+      "published": "2026-12-05T18:47:46.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f8ee903d-2bf3-5c7d-806d-92cf16ab930c",
+        "vulnerability--3061dce2-debf-5e15-bcc4-1774d1a77277"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-05-totolink-ca1200-poe-command-injection-cve-2026-144994",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-totolink-ca1200-poe-command-injection-cve-2026-144994/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144994"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-05-totolink-ca1200-poe-command-injection-cve-2026-144994",
+      "x_craftedsignal_event_id": "brief-2026-12-05-totolink-ca1200-poe-command-injection-cve-2026-144994",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-totolink-ca1200-poe-command-injection-cve-2026-144994/",
+      "x_craftedsignal_activity_at": "2026-12-05T18:47:46.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -86473,6 +86552,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-141544",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141544"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--3061dce2-debf-5e15-bcc4-1774d1a77277",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-144994",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-144994",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994"
         }
       ]
     },
