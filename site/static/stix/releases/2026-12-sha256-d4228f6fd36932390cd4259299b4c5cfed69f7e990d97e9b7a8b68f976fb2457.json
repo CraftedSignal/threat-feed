@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--c6788076-fe2c-5120-84fb-8f4a15b401a5",
+  "id": "bundle--fd5610a7-8ce0-5158-a329-e78092add13e",
   "objects": [
     {
       "type": "attack-pattern",
@@ -7968,6 +7968,17 @@
       "relationship_type": "has",
       "source_ref": "software--e340cc1b-1a7a-566a-a069-ccead49ddfdf",
       "target_ref": "vulnerability--d094f4a8-be78-5c9d-a937-124b7a25c783"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--447da28f-6edc-5fb2-8e11-8d78194fd5b6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T18:43:30.000Z",
+      "modified": "2026-12-05T18:43:30.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--edea9ea0-58eb-5fa4-82d9-8ed10ee4c55e",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -22657,6 +22668,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--de16d9c7-5569-543e-97ca-abb4075d20b9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--6cdeca6c-2f42-5c0b-a35f-2862d329b481",
+      "target_ref": "vulnerability--0a5cd08e-75c2-5aff-9daa-28e29e3d31dd"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--de23c85f-57df-59c8-9762-1f2e5954dc22",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -23115,6 +23137,17 @@
       "relationship_type": "has",
       "source_ref": "software--aad11b90-fa2a-5076-a76a-e65121a7a958",
       "target_ref": "vulnerability--7e84329f-7dc7-542e-bd2c-68a11d304c29"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e3765e75-a21a-5ab0-b308-e79b8090c2bd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--6963844a-8fe8-5e60-8c8b-2c28d05a3931",
+      "target_ref": "vulnerability--35267303-74a8-5d6c-9439-862c1c5f504d"
     },
     {
       "type": "relationship",
@@ -23764,6 +23797,17 @@
       "relationship_type": "has",
       "source_ref": "software--d107b23a-bd84-5ca6-9f9c-844f183f6d91",
       "target_ref": "vulnerability--a2c4a085-03f0-50a2-908f-b98dea7a0b1c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e962709e-e571-5c9b-b8e1-ddfc5404a725",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--37ddf437-ebca-5376-a4ec-64821e39fc7e",
+      "target_ref": "vulnerability--bfd9414e-e8d7-5c6c-88ed-b2cb7f980d61"
     },
     {
       "type": "relationship",
@@ -46751,6 +46795,59 @@
       },
       "x_craftedsignal_cvss_max": 7.2,
       "x_craftedsignal_epss_max": 0.02663,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--716e45af-43b6-5a13-a356-8c8b8a5c1e18",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T18:43:18.000Z",
+      "modified": "2026-12-05T18:43:18.000Z",
+      "name": "InvenTree: Path Traversal in Report Template Engine",
+      "description": "## Overview\nInvenTree is an Open Source Inventory Management System. A path traversal vulnerability exists in the report template engine that allows a staff-level user to read arbitrary files from the server filesystem via crafted template tags. This vulnerability affects the following functions in `src/backend/InvenTree/report/templatetags/report.py`: `encode_svg_image()`, `asset()`, and `uploaded_image()`.\n\n## Attack Chain\nSuccessful exploitation requires staff-level access to upload or edit templates with maliciously crafted tags. If the InvenTree installation is configured with high access privileges on the host system, this path traversal may allow file access outside of the InvenTree source directory.\n\n## Impact\nThis vulnerability allows authorized staff-level users to perform unauthorized file reads on the server filesystem. The scope of file access depends on the host system's configuration and the privileges of the service account running the InvenTree instance.\n\n## Recommendation\nThis issue is patched in InvenTree version 1.2.6 and 1.3.0 or later. Users should update to these versions. There are no known workarounds available.",
+      "published": "2026-12-05T18:43:18.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--6cdeca6c-2f42-5c0b-a35f-2862d329b481",
+        "vulnerability--0a5cd08e-75c2-5aff-9daa-28e29e3d31dd"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-05-inventree-path-traversal-cve-2026-33531",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-inventree-path-traversal-cve-2026-33531/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-33531"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/inventree/InvenTree/pull/11579"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/inventree/InvenTree/security/advisories/GHSA-rhc5-7c3r-c769"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-ALONAKI-INVENTREE-PATH-TRAVERSAL-CVE-2026-33531\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-05-inventree-path-traversal-cve-2026-33531",
+      "x_craftedsignal_event_id": "brief-2026-12-05-inventree-path-traversal-cve-2026-33531",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-inventree-path-traversal-cve-2026-33531/",
+      "x_craftedsignal_activity_at": "2026-12-05T18:43:18.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 6.5,
+      "x_craftedsignal_epss_max": 0.0036,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -70643,6 +70740,61 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--edea9ea0-58eb-5fa4-82d9-8ed10ee4c55e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T18:43:30.000Z",
+      "modified": "2026-12-05T18:43:30.000Z",
+      "name": "FreePBX: Command injection in filestore module (CVE-2025-64328)",
+      "description": "## Overview\nFreePBX versions 17.0.2.36 and above, prior to 17.0.3, contain a command injection vulnerability in the filestore module's testconnection function. The vulnerability resides within the Administrative interface, specifically accessible via the admin/ajax.php endpoint. An authenticated user can inject arbitrary commands through the driver, host, user, port, key, and path parameters. Exploitation results in remote command execution with the privileges of the asterisk user. This issue is resolved in FreePBX version 17.0.3.\n\n## Impact\nSuccessful exploitation allows an authenticated attacker to achieve remote code execution on the underlying system, leading to full system compromise as the asterisk user. The vulnerability is assigned a CVSS score of 8.6 and has a high EPSS score, indicating a significant risk of exploitation.\n\n## Recommendation\nUpgrade FreePBX filestore module to version 17.0.3 or later immediately. As the vulnerability requires authentication, ensure strict access control to the Administrative interface to prevent unauthorized access by potentially malicious accounts.",
+      "published": "2026-12-05T18:43:30.000Z",
+      "labels": [
+        "command-injection",
+        "cve",
+        "freepbx",
+        "web-application"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--37ddf437-ebca-5376-a4ec-64821e39fc7e",
+        "vulnerability--bfd9414e-e8d7-5c6c-88ed-b2cb7f980d61"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-05-freepbx-filestore-rce-cve-2025-64328",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-freepbx-filestore-rce-cve-2025-64328/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2025-64328"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-MCORYBILLINGTON-CVE-2025-64328_FREEPBX-FRAMEWORK-COMMAND-INJECTION\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-05-freepbx-filestore-rce-cve-2025-64328",
+      "x_craftedsignal_event_id": "brief-2026-12-05-freepbx-filestore-rce-cve-2025-64328",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-freepbx-filestore-rce-cve-2025-64328/",
+      "x_craftedsignal_activity_at": "2026-12-05T18:43:30.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "threat",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "confirmed_active",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "observed_at": "2026-12-05T18:43:30.000Z",
+        "confidence": "high"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.88015,
+      "x_craftedsignal_kev_status": "true"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--ee019d82-b742-5029-8ddd-070a792905e4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T00:33:33.000Z",
@@ -72980,6 +73132,47 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--faceb5f3-bf1b-5656-a0be-285aabe50bcb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T18:43:37.000Z",
+      "modified": "2026-12-05T18:43:37.000Z",
+      "name": "Strapi: Server-Side Template Injection remote code execution (CVE-2023-22621)",
+      "description": "## Overview\nStrapi through 4.5.5 contains a server-side template injection (SSTI) vulnerability in the `sendTemplatedEmail` function. The vulnerability arises because the lodash template engine evaluates JavaScript inside email templates. A remote attacker with access to the Strapi admin panel can inject a crafted payload into an email template that bypasses validation checks.\n\n## Attack Chain\nAn attacker requires authenticated access to the Strapi admin panel to inject a malicious template. The payload is executed via the server's email template rendering process.\n\n## Impact\nExploitation allows for the execution of arbitrary code on the server.\n\n## Recommendation\nUpgrade to Strapi 4.5.6 or later to address this vulnerability.",
+      "published": "2026-12-05T18:43:37.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--6963844a-8fe8-5e60-8c8b-2c28d05a3931",
+        "vulnerability--35267303-74a8-5d6c-9439-862c1c5f504d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-05-strapi-ssti-cve-2023-22621",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-strapi-ssti-cve-2023-22621/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-SOFIANEELHOR-CVE-2023-22621-POC\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-05-strapi-ssti-cve-2023-22621",
+      "x_craftedsignal_event_id": "brief-2026-12-05-strapi-ssti-cve-2023-22621",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-strapi-ssti-cve-2023-22621/",
+      "x_craftedsignal_activity_at": "2026-12-05T18:43:37.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.706,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -75859,6 +76052,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--37ddf437-ebca-5376-a4ec-64821e39fc7e",
+      "name": "filestore (\u003e= 17.0.2.36, \u003c 17.0.3)",
+      "vendor": "FreePBX"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--383128ed-5bba-584b-8ec3-4cc063136d86",
       "name": "Apache Camel (4.23.0 before 4.24.0)",
       "vendor": "Apache Software Foundation"
@@ -77660,6 +77860,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--6963844a-8fe8-5e60-8c8b-2c28d05a3931",
+      "name": "Strapi",
+      "vendor": "Strapi"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--697eff5b-1d1b-560c-b8b3-c03b6db6bcfd",
       "name": "Tanium Zone Server (\u003e= 7.7.3, \u003c 7.7.3.8351)",
       "vendor": "Tanium"
@@ -77818,6 +78025,13 @@
       "spec_version": "2.1",
       "id": "software--6cc9aaf7-d2e0-5785-a058-fcfde2f002e1",
       "name": "COLUMBIA-L29D Firmware (\u003c 9.1.0.325(c432e4r1p12t8))"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--6cdeca6c-2f42-5c0b-a35f-2862d329b481",
+      "name": "InvenTree",
+      "vendor": "InvenTree Project"
     },
     {
       "type": "software",
@@ -83657,6 +83871,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--0a5cd08e-75c2-5aff-9daa-28e29e3d31dd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-33531",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-33531",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33531"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--0aab4032-da7f-5e67-acb0-4bf606e397ee",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -86483,6 +86713,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-88911",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88911"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--35267303-74a8-5d6c-9439-862c1c5f504d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2023-22621",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2023-22621",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-22621"
         }
       ]
     },
@@ -96515,6 +96761,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-118203",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118203"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--bfd9414e-e8d7-5c6c-88ed-b2cb7f980d61",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2025-64328",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2025-64328",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64328"
         }
       ]
     },
