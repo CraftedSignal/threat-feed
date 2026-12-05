@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--52d991a1-c866-5cb7-a5f4-62e1669660ad",
+  "id": "bundle--0ca0173d-2e28-5149-a354-7c607ca02f72",
   "objects": [
     {
       "type": "attack-pattern",
@@ -15925,6 +15925,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--98380231-3540-5e8f-92c7-e779cef1eb32",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T20:36:32.000Z",
+      "modified": "2026-12-05T20:36:32.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--dd7710f5-eb5b-5048-8aff-d7781c78e9eb",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--9845e901-4d70-52d7-be55-4b8015c2ea04",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -25183,6 +25194,17 @@
       "relationship_type": "uses",
       "source_ref": "report--1d46ee22-4f61-52d8-8a32-4b9df7ece271",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f623ac47-e827-574a-ad61-e907864ff73b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--109c1aba-19ab-5173-8baf-cde1180c1d93",
+      "target_ref": "vulnerability--5b3e5c4c-7927-5c42-85c5-17e70941524f"
     },
     {
       "type": "relationship",
@@ -67396,6 +67418,56 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--dd7710f5-eb5b-5048-8aff-d7781c78e9eb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T20:36:32.000Z",
+      "modified": "2026-12-05T20:36:32.000Z",
+      "name": "Lexiforest curl_cffi: Server-side request forgery (CVE-2026-33752)",
+      "description": "## Overview\n\nLexiforest curl_cffi, a Python binding for libcurl, is vulnerable to a server-side request forgery (SSRF) flaw (CVE-2026-33752). The library does not restrict requests to internal IP ranges and automatically follows HTTP redirects performed by the underlying libcurl. By redirecting an initial request to an internal URL, such as cloud metadata service endpoints (e.g., 169.254.169.254/16), an attacker can access sensitive internal resources. Furthermore, the library's TLS impersonation feature (e.g., impersonate=\"chrome\") can be used to mimic legitimate browser traffic, potentially bypassing network-level filtering controls. This vulnerability affects versions of curl_cffi prior to 0.15.0.\n\n## Impact\n\nSuccessful exploitation allows an attacker to access internal network services and cloud metadata endpoints, potentially leading to the theft of sensitive information. The use of TLS fingerprinting may allow these malicious requests to bypass security controls designed to filter non-browser traffic.\n\n## Recommendation\n\nUpgrade Lexiforest curl_cffi to version 0.15.0 or later immediately. Evaluate all applications using this library that process user-supplied URLs and implement strict allowlisting for permitted destinations if business requirements allow.",
+      "published": "2026-12-05T20:36:32.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--109c1aba-19ab-5173-8baf-cde1180c1d93",
+        "vulnerability--5b3e5c4c-7927-5c42-85c5-17e70941524f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-05-curl-cffi-ssrf-cve-2026-33752",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-curl-cffi-ssrf-cve-2026-33752/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-33752"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-REDYANK-CVE-2026-33752"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-REDYANK-CVE-2026-33752\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-05-curl-cffi-ssrf-cve-2026-33752",
+      "x_craftedsignal_event_id": "brief-2026-12-05-curl-cffi-ssrf-cve-2026-33752",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-curl-cffi-ssrf-cve-2026-33752/",
+      "x_craftedsignal_activity_at": "2026-12-05T20:36:32.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.6,
+      "x_craftedsignal_epss_max": 0.00526,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--ddc5226e-705d-5f28-aecb-9ed36742655d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T18:54:57.000Z",
@@ -74855,6 +74927,13 @@
       "id": "software--10832030-324f-550d-b67b-128f454b1fe1",
       "name": "trigger.dev (\u003e= 4.5.1, \u003c 4.8.10)",
       "vendor": "triggerdotdev"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--109c1aba-19ab-5173-8baf-cde1180c1d93",
+      "name": "curl_cffi (\u003c 0.15.0)",
+      "vendor": "Lexiforest"
     },
     {
       "type": "software",
@@ -89480,6 +89559,22 @@
           "source_name": "cve",
           "external_id": "CVE-2024-20289",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20289"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--5b3e5c4c-7927-5c42-85c5-17e70941524f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-33752",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-33752",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33752"
         }
       ]
     },
