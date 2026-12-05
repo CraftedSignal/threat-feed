@@ -1,12 +1,27 @@
 ---
 brief_id: brief-2026-12-05-istio-authorization-bypass-ghsa-w44g-8m76-8gc5
 event_id: brief-2026-12-05-istio-authorization-bypass-ghsa-w44g-8m76-8gc5
-revision: 1
-activity_at: "2026-12-05T02:10:08Z"
+revision: 2
+activity_at: "2026-12-05T16:34:14Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-05T16:34:14Z"
+    checksum: sha256:56f48f75ac28c33afed2616d2a806b08c9e8724e19e5455695cff1ef92d6ea75
+    summary: poc_available
+    changed_fields:
+      - cve_verification
+      - has_poc
+      - lastmod
+      - poc_references
+      - references
+      - updates
+    source_urls:
+      - https://sploitus.com/exploit?id=411C9DC3-1378-5221-B7C2-3293BAA7EE73&utm_source=rss&utm_medium=rss
 title: 'Istio: AuthorizationPolicy method rule bypass (CVE-2026-144419)'
 slug: 2026-12-istio-authorization-bypass-ghsa-w44g-8m76-8gc5
 description: Istio contains a vulnerability in AuthorizationPolicy method rule matching that allows an attacker to bypass DENY or notMethods rules by changing the case of the HTTP method over HTTP/2 connections.
 date: "2026-12-05T02:10:08Z"
+lastmod: "2026-12-05T16:33:21Z"
 type: advisory
 types:
   - advisory
@@ -24,6 +39,9 @@ qa_status:
   validation_status: All facts derived directly from provided primary evidence.
 cpes:
   - cpe:2.3:a:istio:istio:*:*:*:*:*:*:*:*
+has_poc: true
+poc_references:
+  - https://sploitus.com/exploit?id=411C9DC3-1378-5221-B7C2-3293BAA7EE73&utm_source=rss&utm_medium=rss
 vendors:
   - Istio
 products:
@@ -38,6 +56,11 @@ mitre_ttps:
     technique_name: Disable or Modify Tools
     evidence: An AuthorizationPolicy DENY rule with methods (or an ALLOW rule with notMethods) is compiled to a case-sensitive :method matcher, allowing an attacker to avoid the rule.
     confidence_band: high
+cve_verification:
+  CVE-2026-144419:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-04T22:38:32.808104045Z
 cves:
   - id: CVE-2026-144419
     cvss: 7.4
@@ -45,6 +68,7 @@ cves:
 references:
   - https://github.com/advisories/GHSA-w44g-8m76-8gc5
   - https://cveawg.mitre.org/api/cve/CVE-2026-144419
+  - https://sploitus.com/exploit?id=411C9DC3-1378-5221-B7C2-3293BAA7EE73&utm_source=rss&utm_medium=rss
 action_plan:
   priority: elevated
   hunt_leads:
@@ -66,6 +90,14 @@ action_plan:
       evidence: Use ALLOW policies with an explicit methods allow-list instead of DENY / notMethods rules.
   gaps:
     - No specific Sigma detection rules available for service mesh policy bypass logic.
+updates:
+  - at: "2026-12-05T16:33:21Z"
+    level: L2
+    summary: poc_available
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=411C9DC3-1378-5221-B7C2-3293BAA7EE73&utm_source=rss&utm_medium=rss
 ---
 
 ## Overview

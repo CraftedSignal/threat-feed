@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--861eab62-0f04-5343-b7d2-208f9b0f643b",
+  "id": "bundle--185603dd-b88a-5f22-a573-9bbb9fa5d1cf",
   "objects": [
     {
       "type": "attack-pattern",
@@ -21835,7 +21835,7 @@
       "id": "relationship--d81a2489-46f4-524c-9d17-ee782e153be5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-05T02:10:08.000Z",
-      "modified": "2026-12-05T02:10:08.000Z",
+      "modified": "2026-12-05T16:34:14.000Z",
       "relationship_type": "uses",
       "source_ref": "report--25453e12-d837-52dc-974d-7ad0684f9ce4",
       "target_ref": "attack-pattern--6f935ba9-beb8-5ca0-8098-c7c045ce2de3"
@@ -32295,7 +32295,7 @@
       "id": "report--25453e12-d837-52dc-974d-7ad0684f9ce4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-05T02:10:08.000Z",
-      "modified": "2026-12-05T02:10:08.000Z",
+      "modified": "2026-12-05T16:34:14.000Z",
       "name": "Istio: AuthorizationPolicy method rule bypass (CVE-2026-144419)",
       "description": "## Overview\nIstio is vulnerable to a security policy bypass due to case-sensitive :method matching in AuthorizationPolicy rules. When using HTTP/2, an attacker can bypass DENY rules or notMethods (ALLOW) rules by using lowercase HTTP methods (e.g., \"post\" instead of \"POST\"). HTTP/1.1 is not impacted because its codec forces uppercase methods prior to policy evaluation. This issue affects Istio versions 1.29.0 through 1.29.8, 1.30.0 through 1.30.5, and 1.31.0 through 1.31.1.\n\n## Impact\nSuccessful exploitation allows an attacker to bypass authorization policies and reach backend microservices that should have been restricted, potentially leading to unauthorized access, data exposure, or modification of service state depending on the bypassed policy.\n\n## Recommendation\n- Upgrade to Istio versions 1.29.9, 1.30.6, or 1.31.2 or later to apply the fix.\n- As a workaround, prioritize using ALLOW policies with an explicit methods allow-list instead of relying on DENY or notMethods rules, as case-mismatched methods will be rejected by the allow-list.",
       "published": "2026-12-05T02:10:08.000Z",
@@ -32318,14 +32318,18 @@
         {
           "source_name": "reference",
           "url": "https://github.com/advisories/GHSA-w44g-8m76-8gc5"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=411C9DC3-1378-5221-B7C2-3293BAA7EE73\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-12-05-istio-authorization-bypass-ghsa-w44g-8m76-8gc5",
       "x_craftedsignal_event_id": "brief-2026-12-05-istio-authorization-bypass-ghsa-w44g-8m76-8gc5",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-istio-authorization-bypass-ghsa-w44g-8m76-8gc5/",
-      "x_craftedsignal_activity_at": "2026-12-05T02:10:08.000Z",
+      "x_craftedsignal_activity_at": "2026-12-05T16:34:14.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
