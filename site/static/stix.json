@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--2b790b64-63e6-5e31-ac88-8ad0d6094f4f",
+  "id": "bundle--b83c3a7f-27d5-5519-b95a-c66f97cd6bb8",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1813,22 +1813,6 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--78e9680c-6237-58ae-9fbc-cc54d6a2ebad",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Acquire Infrastructure",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1583",
-          "url": "https://attack.mitre.org/techniques/T1583"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
       "id": "attack-pattern--79c75d2e-1a16-58a1-a321-9520d49dec24",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -3560,18 +3544,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--01232a43-7ca1-5986-8f48-cc0f91811d8c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:35.000Z",
-      "modified": "2026-11-05T13:29:35.000Z",
-      "name": "url: http://103.244.172.242:50277/Mozi.m",
-      "pattern": "[url:value = 'http://103.244.172.242:50277/Mozi.m']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:35.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--01919cc2-6c1b-5025-ac09-728daab213b0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:42:28.000Z",
@@ -3594,18 +3566,6 @@
       "pattern": "[ipv4-addr:value = '5.252.177.249']",
       "pattern_type": "stix",
       "valid_from": "2026-11-07T09:57:26.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--0203bac5-a8af-57d6-8967-f42bd90be936",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:30:03.000Z",
-      "modified": "2026-11-05T13:30:03.000Z",
-      "name": "domain: img3.centovinipolska.com",
-      "pattern": "[domain-name:value = 'img3.centovinipolska.com']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:30:03.000Z"
     },
     {
       "type": "indicator",
@@ -3701,19 +3661,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--06c3e867-66c6-5acb-8eba-e60b463cabdc",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:13.000Z",
-      "modified": "2026-11-05T13:29:13.000Z",
-      "name": "ip: 172.233.47.155",
-      "description": "Jackskid botnet C2 observed over port 443",
-      "pattern": "[ipv4-addr:value = '172.233.47.155']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:13.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--072c0885-c667-5b69-8a02-c700e3e2e488",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:43:09.000Z",
@@ -3723,19 +3670,6 @@
       "pattern": "[url:value = 'https://dataportlymy.guru/']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:43:09.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--087f5884-951e-58c0-a655-3a059a49d7aa",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: it0sxerr.hasir.store",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'it0sxerr.hasir.store']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
     },
     {
       "type": "indicator",
@@ -3818,19 +3752,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--0cf183c9-de89-5a13-80e4-91412da3ef76",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "name": "url: http://181.214.147.11/m68k",
-      "description": "Bashlite/Gafgyt payload delivery",
-      "pattern": "[url:value = 'http://181.214.147.11/m68k']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:28:55.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--0d537a3f-39b5-534f-bd9f-87695cdf789f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:38:34.000Z",
@@ -3883,19 +3804,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--0f53165a-ecea-5c80-bfd5-b39b4c17ef7c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:13.000Z",
-      "modified": "2026-11-05T13:29:13.000Z",
-      "name": "ip: 109.110.170.72",
-      "description": "Jackskid botnet C2 observed over port 443",
-      "pattern": "[ipv4-addr:value = '109.110.170.72']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:13.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--102a2c85-64ca-5545-a2c3-4cdddca476b7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:39:39.000Z",
@@ -3905,18 +3813,6 @@
       "pattern": "[domain-name:value = 'www.ndclassprojectnowduckdns2.com']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:39:39.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--10729263-7248-50bc-8b1f-91cdbc9e7f9e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:35.000Z",
-      "modified": "2026-11-05T13:29:35.000Z",
-      "name": "url: http://103.82.121.8:48818/Mozi.m",
-      "pattern": "[url:value = 'http://103.82.121.8:48818/Mozi.m']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:35.000Z"
     },
     {
       "type": "indicator",
@@ -3947,19 +3843,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--12cc12c0-530c-5f2c-b3ac-8051febdcfb6",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:13.000Z",
-      "modified": "2026-11-05T13:29:13.000Z",
-      "name": "ip: 168.144.176.164",
-      "description": "Jackskid botnet C2 observed over port 443",
-      "pattern": "[ipv4-addr:value = '168.144.176.164']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:13.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--14233ee2-1d8f-50fa-a99b-69d293ad364a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-30T08:24:55.000Z",
@@ -3986,19 +3869,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--15027173-e30d-5fa2-8e76-740c135cf301",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: 15f54so2.bossbeyroyal.click",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = '15f54so2.bossbeyroyal.click']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--1588da0d-edaf-5979-a6f3-c60673c727d1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:38:42.000Z",
@@ -4021,19 +3891,6 @@
       "pattern": "[domain-name:value = '95.234.52.34.bc.googleusercontent.com']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:32:57.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--15d00e3a-3e17-5733-8afb-2cc9fd835d76",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:13.000Z",
-      "modified": "2026-11-05T13:29:13.000Z",
-      "name": "ip: 188.166.233.203",
-      "description": "Jackskid botnet C2 observed over port 443",
-      "pattern": "[ipv4-addr:value = '188.166.233.203']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:13.000Z"
     },
     {
       "type": "indicator",
@@ -4116,19 +3973,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--2091aca0-7e95-5204-b650-b4746ff92284",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: 3dmedworld.com",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = '3dmedworld.com']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--20c4350b-e4ca-5457-a5ec-7ccaaf649dce",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T15:55:37.000Z",
@@ -4177,19 +4021,6 @@
       "pattern": "[ipv4-addr:value = '185.99.255.28']",
       "pattern_type": "stix",
       "valid_from": "2026-11-12T06:12:36.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--229c6af7-0e62-5aa4-9307-3b502a8358a7",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: ttjs9qkl.bossbeymax.click",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'ttjs9qkl.bossbeymax.click']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
     },
     {
       "type": "indicator",
@@ -4255,19 +4086,6 @@
       "pattern": "[file:hashes.MD5 = '517d2813b2a61f0aebe628dd8ffbf2c9']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:38:42.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--25d074dc-f87c-5625-8c18-c5301bb85401",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:13.000Z",
-      "modified": "2026-11-05T13:29:13.000Z",
-      "name": "ip: 172.233.14.200",
-      "description": "Jackskid botnet C2 observed over port 443",
-      "pattern": "[ipv4-addr:value = '172.233.14.200']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:13.000Z"
     },
     {
       "type": "indicator",
@@ -4389,30 +4207,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--2b088349-cb75-52bc-85d6-9165253de1e1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:35.000Z",
-      "modified": "2026-11-05T13:29:35.000Z",
-      "name": "url: http://153.117.50.75:44089/Mozi.m",
-      "pattern": "[url:value = 'http://153.117.50.75:44089/Mozi.m']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:35.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--2b48f6aa-f94b-5380-90ed-835ac917a6dc",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:30:03.000Z",
-      "modified": "2026-11-05T13:30:03.000Z",
-      "name": "url: https://support.grovecityelectrician.com/ZtoCkR34YfgC+DijUe0usxWzZrNc6DKlUuozqEr4cLNc+Gf9DLZv8gG2erMb",
-      "pattern": "[url:value = 'https://support.grovecityelectrician.com/ZtoCkR34YfgC+DijUe0usxWzZrNc6DKlUuozqEr4cLNc+Gf9DLZv8gG2erMb']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:30:03.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--2cc3beca-1f41-50a6-8c28-e0fef90fe93d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-06T17:23:11.000Z",
@@ -4422,19 +4216,6 @@
       "pattern": "[ipv4-addr:value = '157.20.241.16']",
       "pattern_type": "stix",
       "valid_from": "2026-11-06T17:23:11.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--2cd5a4f6-f9e8-53d6-8555-a4cb4cd5981a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: sla.lovestoblog.com",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'sla.lovestoblog.com']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
     },
     {
       "type": "indicator",
@@ -4461,19 +4242,6 @@
       "pattern": "[file:hashes.'SHA-256' = 'a1146a6fabdfef289472f99a56851249e7a46e8d19d4d8bf85fe833e2f0158b6']",
       "pattern_type": "stix",
       "valid_from": "2026-11-14T08:22:54.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--2ea827fe-49d4-513f-b926-3bbd5feb56ed",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: z4d0x58u.bossbeypro.click",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'z4d0x58u.bossbeypro.click']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
     },
     {
       "type": "indicator",
@@ -4556,18 +4324,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--356fde58-aba8-559e-9c5c-58e0611017c0",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:30:03.000Z",
-      "modified": "2026-11-05T13:30:03.000Z",
-      "name": "domain: support.grovecityelectrician.com",
-      "pattern": "[domain-name:value = 'support.grovecityelectrician.com']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:30:03.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--35c93e9d-5415-5b14-8fa8-cd683ab411eb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:32:57.000Z",
@@ -4616,19 +4372,6 @@
       "pattern": "[ipv4-addr:value = '36.255.97.226']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:43:18.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--3755e4be-579a-5914-9284-a48e4b3b4688",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "name": "url: http://181.214.147.11/powerpc",
-      "description": "Bashlite/Gafgyt payload delivery",
-      "pattern": "[url:value = 'http://181.214.147.11/powerpc']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:28:55.000Z"
     },
     {
       "type": "indicator",
@@ -4685,32 +4428,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--3add11be-3c1f-5760-a335-8c73fc41b4d9",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: v8lvhz7y.lecar.store",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'v8lvhz7y.lecar.store']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--3b2c012d-42c1-5835-8454-f2d8e32f9bf0",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: www.cameliaholdings.co.za",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'www.cameliaholdings.co.za']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--3ce5915d-8e47-5c9a-b944-0ac6354f123c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:38:48.000Z",
@@ -4759,32 +4476,6 @@
       "pattern": "[url:value = 'https://sploitus.com/exploit?id=CVE-2026-133525\u0026utm_source=rss\u0026utm_medium=rss']",
       "pattern_type": "stix",
       "valid_from": "2026-11-26T10:07:30.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--3fbf7782-f5f8-53aa-9698-f7885a9cc814",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: efev6d2j.bossbeyvip3.xyz",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'efev6d2j.bossbeyvip3.xyz']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--4145c455-b292-5d63-8f11-1a52b7c3c2a5",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: f015oa9h.kunci.store",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'f015oa9h.kunci.store']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
     },
     {
       "type": "indicator",
@@ -4849,19 +4540,6 @@
       "pattern": "[file:hashes.MD5 = 'e89632a73f0657995d5394173b64a513']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:38:54.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--47659aad-3fce-584a-8a3e-19177369d81a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: a9y70wox.haysam.store",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'a9y70wox.haysam.store']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
     },
     {
       "type": "indicator",
@@ -4983,31 +4661,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--4d23aebd-fb42-5ce6-a4b8-5a72403631c3",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: bossbeyspace.click",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'bossbeyspace.click']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--4d8f00ba-d74d-54e8-80a0-de756a5551af",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:35.000Z",
-      "modified": "2026-11-05T13:29:35.000Z",
-      "name": "url: http://153.117.37.137:39548/Mozi.m",
-      "pattern": "[url:value = 'http://153.117.37.137:39548/Mozi.m']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:35.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--4e13da43-9aa0-57bc-bc96-b7185a4a23a0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-13T16:06:43.000Z",
@@ -5021,19 +4674,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--4ee741dc-03b6-5cfc-b509-afb0ab91e4fe",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "name": "ip: 181.214.147.11",
-      "description": "Centralized infrastructure hosting multi-architecture Bashlite payloads.",
-      "pattern": "[ipv4-addr:value = '181.214.147.11']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:28:55.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--4fdbc9a0-f055-5e95-93f3-971a419c2d95",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-17T08:59:19.000Z",
@@ -5043,32 +4683,6 @@
       "pattern": "[file:hashes.MD5 = '14ec33ea808e697870d00c5e434c2952']",
       "pattern_type": "stix",
       "valid_from": "2026-11-17T08:59:19.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--508a018f-8503-50bf-92cb-fe2243c4fb53",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: kancelarianovus.pl",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'kancelarianovus.pl']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--50c79f30-1bcd-509d-9c17-b15b1efc48d7",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:13.000Z",
-      "modified": "2026-11-05T13:29:13.000Z",
-      "name": "ip: 170.64.153.147",
-      "description": "Jackskid botnet C2 observed over port 443",
-      "pattern": "[ipv4-addr:value = '170.64.153.147']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:13.000Z"
     },
     {
       "type": "indicator",
@@ -5215,19 +4829,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--5ba791fe-96c3-57f4-a5dd-16e955922f9d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "name": "url: http://181.214.147.11/aarch64",
-      "description": "Bashlite/Gafgyt payload delivery",
-      "pattern": "[url:value = 'http://181.214.147.11/aarch64']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:28:55.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--5cc23a73-e056-5f0a-b791-cefb93bcd022",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-13T16:06:43.000Z",
@@ -5263,19 +4864,6 @@
       "pattern": "[file:hashes.MD5 = '9ec8a802fe2a11b72b83fa027fb651ed']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:34:09.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--5e0980d4-378e-5acd-8a6c-4a688514e46b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: 61tbj2c7.levoya.store",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = '61tbj2c7.levoya.store']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
     },
     {
       "type": "indicator",
@@ -5331,19 +4919,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--5fe4f2f2-9313-52b3-8b46-a350149d40c5",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "name": "url: http://181.214.147.11/armv4l",
-      "description": "Bashlite/Gafgyt payload delivery",
-      "pattern": "[url:value = 'http://181.214.147.11/armv4l']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:28:55.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--5ffbdb7c-db92-568f-8a6b-292ba8025cd5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:32:57.000Z",
@@ -5357,19 +4932,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--6074f5a7-5d14-5a40-b20e-0bdcebe15a34",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: pnsjbb2f.idaf.store",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'pnsjbb2f.idaf.store']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--612ef24d-1a92-5f56-a405-68e9fcf78045",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-25T20:41:49.000Z",
@@ -5379,19 +4941,6 @@
       "pattern": "[ipv4-addr:value = '51.79.199.209']",
       "pattern_type": "stix",
       "valid_from": "2026-11-25T20:41:49.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--6160fa33-5d70-5f42-aa00-2c7fff0fd0e3",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: www.amberbriefs.au",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'www.amberbriefs.au']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
     },
     {
       "type": "indicator",
@@ -5435,45 +4984,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--6685a7f3-dcfc-57fc-831a-71578f3772b0",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: r2wh6zpg.bossbeystar.click",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'r2wh6zpg.bossbeystar.click']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--6744f86e-44c4-59f7-959b-60fee0319ca2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: v9sro8y6.jumar.store",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'v9sro8y6.jumar.store']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--682d4f2d-ba60-5793-b081-96a042748cdb",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "name": "url: http://181.214.147.11/armv6l",
-      "description": "Bashlite/Gafgyt payload delivery",
-      "pattern": "[url:value = 'http://181.214.147.11/armv6l']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:28:55.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--6843d110-2ff9-5884-8c90-d82eb1026af4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:32:57.000Z",
@@ -5483,19 +4993,6 @@
       "pattern": "[domain-name:value = 'verymiha.workers.dev']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:32:57.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--697f1973-915b-581c-840f-79039d1ef276",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: e5a1y56u.leyka.store",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'e5a1y56u.leyka.store']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
     },
     {
       "type": "indicator",
@@ -5565,19 +5062,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--6dd97aef-b907-5db7-bf2f-76f7ac85f27f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: bossbeystar.click",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'bossbeystar.click']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--70ca1ae7-3986-5f3c-bb80-61faaa29b53e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-09T16:09:56.000Z",
@@ -5604,19 +5088,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--719d07d8-0fec-5e97-803e-3567d90019e4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:13.000Z",
-      "modified": "2026-11-05T13:29:13.000Z",
-      "name": "ip: 172.233.1.13",
-      "description": "Jackskid botnet C2 observed over port 443",
-      "pattern": "[ipv4-addr:value = '172.233.1.13']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:13.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--71fcd784-28c8-5097-90da-a464e2427c76",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-17T15:47:00.000Z",
@@ -5639,19 +5110,6 @@
       "pattern": "[file:hashes.MD5 = '2da456cfeaa8e0a6b7af0a88fded3825']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:37:28.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--7223ce13-b965-56a2-a059-4d3e95b72fa4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: bossbeyspot.click",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'bossbeyspot.click']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
     },
     {
       "type": "indicator",
@@ -5760,19 +5218,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--784158f8-abca-57b8-bd51-f8f46fc33e34",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: s9g2z9wi.bossbeyspace.click",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 's9g2z9wi.bossbeyspace.click']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--7b6ad32c-e9a7-52bf-9cbb-5e348573c328",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:39:32.000Z",
@@ -5838,19 +5283,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--8087cf40-86a6-5319-a276-0b77dce193da",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: 5pbqe4a7.bossbeyteam.click",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = '5pbqe4a7.bossbeyteam.click']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--80a11b93-d961-5783-b27b-f8773206fbc3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-25T20:41:49.000Z",
@@ -5860,19 +5292,6 @@
       "pattern": "[ipv4-addr:value = '103.235.74.71']",
       "pattern_type": "stix",
       "valid_from": "2026-11-25T20:41:49.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--810b9693-5c9a-59e8-82ed-1c0a06f031e2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "name": "url: http://181.214.147.11/sparc",
-      "description": "Bashlite/Gafgyt payload delivery",
-      "pattern": "[url:value = 'http://181.214.147.11/sparc']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:28:55.000Z"
     },
     {
       "type": "indicator",
@@ -5890,32 +5309,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--816bb215-59d9-575f-8cf8-9730e9d7c971",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: esyscozo.bossbeyservice.click",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'esyscozo.bossbeyservice.click']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--821021bb-47d6-5e91-89c4-e6ea474de70d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "name": "url: http://181.214.147.11/i486",
-      "description": "Bashlite/Gafgyt payload delivery",
-      "pattern": "[url:value = 'http://181.214.147.11/i486']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:28:55.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--83aae89e-f45c-5738-aecc-3caadae9521a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:32:39.000Z",
@@ -5925,18 +5318,6 @@
       "pattern": "[url:value = 'https://187.124.82.117:8080/index.html/v2.3/enterprise/security/alerting/service/execute/jquery-3.3.2.min.js']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:32:39.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--83c0bc1b-2e1b-5181-8a46-68f54b3dac29",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:35.000Z",
-      "modified": "2026-11-05T13:29:35.000Z",
-      "name": "url: http://103.213.112.98:33872/Mozi.7",
-      "pattern": "[url:value = 'http://103.213.112.98:33872/Mozi.7']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:35.000Z"
     },
     {
       "type": "indicator",
@@ -6006,19 +5387,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--89716428-a6d8-526f-abc0-8c1008876b68",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:13.000Z",
-      "modified": "2026-11-05T13:29:13.000Z",
-      "name": "ip: 96.62.250.142",
-      "description": "Jackskid botnet C2 observed over port 443",
-      "pattern": "[ipv4-addr:value = '96.62.250.142']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:13.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--8a3d7080-9732-56a2-8975-11febafb45a5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:40:13.000Z",
@@ -6067,19 +5435,6 @@
       "pattern": "[domain-name:value = 'agreement-rc.com']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:38:48.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--8d2308e8-9112-5ce2-9c57-f30ca9861e85",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: skiathos.gr",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'skiathos.gr']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
     },
     {
       "type": "indicator",
@@ -6221,19 +5576,6 @@
       "pattern": "[file:hashes.'SHA-256' = 'a9894038b6d13c7a1652cff094430c50b1ce80c605497d5df0243eebfcb5ae76']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:37:28.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--983324a6-fe14-5c71-a08d-87ab80a160dd",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: www.firedoormaintenance.com.au",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'www.firedoormaintenance.com.au']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
     },
     {
       "type": "indicator",
@@ -6432,18 +5774,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--a2fe28d8-14e4-5214-a5cd-25f81c07246f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:35.000Z",
-      "modified": "2026-11-05T13:29:35.000Z",
-      "name": "url: http://202.47.55.104:33505/Mozi.a",
-      "pattern": "[url:value = 'http://202.47.55.104:33505/Mozi.a']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:35.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--a37ee577-e4d9-59dd-af18-7120743604de",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:32:57.000Z",
@@ -6613,19 +5943,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--aeec7000-b3d1-5fcc-8939-39f51a79f6cd",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: bossbeyteam.click",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'bossbeyteam.click']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--af4ceaf4-d54c-54a0-ad23-1e9d9e2c4fef",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:34:09.000Z",
@@ -6674,19 +5991,6 @@
       "pattern": "[file:hashes.'SHA-256' = 'ecbc41f173aaaf4086a92fbbf8d51e006824dc11afffd87fee251b5c73a32025']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:37:28.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--b151bdd5-80ed-53cb-99e9-31f7ab7b6f0e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: bossbeyroyal.click",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'bossbeyroyal.click']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
     },
     {
       "type": "indicator",
@@ -6769,19 +6073,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--b50adc9c-77ba-52b6-9596-1838e2069b76",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "name": "url: http://181.214.147.11/mips",
-      "description": "Bashlite/Gafgyt payload delivery",
-      "pattern": "[url:value = 'http://181.214.147.11/mips']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:28:55.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--b51f2526-a299-5d97-8df9-8f18059ce07c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:39:39.000Z",
@@ -6804,19 +6095,6 @@
       "pattern": "[domain-name:value = 'synnfjellporten.no.datasenter.no']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:42:28.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--b5c49dea-4aa1-5a24-804d-e1b0efa96790",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "name": "url: http://181.214.147.11/arc",
-      "description": "Bashlite/Gafgyt payload delivery",
-      "pattern": "[url:value = 'http://181.214.147.11/arc']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:28:55.000Z"
     },
     {
       "type": "indicator",
@@ -6899,32 +6177,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--bb42b5d6-b16e-5347-a108-f676dbfeff60",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: bossbeypro.click",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'bossbeypro.click']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--bbf368a0-2081-5270-ae23-287d016e0ef7",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: bossbeyservice.click",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'bossbeyservice.click']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--bcb4f879-c261-5f7f-a5b4-6ba5e78c062e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-16T10:20:36.000Z",
@@ -6986,19 +6238,6 @@
       "pattern": "[ipv4-addr:value = '91.210.109.118']",
       "pattern_type": "stix",
       "valid_from": "2026-11-11T10:50:22.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--c20c38e1-2884-5acd-a956-ce03f2f2db6b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: www.rentaride.top",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'www.rentaride.top']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
     },
     {
       "type": "indicator",
@@ -7081,18 +6320,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--c91dd6c6-6d65-5f92-bc67-a2c6c408864b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:35.000Z",
-      "modified": "2026-11-05T13:29:35.000Z",
-      "name": "url: http://123.10.155.244:48308/Mozi.a",
-      "pattern": "[url:value = 'http://123.10.155.244:48308/Mozi.a']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:35.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--c9477305-2817-5042-9471-4cc26a66c2bc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-08T02:55:39.000Z",
@@ -7128,19 +6355,6 @@
       "pattern": "[ipv4-addr:value = '45.141.21.235']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:43:18.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--c98857b7-f911-5d2b-b181-7faa64b2cc68",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "name": "url: http://181.214.147.11/armv7l",
-      "description": "Bashlite/Gafgyt payload delivery",
-      "pattern": "[url:value = 'http://181.214.147.11/armv7l']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:28:55.000Z"
     },
     {
       "type": "indicator",
@@ -7275,32 +6489,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--d219acf5-c08c-5b3a-a00d-1dd375a46ba4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "name": "url: http://181.214.147.11/armv5l",
-      "description": "Bashlite/Gafgyt payload delivery",
-      "pattern": "[url:value = 'http://181.214.147.11/armv5l']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:28:55.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--d2f3ae24-f1d4-52b9-9e6e-7abaab9ce0be",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: j1ll6l7c.marya.store",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'j1ll6l7c.marya.store']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--d37a0638-5067-5d1d-9fbb-f96785ccdecc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:43:18.000Z",
@@ -7375,19 +6563,6 @@
       "pattern": "[ipv4-addr:value = '5.252.155.120']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:38:48.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--d872b7a5-f696-5e2c-be5c-7dc7bb8fa0b2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "name": "url: http://181.214.147.11/x86_64",
-      "description": "Bashlite/Gafgyt payload delivery",
-      "pattern": "[url:value = 'http://181.214.147.11/x86_64']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:28:55.000Z"
     },
     {
       "type": "indicator",
@@ -7508,18 +6683,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--dfd366bc-fa82-5d81-bf44-94c3c30c4481",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:35.000Z",
-      "modified": "2026-11-05T13:29:35.000Z",
-      "name": "url: http://139.135.40.157:41777/Mozi.m",
-      "pattern": "[url:value = 'http://139.135.40.157:41777/Mozi.m']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:35.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--e20ba033-7aec-509c-be28-16e1e59c4f47",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:37:28.000Z",
@@ -7581,19 +6744,6 @@
       "pattern": "[ipv4-addr:value = '193.187.91.224']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:39:39.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--e69ad238-ff36-5a01-b217-bf90ce3f1a75",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: i1l77lh7.bossbeyspot.click",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'i1l77lh7.bossbeyspot.click']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
     },
     {
       "type": "indicator",
@@ -7726,19 +6876,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--f1070dfa-25e0-54bc-a0a9-f87c5ba7d3d6",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: m1woevi7.haon.store",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'm1woevi7.haon.store']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--f1df6683-9f07-5732-a623-4aecfb18422a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-17T20:54:45.000Z",
@@ -7804,19 +6941,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--f66928db-1785-58e7-85f8-8d5b1fa1065c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "name": "url: http://181.214.147.11/sh4",
-      "description": "Bashlite/Gafgyt payload delivery",
-      "pattern": "[url:value = 'http://181.214.147.11/sh4']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:28:55.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--f672775d-c7ec-523a-9dd6-a215252fc872",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:38:48.000Z",
@@ -7839,19 +6963,6 @@
       "pattern": "[file:hashes.'SHA-256' = '30a43e3a64b90e8853daaa61ca5c2a0e6b5f3e7126e47b3ab6d826243e9ca14b']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:32:50.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--f8d6e679-0b40-5cd3-8e27-52301d8a25e1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "name": "url: http://181.214.147.11/mipsel",
-      "description": "Bashlite/Gafgyt payload delivery",
-      "pattern": "[url:value = 'http://181.214.147.11/mipsel']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:28:55.000Z"
     },
     {
       "type": "indicator",
@@ -7904,19 +7015,6 @@
       "pattern": "[file:hashes.'SHA-256' = '423f9649baabc8864818e9fd3234df4841eced82f8663bac490ed3cde93c306c']",
       "pattern_type": "stix",
       "valid_from": "2026-11-05T13:42:52.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--fe3fb44e-2740-5961-9e5c-149d29494ba2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "domain: thewestore.store",
-      "description": "ClearFake payload delivery domain",
-      "pattern": "[domain-name:value = 'thewestore.store']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T13:29:56.000Z"
     },
     {
       "type": "indicator",
@@ -9739,17 +8837,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--03ac2617-e587-5bdd-afb8-8d723d687eb1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--4d23aebd-fb42-5ce6-a4b8-5a72403631c3"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--03b2e2dc-7d99-5c3b-82d1-b2361d158b67",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -11389,17 +10476,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--06d10df1-3012-5143-8449-b0b30c48353a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--14d3d412-ca0b-52f9-bda5-8d3ebeabd8ec",
-      "target_ref": "indicator--f66928db-1785-58e7-85f8-8d5b1fa1065c"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--06d69572-9b6b-5841-8fd3-12e755ec7a6f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -11704,17 +10780,6 @@
       "relationship_type": "has",
       "source_ref": "software--b117521d-eb6b-5195-9fe8-cf91a409f8a0",
       "target_ref": "vulnerability--c6d93c62-f709-5715-8fbe-7576cb4e8653"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--074b2c4e-0cf1-5db7-83e5-d503b35a1109",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:13.000Z",
-      "modified": "2026-11-05T13:29:13.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--1771639d-8c46-55cd-ae2d-d32ee125c84a",
-      "target_ref": "indicator--719d07d8-0fec-5e97-803e-3567d90019e4"
     },
     {
       "type": "relationship",
@@ -14755,17 +13820,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--0d87e24b-51c1-506c-b07f-b16d98bf5905",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--d2f3ae24-f1d4-52b9-9e6e-7abaab9ce0be"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--0d8a9d4a-9ce5-5bf3-9f06-d6ea8b059a13",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -16218,17 +15272,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--1054bc44-4571-5a3d-91e3-292a42615304",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--14d3d412-ca0b-52f9-bda5-8d3ebeabd8ec",
-      "target_ref": "attack-pattern--942c509a-a6cb-5ec1-bdbc-488dbadf021d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--10575a11-9644-5792-8bc9-54697f399edd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -16280,17 +15323,6 @@
       "relationship_type": "uses",
       "source_ref": "report--773ea825-6c54-5382-8eac-f13fd81a7021",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--108d3a61-d2ba-5feb-9be4-410d94c29c3c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--697f1973-915b-581c-840f-79039d1ef276"
     },
     {
       "type": "relationship",
@@ -16434,17 +15466,6 @@
       "relationship_type": "has",
       "source_ref": "software--ccbec96f-4ea0-5775-bf4e-8d168e80b672",
       "target_ref": "vulnerability--40bd2bad-9b07-5868-9489-53498a70a6d2"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--10b0dbf1-509b-5c09-948f-e34a1ac82c51",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--15027173-e30d-5fa2-8e76-740c135cf301"
     },
     {
       "type": "relationship",
@@ -16951,17 +15972,6 @@
       "relationship_type": "uses",
       "source_ref": "report--35875121-3e1c-5357-bad2-cf69bdc5c925",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--11abc5f3-12a3-5cc4-8cce-a6b3423f63e3",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T12:57:51.000Z",
-      "modified": "2026-11-05T12:57:51.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--f3883ce0-91c6-5817-b808-4d09553ed4c0",
-      "target_ref": "attack-pattern--2a0eb82d-9673-5f53-b588-4a05cef9a7de"
     },
     {
       "type": "relationship",
@@ -17534,17 +16544,6 @@
       "relationship_type": "has",
       "source_ref": "software--7a5f0943-ee7e-5a63-aecb-959e19d69a4b",
       "target_ref": "vulnerability--2bffedf2-a582-5ec9-9db0-38bd1a989391"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--12d02f2c-e3a0-5467-9a2e-1a905d56f5f2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--3b2c012d-42c1-5835-8454-f2d8e32f9bf0"
     },
     {
       "type": "relationship",
@@ -19628,17 +18627,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--179e3e75-b06c-5d04-96cd-2a69b4785cd4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:13.000Z",
-      "modified": "2026-11-05T13:29:13.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--1771639d-8c46-55cd-ae2d-d32ee125c84a",
-      "target_ref": "indicator--50c79f30-1bcd-509d-9c17-b15b1efc48d7"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--17a08743-bac8-5060-9506-1aed06ab05c7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -20005,7 +18993,7 @@
       "id": "relationship--18356529-5148-5bcb-af6e-3499c7ac960d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T22:26:30.000Z",
-      "modified": "2026-12-03T22:26:30.000Z",
+      "modified": "2026-12-05T13:31:08.000Z",
       "relationship_type": "uses",
       "source_ref": "report--c722d9d8-20f8-592f-bff9-5fbf23e22fb6",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -21384,17 +20372,6 @@
       "relationship_type": "has",
       "source_ref": "software--fcc1d07f-1ffb-56f8-ac2a-158718a977d2",
       "target_ref": "vulnerability--3c7c0a7a-897a-550f-9b4b-1f1a68ebe09a"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--1b5bd58e-ebf3-50f9-abe6-d32a6602c03f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--784158f8-abca-57b8-bd51-f8f46fc33e34"
     },
     {
       "type": "relationship",
@@ -23412,17 +22389,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--1f5f65a2-4854-5c0a-961e-bc0569999de4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:35.000Z",
-      "modified": "2026-11-05T13:29:35.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--ff8dd4a2-7dd7-555e-aefb-1008ae07925d",
-      "target_ref": "indicator--a2fe28d8-14e4-5214-a5cd-25f81c07246f"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--1f62ac8c-b718-5a6e-b5b0-1d9259e76d42",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -25414,17 +24380,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--23c7af5b-f06a-54f0-8492-fc5bc2b9d778",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:30:03.000Z",
-      "modified": "2026-11-05T13:30:03.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--1a58ba49-ee73-5043-8bd7-0048ab754d7e",
-      "target_ref": "indicator--0203bac5-a8af-57d6-8967-f42bd90be936"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--23d5b489-98af-5842-a440-7196b0a0c34e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -25520,17 +24475,6 @@
       "relationship_type": "uses",
       "source_ref": "report--1de1ed70-17f4-5316-ac0d-1aa2a8ff4f0d",
       "target_ref": "attack-pattern--94afc18a-e28b-5cfc-8590-dcc0c02113cb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--240709b9-2652-5fa0-9ce3-13bb1bfe1b9e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--6dd97aef-b907-5db7-bf2f-76f7ac85f27f"
     },
     {
       "type": "relationship",
@@ -25993,17 +24937,6 @@
       "relationship_type": "has",
       "source_ref": "software--bc3b1d1f-4c5e-584e-8c97-e35dc8b3e9a2",
       "target_ref": "vulnerability--522dfa08-466d-561a-94b1-0fd8eeadffed"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--24d20d17-7dec-53ae-b9cb-7bff3fadbff1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--14d3d412-ca0b-52f9-bda5-8d3ebeabd8ec",
-      "target_ref": "indicator--5fe4f2f2-9313-52b3-8b46-a350149d40c5"
     },
     {
       "type": "relationship",
@@ -35006,17 +33939,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--38cc7376-a7c5-5208-87a4-e44b080d0e74",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--14d3d412-ca0b-52f9-bda5-8d3ebeabd8ec",
-      "target_ref": "indicator--3755e4be-579a-5914-9284-a48e4b3b4688"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--38d0277c-2512-5fa4-b74c-90428679ffd3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T23:29:39.000Z",
@@ -37206,17 +36128,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--3db29d15-c7ef-5759-b7fa-fdda00e9a351",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "attack-pattern--94afc18a-e28b-5cfc-8590-dcc0c02113cb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--3db581b0-18fe-5c60-80f7-b1e2d6729979",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -39226,17 +38137,6 @@
       "relationship_type": "uses",
       "source_ref": "report--240b3c3a-7dd7-5467-a67a-35fa499b16aa",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--42307a26-1653-51c2-b3e6-ffbfb3eda4e8",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--3add11be-3c1f-5760-a335-8c73fc41b4d9"
     },
     {
       "type": "relationship",
@@ -41936,17 +40836,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--4848b310-d963-5b71-bf18-a8a4cba00900",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--f1070dfa-25e0-54bc-a0a9-f87c5ba7d3d6"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--4854776b-0dd8-5034-9331-1c4ed956cefa",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -44407,17 +43296,6 @@
       "relationship_type": "uses",
       "source_ref": "report--02e58693-286e-563e-a8e5-cfd65c5edd93",
       "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--4d767bd2-86db-5b45-9464-089a4e5eb1b0",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:13.000Z",
-      "modified": "2026-11-05T13:29:13.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--1771639d-8c46-55cd-ae2d-d32ee125c84a",
-      "target_ref": "indicator--25d074dc-f87c-5625-8c18-c5301bb85401"
     },
     {
       "type": "relationship",
@@ -47260,17 +46138,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--53ca79d7-3928-57c5-9c5f-94acd3af1c2f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--7223ce13-b965-56a2-a059-4d3e95b72fa4"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--53caea84-9f06-59f7-87b9-fcc10dcd9bf2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -49328,17 +48195,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--582f51ff-f36c-5a43-b0a1-7f0c5fda5949",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--14d3d412-ca0b-52f9-bda5-8d3ebeabd8ec",
-      "target_ref": "indicator--4ee741dc-03b6-5cfc-b509-afb0ab91e4fe"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--5839ecc3-dbec-5ab7-addd-6d54057d070b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -49456,17 +48312,6 @@
       "relationship_type": "uses",
       "source_ref": "report--47f2df40-8ffc-5b1d-b529-dac278165211",
       "target_ref": "indicator--fefe8c64-2a42-5c90-9170-39e7e168ed48"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--587ceddb-dfca-572e-a266-336c7a846726",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--6074f5a7-5d14-5a40-b20e-0bdcebe15a34"
     },
     {
       "type": "relationship",
@@ -50127,17 +48972,6 @@
       "relationship_type": "has",
       "source_ref": "software--dc282487-fc8d-517e-9e20-297ef2f27c5f",
       "target_ref": "vulnerability--b85ce906-eddd-5246-a0bc-3e35104c7fbd"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--59b2f2d5-66ac-5c4c-acbc-093618d57831",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:35.000Z",
-      "modified": "2026-11-05T13:29:35.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--ff8dd4a2-7dd7-555e-aefb-1008ae07925d",
-      "target_ref": "indicator--2b088349-cb75-52bc-85d6-9165253de1e1"
     },
     {
       "type": "relationship",
@@ -53695,17 +52529,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--621f5be6-ed0d-5381-92a8-5d121df161ff",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--4145c455-b292-5d63-8f11-1a52b7c3c2a5"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--6225c65f-c1bc-5165-9339-002f5c63c179",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T12:59:15.000Z",
@@ -54762,17 +53585,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--64801ce1-c398-5c4f-8ac5-ca7a889afdb1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--c20c38e1-2884-5acd-a956-ce03f2f2db6b"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--6489a001-e3e7-569d-991f-3bcf0970de34",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -55330,17 +54142,6 @@
       "relationship_type": "has",
       "source_ref": "software--80fdea33-94a6-599a-88f2-4b8f719d936c",
       "target_ref": "vulnerability--6065427c-2897-5fd9-8b49-a8922052c6c3"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--6565fe9a-a94c-5a13-9b76-c866b8923d1a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--fe3fb44e-2740-5961-9e5c-149d29494ba2"
     },
     {
       "type": "relationship",
@@ -56049,17 +54850,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--66ec4d20-c843-5dfd-bddd-5702300bb9aa",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--8087cf40-86a6-5319-a276-0b77dce193da"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--66ec4f7e-8c81-5f63-a7d2-1fec2fe31989",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -56507,17 +55297,6 @@
       "relationship_type": "uses",
       "source_ref": "report--26f7817a-17d2-5698-8294-35b3d27bb1c2",
       "target_ref": "attack-pattern--c4489928-de90-5790-a03c-dc56a4c9d32b"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--67adf27f-5d12-5ef7-a9f0-56fb1637f52e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--229c6af7-0e62-5aa4-9307-3b502a8358a7"
     },
     {
       "type": "relationship",
@@ -57717,17 +56496,6 @@
       "relationship_type": "has",
       "source_ref": "software--e1c323d7-bd86-527c-a819-bfa1c671f2c4",
       "target_ref": "vulnerability--80712777-2cd9-5d30-80cc-6a85c99c1b82"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--6a76a987-0cc9-53f6-b121-8f545b2412e5",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--47659aad-3fce-584a-8a3e-19177369d81a"
     },
     {
       "type": "relationship",
@@ -59129,17 +57897,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--6d045579-011f-52e5-adb4-5c3e539021c9",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--2cd5a4f6-f9e8-53d6-8555-a4cb4cd5981a"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--6d062d93-662d-53fc-b39e-87dc32c020d2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -59356,17 +58113,6 @@
       "relationship_type": "has",
       "source_ref": "software--6666dff5-9cd7-5470-ae33-0a613e4d8496",
       "target_ref": "vulnerability--2a69e5f2-eea1-5eaa-a1bd-273e0a50b2a9"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--6d9a1f5a-fd6d-547e-819e-03dbda04a429",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--816bb215-59d9-575f-8cf8-9730e9d7c971"
     },
     {
       "type": "relationship",
@@ -60104,17 +58850,6 @@
       "relationship_type": "has",
       "source_ref": "software--6f45b00f-faa9-53cd-94c4-a71cda64f48c",
       "target_ref": "vulnerability--68c667ea-8967-5724-beb3-bdabb7eaba35"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--6f06ffad-8125-521b-bbce-c2b90cfc37ea",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:13.000Z",
-      "modified": "2026-11-05T13:29:13.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--1771639d-8c46-55cd-ae2d-d32ee125c84a",
-      "target_ref": "attack-pattern--3fc83c04-d94a-5ca3-9a9d-a73dbc36e527"
     },
     {
       "type": "relationship",
@@ -63859,17 +62594,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--776ddebe-7200-5719-acd2-120f8472d931",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--6744f86e-44c4-59f7-959b-60fee0319ca2"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--7770301d-6dd2-557b-a0df-8d72bedeb5c8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T01:04:47.000Z",
@@ -63998,17 +62722,6 @@
       "relationship_type": "has",
       "source_ref": "software--661f4193-f864-581f-afc9-6a1650b9a69a",
       "target_ref": "vulnerability--cfb2b6ea-a63d-592d-8d45-86a97fdd9477"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--77c3bac3-a9f4-501a-b83d-86a15f391460",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:35.000Z",
-      "modified": "2026-11-05T13:29:35.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--ff8dd4a2-7dd7-555e-aefb-1008ae07925d",
-      "target_ref": "indicator--dfd366bc-fa82-5d81-bf44-94c3c30c4481"
     },
     {
       "type": "relationship",
@@ -64449,17 +63162,6 @@
       "relationship_type": "has",
       "source_ref": "software--2efe915c-8461-5380-aba5-51e3ed913405",
       "target_ref": "vulnerability--e8ba6df4-b791-5984-aa36-97e262dcc5aa"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--789e6687-d72d-5dbb-930f-75908c546f0a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T12:57:56.000Z",
-      "modified": "2026-11-05T12:57:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--7391a194-a443-5b03-b4ee-2a12c33e852e",
-      "target_ref": "attack-pattern--2a0eb82d-9673-5f53-b588-4a05cef9a7de"
     },
     {
       "type": "relationship",
@@ -65751,17 +64453,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--7aeb70a0-e0fc-524f-9b90-a8f4b0e5a31a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--14d3d412-ca0b-52f9-bda5-8d3ebeabd8ec",
-      "target_ref": "attack-pattern--78e9680c-6237-58ae-9fbc-cc54d6a2ebad"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--7aec3368-6d6c-5320-a67e-bf91be7ea9ab",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-17T20:21:12.000Z",
@@ -66847,17 +65538,6 @@
       "relationship_type": "uses",
       "source_ref": "report--dd28559e-34d6-5e2b-83de-481e68f4e401",
       "target_ref": "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--7d202586-33a7-51de-a054-d93dacba5479",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--14d3d412-ca0b-52f9-bda5-8d3ebeabd8ec",
-      "target_ref": "indicator--b50adc9c-77ba-52b6-9596-1838e2069b76"
     },
     {
       "type": "relationship",
@@ -68347,17 +67027,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--8030fca5-4cec-5551-a5f2-24c06b0828f4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--14d3d412-ca0b-52f9-bda5-8d3ebeabd8ec",
-      "target_ref": "indicator--f8d6e679-0b40-5cd3-8e27-52301d8a25e1"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--8040ab8a-ab29-56f7-8ba1-b465f5d3c2b9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -69124,17 +67793,6 @@
       "relationship_type": "uses",
       "source_ref": "report--654a3c0d-618b-5633-88b2-79d5e36b9afb",
       "target_ref": "indicator--dccccbd9-8c10-505b-9837-343e34f66a04"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--8231b79d-6ff7-54ec-9e28-c512c7be7f53",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--3fbf7782-f5f8-53aa-9698-f7885a9cc814"
     },
     {
       "type": "relationship",
@@ -69960,17 +68618,6 @@
       "relationship_type": "uses",
       "source_ref": "report--7b399ce8-6622-599a-80ae-7d1d76cb5684",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--842b863c-4e3c-55ac-ac84-f96c26b9edb9",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--8d2308e8-9112-5ce2-9c57-f30ca9861e85"
     },
     {
       "type": "relationship",
@@ -78313,17 +76960,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--97386763-72a8-5edd-8aeb-b01655c9c446",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T12:58:03.000Z",
-      "modified": "2026-11-05T12:58:03.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--ef5123a0-e00f-56d0-ac32-58042a8548aa",
-      "target_ref": "attack-pattern--01b0e09b-1506-5d2d-8ffa-f7854bbc1154"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--97392afb-e1b6-5e9c-8cc8-21b3160d4375",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -78914,17 +77550,6 @@
       "relationship_type": "uses",
       "source_ref": "report--e1dafaea-97b0-5400-8c17-97ca3ed73115",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--9827ab8c-896b-5bf4-91c7-9c99844e9b76",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:13.000Z",
-      "modified": "2026-11-05T13:29:13.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--1771639d-8c46-55cd-ae2d-d32ee125c84a",
-      "target_ref": "indicator--06c3e867-66c6-5acb-8eba-e60b463cabdc"
     },
     {
       "type": "relationship",
@@ -84165,17 +82790,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--a31dec85-08f9-53f3-a88d-5f9bc0f20d8a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--e69ad238-ff36-5a01-b217-bf90ce3f1a75"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--a324f29b-91d7-5269-a37b-71b88891449c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -85866,17 +84480,6 @@
       "relationship_type": "has",
       "source_ref": "software--232c0d23-797a-59f1-b044-2c0c9dd760f4",
       "target_ref": "vulnerability--80712777-2cd9-5d30-80cc-6a85c99c1b82"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--a6396c89-69e4-56d8-8175-571b0f80d6ed",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:35.000Z",
-      "modified": "2026-11-05T13:29:35.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--ff8dd4a2-7dd7-555e-aefb-1008ae07925d",
-      "target_ref": "indicator--83c0bc1b-2e1b-5181-8a46-68f54b3dac29"
     },
     {
       "type": "relationship",
@@ -88367,17 +86970,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--ab28958b-17b7-5039-9397-87dac266ed11",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--14d3d412-ca0b-52f9-bda5-8d3ebeabd8ec",
-      "target_ref": "indicator--5ba791fe-96c3-57f4-a5dd-16e955922f9d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--ab294ea6-edd6-5dc8-9c41-043b6f78dcd6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -88583,17 +87175,6 @@
       "relationship_type": "has",
       "source_ref": "software--00cea79b-8186-5f8d-8505-725bcf262732",
       "target_ref": "vulnerability--972cb74e-20e3-509e-a53a-bd0554d60133"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--ab9e63c8-7b40-59db-a0da-d7b7a7788096",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--14d3d412-ca0b-52f9-bda5-8d3ebeabd8ec",
-      "target_ref": "indicator--682d4f2d-ba60-5793-b081-96a042748cdb"
     },
     {
       "type": "relationship",
@@ -89709,17 +88290,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--ae0ab4ae-3a67-571e-8d15-52758c118c6c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--14d3d412-ca0b-52f9-bda5-8d3ebeabd8ec",
-      "target_ref": "indicator--d872b7a5-f696-5e2c-be5c-7dc7bb8fa0b2"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--ae0b38cc-df23-5b5c-ba33-44926689fdca",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -90765,17 +89335,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--b07d266e-896e-51f7-92c4-08a11df39fb5",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--508a018f-8503-50bf-92cb-fe2243c4fb53"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--b0892f58-70d7-5183-8c55-d2491a3eee24",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -91630,17 +90189,6 @@
       "relationship_type": "has",
       "source_ref": "software--7c56fa6a-c4d7-5f64-b84b-c982cda54be0",
       "target_ref": "vulnerability--1d1d7db0-8c34-50d8-849a-939cfd3c97be"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--b2946796-b820-5680-a594-32f0ceccfeb1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--2091aca0-7e95-5204-b650-b4746ff92284"
     },
     {
       "type": "relationship",
@@ -92884,17 +91432,6 @@
       "relationship_type": "has",
       "source_ref": "software--991ceaf4-0efb-569c-a5e5-4b0786effa2b",
       "target_ref": "vulnerability--f59a06b8-c8c4-52cc-a8b4-458ad6147e98"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--b4c9d2d0-6a2e-5c06-8dd5-30c809cc7a8a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--b151bdd5-80ed-53cb-99e9-31f7ab7b6f0e"
     },
     {
       "type": "relationship",
@@ -94780,17 +93317,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--b94833ba-64ce-57e8-9d65-8c252d680e5e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:30:03.000Z",
-      "modified": "2026-11-05T13:30:03.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--1a58ba49-ee73-5043-8bd7-0048ab754d7e",
-      "target_ref": "indicator--2b48f6aa-f94b-5380-90ed-835ac917a6dc"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--b94f076e-bdec-5e50-b0ef-8066d4fd13f8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -96474,17 +95000,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--bc9dff2f-5962-5cb5-af16-942c4e0f078c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--983324a6-fe14-5c71-a08d-87ab80a160dd"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--bca3121e-55ba-59fb-9749-7a6986f28e61",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -96866,17 +95381,6 @@
       "relationship_type": "has",
       "source_ref": "software--1993bef0-a7d6-5080-a0ee-30b12362b38d",
       "target_ref": "vulnerability--1c7b7baf-2735-5bab-a652-97bd8e1e5dc9"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--bdb1cd1a-ee9a-57be-a481-6c98b4e47eb1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--14d3d412-ca0b-52f9-bda5-8d3ebeabd8ec",
-      "target_ref": "indicator--0cf183c9-de89-5a13-80e4-91412da3ef76"
     },
     {
       "type": "relationship",
@@ -98333,17 +96837,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--c092e0e7-b739-5677-9d47-0b42a1e3ae93",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--2ea827fe-49d4-513f-b926-3bbd5feb56ed"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--c0931ac7-2188-5c09-b949-4f7d14974855",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -99433,17 +97926,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--c2a5428a-6aa1-5334-bba2-40a7c57c0fe1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:13.000Z",
-      "modified": "2026-11-05T13:29:13.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--1771639d-8c46-55cd-ae2d-d32ee125c84a",
-      "target_ref": "indicator--15d00e3a-3e17-5733-8afb-2cc9fd835d76"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--c2abfa95-8dc3-59ab-a354-80510c71c50b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-14T00:24:40.000Z",
@@ -99495,17 +97977,6 @@
       "relationship_type": "has",
       "source_ref": "software--bd51dce1-4e1a-5e70-8a76-2acc50522f61",
       "target_ref": "vulnerability--7a171171-9e52-5577-be3c-35fb19d97508"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--c2b8d7ea-ea0a-5dd0-bcd2-0c9975d375bb",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:30:03.000Z",
-      "modified": "2026-11-05T13:30:03.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--1a58ba49-ee73-5043-8bd7-0048ab754d7e",
-      "target_ref": "indicator--356fde58-aba8-559e-9c5c-58e0611017c0"
     },
     {
       "type": "relationship",
@@ -100694,17 +99165,6 @@
       "relationship_type": "has",
       "source_ref": "software--8f5074c1-7106-58b5-906d-af9cfe4d83f2",
       "target_ref": "vulnerability--d8e16767-9394-5977-a8b5-1c6792debfde"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--c587eb34-9b7d-514a-b8cc-18fd5a95be48",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:35.000Z",
-      "modified": "2026-11-05T13:29:35.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--ff8dd4a2-7dd7-555e-aefb-1008ae07925d",
-      "target_ref": "indicator--4d8f00ba-d74d-54e8-80a0-de756a5551af"
     },
     {
       "type": "relationship",
@@ -102381,17 +100841,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--c9217a41-295b-5ab6-b784-1f6b5a3f4601",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:35.000Z",
-      "modified": "2026-11-05T13:29:35.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--ff8dd4a2-7dd7-555e-aefb-1008ae07925d",
-      "target_ref": "indicator--c91dd6c6-6d65-5f92-bc67-a2c6c408864b"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--c940f8dc-708f-5245-8ff5-e0e12e475957",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -103987,17 +102436,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--cca8ea93-ec9a-5e27-8691-35cdc077b0f3",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--087f5884-951e-58c0-a655-3a059a49d7aa"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--ccb6e095-67dc-57f6-aa73-4c37f5a11efc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -104625,17 +103063,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--ce18cc88-cae3-57c8-ae49-f1aff2a80176",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:13.000Z",
-      "modified": "2026-11-05T13:29:13.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--1771639d-8c46-55cd-ae2d-d32ee125c84a",
-      "target_ref": "indicator--0f53165a-ecea-5c80-bfd5-b39b4c17ef7c"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--ce1c2015-4132-5f23-aa6d-8cafb31eb34b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -105094,17 +103521,6 @@
       "relationship_type": "uses",
       "source_ref": "report--c271f33e-220c-5308-b804-25b9c856c0de",
       "target_ref": "attack-pattern--c29bff81-a408-5684-8e30-56be5debd839"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--cef5e7ad-2739-5039-9699-af1c44c50076",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--bb42b5d6-b16e-5347-a108-f676dbfeff60"
     },
     {
       "type": "relationship",
@@ -106011,17 +104427,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--d13a0d60-bf8b-5c3f-b201-4dded3f0a8df",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:35.000Z",
-      "modified": "2026-11-05T13:29:35.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--ff8dd4a2-7dd7-555e-aefb-1008ae07925d",
-      "target_ref": "indicator--10729263-7248-50bc-8b1f-91cdbc9e7f9e"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--d13d4433-a383-5c92-8df9-fca687e6a254",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -106623,17 +105028,6 @@
       "relationship_type": "has",
       "source_ref": "software--b4b1a463-e113-541a-a7cd-1401ef64c81f",
       "target_ref": "vulnerability--9f94ec65-bec8-5bc9-83f4-5c770b9e9edd"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--d297134c-0570-5b27-8a47-588d17c0fc7c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--14d3d412-ca0b-52f9-bda5-8d3ebeabd8ec",
-      "target_ref": "indicator--c98857b7-f911-5d2b-b181-7faa64b2cc68"
     },
     {
       "type": "relationship",
@@ -107815,17 +106209,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--d592f7b8-73c0-5f24-b1bf-1d0a92006fc6",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--14d3d412-ca0b-52f9-bda5-8d3ebeabd8ec",
-      "target_ref": "indicator--b5c49dea-4aa1-5a24-804d-e1b0efa96790"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--d594cd1f-47e8-5009-b280-b196724c4c04",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -107888,17 +106271,6 @@
       "relationship_type": "has",
       "source_ref": "software--82ae5a7f-1029-5ee1-906e-9eead3d03eb3",
       "target_ref": "vulnerability--edec5bb2-4ab8-5fbf-b703-c1cb8317573a"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--d5b8b7fc-ed01-5a3b-b8f4-7c993d81958c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:13.000Z",
-      "modified": "2026-11-05T13:29:13.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--1771639d-8c46-55cd-ae2d-d32ee125c84a",
-      "target_ref": "indicator--89716428-a6d8-526f-abc0-8c1008876b68"
     },
     {
       "type": "relationship",
@@ -110532,17 +108904,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--db6cb2b6-f4d5-521d-a878-498f82577ca6",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--14d3d412-ca0b-52f9-bda5-8d3ebeabd8ec",
-      "target_ref": "indicator--810b9693-5c9a-59e8-82ed-1c0a06f031e2"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--db6e2c48-d0d4-596c-86b5-462b42ad29a9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -111265,17 +109626,6 @@
       "relationship_type": "has",
       "source_ref": "software--75708b38-8519-5ee8-8e81-b60ebaaa2429",
       "target_ref": "vulnerability--915dd365-0cc9-5f4a-b463-f5e266725da3"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--dd3bde70-95d6-55bc-b2f9-de588712aae7",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--14d3d412-ca0b-52f9-bda5-8d3ebeabd8ec",
-      "target_ref": "indicator--d219acf5-c08c-5b3a-a00d-1dd375a46ba4"
     },
     {
       "type": "relationship",
@@ -112875,17 +111225,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--e0ce079d-d68f-56c3-9594-af3c2d860e87",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--6685a7f3-dcfc-57fc-831a-71578f3772b0"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--e0d364d4-37d5-5190-86bd-6179946067eb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -113920,17 +112259,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--e32423fd-be4e-545c-9ce0-1a1284910f3b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--aeec7000-b3d1-5fcc-8939-39f51a79f6cd"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--e32adb18-c266-54c0-a055-1b4e43ed8151",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-16T17:10:51.000Z",
@@ -114235,17 +112563,6 @@
       "relationship_type": "has",
       "source_ref": "software--5b413be4-6064-5692-9508-8f53691555a4",
       "target_ref": "vulnerability--cd0da0d4-5014-50f3-9089-137d9300c388"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--e3e2951a-4ea3-5c0a-bd13-13b6079e5ca6",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--14d3d412-ca0b-52f9-bda5-8d3ebeabd8ec",
-      "target_ref": "indicator--821021bb-47d6-5e91-89c4-e6ea474de70d"
     },
     {
       "type": "relationship",
@@ -115966,17 +114283,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--e7979e7d-aa45-5814-afb2-5f97f9487e05",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--bbf368a0-2081-5270-ae23-287d016e0ef7"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--e79974df-3e89-5f70-82a5-cb0434af3676",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-17T15:47:00.000Z",
@@ -117018,17 +115324,6 @@
       "relationship_type": "has",
       "source_ref": "software--08f6c867-369a-5f0c-87f7-27b5496737c1",
       "target_ref": "vulnerability--dd59c8d3-997e-5b8b-9c5e-2fe155fd6fcc"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--ea0ab85b-63bd-5035-bd78-36e15615fdbf",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:13.000Z",
-      "modified": "2026-11-05T13:29:13.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--1771639d-8c46-55cd-ae2d-d32ee125c84a",
-      "target_ref": "indicator--12cc12c0-530c-5f2c-b3ac-8051febdcfb6"
     },
     {
       "type": "relationship",
@@ -119222,17 +117517,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--ee7368b7-24da-5b66-9e8c-95152e0bcdd1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--001dfb45-423c-56d4-b277-8feb5be8bd7b",
-      "target_ref": "vulnerability--b4fd0438-0de8-5a65-ad04-c3d1823425af"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--ee7530ae-1a46-554f-93ac-d371febe4350",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -119757,17 +118041,6 @@
       "relationship_type": "has",
       "source_ref": "software--9dcf835a-e17b-50a2-b9ed-1294bbbe40fd",
       "target_ref": "vulnerability--53a6326c-bdb2-5ca7-87e2-717ce5a97ad3"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--ef57c02c-8811-58e6-bc27-baa2e815cccb",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--5e0980d4-378e-5acd-8a6c-4a688514e46b"
     },
     {
       "type": "relationship",
@@ -120795,17 +119068,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--f1d88e50-f6f1-5828-aaa2-2fb218b4b345",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:35.000Z",
-      "modified": "2026-11-05T13:29:35.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--ff8dd4a2-7dd7-555e-aefb-1008ae07925d",
-      "target_ref": "indicator--01232a43-7ca1-5986-8f48-cc0f91811d8c"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--f1e14c52-bf38-5a05-ae5f-ab4974a012c8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T22:33:47.000Z",
@@ -121462,17 +119724,6 @@
       "relationship_type": "uses",
       "source_ref": "report--ddfa37c9-277c-5b20-9e26-86b3c49a8f95",
       "target_ref": "attack-pattern--e45ab8fc-efb0-5498-ad7e-0b8b432b8de2"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--f31236b6-3c29-55c6-b603-763e066002e2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "target_ref": "indicator--6160fa33-5d70-5f42-aa00-2c7fff0fd0e3"
     },
     {
       "type": "relationship",
@@ -132516,83 +130767,6 @@
       },
       "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--06b2e204-c65e-5a55-b4a7-36d7544e724a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:56.000Z",
-      "modified": "2026-11-05T13:29:56.000Z",
-      "name": "ClearFake: New infrastructure identified for macOS payload delivery",
-      "description": "## Overview\n\nThreatFox documented 35 new domains associated with the ClearFake campaign, a malware distribution network known for utilizing compromised websites and EtherHiding techniques to facilitate drive-by downloads. The newly identified infrastructure shows a targeted focus on macOS-based payloads, evidenced by associated naming conventions and metadata in the threat intelligence reporting.\n\n## Impact\n\nClearFake campaigns utilize social engineering, often manifesting as fraudulent update prompts, to trick users into downloading malicious binaries. Observed activity primarily concerns payload delivery via drive-by download or deceptive landing pages.\n\n## Recommendation\n\n* Block the identified domains at the organization's DNS resolver and web proxy.\n* Monitor EDR telemetry for browser-initiated downloads of suspicious DMG or PKG files, particularly from the newly identified infrastructure.\n* Review web proxy logs for user traffic directed to the listed \".xyz\", \".click\", and \".store\" domains.\n",
-      "published": "2026-11-05T13:29:56.000Z",
-      "object_refs": [
-        "attack-pattern--94afc18a-e28b-5cfc-8590-dcc0c02113cb",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "indicator--087f5884-951e-58c0-a655-3a059a49d7aa",
-        "indicator--15027173-e30d-5fa2-8e76-740c135cf301",
-        "indicator--2091aca0-7e95-5204-b650-b4746ff92284",
-        "indicator--229c6af7-0e62-5aa4-9307-3b502a8358a7",
-        "indicator--2cd5a4f6-f9e8-53d6-8555-a4cb4cd5981a",
-        "indicator--2ea827fe-49d4-513f-b926-3bbd5feb56ed",
-        "indicator--3add11be-3c1f-5760-a335-8c73fc41b4d9",
-        "indicator--3b2c012d-42c1-5835-8454-f2d8e32f9bf0",
-        "indicator--3fbf7782-f5f8-53aa-9698-f7885a9cc814",
-        "indicator--4145c455-b292-5d63-8f11-1a52b7c3c2a5",
-        "indicator--47659aad-3fce-584a-8a3e-19177369d81a",
-        "indicator--4d23aebd-fb42-5ce6-a4b8-5a72403631c3",
-        "indicator--508a018f-8503-50bf-92cb-fe2243c4fb53",
-        "indicator--5e0980d4-378e-5acd-8a6c-4a688514e46b",
-        "indicator--6074f5a7-5d14-5a40-b20e-0bdcebe15a34",
-        "indicator--6160fa33-5d70-5f42-aa00-2c7fff0fd0e3",
-        "indicator--6685a7f3-dcfc-57fc-831a-71578f3772b0",
-        "indicator--6744f86e-44c4-59f7-959b-60fee0319ca2",
-        "indicator--697f1973-915b-581c-840f-79039d1ef276",
-        "indicator--6dd97aef-b907-5db7-bf2f-76f7ac85f27f",
-        "indicator--7223ce13-b965-56a2-a059-4d3e95b72fa4",
-        "indicator--784158f8-abca-57b8-bd51-f8f46fc33e34",
-        "indicator--8087cf40-86a6-5319-a276-0b77dce193da",
-        "indicator--816bb215-59d9-575f-8cf8-9730e9d7c971",
-        "indicator--8d2308e8-9112-5ce2-9c57-f30ca9861e85",
-        "indicator--983324a6-fe14-5c71-a08d-87ab80a160dd",
-        "indicator--aeec7000-b3d1-5fcc-8939-39f51a79f6cd",
-        "indicator--b151bdd5-80ed-53cb-99e9-31f7ab7b6f0e",
-        "indicator--bb42b5d6-b16e-5347-a108-f676dbfeff60",
-        "indicator--bbf368a0-2081-5270-ae23-287d016e0ef7",
-        "indicator--c20c38e1-2884-5acd-a956-ce03f2f2db6b",
-        "indicator--d2f3ae24-f1d4-52b9-9e6e-7abaab9ce0be",
-        "indicator--e69ad238-ff36-5a01-b217-bf90ce3f1a75",
-        "indicator--f1070dfa-25e0-54bc-a0a9-f87c5ba7d3d6",
-        "indicator--fe3fb44e-2740-5961-9e5c-149d29494ba2"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-05-clearfake-indicators",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-clearfake-indicators/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://threatfox.abuse.ch/browse/malware/js.clearfake/"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-11-05-clearfake-indicators",
-      "x_craftedsignal_event_id": "brief-2026-11-05-clearfake-indicators",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-clearfake-indicators/",
-      "x_craftedsignal_activity_at": "2026-11-05T13:29:56.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -144654,71 +142828,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--14d3d412-ca0b-52f9-bda5-8d3ebeabd8ec",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:28:55.000Z",
-      "modified": "2026-11-05T13:28:55.000Z",
-      "name": "Bashlite Botnet: New IoT Payload Delivery Infrastructure",
-      "description": "## Overview\n\nAbuse.ch has identified 14 new malicious URLs linked to the Bashlite (also known as Gafgyt) IoT botnet. These indicators, observed on 2026-11-04, point to binary payloads tailored for multiple CPU architectures, including ARM, MIPS, PowerPC, SPARC, and x86_64. The infrastructure is centralized on the IP address 181.214.147.11.\n\n## Impact\n\nThe identified indicators represent active payload delivery vectors. Bashlite typically targets internet-exposed IoT devices to incorporate them into botnets for distributed denial-of-service (DDoS) operations.\n\n## Recommendation\n\n- Block all ingress and egress traffic to/from the IP address 181.214.147.11 at the perimeter firewall and web proxy.\n- Audit network logs for any successful HTTP GET requests to the identified URLs, as these indicate potential device infection.\n- Implement outbound traffic filtering to prevent IoT devices from downloading arbitrary binaries from unknown external web servers.\n",
-      "published": "2026-11-05T13:28:55.000Z",
-      "labels": [
-        "bashlite",
-        "botnet",
-        "gafgyt",
-        "iot",
-        "malware"
-      ],
-      "object_refs": [
-        "attack-pattern--78e9680c-6237-58ae-9fbc-cc54d6a2ebad",
-        "attack-pattern--942c509a-a6cb-5ec1-bdbc-488dbadf021d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "indicator--0cf183c9-de89-5a13-80e4-91412da3ef76",
-        "indicator--3755e4be-579a-5914-9284-a48e4b3b4688",
-        "indicator--4ee741dc-03b6-5cfc-b509-afb0ab91e4fe",
-        "indicator--5ba791fe-96c3-57f4-a5dd-16e955922f9d",
-        "indicator--5fe4f2f2-9313-52b3-8b46-a350149d40c5",
-        "indicator--682d4f2d-ba60-5793-b081-96a042748cdb",
-        "indicator--810b9693-5c9a-59e8-82ed-1c0a06f031e2",
-        "indicator--821021bb-47d6-5e91-89c4-e6ea474de70d",
-        "indicator--b50adc9c-77ba-52b6-9596-1838e2069b76",
-        "indicator--b5c49dea-4aa1-5a24-804d-e1b0efa96790",
-        "indicator--c98857b7-f911-5d2b-b181-7faa64b2cc68",
-        "indicator--d219acf5-c08c-5b3a-a00d-1dd375a46ba4",
-        "indicator--d872b7a5-f696-5e2c-be5c-7dc7bb8fa0b2",
-        "indicator--f66928db-1785-58e7-85f8-8d5b1fa1065c",
-        "indicator--f8d6e679-0b40-5cd3-8e27-52301d8a25e1"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-05-bashlite-indicators",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-bashlite-indicators/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.bashlite"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://threatfox.abuse.ch/browse/malware/elf.bashlite/"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-11-05-bashlite-indicators",
-      "x_craftedsignal_event_id": "brief-2026-11-05-bashlite-indicators",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-bashlite-indicators/",
-      "x_craftedsignal_activity_at": "2026-11-05T13:28:55.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--14d6f234-5391-5bdd-86c6-23f54e06692f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-29T14:58:19.000Z",
@@ -146606,67 +144715,6 @@
       },
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--1771639d-8c46-55cd-ae2d-d32ee125c84a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:13.000Z",
-      "modified": "2026-11-05T13:29:13.000Z",
-      "name": "Jackskid botnet command-and-control infrastructure",
-      "description": "## Overview\n\nThreatFox reported 8 new indicators of compromise for the Jackskid (elf.jackskid) botnet. The indicators consist of IP addresses communicating over port 443, suggesting an attempt to masquerade command-and-control traffic as standard HTTPS. Jackskid is a known variant of the Mirai malware family used primarily for distributed denial-of-service (DDoS) operations.\n\n## Recommendation\n\n- Block the identified C2 IP addresses at the perimeter firewall and egress proxy.\n- Implement network monitoring to detect outbound connections from internal assets to these specific IP addresses on port 443.\n- Review historical logs for any existing connections to the provided IOCs to identify potentially compromised internal endpoints.\n",
-      "published": "2026-11-05T13:29:13.000Z",
-      "labels": [
-        "botnet",
-        "ddos",
-        "jackskid",
-        "mirai",
-        "network-security"
-      ],
-      "object_refs": [
-        "attack-pattern--3fc83c04-d94a-5ca3-9a9d-a73dbc36e527",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "indicator--06c3e867-66c6-5acb-8eba-e60b463cabdc",
-        "indicator--0f53165a-ecea-5c80-bfd5-b39b4c17ef7c",
-        "indicator--12cc12c0-530c-5f2c-b3ac-8051febdcfb6",
-        "indicator--15d00e3a-3e17-5733-8afb-2cc9fd835d76",
-        "indicator--25d074dc-f87c-5625-8c18-c5301bb85401",
-        "indicator--50c79f30-1bcd-509d-9c17-b15b1efc48d7",
-        "indicator--719d07d8-0fec-5e97-803e-3567d90019e4",
-        "indicator--89716428-a6d8-526f-abc0-8c1008876b68"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-05-jackskid-c2",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-jackskid-c2/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/deepfield/public-research/tree/main/jackskid"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.jackskid"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://threatfox.abuse.ch/browse/malware/elf.jackskid/"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-11-05-jackskid-c2",
-      "x_craftedsignal_event_id": "brief-2026-11-05-jackskid-c2",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-jackskid-c2/",
-      "x_craftedsignal_activity_at": "2026-11-05T13:29:13.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -149661,50 +147709,6 @@
       },
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--1a58ba49-ee73-5043-8bd7-0048ab754d7e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:30:03.000Z",
-      "modified": "2026-11-05T13:30:03.000Z",
-      "name": "FakeUpdates Indicators of Compromise",
-      "description": "ThreatFox listed three new FAKEUPDATES (js.fakeupdates) indicators of compromise first seen on 2026-11-04. The indicators consist of two domains classified as botnet_cc and one URL classified as payload_delivery.\n",
-      "published": "2026-11-05T13:30:03.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "indicator--0203bac5-a8af-57d6-8967-f42bd90be936",
-        "indicator--2b48f6aa-f94b-5380-90ed-835ac917a6dc",
-        "indicator--356fde58-aba8-559e-9c5c-58e0611017c0"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-05-fakeupdates-indicators",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-fakeupdates-indicators/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.fakeupdates"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://threatfox.abuse.ch/browse/malware/js.fakeupdates/"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-11-05-fakeupdates-indicators",
-      "x_craftedsignal_event_id": "brief-2026-11-05-fakeupdates-indicators",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-fakeupdates-indicators/",
-      "x_craftedsignal_activity_at": "2026-11-05T13:30:03.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -228897,55 +226901,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--7391a194-a443-5b03-b4ee-2a12c33e852e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T12:57:56.000Z",
-      "modified": "2026-11-05T12:57:56.000Z",
-      "name": "RoboForm Password Manager DLL sideloading risk",
-      "description": "## Overview\n\nAdversaries can potentially abuse the DLL loading behavior of the RoboForm Password Manager to execute arbitrary code. By placing a malicious file named roboform.dll or roboform-x64.dll in an unexpected location, an attacker can trick legitimate RoboForm binaries (such as robotaskbaricon.exe) into loading the malicious library instead of the authentic one, leading to process injection or privilege escalation.\n\n## Impact\n\nSuccessful exploitation allows for arbitrary code execution within the security context of the legitimate RoboForm process, potentially facilitating persistence or local privilege escalation.\n\n## Recommendation\n\n- Deploy the provided Sigma rule to monitor for image loads of roboform.dll from unauthorized paths.\n- Review environment-specific installation paths (e.g., AppData\\Local for per-user installations) and update the provided filters to minimize false positives.\n- Audit workstations for unexpected versions of RoboForm binaries or DLLs residing in writeable directories.\n",
-      "published": "2026-11-05T12:57:56.000Z",
-      "labels": [
-        "dll-sideloading",
-        "execution",
-        "persistence",
-        "privilege-escalation"
-      ],
-      "object_refs": [
-        "attack-pattern--2a0eb82d-9673-5f53-b588-4a05cef9a7de",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--bae7d9c8-d40f-5d10-a869-473ae8e1e63d"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-05-roboform-sideloading",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-roboform-sideloading/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/SigmaHQ/sigma/blob/main/rules/windows/image_load/image_load_side_load_robform.yml"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://twitter.com/StopMalvertisin/status/1648604148848549888"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-11-05-roboform-sideloading",
-      "x_craftedsignal_event_id": "brief-2026-11-05-roboform-sideloading",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-roboform-sideloading/",
-      "x_craftedsignal_activity_at": "2026-11-05T12:57:56.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--7393f617-0090-5eb2-9d60-6aa6da725a79",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T10:55:22.000Z",
@@ -239596,50 +237551,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--7f42a459-523d-54fc-9a6a-1fef473bf6b9",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T12:58:18.000Z",
-      "modified": "2026-11-05T16:33:05.000Z",
-      "name": "eosphoros-ai DB-GPT: Code injection vulnerability (CVE-2026-123018)",
-      "description": "A security flaw (CVE-2026-123018) has been identified in eosphoros-ai DB-GPT versions up to 0.8.2. The vulnerability resides in the `execute_code` function within the `code_utils.py` file of the `CodeAction` component. This flaw allows for code injection and can be initiated remotely. Public exploit code for this vulnerability is available. The project was notified via an issue report but has not yet responded.\n",
-      "published": "2026-11-05T12:58:18.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--001dfb45-423c-56d4-b277-8feb5be8bd7b",
-        "vulnerability--b4fd0438-0de8-5a65-ad04-c3d1823425af"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-05-db-gpt-rce",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-db-gpt-rce/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123018"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=CVE-2026-123018\u0026utm_source=rss\u0026utm_medium=rss"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-05-db-gpt-rce",
-      "x_craftedsignal_event_id": "brief-2026-11-05-db-gpt-rce",
-      "x_craftedsignal_revision": 2,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-db-gpt-rce/",
-      "x_craftedsignal_activity_at": "2026-11-05T16:33:05.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 8.3,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--7f470d5e-d193-531b-9fa8-279d2b3eb9b8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:33:28.000Z",
@@ -247123,50 +245034,6 @@
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_epss_max": 0.01376,
       "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--8734beae-6d1d-5588-baff-cbd6899593a2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T12:51:38.000Z",
-      "modified": "2026-11-05T12:51:38.000Z",
-      "name": "Mattermost Desktop, Server, and Plugins: Multiple Vulnerabilities",
-      "description": "## Overview\n\nThe German Federal Office for Information Security (BSI) has issued a security advisory regarding multiple unspecified vulnerabilities affecting Mattermost Desktop, Mattermost Server, and various Mattermost Plugins. Technical details regarding the nature of these vulnerabilities, the potential attack vectors, and the specific impact remain undisclosed at this time. Organizations using these products should monitor the official Mattermost security updates page for further information.\n\n## Recommendation\n\n* Inventory all internal deployments of Mattermost Server, Desktop applications, and installed plugins.\n* Monitor the official Mattermost security release notes and the BSI WID portal for the publication of patched versions and CVE identifiers.\n* Prioritize applying vendor-supplied updates as soon as they become available for the affected product suite.\n",
-      "published": "2026-11-05T12:51:38.000Z",
-      "labels": [
-        "informational",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--20241b10-42f3-54a1-bffb-19dc84f77c3f",
-        "software--f3ea32a8-c925-5f3f-92e7-6ecf05ea6a49",
-        "software--f73b7e8f-8721-5ea6-8fe3-0037e3e5d721"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-05-mattermost-vulnerabilities",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-mattermost-vulnerabilities/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4358"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-11-05-mattermost-vulnerabilities",
-      "x_craftedsignal_event_id": "brief-2026-11-05-mattermost-vulnerabilities",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-mattermost-vulnerabilities/",
-      "x_craftedsignal_activity_at": "2026-11-05T12:51:38.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -303756,7 +301623,7 @@
       "id": "report--c722d9d8-20f8-592f-bff9-5fbf23e22fb6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T22:26:30.000Z",
-      "modified": "2026-12-03T22:26:30.000Z",
+      "modified": "2026-12-05T13:31:08.000Z",
       "name": "Intlify Vue I18n stored cross-site scripting (CVE-2026-144408)",
       "description": "## Overview\n\nVue I18n, an internationalization plugin for Vue.js, is vulnerable to stored cross-site scripting (XSS) in its server-side rendering (SSR) process. The vulnerability exists within the sanitizeTranslatedHtml() function located in packages/shared/src/sanitize.ts. When the 'escapeParameter' configuration is enabled, the sanitization logic fails to properly inspect 'javascript:' URLs if an attacker-controlled translation ends with an unterminated 'href' or 'src' attribute. This permits the browser to continue tokenizing the string into subsequent page markup, resulting in the execution of injected code upon rendering. Client-side innerHTML fragment parsing is unaffected as the incomplete tag is dropped.\n\n## Impact\n\nSuccessful exploitation allows for stored XSS within the application origin. This includes an iframe-based variant that requires no user interaction, potentially leading to unauthorized script execution in the context of the user's session.\n\n## Recommendation\n\n- Update the Vue I18n plugin to version 11.4.19 or 12.0.0-alpha.10, where this vulnerability is resolved.\n- Audit applications using Vue I18n with the 'escapeParameter' configuration enabled to identify instances where translation strings may be sourced from untrusted inputs.\n- Prioritize remediation for applications performing server-side rendering (SSR) of translation content.",
       "published": "2026-12-03T22:26:30.000Z",
@@ -303782,20 +301649,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144408"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=440CAD91-8A0D-5A15-B59D-31DB2DF16CB3\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-03-vue-i18n-xss-cve-2026-144408",
       "x_craftedsignal_event_id": "brief-2026-12-03-vue-i18n-xss-cve-2026-144408",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-vue-i18n-xss-cve-2026-144408/",
-      "x_craftedsignal_activity_at": "2026-12-03T22:26:30.000Z",
+      "x_craftedsignal_activity_at": "2026-12-05T13:31:08.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.00491,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -336341,44 +334213,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--ead75d5e-9ce1-5cd8-85f2-9b67812561d7",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T12:51:29.000Z",
-      "modified": "2026-11-05T12:51:29.000Z",
-      "name": "Gogs: Security bypass and denial of service vulnerability",
-      "description": "## Overview\n\nThe BSI (WID-SEC-2026-4360) reports an unpatched vulnerability in the Gogs self-hosted Git service. A remote, authenticated attacker can exploit this flaw to bypass established security measures and induce a denial-of-service (DoS) condition. No patch is currently available.\n\n## Impact\n\nThe vulnerability allows authenticated users to impact the availability of the Gogs service and potentially circumvent security protections defined within the application, leading to unauthorized operations or service interruption.\n\n## Recommendation\n\n- Monitor Gogs application logs and server health for signs of service instability or abnormal resource consumption associated with authenticated sessions.\n- Limit administrative access to Gogs to trusted personnel to mitigate the risk from malicious authenticated actors.\n- Review and restrict repository access permissions until a security update is released.\n- Monitor the Gogs project page and official security advisories for the release of a patch.\n",
-      "published": "2026-11-05T12:51:29.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--e11f16ed-ab70-55e7-84f0-fff0225c77cc"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-05-gogs-security-bypass",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-gogs-security-bypass/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4360"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-11-05-gogs-security-bypass",
-      "x_craftedsignal_event_id": "brief-2026-11-05-gogs-security-bypass",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-gogs-security-bypass/",
-      "x_craftedsignal_activity_at": "2026-11-05T12:51:29.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--eadf6c6c-b74a-5c69-beca-18cf18d53c29",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-07T20:20:47.000Z",
@@ -340238,54 +338072,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--ef5123a0-e00f-56d0-ac32-58042a8548aa",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T12:58:03.000Z",
-      "modified": "2026-11-05T12:58:03.000Z",
-      "name": "Active Directory Web Services: Unusual Network Connection Detection",
-      "description": "## Overview\n\nActive Directory Web Services (ADWS) provides a web service interface to Active Directory instances. Adversaries can abuse this interface to query directory information without directly interacting with the LDAP service, often to evade traditional LDAP monitoring. This detection targets processes that initiate network connections to the ADWS default port (9389) that are not recognized as standard management utilities or known PowerShell binaries.\n\n## Recommendation\n\n* Deploy the provided Sigma rule to your SIEM to baseline and monitor outbound connections to port 9389 from domain-joined workstations and servers.\n* Establish an allow-list of legitimate administrative tools or custom applications within your environment that are verified to interact with ADWS.\n* Audit active connections to port 9389 to identify non-standard binaries performing directory discovery.\n",
-      "published": "2026-11-05T12:58:03.000Z",
-      "labels": [
-        "active-directory",
-        "discovery",
-        "network-security",
-        "windows"
-      ],
-      "object_refs": [
-        "attack-pattern--01b0e09b-1506-5d2d-8ffa-f7854bbc1154",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-05-adws-unusual-connection",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-adws-unusual-connection/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/SigmaHQ/sigma/blob/main/rules/windows/network_connection/net_connection_win_adws_unusual_connection.yml"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://medium.com/falconforce/soaphound-tool-to-collect-active-directory-data-via-adws-165aca78288c"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-11-05-adws-unusual-connection",
-      "x_craftedsignal_event_id": "brief-2026-11-05-adws-unusual-connection",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-adws-unusual-connection/",
-      "x_craftedsignal_activity_at": "2026-11-05T12:58:03.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--ef537414-603e-5f9b-9975-1649de0ca0ad",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-14T02:40:22.000Z",
@@ -342070,55 +339856,6 @@
       "x_craftedsignal_revision": 1,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-chatgpt-lockdown-bypass/",
       "x_craftedsignal_activity_at": "2026-11-05T21:43:13.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--f16c369e-2757-50d0-ad73-c11c556e203c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T12:54:22.000Z",
-      "modified": "2026-11-11T16:03:41.000Z",
-      "name": "OpenCTI: Privilege Escalation and Cross-Site Scripting Vulnerabilities",
-      "description": "## Overview\n\nOpenCTI has been identified as containing multiple vulnerabilities that allow an authenticated remote attacker to perform privilege escalation or trigger cross-site scripting (XSS) attacks. The vendor has not yet disclosed specific details regarding the affected version ranges or individual CVE identifiers. Organizations should monitor official OpenCTI release channels for patches and updates.\n\n## Recommendation\n\n- Inventory all instances of OpenCTI within the environment to prepare for patching.\n- Subscribe to official OpenCTI security advisories and the BSI WID portal to receive notifications regarding version updates.\n- Review access logs and audit trails for anomalous administrative actions or suspicious user activity following the deployment of future patches.\n",
-      "published": "2026-11-05T12:54:22.000Z",
-      "labels": [
-        "privilege-escalation",
-        "vulnerability",
-        "web-application",
-        "xss"
-      ],
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--1027964c-80b6-5c94-8dcf-d807f3fe61d0",
-        "software--967e8b8d-eafc-5fce-9e50-2b359cf5ce88"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-05-opencti-vulnerabilities",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-opencti-vulnerabilities/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4344"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4464"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-05-opencti-vulnerabilities",
-      "x_craftedsignal_event_id": "brief-2026-11-05-opencti-vulnerabilities",
-      "x_craftedsignal_revision": 2,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-opencti-vulnerabilities/",
-      "x_craftedsignal_activity_at": "2026-11-11T16:03:41.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -344404,54 +342141,6 @@
       },
       "x_craftedsignal_cvss_max": 7.1,
       "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--f3883ce0-91c6-5817-b808-4d09553ed4c0",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T12:57:51.000Z",
-      "modified": "2026-11-05T12:57:51.000Z",
-      "name": "SystemResetPlatform DLL Sideloading",
-      "description": "## Overview\n\nThis detection focuses on the unauthorized execution of the RjvPlatform.dll library by the SystemResetPlatform.exe process. DLL sideloading occurs when a legitimate application is tricked into loading a malicious library placed in a non-standard file path, potentially allowing for persistence or privilege escalation. This rule targets instances where the DLL is loaded from locations outside of the legitimate System32 directory path.\n\n## Recommendation\n\nDeploy the provided Sigma rule to monitor for image loads of RjvPlatform.dll by SystemResetPlatform.exe occurring from paths outside of C:\\Windows\\System32\\SystemResetPlatform\\. Investigate any instances where this process is executed from user-writable directories or temporary locations.\n",
-      "published": "2026-11-05T12:57:51.000Z",
-      "labels": [
-        "dll-sideloading",
-        "execution",
-        "persistence",
-        "privilege-escalation"
-      ],
-      "object_refs": [
-        "attack-pattern--2a0eb82d-9673-5f53-b588-4a05cef9a7de",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-05-rjvplatform-sideloading",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-rjvplatform-sideloading/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/SigmaHQ/sigma/blob/main/rules/windows/image_load/image_load_side_load_rjvplatform_non_default_location.yml"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://twitter.com/0gtweet/status/1666716511988330499"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-05-rjvplatform-sideloading",
-      "x_craftedsignal_event_id": "brief-2026-11-05-rjvplatform-sideloading",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-rjvplatform-sideloading/",
-      "x_craftedsignal_activity_at": "2026-11-05T12:57:51.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -355111,55 +352800,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--ff8dd4a2-7dd7-555e-aefb-1008ae07925d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T13:29:35.000Z",
-      "modified": "2026-11-05T13:29:35.000Z",
-      "name": "New Mozi Indicators of Compromise",
-      "description": "ThreatFox has identified 8 new URLs associated with the Mozi (elf.mozi) malware. All indicators are categorized as payload_delivery.\n",
-      "published": "2026-11-05T13:29:35.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "indicator--01232a43-7ca1-5986-8f48-cc0f91811d8c",
-        "indicator--10729263-7248-50bc-8b1f-91cdbc9e7f9e",
-        "indicator--2b088349-cb75-52bc-85d6-9165253de1e1",
-        "indicator--4d8f00ba-d74d-54e8-80a0-de756a5551af",
-        "indicator--83c0bc1b-2e1b-5181-8a46-68f54b3dac29",
-        "indicator--a2fe28d8-14e4-5214-a5cd-25f81c07246f",
-        "indicator--c91dd6c6-6d65-5f92-bc67-a2c6c408864b",
-        "indicator--dfd366bc-fa82-5d81-bf44-94c3c30c4481"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-05-mozi-ioc",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-mozi-ioc/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://threatfox.abuse.ch/browse/malware/elf.mozi/"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-11-05-mozi-ioc",
-      "x_craftedsignal_event_id": "brief-2026-11-05-mozi-ioc",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-mozi-ioc/",
-      "x_craftedsignal_activity_at": "2026-11-05T13:29:35.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--ff8edc15-cce6-567f-ae9d-3c249296271b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-22T22:40:39.000Z",
@@ -360228,13 +357868,6 @@
       "spec_version": "2.1",
       "id": "software--2014b8d9-b18d-5ca4-a63a-dfdc2e8f2023",
       "name": "GPT-SoVITS (\u003c= 20250606v2pro)"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--20241b10-42f3-54a1-bffb-19dc84f77c3f",
-      "name": "Mattermost Desktop",
-      "vendor": "Mattermost"
     },
     {
       "type": "software",
@@ -376913,13 +374546,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--967e8b8d-eafc-5fce-9e50-2b359cf5ce88",
-      "name": "OpenCTI (version unknown)",
-      "vendor": "OpenCTI"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--967ed237-c86d-59d5-9f8a-699290b33573",
       "name": "TeamCity (\u003e= 2026.1, \u003c 2026.1.3)",
       "vendor": "JetBrains"
@@ -382217,13 +379843,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--bae7d9c8-d40f-5d10-a869-473ae8e1e63d",
-      "name": "RoboForm Password Manager",
-      "vendor": "Siber Systems"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--baf83d5c-eb88-595a-823e-2fe507f8009e",
       "name": "Tivoli Netcool/OMNIbus",
       "vendor": "IBM"
@@ -387426,13 +385045,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--e11f16ed-ab70-55e7-84f0-fff0225c77cc",
-      "name": "Gogs",
-      "vendor": "Gogs"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--e120ec8f-0887-5eed-b71e-6353fbdbf17c",
       "name": "PiWeb Cancel order / Refund request for WooCommerce (\u003c= 1.3.4.43)",
       "vendor": "rajeshsingh520"
@@ -390340,13 +387952,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--f3ea32a8-c925-5f3f-92e7-6ecf05ea6a49",
-      "name": "Mattermost Server",
-      "vendor": "Mattermost"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--f41a61d5-2663-515f-8774-4d1b0d687e03",
       "name": "Mang Board (\u003c= 2.4.7)",
       "vendor": "kitae-park"
@@ -390761,13 +388366,6 @@
       "spec_version": "2.1",
       "id": "software--f71a5a6e-7a10-5561-a8f1-bfd04c40e2a1",
       "name": "XWEB EVO 5.2.3 through 5.8.8 (5.2.3-5.8.8)"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--f73b7e8f-8721-5ea6-8fe3-0037e3e5d721",
-      "name": "Mattermost Plugins",
-      "vendor": "Mattermost"
     },
     {
       "type": "software",
@@ -448541,22 +446139,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-135270",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135270"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--b4fd0438-0de8-5a65-ad04-c3d1823425af",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-123018",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-123018",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123018"
         }
       ]
     },

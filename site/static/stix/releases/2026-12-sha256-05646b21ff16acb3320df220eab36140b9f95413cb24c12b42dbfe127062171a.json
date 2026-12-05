@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--7c516ad6-761e-5b39-969b-37e0fb8ad967",
+  "id": "bundle--ccf67634-3ea3-5202-9d10-5c736949679d",
   "objects": [
     {
       "type": "attack-pattern",
@@ -3608,7 +3608,7 @@
       "id": "relationship--18356529-5148-5bcb-af6e-3499c7ac960d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T22:26:30.000Z",
-      "modified": "2026-12-03T22:26:30.000Z",
+      "modified": "2026-12-05T13:31:08.000Z",
       "relationship_type": "uses",
       "source_ref": "report--c722d9d8-20f8-592f-bff9-5fbf23e22fb6",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -57615,7 +57615,7 @@
       "id": "report--c722d9d8-20f8-592f-bff9-5fbf23e22fb6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T22:26:30.000Z",
-      "modified": "2026-12-03T22:26:30.000Z",
+      "modified": "2026-12-05T13:31:08.000Z",
       "name": "Intlify Vue I18n stored cross-site scripting (CVE-2026-144408)",
       "description": "## Overview\n\nVue I18n, an internationalization plugin for Vue.js, is vulnerable to stored cross-site scripting (XSS) in its server-side rendering (SSR) process. The vulnerability exists within the sanitizeTranslatedHtml() function located in packages/shared/src/sanitize.ts. When the 'escapeParameter' configuration is enabled, the sanitization logic fails to properly inspect 'javascript:' URLs if an attacker-controlled translation ends with an unterminated 'href' or 'src' attribute. This permits the browser to continue tokenizing the string into subsequent page markup, resulting in the execution of injected code upon rendering. Client-side innerHTML fragment parsing is unaffected as the incomplete tag is dropped.\n\n## Impact\n\nSuccessful exploitation allows for stored XSS within the application origin. This includes an iframe-based variant that requires no user interaction, potentially leading to unauthorized script execution in the context of the user's session.\n\n## Recommendation\n\n- Update the Vue I18n plugin to version 11.4.19 or 12.0.0-alpha.10, where this vulnerability is resolved.\n- Audit applications using Vue I18n with the 'escapeParameter' configuration enabled to identify instances where translation strings may be sourced from untrusted inputs.\n- Prioritize remediation for applications performing server-side rendering (SSR) of translation content.",
       "published": "2026-12-03T22:26:30.000Z",
@@ -57641,20 +57641,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144408"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=440CAD91-8A0D-5A15-B59D-31DB2DF16CB3\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-03-vue-i18n-xss-cve-2026-144408",
       "x_craftedsignal_event_id": "brief-2026-12-03-vue-i18n-xss-cve-2026-144408",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-vue-i18n-xss-cve-2026-144408/",
-      "x_craftedsignal_activity_at": "2026-12-03T22:26:30.000Z",
+      "x_craftedsignal_activity_at": "2026-12-05T13:31:08.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.00491,
       "x_craftedsignal_kev_status": "false"
     },
     {
