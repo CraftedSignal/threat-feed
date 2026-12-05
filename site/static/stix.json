@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--a75a5094-97b8-5aa5-b4a1-5e6ccdec9a7c",
+  "id": "bundle--033deddd-ddcc-5fa5-ab1d-cf1f53d97c4f",
   "objects": [
     {
       "type": "attack-pattern",
@@ -46199,6 +46199,17 @@
       "relationship_type": "uses",
       "source_ref": "report--d3b59201-ac3c-550b-af47-2253e7b9b6ec",
       "target_ref": "attack-pattern--49352fa6-0e34-56e8-89b7-aa09aee8e00a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5a1f638d-9fd6-5fc9-96b2-3aec7616e7e8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f8ee903d-2bf3-5c7d-806d-92cf16ab930c",
+      "target_ref": "vulnerability--66ed7df1-e724-567b-a2fa-7dd774d2b42f"
     },
     {
       "type": "relationship",
@@ -98123,6 +98134,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--cb224814-a3f2-5a19-9227-65909cc27e14",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T17:34:06.000Z",
+      "modified": "2026-12-05T17:34:06.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--bf33ba13-4cd2-5a1c-a875-afa0bada20c2",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--cb2c02d5-0290-5b6f-a6d8-942e715589c1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -111462,6 +111484,17 @@
       "relationship_type": "has",
       "source_ref": "software--9d5eb64e-63e9-54bf-ba44-b6096ce56e16",
       "target_ref": "vulnerability--5b5cbf7e-374f-5071-911e-c23a2e41571e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e9b22648-867b-5079-ba0b-21dbff90a31c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T17:34:06.000Z",
+      "modified": "2026-12-05T17:34:06.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--bf33ba13-4cd2-5a1c-a875-afa0bada20c2",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -292742,6 +292775,60 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--bf33ba13-4cd2-5a1c-a875-afa0bada20c2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T17:34:06.000Z",
+      "modified": "2026-12-05T17:34:06.000Z",
+      "name": "TOTOLINK CA1200-PoE: Remote OS command injection (CVE-2026-144990)",
+      "description": "## Overview\nA remote OS command injection vulnerability was found in TOTOLINK CA1200-PoE version 5.9c.3994_B20190326. The issue impacts the function NTPSyncWithHost in the library lib/cste_modules/system.so, where manipulation of the hostTime argument results in OS command injection.\n\n## Attack Chain\nThe vulnerability is exploitable remotely and does not require user interaction or special privileges. A public exploit has been made available.\n\n## Impact\nSuccessful exploitation allows for remote OS command injection, which can result in full system compromise.\n\n## Recommendation\nRemediation is currently unknown. Monitor manufacturer advisories for potential updates.",
+      "published": "2026-12-05T17:34:06.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f8ee903d-2bf3-5c7d-806d-92cf16ab930c",
+        "vulnerability--66ed7df1-e724-567b-a2fa-7dd774d2b42f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-05-totolink-cve-2026-144990",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-totolink-cve-2026-144990/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144990"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=CVE-2026-144990"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=CVE-2026-144990\u0026utm_source=rss\u0026utm_medium=rss"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://vuldb.com/cve/CVE-2026-144990"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-05-totolink-cve-2026-144990",
+      "x_craftedsignal_event_id": "brief-2026-12-05-totolink-cve-2026-144990",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-totolink-cve-2026-144990/",
+      "x_craftedsignal_activity_at": "2026-12-05T17:34:06.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--bf3b32da-ceec-556b-a60d-6965271951f0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-29T12:54:22.000Z",
@@ -387946,6 +388033,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--f8ee903d-2bf3-5c7d-806d-92cf16ab930c",
+      "name": "CA1200-PoE (= 5.9c.3994_B20190326)",
+      "vendor": "TOTOLINK"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--f8f8533a-0006-5e54-85d4-aa703f841fb7",
       "name": "Apache APISIX",
       "vendor": "Apache Software Foundation"
@@ -420933,6 +421027,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-71531",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71531"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--66ed7df1-e724-567b-a2fa-7dd774d2b42f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-144990",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-144990",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990"
         }
       ]
     },
