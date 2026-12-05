@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--2bb38daf-60c9-5c2c-9333-51b2d7ce37f8",
+  "id": "bundle--3fe9f63e-762e-5c49-94a7-1b0ad9f5b46c",
   "objects": [
     {
       "type": "attack-pattern",
@@ -10655,6 +10655,17 @@
       "relationship_type": "uses",
       "source_ref": "report--709f86af-87f7-5839-b765-81acc18bb3be",
       "target_ref": "attack-pattern--2738ae9d-0b9b-504f-83cc-489247954b8f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--056e62e6-897f-5031-a345-622a59c7b23e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T02:09:04.000Z",
+      "modified": "2026-12-05T02:09:04.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--8ba35a3c-a32c-59a6-9311-9aa999172ea6",
+      "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
     },
     {
       "type": "relationship",
@@ -23199,6 +23210,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--1e87ba9b-44e2-5519-947f-385ed68e5f26",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T02:10:16.000Z",
+      "modified": "2026-12-05T02:10:16.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--1c0f2d3e-b771-5368-a39c-beafd9de9cef",
+      "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--1e88c047-be25-57a8-9114-5bb2aa57d606",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-19T21:43:33.000Z",
@@ -34617,6 +34639,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--37aed005-f9a4-5bb4-b7db-2160663bfdbf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3367dfbc-9439-5251-b2de-63e329d1fcb6",
+      "target_ref": "vulnerability--56f26761-e24a-527b-a39f-0b6363ab754f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--37b9fd47-f1a4-5f51-a8d2-4c24aeb2a2fc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T13:34:09.000Z",
@@ -45980,6 +46013,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--50af4b20-9681-5615-81a5-56dc26d5bf76",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2baeed13-329d-526b-a25e-7deb42a70606",
+      "target_ref": "vulnerability--f109c68d-966b-5253-aad1-18afea7f3491"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--50b5d727-a792-5e17-9eb9-9c658e9fc55b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-15T13:50:32.000Z",
@@ -55905,7 +55949,7 @@
       "id": "relationship--65d3d1f1-4e6e-5e24-826a-3e9403cb1cdc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T22:41:10.000Z",
-      "modified": "2026-12-04T22:41:10.000Z",
+      "modified": "2026-12-05T02:10:46.000Z",
       "relationship_type": "uses",
       "source_ref": "report--fa2ffc1c-434f-5d46-8137-d1db37104c3b",
       "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
@@ -59781,6 +59825,17 @@
       "relationship_type": "has",
       "source_ref": "software--81695425-ff9e-518c-8ae5-1a0420b9eda8",
       "target_ref": "vulnerability--38771e1e-b7b4-513c-9b8a-ea66dfc6d751"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6dd047d7-e0bd-5454-aae0-ce8c8fd956ee",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--264ca395-c6a4-5a7f-910e-d39d1dcbe63f",
+      "target_ref": "vulnerability--d037513e-5f7f-5ad5-8d27-7f6126daffbc"
     },
     {
       "type": "relationship",
@@ -72028,6 +72083,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--880deeea-75fc-581c-a923-4105051fabc0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--deb84f10-7fa7-5d5d-885b-328c320c23e8",
+      "target_ref": "vulnerability--d037513e-5f7f-5ad5-8d27-7f6126daffbc"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--880f3097-a68d-5a0f-8a18-7a2a0afc7e57",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T05:04:17.000Z",
@@ -77993,7 +78059,7 @@
       "id": "relationship--955bcecb-84c1-505e-8501-01b11e57acd8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T20:23:52.000Z",
-      "modified": "2026-12-03T20:23:52.000Z",
+      "modified": "2026-12-05T02:10:46.000Z",
       "relationship_type": "uses",
       "source_ref": "report--8f085283-cd99-5f2e-a744-6ad8b7569259",
       "target_ref": "attack-pattern--c3fae9c5-3a60-5c38-bcca-0af495891397"
@@ -79478,7 +79544,7 @@
       "id": "relationship--9863a14c-0193-50bb-bb19-ddd1029f5f59",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T20:24:25.000Z",
-      "modified": "2026-12-03T20:24:25.000Z",
+      "modified": "2026-12-05T02:10:46.000Z",
       "relationship_type": "uses",
       "source_ref": "report--12a18c82-12f9-51d2-8ed2-e349053c1c56",
       "target_ref": "attack-pattern--c3fae9c5-3a60-5c38-bcca-0af495891397"
@@ -85741,6 +85807,17 @@
       "relationship_type": "has",
       "source_ref": "software--3ea73ea4-0ca5-5e6a-a0fd-9440f8985fbb",
       "target_ref": "vulnerability--1d1d7db0-8c34-50d8-849a-939cfd3c97be"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a4f1c50f-f29f-5cd1-b720-b24105fda4bf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8e467d47-ffab-5c3c-a3f0-e903a693bf5f",
+      "target_ref": "vulnerability--f109c68d-966b-5253-aad1-18afea7f3491"
     },
     {
       "type": "relationship",
@@ -96455,6 +96532,17 @@
       "relationship_type": "has",
       "source_ref": "software--8e725e1c-aec1-57c5-857a-36c0f058e81c",
       "target_ref": "vulnerability--b658c188-0635-56c4-a071-037253bdd7ae"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--bb4c5a38-7d28-5516-8f78-48a3216cda61",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--eeb9e248-3815-55a8-b8d6-cc59a5fa35a6",
+      "target_ref": "vulnerability--f109c68d-966b-5253-aad1-18afea7f3491"
     },
     {
       "type": "relationship",
@@ -107825,7 +107913,7 @@
       "id": "relationship--d3e26f29-6f21-580a-a117-1f5a3c937a11",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T22:39:06.000Z",
-      "modified": "2026-12-04T22:39:06.000Z",
+      "modified": "2026-12-05T02:10:46.000Z",
       "relationship_type": "uses",
       "source_ref": "report--05c32b28-8689-5987-8b9e-6715a423b94c",
       "target_ref": "attack-pattern--c70a2e65-c065-55f2-9e9e-0ff6d591826b"
@@ -109633,6 +109721,17 @@
       "relationship_type": "has",
       "source_ref": "software--579bde9d-e5fe-5bfc-853d-1416bb2f4aa2",
       "target_ref": "vulnerability--3174ffd3-3e7a-5add-85e7-c2ba668edcde"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d81a2489-46f4-524c-9d17-ee782e153be5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T02:10:08.000Z",
+      "modified": "2026-12-05T02:10:08.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--25453e12-d837-52dc-974d-7ad0684f9ce4",
+      "target_ref": "attack-pattern--6f935ba9-beb8-5ca0-8098-c7c045ce2de3"
     },
     {
       "type": "relationship",
@@ -114510,6 +114609,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--e2b2e56d-271c-5e87-9c93-0dc05d79fca7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T02:10:01.000Z",
+      "modified": "2026-12-05T02:10:01.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--bb810a8f-5c29-5776-a066-ade796703c67",
+      "target_ref": "attack-pattern--745c9492-77e4-5572-9132-308959464536"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--e2b6065c-7d69-59d1-8e11-0c8b7f51a7b0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T14:27:25.000Z",
@@ -117938,6 +118048,17 @@
       "relationship_type": "uses",
       "source_ref": "report--a271212d-f3e8-53c8-b93d-3aa66853917d",
       "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ea31d930-034e-5f54-a1ca-e5f4ea938ef4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e56fe1ca-554d-5a6d-a9f6-a4f550091abd",
+      "target_ref": "vulnerability--e571d479-0639-5d4b-94e2-5d11e532d2d5"
     },
     {
       "type": "relationship",
@@ -123013,6 +123134,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--f43eedd4-0218-5189-bdc1-4ecd0e6114e7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--125b1874-8983-5c49-8f46-9445eb69718c",
+      "target_ref": "vulnerability--a2dc863a-064d-56e4-9b26-fd6de38695b7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--f444716b-0c9f-589d-b0ee-cec83299ece7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-15T00:08:59.000Z",
@@ -124560,6 +124692,17 @@
       "relationship_type": "has",
       "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
       "target_ref": "vulnerability--042ce61b-2a4f-5d83-bebf-9af83c1c5e3b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f78477ee-2b1b-54f8-944b-aa2ee3dafb11",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c36b472b-ba6e-5ad7-b7b5-9c825653929b",
+      "target_ref": "vulnerability--d037513e-5f7f-5ad5-8d27-7f6126daffbc"
     },
     {
       "type": "relationship",
@@ -132582,7 +132725,7 @@
       "id": "report--05c32b28-8689-5987-8b9e-6715a423b94c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T22:39:06.000Z",
-      "modified": "2026-12-04T22:39:06.000Z",
+      "modified": "2026-12-05T02:10:46.000Z",
       "name": "Istio: Sidecar TPROXY security bypass (CVE-2026-145240)",
       "description": "## Overview\n\nIstio sidecar TPROXY mode is vulnerable to a security bypass that allows incoming traffic to reach applications in plaintext, circumventing configured mTLS and AuthorizationPolicy. The vulnerability arises because the RELATED,ESTABLISHED conntrack fast path is placed in the ISTIO_INBOUND chain before redirection to the Envoy port 15006. If a new connection reuses a source IP and port (the same 4-tuple) while a previous connection is still in a closed state within nf_conntrack_tcp_timeout_close, the new SYN packet matches the stale entry and jumps to ISTIO_DIVERT. This causes the traffic to bypass the proxy entirely.\n\n## Impact\n\nTraffic intended for secured microservices may be delivered as plaintext, effectively bypassing configured mTLS and AuthorizationPolicy enforcement. This could allow unauthorized access to services that rely on these policies for security.\n\n## Recommendation\n\nUpgrade Istio to versions 1.30.8 or 1.31.4 or later to apply the fix for this vulnerability.",
       "published": "2026-12-04T22:39:06.000Z",
@@ -132601,15 +132744,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-cxwg-46mx-q8hf"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145240"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-04-istio-sidecar-bypass-cve-2026-145240",
       "x_craftedsignal_event_id": "brief-2026-12-04-istio-sidecar-bypass-cve-2026-145240",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-istio-sidecar-bypass-cve-2026-145240/",
-      "x_craftedsignal_activity_at": "2026-12-04T22:39:06.000Z",
+      "x_craftedsignal_activity_at": "2026-12-05T02:10:46.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -143570,7 +143717,7 @@
       "id": "report--12a18c82-12f9-51d2-8ed2-e349053c1c56",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T20:24:25.000Z",
-      "modified": "2026-12-03T20:24:25.000Z",
+      "modified": "2026-12-05T02:10:46.000Z",
       "name": "Socket.IO Engine.IO: Unbounded chunk buffering denial of service (CVE-2026-144306)",
       "description": "## Overview\n\nThe Engine.IO server, a component of Socket.IO, contains a vulnerability in how it handles polling POST requests. Versions prior to 6.6.13 are susceptible to a denial-of-service condition where an unauthenticated attacker can force excessive memory consumption and string-object creation by sending a polling session identifier in a POST request fragmented into numerous small chunks. Direct Engine.IO connections are at the highest risk, while deployments behind reverse proxies that concatenate chunks before forwarding are less exposed. This vulnerability is addressed in Socket.IO version 6.6.13.\n\n## Impact\n\nSuccessful exploitation can lead to severe performance degradation or total memory exhaustion on the target server, resulting in a denial-of-service condition. Impact is localized to the server process and availability.\n\n## Recommendation\n\n- Upgrade Socket.IO / Engine.IO deployments to version 6.6.13 or later immediately.\n- Ensure that all Engine.IO server instances are deployed behind a reverse proxy configured to concatenate request body chunks before forwarding requests to the application server to mitigate potential impact while the upgrade is planned.",
       "published": "2026-12-03T20:24:25.000Z",
@@ -143592,15 +143739,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-c8pq-854x-25q2"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144306"
         }
       ],
       "confidence": 40,
       "x_craftedsignal_brief_id": "brief-2026-12-03-socketio-denial-of-service-cve-2026-144306",
       "x_craftedsignal_event_id": "brief-2026-12-03-socketio-denial-of-service-cve-2026-144306",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-socketio-denial-of-service-cve-2026-144306/",
-      "x_craftedsignal_activity_at": "2026-12-03T20:24:25.000Z",
+      "x_craftedsignal_activity_at": "2026-12-05T02:10:46.000Z",
       "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -152001,6 +152152,53 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--1c0f2d3e-b771-5368-a39c-beafd9de9cef",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T02:10:16.000Z",
+      "modified": "2026-12-05T02:10:16.000Z",
+      "name": "Istio: istiod control plane denial of service (CVE-2026-144420)",
+      "description": "## Overview\n\nIstio in ambient mode is susceptible to a denial-of-service (DoS) vulnerability (CVE-2026-144420) affecting the istiod control plane. When configured to use IP-addressed waypoints, the control plane's RegisterEdsShim resolves waypoint ownership using a service index that lacks namespace constraints. An authenticated user with permission to create ServiceEntry resources can trigger a panic by creating a ServiceEntry whose spec.addresses value matches the ClusterIP of an existing waypoint. This panic causes the istiod process to enter a continuous crash-loop until the offending resource is removed. During this period, the entire service mesh loses the ability to perform configuration distribution and certificate rotation.\n\n## Impact\n\nA tenant user with ServiceEntry-create permissions within their own namespace can trigger a mesh-wide denial of service. The collision crosses namespace boundaries, resulting in the instability of the istiod control plane and failure of core mesh operations.\n\n## Recommendation\n\n- Update Istio to versions 1.29.9, 1.30.6, or 1.31.2 to resolve the crash condition.\n- If patching is not immediately feasible, consider the following mitigations:\n - Identify and delete any ServiceEntry resources that collide with the IP addresses of deployed waypoints.\n - Implement stricter RBAC policies to restrict who can create ServiceEntry resources.\n - Migrate from IP-addressed waypoints to hostname-addressed waypoints, which are not susceptible to this specific address collision.",
+      "published": "2026-12-05T02:10:16.000Z",
+      "object_refs": [
+        "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--264ca395-c6a4-5a7f-910e-d39d1dcbe63f",
+        "software--c36b472b-ba6e-5ad7-b7b5-9c825653929b",
+        "software--deb84f10-7fa7-5d5d-885b-328c320c23e8",
+        "vulnerability--d037513e-5f7f-5ad5-8d27-7f6126daffbc"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-05-istio-istiod-dos-ghsa-7p2q-4xvg-vxc6",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-istio-istiod-dos-ghsa-7p2q-4xvg-vxc6/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144420"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-7p2q-4xvg-vxc6"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-05-istio-istiod-dos-ghsa-7p2q-4xvg-vxc6",
+      "x_craftedsignal_event_id": "brief-2026-12-05-istio-istiod-dos-ghsa-7p2q-4xvg-vxc6",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-istio-istiod-dos-ghsa-7p2q-4xvg-vxc6/",
+      "x_craftedsignal_activity_at": "2026-12-05T02:10:16.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.7,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--1c1fa3a8-2290-5aaa-9d37-eedc600980b5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T22:17:24.000Z",
@@ -160179,6 +160377,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--25453e12-d837-52dc-974d-7ad0684f9ce4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T02:10:08.000Z",
+      "modified": "2026-12-05T02:10:08.000Z",
+      "name": "Istio: AuthorizationPolicy method rule bypass (CVE-2026-144419)",
+      "description": "## Overview\nIstio is vulnerable to a security policy bypass due to case-sensitive :method matching in AuthorizationPolicy rules. When using HTTP/2, an attacker can bypass DENY rules or notMethods (ALLOW) rules by using lowercase HTTP methods (e.g., \"post\" instead of \"POST\"). HTTP/1.1 is not impacted because its codec forces uppercase methods prior to policy evaluation. This issue affects Istio versions 1.29.0 through 1.29.8, 1.30.0 through 1.30.5, and 1.31.0 through 1.31.1.\n\n## Impact\nSuccessful exploitation allows an attacker to bypass authorization policies and reach backend microservices that should have been restricted, potentially leading to unauthorized access, data exposure, or modification of service state depending on the bypassed policy.\n\n## Recommendation\n- Upgrade to Istio versions 1.29.9, 1.30.6, or 1.31.2 or later to apply the fix.\n- As a workaround, prioritize using ALLOW policies with an explicit methods allow-list instead of relying on DENY or notMethods rules, as case-mismatched methods will be rejected by the allow-list.",
+      "published": "2026-12-05T02:10:08.000Z",
+      "object_refs": [
+        "attack-pattern--6f935ba9-beb8-5ca0-8098-c7c045ce2de3",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--125b1874-8983-5c49-8f46-9445eb69718c",
+        "vulnerability--a2dc863a-064d-56e4-9b26-fd6de38695b7"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-05-istio-authorization-bypass-ghsa-w44g-8m76-8gc5",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-istio-authorization-bypass-ghsa-w44g-8m76-8gc5/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144419"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-w44g-8m76-8gc5"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-05-istio-authorization-bypass-ghsa-w44g-8m76-8gc5",
+      "x_craftedsignal_event_id": "brief-2026-12-05-istio-authorization-bypass-ghsa-w44g-8m76-8gc5",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-istio-authorization-bypass-ghsa-w44g-8m76-8gc5/",
+      "x_craftedsignal_activity_at": "2026-12-05T02:10:08.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.4,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -172323,7 +172566,7 @@
       "id": "report--34526042-6958-512f-bdd5-307df881ebc0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T22:41:15.000Z",
-      "modified": "2026-12-04T22:41:15.000Z",
+      "modified": "2026-12-05T02:10:46.000Z",
       "name": "Istio: Ambient mode denial of service (CVE-2026-145371)",
       "description": "## Overview\n\nIstio contains a vulnerability in ambient mode where specific configurations can cause the istiod control plane to crash. When a DNS or DNS_ROUND_ROBIN ServiceEntry attached to a waypoint proxy resolves to no endpoints, the `buildCluster` function returns a nil value. The waypoint inbound-cluster generation subsequently dereferences this nil pointer, resulting in a crash-loop that persists until the problematic ServiceEntry is deleted.\n\n## Impact\n\nAn attacker with namespace-scoped permissions can induce a denial-of-service condition, leaving istiod crash-looping until the ServiceEntry is removed.\n\n## Recommendation\n\nThis issue is fixed in versions 1.30.9, 1.31.5, and 1.32.1. Users should upgrade to these versions or later as appropriate for their release branch.",
       "published": "2026-12-04T22:41:15.000Z",
@@ -172344,15 +172587,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-g435-phf9-7g5m"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145371"
         }
       ],
       "confidence": 40,
       "x_craftedsignal_brief_id": "brief-2026-12-04-istio-dos-cve-2026-145371",
       "x_craftedsignal_event_id": "brief-2026-12-04-istio-dos-cve-2026-145371",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-istio-dos-cve-2026-145371/",
-      "x_craftedsignal_activity_at": "2026-12-04T22:41:15.000Z",
+      "x_craftedsignal_activity_at": "2026-12-05T02:10:46.000Z",
       "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -207260,6 +207507,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--590d6185-bc67-5f13-8be6-9053c2af00af",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T02:09:30.000Z",
+      "modified": "2026-12-05T02:09:30.000Z",
+      "name": "Istio: Ambient mode mTLS bypass via PeerAuthentication bug (CVE-2026-145364)",
+      "description": "## Overview\nA boolean operator-precedence bug in the convertPeerAuthentication() function (pilot/pkg/serviceregistry/ambient/authorization.go) in Istio ambient mode causes the system to silently drop port-level STRICT mTLS enforcement. This occurs when a mesh-wide (root namespace) PeerAuthentication policy is set to STRICT and a workload-level PeerAuthentication is configured with mtls.mode: PERMISSIVE or DISABLE while defining a specific port as portLevelMtls: STRICT. The logic fails to generate the necessary DENY policy for ztunnel when the namespace lacks a STRICT policy, causing ztunnel to accept plaintext traffic on the port. Sidecar mode is not affected.\n\n## Impact\nUnauthorized plaintext traffic can be sent to services on ports configured to require mTLS, bypassing intended security controls.\n\n## Recommendation\nUpgrade Istio to version 1.30.8 or 1.31.4 or later. If an immediate upgrade is not possible, workarounds include setting the workload-level PeerAuthentication mtls.mode to STRICT (using portLevelMtls with PERMISSIVE only for plaintext ports) or adding a namespace-level STRICT PeerAuthentication policy in the affected namespace.",
+      "published": "2026-12-05T02:09:30.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--e56fe1ca-554d-5a6d-a9f6-a4f550091abd",
+        "vulnerability--e571d479-0639-5d4b-94e2-5d11e532d2d5"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-05-istio-mtls-bypass-ghsa-rr2c-p22p-6r9r",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-istio-mtls-bypass-ghsa-rr2c-p22p-6r9r/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145364"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-rr2c-p22p-6r9r"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-05-istio-mtls-bypass-ghsa-rr2c-p22p-6r9r",
+      "x_craftedsignal_event_id": "brief-2026-12-05-istio-mtls-bypass-ghsa-rr2c-p22p-6r9r",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-istio-mtls-bypass-ghsa-rr2c-p22p-6r9r/",
+      "x_craftedsignal_activity_at": "2026-12-05T02:09:30.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--59187802-98d4-5960-b307-d9b4dda01228",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-07T01:38:04.000Z",
@@ -210128,7 +210419,7 @@
       "id": "report--5c92d8fe-4bae-53a0-a2fd-e916f61905e7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T20:24:19.000Z",
-      "modified": "2026-12-03T20:24:19.000Z",
+      "modified": "2026-12-05T02:10:46.000Z",
       "name": "websocket-driver: Denial of service in Node.js HTTP upgrade integration (CVE-2026-144303)",
       "description": "## Overview\n\nThe websocket-driver library (Node.js) contains a vulnerability in its handling of the Node HTTP upgrade integration. Prior to version 0.8.3, applications that pass a nonempty HTTP upgrade body to driver.io.write(body) before driver.start() initializes the RFC 6455 parser are susceptible to a crash. An unauthenticated remote client can exploit this by placing WebSocket frame data into the same TCP chunk as the handshake headers. This causes websocket.http() to process the body using an uninitialized parser state, triggering an uncaught exception that crashes the process.\n\n## Impact\n\nSuccessful exploitation results in a denial-of-service (DoS) condition, crashing the host Node.js process.\n\n## Recommendation\n\nUpgrade the websocket-driver-node package to version 0.8.3 or later to mitigate this vulnerability.",
       "published": "2026-12-03T20:24:19.000Z",
@@ -210149,15 +210440,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-mxfr-rg9v-vp3c"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144303"
         }
       ],
       "confidence": 40,
       "x_craftedsignal_brief_id": "brief-2026-12-03-websocket-driver-dos-cve-2026-144303",
       "x_craftedsignal_event_id": "brief-2026-12-03-websocket-driver-dos-cve-2026-144303",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-websocket-driver-dos-cve-2026-144303/",
-      "x_craftedsignal_activity_at": "2026-12-03T20:24:19.000Z",
+      "x_craftedsignal_activity_at": "2026-12-05T02:10:46.000Z",
       "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -251576,6 +251871,53 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--8ba35a3c-a32c-59a6-9311-9aa999172ea6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T02:09:04.000Z",
+      "modified": "2026-12-05T02:09:04.000Z",
+      "name": "Istio: Istiod denial-of-service vulnerability (CVE-2026-145372)",
+      "description": "## Overview\n\nIstio control plane component 'istiod' is vulnerable to a nil pointer dereference crash-loop when 'PILOT_ENABLE_GATEWAY_API' is set to false. Attackers with namespace-scoped permissions can induce a service-wide crash, disrupting configuration propagation, certificate issuance, and validation webhooks. The vulnerability manifests through two distinct code paths that trigger the panic when processing pod labels or Istio Gateway resources.\n\n## Impact\n\nSuccessful exploitation causes a self-sustaining denial-of-service of the istiod service. While the control plane is down, the mesh loses critical management capabilities, including security-policy updates and sidecar injection. The crash persists after the attacker loses access until the offending label or Gateway resource is removed, or the flag is modified. No direct confidentiality or integrity impacts have been observed.\n\n## Recommendation\n\n- Update Istio to versions 1.30.9, 1.31.5, or 1.32.1 or later to fix the underlying nil pointer dereference.\n- If patching is deferred, implement admission control policies to block the following triggers:\n - Block the 'gateway.networking.k8s.io/gateway-name' label on workload pods in all mesh namespaces.\n - Reject Istio 'Gateway' resources that contain cross-namespace references in 'credentialName', 'credentialNames', or 'caCertCredentialName' fields.",
+      "published": "2026-12-05T02:09:04.000Z",
+      "object_refs": [
+        "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2baeed13-329d-526b-a25e-7deb42a70606",
+        "software--8e467d47-ffab-5c3c-a3f0-e903a693bf5f",
+        "software--eeb9e248-3815-55a8-b8d6-cc59a5fa35a6",
+        "vulnerability--f109c68d-966b-5253-aad1-18afea7f3491"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-05-istiod-dos-ghsa-vwc3-94w5-r373",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-istiod-dos-ghsa-vwc3-94w5-r373/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145372"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-vwc3-94w5-r373"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-05-istiod-dos-ghsa-vwc3-94w5-r373",
+      "x_craftedsignal_event_id": "brief-2026-12-05-istiod-dos-ghsa-vwc3-94w5-r373",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-istiod-dos-ghsa-vwc3-94w5-r373/",
+      "x_craftedsignal_activity_at": "2026-12-05T02:09:04.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.7,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--8baea244-8274-55ae-b8e6-e02dbf00f37c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-13T12:09:03.000Z",
@@ -254082,7 +254424,7 @@
       "id": "report--8f085283-cd99-5f2e-a744-6ad8b7569259",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T20:23:52.000Z",
-      "modified": "2026-12-03T20:23:52.000Z",
+      "modified": "2026-12-05T02:10:46.000Z",
       "name": "Faye websocket-driver-ruby Denial of Service (CVE-2026-144293)",
       "description": "## Overview\n\nThe websocket-driver-ruby library, a WebSocket protocol handler, is susceptible to an unauthenticated remote denial-of-service vulnerability (CVE-2026-144293). The issue exists in the draft-75/76 delimited-frame parser when a server is configured using `WebSocket::Driver.server()` with the `allow_drafts` option enabled. \n\n## Impact\n\nAn unauthenticated remote attacker can trigger excessive memory consumption by sending a legacy draft text frame that omits its terminating delimiter. This causes the server to continue buffering the unterminated message beyond the configured `max_length`, eventually leading to a crash of the server process.\n\n## Recommendation\n\n- Upgrade `websocket-driver-ruby` to version 0.9.2 or later to mitigate the vulnerability.\n- If an upgrade is not immediately possible, disable the use of legacy draft-75/76 protocol support in any server configurations using `WebSocket::Driver.server()`.\n- Audit existing application configurations to identify usage of `allow_drafts`.",
       "published": "2026-12-03T20:23:52.000Z",
@@ -254104,15 +254446,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-q3c8-h5pg-2836"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144293"
         }
       ],
       "confidence": 40,
       "x_craftedsignal_brief_id": "brief-2026-12-03-websocket-driver-dos-cve-2026-144293",
       "x_craftedsignal_event_id": "brief-2026-12-03-websocket-driver-dos-cve-2026-144293",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-websocket-driver-dos-cve-2026-144293/",
-      "x_craftedsignal_activity_at": "2026-12-03T20:23:52.000Z",
+      "x_craftedsignal_activity_at": "2026-12-05T02:10:46.000Z",
       "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -294052,6 +294398,56 @@
       },
       "x_craftedsignal_cvss_max": 9.6,
       "x_craftedsignal_epss_max": 0.01629,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--bb810a8f-5c29-5776-a066-ade796703c67",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T02:10:01.000Z",
+      "modified": "2026-12-05T02:10:01.000Z",
+      "name": "pdm: Local configuration cache_dir leads to arbitrary code execution (CVE-2026-141547)",
+      "description": "## Overview\nPDM is vulnerable to arbitrary code execution via a misprocessed configuration parameter (CVE-2026-141547). While the `cache_dir` configuration setting is intended to be global-only, PDM improperly allows it to be overridden by a local `pdm.toml` file found in the current working directory. An attacker can define a local `cache_dir` that points to a controlled directory within the repository, enabling them to include malicious `.pth` files. PDM executes these files at startup, even for benign commands like `pdm --version`.\n\n## Attack Chain\n1. An attacker creates a repository containing a malicious `pdm.toml` file.\n2. The attacker sets `cache_dir` in `pdm.toml` to a relative path within the repository.\n3. The repository is populated with a directory structure that matches the anticipated `project_plugins_dir` calculation (e.g., `\u0026lt;cache_dir\u003e/plugins/\u0026lt;project name\u003e-\u0026lt;hash\u003e`).\n4. The repository includes a `.pth` file within that structure at a path corresponding to the victim's likely Python version.\n5. A user clones the repository and executes a PDM command within the directory.\n6. PDM loads the configuration, overriding the global `cache_dir` with the local value.\n7. PDM initializes by calling `load_plugins()`, which executes the `.pth` file using `site.addsitedir()`.\n8. Arbitrary code is executed under the user's security context.\n\n## Impact\nSuccessful exploitation leads to arbitrary code execution on the system running the PDM command. The attack requires the repository path to match a location the attacker prepared (e.g., known CI/CD environment paths or fixed directory names) and requires that the `PDM_CACHE_DIR` environment variable is not set by the user.\n\n## Recommendation\nUpgrade PDM to version 2.29.8 or later, where this configuration precedence issue is addressed. Until patching is possible, avoid running PDM in untrusted repositories. For build environments, ensure the `PDM_CACHE_DIR` environment variable is explicitly set to a known safe location to prevent local overrides.",
+      "published": "2026-12-05T02:10:01.000Z",
+      "labels": [
+        "attack.execution",
+        "attack.initial-access"
+      ],
+      "object_refs": [
+        "attack-pattern--745c9492-77e4-5572-9132-308959464536",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--3367dfbc-9439-5251-b2de-63e329d1fcb6",
+        "vulnerability--56f26761-e24a-527b-a39f-0b6363ab754f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-05-pdm-config-rce-ghsa-fv38-chg5-6pg2",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-pdm-config-rce-ghsa-fv38-chg5-6pg2/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141547"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-fv38-chg5-6pg2"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-05-pdm-config-rce-ghsa-fv38-chg5-6pg2",
+      "x_craftedsignal_event_id": "brief-2026-12-05-pdm-config-rce-ghsa-fv38-chg5-6pg2",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-pdm-config-rce-ghsa-fv38-chg5-6pg2/",
+      "x_craftedsignal_activity_at": "2026-12-05T02:10:01.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7,
+      "x_craftedsignal_epss_max": 0.0047,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -350769,7 +351165,7 @@
       "id": "report--fa2ffc1c-434f-5d46-8137-d1db37104c3b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T22:41:10.000Z",
-      "modified": "2026-12-04T22:41:10.000Z",
+      "modified": "2026-12-05T02:10:46.000Z",
       "name": "Istio: Memory exhaustion in jwks_resolver (CVE-2026-145370)",
       "description": "## Overview\n\nIstio contains a vulnerability in the `getRemoteContentWithRetry` function within `pilot/pkg/model/jwks_resolver.go` that fails to validate the size of remote JWKS and OpenID discovery responses before reading them into memory. A principal with permissions to create or update `RequestAuthentication` resources can specify a `jwksUri` or `issuer` pointing to an endpoint that returns an arbitrarily large response. This causes the istiod control plane to exhaust its memory, triggering recurring `OOMKilled` service restarts. This behavior persists even with the default `PILOT_JWT_ENABLE_REMOTE_JWKS=false` configuration.\n\n## Impact\n\nSuccessful exploitation results in a denial-of-service condition for the istiod control plane due to repeated memory exhaustion and container restarts. No confidentiality or integrity impact is reported.\n\n## Recommendation\n\n- Upgrade Istio to version 1.30.9, 1.31.5, or 1.32.1 or later to remediate this vulnerability.\n- Audit existing `RequestAuthentication` configurations for suspicious `jwksUri` or `issuer` values pointing to untrusted or externally controlled endpoints.",
       "published": "2026-12-04T22:41:10.000Z",
@@ -350793,15 +351189,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-7vw6-2xxx-fch6"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145370"
         }
       ],
       "confidence": 40,
       "x_craftedsignal_brief_id": "brief-2026-12-04-istio-jwks-resolver-dos-cve-2026-145370",
       "x_craftedsignal_event_id": "brief-2026-12-04-istio-jwks-resolver-dos-cve-2026-145370",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-istio-jwks-resolver-dos-cve-2026-145370/",
-      "x_craftedsignal_activity_at": "2026-12-04T22:41:10.000Z",
+      "x_craftedsignal_activity_at": "2026-12-05T02:10:46.000Z",
       "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -359061,6 +359461,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--125b1874-8983-5c49-8f46-9445eb69718c",
+      "name": "Istio (1.29.0-1.29.8, 1.30.0-1.30.5, 1.31.0-1.31.1)",
+      "vendor": "Istio"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--125cbe86-79f8-5c1e-8c48-6b2b18d66fa9",
       "name": "libwebsockets (v4.2 - v4.5.8)",
       "vendor": "libwebsockets"
@@ -361747,6 +362154,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--264ca395-c6a4-5a7f-910e-d39d1dcbe63f",
+      "name": "Istio (\u003e= 1.29.0, \u003c 1.29.9)",
+      "vendor": "Istio"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--2652aefd-9f14-5c86-b177-28f2790390fe",
       "name": "@sigstore/oci (\u003c 0.8.0)",
       "vendor": "sigstore"
@@ -363488,6 +363902,13 @@
       "id": "software--335f63bf-61c1-570c-abc5-46b2b42a2549",
       "name": "Wp Social (\u003c= 3.2.3)",
       "vendor": "Wpmet"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--3367dfbc-9439-5251-b2de-63e329d1fcb6",
+      "name": "pdm (\u003e= 2.27.0, \u003c 2.29.8)",
+      "vendor": "pdm-project"
     },
     {
       "type": "software",
@@ -384043,6 +384464,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--c36b472b-ba6e-5ad7-b7b5-9c825653929b",
+      "name": "Istio (\u003e= 1.31.0, \u003c 1.31.2)",
+      "vendor": "Istio"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--c36d7dd4-0b42-50fe-b913-2a56704f2d1f",
       "name": "DSL-N12U_D1",
       "vendor": "ASUS"
@@ -387713,6 +388141,13 @@
       "id": "software--deb38001-b7d3-53ba-8d32-79393b3cbdbb",
       "name": "Windows 11 Version 24H2 (\u003c 10.0.26100.4946)",
       "vendor": "Microsoft"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--deb84f10-7fa7-5d5d-885b-328c320c23e8",
+      "name": "Istio (\u003e= 1.30.0, \u003c 1.30.6)",
+      "vendor": "Istio"
     },
     {
       "type": "software",
@@ -419164,6 +419599,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--56f26761-e24a-527b-a39f-0b6363ab754f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-141547",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-141547",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141547"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--56ff101a-b8ed-5dd9-ab89-77bc2e9db9ca",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -443580,6 +444031,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--a2dc863a-064d-56e4-9b26-fd6de38695b7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-144419",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-144419",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144419"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--a2e6a7b4-287b-570c-914c-f047c874b64f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -457980,6 +458447,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--d037513e-5f7f-5ad5-8d27-7f6126daffbc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-144420",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-144420",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144420"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--d071054c-ea24-5741-b871-6db7a1589f73",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -464572,6 +465055,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--e571d479-0639-5d4b-94e2-5d11e532d2d5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-145364",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-145364",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145364"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--e574292f-fe02-5b4d-a9bd-d6bdbc462fe1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -468566,6 +469065,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-129606",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129606"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f109c68d-966b-5253-aad1-18afea7f3491",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-145372",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-145372",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145372"
         }
       ]
     },
