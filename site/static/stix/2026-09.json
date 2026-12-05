@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--86c6b139-5b0b-507e-a509-c37278b80b29",
+  "id": "bundle--19923d07-1d6c-59cb-a1ef-d11164c195bb",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2133,22 +2133,6 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--c92e76d8-41aa-5dba-8125-dc3ee100d25f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CMSTP",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1218.003",
-          "url": "https://attack.mitre.org/techniques/T1218/003"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
       "id": "attack-pattern--cab43178-fae3-52ac-a29f-a095c60026fa",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -3284,19 +3268,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--630a5cb7-ae3c-508b-864e-1a37b34aef8b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "name": "hash_sha256: 13d7237d7289e67c2d806a65d52580b453ce4987acbe2c4c4d04833f55ebccfa",
-      "description": "ProManager module",
-      "pattern": "[file:hashes.'SHA-256' = '13d7237d7289e67c2d806a65d52580b453ce4987acbe2c4c4d04833f55ebccfa']",
-      "pattern_type": "stix",
-      "valid_from": "2026-09-06T10:42:50.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--6a3e3bbd-5c9d-5414-9324-a003ac77d0fc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T19:08:56.000Z",
@@ -3319,19 +3290,6 @@
       "pattern": "[ipv4-addr:value = '202.112.47.27']",
       "pattern_type": "stix",
       "valid_from": "2026-09-16T19:07:09.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--6bc729c3-de17-59bd-be56-2cfcd26e7be6",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "name": "hash_sha256: c66d2b77b9e85c53391891212413ad9a99eb66f4b11c6a431e78884a5b2651e5",
-      "description": "LockAppHost module",
-      "pattern": "[file:hashes.'SHA-256' = 'c66d2b77b9e85c53391891212413ad9a99eb66f4b11c6a431e78884a5b2651e5']",
-      "pattern_type": "stix",
-      "valid_from": "2026-09-06T10:42:50.000Z"
     },
     {
       "type": "indicator",
@@ -3583,19 +3541,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--92e1b42b-2fd1-594c-9aec-f9c5a91e7a3d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "name": "domain: metric.gardenpark.click",
-      "description": "SoftManager C2",
-      "pattern": "[domain-name:value = 'metric.gardenpark.click']",
-      "pattern_type": "stix",
-      "valid_from": "2026-09-06T10:42:50.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--94881a51-d826-5dac-907a-1996c5fbc8a2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-30T10:18:45.000Z",
@@ -3661,19 +3606,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--ab8f7a5c-1051-56ae-96a7-371be5b1ceca",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "name": "hash_sha256: 7c08cf409194056a8517865e5d3433d1499bb8262263b55b49b8b07d9d182fcb",
-      "description": "WinUpdate module",
-      "pattern": "[file:hashes.'SHA-256' = '7c08cf409194056a8517865e5d3433d1499bb8262263b55b49b8b07d9d182fcb']",
-      "pattern_type": "stix",
-      "valid_from": "2026-09-06T10:42:50.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--ad84195f-6a10-50bd-bff2-2670cd68cce3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-08T13:38:15.000Z",
@@ -3722,19 +3654,6 @@
       "pattern": "[domain-name:value = 'api.cohere.ai']",
       "pattern_type": "stix",
       "valid_from": "2026-09-18T19:04:04.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--b6fd4e70-b805-5383-b6ee-22c05bc82d8d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "name": "domain: health.journal-metric.lol",
-      "description": "WinUpdate C2",
-      "pattern": "[domain-name:value = 'health.journal-metric.lol']",
-      "pattern_type": "stix",
-      "valid_from": "2026-09-06T10:42:50.000Z"
     },
     {
       "type": "indicator",
@@ -4012,19 +3931,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--d6f79642-89c4-5ed3-8735-225a7f23a519",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "name": "domain: monitor5.roast-core85.click",
-      "description": "REVSTEALER C2",
-      "pattern": "[domain-name:value = 'monitor5.roast-core85.click']",
-      "pattern_type": "stix",
-      "valid_from": "2026-09-06T10:42:50.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--d87641e3-0d74-59bc-8575-57495ebedb07",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-17T13:13:14.000Z",
@@ -4038,19 +3944,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--d9cbd78e-548c-54e7-b615-075371d52609",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "name": "domain: config.hubdisplay.lol",
-      "description": "ProManager C2",
-      "pattern": "[domain-name:value = 'config.hubdisplay.lol']",
-      "pattern_type": "stix",
-      "valid_from": "2026-09-06T10:42:50.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--d9fdf89f-5b0a-5c21-940f-babe3fa7b1e6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-22T14:01:44.000Z",
@@ -4060,19 +3953,6 @@
       "pattern": "[domain-name:value = 'generativelanguage.googleapis.com']",
       "pattern_type": "stix",
       "valid_from": "2026-09-22T14:01:44.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--db43afe6-3afc-5bb2-b651-98a0b2ab5e92",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "name": "hash_sha256: adc4aa652965396b52e79435ca54987ae9eb21bf5e67de5e9461b09655165ee4",
-      "description": "REVSTEALER core module",
-      "pattern": "[file:hashes.'SHA-256' = 'adc4aa652965396b52e79435ca54987ae9eb21bf5e67de5e9461b09655165ee4']",
-      "pattern_type": "stix",
-      "valid_from": "2026-09-06T10:42:50.000Z"
     },
     {
       "type": "indicator",
@@ -4164,19 +4044,6 @@
       "pattern": "[file:hashes.'SHA-256' = '250d4fa37488af9b025333fa17705573d721467b203765bc360890b4f5a90cd7']",
       "pattern_type": "stix",
       "valid_from": "2026-09-23T15:56:04.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--e9f71c57-2285-58c3-add1-7c860b2164a3",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "name": "hash_sha256: 14b2ac356ed75d10ef40bbaaa48e7dd9fff7de9719c2a43ad123fe843dd4e4e2",
-      "description": "SoftManager module",
-      "pattern": "[file:hashes.'SHA-256' = '14b2ac356ed75d10ef40bbaaa48e7dd9fff7de9719c2a43ad123fe843dd4e4e2']",
-      "pattern_type": "stix",
-      "valid_from": "2026-09-06T10:42:50.000Z"
     },
     {
       "type": "indicator",
@@ -4396,17 +4263,6 @@
       "relationship_type": "has",
       "source_ref": "software--af3eb178-00eb-5412-b99a-b70509a163fc",
       "target_ref": "vulnerability--1e4d0b34-e3b7-5cb1-8921-593f77b9ab6c"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--0005ea2f-4974-5693-962e-67debbdfa7b6",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--d3d1fd32-edfa-5839-90cf-24f5c171a830",
-      "target_ref": "indicator--92e1b42b-2fd1-594c-9aec-f9c5a91e7a3d"
     },
     {
       "type": "relationship",
@@ -5859,17 +5715,6 @@
       "relationship_type": "has",
       "source_ref": "software--1b36faa0-b230-5585-9dbd-93d0ad954ae3",
       "target_ref": "vulnerability--51bf2434-d4a7-599f-809e-7b3959d06004"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--0ad06ff0-3b77-5a76-80a0-e8d620309aed",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--d3d1fd32-edfa-5839-90cf-24f5c171a830",
-      "target_ref": "indicator--d6f79642-89c4-5ed3-8735-225a7f23a519"
     },
     {
       "type": "relationship",
@@ -7465,17 +7310,6 @@
       "relationship_type": "uses",
       "source_ref": "report--72416f1d-443a-5fec-aea3-57478623187a",
       "target_ref": "attack-pattern--26ef37e6-18b0-51e5-b888-57037be44a7c"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--170ba67f-c17b-5fed-ac29-bbe65e6d4b57",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--d3d1fd32-edfa-5839-90cf-24f5c171a830",
-      "target_ref": "indicator--e9f71c57-2285-58c3-add1-7c860b2164a3"
     },
     {
       "type": "relationship",
@@ -18139,17 +17973,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--644d3e0f-31dc-5b57-b1d5-da4b18f094c1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--d3d1fd32-edfa-5839-90cf-24f5c171a830",
-      "target_ref": "attack-pattern--c92e76d8-41aa-5dba-8125-dc3ee100d25f"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--645a5078-2b42-551a-9b7b-2c74b154ff3b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -19085,17 +18908,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--6b478282-fcbc-55c2-9c8b-ee7ce226b9ab",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--d3d1fd32-edfa-5839-90cf-24f5c171a830",
-      "target_ref": "indicator--db43afe6-3afc-5bb2-b651-98a0b2ab5e92"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--6b530b32-48e9-5ded-8bcb-8ed65978c39b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T01:11:09.000Z",
@@ -19224,17 +19036,6 @@
       "relationship_type": "has",
       "source_ref": "software--6d24d7bf-d46f-565f-bc28-705fdd8d4db0",
       "target_ref": "vulnerability--beae1fb2-f946-5440-b8cf-92a45e6eb144"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--6c5f528b-1d14-5eaf-8733-b3020417cb74",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--d3d1fd32-edfa-5839-90cf-24f5c171a830",
-      "target_ref": "indicator--d9cbd78e-548c-54e7-b615-075371d52609"
     },
     {
       "type": "relationship",
@@ -24816,17 +24617,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--9405f780-fdc0-5482-86c6-34e27e382ea5",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--d3d1fd32-edfa-5839-90cf-24f5c171a830",
-      "target_ref": "indicator--b6fd4e70-b805-5383-b6ee-22c05bc82d8d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--941b7714-58c9-542c-aec1-619caf67e0a6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -25828,17 +25618,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--9bf2691c-1b73-5a30-8e85-a3850c65ffd2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--d3d1fd32-edfa-5839-90cf-24f5c171a830",
-      "target_ref": "indicator--ab8f7a5c-1051-56ae-96a7-371be5b1ceca"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--9bfa435e-5f31-5ec2-9187-ba2ae39d6a3b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-27T19:09:13.000Z",
@@ -26352,17 +26131,6 @@
       "relationship_type": "uses",
       "source_ref": "report--8666627c-5618-5ce4-abed-d73d2d8cad9c",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--9ec54377-37d0-534a-974f-615ae2f6048d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--d3d1fd32-edfa-5839-90cf-24f5c171a830",
-      "target_ref": "attack-pattern--2abc160d-3dcc-5d32-b005-58ec7b18bb46"
     },
     {
       "type": "relationship",
@@ -32868,17 +32636,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--cdcb56ce-5bd6-5dda-a2b5-4548d4a78766",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--d3d1fd32-edfa-5839-90cf-24f5c171a830",
-      "target_ref": "indicator--6bc729c3-de17-59bd-be56-2cfcd26e7be6"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--cdd95ca1-c3de-5cfa-8111-b294a44c7c58",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-12T09:18:49.000Z",
@@ -36630,17 +36387,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--e518f40c-fa6c-52e9-b073-a39692432d62",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--d3d1fd32-edfa-5839-90cf-24f5c171a830",
-      "target_ref": "indicator--630a5cb7-ae3c-508b-864e-1a37b34aef8b"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--e5241fb7-d479-57ab-bd99-d9d0b0ef1c87",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -37099,17 +36845,6 @@
       "relationship_type": "has",
       "source_ref": "software--8a1be249-64fa-5425-9063-a61ea08714b4",
       "target_ref": "vulnerability--73af161e-b2a0-5169-a514-061107e2537d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--e855e968-c782-5255-bee2-471f21d84d23",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--d3d1fd32-edfa-5839-90cf-24f5c171a830",
-      "target_ref": "attack-pattern--6f935ba9-beb8-5ca0-8098-c7c045ce2de3"
     },
     {
       "type": "relationship",
@@ -84627,61 +84362,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--d3d1fd32-edfa-5839-90cf-24f5c171a830",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T10:42:50.000Z",
-      "modified": "2026-09-06T10:42:50.000Z",
-      "name": "REVSTEALER Modular Information Stealer and Persistence Modules",
-      "description": "## Overview\n\nREVSTEALER is a commercial information stealer detected in the wild since February 2026, primarily distributed via malicious game-cheat lures and impersonated AI applications. While the core stealer exfiltrates credentials, browser data, and wallet files before self-deleting, it is often associated with four post-exploitation modules: ProManager, WinUpdate, SoftManager, and LockAppHost. These modules persist in the user profile to perform secondary malicious actions. \n\nMost notably, LockAppHost achieves administrative persistence by abusing the CMSTP tool to disable Windows Update services and Microsoft Defender features. It subsequently deploys a cryptocurrency miner masked within system processes. These modules share tradecraft with the core stealer, including indirect system calls, packer-based obfuscation, and the use of Polygon smart contracts for resilient command-and-control communication. Organizations should prioritize detection of these persistent modules, as the primary stealer may have already completed its execution before security teams identify the compromise.\n\n## Attack Chain\n\n1. Initial delivery of REVSTEALER via malicious game-cheat lures or impersonated software installers.\n2. Execution of the core stealer using indirect syscalls and anti-sandbox checks to evade security analysis.\n3. Exfiltration of credentials, cookies, and sensitive session data to the primary C2 or blockchain-based backup.\n4. Deployment of persistent secondary modules (e.g., LockAppHost) into the user profile.\n5. Elevation of privileges using CMSTP abuse to gain administrative rights.\n6. Disabling of Windows Update services and modification of Microsoft Defender exclusions to weaken system defenses.\n7. Execution of a hidden cryptocurrency miner within a suspended instance of legitimate processes like nslookup.exe or svchost.exe.\n8. Long-term persistence maintained via Registry Run keys or scheduled tasks for secondary modules.\n\n## Impact\n\nSuccessful infection results in the total loss of credentials, browser cookies, cryptocurrency wallet contents, and messaging data. The persistence modules enable long-term resource hijacking through cryptocurrency mining and proxying, while the weakened security state leaves the machine susceptible to subsequent opportunistic exploitation. Observed activity includes thousands of samples detected in the wild, indicating high-volume distribution targeting end users.\n\n## Recommendation\n\n1. Deploy Sigma rules to monitor for unauthorized execution of cmstp.exe for privilege escalation.\n2. Hunt for persistence artifacts associated with the identified modules, specifically Registry Run keys and scheduled tasks that execute unsigned binaries in user profile directories.\n3. Monitor for Windows Update service status changes or unusual Defender exclusion modifications.\n4. Inspect suspended processes (nslookup.exe, svchost.exe) for unexpected malicious threads or memory-resident payloads consistent with crypto-mining.\n5. Require password resets and session revocation for any accounts identified on compromised machines due to the theft of session cookies and browser secrets.\n",
-      "published": "2026-09-06T10:42:50.000Z",
-      "labels": [
-        "crypto-miner",
-        "infostealer",
-        "malware",
-        "persistence"
-      ],
-      "object_refs": [
-        "attack-pattern--2abc160d-3dcc-5d32-b005-58ec7b18bb46",
-        "attack-pattern--6f935ba9-beb8-5ca0-8098-c7c045ce2de3",
-        "attack-pattern--c92e76d8-41aa-5dba-8125-dc3ee100d25f",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "indicator--630a5cb7-ae3c-508b-864e-1a37b34aef8b",
-        "indicator--6bc729c3-de17-59bd-be56-2cfcd26e7be6",
-        "indicator--92e1b42b-2fd1-594c-9aec-f9c5a91e7a3d",
-        "indicator--ab8f7a5c-1051-56ae-96a7-371be5b1ceca",
-        "indicator--b6fd4e70-b805-5383-b6ee-22c05bc82d8d",
-        "indicator--d6f79642-89c4-5ed3-8735-225a7f23a519",
-        "indicator--d9cbd78e-548c-54e7-b615-075371d52609",
-        "indicator--db43afe6-3afc-5bb2-b651-98a0b2ab5e92",
-        "indicator--e9f71c57-2285-58c3-add1-7c860b2164a3"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-revstealer-modules",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-revstealer-modules/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://thehackernews.com/2026/09/four-revstealer-linked-modules-disable.html"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-revstealer-modules",
-      "x_craftedsignal_event_id": "brief-2026-09-revstealer-modules",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-revstealer-modules/",
-      "x_craftedsignal_activity_at": "2026-09-06T10:42:50.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
       "x_craftedsignal_kev_status": "unknown"
     },
     {
