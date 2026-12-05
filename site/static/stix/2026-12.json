@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--ba2699da-56c9-5b56-b814-910032c7171b",
+  "id": "bundle--15ab9aa6-2827-59c0-bf4c-bb70a7ad4774",
   "objects": [
     {
       "type": "attack-pattern",
@@ -23848,7 +23848,7 @@
       "id": "relationship--fbb4772b-42b0-5e27-b22d-487e9be5ea77",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-05T08:33:52.000Z",
-      "modified": "2026-12-05T08:33:52.000Z",
+      "modified": "2026-12-05T09:25:56.000Z",
       "relationship_type": "uses",
       "source_ref": "report--7867fdb4-0a34-59e9-b0db-028ff36d7639",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -43561,7 +43561,7 @@
       "id": "report--7867fdb4-0a34-59e9-b0db-028ff36d7639",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-05T08:33:52.000Z",
-      "modified": "2026-12-05T08:33:52.000Z",
+      "modified": "2026-12-05T09:25:56.000Z",
       "name": "SourceCodester Online Clothing Store SQL injection (CVE-2026-144912)",
       "description": "## Overview\nSourceCodester Online Clothing Store version 1.0 contains a SQL injection vulnerability within the check.php file. An attacker can perform a remote attack by manipulating the hello parameter. Publicly available exploit code exists for this vulnerability.\n\n## Impact\nSuccessful exploitation allows an attacker to manipulate SQL queries, which can lead to unauthorized data access, modification, or potential database disruption.\n\n## Recommendation\n- Inventory all instances of SourceCodester Online Clothing Store.\n- Restrict access to the affected file check.php until a vendor patch is provided.\n- Review database access logs for suspicious input patterns involving the check.php script and the hello argument.",
       "published": "2026-12-05T08:33:52.000Z",
@@ -43584,14 +43584,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144912"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=CVE-2026-144912\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-05-sourcecodester-clothing-sql-injection-cve-2026-144912",
       "x_craftedsignal_event_id": "brief-2026-12-05-sourcecodester-clothing-sql-injection-cve-2026-144912",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-sourcecodester-clothing-sql-injection-cve-2026-144912/",
-      "x_craftedsignal_activity_at": "2026-12-05T08:33:52.000Z",
+      "x_craftedsignal_activity_at": "2026-12-05T09:25:56.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {

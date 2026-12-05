@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--2c3f152d-c5d5-52af-b0cf-648bbe1222b4",
+  "id": "bundle--82e55bf3-f4d6-5f5d-8e1d-0cc4cf85ad54",
   "objects": [
     {
       "type": "attack-pattern",
@@ -26961,7 +26961,7 @@
       "id": "relationship--2a343fba-d333-56c5-97c6-d1db635b0734",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-09T03:24:15.000Z",
-      "modified": "2026-11-09T03:24:15.000Z",
+      "modified": "2026-12-05T09:25:56.000Z",
       "relationship_type": "uses",
       "source_ref": "report--35bcb212-8310-52a7-911b-6a9e39ae31df",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -158673,7 +158673,7 @@
       "id": "report--35bcb212-8310-52a7-911b-6a9e39ae31df",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-09T03:24:15.000Z",
-      "modified": "2026-11-09T03:24:15.000Z",
+      "modified": "2026-12-05T09:25:56.000Z",
       "name": "Contact Form 7: Arbitrary file upload remote code execution (CVE-2026-114432)",
       "description": "## Overview\n\nThe Contact Form 7 WordPress plugin version 6.2.4 addresses a critical vulnerability (CVE-2026-114432) stemming from insufficient validation of file types and extensions during the upload process. The plugin also fails to properly remove temporary files, allowing them to persist on the server. On default Debian or Ubuntu Apache configurations where directory listing is enabled and .phar files are processed as PHP, an attacker can upload and execute malicious scripts. In other configurations, the flaw enables the storage of arbitrary content, such as HTML or SVG, in the web uploads directory, potentially facilitating cross-site scripting or other web-based attacks.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated remote attackers to upload arbitrary files to a vulnerable server. Depending on server configuration, this can lead to Remote Code Execution (RCE) or the hosting of malicious active content served from the site's own origin.\n\n## Recommendation\n\n* Update the Contact Form 7 plugin to version 6.2.4 or later immediately.\n* Audit the web server configuration to disable directory listing for public upload directories.\n* Review server-side MIME type handling and PHP interpreter mappings to ensure only intended extensions are executed.\n* Use the hunt lead below to identify potential attempts to upload or access suspicious file types in web-accessible directories.\n",
       "published": "2026-11-09T03:24:15.000Z",
@@ -158698,20 +158698,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114432"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=B29EC303-08B1-5902-AE6A-5DC5BC0B8C5A\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-11-09-contact-form-7-rce",
       "x_craftedsignal_event_id": "brief-2026-11-09-contact-form-7-rce",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-contact-form-7-rce/",
-      "x_craftedsignal_activity_at": "2026-11-09T03:24:15.000Z",
+      "x_craftedsignal_activity_at": "2026-12-05T09:25:56.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.00601,
       "x_craftedsignal_kev_status": "false"
     },
     {

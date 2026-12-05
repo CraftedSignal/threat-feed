@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--7b0a4cb4-c61e-56a0-b81d-db0931b8e9bf",
+  "id": "bundle--950c8da3-138d-5b41-ae51-ecfa7526f997",
   "objects": [
     {
       "type": "attack-pattern",
@@ -8664,17 +8664,6 @@
       "relationship_type": "uses",
       "source_ref": "report--fb04dde3-4853-55a0-bcc2-44aa3eff84ce",
       "target_ref": "attack-pattern--5c7b2996-04b0-587c-b2de-8b20afcc2de6"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--1f8fc1f0-c159-50ab-8e10-d83c02e5612b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--b78d907e-20f8-5190-8c00-4cf117d8654b",
-      "target_ref": "vulnerability--cfdb08dd-50e9-53d6-9eca-1188e1a8d4b6"
     },
     {
       "type": "relationship",
@@ -32142,17 +32131,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--c7b2aa25-84d1-5a22-8896-9abdc1b8b099",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T08:44:14.000Z",
-      "modified": "2026-09-06T08:44:14.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--13437931-b980-5fed-9e93-0237102f7f90",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--c7b615a5-c849-5e0c-8d53-b0736f35a7f9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-17T19:14:33.000Z",
@@ -44199,47 +44177,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_epss_max": 0.00949,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--13437931-b980-5fed-9e93-0237102f7f90",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-06T08:44:14.000Z",
-      "modified": "2026-09-06T08:44:14.000Z",
-      "name": "SQL Injection in code-projects Task Management System In PHP",
-      "description": "## Overview\n\nA critical SQL injection vulnerability, identified as CVE-2026-86180, affects version 1.0 of the code-projects Task Management System written in PHP. The vulnerability resides within the authentication logic of the index.php file, specifically involving the processing of the email argument. An unauthenticated remote attacker can supply crafted input to this parameter to manipulate backend database queries. Given that the exploit has been publicly disclosed, the risk of exploitation by automated scanners or opportunistic threat actors is significant. Organizations running this specific version of the software are advised to restrict external access to the login endpoint or implement input validation and parameterized queries to mitigate the risk of unauthorized database interaction, authentication bypass, or data exfiltration.\n\n## Impact\n\nSuccessful exploitation allows an unauthenticated attacker to manipulate SQL queries executed by the application. This can lead to unauthorized access to sensitive application data, potential authentication bypass, and total compromise of the database information managed by the Task Management System.\n\n## Recommendation\n\nPrioritize restricting network access to the login interface for the affected Task Management System. Ensure that all database queries use prepared statements or parameterized inputs to sanitize user-provided values. Conduct a code review of the index.php authentication routine to identify and replace dynamic query building with secure database interface patterns.\n",
-      "published": "2026-09-06T08:44:14.000Z",
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--b78d907e-20f8-5190-8c00-4cf117d8654b",
-        "vulnerability--cfdb08dd-50e9-53d6-9eca-1188e1a8d4b6"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-06-cve-2026-86180",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-86180/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86180"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-06-cve-2026-86180",
-      "x_craftedsignal_event_id": "brief-2026-09-06-cve-2026-86180",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-86180/",
-      "x_craftedsignal_activity_at": "2026-09-06T08:44:14.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -102750,13 +102687,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--b78d907e-20f8-5190-8c00-4cf117d8654b",
-      "name": "Task Management System In PHP (1.0)",
-      "vendor": "code-projects"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--b7a961dc-28f7-575a-836b-31908bc389b8",
       "name": "SurfSense (\u003c= 2.0.3)",
       "vendor": "MODSetter"
@@ -119269,22 +119199,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-93597",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93597"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--cfdb08dd-50e9-53d6-9eca-1188e1a8d4b6",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-86180",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-86180",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86180"
         }
       ]
     },
