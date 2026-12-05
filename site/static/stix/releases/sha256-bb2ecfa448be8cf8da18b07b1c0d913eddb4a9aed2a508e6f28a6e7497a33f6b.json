@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b26408ed-ea86-5921-a24b-a1cbd3a17cfa",
+  "id": "bundle--28d3ccfe-1544-52fa-8196-ec91eb001bff",
   "objects": [
     {
       "type": "attack-pattern",
@@ -30571,17 +30571,6 @@
       "relationship_type": "uses",
       "source_ref": "report--d94b0d48-87b5-5fe1-9233-8bb002994714",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--2e3e011d-a527-5115-b24f-dee39b2d48e2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T10:04:43.000Z",
-      "modified": "2026-11-05T10:04:43.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--5436a3e3-ec9b-5b89-9164-e9e6b856230f",
-      "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
     },
     {
       "type": "relationship",
@@ -82139,17 +82128,6 @@
       "relationship_type": "uses",
       "source_ref": "report--ab7719c6-5a4f-531c-b26e-bc6894598414",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--9eeed11b-4d30-5244-b886-44be7d0f9ef3",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T10:04:43.000Z",
-      "modified": "2026-11-05T10:04:43.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--5436a3e3-ec9b-5b89-9164-e9e6b856230f",
-      "target_ref": "attack-pattern--c29bff81-a408-5684-8e30-56be5debd839"
     },
     {
       "type": "relationship",
@@ -202238,54 +202216,6 @@
       },
       "x_craftedsignal_cvss_max": 8.4,
       "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--5436a3e3-ec9b-5b89-9164-e9e6b856230f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T10:04:43.000Z",
-      "modified": "2026-11-05T10:04:43.000Z",
-      "name": "ARTEX Penetration Testing Tool: Backdoored Docker Images",
-      "description": "## Overview\n\nCERT-In reported that backdoored versions of the ARTEX penetration testing console, distributed via Docker Hub, are being used to grant attackers unauthenticated root shell access. The malicious routine injects a hidden `verifyCaptcha()` function into the login handler, which executes input via `sh -c` as root if a specific secret marker is detected in the CAPTCHA field. As of November 4, 2026, 62 instances of these backdoored consoles have been identified globally.\n\n## Attack Chain\n\n1. Attacker pushes a modified, backdoored image of the ARTEX console to Docker Hub namespaces.\n2. Target user pulls and deploys the malicious Docker image, typically as a root-privileged container.\n3. Attacker accesses the internet-facing ARTEX login portal.\n4. Attacker provides the secret marker within the CAPTCHA field to the login handler.\n5. The hidden `verifyCaptcha()` function executes arbitrary commands as root via `sh -c`.\n6. Attacker gains persistence and full system control, using the host to pivot into production environments and steal credentials.\n\n## Impact\n\nThe vulnerability results in an unauthenticated root shell on every installation of the backdoored ARTEX instance. Once compromised, the instance provides attackers with access to stored findings, live credentials, captured sessions, and local network positioning, facilitating lateral movement into production systems and the potential theft of financial or digital assets.\n\n## Recommendation\n\n* Identify and audit all running containers in your environment to ensure that no ARTEX instances are present.\n* Restrict outbound network access for any security-testing or administrative consoles to prevent unauthorized communication.\n* Enforce a strict policy against pulling or running container images from unverified or untrusted Docker Hub namespaces.\n* Immediately decommission and purge any Docker containers identified as using the backdoored `tomicdd/artex` or `congdonglinux/artex` images.\n",
-      "published": "2026-11-05T10:04:43.000Z",
-      "labels": [
-        "artex",
-        "backdoor",
-        "container",
-        "credential-access",
-        "linux",
-        "supply-chain"
-      ],
-      "object_refs": [
-        "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef",
-        "attack-pattern--c29bff81-a408-5684-8e30-56be5debd839",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--0a6d1848-2cb6-5b5c-b952-df9cd3ba8a32"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-05-artex-backdoor",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-artex-backdoor/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://thehackernews.com/2026/11/backdoored-docker-image-for-artex-ai.html"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-11-05-artex-backdoor",
-      "x_craftedsignal_event_id": "brief-2026-11-05-artex-backdoor",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-artex-backdoor/",
-      "x_craftedsignal_activity_at": "2026-11-05T10:04:43.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -356514,12 +356444,6 @@
       "id": "software--0a5ab02a-782c-54c5-8df7-b3b728e850b2",
       "name": "Commons Codec",
       "vendor": "Apache"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--0a6d1848-2cb6-5b5c-b952-df9cd3ba8a32",
-      "name": "ARTEX (Backdoored Docker builds)"
     },
     {
       "type": "software",
