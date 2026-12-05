@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--00eea516-2aa6-549f-bb5c-e4e012ea766e",
+  "id": "bundle--85b10495-8499-52cd-9dba-e7f78135ae1f",
   "objects": [
     {
       "type": "attack-pattern",
@@ -191,6 +191,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1557.002",
           "url": "https://attack.mitre.org/techniques/T1557/002"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--296fc6f2-dbef-543a-8261-6c7285c5fff8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Cloud Account",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1136.003",
+          "url": "https://attack.mitre.org/techniques/T1136/003"
         }
       ]
     },
@@ -1231,6 +1247,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1552.004",
           "url": "https://attack.mitre.org/techniques/T1552/004"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--f6527a2b-c69f-519b-8d31-d89eafd2aae8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Additional Cloud Roles",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1098.003",
+          "url": "https://attack.mitre.org/techniques/T1098/003"
         }
       ]
     },
@@ -16564,6 +16596,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--ab8ec3b5-3a56-576c-8c89-b338ddcb064c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T01:52:06.000Z",
+      "modified": "2026-12-05T01:52:44.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--a6dbdff6-b852-580f-a0ee-eba331201fde",
+      "target_ref": "attack-pattern--465a38e0-65ed-5b24-b51b-228c2afdc195"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--abdc9ed0-d461-554a-8cdf-e977e4a60a2c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -19578,6 +19621,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--cfdcd078-baf7-5d39-8ebd-a352b94c78b7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T01:52:48.000Z",
+      "modified": "2026-12-05T01:52:48.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--3419c2cf-b190-5b82-9a77-4b8717cbfa41",
+      "target_ref": "attack-pattern--f6527a2b-c69f-519b-8d31-d89eafd2aae8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--d00c8921-c889-5578-a7aa-f8665fe0b06e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -22533,6 +22587,17 @@
       "relationship_type": "has",
       "source_ref": "software--8bf231c6-22a2-5310-b01f-723e0c2d9260",
       "target_ref": "vulnerability--28ed15a6-b93b-59cb-bd2e-4ab179aef6bc"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f1a0f4a3-bca0-5c8d-805b-0d7c436c171e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T01:52:06.000Z",
+      "modified": "2026-12-05T01:52:44.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--a6dbdff6-b852-580f-a0ee-eba331201fde",
+      "target_ref": "attack-pattern--296fc6f2-dbef-543a-8261-6c7285c5fff8"
     },
     {
       "type": "relationship",
@@ -31455,6 +31520,56 @@
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-go-eventlog-dos-ghsa-q8r2-h7c5-29vp/",
       "x_craftedsignal_activity_at": "2026-12-01T09:43:08.000Z",
       "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3419c2cf-b190-5b82-9a77-4b8717cbfa41",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T01:52:48.000Z",
+      "modified": "2026-12-05T01:52:48.000Z",
+      "name": "Anthropic: Primary ownership transfer detection",
+      "description": "## Overview\nPrimary ownership is the highest administrative authority within an Anthropic organization, covering billing, membership, and organization-wide settings. Transferring ownership to an attacker-controlled account can lock out the legitimate administrator from recovery paths and enable attackers to bypass prior privilege controls.\n\n## Attack Chain\nAttackers may escalate privileges within an Anthropic organization before transferring primary ownership to a controlled account to prevent defenders from reversing previous changes.\n\n## Impact\nUnauthorized transfer of primary ownership grants full control over the organization's settings, potentially allowing for the modification of security policies, exportation of data, and revocation of administrative access.\n\n## Recommendation\n- Deploy the detection logic to monitor for the `primary_owner_transferred` event in the `anthropic.audit` data stream.\n- Investigate transfers by verifying them against ticket management or HR offboarding records.\n- Upon confirmation of unauthorized activity, engage Anthropic support to recover ownership, revoke the new owner's sessions and keys, and conduct a thorough audit of all administrative actions taken by the new owner account.",
+      "published": "2026-12-05T01:52:48.000Z",
+      "labels": [
+        "Data Source: Anthropic Audit Logs",
+        "Domain: GenAI",
+        "Platform: Anthropic",
+        "Use Case: Identity and Access Audit",
+        "Use Case: Threat Detection"
+      ],
+      "object_refs": [
+        "attack-pattern--f6527a2b-c69f-519b-8d31-d89eafd2aae8",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--242fc066-c987-55bd-9fb5-36ce893b5f03"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-05-anthropic-owner-transfer",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-anthropic-owner-transfer/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/integrations/anthropic/privilege_escalation_anthropic_primary_owner_transferred.toml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://platform.claude.com/docs/en/api/compliance/activities/list"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-05-anthropic-owner-transfer",
+      "x_craftedsignal_event_id": "brief-2026-12-05-anthropic-owner-transfer",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-anthropic-owner-transfer/",
+      "x_craftedsignal_activity_at": "2026-12-05T01:52:48.000Z",
+      "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -50573,6 +50688,60 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--a6dbdff6-b852-580f-a0ee-eba331201fde",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-05T01:52:06.000Z",
+      "modified": "2026-12-05T01:52:44.000Z",
+      "name": "Anthropic Claude: Excessive chat snapshot creation detection",
+      "description": "## Overview\n\nThe Elastic detection rule 'Anthropic Excessive Chat Snapshot Creation' (rule ID 0cd6c462-28eb-482a-b445-9ced6a034b49) monitors for sustained high-volume creation of chat snapshots within the Anthropic Claude platform. A chat snapshot packages conversation data into a shareable format; while used for legitimate handoffs or archival, anomalous volume may indicate an actor staging organizational chat data for exfiltration or automated bulk export.\n\n## Impact\n\nPotential staging of sensitive prompts and responses for unauthorized export or exfiltration via the web service.\n\n## Recommendation\n\n- Deploy the provided ES|QL rule to the Elastic stack (v9.4.0 or later) to identify users exceeding the 10-snapshot-per-24-hour threshold.\n- During triage, correlate events with suspicious user-agent strings, concurrent file uploads, public artifact sharing, or chat deletions.\n- Differentiate malicious staging from legitimate archival and compliance automation by reviewing snapshot IDs and spanning across distinct chat sessions.\n- Revoke sessions and restrict export policies if unauthorized staging is confirmed.",
+      "published": "2026-12-05T01:52:06.000Z",
+      "labels": [
+        "Anthropic",
+        "Exfiltration",
+        "GenAI",
+        "UEBA"
+      ],
+      "object_refs": [
+        "attack-pattern--296fc6f2-dbef-543a-8261-6c7285c5fff8",
+        "attack-pattern--465a38e0-65ed-5b24-b51b-228c2afdc195",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--d8d6beec-b6df-57e4-927d-e07c39080d84"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-05-anthropic-chat-snapshot-exfiltration",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-anthropic-chat-snapshot-exfiltration/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/integrations/anthropic/exfiltration_anthropic_excessive_chat_snapshot_creation.toml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/integrations/anthropic/persistence_anthropic_organization_user_invite_sent.toml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://platform.claude.com/docs/en/api/compliance/activities/list"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-05-anthropic-chat-snapshot-exfiltration",
+      "x_craftedsignal_event_id": "brief-2026-12-05-anthropic-chat-snapshot-exfiltration",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-anthropic-chat-snapshot-exfiltration/",
+      "x_craftedsignal_activity_at": "2026-12-05T01:52:44.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--a724e2a6-ff96-5def-8829-8a5c25c459ca",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T22:09:38.000Z",
@@ -66639,6 +66808,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--242fc066-c987-55bd-9fb5-36ce893b5f03",
+      "name": "Anthropic",
+      "vendor": "Anthropic"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--2477ba0c-927d-5943-ba44-1bf7becef389",
       "name": "lvm_read (\u003c 2.0)",
       "vendor": "ladisk"
@@ -72242,6 +72418,13 @@
       "id": "software--d88d667c-2489-5263-a58f-56d104407e93",
       "name": "PC Tools Internet Security",
       "vendor": "Symantec"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--d8d6beec-b6df-57e4-927d-e07c39080d84",
+      "name": "Claude",
+      "vendor": "Anthropic"
     },
     {
       "type": "software",

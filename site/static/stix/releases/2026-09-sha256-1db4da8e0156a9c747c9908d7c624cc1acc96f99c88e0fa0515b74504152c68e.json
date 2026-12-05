@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--0b29bbb5-3a08-5878-8bfb-adfcc39d0cc4",
+  "id": "bundle--2e949cfd-1f04-565a-9466-b0218d1e20e7",
   "objects": [
     {
       "type": "attack-pattern",
@@ -7667,17 +7667,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--18716573-4281-5572-9a4c-c209b3a85a40",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-05T23:34:40.000Z",
-      "modified": "2026-09-06T03:35:30.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--8a6aaa5b-9947-55ab-b3d5-b0eb9c20559f",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--18aca1be-cb9c-522f-897c-de10b13870c7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-14T21:36:04.000Z",
@@ -7740,17 +7729,6 @@
       "relationship_type": "has",
       "source_ref": "software--57cb8408-39d6-5086-a679-fc5efdb7ecbb",
       "target_ref": "vulnerability--11c12d4d-d13b-558a-abf9-921bebff4fe6"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--1918edc4-d8b3-5fad-827b-128511cd2292",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--7fca6b26-647b-5e25-8017-efee5eba9cac",
-      "target_ref": "vulnerability--5ce07460-148a-5859-8187-cc4c41b220b9"
     },
     {
       "type": "relationship",
@@ -29355,17 +29333,6 @@
       "relationship_type": "uses",
       "source_ref": "report--33f37a4a-b835-5d41-9dd0-f4f1e8839355",
       "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--b27d62b4-1b9f-577f-a833-185695519b33",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-05T23:34:40.000Z",
-      "modified": "2026-09-06T03:35:30.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--8a6aaa5b-9947-55ab-b3d5-b0eb9c20559f",
-      "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
     },
     {
       "type": "relationship",
@@ -69098,70 +69065,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--8a6aaa5b-9947-55ab-b3d5-b0eb9c20559f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-05T23:34:40.000Z",
-      "modified": "2026-09-06T03:35:30.000Z",
-      "name": "Remote Command Injection Vulnerability in Tenda CP3",
-      "description": "## Overview\n\nA critical command injection vulnerability, identified as CVE-2026-86148, has been discovered in the Tenda CP3 security camera firmware version 27.5.57.101. The vulnerability resides in the SystemAsh function within the Apis/system.c file of the Kylin component. An attacker can exploit this flaw by sending a crafted HTTP request that includes malicious shell metacharacters within the AlarmVoiceURL argument. Successful exploitation allows an unauthenticated remote attacker to execute arbitrary operating system commands with the privileges of the underlying firmware process, potentially leading to a full system compromise. This is a network-exploitable vulnerability requiring no user interaction, posing a significant risk to affected devices exposed to the internet.\n\n## Impact\n\nThe vulnerability allows full remote code execution on the Tenda CP3 device. If exploited, an attacker could gain persistent access, use the device as a pivot point for further network reconnaissance or lateral movement, intercept traffic, or incorporate the device into a botnet. Given the nature of security cameras, this could also lead to the exposure of sensitive video feeds and private user data.\n\n## Recommendation\n\nPrioritized actions for security teams managing Tenda CP3 devices:\n\n- Audit network perimeter logs for HTTP requests directed at Tenda CP3 devices containing suspicious metacharacters (e.g., ;, |, \u0026, $, `) in URI parameters or POST bodies.\n- Isolate affected Tenda CP3 cameras from the public internet by placing them behind a firewall or VPN, ensuring management interfaces are not exposed.\n- Contact the vendor for firmware updates addressing the SystemAsh function vulnerability; if no patch is available, restrict access to the device's web management interface to trusted internal IP addresses only.\n",
-      "published": "2026-09-05T23:34:40.000Z",
-      "labels": [
-        "command-injection",
-        "cve-2026-86152",
-        "firmware-vulnerability",
-        "iot",
-        "iot-vulnerability",
-        "network-appliance",
-        "remote-code-execution"
-      ],
-      "object_refs": [
-        "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--7fca6b26-647b-5e25-8017-efee5eba9cac",
-        "vulnerability--5ce07460-148a-5859-8187-cc4c41b220b9"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-05-tenda-cp3-rce",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-tenda-cp3-rce/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86148"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86149"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86151"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86152"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-09-05-tenda-cp3-rce",
-      "x_craftedsignal_event_id": "brief-2026-09-05-tenda-cp3-rce",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-tenda-cp3-rce/",
-      "x_craftedsignal_activity_at": "2026-09-06T03:35:30.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.1,
-      "x_craftedsignal_epss_max": 0.02465,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--8a711fe1-9e7f-5d8b-9075-98ffc2e0710f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T01:11:26.000Z",
@@ -101043,13 +100946,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--7fca6b26-647b-5e25-8017-efee5eba9cac",
-      "name": "CP3 (27.5.57.101)",
-      "vendor": "Tenda"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--80036964-1b69-5c23-a1c3-85adb2a294d9",
       "name": "Microsoft Teams",
       "vendor": "Microsoft"
@@ -112323,22 +112219,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-100891",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100891"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--5ce07460-148a-5859-8187-cc4c41b220b9",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-86148",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-86148",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86148"
         }
       ]
     },
