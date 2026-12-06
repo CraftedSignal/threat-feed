@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--36480ef6-e4db-5f7b-a0f6-8a95f29602ec",
+  "id": "bundle--b49aa4eb-1db3-5983-a909-6e6048a95036",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2644,6 +2644,17 @@
       "relationship_type": "has",
       "source_ref": "software--5663f0bd-98b1-5f11-9487-0c146195d640",
       "target_ref": "vulnerability--eedeef2d-3385-57f5-b94b-aa22e1493eda"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0cf7a960-a415-56fa-b882-daa1beaa4006",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a3814e40-2c56-5375-b4d7-4928390c5033",
+      "target_ref": "vulnerability--69789f6f-4c16-5cc1-99e2-1ca5c6cda61b"
     },
     {
       "type": "relationship",
@@ -5394,6 +5405,17 @@
       "relationship_type": "has",
       "source_ref": "software--4fccef93-d445-5946-991a-da56470165b7",
       "target_ref": "vulnerability--6208ac0d-7e44-59db-bc8f-dbbf5beb3f5a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--277167ef-adaf-5c16-91f6-86f14d2aa6a3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T11:54:05.000Z",
+      "modified": "2026-12-06T11:54:05.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--8a3cee0c-bbc6-58ba-8942-d6a83e450622",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -8562,6 +8584,17 @@
       "relationship_type": "has",
       "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
       "target_ref": "vulnerability--646cb457-0d1e-5eb9-bab2-7b875d271ab6"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4965faf2-3aa5-5132-a274-0641c20fff39",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T11:54:05.000Z",
+      "modified": "2026-12-06T11:54:05.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--8a3cee0c-bbc6-58ba-8942-d6a83e450622",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -53057,6 +53090,63 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--8a3cee0c-bbc6-58ba-8942-d6a83e450622",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T11:54:05.000Z",
+      "modified": "2026-12-06T11:54:05.000Z",
+      "name": "Imperia CMS: Unauthenticated Remote Code Execution in SiteActive Module",
+      "description": "## Overview\nImperia CMS contains a vulnerability (CVE-2026-110355) affecting the SiteActive module, which allows unauthenticated remote code execution. The vulnerability impacts installations where CGI-mode is enabled and the 'cgi-bin/site_active.pl' script is accessible. An attacker can manipulate the TEMPLATE parameter to perform an include-directive escape, injecting PHP code that is then executed by the 'PHPExec' postconverter plugin via the server's PHP binary.\n\n## Attack Chain\n1. The 'cgi-bin/site_active.pl' script accepts unsanitized request parameters.\n2. The 'TEMPLATE' parameter is modified to bypass path checks and trigger an include directive in the view parser.\n3. The view parser constructs a template containing the injected payload.\n4. The 'PHPExec' postconverter plugin processes the page content, piping it into the server's PHP binary, which executes the injected code as the web process account.\n\n## Impact\nSuccessful exploitation allows unauthenticated remote code execution under the privileges of the web process account. The vulnerability is restricted to CGI-enabled installations with SiteActive HTTP access enabled and a PHP binary available.\n\n## Recommendation\nUpgrade to Imperia CMS 11.8.0 or later. This version removes the vulnerable 'cgi-bin/site_active.pl' script, which was the primary vector for this vulnerability.",
+      "published": "2026-12-06T11:54:05.000Z",
+      "labels": [
+        "remote code execution",
+        "ssti"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a3814e40-2c56-5375-b4d7-4928390c5033",
+        "vulnerability--69789f6f-4c16-5cc1-99e2-1ca5c6cda61b"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-06-imperia-cms-rce-cve-2026-110355",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-imperia-cms-rce-cve-2026-110355/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://docs.imperia.de/release-notes/en/11.8/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110355"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=56CC5ED9-A0B3-5C57-8291-FB589C830C2B\u0026utm_source=rss\u0026utm_medium=rss"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.rcesecurity.com/advisories/cve-2026-110355/"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-06-imperia-cms-rce-cve-2026-110355",
+      "x_craftedsignal_event_id": "brief-2026-12-06-imperia-cms-rce-cve-2026-110355",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-imperia-cms-rce-cve-2026-110355/",
+      "x_craftedsignal_activity_at": "2026-12-06T11:54:05.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--8a6cf428-4916-5bdb-b913-4750a4020286",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T20:02:18.000Z",
@@ -82291,6 +82381,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--a3814e40-2c56-5375-b4d7-4928390c5033",
+      "name": "Imperia CMS",
+      "vendor": "Imperia"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--a3b8d21d-cae7-5446-b759-074f6ea7a19b",
       "name": "Wiki.js (3.0.0 - 3.2.x)",
       "vendor": "Requarks"
@@ -93147,6 +93244,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-138142",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138142"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--69789f6f-4c16-5cc1-99e2-1ca5c6cda61b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-110355",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-110355",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110355"
         }
       ]
     },

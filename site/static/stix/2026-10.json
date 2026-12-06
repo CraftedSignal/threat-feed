@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--724367ee-9193-5472-acee-540bbcb9158d",
+  "id": "bundle--2817739b-faec-5b1f-9035-5e4d6dcd83b8",
   "objects": [
     {
       "type": "attack-pattern",
@@ -39216,17 +39216,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--6a92e337-de50-5757-a286-2467fc4e12ed",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-10-19T18:09:54.000Z",
-      "modified": "2026-10-19T18:09:54.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--4263d62e-264e-5cd6-acc8-a28de0ec7077",
-      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--6a9d2f95-a905-5155-9664-cc2f1977e668",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -74896,6 +74885,17 @@
       "relationship_type": "has",
       "source_ref": "software--e05b3c1b-102e-5fbe-8d80-05d8e91662cc",
       "target_ref": "vulnerability--c084b9e7-19fc-5370-b22d-eccd3662fa3a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d9c28a3d-1129-5643-807b-61f6bf326f84",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-10-19T18:09:54.000Z",
+      "modified": "2026-12-06T11:54:45.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--4263d62e-264e-5cd6-acc8-a28de0ec7077",
+      "target_ref": "attack-pattern--745c9492-77e4-5572-9132-308959464536"
     },
     {
       "type": "relationship",
@@ -115499,7 +115499,7 @@
       "id": "report--4263d62e-264e-5cd6-acc8-a28de0ec7077",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-10-19T18:09:54.000Z",
-      "modified": "2026-10-19T18:09:54.000Z",
+      "modified": "2026-12-06T11:54:45.000Z",
       "name": "CVE-2026-111057 - Unauthenticated Remote Code Execution in Mercury",
       "description": "## Overview\n\nMercury is a Python framework designed to transform Jupyter notebooks into web applications and dashboards. A critical security flaw identified in versions 3.0.0 through 3.2.3 stems from a missing comma within the `BLOCKED_PATTERNS` configuration. This syntax error results in the concatenation of `/lab` and `/api/terminals` regular-expression literals, effectively creating an unintended bypass of the security blocklist. Consequently, unauthenticated users can access the underlying Jupyter Server terminal API, which should be restricted. By interacting with this API, an attacker can launch an interactive shell on the host operating system, leading to arbitrary command execution and potential data exfiltration from the system running the Mercury process. This vulnerability is addressed in Mercury version 3.2.4.\n\n## Attack Chain\n\n1. Attacker performs reconnaissance to identify a web application running the Mercury framework.\n2. Attacker crafts a malicious HTTP request targeting the `/api/terminals` endpoint.\n3. The Mercury web service processes the request, and due to the `BLOCKED_PATTERNS` configuration error, the terminal endpoint check is bypassed.\n4. The request is forwarded to the underlying Jupyter Server process.\n5. The Jupyter Server grants the unauthenticated request, allowing the initiation of a new terminal session.\n6. The attacker interacts with the exposed terminal API to spawn a persistent shell or execute arbitrary commands.\n7. Attacker executes post-exploitation commands to exfiltrate data or establish secondary persistence.\n\n## Impact\n\nSuccessful exploitation of CVE-2026-111057 allows unauthenticated remote code execution with the privileges of the user account running the Mercury process. This represents a critical risk to confidentiality, integrity, and availability for any environment hosting Jupyter-based web applications, potentially resulting in full system compromise.\n\n## Recommendation\n\n* Upgrade all instances of Mercury to version 3.2.4 or later immediately to patch the configuration error documented in CVE-2026-111057.\n* Audit access logs for any POST or GET requests to `/api/terminals` originating from unauthorized or external IP addresses.\n* Ensure the Mercury service process is running with the principle of least privilege, specifically restricting access to sensitive files and system binaries to limit the impact of a potential RCE.\n* Deploy network-level ingress filtering to restrict access to management endpoints of the Mercury/Jupyter environment.\n",
       "published": "2026-10-19T18:09:54.000Z",
@@ -115509,7 +115509,7 @@
         "web-application"
       ],
       "object_refs": [
-        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "attack-pattern--745c9492-77e4-5572-9132-308959464536",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--f0996a73-8c0c-5c0d-807b-6713abca7628",
         "vulnerability--2850921e-c80c-5d94-9275-ede29f430ff5"
@@ -115523,21 +115523,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111057"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=A9577D35-7663-557F-AD6C-AF454BCAADD9\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-10-mercury-cve-2026-111057",
       "x_craftedsignal_event_id": "brief-2026-10-mercury-cve-2026-111057",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-10-mercury/",
-      "x_craftedsignal_activity_at": "2026-10-19T18:09:54.000Z",
+      "x_craftedsignal_activity_at": "2026-12-06T11:54:45.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.02659,
+      "x_craftedsignal_epss_max": 0.03131,
       "x_craftedsignal_kev_status": "false"
     },
     {
