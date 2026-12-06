@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b24309d1-b62b-5324-9a6d-66d478aa3478",
+  "id": "bundle--c99813b7-5c9e-59c4-a047-23a9f7f47d22",
   "objects": [
     {
       "type": "attack-pattern",
@@ -4426,19 +4426,6 @@
       "valid_from": "2026-11-09T10:25:22.000Z"
     },
     {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--fa34377e-9c37-500a-85a8-1a1b85ba667e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-06T09:28:53.000Z",
-      "modified": "2026-11-06T09:28:53.000Z",
-      "name": "hash_sha256: 2e3d6fbb7f8e134e29058b615f041ad6f40d4149e9e825d3d13743ac9d55d75f",
-      "description": "Vulnerable 4.1.0 version hash",
-      "pattern": "[file:hashes.'SHA-256' = '2e3d6fbb7f8e134e29058b615f041ad6f40d4149e9e825d3d13743ac9d55d75f']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-06T09:28:53.000Z"
-    },
-    {
       "type": "relationship",
       "spec_version": "2.1",
       "id": "relationship--000cb070-9cf1-5e83-a6ff-125ebd7726d3",
@@ -4767,6 +4754,17 @@
       "relationship_type": "has",
       "source_ref": "software--2ea3704c-8bea-5165-8caa-0b4c5e20f57b",
       "target_ref": "vulnerability--b0ea76d1-1170-5490-ac33-238071a74d72"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--00b661a1-e38d-5db1-b05a-dbee354af734",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8b2cc9f4-5905-5c94-a871-f2be3d34865f",
+      "target_ref": "vulnerability--6abb5257-fdf4-5b6c-8264-bc9a72752ed4"
     },
     {
       "type": "relationship",
@@ -39234,6 +39232,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--4ba13a25-af1b-54ed-bbce-89d722272c81",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--30ff3407-be60-56e5-bd40-3b4e8498297e",
+      "target_ref": "vulnerability--6abb5257-fdf4-5b6c-8264-bc9a72752ed4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--4ba7414d-916f-561c-8cb6-603e05d708e7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -53809,17 +53818,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--6b8de4cf-e05b-541e-b2e6-b1c08f7399d7",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--f71936ed-ea4a-5b24-b653-e03a546b47ee",
-      "target_ref": "vulnerability--dd2da514-369f-5aea-be9b-f1fd2217fe4a"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--6b9b7f8f-3555-5c9d-960d-0af8b275d7b8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-17T03:43:46.000Z",
@@ -62671,17 +62669,6 @@
       "relationship_type": "has",
       "source_ref": "software--9fd1f3cb-49d7-5824-a259-4d81a814fa0c",
       "target_ref": "vulnerability--a32a8280-3c63-5558-ac38-716d36ed7f3e"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--7e9c1503-a78b-5683-a289-d725a93d5995",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-06T09:28:53.000Z",
-      "modified": "2026-11-06T09:28:53.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--f8fff224-3606-50d8-b524-e007cee8b176",
-      "target_ref": "indicator--fa34377e-9c37-500a-85a8-1a1b85ba667e"
     },
     {
       "type": "relationship",
@@ -87872,17 +87859,6 @@
       "relationship_type": "has",
       "source_ref": "software--08a985aa-3af6-5ca4-880b-e00981a5be27",
       "target_ref": "vulnerability--c1196962-1134-53a2-8598-fc301fe714a2"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--b5026279-01ab-5025-b90b-c1dce5ddf465",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-06T09:28:53.000Z",
-      "modified": "2026-11-06T09:28:53.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--f8fff224-3606-50d8-b524-e007cee8b176",
-      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -274690,6 +274666,65 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--aa8252e0-b538-5b02-aa22-9b07cb119e77",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T09:51:40.000Z",
+      "modified": "2026-12-06T09:51:40.000Z",
+      "name": "dotCMS WebDAV interface path traversal (CVE-2026-64883)",
+      "description": "## Overview\nA path traversal vulnerability exists in the dotCMS WebDAV interface (DotWebdavHelper and the WebDAV temporary-file COPY and MOVE handling). Any authenticated user, including those with only front-end privileges, can read and write files outside the WebDAV temporary directory using the privileges of the dotCMS service account. This allows for the exposure of sensitive files, such as signing keys, and remote code execution by writing to the OSGi upload folder.\n\n## Impact\nSuccessful exploitation allows authenticated users to read and write arbitrary files outside the intended temporary storage location, leading to full system compromise including sensitive file exposure and remote code execution.\n\n## Recommendation\nUpgrade to dotCMS 26.10.19-01 or later, or to 25.07.10 LTS v21 or later. WebDAV temporary storage is now confined to a specific directory, and operations require single path segments.",
+      "published": "2026-12-06T09:51:40.000Z",
+      "labels": [
+        "dotcms",
+        "path-traversal",
+        "rce",
+        "webdav"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--30ff3407-be60-56e5-bd40-3b4e8498297e",
+        "software--8b2cc9f4-5905-5c94-a871-f2be3d34865f",
+        "vulnerability--6abb5257-fdf4-5b6c-8264-bc9a72752ed4"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-06-dotcms-webdav-path-traversal-cve-2026-64883",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-dotcms-webdav-path-traversal-cve-2026-64883/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-64883"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://dev.dotcms.com/docs/manage/access-and-security/security-and-privacy/known-security-issues?issueNumber=SI-78"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-x8gg-g5v6-gvrq"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=79A985B8-6BAB-5C41-ABF3-C7A0FDE8CF2F\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-06-dotcms-webdav-path-traversal-cve-2026-64883",
+      "x_craftedsignal_event_id": "brief-2026-12-06-dotcms-webdav-path-traversal-cve-2026-64883",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-dotcms-webdav-path-traversal-cve-2026-64883/",
+      "x_craftedsignal_activity_at": "2026-12-06T09:51:40.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_epss_max": 0.01154,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--aa869cdd-28bf-5a14-9e75-bb08a4b6baf6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-13T12:47:13.000Z",
@@ -344955,60 +344990,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--f8fff224-3606-50d8-b524-e007cee8b176",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-06T09:28:53.000Z",
-      "modified": "2026-11-06T09:28:53.000Z",
-      "name": "Drupal Fasttoggle: Authorization bypass vulnerability (CVE-2026-118569)",
-      "description": "## Overview\nThe Fasttoggle module for Drupal contains an authorization bypass vulnerability (CVE-2026-118569) where the module controller fails to verify entity access before modifying content state. Any user possessing the \"use fasttoggle\" permission can manipulate the publication status, promotion, or stickiness of any node or comment on the Drupal site. The flaw also functions as an information oracle for node existence because requesting a non-existent entity ID returns a 400 status code. The vulnerability does not provide remote code execution, SQL injection, or site-wide administrative access, but it enables the unauthorized publication of internal drafts and comments.\n\n## Attack Chain\n1. Attacker authenticates as a low-privileged user possessing the \"use fasttoggle\" permission.\n2. Attacker enumerates node IDs (nids) by sending requests to the `/fasttoggle/node/{nid}/{action}` endpoint.\n3. Attacker identifies targets based on response codes (400 for non-existent IDs, 200 for existing nodes).\n4. Attacker performs targeted HTTP POST/GET requests to the vulnerable endpoint.\n5. The Fasttoggle controller loads the targeted entity without invoking `$node-\u003eaccess('update')`.\n6. The controller flips the flag (e.g., status, promote, sticky) and saves the entity.\n7. The target node or comment state is modified, making private drafts or comments publicly visible.\n\n## Impact\nSuccessful exploitation allows unauthorized users to publish internal drafts, approve their own comments, or manipulate the promotion and stickiness of content. These actions are not recorded in the Drupal revision history and lack logging within the 4.1.0 module version, preventing traditional audit trail identification.\n\n## Recommendation\n- Upgrade the Fasttoggle module to version 4.1.1 or later to implement missing entity access checks and CSRF protections.\n- Audit existing \"use fasttoggle\" permissions for all user roles to restrict access to trusted editors only.\n- Review Drupal site content for unexpected status changes or visibility of drafts.\n",
-      "published": "2026-11-06T09:28:53.000Z",
-      "object_refs": [
-        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "indicator--fa34377e-9c37-500a-85a8-1a1b85ba667e",
-        "software--f71936ed-ea4a-5b24-b653-e03a546b47ee",
-        "vulnerability--dd2da514-369f-5aea-be9b-f1fd2217fe4a"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-06-fasttoggle-auth-bypass",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-fasttoggle-auth-bypass/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=DF7B3EB8-42D9-5890-85B3-8D3147E6F963"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=DF7B3EB8-42D9-5890-85B3-8D3147E6F963\u0026utm_source=rss\u0026utm_medium=rss"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://vulners.com/cve/CVE-2026-118569"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.drupal.org/sa-contrib-2026-282"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-06-fasttoggle-auth-bypass",
-      "x_craftedsignal_event_id": "brief-2026-11-06-fasttoggle-auth-bypass",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-fasttoggle-auth-bypass/",
-      "x_craftedsignal_activity_at": "2026-11-06T09:28:53.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_epss_max": 0.00138,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--f90d955f-4407-5a87-b7ba-c07e9c6d4ad4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T16:57:06.000Z",
@@ -358477,6 +358458,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--30ff3407-be60-56e5-bd40-3b4e8498297e",
+      "name": "dotCMS (\u003c 26.10.19-01)",
+      "vendor": "dotCMS"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--311132a8-232b-5df4-99c8-82c5a65b373d",
       "name": "Git LFS (\u003e= 3.0.0, \u003c 3.8.1)",
       "vendor": "Git LFS"
@@ -371445,6 +371433,13 @@
       "spec_version": "2.1",
       "id": "software--8b28618e-258f-50f6-91be-159f2d2e0557",
       "name": "PHP"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--8b2cc9f4-5905-5c94-a871-f2be3d34865f",
+      "name": "dotCMS (\u003e= 25.07.10, \u003c 25.07.10_lts_v21)",
+      "vendor": "dotCMS"
     },
     {
       "type": "software",
@@ -387205,13 +387200,6 @@
       "id": "software--f702199d-a3d4-567c-83ee-3b61791dcff7",
       "name": "ToolJet (\u003c 3.21.96-LTS)",
       "vendor": "ToolJet"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--f71936ed-ea4a-5b24-b653-e03a546b47ee",
-      "name": "fasttoggle (\u003c 4.1.1)",
-      "vendor": "Drupal"
     },
     {
       "type": "software",
@@ -421623,6 +421611,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-143096",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143096"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--6abb5257-fdf4-5b6c-8264-bc9a72752ed4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-64883",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-64883",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64883"
         }
       ]
     },
@@ -458743,22 +458747,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-127112",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127112"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--dd2da514-369f-5aea-be9b-f1fd2217fe4a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-118569",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-118569",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118569"
         }
       ]
     },

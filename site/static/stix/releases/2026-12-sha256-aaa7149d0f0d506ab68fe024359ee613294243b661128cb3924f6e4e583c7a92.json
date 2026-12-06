@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--c31c75b8-9c7b-597d-be3c-4265a6f2f0dc",
+  "id": "bundle--79d7734c-f477-5ad8-86f0-0a434d52fc56",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1555,6 +1555,17 @@
       "relationship_type": "uses",
       "source_ref": "report--b733f20a-8ac3-5e92-86a8-5c399b642da8",
       "target_ref": "attack-pattern--04c2e9fd-cd35-5064-9038-e567400baac3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--00b661a1-e38d-5db1-b05a-dbee354af734",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8b2cc9f4-5905-5c94-a871-f2be3d34865f",
+      "target_ref": "vulnerability--6abb5257-fdf4-5b6c-8264-bc9a72752ed4"
     },
     {
       "type": "relationship",
@@ -8815,6 +8826,17 @@
       "relationship_type": "uses",
       "source_ref": "report--ab5c5c85-f912-52a9-ab80-069d28ddd7a9",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4ba13a25-af1b-54ed-bbce-89d722272c81",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--30ff3407-be60-56e5-bd40-3b4e8498297e",
+      "target_ref": "vulnerability--6abb5257-fdf4-5b6c-8264-bc9a72752ed4"
     },
     {
       "type": "relationship",
@@ -59698,6 +59720,65 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--aa8252e0-b538-5b02-aa22-9b07cb119e77",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T09:51:40.000Z",
+      "modified": "2026-12-06T09:51:40.000Z",
+      "name": "dotCMS WebDAV interface path traversal (CVE-2026-64883)",
+      "description": "## Overview\nA path traversal vulnerability exists in the dotCMS WebDAV interface (DotWebdavHelper and the WebDAV temporary-file COPY and MOVE handling). Any authenticated user, including those with only front-end privileges, can read and write files outside the WebDAV temporary directory using the privileges of the dotCMS service account. This allows for the exposure of sensitive files, such as signing keys, and remote code execution by writing to the OSGi upload folder.\n\n## Impact\nSuccessful exploitation allows authenticated users to read and write arbitrary files outside the intended temporary storage location, leading to full system compromise including sensitive file exposure and remote code execution.\n\n## Recommendation\nUpgrade to dotCMS 26.10.19-01 or later, or to 25.07.10 LTS v21 or later. WebDAV temporary storage is now confined to a specific directory, and operations require single path segments.",
+      "published": "2026-12-06T09:51:40.000Z",
+      "labels": [
+        "dotcms",
+        "path-traversal",
+        "rce",
+        "webdav"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--30ff3407-be60-56e5-bd40-3b4e8498297e",
+        "software--8b2cc9f4-5905-5c94-a871-f2be3d34865f",
+        "vulnerability--6abb5257-fdf4-5b6c-8264-bc9a72752ed4"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-06-dotcms-webdav-path-traversal-cve-2026-64883",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-dotcms-webdav-path-traversal-cve-2026-64883/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-64883"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://dev.dotcms.com/docs/manage/access-and-security/security-and-privacy/known-security-issues?issueNumber=SI-78"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-x8gg-g5v6-gvrq"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=79A985B8-6BAB-5C41-ABF3-C7A0FDE8CF2F\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-06-dotcms-webdav-path-traversal-cve-2026-64883",
+      "x_craftedsignal_event_id": "brief-2026-12-06-dotcms-webdav-path-traversal-cve-2026-64883",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-dotcms-webdav-path-traversal-cve-2026-64883/",
+      "x_craftedsignal_activity_at": "2026-12-06T09:51:40.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_epss_max": 0.01154,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--aab7bc99-8fdb-5b4b-a073-8f738bb7f674",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T21:06:46.000Z",
@@ -78073,6 +78154,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--30ff3407-be60-56e5-bd40-3b4e8498297e",
+      "name": "dotCMS (\u003c 26.10.19-01)",
+      "vendor": "dotCMS"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--312d5565-ace1-54cb-addf-3fe700236e60",
       "name": "SUSE Linux Enterprise Real Time 15 SP6",
       "vendor": "SUSE"
@@ -81239,6 +81327,13 @@
       "id": "software--8af88676-8d2f-5aef-baa4-cf5b4d35b8dc",
       "name": "CN100",
       "vendor": "Honeywell International Inc."
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--8b2cc9f4-5905-5c94-a871-f2be3d34865f",
+      "name": "dotCMS (\u003e= 25.07.10, \u003c 25.07.10_lts_v21)",
+      "vendor": "dotCMS"
     },
     {
       "type": "software",
@@ -93131,6 +93226,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-143096",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143096"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--6abb5257-fdf4-5b6c-8264-bc9a72752ed4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-64883",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-64883",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64883"
         }
       ]
     },
