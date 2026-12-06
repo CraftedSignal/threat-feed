@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--3b011f1d-0230-562d-ad95-dcf61687e01e",
+  "id": "bundle--3667003b-77c7-5333-ad0b-a0388d988832",
   "objects": [
     {
       "type": "attack-pattern",
@@ -96025,6 +96025,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c6ef27ec-44f4-5d6b-9e71-f504e030d2f8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T13:54:52.000Z",
+      "modified": "2026-12-06T13:54:52.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--980947dd-a038-5a75-b9ed-aed7aa1ab3d8",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c6f04428-aa2f-5718-95ee-9536645cbd80",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -108506,6 +108517,17 @@
       "relationship_type": "has",
       "source_ref": "software--e120ec8f-0887-5eed-b71e-6353fbdbf17c",
       "target_ref": "vulnerability--ea5e425e-f0c2-5d70-bb5e-195098b9cc3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e3875f3f-f3bf-552b-bb5b-0a345b50f4f9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--9b822939-4e43-5459-b9ed-c3b29c065fe3",
+      "target_ref": "vulnerability--bd9da451-5818-5c13-be37-0d4ef58014d3"
     },
     {
       "type": "relationship",
@@ -257094,6 +257116,66 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--980947dd-a038-5a75-b9ed-aed7aa1ab3d8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T13:54:52.000Z",
+      "modified": "2026-12-06T13:54:52.000Z",
+      "name": "User Registration \u0026 Membership: Unauthenticated privilege escalation (CVE-2026-1492)",
+      "description": "## Overview\nThe User Registration \u0026 Membership WordPress plugin is vulnerable to improper privilege management in all versions up to, and including, 5.1.2 (CVE-2026-1492). The vulnerability arises because the plugin fails to enforce server-side allowlisting for user-supplied roles during membership registration, allowing unauthenticated attackers to promote accounts to the administrator level. A public, three-stage proof-of-concept exploit is available that automates form enumeration, account creation, and privilege escalation.\n\n## Attack Chain\n1. Attacker harvests hidden form fields (ur-user-form-id, nonce values) from the plugin's registration page.\n2. Attacker submits a registration request via POST /wp-admin/admin-ajax.php with the action 'user_registration_user_form_submit' to create a standard user account.\n3. Attacker triggers the membership registration flow via POST /wp-admin/admin-ajax.php with the action 'user_registration_membership_register_member'.\n4. Attacker injects 'role:administrator' into the 'members_data' JSON body.\n5. Plugin fails to validate the requested role against server-side membership metadata, resulting in the account receiving administrator privileges.\n\n## Impact\nSuccessful exploitation leads to full site compromise by allowing an unauthenticated attacker to create and elevate their own account to an administrator role.\n\n## Recommendation\nUpgrade the 'User Registration \u0026 Membership' plugin to version 5.1.3 or later immediately. Ensure that the 'frontend' context is active in 'prepare_members_data()' to properly enforce role restrictions.",
+      "published": "2026-12-06T13:54:52.000Z",
+      "labels": [
+        "cve-2026-1492",
+        "plugin",
+        "privilege-escalation",
+        "wordpress"
+      ],
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--9b822939-4e43-5459-b9ed-c3b29c065fe3",
+        "vulnerability--bd9da451-5818-5c13-be37-0d4ef58014d3"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-06-cve-2026-1492",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-cve-2026-1492/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-1492"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=034300B3-EEDC-5BF1-BB6F-A0E62A5EBD89"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=034300B3-EEDC-5BF1-BB6F-A0E62A5EBD89\u0026utm_source=rss\u0026utm_medium=rss"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/7e9fec92-f471-4ce9-9138-1c58ad658da2"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-06-cve-2026-1492",
+      "x_craftedsignal_event_id": "brief-2026-12-06-cve-2026-1492",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-cve-2026-1492/",
+      "x_craftedsignal_activity_at": "2026-12-06T13:54:52.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.29771,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--980ec465-e0e1-5ede-8498-ece7682f2266",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-05T14:51:35.000Z",
@@ -374474,6 +374556,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--9b822939-4e43-5459-b9ed-c3b29c065fe3",
+      "name": "User Registration \u0026 Membership – Free \u0026 Paid Memberships, Subscriptions, Content Restriction, User Profile, Custom (\u003c= 5.1.2)",
+      "vendor": "wpeverest"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--9b879f61-c1c6-5188-be3f-720619d7a121",
       "name": "ANNE-AL00 Firmware (\u003c 9.1.0.126(c00e126r1p7t8))"
     },
@@ -449510,6 +449599,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-17187",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17187"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--bd9da451-5818-5c13-be37-0d4ef58014d3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-1492",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-1492",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-1492"
         }
       ]
     },
