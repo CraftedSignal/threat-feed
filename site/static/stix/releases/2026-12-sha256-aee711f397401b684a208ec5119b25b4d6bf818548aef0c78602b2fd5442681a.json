@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--d431231a-8e4e-542f-8c77-f866e84a4b23",
+  "id": "bundle--f2ebf89b-3f61-53b8-a107-992cf10eeb68",
   "objects": [
     {
       "type": "attack-pattern",
@@ -7022,6 +7022,17 @@
       "relationship_type": "has",
       "source_ref": "software--fd477064-f302-573e-bbfa-fdc64a78a331",
       "target_ref": "vulnerability--2fbe2bd3-b5d0-5e43-af72-b5bf3a73978c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3a678dd3-6c62-5af8-a7b5-d3c569cba3bf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--60a56ee6-35d2-50d9-99d7-59628fd1fea9",
+      "target_ref": "vulnerability--47922e42-92eb-5731-8501-b3cfed996ff0"
     },
     {
       "type": "relationship",
@@ -18660,6 +18671,17 @@
       "relationship_type": "has",
       "source_ref": "software--5f48dbab-06be-5ebc-8365-2abb968bfcd9",
       "target_ref": "vulnerability--59d5ac96-2683-5cf0-8516-391756d86ea3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b2bf7ee8-53da-5aed-9c6c-09833a4f220e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T01:31:42.000Z",
+      "modified": "2026-12-06T01:31:42.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--939445db-f38c-5a6e-842e-c2fcabd5b852",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -54235,6 +54257,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--939445db-f38c-5a6e-842e-c2fcabd5b852",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T01:31:42.000Z",
+      "modified": "2026-12-06T01:31:42.000Z",
+      "name": "Dockhand: Authorization bypass in WebSocket terminal (CVE-2026-145581)",
+      "description": "## Overview\nDockhand versions prior to 1.0.43 contain a missing authorization vulnerability in the server.js WebSocket terminal handler. This flaw allows low-privilege users to bypass the containers:exec permission check. By initiating a WebSocket upgrade to the /api/containers/{id}/exec endpoint and specifying user=root, an attacker can obtain an interactive root shell within the targeted container.\n\n## Impact\nSuccessful exploitation allows authenticated users with limited environment roles to gain root-level access within containers, bypassing intended security permissions.\n\n## Recommendation\n- Upgrade to Dockhand 1.0.43 or later to remediate CVE-2026-145581.\n- Audit existing environment role assignments to ensure least privilege principles are maintained while the patch is being deployed.",
+      "published": "2026-12-06T01:31:42.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--60a56ee6-35d2-50d9-99d7-59628fd1fea9",
+        "vulnerability--47922e42-92eb-5731-8501-b3cfed996ff0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-06-dockhand-auth-bypass-cve-2026-145581",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-dockhand-auth-bypass-cve-2026-145581/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145581"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145581"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-06-dockhand-auth-bypass-cve-2026-145581",
+      "x_craftedsignal_event_id": "brief-2026-12-06-dockhand-auth-bypass-cve-2026-145581",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-dockhand-auth-bypass-cve-2026-145581/",
+      "x_craftedsignal_activity_at": "2026-12-06T01:31:42.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--9397b843-75b8-57c9-8083-06e491e055b2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T12:23:55.000Z",
@@ -78144,6 +78211,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--60a56ee6-35d2-50d9-99d7-59628fd1fea9",
+      "name": "dockhand (\u003c 1.0.43)",
+      "vendor": "Finsys"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--60d24dca-7de9-5d77-8b4b-f8f1bf93d908",
       "name": "PingIDM (7.1.0 through 7.1.6)",
       "vendor": "Ping Identity"
@@ -88658,6 +88732,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-100051",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100051"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--47922e42-92eb-5731-8501-b3cfed996ff0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-145581",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-145581",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145581"
         }
       ]
     },
