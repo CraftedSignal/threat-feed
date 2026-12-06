@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--d3556b23-670e-5919-b3e2-237d2e4465a5",
+  "id": "bundle--b2d92137-9c01-547e-9af0-d56a5c9d81cf",
   "objects": [
     {
       "type": "attack-pattern",
@@ -41326,6 +41326,43 @@
       },
       "x_craftedsignal_cvss_max": 7.1,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5234704d-9948-5798-a98c-a0d52ecbe4c3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T03:24:10.000Z",
+      "modified": "2026-12-06T03:24:10.000Z",
+      "name": "Linux Auditd Monitoring for Network and Data Transfer Tool Execution",
+      "description": "## Overview\n\nThis brief documents a detection method for identifying the execution of common Linux tools (such as wget, curl, ssh, and nc) previously tagged by the Neo23x0 auditd configuration with the key 'susp_activity'. These tools are frequently used by attackers for command and control, data exfiltration, and encoding, but are also widely utilized by administrators and system processes. \n\nNote that as of April 2026, the Neo23x0 configuration has shifted to a generic 'process_creation' tag, meaning this specific rule only remains effective for legacy auditd environments that have not been updated. Because these tools are common, this detection is intended for hunting rather than alerting and is expected to have a high volume of false positives.\n\n## Recommendation\n\n- Do not use this rule as a standalone high-severity alert due to high noise.\n- Inventory Linux endpoints still using older auditd configurations that rely on the 'susp_activity' key.\n- Deploy the provided Sigma rule for retrospective hunting in environments where legacy auditd configurations persist.\n- Prioritize migrating auditd configurations to current best practices to improve observability and reduce configuration-based false positives.",
+      "published": "2026-12-06T03:24:10.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-06-linux-auditd-watch-tools",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-auditd-watch-tools/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/SigmaHQ/sigma/blob/main/rules/linux/auditd/lnx_auditd_susp_c2_commands.yml"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-06-linux-auditd-watch-tools",
+      "x_craftedsignal_event_id": "brief-2026-12-06-linux-auditd-watch-tools",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-auditd-watch-tools/",
+      "x_craftedsignal_activity_at": "2026-12-06T03:24:10.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
