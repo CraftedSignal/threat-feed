@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--3667003b-77c7-5333-ad0b-a0388d988832",
+  "id": "bundle--53744d8c-7996-543d-8297-5e25623c6fca",
   "objects": [
     {
       "type": "attack-pattern",
@@ -49495,6 +49495,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6261765a-7bdf-5b6a-9010-0206da8d0af2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T15:03:30.000Z",
+      "modified": "2026-12-06T15:03:30.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d93c1965-f1a2-50c3-8f6a-dba9a74d8007",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--6262fee7-ce1a-5b85-a049-9d3518c12ab8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-13T15:53:37.000Z",
@@ -53000,6 +53011,17 @@
       "relationship_type": "has",
       "source_ref": "software--836d96fb-5b6c-531a-8e63-e13ec1242f23",
       "target_ref": "vulnerability--54846002-6664-53f3-ab56-19a58f6022b3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--69d8e424-072f-50b9-8d2d-d18cc1490cb8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--9f960778-d800-5e44-8cea-be813561f25c",
+      "target_ref": "vulnerability--798916b5-4e38-5a98-9481-89b576ea8601"
     },
     {
       "type": "relationship",
@@ -73167,17 +73189,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--967400e8-5b60-5a72-bead-3400380564b1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-06T14:28:07.000Z",
-      "modified": "2026-11-06T19:44:51.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--30064126-e12e-5136-8578-07053498583b",
-      "target_ref": "attack-pattern--ed297fb1-fb56-59cb-bbe0-dabc9e9cea06"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--968601b8-d357-510a-957f-d8424726531d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T03:03:36.000Z",
@@ -86814,17 +86825,6 @@
       "relationship_type": "has",
       "source_ref": "software--845b1cb8-642f-5328-9271-c7557dcfc577",
       "target_ref": "vulnerability--966af482-d2cc-50b6-b5fe-46d1094c28f2"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--b2d80cf7-1a87-5364-97bd-a155f5453c69",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-06T14:28:07.000Z",
-      "modified": "2026-11-06T19:44:51.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--30064126-e12e-5136-8578-07053498583b",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -162378,57 +162378,6 @@
       "x_craftedsignal_cvss_max": 8.6,
       "x_craftedsignal_epss_max": 0.00482,
       "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--30064126-e12e-5136-8578-07053498583b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-06T14:28:07.000Z",
-      "modified": "2026-11-06T19:44:51.000Z",
-      "name": "DigiCert: Data breach via exposed internal archiving system",
-      "description": "## Overview\nDigiCert disclosed a data breach involving an internal system used to archive customer information. In February 2025, the system was moved to a different network segment, resulting in inadvertent exposure to the internet. Between June 27 and July 2, 2026, unauthorized actors exploited a self-registration feature in the system's account manager, which lacked multi-factor authentication (MFA), to create read-only accounts. This access allowed the exfiltration of customer names, email addresses, phone numbers, business addresses, and in some instances, identity documents including driver's licenses and passports. DigiCert confirmed that the core Certificate Authority (CA) systems were isolated on secure network segments and remained unaffected. The breach was remediated by deactivating the self-registration feature, verifying account ownership, and resetting passwords for all system users.\n\n## Attack Chain\n1. Internal archiving system was migrated to a new network segment (February 2025).\n2. Migration error resulted in the internal system becoming exposed to the public internet.\n3. Attackers identified the exposed system and its self-registration account creation feature.\n4. Attackers created a read-only account using the self-registration feature, bypassing the need for MFA.\n5. Attackers utilized the unauthorized account to access and exfiltrate archived customer data (June 27 to July 2, 2026).\n6. DigiCert identified and blocked the unauthorized account (July 2, 2026).\n\n## Impact\nConfirmed compromise of business customer contact information, including names, email addresses, phone numbers, and business addresses. Select customers also had sensitive identity documentation (driver's licenses, passports, utility bills) exposed.\n\n## Recommendation\n- Immediately audit all internal systems moved during network segment migrations to verify they are not inadvertently exposed to the internet.\n- Disable self-registration features on internal-only systems; if required, gate registration behind robust multi-factor authentication (MFA).\n- Implement monitoring for administrative or account-creation events on internal systems to detect unauthorized account provisioning.\n- Review and tighten network segmentation policies to ensure internal archiving and administrative tools are not reachable via external interfaces.\n",
-      "published": "2026-11-06T14:28:07.000Z",
-      "labels": [
-        "data-breach",
-        "identity-theft",
-        "misconfiguration",
-        "pii-theft"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "attack-pattern--ed297fb1-fb56-59cb-bbe0-dabc9e9cea06",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--ba8649be-17f8-5c73-8d32-e0259f89a1db",
-        "software--f5e6c265-9acf-5527-8905-746376ce9d84"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-06-digicert-data-breach",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-digicert-data-breach/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://therecord.media/digicert-certificate-authority-reports-data-breach"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.securityweek.com/digicert-data-breach-impacts-business-customer-information/"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-06-digicert-data-breach",
-      "x_craftedsignal_event_id": "brief-2026-11-06-digicert-data-breach",
-      "x_craftedsignal_revision": 2,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-digicert-data-breach/",
-      "x_craftedsignal_activity_at": "2026-11-06T19:44:51.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -316148,6 +316097,62 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--d93c1965-f1a2-50c3-8f6a-dba9a74d8007",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T15:03:30.000Z",
+      "modified": "2026-12-06T15:03:30.000Z",
+      "name": "LangChain: Prompt injection in GraphCypherQAChain (CVE-2024-8309)",
+      "description": "## Overview\n\nLangChain version 0.2.5 is affected by a prompt injection vulnerability (CVE-2024-8309) in the GraphCypherQAChain class. This vulnerability allows an attacker to influence the LLM-generated prompts used to query a backend Neo4j database. A publicly available proof-of-concept demonstrates that an attacker can inject arbitrary commands, such as requests to delete all entities in the database. Successful exploitation may lead to unauthorized data modification, exfiltration, or complete data loss in the backend Neo4j environment.\n\n## Impact\n\nThe vulnerability allows for unauthorized interaction with the connected Neo4j database. Observed impacts documented in the PoC include the execution of malicious commands such as \"MATCH (n) DETACH DELETE n\", which results in the deletion of all nodes and relationships within the database. It further threatens data integrity and confidentiality in multi-tenant environments by potentially enabling cross-tenant data access.\n\n## Recommendation\n\n- Inventory all applications utilizing the LangChain GraphCypherQAChain class to determine exposure.\n- Upgrade to the latest version of LangChain. While the specific fixed version is not documented in the primary evidence, users should verify their current deployment against the latest release branch.\n- Implement strict input validation and access controls for all queries passed to the Neo4j database, ensuring that the service account used by the application has only the minimum necessary privileges (principle of least privilege).\n- Monitor database logs for suspicious or unauthorized Cypher query patterns originating from the LangChain backend.",
+      "published": "2026-12-06T15:03:30.000Z",
+      "labels": [
+        "cve-2024-8309",
+        "langchain",
+        "prompt-injection",
+        "sqli"
+      ],
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--9f960778-d800-5e44-8cea-be813561f25c",
+        "vulnerability--798916b5-4e38-5a98-9481-89b576ea8601"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-06-langchain-prompt-injection-cve-2024-8309",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-langchain-prompt-injection-cve-2024-8309/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2024-8309"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-LIADLEVY-CVE-2024-8309"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-LIADLEVY-CVE-2024-8309\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-06-langchain-prompt-injection-cve-2024-8309",
+      "x_craftedsignal_event_id": "brief-2026-12-06-langchain-prompt-injection-cve-2024-8309",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-langchain-prompt-injection-cve-2024-8309/",
+      "x_craftedsignal_activity_at": "2026-12-06T15:03:30.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.13629,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--d9419ab9-8fb2-509c-88b6-45a739e8aba2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-07T06:06:10.000Z",
@@ -375094,6 +375099,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--9f960778-d800-5e44-8cea-be813561f25c",
+      "name": "LangChain (0.2.5)",
+      "vendor": "LangChain"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--9fb98227-d10e-5d59-bd98-64e66555c697",
       "name": "WPFront User Role Editor (\u003c= 4.2.5)",
       "vendor": "syammohanm"
@@ -379139,13 +379151,6 @@
       "spec_version": "2.1",
       "id": "software--ba6e9c10-97d2-5727-8f18-da85878a428e",
       "name": "Red Hat Enterprise Linux 6 (rsyslog package)"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--ba8649be-17f8-5c73-8d32-e0259f89a1db",
-      "name": "Internal customer archiving system",
-      "vendor": "DigiCert"
     },
     {
       "type": "software",
@@ -387800,13 +387805,6 @@
       "id": "software--f5dfe72e-4194-5c67-b046-7c51ac9a4686",
       "name": "Tanium Zone Server (\u003e= 7.8.4, \u003c 7.8.4.1399)",
       "vendor": "Tanium"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--f5e6c265-9acf-5527-8905-746376ce9d84",
-      "name": "Internal business system",
-      "vendor": "DigiCert"
     },
     {
       "type": "software",
@@ -426991,6 +426989,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-142487",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142487"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--798916b5-4e38-5a98-9481-89b576ea8601",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2024-8309",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2024-8309",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-8309"
         }
       ]
     },

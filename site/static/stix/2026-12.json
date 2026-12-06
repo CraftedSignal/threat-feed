@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--53be118a-18e0-5543-b2e3-3a0cfd32ad9d",
+  "id": "bundle--d798632e-bb41-56f1-8d24-d09cc88dcb09",
   "objects": [
     {
       "type": "attack-pattern",
@@ -10997,6 +10997,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6261765a-7bdf-5b6a-9010-0206da8d0af2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T15:03:30.000Z",
+      "modified": "2026-12-06T15:03:30.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d93c1965-f1a2-50c3-8f6a-dba9a74d8007",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--629e91c5-01b3-5568-9b91-f79ed3d2c587",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -11906,6 +11917,17 @@
       "relationship_type": "has",
       "source_ref": "software--b5410a9d-9286-5f64-b700-b36b21842122",
       "target_ref": "vulnerability--73ff8caf-5faf-5dea-a0c1-757b7d9d2ee0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--69d8e424-072f-50b9-8d2d-d18cc1490cb8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--9f960778-d800-5e44-8cea-be813561f25c",
+      "target_ref": "vulnerability--798916b5-4e38-5a98-9481-89b576ea8601"
     },
     {
       "type": "relationship",
@@ -69604,6 +69626,62 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--d93c1965-f1a2-50c3-8f6a-dba9a74d8007",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T15:03:30.000Z",
+      "modified": "2026-12-06T15:03:30.000Z",
+      "name": "LangChain: Prompt injection in GraphCypherQAChain (CVE-2024-8309)",
+      "description": "## Overview\n\nLangChain version 0.2.5 is affected by a prompt injection vulnerability (CVE-2024-8309) in the GraphCypherQAChain class. This vulnerability allows an attacker to influence the LLM-generated prompts used to query a backend Neo4j database. A publicly available proof-of-concept demonstrates that an attacker can inject arbitrary commands, such as requests to delete all entities in the database. Successful exploitation may lead to unauthorized data modification, exfiltration, or complete data loss in the backend Neo4j environment.\n\n## Impact\n\nThe vulnerability allows for unauthorized interaction with the connected Neo4j database. Observed impacts documented in the PoC include the execution of malicious commands such as \"MATCH (n) DETACH DELETE n\", which results in the deletion of all nodes and relationships within the database. It further threatens data integrity and confidentiality in multi-tenant environments by potentially enabling cross-tenant data access.\n\n## Recommendation\n\n- Inventory all applications utilizing the LangChain GraphCypherQAChain class to determine exposure.\n- Upgrade to the latest version of LangChain. While the specific fixed version is not documented in the primary evidence, users should verify their current deployment against the latest release branch.\n- Implement strict input validation and access controls for all queries passed to the Neo4j database, ensuring that the service account used by the application has only the minimum necessary privileges (principle of least privilege).\n- Monitor database logs for suspicious or unauthorized Cypher query patterns originating from the LangChain backend.",
+      "published": "2026-12-06T15:03:30.000Z",
+      "labels": [
+        "cve-2024-8309",
+        "langchain",
+        "prompt-injection",
+        "sqli"
+      ],
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--9f960778-d800-5e44-8cea-be813561f25c",
+        "vulnerability--798916b5-4e38-5a98-9481-89b576ea8601"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-06-langchain-prompt-injection-cve-2024-8309",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-langchain-prompt-injection-cve-2024-8309/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2024-8309"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-LIADLEVY-CVE-2024-8309"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-LIADLEVY-CVE-2024-8309\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-06-langchain-prompt-injection-cve-2024-8309",
+      "x_craftedsignal_event_id": "brief-2026-12-06-langchain-prompt-injection-cve-2024-8309",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-langchain-prompt-injection-cve-2024-8309/",
+      "x_craftedsignal_activity_at": "2026-12-06T15:03:30.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.13629,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--d95a6591-ae96-595c-90fa-b4434bf658c5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:01:02.000Z",
@@ -83382,6 +83460,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--9f960778-d800-5e44-8cea-be813561f25c",
+      "name": "LangChain (0.2.5)",
+      "vendor": "LangChain"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--9fb98227-d10e-5d59-bd98-64e66555c697",
       "name": "WPFront User Role Editor (\u003c= 4.2.5)",
       "vendor": "syammohanm"
@@ -95921,6 +96006,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-142487",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142487"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--798916b5-4e38-5a98-9481-89b576ea8601",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2024-8309",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2024-8309",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-8309"
         }
       ]
     },
