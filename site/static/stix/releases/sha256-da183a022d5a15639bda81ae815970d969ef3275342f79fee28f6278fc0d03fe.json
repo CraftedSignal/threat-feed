@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--457d0881-0db4-5ed7-a356-342ba9df6da6",
+  "id": "bundle--b24309d1-b62b-5324-9a6d-66d478aa3478",
   "objects": [
     {
       "type": "attack-pattern",
@@ -87843,6 +87843,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--b4e98af5-9c13-5eaf-bc19-7d7b42f128ac",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c9f83f54-ee92-56b3-964f-6d8146afd699",
+      "target_ref": "vulnerability--0479b657-aa05-54fe-b209-7ea250b19b20"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--b4f830a1-f544-5a47-a47d-16ad44dc0338",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -173220,6 +173231,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--3bb5031e-afc3-51fd-b836-f0681e1291a3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T09:27:28.000Z",
+      "modified": "2026-12-06T09:27:28.000Z",
+      "name": "ServMask All-in-One WP Migration: Deserialization of untrusted data (CVE-2026-136104)",
+      "description": "## Overview\n\nServMask, Inc. All-in-One WP Migration plugin is affected by a deserialization of untrusted data vulnerability, enabling object injection. This vulnerability affects versions prior to 7.114. Successful exploitation requires user interaction and may lead to significant impact on confidentiality, integrity, and availability.\n\n## Impact\n\nThis vulnerability is rated with a CVSS v3.1 base score of 8.8 (High). An attacker may achieve full site compromise through malicious serialized object injection.\n\n## Recommendation\n\nUpgrade the WordPress All-in-One WP Migration plugin to version 7.114 or later to remediate this issue.",
+      "published": "2026-12-06T09:27:28.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c9f83f54-ee92-56b3-964f-6d8146afd699",
+        "vulnerability--0479b657-aa05-54fe-b209-7ea250b19b20"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-06-servmask-all-in-one-wp-migration-cve-2026-136104",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-servmask-all-in-one-wp-migration-cve-2026-136104/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-136104"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136104"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-06-servmask-all-in-one-wp-migration-cve-2026-136104",
+      "x_craftedsignal_event_id": "brief-2026-12-06-servmask-all-in-one-wp-migration-cve-2026-136104",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-servmask-all-in-one-wp-migration-cve-2026-136104/",
+      "x_craftedsignal_activity_at": "2026-12-06T09:27:28.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--3bb57e1b-3b37-5d87-8454-abf501ed6f0b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-11T17:59:10.000Z",
@@ -250036,58 +250091,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.3,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--903b3d76-fd93-531d-ab3d-6b4075e56f06",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-06T08:18:29.000Z",
-      "modified": "2026-11-21T22:46:57.000Z",
-      "name": "Wing FTP Server: Stored XSS in legacy Activity page (CVE-2026-120491)",
-      "description": "A public proof-of-concept exploit is available for CVE-2026-120491. The vulnerability allows an authenticated web-client user to inject a crafted `nowpath` value into live-connection data. When an administrator views the legacy `admin_connection_list.html` page, the injected script may execute in their browser context. The reporter confirmed the issue on Wing FTP Server 8.2.5; tests on 8.2.6 were negative.\n",
-      "published": "2026-11-06T08:18:29.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "vulnerability--6d7d929e-226a-52b4-a496-d3dee34038a0"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-06-wing-ftp-xss",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-wing-ftp-xss/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=CBEDCCD5-E1F6-5FE2-8A72-F564E9FC3F15\u0026utm_source=rss\u0026utm_medium=rss"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://vulners.com/cve/CVE-2026-120491"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.vulncheck.com/advisories/wing-ftp-server-before-8.2.6-stored-xss-via-nowpath-in-legacy-activity-page"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.wftpserver.com/serverhistory.htm"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-11-06-wing-ftp-xss",
-      "x_craftedsignal_event_id": "brief-2026-11-06-wing-ftp-xss",
-      "x_craftedsignal_revision": 2,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-wing-ftp-xss/",
-      "x_craftedsignal_activity_at": "2026-11-21T22:46:57.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 5.4,
-      "x_craftedsignal_epss_max": 0.00176,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -380695,6 +380698,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--c9f83f54-ee92-56b3-964f-6d8146afd699",
+      "name": "All-in-One WP Migration (\u003c 7.114)",
+      "vendor": "ServMask"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--c9ffffef-8455-5f26-9ef5-240ea9061913",
       "name": "Craft CMS (4.0.0 \u003c= 4.18.8, 5.0.0 \u003c= 5.11.1, 5.8.17 \u003c= 5.11.1)",
       "vendor": "Craft CMS"
@@ -390157,6 +390167,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-134711",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134711"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--0479b657-aa05-54fe-b209-7ea250b19b20",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-136104",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-136104",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136104"
         }
       ]
     },
@@ -422477,22 +422503,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-76088",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76088"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--6d7d929e-226a-52b4-a496-d3dee34038a0",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-120491",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-120491",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120491"
         }
       ]
     },
