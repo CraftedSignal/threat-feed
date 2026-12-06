@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 13
-activity_at: "2026-12-06T11:32:43Z"
+revision: 14
+activity_at: "2026-12-06T11:35:50Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -150,6 +150,15 @@ revision_history:
       - priority_signals
       - references
       - updates
+    source_urls:
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112
+  - revision: 14
+    at: "2026-12-06T11:35:50Z"
+    checksum: sha256:5f0de50a20808d143706d6f5b63eda33c23d31e24041e0880c8144bb564f1694
+    summary: added CVE-2021-24112
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112
 title: Microsoft Security Updates - December 2026
@@ -333,6 +342,7 @@ cves:
     epss: 0.06633
     kev_status: "false"
   - id: CVE-2021-24112
+    product: .NET Core
     cvss: 8.1
     epss: 0.0376
     kev_status: "false"
@@ -372,25 +382,26 @@ updates:
 
 ## Overview
 
-This roundup covers 13 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. None are reported as actively exploited at the time of release. The issues affect 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure Portal, Configuration Manager, Copilot, Exchange Server, Mono, Profile Data Roaming Service, Visual Studio Code.
+This roundup covers 14 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure Portal, Configuration Manager, Copilot, Exchange Server, Mono, Profile Data Roaming Service, Visual Studio Code.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
 | [CVE-2023-35373](#cve-2023-35373) | Mono | Medium | 5.3 | 0.80% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373) (authoritative) |
-| [CVE-2026-106473](#cve-2026-106473) | Azure Data Explorer plugin (< 8.0.0) | High | 7.7 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-106473) (authoritative) |
+| [CVE-2026-106473](#cve-2026-106473) | Azure Data Explorer plugin (< 8.0.0) | High | 7.7 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-106473) (authoritative) |
 | [CVE-2026-78439](#cve-2026-78439) | 365 Copilot | High | 8.8 | 0.76% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-78439) (authoritative) |
 | [CVE-2026-81955](#cve-2026-81955) | 365 Apps | High | 8.8 | 0.84% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-81955) (authoritative) |
 | [CVE-2026-102232](#cve-2026-102232) | Visual Studio Code | High | 7.0 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-102232) (authoritative) |
-| [CVE-2026-69370](#cve-2026-69370) | Visual Studio Code | High | 8.8 | 0.88% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69370) (authoritative) |
+| [CVE-2026-69370](#cve-2026-69370) | Visual Studio Code | High | 8.8 | 0.86% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69370) (authoritative) |
 | [CVE-2026-70049](#cve-2026-70049) | Configuration Manager | High | 8.0 | 2.66% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70049) (authoritative) |
 | [CVE-2026-109480](#cve-2026-109480) | Profile Data Roaming Service | Critical | 9.6 | 1.07% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109480) (authoritative) |
 | [CVE-2026-69515](#cve-2026-69515) | Azure Portal | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515) (authoritative) |
-| [CVE-2026-133300](#cve-2026-133300) | Azure Center for SAP Solutions | Critical | 10.0 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300) (authoritative) |
-| [CVE-2026-118743](#cve-2026-118743) | Copilot | Critical | 9.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743) (authoritative) |
-| [CVE-2026-139934](#cve-2026-139934) | Azure API Management | Critical | 9.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934) (authoritative) |
+| [CVE-2026-133300](#cve-2026-133300) | Azure Center for SAP Solutions | Critical | 10.0 | 1.50% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300) (authoritative) |
+| [CVE-2026-118743](#cve-2026-118743) | Copilot | Critical | 9.6 | 1.15% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743) (authoritative) |
+| [CVE-2026-139934](#cve-2026-139934) | Azure API Management | Critical | 9.8 | 2.77% | yes | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934) (authoritative) |
 | [CVE-2020-17141](#cve-2020-17141) | Exchange Server (2016 CU17, 2016 CU18, 2019 CU6, 2019 CU7) | High | 8.4 | 6.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-17141) (authoritative) |
+| [CVE-2021-24112](#cve-2021-24112) | .NET Core | High | 8.1 | 3.76% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112) (authoritative) |
 
 
 ## By product
@@ -532,3 +543,12 @@ Affected products:
 - Exchange Server (2016 CU17, 2016 CU18, 2019 CU6, 2019 CU7)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2020-17141
+
+## CVE-2021-24112
+
+CVE-2021-24112 is a remote code execution vulnerability in .NET Core that occurs due to improper handling of objects in memory. Successful exploitation allows an attacker to execute arbitrary code within the context of the current process.
+
+Affected products:
+- .NET Core
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112
