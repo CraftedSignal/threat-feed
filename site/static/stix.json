@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--631420cf-ae5a-52d8-b326-753f30a76441",
+  "id": "bundle--457d0881-0db4-5ed7-a356-342ba9df6da6",
   "objects": [
     {
       "type": "attack-pattern",
@@ -31145,17 +31145,6 @@
       "relationship_type": "has",
       "source_ref": "software--21a5dded-5142-5535-a34d-9d8d31c06b5c",
       "target_ref": "vulnerability--f7a0e099-b3a7-5889-8c1a-9eba08fa6cdf"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--395d6d05-53fa-57ab-9ed4-bbf6d9a98305",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--2d7c83b8-292d-532b-8205-e6b0c8a39491",
-      "target_ref": "vulnerability--2a69782f-11c8-5f98-97e8-cad0bf0f45f1"
     },
     {
       "type": "relationship",
@@ -102341,6 +102330,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--d5b8f079-3a56-52cc-8ecc-8c3a7f7ff18c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--140e3c24-bc40-5f51-966b-8eedfab9ec02",
+      "target_ref": "vulnerability--cd4f9cb9-c2c6-52ba-a321-7e70ad974f96"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--d5bb0ac9-6472-5299-9b56-0451c54b954b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -144875,46 +144875,6 @@
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--1bd9f033-7a9d-502c-b66d-ee86daa9bd29",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-06T05:28:19.000Z",
-      "modified": "2026-11-06T05:28:19.000Z",
-      "name": "VRPN: Out-of-bounds stack write (CVE-2026-123200)",
-      "description": "VRPN through 07.36 contains an out-of-bounds stack write vulnerability in vrpn_Endpoint::handle_sender_message() and handle_type_message(). An unauthenticated remote peer can connect, complete the version-cookie exchange, and send a SENDER_DESCRIPTION or TYPE_DESCRIPTION message with an out-of-range or negative index to crash the process.\n",
-      "published": "2026-11-06T05:28:19.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--2d7c83b8-292d-532b-8205-e6b0c8a39491",
-        "vulnerability--2a69782f-11c8-5f98-97e8-cad0bf0f45f1"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-06-vrpn-stack-write",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-vrpn-stack-write/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123200"
-        }
-      ],
-      "confidence": 40,
-      "x_craftedsignal_brief_id": "brief-2026-11-06-vrpn-stack-write",
-      "x_craftedsignal_event_id": "brief-2026-11-06-vrpn-stack-write",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-vrpn-stack-write/",
-      "x_craftedsignal_activity_at": "2026-11-06T05:28:19.000Z",
-      "x_craftedsignal_severity": "low",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "not_observed"
       },
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_kev_status": "false"
@@ -292797,6 +292757,55 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--bfb030f7-80bd-5fcc-b02d-bbc3d0c19544",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T07:13:08.000Z",
+      "modified": "2026-12-06T07:13:08.000Z",
+      "name": "NLnet Labs Routinator: Improper data handling in publication point processing (CVE-2026-119069)",
+      "description": "## Overview\nNLnet Labs Routinator versions up to and including 0.16.1 contain a vulnerability where the software fails to properly clear data processed from a publication point if that point is rejected midway through processing. Upon rejecting the point, the software falls back to the stored version while incorrectly retaining the partially processed data in its internal state.\n\n## Impact\nThe retention of data from a rejected publication point may impact the integrity of the data handled by Routinator. Discrepancies exist regarding the CVSS v3.1 base score: the vendor advisory cites a score of 8.4, while the CVE Program record lists a score of 5.3.\n\n## Recommendation\n- Upgrade to Routinator 0.16.2 or later to address the data handling issue.",
+      "published": "2026-12-06T07:13:08.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--140e3c24-bc40-5f51-966b-8eedfab9ec02",
+        "vulnerability--cd4f9cb9-c2c6-52ba-a321-7e70ad974f96"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-06-routinator-data-retention-cve-2026-119069",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-routinator-data-retention-cve-2026-119069/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-119069"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119069"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.nlnetlabs.nl/downloads/routinator/CVE-2026-119069.txt"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-06-routinator-data-retention-cve-2026-119069",
+      "x_craftedsignal_event_id": "brief-2026-12-06-routinator-data-retention-cve-2026-119069",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-routinator-data-retention-cve-2026-119069/",
+      "x_craftedsignal_activity_at": "2026-12-06T07:13:08.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.4,
+      "x_craftedsignal_epss_max": 0.00305,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--bfd23918-45e6-5708-9486-00d325643765",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T22:41:03.000Z",
@@ -354549,6 +354558,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--140e3c24-bc40-5f51-966b-8eedfab9ec02",
+      "name": "Routinator",
+      "vendor": "NLnet Labs"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--141d4f73-d62a-5356-87d2-f155dbe94144",
       "name": "RHEL-9-CNV-4.19 (container-native-virtualization/hyperconverged-cluster-webhook-rhel9 \u003c v4.19.17-7)"
     },
@@ -357940,12 +357956,6 @@
       "id": "software--2d543089-8a42-594c-ad21-41829ee870cc",
       "name": "Add-On for Contact Form 7 to Notion (1.6.4)",
       "vendor": "wpconnectco"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--2d7c83b8-292d-532b-8205-e6b0c8a39491",
-      "name": "VRPN (through 07.36)"
     },
     {
       "type": "software",
@@ -401619,22 +401629,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-91551",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91551"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--2a69782f-11c8-5f98-97e8-cad0bf0f45f1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-123200",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-123200",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123200"
         }
       ]
     },
@@ -453939,6 +453933,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-109480",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109480"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--cd4f9cb9-c2c6-52ba-a321-7e70ad974f96",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-119069",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-119069",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119069"
         }
       ]
     },

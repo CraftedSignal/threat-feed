@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b2d92137-9c01-547e-9af0-d56a5c9d81cf",
+  "id": "bundle--16d7479d-53a2-516c-84ec-6b77e3d2ca32",
   "objects": [
     {
       "type": "attack-pattern",
@@ -22169,6 +22169,17 @@
       "relationship_type": "has",
       "source_ref": "software--82ae5a7f-1029-5ee1-906e-9eead3d03eb3",
       "target_ref": "vulnerability--edec5bb2-4ab8-5fbf-b703-c1cb8317573a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d5b8f079-3a56-52cc-8ecc-8c3a7f7ff18c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--140e3c24-bc40-5f51-966b-8eedfab9ec02",
+      "target_ref": "vulnerability--cd4f9cb9-c2c6-52ba-a321-7e70ad974f96"
     },
     {
       "type": "relationship",
@@ -63369,6 +63380,55 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--bfb030f7-80bd-5fcc-b02d-bbc3d0c19544",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T07:13:08.000Z",
+      "modified": "2026-12-06T07:13:08.000Z",
+      "name": "NLnet Labs Routinator: Improper data handling in publication point processing (CVE-2026-119069)",
+      "description": "## Overview\nNLnet Labs Routinator versions up to and including 0.16.1 contain a vulnerability where the software fails to properly clear data processed from a publication point if that point is rejected midway through processing. Upon rejecting the point, the software falls back to the stored version while incorrectly retaining the partially processed data in its internal state.\n\n## Impact\nThe retention of data from a rejected publication point may impact the integrity of the data handled by Routinator. Discrepancies exist regarding the CVSS v3.1 base score: the vendor advisory cites a score of 8.4, while the CVE Program record lists a score of 5.3.\n\n## Recommendation\n- Upgrade to Routinator 0.16.2 or later to address the data handling issue.",
+      "published": "2026-12-06T07:13:08.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--140e3c24-bc40-5f51-966b-8eedfab9ec02",
+        "vulnerability--cd4f9cb9-c2c6-52ba-a321-7e70ad974f96"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-06-routinator-data-retention-cve-2026-119069",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-routinator-data-retention-cve-2026-119069/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-119069"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119069"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.nlnetlabs.nl/downloads/routinator/CVE-2026-119069.txt"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-06-routinator-data-retention-cve-2026-119069",
+      "x_craftedsignal_event_id": "brief-2026-12-06-routinator-data-retention-cve-2026-119069",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-routinator-data-retention-cve-2026-119069/",
+      "x_craftedsignal_activity_at": "2026-12-06T07:13:08.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.4,
+      "x_craftedsignal_epss_max": 0.00305,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--bfd23918-45e6-5708-9486-00d325643765",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T22:41:03.000Z",
@@ -76950,6 +77010,13 @@
       "id": "software--13f8f52f-e918-5296-9318-ea96fb867ac7",
       "name": "WL-WN530BE1-A",
       "vendor": "WAVLINK"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--140e3c24-bc40-5f51-966b-8eedfab9ec02",
+      "name": "Routinator",
+      "vendor": "NLnet Labs"
     },
     {
       "type": "software",
@@ -100394,6 +100461,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-109480",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109480"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--cd4f9cb9-c2c6-52ba-a321-7e70ad974f96",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-119069",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-119069",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119069"
         }
       ]
     },
