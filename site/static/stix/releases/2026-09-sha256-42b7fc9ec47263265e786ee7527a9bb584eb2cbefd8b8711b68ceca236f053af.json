@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b20459de-c7b9-5a40-afe6-a19079280fb8",
+  "id": "bundle--0ced6b60-7208-56c2-a3fd-79dfb90edcf6",
   "objects": [
     {
       "type": "attack-pattern",
@@ -623,22 +623,6 @@
           "source_name": "mitre-attack",
           "external_id": "T1619",
           "url": "https://attack.mitre.org/techniques/T1619"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--3f9163d1-482c-5aeb-b396-d70a5cf9d27b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Bypass User Account Control",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1548.002",
-          "url": "https://attack.mitre.org/techniques/T1548/002"
         }
       ]
     },
@@ -7463,17 +7447,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--19299405-f855-5bfa-aa33-3a1f13dad3ef",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T11:55:13.000Z",
-      "modified": "2026-11-19T18:13:06.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--75c83a9b-572b-5b0b-b82a-a19487835797",
-      "target_ref": "attack-pattern--3f9163d1-482c-5aeb-b396-d70a5cf9d27b"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--192d23ba-35e5-540e-8500-1447fa7d71f4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -10950,17 +10923,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--2feca8d6-7586-547d-a601-a44dd09418e1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T11:55:13.000Z",
-      "modified": "2026-11-19T18:13:06.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--75c83a9b-572b-5b0b-b82a-a19487835797",
-      "target_ref": "attack-pattern--9745c399-5419-5ac8-bc8b-7626b3c97937"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--30018fc6-0d79-5f44-8b47-3d5daf718889",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-08T16:48:26.000Z",
@@ -11826,17 +11788,6 @@
       "relationship_type": "uses",
       "source_ref": "report--fc0619cd-7a75-56be-a3fc-39d771aefe61",
       "target_ref": "attack-pattern--d1ed5799-980b-5d2c-bc5a-beb8d47d4d92"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--360b0f95-58d6-509b-baf1-6c72a88d92ae",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T11:55:13.000Z",
-      "modified": "2026-11-19T18:13:06.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--75c83a9b-572b-5b0b-b82a-a19487835797",
-      "target_ref": "attack-pattern--87359d00-b027-5304-90b1-8daf8ca531ed"
     },
     {
       "type": "relationship",
@@ -20417,17 +20368,6 @@
       "relationship_type": "uses",
       "source_ref": "report--a39603f6-d261-5987-8049-5a1178dc8d5b",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--782e33d4-6fdf-5042-a82d-323788dba029",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T11:55:13.000Z",
-      "modified": "2026-11-19T18:13:06.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--75c83a9b-572b-5b0b-b82a-a19487835797",
-      "target_ref": "attack-pattern--a03365ac-fb7d-5f47-ba26-05523ae6a75a"
     },
     {
       "type": "relationship",
@@ -31307,17 +31247,6 @@
       "relationship_type": "uses",
       "source_ref": "report--5fc38aeb-5d13-5ca5-81f8-6d8db48f5eaa",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--c7dec375-5d8c-5177-973c-8ed7d9c5e8d9",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--76dba977-d46e-53c8-96b1-6147c5489dd9",
-      "target_ref": "vulnerability--fc539550-5bb7-5383-9af4-bf51c686aaa4"
     },
     {
       "type": "relationship",
@@ -62772,63 +62701,6 @@
       },
       "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--75c83a9b-572b-5b0b-b82a-a19487835797",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T11:55:13.000Z",
-      "modified": "2026-11-19T18:13:06.000Z",
-      "name": "Worm-like Campaign Leveraging Modified ScreenConnect Clients",
-      "description": "## Overview\n\nSince late August 2026, threat actors have been executing a worm-like campaign involving rogue, backdoored ScreenConnect client instances. The attack typically begins with social engineering, where victims are tricked into installing malicious software under the guise of technical support. Once the rogue ScreenConnect instance is active, it immediately initiates a multi-stage execution chain using Windows Script Host to launch VBScript files from the ScreenConnect temporary directory. \n\nThe malicious activity includes system reconnaissance, payload staging, and the execution of PowerShell scripts for UAC bypass and persistent concealment. Crucially, the malware is designed to propagate by continuously monitoring for new host connections and infecting them with the same four-stage VBScript chain. ConnectWise has acknowledged an issue affecting file transfer behavior in ScreenConnect and is working on a fix; they currently advise administrators to disable file transfer functionality to mitigate the risk of unauthorized payload delivery.\n\n## Attack Chain\n\n1. Initial access is gained via social engineering (e.g., tech support impersonation) leading the victim to install a rogue or backdoored ScreenConnect client.\n2. The rogue ScreenConnect client executes four VBScript files directly from its temporary directory using wscript.exe.\n3. The VBScript files perform local system reconnaissance and stage secondary payloads.\n4. The malware establishes persistence by creating a User Run Key registry entry pointing to a malicious VBScript file.\n5. A PowerShell script is executed to perform UAC bypass and finalize the installation of a concealed ScreenConnect client.\n6. The concealed ScreenConnect client continuously monitors for new remote host connections.\n7. Upon identifying new host connections, the client propagates the four-stage VBScript chain to the new endpoint, enabling worm-like lateral movement.\n\n## Impact\n\nThe campaign facilitates unauthorized access, persistent surveillance, and potential lateral movement across organizations using ConnectWise ScreenConnect. By leveraging existing remote support infrastructure to spread malicious payloads, attackers can compromise multiple endpoints within a network simultaneously. If the attack succeeds, the adversary gains full remote control over the affected machines, facilitating data exfiltration, further reconnaissance, or the deployment of additional malicious tools.\n\n## Recommendation\n\nPrioritize the following actions to protect your environment:\n- Immediately disable the file transfer functionality in all on-premises and cloud-based ScreenConnect instances as recommended by ConnectWise.\n- Implement strict endpoint monitoring for wscript.exe spawned from ScreenConnect-related directories.\n- Audit all user-level Run Key registry entries for suspicious scripts or unrecognized binaries.\n- Monitor for unauthorized ScreenConnect client installations that lack proper management approval.\n- Review network logs for unusual outbound connections originating from ScreenConnect processes.\n",
-      "published": "2026-09-07T11:55:13.000Z",
-      "labels": [
-        "lateral-movement",
-        "remote-access",
-        "worm"
-      ],
-      "object_refs": [
-        "attack-pattern--3f9163d1-482c-5aeb-b396-d70a5cf9d27b",
-        "attack-pattern--87359d00-b027-5304-90b1-8daf8ca531ed",
-        "attack-pattern--9745c399-5419-5ac8-bc8b-7626b3c97937",
-        "attack-pattern--a03365ac-fb7d-5f47-ba26-05523ae6a75a",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--76dba977-d46e-53c8-96b1-6147c5489dd9",
-        "vulnerability--fc539550-5bb7-5383-9af4-bf51c686aaa4"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-screenconnect-worm",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-screenconnect-worm/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-84869"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.securityweek.com/modified-screenconnect-clients-used-in-worm-like-campaign/"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-screenconnect-worm",
-      "x_craftedsignal_event_id": "brief-2026-09-screenconnect-worm",
-      "x_craftedsignal_revision": 2,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-screenconnect-worm/",
-      "x_craftedsignal_activity_at": "2026-11-19T18:13:06.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "threat",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "confirmed_active",
-        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-        "observed_at": "2026-09-11T00:00:00.000Z",
-        "confidence": "high"
-      },
-      "x_craftedsignal_cvss_max": 9.9,
-      "x_craftedsignal_epss_max": 0.00382,
-      "x_craftedsignal_kev_status": "true"
     },
     {
       "type": "report",
@@ -97904,13 +97776,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--76dba977-d46e-53c8-96b1-6147c5489dd9",
-      "name": "ScreenConnect",
-      "vendor": "ConnectWise"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--77200a3b-fc86-5773-a5ab-b3ba7f81e03d",
       "name": "PyJWT (2.13.0)",
       "vendor": "PyJWT"
@@ -119975,22 +119840,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-20316",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20316"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--fc539550-5bb7-5383-9af4-bf51c686aaa4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-84869",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-84869",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84869"
         }
       ]
     },
