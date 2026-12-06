@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--21c80f44-44de-543b-9cf7-1103e9ddcd53",
+  "id": "bundle--d431231a-8e4e-542f-8c77-f866e84a4b23",
   "objects": [
     {
       "type": "attack-pattern",
@@ -10718,6 +10718,17 @@
       "relationship_type": "has",
       "source_ref": "software--4e954190-10c0-5675-942a-3c5500c70c38",
       "target_ref": "vulnerability--80b8a055-1ceb-5853-8c38-944a3b64b84a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6242edb0-4f1d-59a5-b6a8-c5f0f598c624",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T00:40:13.000Z",
+      "modified": "2026-12-06T00:40:13.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--423ac10c-ae92-50d9-b0b0-a1ad2a5fd1ed",
+      "target_ref": "attack-pattern--b904ac24-2b91-5953-b88c-2b09a819c39b"
     },
     {
       "type": "relationship",
@@ -24417,6 +24428,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--eddfdb21-6c68-5e11-9159-24fc65ab001e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--21c784be-329d-53de-8197-436b84ce565a",
+      "target_ref": "vulnerability--c0d17c4c-33c5-5b40-9c02-8af351f507db"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--edebe394-f06c-5334-b29f-263be8e4e249",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -32227,7 +32249,7 @@
       "id": "report--2244fb58-e4a4-5182-b513-cbe045ea9937",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-05T14:57:09.000Z",
-      "modified": "2026-12-05T14:57:09.000Z",
+      "modified": "2026-12-06T00:41:01.000Z",
       "name": "Tribulant Software Newsletters: Deserialization of untrusted data (CVE-2026-141047)",
       "description": "## Overview\n\nThe Tribulant Software Newsletters (newsletters-lite) plugin for WordPress contains a deserialization of untrusted data vulnerability that allows Object Injection. This issue affects versions before 4.18.3.\n\n## Impact\n\nAccording to the CVSS v3.1 base score of 9.8, this vulnerability is critical. It allows unauthenticated attackers to exploit the flaw without user interaction, with impacts to confidentiality, integrity, and availability.\n\n## Recommendation\n\nUpdate the WordPress Newsletters plugin to version 4.18.3 or later to remediate the vulnerability.",
       "published": "2026-12-05T14:57:09.000Z",
@@ -32249,14 +32271,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141047"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=607808DD-9B5F-5E47-B862-348003DE7753\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-05-tribulant-newsletters-rce-cve-2026-141047",
       "x_craftedsignal_event_id": "brief-2026-12-05-tribulant-newsletters-rce-cve-2026-141047",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-tribulant-newsletters-rce-cve-2026-141047/",
-      "x_craftedsignal_activity_at": "2026-12-05T14:57:09.000Z",
+      "x_craftedsignal_activity_at": "2026-12-06T00:41:01.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -37490,6 +37516,64 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--423ac10c-ae92-50d9-b0b0-a1ad2a5fd1ed",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T00:40:13.000Z",
+      "modified": "2026-12-06T00:40:13.000Z",
+      "name": "ModStartCMS: Open redirect vulnerability (CVE-2026-142700)",
+      "description": "## Overview\nModStartCMS versions before 10.2.0 are vulnerable to an unauthenticated open redirect flaw in the admin/util/switch_lang endpoint. The application's `UtilController::switchLang()` method processes the `redirect` parameter without validating the destination, while the `AuthMiddleware` configuration incorrectly exempts this controller from authentication requirements. This allows attackers to craft absolute or protocol-relative URLs that redirect users to arbitrary external websites.\n\n## Impact\nAttackers can leverage this vulnerability to perform phishing attacks or harvest user credentials by presenting a trusted ModStartCMS domain to a victim, who is then silently redirected to an attacker-controlled destination. Exploitation requires no authentication or user session.\n\n## Recommendation\nUpgrade ModStartCMS to version 10.2.0 or later immediately. The vendor has implemented `UrlUtil::isSafeRedirect()` within the `switchLang()` method to enforce strict validation of the `redirect` parameter, blocking absolute external URLs, protocol-relative paths, and other bypass attempts.",
+      "published": "2026-12-06T00:40:13.000Z",
+      "object_refs": [
+        "attack-pattern--b904ac24-2b91-5953-b88c-2b09a819c39b",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--21c784be-329d-53de-8197-436b84ce565a",
+        "vulnerability--c0d17c4c-33c5-5b40-9c02-8af351f507db"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-06-modstartcms-open-redirect-cve-2026-142700",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-modstartcms-open-redirect-cve-2026-142700/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142700"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/mzkeep/ModStartCMS/commit/893d363488ac1e7af0558bf959ac7b0bb7ba37ce"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/mzkeep/ModStartCMS/releases/tag/10.2.0"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=B92B6ABE-2A8A-5286-BBE8-3D742C606DCB\u0026utm_source=rss\u0026utm_medium=rss"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.vulncheck.com/advisories/modstartcms-before-10.2.0-unauthenticated-open-redirect-via-admin-util-switch-lang"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-06-modstartcms-open-redirect-cve-2026-142700",
+      "x_craftedsignal_event_id": "brief-2026-12-06-modstartcms-open-redirect-cve-2026-142700",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-modstartcms-open-redirect-cve-2026-142700/",
+      "x_craftedsignal_activity_at": "2026-12-06T00:40:13.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 6.1,
+      "x_craftedsignal_epss_max": 0.00374,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -75835,6 +75919,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--21c784be-329d-53de-8197-436b84ce565a",
+      "name": "ModStartCMS (\u003c 10.2.0)",
+      "vendor": "ModStart"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--21cdbbc8-ec1a-5ee1-b745-2d9aad097969",
       "name": "undici (8.12.0 - 8.14.0)",
       "vendor": "OpenJS Foundation"
@@ -97399,6 +97490,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-137302",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137302"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--c0d17c4c-33c5-5b40-9c02-8af351f507db",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142700",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142700",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142700"
         }
       ]
     },

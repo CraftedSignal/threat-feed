@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--67da3bb1-a334-5f1f-8ee8-d03ccbd440d4",
+  "id": "bundle--4dbaaf42-4d42-5c50-8ff3-0c4654be5fbe",
   "objects": [
     {
       "type": "attack-pattern",
@@ -3813,19 +3813,6 @@
       "pattern": "[domain-name:value = 'dot.fmcsa.saferprofilereview.info']",
       "pattern_type": "stix",
       "valid_from": "2026-11-17T15:47:00.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--3647361a-1bc0-5566-aa3b-8ffd363afa1c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T23:53:32.000Z",
-      "modified": "2026-11-19T16:15:02.000Z",
-      "name": "ip: 89.116.89.18",
-      "description": "Source of reconnaissance activity against an Alpine Linux OpenSSH honeypot.",
-      "pattern": "[ipv4-addr:value = '89.116.89.18']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-05T23:53:32.000Z"
     },
     {
       "type": "indicator",
@@ -15516,17 +15503,6 @@
       "relationship_type": "has",
       "source_ref": "software--e9770f5a-3b13-5df6-b36e-46ea244d79b2",
       "target_ref": "vulnerability--6bc8d4f4-f134-5a53-a7b8-fd00397f7e42"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--17037147-6af6-5b35-bbde-7710c7cc7cdf",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--8850b2f3-ca71-52a7-bb8b-e99295ee77cb",
-      "target_ref": "vulnerability--b7cbe490-8ca0-597b-b84a-b1dd45c68f31"
     },
     {
       "type": "relationship",
@@ -29149,17 +29125,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--3513ae74-a098-56e4-a8a9-009a7737a893",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--a7f747a2-5263-5a8d-b2e6-ba8e344f6711",
-      "target_ref": "vulnerability--89ff29d3-3a9c-5ea3-8e2c-794c019ae727"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--351430ec-c574-5818-9ce9-9d5edd90962b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T12:56:27.000Z",
@@ -42767,17 +42732,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--536660f4-c097-5a69-9053-9fdfe01e6b42",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--56e382df-2e09-58d4-9e4a-07548fcc1c73",
-      "target_ref": "vulnerability--89ff29d3-3a9c-5ea3-8e2c-794c019ae727"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--5367185e-9492-59e3-bfce-87f65d092309",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -49345,6 +49299,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6242edb0-4f1d-59a5-b6a8-c5f0f598c624",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T00:40:13.000Z",
+      "modified": "2026-12-06T00:40:13.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--423ac10c-ae92-50d9-b0b0-a1ad2a5fd1ed",
+      "target_ref": "attack-pattern--b904ac24-2b91-5953-b88c-2b09a819c39b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--6254b309-52a3-5ba4-87da-bc59053f6389",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-25T02:43:10.000Z",
@@ -51706,17 +51671,6 @@
       "relationship_type": "uses",
       "source_ref": "report--e6d3245e-1f26-5c5e-bb78-3c9d9fc05b30",
       "target_ref": "attack-pattern--11438a09-943e-5769-ae58-a14a3f42876d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--67287d51-25d8-513c-b884-99c577edb77b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T23:53:32.000Z",
-      "modified": "2026-11-19T16:15:02.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--4893254c-a69a-5962-a4d5-48ec1503cfa9",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -56396,17 +56350,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--712e8c5e-c154-5e6c-a9da-67ec086defc2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--0c2f78de-ad9c-5f1e-b4d9-0610e05229d6",
-      "target_ref": "vulnerability--89ff29d3-3a9c-5ea3-8e2c-794c019ae727"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--7154c210-ff76-5cfe-a9d0-a25171302c67",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -60891,17 +60834,6 @@
       "relationship_type": "has",
       "source_ref": "software--b716c23b-9256-5e36-a629-2a0a8b448621",
       "target_ref": "vulnerability--4dfdd2ab-329c-5e5e-9a2c-d87c4df2194f"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--7ac682c5-150b-57c1-a246-597a0f03e050",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T23:53:32.000Z",
-      "modified": "2026-11-19T16:15:02.000Z",
-      "relationship_type": "attributed-to",
-      "source_ref": "report--4893254c-a69a-5962-a4d5-48ec1503cfa9",
-      "target_ref": "threat-actor--d3c602f6-4e0f-5be5-a009-f21513589c06"
     },
     {
       "type": "relationship",
@@ -77945,17 +77877,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--a086453e-fb89-56fa-9a6e-bd1105ac9742",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T23:53:32.000Z",
-      "modified": "2026-11-19T16:15:02.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--4893254c-a69a-5962-a4d5-48ec1503cfa9",
-      "target_ref": "indicator--3647361a-1bc0-5566-aa3b-8ffd363afa1c"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--a09e24c3-eaab-5120-a789-ab43ff9c0a54",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T02:49:47.000Z",
@@ -86081,17 +86002,6 @@
       "relationship_type": "uses",
       "source_ref": "report--d7bc5faf-65c4-5922-a67e-19b6b7a3f9c2",
       "target_ref": "indicator--70ca1ae7-3986-5f3c-bb80-61faaa29b53e"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--b19600df-59dc-54d0-820a-e6e4571c2738",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-06T00:35:30.000Z",
-      "modified": "2026-11-06T00:35:30.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--3b0631fe-0a42-5b50-ba95-c48e2484e879",
-      "target_ref": "attack-pattern--47044959-e903-5b1e-a6ac-e8d0892312a0"
     },
     {
       "type": "relationship",
@@ -112987,6 +112897,17 @@
       "relationship_type": "has",
       "source_ref": "software--ec4d907e-da7a-5134-99c5-878283ad5931",
       "target_ref": "vulnerability--240bff47-cb1c-55c4-997b-091374326447"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--eddfdb21-6c68-5e11-9159-24fc65ab001e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--21c784be-329d-53de-8197-436b84ce565a",
+      "target_ref": "vulnerability--c0d17c4c-33c5-5b40-9c02-8af351f507db"
     },
     {
       "type": "relationship",
@@ -150794,7 +150715,7 @@
       "id": "report--2244fb58-e4a4-5182-b513-cbe045ea9937",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-05T14:57:09.000Z",
-      "modified": "2026-12-05T14:57:09.000Z",
+      "modified": "2026-12-06T00:41:01.000Z",
       "name": "Tribulant Software Newsletters: Deserialization of untrusted data (CVE-2026-141047)",
       "description": "## Overview\n\nThe Tribulant Software Newsletters (newsletters-lite) plugin for WordPress contains a deserialization of untrusted data vulnerability that allows Object Injection. This issue affects versions before 4.18.3.\n\n## Impact\n\nAccording to the CVSS v3.1 base score of 9.8, this vulnerability is critical. It allows unauthenticated attackers to exploit the flaw without user interaction, with impacts to confidentiality, integrity, and availability.\n\n## Recommendation\n\nUpdate the WordPress Newsletters plugin to version 4.18.3 or later to remediate the vulnerability.",
       "published": "2026-12-05T14:57:09.000Z",
@@ -150816,14 +150737,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141047"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=607808DD-9B5F-5E47-B862-348003DE7753\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-05-tribulant-newsletters-rce-cve-2026-141047",
       "x_craftedsignal_event_id": "brief-2026-12-05-tribulant-newsletters-rce-cve-2026-141047",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-tribulant-newsletters-rce-cve-2026-141047/",
-      "x_craftedsignal_activity_at": "2026-12-05T14:57:09.000Z",
+      "x_craftedsignal_activity_at": "2026-12-06T00:41:01.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -172350,52 +172275,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--3b0631fe-0a42-5b50-ba95-c48e2484e879",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-06T00:35:30.000Z",
-      "modified": "2026-11-06T00:35:30.000Z",
-      "name": "Keycloak: Authorization bypass via hardcoded-claim mapper manipulation (CVE-2026-97847)",
-      "description": "## Overview\nA security flaw exists in Keycloak concerning its protocol mapper and identity resolution logic. An attacker who possesses limited client management permissions can configure hardcoded-claim mappers to override identity claims within sessionless service-account tokens. Because these tokens do not contain a session ID, Keycloak fails to validate the claim integrity against an active session, leading to the misidentification of the token bearer as a highly privileged user, such as a realm administrator. This allows the attacker to obtain full control over the target realm.\n\n## Impact\nSuccessful exploitation allows a low-privileged user with client management rights to escalate privileges to a realm administrator. This grants the attacker full control over the impacted realm, including user management, configuration changes, and access to all protected resources within that realm.\n\n## Recommendation\n- Inventory all Keycloak instances within the environment.\n- Review current client configurations, specifically looking for anomalous usage of hardcoded-claim mappers within service-account token requests.\n- Apply security patches for CVE-2026-97847 as soon as they are made available by Red Hat.\n- Audit administrative role assignments and service account permissions to ensure the principle of least privilege is maintained for client managers.\n",
-      "published": "2026-11-06T00:35:30.000Z",
-      "labels": [
-        "auth-bypass",
-        "keycloak",
-        "privilege-escalation"
-      ],
-      "object_refs": [
-        "attack-pattern--47044959-e903-5b1e-a6ac-e8d0892312a0",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--8850b2f3-ca71-52a7-bb8b-e99295ee77cb",
-        "vulnerability--b7cbe490-8ca0-597b-b84a-b1dd45c68f31"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-06-keycloak-identity-resolution-bypass",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-keycloak-identity-resolution-bypass/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97847"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-06-keycloak-identity-resolution-bypass",
-      "x_craftedsignal_event_id": "brief-2026-11-06-keycloak-identity-resolution-bypass",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-keycloak-identity-resolution-bypass/",
-      "x_craftedsignal_activity_at": "2026-11-06T00:35:30.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.1,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--3b09b1e4-fe6d-51a3-b649-897009f2a770",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T20:25:32.000Z",
@@ -179600,6 +179479,64 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--423ac10c-ae92-50d9-b0b0-a1ad2a5fd1ed",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T00:40:13.000Z",
+      "modified": "2026-12-06T00:40:13.000Z",
+      "name": "ModStartCMS: Open redirect vulnerability (CVE-2026-142700)",
+      "description": "## Overview\nModStartCMS versions before 10.2.0 are vulnerable to an unauthenticated open redirect flaw in the admin/util/switch_lang endpoint. The application's `UtilController::switchLang()` method processes the `redirect` parameter without validating the destination, while the `AuthMiddleware` configuration incorrectly exempts this controller from authentication requirements. This allows attackers to craft absolute or protocol-relative URLs that redirect users to arbitrary external websites.\n\n## Impact\nAttackers can leverage this vulnerability to perform phishing attacks or harvest user credentials by presenting a trusted ModStartCMS domain to a victim, who is then silently redirected to an attacker-controlled destination. Exploitation requires no authentication or user session.\n\n## Recommendation\nUpgrade ModStartCMS to version 10.2.0 or later immediately. The vendor has implemented `UrlUtil::isSafeRedirect()` within the `switchLang()` method to enforce strict validation of the `redirect` parameter, blocking absolute external URLs, protocol-relative paths, and other bypass attempts.",
+      "published": "2026-12-06T00:40:13.000Z",
+      "object_refs": [
+        "attack-pattern--b904ac24-2b91-5953-b88c-2b09a819c39b",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--21c784be-329d-53de-8197-436b84ce565a",
+        "vulnerability--c0d17c4c-33c5-5b40-9c02-8af351f507db"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-06-modstartcms-open-redirect-cve-2026-142700",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-modstartcms-open-redirect-cve-2026-142700/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142700"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/mzkeep/ModStartCMS/commit/893d363488ac1e7af0558bf959ac7b0bb7ba37ce"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/mzkeep/ModStartCMS/releases/tag/10.2.0"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=B92B6ABE-2A8A-5286-BBE8-3D742C606DCB\u0026utm_source=rss\u0026utm_medium=rss"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.vulncheck.com/advisories/modstartcms-before-10.2.0-unauthenticated-open-redirect-via-admin-util-switch-lang"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-06-modstartcms-open-redirect-cve-2026-142700",
+      "x_craftedsignal_event_id": "brief-2026-12-06-modstartcms-open-redirect-cve-2026-142700",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-modstartcms-open-redirect-cve-2026-142700/",
+      "x_craftedsignal_activity_at": "2026-12-06T00:40:13.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 6.1,
+      "x_craftedsignal_epss_max": 0.00374,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--423c29fe-8a99-5ae0-a75b-55c72744fc79",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-17T15:19:32.000Z",
@@ -186127,115 +186064,6 @@
       },
       "x_craftedsignal_cvss_max": 7.8,
       "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--4893254c-a69a-5962-a4d5-48ec1503cfa9",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-05T23:53:32.000Z",
-      "modified": "2026-11-19T16:15:02.000Z",
-      "name": "OpenSSH: Password authentication bypass (CVE-2026-123158)",
-      "description": "## Overview\n\nCVE-2026-123158, dubbed \"SSHhole,\" is an authentication bypass vulnerability in OpenSSH. The vulnerability stems from an interaction between the musl libc `crypt()` function and OpenSSH password verification logic. When an attacker provides a password between 256 and 1024 characters, `crypt()` may return an asterisk `*` as an error indicator. If an account is configured with `*` as its stored password hash (commonly used for disabled or key-only accounts), the OpenSSH authentication routine may interpret the match as successful, granting unauthorized access.\n\n## Attack Chain\n\n1. Attacker identifies an OpenSSH target running on a musl libc-based Linux distribution without PAM.\n2. Attacker enumerates accounts configured for key-only authentication (often identified by `*` in the shadow file).\n3. Attacker initiates an SSH password authentication attempt.\n4. Attacker provides a crafted password string between 256 and 1024 characters.\n5. The target's `crypt()` function returns `*` due to length overflow.\n6. OpenSSH logic compares the returned `*` with the account's stored `*` hash.\n7. OpenSSH erroneously confirms the password match.\n8. Attacker gains unauthorized access to the target account.\n\n## Impact\n\nSuccessful exploitation allows for unauthorized SSH access to affected accounts. The level of access gained depends on the privileges of the targeted account.\n\n## Recommendation\n\n- Upgrade to OpenSSH 10.6p2 or later immediately to resolve the authentication logic flaw.\n- Disable password authentication on systems where it is not strictly required by setting `PasswordAuthentication no` in `sshd_config`.\n- Inventory systems using musl libc to identify high-risk assets, particularly Alpine Linux and embedded device environments.\n- Audit SSH logs for unexpected successful password authentication events, specifically for accounts normally restricted to SSH keys.\n",
-      "published": "2026-11-05T23:53:32.000Z",
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "indicator--3647361a-1bc0-5566-aa3b-8ffd363afa1c",
-        "software--0c2f78de-ad9c-5f1e-b4d9-0610e05229d6",
-        "software--56e382df-2e09-58d4-9e4a-07548fcc1c73",
-        "software--a7f747a2-5263-5a8d-b2e6-ba8e344f6711",
-        "threat-actor--d3c602f6-4e0f-5be5-a009-f21513589c06",
-        "vulnerability--89ff29d3-3a9c-5ea3-8e2c-794c019ae727"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-05-openssh-auth-bypass-97dae15e",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-openssh-auth-bypass-97dae15e/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://alpinelinux.org/posts/2026-11-05-openssh-password-authentication-bypass/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://cyber.gc.ca/en/alerts-advisories/openbsd-security-advisory-av26-1130"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/openssh/openssh-portable/commit/4353fdc43ef646c43a8dda7025cc1a898caf1482"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://isc.sans.edu/podcastdetail/10168"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123158"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://orca.security/resources/research/sshole-openssh-authentication-bypass-gives-attackers-root-on-alpine-linux/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://pwn.watch/i/alpine-openssh-musl-crypt-password-auth-bypass-nov-2026"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=BD6BCE9C-628A-5692-B6ED-917BA9E7D4E8"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=BD6BCE9C-628A-5692-B6ED-917BA9E7D4E8\u0026utm_source=rss\u0026utm_medium=rss"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sshhole.com"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://status.linode.com/incidents/fc9c3k1n3ph1"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-123158"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.openssh.org/releasenotes.html"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.openssh.org/txt/release-10.6p2"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.openwall.com/lists/musl/2026/11/05/4"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.openwall.com/lists/musl/2026/11/06/7"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-05-openssh-auth-bypass-97dae15e",
-      "x_craftedsignal_event_id": "brief-2026-11-05-openssh-auth-bypass-97dae15e",
-      "x_craftedsignal_revision": 6,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-openssh-auth-bypass-97dae15e/",
-      "x_craftedsignal_activity_at": "2026-11-19T16:15:02.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "threat",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "confirmed_active",
-        "source_url": "https://isc.sans.edu/podcastdetail/10168",
-        "observed_at": "2026-11-06T02:00:02.000Z",
-        "confidence": "medium"
-      },
-      "x_craftedsignal_cvss_max": 8.1,
-      "x_craftedsignal_epss_max": 0.89631,
-      "x_craftedsignal_kev_status": "true"
     },
     {
       "type": "report",
@@ -308687,45 +308515,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--d2ab3592-e8d5-56e4-a8db-1ceed0fc66b0",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-06T00:35:24.000Z",
-      "modified": "2026-11-06T00:35:24.000Z",
-      "name": "Keycloak: SAML 1.1 XML parsing denial of service (CVE-2026-107602)",
-      "description": "A vulnerability exists in the SAML 1.1 XML parsing logic of Keycloak. When the parser encounters unexpected elements within a security token's key information section, the processing thread enters an infinite loop. This results in 100% CPU usage and a total denial of service that requires a server restart to resolve.\n",
-      "published": "2026-11-06T00:35:24.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "vulnerability--b5d246f1-d397-5345-8e61-8e1adcae2f14"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-06-keycloak-dos-98b22921",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-keycloak-dos-98b22921/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107602"
-        }
-      ],
-      "confidence": 40,
-      "x_craftedsignal_brief_id": "brief-2026-11-06-keycloak-dos-98b22921",
-      "x_craftedsignal_event_id": "brief-2026-11-06-keycloak-dos-98b22921",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-keycloak-dos-98b22921/",
-      "x_craftedsignal_activity_at": "2026-11-06T00:35:24.000Z",
-      "x_craftedsignal_severity": "low",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--d2ea3934-e139-5f39-9bec-d45632942a30",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T22:27:20.000Z",
@@ -352295,13 +352084,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--0c2f78de-ad9c-5f1e-b4d9-0610e05229d6",
-      "name": "openssh-server-pam",
-      "vendor": "OpenBSD"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--0c449a59-e4bc-53a5-a62a-d1f3c14d4924",
       "name": "Mongoose (\u003e= 8.0.0, \u003c 8.24.7)",
       "vendor": "Mongoose"
@@ -355275,6 +355057,13 @@
       "spec_version": "2.1",
       "id": "software--21c71d3d-a91a-5b3d-9bd9-474d172131c0",
       "name": "GitHub Dependabot"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--21c784be-329d-53de-8197-436b84ce565a",
+      "name": "ModStartCMS (\u003c 10.2.0)",
+      "vendor": "ModStart"
     },
     {
       "type": "software",
@@ -362952,13 +362741,6 @@
       "id": "software--56d49247-1f86-5029-bf85-8efcdbfd8744",
       "name": "VikBooking Hotel Booking Engine \u0026 PMS (\u003c 1.8.23)",
       "vendor": "e4jvikwp"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--56e382df-2e09-58d4-9e4a-07548fcc1c73",
-      "name": "openssh-server",
-      "vendor": "OpenBSD"
     },
     {
       "type": "software",
@@ -374391,13 +374173,6 @@
       "id": "software--a7f09b54-f93e-5b97-8897-9b6aff7b146b",
       "name": "admidio (\u003c 5.0.18)",
       "vendor": "Admidio"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--a7f747a2-5263-5a8d-b2e6-ba8e344f6711",
-      "name": "OpenSSH (\u003c 10.6p2)",
-      "vendor": "OpenBSD"
     },
     {
       "type": "software",
@@ -387626,15 +387401,6 @@
       "created": "2025-01-01T00:00:00.000Z",
       "modified": "2025-01-01T00:00:00.000Z",
       "name": "BlackNevas"
-    },
-    {
-      "type": "threat-actor",
-      "spec_version": "2.1",
-      "id": "threat-actor--d3c602f6-4e0f-5be5-a009-f21513589c06",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "0xBlackash"
     },
     {
       "type": "threat-actor",
@@ -430509,22 +430275,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--89ff29d3-3a9c-5ea3-8e2c-794c019ae727",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-123158",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-123158",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123158"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--8a03b821-ab4b-5130-b716-98e9b83c0f48",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -444989,22 +444739,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--b5d246f1-d397-5345-8e61-8e1adcae2f14",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-107602",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-107602",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107602"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--b5e1b321-532e-58d4-b7a2-7ffea1c5cf3e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -445527,22 +445261,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-17049",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17049"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--b7cbe490-8ca0-597b-b84a-b1dd45c68f31",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-97847",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-97847",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97847"
         }
       ]
     },
@@ -448375,6 +448093,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-137302",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137302"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--c0d17c4c-33c5-5b40-9c02-8af351f507db",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142700",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142700",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142700"
         }
       ]
     },
