@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--bd4c6b40-76a2-55c4-a541-d471ea2c9c16",
+  "id": "bundle--57f03555-c8db-58af-8296-37de2a0582d9",
   "objects": [
     {
       "type": "attack-pattern",
@@ -10621,17 +10621,6 @@
       "relationship_type": "uses",
       "source_ref": "report--a334fad4-67b3-5feb-9ed2-1c25082d7a57",
       "target_ref": "attack-pattern--0856bd82-6dcb-584e-bbac-9f484aa79d34"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--2f4adf7f-4293-5a95-82bc-991f4189d1af",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T22:43:15.000Z",
-      "modified": "2026-09-07T22:43:15.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--fc4ef1ce-f98e-5586-8682-b6b3d6eaed3f",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -34876,17 +34865,6 @@
       "relationship_type": "uses",
       "source_ref": "report--41f5e85c-3df6-5905-a203-790cf6ea5d2f",
       "target_ref": "attack-pattern--2b9dc711-e202-51c6-9b7d-de4286c4d846"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--e4e5833e-cd8a-5416-8596-724d050a3749",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--b610615e-d257-5687-8e16-2556400dfadc",
-      "target_ref": "vulnerability--34b91058-edf3-54e7-a34c-4dbc0cc645e3"
     },
     {
       "type": "relationship",
@@ -90782,55 +90760,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--fc4ef1ce-f98e-5586-8682-b6b3d6eaed3f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T22:43:15.000Z",
-      "modified": "2026-09-07T22:43:15.000Z",
-      "name": "Arbitrary File Read in Ghost CMS via CVE-2023-40028",
-      "description": "## Overview\n\nCVE-2023-40028 is an arbitrary file read vulnerability affecting Ghost CMS versions prior to 5.59.1. The vulnerability arises from improper validation during file upload, allowing an authenticated attacker with administrative privileges to upload files as symbolic links. By manipulating these links, an attacker can bypass directory restrictions and access arbitrary files on the host operating system. This vulnerability has been categorized with a CVSS score of 6.5 (Medium). Proof-of-concept exploit code has been published publicly, demonstrating that the attack chain leverages the `/ghost/api/v3/admin/session/` endpoint for initial authentication, followed by the malicious upload process. Defenders should prioritize patching Ghost CMS to version 5.59.1 or later.\n\n## Impact\n\nSuccessful exploitation of this vulnerability allows unauthorized access to sensitive files residing on the host server. Depending on the server configuration and file permissions, this could lead to the exposure of configuration files, environment variables, or other sensitive system data. Organizations utilizing versions of Ghost CMS older than 5.59.1 are at risk, particularly if administrative accounts are compromised.\n\n## Recommendation\n\n- Patch Ghost CMS to version 5.59.1 or later immediately as the primary mitigation.\n- Audit the `content/` directory of Ghost CMS installations to identify and remove any unauthorized symbolic links.\n- Monitor administrative authentication logs for suspicious activity, particularly around the `/ghost/api/v3/admin/session/` endpoint, to detect account misuse.\n- Implement strict ingress filtering and restrict administrative access to trusted management IP ranges to limit the risk of exploitation by unauthorized actors.\n",
-      "published": "2026-09-07T22:43:15.000Z",
-      "labels": [
-        "arbitrary-file-read",
-        "cve-2023-40028",
-        "ghost-cms",
-        "vulnerability",
-        "web-application"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--b610615e-d257-5687-8e16-2556400dfadc",
-        "vulnerability--34b91058-edf3-54e7-a34c-4dbc0cc645e3"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-07-cve-2023-40028-ghost-cms",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2023-40028-ghost-cms/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-BUUTT3RF1Y-CVE-2023-40028"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-07-cve-2023-40028-ghost-cms",
-      "x_craftedsignal_event_id": "brief-2026-09-07-cve-2023-40028-ghost-cms",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2023-40028-ghost-cms/",
-      "x_craftedsignal_activity_at": "2026-09-07T22:43:15.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "threat",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 4.9,
-      "x_craftedsignal_epss_max": 0.65734,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--fc996c7c-95a9-5268-b2c1-6c36302b7f99",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-28T10:09:41.000Z",
@@ -98312,13 +98241,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--b610615e-d257-5687-8e16-2556400dfadc",
-      "name": "Ghost CMS (\u003c 5.59.1)",
-      "vendor": "Ghost"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--b62ab3f0-370c-53e5-844b-c16646a93ac7",
       "name": "COSMOS (5.1.0-7.2.1)",
       "vendor": "OpenC3"
@@ -104455,22 +104377,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-81942",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81942"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--34b91058-edf3-54e7-a34c-4dbc0cc645e3",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2023-40028",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2023-40028",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-40028"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--941ac566-811f-5478-96e2-8498903db314",
+  "id": "bundle--0b3c045e-8dad-53b8-a42a-fb45db4a937d",
   "objects": [
     {
       "type": "attack-pattern",
@@ -4574,6 +4574,17 @@
       "relationship_type": "has",
       "source_ref": "software--d5f60eb4-3d6c-5f2a-ae94-8ce5af0dd405",
       "target_ref": "vulnerability--ecc771d9-7f56-51cc-aab1-5240b3a6053d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1f12dff8-eb84-54fc-9222-14ed7c4b19ea",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T23:03:12.000Z",
+      "modified": "2026-12-06T23:03:12.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--a4b40e6d-8ce5-57b8-9dc9-246cfde8c32e",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -14375,6 +14386,17 @@
       "relationship_type": "has",
       "source_ref": "software--ff790980-577e-5087-b489-07c60a6c24f1",
       "target_ref": "vulnerability--a94bc940-d2ad-5881-82ff-8eec18daf262"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--80210e4d-1bac-5f3e-b855-0479064926f7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T23:03:12.000Z",
+      "modified": "2026-12-06T23:03:12.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--a4b40e6d-8ce5-57b8-9dc9-246cfde8c32e",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -24572,6 +24594,17 @@
       "relationship_type": "has",
       "source_ref": "software--ac97cd03-1927-5746-8cb2-f37d8a868e80",
       "target_ref": "vulnerability--1ca5358c-7da9-5593-8892-942117d1a3c0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e3eb006c-bd0a-5562-8a44-55a1a2b68ae7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a9c4bfac-f15f-5cc1-a466-8114065e7ae1",
+      "target_ref": "vulnerability--e2355d04-acf4-564c-952d-de11a209947a"
     },
     {
       "type": "relationship",
@@ -60712,6 +60745,67 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--a4b40e6d-8ce5-57b8-9dc9-246cfde8c32e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T23:03:12.000Z",
+      "modified": "2026-12-06T23:03:12.000Z",
+      "name": "WP User Manager: Improper access control in Stripe payment flow (CVE-2026-103085)",
+      "description": "## Overview\n\nCVE-2026-103085 is an improper access-control vulnerability in the WP User Manager WordPress plugin. The plugin fails to correctly validate successful Stripe payment completion before assigning WordPress roles and associated capabilities to newly registered accounts. An unauthenticated attacker can create an account and immediately perform privileged actions, such as publishing posts via the REST API, even if the payment workflow was never successfully finished. This is a business logic flaw in the plugin's authorization sequence rather than an issue with the payment provider.\n\n## Attack Chain\n\n1. Unauthenticated visitor accesses the public registration form.\n2. User submits registration request through `admin-ajax.php?action=wpum_stripe_register`.\n3. WP User Manager creates a new WordPress user account.\n4. The plugin assigns the configured WordPress role (e.g., Author) to the new user.\n5. Stripe payment workflow is initiated, but the user does not complete the transaction.\n6. The application fails to restrict the user's effective WordPress capabilities due to the outstanding payment state.\n7. The unauthorized user authenticates and uses the assigned role's privileges (e.g., publishing posts via REST API).\n\n## Impact\n\nExploitation results in unauthorized privilege escalation, allowing users to perform actions associated with paid subscription roles (such as publishing or modifying content) without valid payment. The severity and specific consequences are dependent on the WordPress role assigned to the registration form.\n\n## Recommendation\n\n- Immediately update WP User Manager to version 2.9.21 or later. \n- Audit existing user accounts for suspicious registrations occurring around the time the plugin was exposed to this vulnerability.\n- Use the provided Python PoC in a secure, isolated lab environment to verify current plugin behavior and ensure remediation is effective.",
+      "published": "2026-12-06T23:03:12.000Z",
+      "labels": [
+        "access-control",
+        "cve-2026-103085",
+        "privilege-escalation",
+        "wordpress"
+      ],
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a9c4bfac-f15f-5cc1-a466-8114065e7ae1",
+        "vulnerability--e2355d04-acf4-564c-952d-de11a209947a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-06-wp-user-manager-privilege-escalation-cve-2026-103085",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-wp-user-manager-privilege-escalation-cve-2026-103085/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103085"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://patchstack.com/database/wordpress/plugin/wp-user-manager/vulnerability/wordpress-wp-user-manager-plugin-2-9-20-privilege-escalation-vulnerability"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=9A5AC245-CB2D-5B60-81E1-8B8BEBD71574"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=9A5AC245-CB2D-5B60-81E1-8B8BEBD71574\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-06-wp-user-manager-privilege-escalation-cve-2026-103085",
+      "x_craftedsignal_event_id": "brief-2026-12-06-wp-user-manager-privilege-escalation-cve-2026-103085",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-wp-user-manager-privilege-escalation-cve-2026-103085/",
+      "x_craftedsignal_activity_at": "2026-12-06T23:03:12.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 6.5,
+      "x_craftedsignal_epss_max": 0.00197,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--a5719b0d-f0fe-5ff2-939b-e635e27f5ced",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:47:43.000Z",
@@ -86048,6 +86142,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--a9c4bfac-f15f-5cc1-a466-8114065e7ae1",
+      "name": "WP User Manager (\u003c= 2.9.20)",
+      "vendor": "WP User Manager"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--a9de64f1-0477-5765-8745-451cdfdc5793",
       "name": "Red Hat Single Sign-On 7 (all versions)",
       "vendor": "Red Hat"
@@ -106463,6 +106564,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-140448",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140448"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e2355d04-acf4-564c-952d-de11a209947a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-103085",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-103085",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103085"
         }
       ]
     },
