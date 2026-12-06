@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--4319eca1-78c6-50fe-8f5f-811e8df5edba",
+  "id": "bundle--bd4c6b40-76a2-55c4-a541-d471ea2c9c16",
   "objects": [
     {
       "type": "attack-pattern",
@@ -8909,17 +8909,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--2391e36e-06d3-59ac-a021-9f62189092ae",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T21:43:28.000Z",
-      "modified": "2026-09-07T21:43:28.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--22e28014-6e5b-5bd8-a434-0fcb68371a57",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--23d42aa2-ae2f-5656-85a9-44179bb270fe",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-25T14:01:12.000Z",
@@ -14695,17 +14684,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--5018388b-6754-5631-adce-b9f3025a7765",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--818a5812-0301-5006-9109-991feec4ac9a",
-      "target_ref": "vulnerability--488bbd1a-d0b6-5a13-acc9-6d52cbed11db"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--50216dd8-4c90-5b6f-91ca-5f5b97490510",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-23T13:59:58.000Z",
@@ -15329,17 +15307,6 @@
       "relationship_type": "uses",
       "source_ref": "report--8da581ee-c083-5f74-b5da-da9544bbf87a",
       "target_ref": "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--545e9dc5-f8ed-5a97-9afe-46cf9c806d0b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T21:43:12.000Z",
-      "modified": "2026-09-07T21:43:12.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--b7bc80e8-bfc2-5044-ad2a-6a697bcc58d8",
-      "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
     },
     {
       "type": "relationship",
@@ -18332,17 +18299,6 @@
       "relationship_type": "attributed-to",
       "source_ref": "report--d9e9e257-3469-5823-b1d8-b0cec80c8059",
       "target_ref": "threat-actor--4ebb7bf3-a97a-5113-b728-b5f989ef0194"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--6ce58b2c-44b9-515f-8d8b-b65c1dd1b9f4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T21:43:36.000Z",
-      "modified": "2026-09-07T21:43:36.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--b3ec2fc6-15aa-5e4f-84b3-2ca19a55f134",
-      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -35408,17 +35364,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--e860e3d4-c566-55d1-a46d-bb70796991cf",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T21:36:35.000Z",
-      "modified": "2026-09-07T21:36:35.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--e6312e62-d4df-5f53-ba2c-e6330c7a883f",
-      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--e872f457-5fd5-52bf-b49c-1f93840d86f7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-24T14:47:13.000Z",
@@ -45879,51 +45824,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--22e28014-6e5b-5bd8-a434-0fcb68371a57",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T21:43:28.000Z",
-      "modified": "2026-09-07T21:43:28.000Z",
-      "name": "Prototype Pollution Vulnerability in Node.js JSON Merge Patch Implementations",
-      "description": "## Overview\n\nCVE-2026-3030 identifies a prototype pollution vulnerability affecting Node.js applications that implement insecure deep merge functions for handling JSON Merge Patch objects. The vulnerability exists when a recursive merge function fails to sanitize input keys, allowing an attacker to pass the `__proto__` key in a JSON request body. By leveraging this, an attacker can modify the prototype of the global Object, injecting or overwriting properties that are subsequently used by the application logic for security checks or control flow. The impact of such pollution can range from unauthorized privilege escalation - such as forcing an application to grant admin rights - to application crashes or, in specific contexts, potential remote code execution. Defenders should review Node.js application code, specifically any custom deep merge utilities that process untrusted user input, to ensure property filtering is implemented.\n\n## Impact\n\nThe vulnerability facilitates privilege escalation and unauthorized access within web applications by manipulating application state through prototype contamination. If successfully exploited, an attacker could bypass authentication mechanisms (e.g., setting `isAdmin` to true in a session object), gain unauthorized administrative access, or trigger denial-of-service conditions. \n\n## Recommendation\n\n* Audit codebase for custom `deepMerge` implementations in Node.js applications and implement robust input sanitization to block keys named `__proto__`, `constructor`, or `prototype`.\n* Ensure that all JSON parsing and merging logic in web APIs explicitly validates incoming keys against a blocklist of sensitive prototype identifiers.\n* Utilize security scanning tools capable of identifying prototype pollution patterns in custom application logic.\n* Monitor web application logs for suspicious `PATCH` requests containing `__proto__` keys in the request body.\n",
-      "published": "2026-09-07T21:43:28.000Z",
-      "labels": [
-        "nodejs",
-        "privilege-escalation",
-        "prototype-pollution",
-        "web-application-security"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--11dc247b-93c6-5922-ac78-dd2451c6fc71"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-cve-2026-3030-prototype-pollution",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-3030-prototype-pollution/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GEORGE0PAPASOTIRIOU-CVE-2026-3030-PROTOTYPE-POLLUTION-IN-JSON-MERGE-PATCH"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-cve-2026-3030-prototype-pollution",
-      "x_craftedsignal_event_id": "brief-2026-09-cve-2026-3030-prototype-pollution",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-3030-prototype-pollution/",
-      "x_craftedsignal_activity_at": "2026-09-07T21:43:28.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -74509,45 +74409,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--b3ec2fc6-15aa-5e4f-84b3-2ca19a55f134",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T21:43:36.000Z",
-      "modified": "2026-09-07T21:43:36.000Z",
-      "name": "Critical eBPF Verifier Type Confusion in Linux Kernel (CVE-2026-7878)",
-      "description": "## Overview\n\nCVE-2026-7878 is a critical security vulnerability residing in the Linux kernel eBPF verifier component. The flaw originates from improper handling of 32-bit integer arithmetic during bounds tracking within the verifier. Specifically, when performing ALU operations, the verifier fails to correctly truncate values or account for potential integer overflows. This discrepancy between the verifier's calculated bounds and the actual runtime values leads to a type confusion condition.\n\nAn unprivileged local attacker can leverage this vulnerability by crafting a malicious eBPF program. Because the verifier incorrectly marks the program as safe, the malicious code executes with the ability to perform out-of-bounds reads and writes against kernel memory. This capability allows an attacker to overwrite sensitive kernel data structures or inject malicious payloads, ultimately resulting in full local privilege escalation. Given the availability of public proof-of-concept code, unpatched systems running kernels susceptible to this issue are at high risk of exploitation.\n\n## Attack Chain\n\n1. Attacker obtains local access to a Linux system as an unprivileged user.\n2. Attacker crafts a custom eBPF program designed to trigger the flawed ALU arithmetic logic.\n3. Attacker loads the malicious program via the bpf() system call.\n4. The eBPF verifier analyzes the program, incorrectly validating the malicious 32-bit arithmetic operations as within safe bounds.\n5. The program is verified and loaded into the kernel.\n6. The eBPF program executes in the kernel context, utilizing the type confusion to access memory outside of authorized limits.\n7. Attacker performs out-of-bounds read/write operations to modify kernel memory (e.g., credential structures).\n8. Attacker gains root privileges or executes arbitrary code in kernel mode.\n\n## Impact\n\nSuccessful exploitation of CVE-2026-7878 allows an unprivileged local attacker to achieve kernel-level code execution and privilege escalation. This represents a complete compromise of system integrity, enabling the attacker to disable security controls, steal sensitive information from kernel memory, or install persistent backdoors. While the scope is limited to local exploitation, it poses a significant threat to multi-tenant environments, containers, and servers where local shell access may be accessible via other means.\n\n## Recommendation\n\nPrioritize patching the Linux kernel to a version that includes the fix for CVE-2026-7878. Given the availability of public exploit code, systems should be treated as high-risk until remediated. Limit the ability of unprivileged users to load eBPF programs if not strictly required for business operations, as this is the primary vector for reaching the vulnerable verifier logic.\n",
-      "published": "2026-09-07T21:43:36.000Z",
-      "object_refs": [
-        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--917f267a-6ec9-5178-8d6c-43ffba2c993b"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-ebpf-verifier-type-confusion",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-ebpf-verifier-type-confusion/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GEORGE0PAPASOTIRIOU-CVE-2026-7878-EBPF-VERIFIER-TYPE-CONFUSION-KERNEL-MEMORY-READ-WRITE"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-09-ebpf-verifier-type-confusion",
-      "x_craftedsignal_event_id": "brief-2026-09-ebpf-verifier-type-confusion",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-ebpf-verifier-type-confusion/",
-      "x_craftedsignal_activity_at": "2026-09-07T21:43:36.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--b40998fb-cd18-57c7-8020-7002ca211778",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-16T23:51:44.000Z",
@@ -75143,45 +75004,6 @@
       },
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_epss_max": 0.00841,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--b7bc80e8-bfc2-5044-ad2a-6a697bcc58d8",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T21:43:12.000Z",
-      "modified": "2026-09-07T21:43:12.000Z",
-      "name": "Use-After-Free Vulnerability in Custom Rust Web Server",
-      "description": "## Overview\n\nCVE-2026-7777 describes a memory safety vulnerability in a custom Rust web server implementation. The issue originates from the improper use of unsafe code blocks where a raw pointer is derived from a buffer protected by a Mutex. If the Mutex lock is dropped prematurely, the raw pointer remains active while the underlying memory may be deallocated or reallocated by concurrent threads. This use-after-free condition allows for memory corruption, which can lead to service crashes or potentially arbitrary code execution depending on the state of the heap. Defenders should note that this vulnerability affects implementations utilizing the `SharedBuffer` pattern with raw pointer conversion inside unsafe blocks.\n\n## Attack Chain\n\n1. An attacker sends a crafted multi-threaded request to the targeted web server to induce race conditions.\n2. The server application spawns a handler thread for each incoming connection.\n3. The handler thread acquires a Mutex lock on the `SharedBuffer`.\n4. The handler thread converts the buffer's data into a raw pointer within an unsafe block.\n5. The application code explicitly drops the Mutex lock while the raw pointer remains in scope.\n6. A concurrent thread modifies or triggers a deallocation of the underlying `Vec` memory.\n7. The initial handler thread performs an unsafe write to the now dangling raw pointer.\n8. The write triggers the use-after-free, resulting in application crash or memory corruption.\n\n## Impact\n\nThe vulnerability is categorized with a CVSS score of 5.8 (Medium). Successful exploitation primarily leads to denial of service through application crashes. While arbitrary code execution is theoretically possible through heap manipulation, the current public exploit focus is on triggering the use-after-free condition within a custom Rust-based server environment.\n\n## Recommendation\n\nPrioritized actions for development and security teams:\n- Audit custom Rust implementations for the use of raw pointers derived from Mutex-protected structures within unsafe blocks.\n- Ensure that the lifetime of any raw pointer strictly adheres to the scope of the associated Mutex lock to prevent premature deallocation.\n- Implement memory safety checks or utilize safe abstractions (e.g., Arc\u0026lt;RwLock\u0026lt;T\u003e\u003e) to prevent shared access race conditions.\n- Monitor logs for repeated abnormal service terminations or segmentation faults, which may indicate attempted exploitation of CVE-2026-7777.\n",
-      "published": "2026-09-07T21:43:12.000Z",
-      "object_refs": [
-        "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--a916a10d-e641-583b-832e-e936bbf795b4"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-rust-uaf",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-rust-uaf/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GEORGE0PAPASOTIRIOU-CVE-2026-7777-RUST-USE-AFTER-FREE-IN-UNSAFE-WEB-SERVER"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-rust-uaf",
-      "x_craftedsignal_event_id": "brief-2026-09-rust-uaf",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-rust-uaf/",
-      "x_craftedsignal_activity_at": "2026-09-07T21:43:12.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -85557,52 +85379,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--e6312e62-d4df-5f53-ba2c-e6330c7a883f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T21:36:35.000Z",
-      "modified": "2026-09-07T21:36:35.000Z",
-      "name": "Authentication Bypass in 389 Directory Server via SELFDN ACI",
-      "description": "## Overview\n\nCVE-2026-76560 is an authentication bypass vulnerability within the 389 Directory Server. The flaw resides in the SELFDN ACI (Access Control Instruction) bind-rule evaluator, which governs access based on whether the bind DN matches a value within the directory entry. When an anonymous LDAP client provides an empty bind DN, the evaluator incorrectly matches this against an empty stored attribute value. \n\nThis logic error enables unauthenticated attackers to satisfy access control checks that are explicitly intended to be restricted to specific authenticated identities. If the directory contains entries with empty attributes targeted by a SELFDN-based ACI, an anonymous attacker can successfully perform unauthorized operations, including creating or modifying directory objects. This flaw bypasses fundamental authentication requirements, potentially leading to unauthorized data modification or administrative control over directory objects. Defenders should prioritize patching, as this vulnerability allows direct manipulation of directory contents without requiring any valid credentials.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated remote attackers to bypass security policies governing SELFDN-based access control. This can result in unauthorized modification or addition of directory entries, potentially impacting the integrity and availability of identity management services dependent on 389 Directory Server. \n\n## Recommendation\n\nPrioritize patching all instances of 389 Directory Server to the version containing the security update for CVE-2026-76560. Review existing ACI configurations to determine if SELFDN is currently in use, as environments relying on these rules for sensitive operations are at highest risk of unauthorized modifications. Monitor LDAP access logs for successful operations originating from unauthenticated (anonymous) bind requests that interact with entries typically restricted to authenticated users.\n",
-      "published": "2026-09-07T21:36:35.000Z",
-      "labels": [
-        "access-control",
-        "authentication-bypass",
-        "ldap"
-      ],
-      "object_refs": [
-        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--818a5812-0301-5006-9109-991feec4ac9a",
-        "vulnerability--488bbd1a-d0b6-5a13-acc9-6d52cbed11db"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-07-cve-2026-76560",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-07-cve-2026-76560/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76560"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-07-cve-2026-76560",
-      "x_craftedsignal_event_id": "brief-2026-09-07-cve-2026-76560",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-07-cve-2026-76560/",
-      "x_craftedsignal_activity_at": "2026-09-07T21:36:35.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--e65e0172-d574-59c9-96c1-a207721922ab",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T19:53:45.000Z",
@@ -92339,12 +92115,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--11dc247b-93c6-5922-ac78-dd2451c6fc71",
-      "name": "Node.js (applications utilizing insecure deepMerge logic)"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--1200c655-2bad-5c2c-959f-902c0c1a448f",
       "name": "ClipBucket (v5 through 5.5.3-#197)",
       "vendor": "ClipBucket"
@@ -96586,13 +96356,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--818a5812-0301-5006-9109-991feec4ac9a",
-      "name": "389 Directory Server",
-      "vendor": "389 Project"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--8209d73e-1452-59ba-96b1-5e4a7f62a1a8",
       "name": "Flatpak",
       "vendor": "Flatpak"
@@ -97202,12 +96965,6 @@
       "id": "software--916fc287-e9d4-5d8a-a1ea-47872768515b",
       "name": "CareCam CM2507 (v251211.1507)",
       "vendor": "CareCam"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--917f267a-6ec9-5178-8d6c-43ffba2c993b",
-      "name": "Linux Kernel"
     },
     {
       "type": "software",
@@ -98026,12 +97783,6 @@
       "id": "software--a8f5258a-010c-5428-8ae1-f1ba6e3fc46d",
       "name": "SurrealDB (\u003c 3.3.0)",
       "vendor": "SurrealDB"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--a916a10d-e641-583b-832e-e936bbf795b4",
-      "name": "Rust web server (custom implementation)"
     },
     {
       "type": "software",
@@ -105968,22 +105719,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-87824",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87824"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--488bbd1a-d0b6-5a13-acc9-6d52cbed11db",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-76560",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-76560",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76560"
         }
       ]
     },
