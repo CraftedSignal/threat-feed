@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--2817739b-faec-5b1f-9035-5e4d6dcd83b8",
+  "id": "bundle--f26560a6-5ad3-562e-b59e-2934a1733612",
   "objects": [
     {
       "type": "attack-pattern",
@@ -26437,7 +26437,7 @@
       "id": "relationship--42ba29b0-b852-5cd0-bc30-01dfc1da7416",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-10-30T11:41:41.000Z",
-      "modified": "2026-10-30T21:33:35.000Z",
+      "modified": "2026-12-06T12:55:28.000Z",
       "relationship_type": "uses",
       "source_ref": "report--2e1c2fdd-b2a5-5514-a54c-c892e78526a9",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -105946,7 +105946,7 @@
       "id": "report--2e1c2fdd-b2a5-5514-a54c-c892e78526a9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-10-30T11:41:41.000Z",
-      "modified": "2026-10-30T21:33:35.000Z",
+      "modified": "2026-12-06T12:55:28.000Z",
       "name": "Drupal Commerce Core: Access Bypass Vulnerability (CVE-2026-118539)",
       "description": "## Overview\n\nDrupal has identified a highly critical access bypass vulnerability, tracked as CVE-2026-118539, affecting the Commerce Core module. The vulnerability allows unauthenticated attackers to exploit insufficient protection on specific routes and entity fields. The Drupal security team has assigned this issue a risk score of 21/25, noting that it is being actively exploited in the wild.\n\n## Impact\n\nThe vulnerability poses a direct financial risk to vendors using the affected module. Exploitation may allow attackers to manipulate commerce-related data, including the checkout process and order states. Drupal specifically urges administrators to audit store orders for inconsistencies.\n\n## Recommendation\n\n- Upgrade the Drupal Commerce Core module to version 3.3.13 or 8.x-2.41 immediately.\n- Review all commerce transactions and order logs for unauthorized changes, inconsistencies, or anomalies that occurred prior to patching.\n- Audit Drupal instances for the presence of the vulnerable Commerce Core module versions if not already managed via centralized inventory.\n",
       "published": "2026-10-30T11:41:41.000Z",
@@ -105975,15 +105975,23 @@
         },
         {
           "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=EAA10149-D749-55C2-B434-0FB5BBC36FD9\u0026utm_source=rss\u0026utm_medium=rss"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.reddit.com/r/blueteamsec/comments/1xk5w8f/commerce_core_highly_critical_access_bypass/"
+        },
+        {
+          "source_name": "reference",
           "url": "https://www.securityweek.com/drupal-commerce-core-vulnerability-exploited-against-online-stores/"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-10-30-drupal-commerce-bypass",
       "x_craftedsignal_event_id": "brief-2026-10-30-drupal-commerce-bypass",
-      "x_craftedsignal_revision": 2,
+      "x_craftedsignal_revision": 3,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-10-drupal-commerce-bypass/",
-      "x_craftedsignal_activity_at": "2026-10-30T21:33:35.000Z",
+      "x_craftedsignal_activity_at": "2026-12-06T12:55:28.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
@@ -105992,6 +106000,7 @@
         "observed_at": "2026-10-30T15:43:17.000Z",
         "confidence": "high"
       },
+      "x_craftedsignal_cvss_max": 6.5,
       "x_craftedsignal_epss_max": 0.11185,
       "x_craftedsignal_kev_status": "false"
     },

@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-10-30-drupal-commerce-bypass
 event_id: brief-2026-10-30-drupal-commerce-bypass
-revision: 2
-activity_at: "2026-10-30T21:33:35Z"
+revision: 3
+activity_at: "2026-12-06T12:55:28Z"
 revision_history:
   - revision: 2
     at: "2026-10-30T21:33:35Z"
@@ -16,13 +16,28 @@ revision_history:
       - updates
     source_urls:
       - https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1105
+  - revision: 3
+    at: "2026-12-06T12:55:28Z"
+    checksum: sha256:a66075c982461469e5697edc58aa5638d6e46c34558f66e1bde6d3e07ccff6da
+    summary: poc_available
+    changed_fields:
+      - claim_state
+      - cve_verification
+      - cves
+      - has_poc
+      - lastmod
+      - poc_references
+      - priority_score
+      - references
+      - updates
+    source_urls:
+      - https://sploitus.com/exploit?id=EAA10149-D749-55C2-B434-0FB5BBC36FD9&utm_source=rss&utm_medium=rss
 title: 'Drupal Commerce Core: Access Bypass Vulnerability (CVE-2026-118539)'
 slug: 2026-10-drupal-commerce-bypass
 description: An unauthenticated access bypass vulnerability in the Drupal Commerce Core module is being actively exploited in the wild, leading to potential financial impact on affected e-commerce platforms.
 date: "2026-10-30T11:41:41Z"
-lastmod: "2026-10-30T21:33:03Z"
+lastmod: "2026-12-06T12:54:36Z"
 type: threat
-claim_state: <nil>
 types:
   - threat
 severities:
@@ -43,6 +58,9 @@ qa_status:
   validation_status: Needs environment-level verification of order anomalies.
 cpes:
   - cpe:2.3:a:drupal:commerce:*:*:*:*:*:drupal:*:*
+has_poc: true
+poc_references:
+  - https://sploitus.com/exploit?id=EAA10149-D749-55C2-B434-0FB5BBC36FD9&utm_source=rss&utm_medium=rss
 tags:
   - web-application-vulnerability
   - access-bypass
@@ -60,12 +78,21 @@ mitre_ttps:
     technique_name: Exploit Public-Facing Application
     evidence: The module doesn’t sufficiently protect certain routes and entity fields, leading to an access bypass that may financially impact the vendor.
     confidence_band: high
+cve_verification:
+  CVE-2026-118539:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-06T12:54:36.741546517Z
 cves:
   - id: CVE-2026-118539
+    cvss: 6.5
+    epss: 0.11185
     kev_status: "false"
 references:
   - https://www.securityweek.com/drupal-commerce-core-vulnerability-exploited-against-online-stores/
   - https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1105
+  - https://www.reddit.com/r/blueteamsec/comments/1xk5w8f/commerce_core_highly_critical_access_bypass/
+  - https://sploitus.com/exploit?id=EAA10149-D749-55C2-B434-0FB5BBC36FD9&utm_source=rss&utm_medium=rss
 action_plan:
   priority: immediate_escalation
   owners:
@@ -101,7 +128,16 @@ updates:
       - cccs
     source_urls:
       - https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1105
+  - at: "2026-12-06T12:54:36Z"
+    level: L2
+    summary: poc_available
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=EAA10149-D749-55C2-B434-0FB5BBC36FD9&utm_source=rss&utm_medium=rss
 ---
+
+## Overview
 
 Drupal has identified a highly critical access bypass vulnerability, tracked as CVE-2026-118539, affecting the Commerce Core module. The vulnerability allows unauthenticated attackers to exploit insufficient protection on specific routes and entity fields. The Drupal security team has assigned this issue a risk score of 21/25, noting that it is being actively exploited in the wild.
 
