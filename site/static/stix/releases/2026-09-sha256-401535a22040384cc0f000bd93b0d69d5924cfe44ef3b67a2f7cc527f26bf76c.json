@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--c58ef784-8c1f-5d4e-8622-9bd2bf5d5709",
+  "id": "bundle--4319eca1-78c6-50fe-8f5f-811e8df5edba",
   "objects": [
     {
       "type": "attack-pattern",
@@ -38565,17 +38565,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--feb9415f-004c-5a59-ba26-92d7ed2fecc6",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T19:33:01.000Z",
-      "modified": "2026-09-07T19:33:01.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--59f86b26-cd00-5070-89b4-8fd7cc5ac0e4",
-      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--febe68e3-ee03-5260-a772-1cfd7381df1f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -55649,50 +55638,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--59f86b26-cd00-5070-89b4-8fd7cc5ac0e4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T19:33:01.000Z",
-      "modified": "2026-09-07T19:33:01.000Z",
-      "name": "Multiple Vulnerabilities in SmarterTools SmarterMail",
-      "description": "## Overview\n\nSmarterTools has identified multiple vulnerabilities within SmarterMail that allow a remote, authenticated attacker to escalate privileges and access sensitive information. By exploiting these flaws, an attacker can bypass path restrictions, enabling directory traversal to access files outside of the intended mailbox directories. Furthermore, the vulnerabilities may allow for the unauthorized use of administrative API functions, theft of system administrator tokens, manipulation of permissions, and the extraction of cached authentication credentials. These issues pose a significant risk to the confidentiality and integrity of mail server environments. Defenders should prioritize identifying authenticated users performing unusual API requests or accessing non-standard file paths within the SmarterMail directory structure.\n\n## Impact\n\nSuccessful exploitation of these vulnerabilities allows an attacker to transition from a standard user account to a system-wide administrative context. This can lead to full compromise of the mail server, data exfiltration of all hosted mailboxes, and potential lateral movement into the underlying Windows Server environment. Organizations running SmarterMail in exposed or multi-tenant environments are at the highest risk of total account takeover and data breach.\n\n## Recommendation\n\n1. Review SmarterTools security bulletins to identify the specific patched version for your deployment of SmarterMail.\n2. Implement strict access control lists (ACLs) for the SmarterMail application directories to limit unauthorized file access.\n3. Monitor web server logs for high volumes of 403 Forbidden errors or requests containing suspicious path traversal patterns (e.g., ../) targeting the SmarterMail API endpoints.\n4. Perform an audit of administrative API tokens and rotate all system administrator credentials upon application of security updates.\n",
-      "published": "2026-09-07T19:33:01.000Z",
-      "labels": [
-        "path-traversal",
-        "vulnerability",
-        "webserver"
-      ],
-      "object_refs": [
-        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--14c3e43e-8e9a-5b28-9459-564e3d3915fc"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-07-smartermail-vulns",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-smartermail-vulns/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3212"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-07-smartermail-vulns",
-      "x_craftedsignal_event_id": "brief-2026-09-07-smartermail-vulns",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-smartermail-vulns/",
-      "x_craftedsignal_activity_at": "2026-09-07T19:33:01.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -92477,13 +92422,6 @@
       "id": "software--14b089ef-dd9f-5182-8029-ecff466cbe4a",
       "name": "BIND (9.11.0 - 9.18.50)",
       "vendor": "Internet Systems Consortium"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--14c3e43e-8e9a-5b28-9459-564e3d3915fc",
-      "name": "SmarterMail",
-      "vendor": "SmarterTools"
     },
     {
       "type": "software",
