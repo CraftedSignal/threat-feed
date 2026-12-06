@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--309c53c3-8e0b-56e1-9857-62cf535b783a",
+  "id": "bundle--40c9f431-f0f0-5de0-8fd0-b5d1054d7bca",
   "objects": [
     {
       "type": "attack-pattern",
@@ -8060,6 +8060,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--42c0d298-fac9-502c-9116-00243954910c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e77fc3f9-61c9-53c2-b0fa-f026c9884bbe",
+      "target_ref": "vulnerability--806e1378-26ec-5b06-9478-ab2e550b9a6e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--4346fa83-4450-5b74-bcf4-85c58e0998df",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -8254,6 +8265,17 @@
       "relationship_type": "has",
       "source_ref": "software--b04f8cd0-c861-544b-876d-792f53314218",
       "target_ref": "vulnerability--8090701a-3af8-54a6-849a-6295defce8af"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4577c319-4c15-551a-b7f6-527789119061",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T15:42:41.000Z",
+      "modified": "2026-12-06T15:42:41.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--5afa602a-ba0b-5709-b6d8-9a11b4637967",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -19177,6 +19199,17 @@
       "relationship_type": "has",
       "source_ref": "software--9ce5d1da-0868-5066-8213-3fc0b73d0882",
       "target_ref": "vulnerability--e748bab2-6c9b-5a0e-ab32-7377e1f9512b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b34972a7-69fe-59a0-9ac1-cc871044d169",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2da01cad-bbab-5ca0-b222-7b10ed9c7795",
+      "target_ref": "vulnerability--806e1378-26ec-5b06-9478-ab2e550b9a6e"
     },
     {
       "type": "relationship",
@@ -43803,6 +43836,52 @@
       },
       "x_craftedsignal_cvss_max": 9.8,
       "x_craftedsignal_epss_max": 0.01272,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5afa602a-ba0b-5709-b6d8-9a11b4637967",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-06T15:42:41.000Z",
+      "modified": "2026-12-06T15:42:41.000Z",
+      "name": "Pi-hole: SQL injection to remote code execution (CVE-2026-145797)",
+      "description": "## Overview\nPi-hole FTL version 6.8 and Pi-hole Core versions prior to 6.6 are vulnerable to a command injection vulnerability initiated via SQL injection. Authenticated administrators can leverage the files.gravity setting via the PATCH /api/config endpoint to inject a payload into sqlite3's edit() function. This flaw allows an authenticated administrator to execute arbitrary operating system commands as the pihole user.\n\n## Attack Chain\n1. Authenticated attacker sends a PATCH request to /api/config.\n2. Attacker sets a single-quoted payload within the files.gravity setting.\n3. Attacker triggers gravity.\n4. SQL injection occurs within the underlying sqlite3 process.\n5. The sqlite3 edit() function is called with the injected payload.\n6. Arbitrary OS commands are executed as the pihole user.\n\n## Impact\nSuccessful exploitation allows an authenticated administrator to execute arbitrary OS commands as the pihole user, potentially leading to full control over the Pi-hole application instance.\n\n## Recommendation\n- Upgrade Pi-hole FTL to version 6.9 or later.\n- Upgrade Pi-hole Core to version 6.6 or later.",
+      "published": "2026-12-06T15:42:41.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2da01cad-bbab-5ca0-b222-7b10ed9c7795",
+        "software--e77fc3f9-61c9-53c2-b0fa-f026c9884bbe",
+        "vulnerability--806e1378-26ec-5b06-9478-ab2e550b9a6e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-06-pi-hole-sqli-rce-cve-2026-145797",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-pi-hole-sqli-rce-cve-2026-145797/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145797"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145797"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-06-pi-hole-sqli-rce-cve-2026-145797",
+      "x_craftedsignal_event_id": "brief-2026-12-06-pi-hole-sqli-rce-cve-2026-145797",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-pi-hole-sqli-rce-cve-2026-145797/",
+      "x_craftedsignal_activity_at": "2026-12-06T15:42:41.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -79625,6 +79704,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--2da01cad-bbab-5ca0-b222-7b10ed9c7795",
+      "name": "pi-hole (\u003c 6.6)",
+      "vendor": "Pi-hole"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--2de8feec-7fed-571b-898f-2f58d7ce4e40",
       "name": "Linux kernel (\u003e= 5.0, \u003c 6.12.36)",
       "vendor": "Linux"
@@ -86482,6 +86568,13 @@
       "id": "software--e758653b-7c63-5e25-b66c-9ae10a22588b",
       "name": "Online Clothing Store (1.0)",
       "vendor": "SourceCodester"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--e77fc3f9-61c9-53c2-b0fa-f026c9884bbe",
+      "name": "FTL (6.8)",
+      "vendor": "Pi-hole"
     },
     {
       "type": "software",
@@ -96786,6 +96879,22 @@
           "source_name": "cve",
           "external_id": "CVE-2025-8489",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-8489"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--806e1378-26ec-5b06-9478-ab2e550b9a6e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-145797",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-145797",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145797"
         }
       ]
     },
