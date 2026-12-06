@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 12
-activity_at: "2026-12-04T20:07:12Z"
+revision: 13
+activity_at: "2026-12-06T11:32:43Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -135,11 +135,28 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 13
+    at: "2026-12-06T11:32:43Z"
+    checksum: sha256:aa438c0a658b2a0fe6f5484252271ee043c9fd9cd21706b819eda606fc164360
+    summary: added CVE-2021-24112
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - exploitation_evidence
+      - lastmod
+      - priority
+      - priority_score
+      - priority_signals
+      - references
+      - updates
+    source_urls:
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-04T20:06:26Z"
+lastmod: "2026-12-06T11:31:41Z"
 type: threat
 types:
   - threat
@@ -149,11 +166,14 @@ exploited: true
 exploitation_evidence:
   status: confirmed_active
   source_url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
-  observed_at: "2026-12-04T00:00:00Z"
+  observed_at: "2026-12-01T09:46:13Z"
   confidence: high
 cpes:
+  - cpe:2.3:a:microsoft:.net:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_core:*:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:365_apps:-:*:*:*:enterprise:*:x64:*
   - cpe:2.3:a:microsoft:365_copilot:*:*:*:*:*:android:*:*
+  - cpe:2.3:a:microsoft:azure_api_management:-:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:configuration_manager_2503:-:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:configuration_manager_2509:-:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:configuration_manager_2603:-:*:*:*:*:*:*:*
@@ -169,6 +189,7 @@ cpes:
   - cpe:2.3:a:microsoft:office_2021:-:*:*:*:ltsc:macos:-:*
   - cpe:2.3:a:microsoft:office_2024:-:*:*:*:ltsc:-:x64:*
   - cpe:2.3:a:microsoft:office_2024:-:*:*:*:ltsc:macos:-:*
+  - cpe:2.3:a:microsoft:visual_studio_2019:-:*:*:*:*:macos:*:*
   - cpe:2.3:a:microsoft:visual_studio_code:*:*:*:*:*:*:*:*
   - cpe:2.3:o:microsoft:windows_10_1607:*:*:*:*:*:*:x64:*
   - cpe:2.3:o:microsoft:windows_10_1809:*:*:*:*:*:*:x64:*
@@ -192,55 +213,59 @@ cve_verification:
   CVE-2020-17141:
     status: verified
     source: nvd
-    checked_at: 2026-12-04T06:21:36.568187356Z
+    checked_at: 2026-12-06T11:31:37.544900181Z
+  CVE-2021-24112:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-06T11:31:38.202753183Z
   CVE-2023-35373:
     status: verified
     source: nvd
-    checked_at: 2026-12-03T18:23:59.045247772Z
+    checked_at: 2026-12-06T11:31:38.47344221Z
   CVE-2026-69370:
     status: verified
     source: nvd
-    checked_at: 2026-12-03T20:24:42.6751334Z
+    checked_at: 2026-12-06T11:31:40.11825423Z
   CVE-2026-69515:
     status: verified
-    source: nvd
-    checked_at: 2026-12-04T01:50:55.818643454Z
+    source: cve_program
+    checked_at: 2026-12-06T11:31:40.401444827Z
   CVE-2026-70049:
     status: verified
-    source: nvd
-    checked_at: 2026-12-03T20:24:44.709745142Z
+    source: cve_program
+    checked_at: 2026-12-06T11:31:40.598731034Z
   CVE-2026-78439:
     status: verified
-    source: nvd
-    checked_at: 2026-12-03T20:24:36.787435111Z
+    source: cve_program
+    checked_at: 2026-12-06T11:31:40.795277592Z
   CVE-2026-81955:
     status: verified
-    source: nvd
-    checked_at: 2026-12-03T20:24:38.775273074Z
+    source: cve_program
+    checked_at: 2026-12-06T11:31:40.991247229Z
   CVE-2026-102232:
     status: verified
     source: nvd
-    checked_at: 2026-12-03T20:24:40.882025204Z
+    checked_at: 2026-12-06T11:31:38.702262768Z
   CVE-2026-106473:
     status: verified
     source: nvd
-    checked_at: 2026-12-03T18:23:59.289552667Z
+    checked_at: 2026-12-06T11:31:38.956951924Z
   CVE-2026-109480:
     status: verified
     source: nvd
-    checked_at: 2026-12-03T20:36:28.804290476Z
+    checked_at: 2026-12-06T11:31:39.180647561Z
   CVE-2026-118743:
     status: verified
     source: nvd
-    checked_at: 2026-12-04T01:51:01.600322289Z
+    checked_at: 2026-12-06T11:31:39.405948779Z
   CVE-2026-133300:
     status: verified
     source: nvd
-    checked_at: 2026-12-04T01:50:58.723060486Z
+    checked_at: 2026-12-06T11:31:39.625744586Z
   CVE-2026-139934:
     status: verified
     source: nvd
-    checked_at: 2026-12-04T01:51:04.559437629Z
+    checked_at: 2026-12-06T11:31:39.900222523Z
 cves:
   - id: CVE-2023-35373
     product: Mono
@@ -250,6 +275,7 @@ cves:
   - id: CVE-2026-106473
     product: Azure Data Explorer plugin (< 8.0.0)
     cvss: 7.7
+    epss: 0.00369
     kev_status: "false"
   - id: CVE-2026-78439
     product: 365 Copilot
@@ -264,12 +290,12 @@ cves:
   - id: CVE-2026-102232
     product: Visual Studio Code
     cvss: 7
-    epss: 0.00342
+    epss: 0.00335
     kev_status: "false"
   - id: CVE-2026-69370
     product: Visual Studio Code
     cvss: 8.8
-    epss: 0.00877
+    epss: 0.00859
     kev_status: "false"
   - id: CVE-2026-70049
     product: Configuration Manager
@@ -288,14 +314,17 @@ cves:
   - id: CVE-2026-133300
     product: Azure Center for SAP Solutions
     cvss: 10
+    epss: 0.01499
     kev_status: "false"
   - id: CVE-2026-118743
     product: Copilot
     cvss: 9.6
+    epss: 0.01145
     kev_status: "false"
   - id: CVE-2026-139934
     product: Azure API Management
     cvss: 9.8
+    epss: 0.02769
     kev: true
     kev_status: "true"
   - id: CVE-2020-17141
@@ -303,16 +332,13 @@ cves:
     cvss: 8.4
     epss: 0.06633
     kev_status: "false"
+  - id: CVE-2021-24112
+    cvss: 8.1
+    epss: 0.0376
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2020-17141
+  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112
 updates:
-  - at: "2026-12-04T01:50:58Z"
-    level: L2
-    summary: added CVE-2026-133300
-    sources:
-      - msrc
-    source_urls:
-      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300
   - at: "2026-12-04T01:51:01Z"
     level: L2
     summary: added CVE-2026-118743, CVE-2026-139934
@@ -335,6 +361,13 @@ updates:
       - cisa-kev
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - at: "2026-12-06T11:31:41Z"
+    level: L2
+    summary: added CVE-2021-24112
+    sources:
+      - msrc
+    source_urls:
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112
 ---
 
 ## Overview

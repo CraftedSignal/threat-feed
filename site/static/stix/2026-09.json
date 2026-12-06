@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--73e0e44d-3dfa-5d6d-b17d-fdb4f9b4dc9b",
+  "id": "bundle--b20459de-c7b9-5a40-afe6-a19079280fb8",
   "objects": [
     {
       "type": "attack-pattern",
@@ -9146,17 +9146,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--23ffd198-cf74-5dfc-9a10-2d975f593e37",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--a075b828-60bb-5ae3-8399-c52bbd2fb52d",
-      "target_ref": "vulnerability--6797b349-40e9-52aa-bfde-3fa4c186c132"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--24079932-250e-519c-a997-0d345ebe0077",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-25T19:24:06.000Z",
@@ -9340,17 +9329,6 @@
       "relationship_type": "has",
       "source_ref": "software--1caa7e19-ff3e-5ec7-a217-41fad325f6c0",
       "target_ref": "vulnerability--1dc4531c-2b58-5dc5-a054-df2de1a801d6"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--251a3d02-4dcf-5a8f-98d9-1478cdb7e3ce",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T10:51:54.000Z",
-      "modified": "2026-09-07T10:51:54.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--c2e5666c-c0c1-58b2-9a47-c2827ab95a16",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -20652,17 +20630,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--7a36b08a-e0cb-5d48-844b-a5d39e71f13e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T10:45:42.000Z",
-      "modified": "2026-09-07T10:45:42.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--59192f49-3531-56ba-812f-918ab31ee32b",
-      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--7a3cc1b8-0f0c-5fb9-8bbf-78f6927290d1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -22980,17 +22947,6 @@
       "relationship_type": "has",
       "source_ref": "software--a04ea37f-8d4c-5d1e-8a92-8dad83b921e4",
       "target_ref": "vulnerability--f2851e6d-1157-5eca-bd9e-767aa6b43fbb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--8a8800c2-3742-5eeb-a6db-4ac8fc2779b3",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T10:45:42.000Z",
-      "modified": "2026-09-07T10:45:42.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--59192f49-3531-56ba-812f-918ab31ee32b",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -56597,52 +56553,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--59192f49-3531-56ba-812f-918ab31ee32b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T10:45:42.000Z",
-      "modified": "2026-09-07T10:45:42.000Z",
-      "name": "Multiple Vulnerabilities in Netgate pfSense Plus and CE",
-      "description": "## Overview\n\nNetgate has disclosed multiple security vulnerabilities affecting both pfSense Plus and pfSense Community Edition (CE). These flaws enable unauthenticated or authenticated remote attackers to achieve arbitrary code execution on the firewall appliance or carry out cross-site scripting (XSS) attacks. Given that pfSense appliances typically reside at the network edge, successful exploitation provides an attacker with a foothold into internal networks, the ability to intercept traffic, or the capability to pivot into private segments. Organizations running affected versions of pfSense are at high risk, as compromised firewalls can be used to facilitate persistent access, exfiltration of sensitive configuration data, or complete denial of service. Defenders should prioritize patching, as these vulnerabilities threaten the integrity of the entire perimeter security stack.\n\n## Impact\n\nSuccessful exploitation of these vulnerabilities can lead to full system compromise of the firewall, unauthorized access to network traffic, and potential lateral movement into protected internal infrastructure. The severity is compounded by the critical role pfSense plays as a gateway, with potential for widespread impact across enterprise or remote-work networks using these appliances as VPN concentrators or perimeter routers.\n\n## Recommendation\n\n- Monitor the Netgate official website for the release of security patches addressing these vulnerabilities and apply them to all appliances immediately upon availability.\n- Restrict access to the pfSense WebConfigurator interface to trusted management networks only, rather than the WAN or untrusted interfaces.\n- Review current firewall logs for unusual management interface access patterns or successful logins from unexpected source IP addresses.\n- Ensure administrative credentials for the WebConfigurator are unique and protected by multi-factor authentication where supported.\n",
-      "published": "2026-09-07T10:45:42.000Z",
-      "labels": [
-        "firewall",
-        "network-security",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--411fde41-9060-5d53-b146-87fd8a4c8b49",
-        "software--86209379-cf3e-5de0-9627-bc5d16ad39fc"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-07-pfsense-vulnerabilities",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-pfsense-vulnerabilities/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0961"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-07-pfsense-vulnerabilities",
-      "x_craftedsignal_event_id": "brief-2026-09-07-pfsense-vulnerabilities",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-pfsense-vulnerabilities/",
-      "x_craftedsignal_activity_at": "2026-09-07T10:45:42.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--59423893-06c2-572c-b850-31966315b366",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T19:08:56.000Z",
@@ -79043,51 +78953,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--c2e5666c-c0c1-58b2-9a47-c2827ab95a16",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-07T10:51:54.000Z",
-      "modified": "2026-09-07T10:51:54.000Z",
-      "name": "Authentication Bypass in SourceCodester Simple Traffic Offense System",
-      "description": "## Overview\n\nCVE-2026-86292 is an authentication bypass vulnerability affecting SourceCodester Simple Traffic Offense System version 1.0. The vulnerability resides within the User Creation component in the 'saveuser.php' file. An unauthenticated, remote attacker can exploit this flaw by manipulating the 'position' argument during the user creation process. Because the application fails to properly validate the user's session or authentication status before processing these requests, an attacker can illicitly create or manipulate user accounts. Publicly available exploit code for this vulnerability increases the risk of exploitation by opportunistic threat actors. Organizations utilizing this software should prioritize removing the application or ensuring it is isolated from the internet, as no patch or update has been identified.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated remote attackers to bypass application-level security controls to create or modify user accounts. This grants unauthorized access to the application's administrative or management functions, potentially leading to the compromise of sensitive traffic offense data, unauthorized data exfiltration, or complete system takeover.\n\n## Recommendation\n\n* Identify all deployments of SourceCodester Simple Traffic Offense System 1.0 within the environment.\n* Restrict network access to the 'saveuser.php' endpoint to trusted internal networks only.\n* Monitor web server access logs for anomalous POST requests directed at 'saveuser.php' containing the 'position' parameter.\n* Given the lack of vendor patches, decommission or isolate affected systems until a security update is released.\n",
-      "published": "2026-09-07T10:51:54.000Z",
-      "labels": [
-        "authentication-bypass",
-        "web-vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--a075b828-60bb-5ae3-8399-c52bbd2fb52d",
-        "vulnerability--6797b349-40e9-52aa-bfde-3fa4c186c132"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-cve-2026-86292",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-86292/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86292"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-cve-2026-86292",
-      "x_craftedsignal_event_id": "brief-2026-09-cve-2026-86292",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-86292/",
-      "x_craftedsignal_activity_at": "2026-09-07T10:51:54.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.3,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--c3284831-5462-585d-a418-09b1416b0c49",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-15T17:46:17.000Z",
@@ -95982,13 +95847,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--411fde41-9060-5d53-b146-87fd8a4c8b49",
-      "name": "pfSense Plus",
-      "vendor": "Netgate"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--4196e63f-10b7-51a5-b10b-ac73a4533089",
       "name": "Restaurant-Management-System",
       "vendor": "AdithyaYelloju"
@@ -98723,13 +98581,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--86209379-cf3e-5de0-9627-bc5d16ad39fc",
-      "name": "pfSense CE",
-      "vendor": "Netgate"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--865a67f2-d95c-5dac-bb11-268636f3521b",
       "name": "Microsoft.WindowsDesktop.App.Runtime.win-arm64 (\u003e= 10.0.0, \u003c= 10.0.9)",
       "vendor": "Microsoft"
@@ -99697,13 +99548,6 @@
       "id": "software--a05c2b42-00c4-594b-894a-2549880747b9",
       "name": "DAP-1360 (\u003c= 6.14)",
       "vendor": "D-Link"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--a075b828-60bb-5ae3-8399-c52bbd2fb52d",
-      "name": "Simple Traffic Offense System (1.0)",
-      "vendor": "SourceCodester"
     },
     {
       "type": "software",
@@ -110099,22 +109943,6 @@
           "source_name": "cve",
           "external_id": "CVE-2025-50505",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-50505"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--6797b349-40e9-52aa-bfde-3fa4c186c132",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-86292",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-86292",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86292"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--c99813b7-5c9e-59c4-a047-23a9f7f47d22",
+  "id": "bundle--68eba57b-95bd-528d-8d73-a3e0956f1ac1",
   "objects": [
     {
       "type": "attack-pattern",
@@ -75917,17 +75917,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--9c76ca6b-e89d-5deb-8fda-79a1e7ff6fd5",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--8d495a01-96ae-58bd-9fa5-447ac6322bc9",
-      "target_ref": "vulnerability--f9ed3ec3-e46a-5f4f-b8bb-90413cf4b068"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--9c791c59-630a-524a-afec-8fc49481cc3f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -77277,17 +77266,6 @@
       "relationship_type": "has",
       "source_ref": "software--43844409-0d1c-585c-a302-0e99a92edb42",
       "target_ref": "vulnerability--40bd2bad-9b07-5868-9489-53498a70a6d2"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--9f02f2ba-3728-5f71-9778-fedd43a35532",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-06T11:05:21.000Z",
-      "modified": "2026-11-06T11:05:21.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--c5599197-e74b-5cf8-af00-1ed801984569",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -85373,17 +85351,6 @@
       "relationship_type": "has",
       "source_ref": "software--94b3c934-2695-59d0-a6d6-d27b9121a689",
       "target_ref": "vulnerability--a32a8280-3c63-5558-ac38-716d36ed7f3e"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--afba9bff-1836-5200-a5e2-511920b7f479",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-06T11:17:20.000Z",
-      "modified": "2026-11-08T01:16:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--6566404b-0b6c-594b-b2f5-128ac13bd99e",
-      "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
     },
     {
       "type": "relationship",
@@ -95603,17 +95570,6 @@
       "relationship_type": "uses",
       "source_ref": "report--e6c91b2e-cd24-5015-b08d-1535a2c64a3e",
       "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--c61e36a7-ceee-599d-a3de-7b62c5bff17f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--d21b7f7a-72f2-585c-8436-e99ea670089b",
-      "target_ref": "vulnerability--f9ed3ec3-e46a-5f4f-b8bb-90413cf4b068"
     },
     {
       "type": "relationship",
@@ -113247,17 +113203,6 @@
       "relationship_type": "has",
       "source_ref": "software--1421b34a-115c-59c8-9faa-29d8f93f9496",
       "target_ref": "vulnerability--35a685b8-94cc-5a51-a84c-8d385a0b81bf"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--ee11c8ad-dfd7-5e91-aa1f-b891ac210cde",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--1e0d414a-b648-531e-b67f-26c6ca6d3bdc",
-      "target_ref": "vulnerability--b93f541d-75d2-5204-ba2e-68c91a23b430"
     },
     {
       "type": "relationship",
@@ -187648,7 +187593,7 @@
       "id": "report--497f74e3-a139-5408-8e8e-2928517f4074",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:46:13.000Z",
-      "modified": "2026-12-04T20:07:12.000Z",
+      "modified": "2026-12-06T11:32:43.000Z",
       "name": "Microsoft Security Updates - December 2026",
       "description": "## Overview\n\nThis roundup covers 13 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. None are reported as actively exploited at the time of release. The issues affect 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure Portal, Configuration Manager, Copilot, Exchange Server, Mono, Profile Data Roaming Service, Visual Studio Code.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2023-35373](#cve-2023-35373) | Mono | Medium | 5.3 | 0.80% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373) (authoritative) |\n| [CVE-2026-106473](#cve-2026-106473) | Azure Data Explorer plugin (\u003c 8.0.0) | High | 7.7 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-106473) (authoritative) |\n| [CVE-2026-78439](#cve-2026-78439) | 365 Copilot | High | 8.8 | 0.76% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-78439) (authoritative) |\n| [CVE-2026-81955](#cve-2026-81955) | 365 Apps | High | 8.8 | 0.84% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-81955) (authoritative) |\n| [CVE-2026-102232](#cve-2026-102232) | Visual Studio Code | High | 7.0 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-102232) (authoritative) |\n| [CVE-2026-69370](#cve-2026-69370) | Visual Studio Code | High | 8.8 | 0.88% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69370) (authoritative) |\n| [CVE-2026-70049](#cve-2026-70049) | Configuration Manager | High | 8.0 | 2.66% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70049) (authoritative) |\n| [CVE-2026-109480](#cve-2026-109480) | Profile Data Roaming Service | Critical | 9.6 | 1.07% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109480) (authoritative) |\n| [CVE-2026-69515](#cve-2026-69515) | Azure Portal | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515) (authoritative) |\n| [CVE-2026-133300](#cve-2026-133300) | Azure Center for SAP Solutions | Critical | 10.0 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300) (authoritative) |\n| [CVE-2026-118743](#cve-2026-118743) | Copilot | Critical | 9.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743) (authoritative) |\n| [CVE-2026-139934](#cve-2026-139934) | Azure API Management | Critical | 9.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934) (authoritative) |\n| [CVE-2020-17141](#cve-2020-17141) | Exchange Server (2016 CU17, 2016 CU18, 2019 CU6, 2019 CU7) | High | 8.4 | 6.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-17141) (authoritative) |\n\n\n## By product\n\n- **Visual Studio Code**: [CVE-2026-102232](#cve-2026-102232), [CVE-2026-69370](#cve-2026-69370)\n\n## Recommendation\n\nReview affected products and apply Microsoft's December 2026 security updates.\n\n## CVE-2023-35373\n\nCVE-2023-35373 describes a spoofing vulnerability in Microsoft's implementation of Mono related to Authenticode signature validation. An attacker could exploit this issue to bypass security features that rely on the integrity of Authenticode signatures.\n\nAffected products:\n- Mono\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373\n\n## CVE-2026-106473\n\nThe Azure Data Explorer plugin is vulnerable to server-side request forgery (SSRF) due to improper validation of the cluster URL. An authenticated user with query access can manipulate the cluster URL in a resource request, forcing the plugin to send internal requests and sensitive Azure access tokens to an attacker-controlled host.\n\nAffected products:\n- Azure Data Explorer plugin (\u003c 8.0.0)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-106473\n\n## CVE-2026-78439\n\nCVE-2026-78439 is a stack-based buffer overflow vulnerability in the Microsoft Graphics Component. An unauthorized remote attacker could leverage this flaw to execute arbitrary code on affected versions of Microsoft 365 and Office software running on macOS or Android platforms.\n\nAffected products:\n- 365 Copilot\n- Microsoft 365\n- Office 2021\n- Office 2024\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-78439\n\n## CVE-2026-81955\n\nCVE-2026-81955 describes a heap-based buffer overflow vulnerability within the Microsoft Graphics Component. This flaw allows an unauthorized attacker to achieve remote code execution over a network. The vulnerability impacts a wide range of current and legacy Microsoft Office versions and Windows operating systems.\n\nAffected products:\n- 365 Apps\n- Microsoft 365\n- Office 2016\n- Office 2019\n- Office 2021\n- Office 2024\n- Windows 10\n- Windows 11\n- Windows Server 2012\n- Windows Server 2016\n- Windows Server 2019\n- Windows Server 2022\n- Windows Server 2025\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-81955\n\n## CVE-2026-102232\n\nAn incorrect authorization vulnerability exists in Visual Studio Code that permits a local unauthorized attacker to bypass security features.\n\nAffected products:\n- Visual Studio Code\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-102232\n\n## CVE-2026-69370\n\nCVE-2026-69370 is a command injection vulnerability in Visual Studio Code that allows an unauthorized attacker to execute arbitrary code over a network. The vulnerability exists due to improper neutralization of special elements used in commands, potentially allowing remote code execution if an attacker can leverage the flaw.\n\nAffected products:\n- Visual Studio Code\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-69370\n\n## CVE-2026-70049\n\nCVE-2026-70049 describes an SQL injection vulnerability in Microsoft Configuration Manager that allows an authorized attacker on an adjacent network to achieve privilege escalation.\n\nAffected products:\n- Configuration Manager\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-70049\n\n## CVE-2026-109480\n\nCVE-2026-109480 is a Server-Side Request Forgery (SSRF) vulnerability in the Microsoft Profile Data Roaming Service (PDRS). An authorized attacker can leverage this vulnerability to perform unauthorized requests, potentially leading to privilege escalation over a network.\n\nAffected products:\n- Profile Data Roaming Service\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-109480\n\n## CVE-2026-69515\n\nCVE-2026-69515 is an elevation of privilege vulnerability in Azure Portal caused by improper input validation, allowing an authorized attacker to escalate their privileges over a network.\n\nAffected products:\n- Azure Portal\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515\n\n## CVE-2026-133300\n\nMicrosoft has disclosed a Remote Code Execution (RCE) vulnerability in Azure Center for SAP Solutions (CVE-2026-133300) resulting from incorrect authorization. An unauthorized attacker could leverage this flaw to execute arbitrary code over a network environment.\n\nAffected products:\n- Azure Center for SAP Solutions\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300\n\n## CVE-2026-118743\n\nMicrosoft Copilot contains a server-side request forgery (SSRF) vulnerability that allows an authorized attacker to achieve privilege escalation over a network.\n\nAffected products:\n- Copilot\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743\n\n## CVE-2026-139934\n\nMicrosoft has identified an elevation of privilege vulnerability in Azure API Management due to incorrect authorization checks. An unauthorized, remote attacker could exploit this flaw over the network to gain elevated privileges within the service environment.\n\nAffected products:\n- Azure API Management\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934\n\n## CVE-2020-17141\n\nCVE-2020-17141 is a remote code execution vulnerability in Microsoft Exchange Server. It affects specific cumulative updates of Exchange Server 2016 and 2019, potentially allowing an authenticated attacker to execute arbitrary code on the server.\n\nAffected products:\n- Exchange Server (2016 CU17, 2016 CU18, 2019 CU6, 2019 CU7)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2020-17141",
       "published": "2026-12-01T09:46:13.000Z",
@@ -187666,6 +187611,7 @@
         "vulnerability--6ebb2fba-019d-59d7-a764-818d82de0967",
         "vulnerability--8156e404-0175-53bc-bca9-dea68bd7e86e",
         "vulnerability--8ea5a7fc-6f19-50df-87f0-7bdc45734d37",
+        "vulnerability--b4fd7fbc-754a-506f-b6e0-be25f36e6d06",
         "vulnerability--bd1c2441-c2b1-5ffd-ac15-e1ddb3f21b51",
         "vulnerability--cd45a688-d1e9-551b-a60d-c87d2acd7bab",
         "vulnerability--e868b757-3fb7-59c4-9ab8-822edac13acf",
@@ -187679,21 +187625,21 @@
         },
         {
           "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-17141"
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-microsoft-security-updates",
       "x_craftedsignal_event_id": "brief-2026-12-microsoft-security-updates",
-      "x_craftedsignal_revision": 12,
+      "x_craftedsignal_revision": 13,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-microsoft-security-updates/",
-      "x_craftedsignal_activity_at": "2026-12-04T20:07:12.000Z",
+      "x_craftedsignal_activity_at": "2026-12-06T11:32:43.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
         "status": "confirmed_active",
         "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-        "observed_at": "2026-12-04T00:00:00.000Z",
+        "observed_at": "2026-12-01T09:46:13.000Z",
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 10,
@@ -212134,78 +212080,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--6566404b-0b6c-594b-b2f5-128ac13bd99e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-06T11:17:20.000Z",
-      "modified": "2026-11-08T01:16:47.000Z",
-      "name": "Microsoft Windows Paint: Remote code execution (CVE-2026-83844)",
-      "description": "## Overview\nA vulnerability (CVE-2026-83844) exists in Microsoft Windows Paint, rated with a risk score of 8.1. An attacker can exploit this flaw by enticing a user to open a specially crafted image file within the application. Successful exploitation permits the execution of arbitrary commands, enabling unauthorized access, data manipulation, or the installation of malicious software. No active exploitation has been reported as of the date of the advisory.\n\n## Impact\nSuccessful exploitation allows an attacker to gain control over the affected system, enabling the viewing, modification, or deletion of data and the execution of arbitrary programs.\n\n## Recommendation\n- Update Microsoft Windows Paint to version 11.2609.401.0 or later via the Microsoft Store or standard Windows update channels.\n- If the application version is unknown, conduct an inventory of installed software versions to identify systems requiring updates.\n",
-      "published": "2026-11-06T11:17:20.000Z",
-      "labels": [
-        "rce",
-        "vulnerability",
-        "windows"
-      ],
-      "object_refs": [
-        "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--8d495a01-96ae-58bd-9fa5-447ac6322bc9",
-        "software--d21b7f7a-72f2-585c-8436-e99ea670089b",
-        "vulnerability--f9ed3ec3-e46a-5f4f-b8bb-90413cf4b068"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-06-windows-paint-rce",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-windows-paint-rce/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://getrff.com/blog/windows-paint-cve-2026-83844-store-fix-missing/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83844"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83844"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://pwn.watch/i/microsoft-paint-rce-cve-2026-83844-store-fix-nov-2026"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=CDE61D1E-0968-57F8-AEB6-CFE5CFEB3EBB\u0026utm_source=rss\u0026utm_medium=rss"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-83844"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-microsoft-windows-paint-met-risico-op-misbruik"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-06-windows-paint-rce",
-      "x_craftedsignal_event_id": "brief-2026-11-06-windows-paint-rce",
-      "x_craftedsignal_revision": 5,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-windows-paint-rce/",
-      "x_craftedsignal_activity_at": "2026-11-08T01:16:47.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7,
-      "x_craftedsignal_epss_max": 0.00734,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--656966e6-a06d-5944-8827-570edc15c6fe",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:53:11.000Z",
@@ -212718,46 +212592,6 @@
       },
       "x_craftedsignal_cvss_max": 7.2,
       "x_craftedsignal_epss_max": 0.01041,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--66028b21-e695-5a60-8aa0-54acc8a1c42f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-06T11:05:36.000Z",
-      "modified": "2026-11-06T11:05:36.000Z",
-      "name": "CTX Feed: PHP code injection in Product Feed Manager for WooCommerce (CVE-2026-87964)",
-      "description": "The Product Feed Manager for WooCommerce (CTX Feed) plugin for WordPress is vulnerable to PHP Code Injection in all versions up to, and including, 8.0.26. The `feedConfigCustom2` parameter is insufficiently sanitized, allowing malicious input to be stored via `update_option()`. During feed generation, the `Custom2Template::evaluate_return()` method passes these template expressions directly to PHP's `eval()` function. Authenticated users with Shop Manager-level access and above can leverage this to execute arbitrary PHP code, leading to privilege escalation, remote code execution, and site takeover. The `ctxfeed_custom2_eval_enabled` option defaults to `true`, allowing exploitation without additional configuration.\n",
-      "published": "2026-11-06T11:05:36.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "vulnerability--afb490c3-dbd2-52eb-89b2-1fd856b10a6f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-06-ctx-feed-php-injection",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-ctx-feed-php-injection/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87964"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-06-ctx-feed-php-injection",
-      "x_craftedsignal_event_id": "brief-2026-11-06-ctx-feed-php-injection",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-ctx-feed-php-injection/",
-      "x_craftedsignal_activity_at": "2026-11-06T11:05:36.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.2,
-      "x_craftedsignal_epss_max": 0.0137,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -296231,46 +296065,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--c3cb1686-e48a-578e-ac7a-95591956af2e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-06T11:05:42.000Z",
-      "modified": "2026-11-06T11:05:42.000Z",
-      "name": "ag-psd: Denial of Service via malicious PSD parsing (CVE-2026-63501)",
-      "description": "The ag-psd JavaScript library, prior to version 31.0.3, contains vulnerabilities that can lead to process memory exhaustion and denial of service. \n\nThe issue stems from a mismatch where `readPsd()` accepts a `totalMemoryLimit`, but `decodeLayerImageData` expects a `memoryLimit` property, causing an undefined limit to be passed to `createImageDataBitDepth`. Attackers can use this to trigger allocations exceeding configured limits via layer dimensions. Furthermore, `inflateSync` performs ZIP-encoded channel data decompression without an output-size cap. \n\nNote: While the advisory states the vulnerability is fixed in 31.0.1, it also references version 31.0.3 regarding the scope of the affected library.\n",
-      "published": "2026-11-06T11:05:42.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "vulnerability--b1b49808-f7f0-52bb-9e27-b8ed3cfa8d9e"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-06-ag-psd-dos",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-03-ag-psd-dos/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63501"
-        }
-      ],
-      "confidence": 40,
-      "x_craftedsignal_brief_id": "brief-2026-11-06-ag-psd-dos",
-      "x_craftedsignal_event_id": "brief-2026-11-06-ag-psd-dos",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-03-ag-psd-dos/",
-      "x_craftedsignal_activity_at": "2026-11-06T11:05:42.000Z",
-      "x_craftedsignal_severity": "low",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_epss_max": 0.0051,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--c3e81dac-57cd-5e12-872d-c408ca92c90f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-09T15:51:14.000Z",
@@ -298028,53 +297822,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--c5599197-e74b-5cf8-af00-1ed801984569",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-06T11:05:21.000Z",
-      "modified": "2026-11-06T11:05:21.000Z",
-      "name": "Graphina - Charts and Graphs For Elementor: Stored Cross-Site Scripting (CVE-2026-110291)",
-      "description": "## Overview\nThe Graphina - Charts and Graphs For Elementor plugin for WordPress contains a stored cross-site scripting (XSS) vulnerability in versions 3.1.13 and earlier. The flaw resides in the handling of the 'iq_tree_chart_node_font_family' parameter and other text controls serialized into 'chart_data['settings']'. Insufficient input sanitization allows malicious payloads to persist in the database. Elementor's 'Utils::kses_post_deep()' function fails to sanitize these inputs because the payloads can be crafted to avoid disallowed HTML tags while including event handlers.\n\n## Impact\nSuccessful exploitation allows unauthenticated attackers to inject malicious scripts into WordPress pages. These scripts execute in the browser of any user who accesses the compromised page, potentially leading to unauthorized actions, session hijacking, or credential theft.\n\n## Recommendation\n- Update the Graphina - Charts and Graphs For Elementor plugin to the version containing the security fix (if available) or disable the plugin if no patch is available.\n- Implement a Web Application Firewall (WAF) to block requests containing suspicious event-handler attributes (e.g., 'onmouseover', 'onerror') within POST parameters targeted at the WordPress REST API or administrative endpoints.\n- Audit existing chart data records for injected JavaScript payloads in the 'settings' column.\n",
-      "published": "2026-11-06T11:05:21.000Z",
-      "labels": [
-        "plugin",
-        "vulnerability",
-        "wordpress",
-        "xss"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--1e0d414a-b648-531e-b67f-26c6ca6d3bdc",
-        "vulnerability--b93f541d-75d2-5204-ba2e-68c91a23b430"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-06-graphina-xss",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-graphina-xss/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110291"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-06-graphina-xss",
-      "x_craftedsignal_event_id": "brief-2026-11-06-graphina-xss",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-graphina-xss/",
-      "x_craftedsignal_activity_at": "2026-11-06T11:05:21.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.2,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -355930,13 +355677,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--1e0d414a-b648-531e-b67f-26c6ca6d3bdc",
-      "name": "Graphina – Charts and Graphs For Elementor (\u003c= 3.1.13)",
-      "vendor": "Graphina"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--1e2f9f00-b124-5d23-a3cd-66f44a6ec754",
       "name": "dnsdist",
       "vendor": "PowerDNS"
@@ -371817,13 +371557,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--8d495a01-96ae-58bd-9fa5-447ac6322bc9",
-      "name": "Paint (\u003c 11.2609.401.0)",
-      "vendor": "Microsoft"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--8d50df48-3f36-55ba-80fc-03d6b143b925",
       "name": "Google Chrome Helper"
     },
@@ -381824,13 +381557,6 @@
       "id": "software--d1fe38b0-e08b-5ee0-a46e-77166a1c66d2",
       "name": "Linux Kernel (\u003e= 6.2, \u003c 6.6.158)",
       "vendor": "Linux"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--d21b7f7a-72f2-585c-8436-e99ea670089b",
-      "name": "Microsoft Paint (\u003c 11.2609.401.0)",
-      "vendor": "Microsoft"
     },
     {
       "type": "software",
@@ -444513,22 +444239,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--afb490c3-dbd2-52eb-89b2-1fd856b10a6f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-87964",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-87964",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87964"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--afbd2e25-e865-51a9-868e-7681490a9a82",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -445227,22 +444937,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-87125",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87125"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--b1b49808-f7f0-52bb-9e27-b8ed3cfa8d9e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-63501",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-63501",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63501"
         }
       ]
     },
@@ -446171,6 +445865,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-135270",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135270"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--b4fd7fbc-754a-506f-b6e0-be25f36e6d06",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2021-24112",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2021-24112",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-24112"
         }
       ]
     },
@@ -447531,22 +447241,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-135032",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135032"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--b93f541d-75d2-5204-ba2e-68c91a23b430",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-110291",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-110291",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110291"
         }
       ]
     },
@@ -468555,22 +468249,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-114898",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114898"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--f9ed3ec3-e46a-5f4f-b8bb-90413cf4b068",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-83844",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-83844",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83844"
         }
       ]
     },
