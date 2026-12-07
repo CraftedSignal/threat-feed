@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--a5bf9458-9023-5684-b74c-202bbe5fc417",
+  "id": "bundle--4a6ec835-4614-57d5-8a8f-2a684e9c635b",
   "objects": [
     {
       "type": "attack-pattern",
@@ -46134,7 +46134,7 @@
       "id": "relationship--5971d6b8-bf9f-5813-8553-4d803d226492",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-02T15:47:26.000Z",
-      "modified": "2026-11-02T15:47:26.000Z",
+      "modified": "2026-12-07T14:56:34.000Z",
       "relationship_type": "uses",
       "source_ref": "report--18b3c516-1ea4-5cdc-bd44-df5c88107fcd",
       "target_ref": "attack-pattern--25db6d8f-4942-5e1b-b8bd-7e847a960411"
@@ -47146,7 +47146,7 @@
       "id": "relationship--5bc8562f-6386-5f98-b426-79da27e70d59",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-02T15:47:26.000Z",
-      "modified": "2026-11-02T15:47:26.000Z",
+      "modified": "2026-12-07T14:56:34.000Z",
       "relationship_type": "uses",
       "source_ref": "report--18b3c516-1ea4-5cdc-bd44-df5c88107fcd",
       "target_ref": "attack-pattern--c4489928-de90-5790-a03c-dc56a4c9d32b"
@@ -134520,7 +134520,7 @@
       "id": "report--18b3c516-1ea4-5cdc-bd44-df5c88107fcd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-02T15:47:26.000Z",
-      "modified": "2026-11-02T15:47:26.000Z",
+      "modified": "2026-12-07T14:56:34.000Z",
       "name": "ape-volo-admin: Authentication bypass via hardcoded JWT signing key (CVE-2026-120442)",
       "description": "## Overview\n\nThe ape-volo-admin application prior to version 3.6.1 is vulnerable to an authentication bypass. The software uses a hardcoded JWT signing key stored in the 'appsettings.json' configuration file. An attacker with access to this file, or knowledge of the key, can perform offline token forging. By signing a JWT with the 'jti' claim set to a known administrator ID, an attacker can gain unauthorized administrative access to the API, including control over users, roles, permissions, and data.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated attackers to gain full administrative privileges over the ape-volo-admin instance, enabling complete control over user management, data access, and system configuration.\n\n## Recommendation\n\n- Upgrade to ape-volo-admin version 3.6.1 or later immediately.\n- Review and rotate the JWT signing key defined in 'appsettings.json' if it is suspected that the configuration file has been exposed or accessed by unauthorized parties.\n- Audit API access logs for anomalous administrative actions or token usage patterns originating from unexpected sources.\n",
       "published": "2026-11-02T15:47:26.000Z",
@@ -134540,21 +134540,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120442"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=EA3ED2FB-502A-5957-817F-C6C09CA4FFC1\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-11-02-ape-volo-admin-auth-bypass",
       "x_craftedsignal_event_id": "brief-2026-11-02-ape-volo-admin-auth-bypass",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-ape-volo-admin-auth-bypass/",
-      "x_craftedsignal_activity_at": "2026-11-02T15:47:26.000Z",
+      "x_craftedsignal_activity_at": "2026-12-07T14:56:34.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.03208,
+      "x_craftedsignal_epss_max": 0.02232,
       "x_craftedsignal_kev_status": "false"
     },
     {

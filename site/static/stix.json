@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--fa297c54-89e5-58ab-a781-85595960a3ad",
+  "id": "bundle--b53e4dd8-8920-5fa5-ae3d-6be6ade18282",
   "objects": [
     {
       "type": "attack-pattern",
@@ -52357,17 +52357,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--6985869e-575d-592f-83e0-cfabe05d6832",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--0d4403bc-31fc-5ceb-8784-747e2d05b71f",
-      "target_ref": "vulnerability--fc4734f1-a2a4-5f04-8f62-34602fd2f117"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--69888b86-5da0-56ff-8427-46e3397dc932",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -58271,17 +58260,6 @@
       "relationship_type": "uses",
       "source_ref": "report--1d987d3e-9e86-5e10-bfa9-1a026bfd473f",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--76a6cf85-5f5e-56cf-b54d-47a8901c01df",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-07T14:44:22.000Z",
-      "modified": "2026-11-07T14:44:22.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--f23a97a2-706c-5269-8f9c-483efbfcc6ab",
-      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -334946,53 +334924,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--f23a97a2-706c-5269-8f9c-483efbfcc6ab",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-07T14:44:22.000Z",
-      "modified": "2026-11-07T14:44:22.000Z",
-      "name": "Registration Form for WooCommerce: Privilege escalation vulnerability (CVE-2026-119075)",
-      "description": "## Overview\n\nRegistration Form for WooCommerce versions 1.1.4 and earlier contain a critical privilege escalation vulnerability (CVE-2026-119075). The issue exists within the `FormHandler::validate_checkout_fields()` function, which fails to enforce an allow-list on the `user_roles` parameter during the checkout registration process. This allows an unauthenticated user to inject arbitrary role values, such as 'administrator', into the `woocommerce_new_customer_data` array, resulting in unauthorized account creation with elevated privileges.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated attackers to gain administrative access to the WordPress site, leading to full site takeover.\n\n## Recommendation\n\n- Update the \"Registration Form for WooCommerce\" plugin to the latest version once a patch is released.\n- Review user account creation logs for suspicious activity involving administrative roles created during the checkout process.\n- Audit existing user accounts for unauthorized assignments of the Administrator role.\n",
-      "published": "2026-11-07T14:44:22.000Z",
-      "labels": [
-        "plugin",
-        "privilege-escalation",
-        "web-application",
-        "wordpress"
-      ],
-      "object_refs": [
-        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--0d4403bc-31fc-5ceb-8784-747e2d05b71f",
-        "vulnerability--fc4734f1-a2a4-5f04-8f62-34602fd2f117"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-07-woocommerce-priv-esc",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-woocommerce-priv-esc/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119075"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-11-07-woocommerce-priv-esc",
-      "x_craftedsignal_event_id": "brief-2026-11-07-woocommerce-priv-esc",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-woocommerce-priv-esc/",
-      "x_craftedsignal_activity_at": "2026-11-07T14:44:22.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--f23b4297-be14-5728-9096-07421ff52d0c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T20:53:52.000Z",
@@ -349744,13 +349675,6 @@
       "id": "software--0d37ebd8-f2d3-5da1-841b-3ba60b4ac609",
       "name": "FL WLAN 1021",
       "vendor": "Phoenix Contact"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--0d4403bc-31fc-5ceb-8784-747e2d05b71f",
-      "name": "Registration Form for WooCommerce (\u003c= 1.1.4)",
-      "vendor": "WordPress"
     },
     {
       "type": "software",
@@ -464557,22 +464481,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-114846",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114846"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--fc4734f1-a2a4-5f04-8f62-34602fd2f117",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-119075",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-119075",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119075"
         }
       ]
     },
