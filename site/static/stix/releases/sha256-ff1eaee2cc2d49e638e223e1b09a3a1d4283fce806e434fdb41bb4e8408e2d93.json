@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--399cf10a-4ca9-5a23-b824-272b73689fd8",
+  "id": "bundle--bd32055e-3467-571f-8c41-d4066864da88",
   "objects": [
     {
       "type": "attack-pattern",
@@ -48419,7 +48419,7 @@
       "id": "relationship--5f03dd51-aa6e-5d51-a403-89002cceaa92",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T12:51:31.000Z",
-      "modified": "2026-12-07T13:28:32.000Z",
+      "modified": "2026-12-07T22:26:04.000Z",
       "relationship_type": "uses",
       "source_ref": "report--0e09c4f9-3e3d-5550-af95-995b1594f6fd",
       "target_ref": "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c"
@@ -110712,7 +110712,7 @@
       "id": "relationship--e66f1573-e8f3-573a-925d-791c5a298c80",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T12:51:31.000Z",
-      "modified": "2026-12-07T13:28:32.000Z",
+      "modified": "2026-12-07T22:26:04.000Z",
       "relationship_type": "uses",
       "source_ref": "report--0e09c4f9-3e3d-5550-af95-995b1594f6fd",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
@@ -134581,7 +134581,7 @@
       "id": "report--0e09c4f9-3e3d-5550-af95-995b1594f6fd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T12:51:31.000Z",
-      "modified": "2026-12-07T13:28:32.000Z",
+      "modified": "2026-12-07T22:26:04.000Z",
       "name": "Microsoft Exchange Server: Spoofing Vulnerability (CVE-2026-145693)",
       "description": "## Overview\nMicrosoft has identified a spoofing vulnerability in Exchange Server, tracked as CVE-2026-145693, with a CVSS score of 9.3. An attacker can exploit this issue without authentication by sending a specially crafted email to a user. If the user opens the email in Outlook Web Access (OWA) and specific interaction conditions are met, arbitrary JavaScript is executed in the browser context. All on-premises Exchange Server Subscription Edition (SE) deployments are affected, as are Exchange Server 2016 and 2019, which are no longer supported and will remain vulnerable. Exchange Online is not affected. Microsoft warns that the vulnerability has been exploited in the wild and that no patch is available yet.\n\n## Attack Chain\nThe vulnerability is triggered when a user opens a specially crafted email within Outlook Web Access. Successful execution requires specific user interaction conditions to be met, allowing for arbitrary JavaScript execution in the browser context.\n\n## Impact\nThe flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf.\n\n## Recommendation\nMicrosoft has not released a patch. Apply the Microsoft mitigation now. On Exchange Server SE servers running the June 2026 or later updates, use the Exchange Emergency Mitigation (EM) Service to check that the mitigation is in place; otherwise apply it manually with the Exchange on-premises Mitigation Tool (EOMT), following Microsoft's instructions. The mitigation for CVE-2026-145693 is the same one Microsoft released for CVE-2026-42897; servers that still have the CVE-2026-42897 mitigation in place are already protected. The mitigation causes several operational issues and does not protect sessions in Internet Explorer or Edge in IE mode. Microsoft says it will release a security update for Exchange Server SE; Exchange Server 2016 and 2019 are unsupported and should be considered permanently vulnerable.",
       "published": "2026-12-07T12:51:31.000Z",
@@ -134615,9 +134615,9 @@
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-07-exchange-spoofing-cve-2026-145693",
       "x_craftedsignal_event_id": "brief-2026-12-07-exchange-spoofing-cve-2026-145693",
-      "x_craftedsignal_revision": 2,
+      "x_craftedsignal_revision": 3,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-exchange-spoofing-cve-2026-145693/",
-      "x_craftedsignal_activity_at": "2026-12-07T13:28:32.000Z",
+      "x_craftedsignal_activity_at": "2026-12-07T22:26:04.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
@@ -134626,7 +134626,6 @@
         "observed_at": "2026-12-07T02:48:00.000Z",
         "confidence": "high"
       },
-      "x_craftedsignal_epss_max": 0.57963,
       "x_craftedsignal_kev_status": "true"
     },
     {
