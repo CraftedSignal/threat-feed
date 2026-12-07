@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 18
-activity_at: "2026-12-07T19:59:08Z"
+revision: 19
+activity_at: "2026-12-07T22:01:42Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -217,11 +217,24 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2020-1108
       - https://nvd.nist.gov/vuln/detail/CVE-2021-26423
       - https://nvd.nist.gov/vuln/detail/CVE-2026-69877
+  - revision: 19
+    at: "2026-12-07T22:01:42Z"
+    checksum: sha256:2a717321dd748d0be13ed5537c9ea58794bff1ac822b253c3c11e4d06537ad20
+    summary: added CVE-2026-105727
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-105727
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-07T19:48:49Z"
+lastmod: "2026-12-07T21:59:33Z"
 type: threat
 types:
   - threat
@@ -258,6 +271,7 @@ cpes:
   - cpe:2.3:a:microsoft:configuration_manager_2503:-:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:configuration_manager_2509:-:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:configuration_manager_2603:-:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:dynamics_nav:2018:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_17:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_18:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_6:*:*:*:*:*:*
@@ -360,6 +374,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-07T17:48:11.745932525Z
+  CVE-2026-105727:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-07T21:59:33.05699772Z
   CVE-2026-106473:
     status: verified
     source: nvd
@@ -475,16 +493,13 @@ cves:
   - id: CVE-2026-69877
     product: Azure DevOps CLI
     kev_status: "false"
+  - id: CVE-2026-105727
+    cvss: 8.8
+    epss: 0.01039
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-69877
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-105727
 updates:
-  - at: "2026-12-07T17:48:16Z"
-    level: L2
-    summary: added CVE-2026-77910
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-77910
   - at: "2026-12-07T19:48:10Z"
     level: L2
     summary: added CVE-2019-1301 +3
@@ -495,6 +510,13 @@ updates:
       - https://nvd.nist.gov/vuln/detail/CVE-2020-1108
       - https://nvd.nist.gov/vuln/detail/CVE-2021-26423
       - https://nvd.nist.gov/vuln/detail/CVE-2026-69877
+  - at: "2026-12-07T21:59:33Z"
+    level: L2
+    summary: added CVE-2026-105727
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-105727
 ---
 
 ## Overview
