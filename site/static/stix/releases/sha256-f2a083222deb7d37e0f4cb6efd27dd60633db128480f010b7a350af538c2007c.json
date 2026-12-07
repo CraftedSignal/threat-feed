@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--8d69245e-ecad-5d12-9e6f-cf62442d683d",
+  "id": "bundle--59c0c77a-4c09-5ee2-a08c-ad9b7d345191",
   "objects": [
     {
       "type": "attack-pattern",
@@ -6417,6 +6417,17 @@
       "relationship_type": "has",
       "source_ref": "software--cea8ee22-0dc1-5b8c-b11b-2f949d798ba7",
       "target_ref": "vulnerability--94480947-771f-5e15-88db-f8ad03ee9af0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0466bae1-8a3e-5e5f-80a8-8fce0333d2df",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d7ecc62a-59b1-54d6-8e1c-4965aaf757a9",
+      "target_ref": "vulnerability--b34bad61-ed81-5c52-9381-f3d20d59bc5b"
     },
     {
       "type": "relationship",
@@ -18125,17 +18136,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--1cc28e78-11f6-5e0c-9b71-e253cbf971e8",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-07T17:13:47.000Z",
-      "modified": "2026-11-07T17:13:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--79931576-459c-5fde-9434-4ed2ec050616",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--1ccb10a9-0e90-53a5-939d-3fc2af8208bd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -25011,6 +25011,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--2af56bf3-17e8-587a-988f-1790dc17158c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5d833cde-b960-5673-8382-a7cf9ba5cfc6",
+      "target_ref": "vulnerability--71144d9c-9e56-5ecf-a89d-317a62de8e20"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--2af7f3f2-4c46-583e-a9c0-a192ef96b9b5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -29576,6 +29587,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--362a3ace-9d34-590f-82aa-b4ea56fe6a35",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d7ecc62a-59b1-54d6-8e1c-4965aaf757a9",
+      "target_ref": "vulnerability--d7d1b49f-380b-5366-b07c-5b611a8daaf7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--362d86e2-ecfa-5e34-a613-d8b527448a17",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -32392,6 +32414,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3c51b6e6-5f0b-5cc6-a34d-1413ad47050f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d7ecc62a-59b1-54d6-8e1c-4965aaf757a9",
+      "target_ref": "vulnerability--e96894a4-5084-566f-81bd-95bcd74b9c28"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--3c525531-1f87-5925-b4cc-93fdf8a7680b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-18T14:40:52.000Z",
@@ -33103,17 +33136,6 @@
       "relationship_type": "has",
       "source_ref": "software--caafd6b3-6e35-5a44-9fca-cbb76f5e7271",
       "target_ref": "vulnerability--9cd6b5b8-d4c0-589b-a1eb-dd9f528c7f3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--3de80ec5-afd2-5f0d-8acb-b9b2b6fca4db",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-07T17:13:47.000Z",
-      "modified": "2026-11-07T17:13:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--79931576-459c-5fde-9434-4ed2ec050616",
-      "target_ref": "attack-pattern--237dc190-baec-5f58-ba15-3a2faf4e9150"
     },
     {
       "type": "relationship",
@@ -64123,17 +64145,6 @@
       "relationship_type": "uses",
       "source_ref": "report--ef2cfc21-186e-5e67-b5b6-1abb38f69f03",
       "target_ref": "attack-pattern--bea84da1-fe85-5fa2-a60d-90c3c86b9473"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--823f05b4-ba1f-5a2e-acc8-ad9b0b125e8a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-07T17:13:47.000Z",
-      "modified": "2026-11-07T17:13:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--79931576-459c-5fde-9434-4ed2ec050616",
-      "target_ref": "attack-pattern--ed297fb1-fb56-59cb-bbe0-dabc9e9cea06"
     },
     {
       "type": "relationship",
@@ -112490,17 +112501,6 @@
       "relationship_type": "has",
       "source_ref": "software--c24a5129-fb5a-566c-b2f4-90f7c3be68f7",
       "target_ref": "vulnerability--c4bcbfe2-ccfd-5848-90cf-3bb5eda4304c"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--ed054272-0bed-5aab-9e96-01a98791d761",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--9a54c085-95c0-5f25-95c4-31669db5313e",
-      "target_ref": "vulnerability--37398d55-de2e-5f7e-8c53-ad6a1d5ed348"
     },
     {
       "type": "relationship",
@@ -222398,6 +222398,53 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--7325a984-06cb-5a65-83c7-262df97b0f72",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T17:06:45.000Z",
+      "modified": "2026-12-07T17:06:45.000Z",
+      "name": "MediaTek Chipset: Modem and WLAN out of bounds write and buffer overflow vulnerabilities (CVE-2026-68592, CVE-2026-68593, CVE-2026-68594)",
+      "description": "## Overview\nMediaTek has published its December 2026 Product Security Bulletin, addressing multiple vulnerabilities impacting various chipset product lines. Three critical vulnerabilities (CVE-2026-68592, CVE-2026-68593, CVE-2026-68594) were identified in the Modem subcomponent, resulting from missing bounds checks. Additionally, numerous high-severity issues affect WLAN and video encoding (venc) subcomponents, including heap-based and stack-based buffer overflows, and reachable assertions causing system crashes. MediaTek states they are not currently aware of active exploitation in the wild. OEMs were notified of these issues and provided with patches approximately two months prior to publication.\n\n## Impact\nFor the critical Modem vulnerabilities (CVE-2026-68592, CVE-2026-68593, CVE-2026-68594), an attacker can achieve remote escalation of privilege without user interaction if a User Equipment (UE) connects to a rogue base station. Other high-severity issues may result in system crashes or memory corruption.\n\n## Recommendation\n- Verify the presence of these vulnerabilities on all devices utilizing the affected MediaTek chipsets.\n- Check for and apply security updates provided by device manufacturers (OEMs) for the impacted MediaTek hardware.\n- Prioritize remediation for devices exposed to potentially untrusted radio environments, given the vector involves rogue base station connectivity.\n- Use Patch ID MOLY01879769 for Issue ID MSV-9863 when consulting with OEM support.",
+      "published": "2026-12-07T17:06:45.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--d7ecc62a-59b1-54d6-8e1c-4965aaf757a9",
+        "vulnerability--b34bad61-ed81-5c52-9381-f3d20d59bc5b",
+        "vulnerability--d7d1b49f-380b-5366-b07c-5b611a8daaf7",
+        "vulnerability--e96894a4-5084-566f-81bd-95bcd74b9c28"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-mediatek-chipset-modem-vulns-cve-2026-68592",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mediatek-chipset-modem-vulns-cve-2026-68592/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68592"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.mediatek.com/product-security-bulletin/December-2026"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-mediatek-chipset-modem-vulns-cve-2026-68592",
+      "x_craftedsignal_event_id": "brief-2026-12-07-mediatek-chipset-modem-vulns-cve-2026-68592",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mediatek-chipset-modem-vulns-cve-2026-68592/",
+      "x_craftedsignal_activity_at": "2026-12-07T17:06:45.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "threat",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00389,
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--73465499-2023-5cbf-91c3-b873b681dfa3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-21T18:43:31.000Z",
@@ -227803,62 +227850,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--79931576-459c-5fde-9434-4ed2ec050616",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-07T17:13:47.000Z",
-      "modified": "2026-11-07T17:13:47.000Z",
-      "name": "Blacklist Manager for WooCommerce: Cross-Site Request Forgery (CVE-2026-96838)",
-      "description": "## Overview\nBlacklist Manager for WooCommerce (\u003c= 2.3.1) is affected by a CSRF vulnerability (CVE-2026-96838) due to an insecure implementation of the `rest_authentication_errors` filter. The plugin incorrectly discards WordPress authentication errors when a specific string is present in the request URI. This flaw effectively disables the REST nonce check for all REST routes. An attacker can craft a malicious webpage that, when visited by a logged-in administrator, executes unauthorized REST API calls, such as creating a new administrative account or executing arbitrary code.\n\n## Attack Chain\n1. Attacker identifies a target site using the vulnerable Blacklist Manager for WooCommerce plugin.\n2. Attacker hosts a malicious webpage designed to trigger REST API requests against the target WordPress instance.\n3. Attacker lures a logged-in WordPress administrator to the malicious page.\n4. Malicious page executes a cross-origin request to the target site's WordPress REST API.\n5. The vulnerable `rest_authentication_errors` filter suppresses the nonce check, authorizing the forged request under the victim's session.\n6. The request succeeds, creating a new administrative user account controlled by the attacker.\n7. Attacker authenticates with the newly created account to achieve arbitrary PHP execution or further system compromise.\n\n## Impact\nSuccessful exploitation allows for full site compromise by enabling unauthorized administrative account creation. This provides a direct path to arbitrary PHP execution and persistent backend access.\n\n## Recommendation\n- Update the Blacklist Manager for WooCommerce plugin to version 2.3.2 or later immediately.\n- Audit administrative user lists for unauthorized accounts created after the vulnerability became public.\n- Implement security headers and restrict administrative access to known, trusted IP ranges to mitigate the impact of potential CSRF attacks.\n",
-      "published": "2026-11-07T17:13:47.000Z",
-      "object_refs": [
-        "attack-pattern--237dc190-baec-5f58-ba15-3a2faf4e9150",
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "attack-pattern--ed297fb1-fb56-59cb-bbe0-dabc9e9cea06",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--9a54c085-95c0-5f25-95c4-31669db5313e",
-        "vulnerability--37398d55-de2e-5f7e-8c53-ad6a1d5ed348"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-07-blacklist-manager-csrf",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-blacklist-manager-csrf/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://mor-golan.github.io/research/cve-2026-96838-wc-blacklist-manager/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://patchstack.com/database/wordpress/plugin/wc-blacklist-manager/vulnerability/wordpress-blacklist-manager-8211-woocommerce-anti-fraud-blacklist-amp-checkout-verification-plugin-2-3-1-cross-site-request-forgery-csrf-vulnerability"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=EED3D265-814C-580B-9750-89E291082B91"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=EED3D265-814C-580B-9750-89E291082B91\u0026utm_source=rss\u0026utm_medium=rss"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-07-blacklist-manager-csrf",
-      "x_craftedsignal_event_id": "brief-2026-11-07-blacklist-manager-csrf",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-blacklist-manager-csrf/",
-      "x_craftedsignal_activity_at": "2026-11-07T17:13:47.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.00139,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -267681,6 +267672,55 @@
       },
       "x_craftedsignal_cvss_max": 9.1,
       "x_craftedsignal_epss_max": 0.00146,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a44fe71c-340c-5df7-bf93-82bee91e2135",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T17:12:42.000Z",
+      "modified": "2026-12-07T17:12:42.000Z",
+      "name": "MediaTek: Modem out-of-bounds write (CVE-2026-68611)",
+      "description": "## Overview\nMediaTek has disclosed a critical security vulnerability (CVE-2026-68611) within its modem component, affecting a wide range of chipsets. The issue arises from a missing bounds check, allowing for an out-of-bounds write. A remote attacker who manages to induce a target device (UE) to connect to a rogue base station can trigger this vulnerability without any user interaction or additional execution privileges.\n\n## Attack Chain\nAn attacker may establish a rogue base station to facilitate the connection of a target device to the malicious infrastructure, allowing exploitation of the missing bounds check within the device's modem.\n\n## Impact\nThis vulnerability allows for remote escalation of privilege. An attacker can potentially execute code or manipulate system states without the device owner's knowledge or interaction.\n\n## Recommendation\n- Verify the installed branch against current vendor guidance provided in the MediaTek December 2026 Security Bulletin. \n- Coordinate with OEM device manufacturers to obtain and deploy security updates, specifically referencing Patch ID MOLY01879810 and Issue ID MSV-9865.",
+      "published": "2026-12-07T17:12:42.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--5d833cde-b960-5673-8382-a7cf9ba5cfc6",
+        "vulnerability--71144d9c-9e56-5ecf-a89d-317a62de8e20"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-mediatek-modem-oob-write-cve-2026-68611",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mediatek-modem-oob-write-cve-2026-68611/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-68611"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68611"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.mediatek.com/product-security-bulletin/December-2026"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-mediatek-modem-oob-write-cve-2026-68611",
+      "x_craftedsignal_event_id": "brief-2026-12-07-mediatek-modem-oob-write-cve-2026-68611",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mediatek-modem-oob-write-cve-2026-68611/",
+      "x_craftedsignal_activity_at": "2026-12-07T17:12:42.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "not_observed"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00406,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -363810,6 +363850,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--5d833cde-b960-5673-8382-a7cf9ba5cfc6",
+      "name": "MediaTek chipset",
+      "vendor": "MediaTek, Inc."
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--5d8f43a0-d979-58c1-84e6-d938b99e998c",
       "name": "Avira Password Manager",
       "vendor": "Gen Digital"
@@ -372514,13 +372561,6 @@
       "id": "software--9a4da3e9-0320-5648-8754-4c7182fc37fc",
       "name": "Kibana (9.5.0 through 9.5.4)",
       "vendor": "Elastic"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--9a54c085-95c0-5f25-95c4-31669db5313e",
-      "name": "Blacklist Manager for WooCommerce (\u003c= 2.3.1)",
-      "vendor": "WordPress"
     },
     {
       "type": "software",
@@ -381484,6 +381524,13 @@
       "id": "software--d7e6e0ca-7ade-5e3f-8f1c-376bffd5a43c",
       "name": "Linux kernel (\u003e= 5.15)",
       "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--d7ecc62a-59b1-54d6-8e1c-4965aaf757a9",
+      "name": "MediaTek chipset",
+      "vendor": "MediaTek"
     },
     {
       "type": "software",
@@ -404560,22 +404607,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--37398d55-de2e-5f7e-8c53-ad6a1d5ed348",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-96838",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-96838",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96838"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--374fe5b5-f923-5bba-a6df-b6469f532095",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -422250,6 +422281,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-126576",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126576"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--71144d9c-9e56-5ecf-a89d-317a62de8e20",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-68611",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-68611",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68611"
         }
       ]
     },
@@ -444144,6 +444191,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--b34bad61-ed81-5c52-9381-f3d20d59bc5b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-68592",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-68592",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68592"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--b34ecc02-2319-59b5-ba0c-0512f02423d3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -455824,6 +455887,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--d7d1b49f-380b-5366-b07c-5b611a8daaf7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-68593",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-68593",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68593"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--d7dc1692-c431-570f-88f7-4e52eefabd65",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -461674,6 +461753,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-68134",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68134"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e96894a4-5084-566f-81bd-95bcd74b9c28",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-68594",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-68594",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68594"
         }
       ]
     },

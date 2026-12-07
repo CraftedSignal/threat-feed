@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--6a51a00e-c502-5334-86e9-43b3d6f829c1",
+  "id": "bundle--41bf8fe9-a65b-58f3-ae26-b14bf2a552af",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1993,6 +1993,17 @@
       "relationship_type": "has",
       "source_ref": "software--b50f2449-1246-54d3-89ed-c0e8c0e9e9a6",
       "target_ref": "vulnerability--0771b998-1633-5b52-a81e-16afa903dd2e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0466bae1-8a3e-5e5f-80a8-8fce0333d2df",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d7ecc62a-59b1-54d6-8e1c-4965aaf757a9",
+      "target_ref": "vulnerability--b34bad61-ed81-5c52-9381-f3d20d59bc5b"
     },
     {
       "type": "relationship",
@@ -6353,6 +6364,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--2af56bf3-17e8-587a-988f-1790dc17158c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5d833cde-b960-5673-8382-a7cf9ba5cfc6",
+      "target_ref": "vulnerability--71144d9c-9e56-5ecf-a89d-317a62de8e20"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--2afc58e0-050e-5054-ab34-7bc8868318fe",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -7299,6 +7321,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--362a3ace-9d34-590f-82aa-b4ea56fe6a35",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d7ecc62a-59b1-54d6-8e1c-4965aaf757a9",
+      "target_ref": "vulnerability--d7d1b49f-380b-5366-b07c-5b611a8daaf7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--362d86e2-ecfa-5e34-a613-d8b527448a17",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -8043,6 +8076,17 @@
       "relationship_type": "uses",
       "source_ref": "report--d9a3d2aa-6415-53e5-904c-e55f9802dab3",
       "target_ref": "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3c51b6e6-5f0b-5cc6-a34d-1413ad47050f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d7ecc62a-59b1-54d6-8e1c-4965aaf757a9",
+      "target_ref": "vulnerability--e96894a4-5084-566f-81bd-95bcd74b9c28"
     },
     {
       "type": "relationship",
@@ -54166,6 +54210,53 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--7325a984-06cb-5a65-83c7-262df97b0f72",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T17:06:45.000Z",
+      "modified": "2026-12-07T17:06:45.000Z",
+      "name": "MediaTek Chipset: Modem and WLAN out of bounds write and buffer overflow vulnerabilities (CVE-2026-68592, CVE-2026-68593, CVE-2026-68594)",
+      "description": "## Overview\nMediaTek has published its December 2026 Product Security Bulletin, addressing multiple vulnerabilities impacting various chipset product lines. Three critical vulnerabilities (CVE-2026-68592, CVE-2026-68593, CVE-2026-68594) were identified in the Modem subcomponent, resulting from missing bounds checks. Additionally, numerous high-severity issues affect WLAN and video encoding (venc) subcomponents, including heap-based and stack-based buffer overflows, and reachable assertions causing system crashes. MediaTek states they are not currently aware of active exploitation in the wild. OEMs were notified of these issues and provided with patches approximately two months prior to publication.\n\n## Impact\nFor the critical Modem vulnerabilities (CVE-2026-68592, CVE-2026-68593, CVE-2026-68594), an attacker can achieve remote escalation of privilege without user interaction if a User Equipment (UE) connects to a rogue base station. Other high-severity issues may result in system crashes or memory corruption.\n\n## Recommendation\n- Verify the presence of these vulnerabilities on all devices utilizing the affected MediaTek chipsets.\n- Check for and apply security updates provided by device manufacturers (OEMs) for the impacted MediaTek hardware.\n- Prioritize remediation for devices exposed to potentially untrusted radio environments, given the vector involves rogue base station connectivity.\n- Use Patch ID MOLY01879769 for Issue ID MSV-9863 when consulting with OEM support.",
+      "published": "2026-12-07T17:06:45.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--d7ecc62a-59b1-54d6-8e1c-4965aaf757a9",
+        "vulnerability--b34bad61-ed81-5c52-9381-f3d20d59bc5b",
+        "vulnerability--d7d1b49f-380b-5366-b07c-5b611a8daaf7",
+        "vulnerability--e96894a4-5084-566f-81bd-95bcd74b9c28"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-mediatek-chipset-modem-vulns-cve-2026-68592",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mediatek-chipset-modem-vulns-cve-2026-68592/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68592"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.mediatek.com/product-security-bulletin/December-2026"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-mediatek-chipset-modem-vulns-cve-2026-68592",
+      "x_craftedsignal_event_id": "brief-2026-12-07-mediatek-chipset-modem-vulns-cve-2026-68592",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mediatek-chipset-modem-vulns-cve-2026-68592/",
+      "x_craftedsignal_activity_at": "2026-12-07T17:06:45.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "threat",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00389,
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--73fa281c-ac45-5ed8-a36e-05776591504d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T03:29:04.000Z",
@@ -65182,6 +65273,55 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a44fe71c-340c-5df7-bf93-82bee91e2135",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T17:12:42.000Z",
+      "modified": "2026-12-07T17:12:42.000Z",
+      "name": "MediaTek: Modem out-of-bounds write (CVE-2026-68611)",
+      "description": "## Overview\nMediaTek has disclosed a critical security vulnerability (CVE-2026-68611) within its modem component, affecting a wide range of chipsets. The issue arises from a missing bounds check, allowing for an out-of-bounds write. A remote attacker who manages to induce a target device (UE) to connect to a rogue base station can trigger this vulnerability without any user interaction or additional execution privileges.\n\n## Attack Chain\nAn attacker may establish a rogue base station to facilitate the connection of a target device to the malicious infrastructure, allowing exploitation of the missing bounds check within the device's modem.\n\n## Impact\nThis vulnerability allows for remote escalation of privilege. An attacker can potentially execute code or manipulate system states without the device owner's knowledge or interaction.\n\n## Recommendation\n- Verify the installed branch against current vendor guidance provided in the MediaTek December 2026 Security Bulletin. \n- Coordinate with OEM device manufacturers to obtain and deploy security updates, specifically referencing Patch ID MOLY01879810 and Issue ID MSV-9865.",
+      "published": "2026-12-07T17:12:42.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--5d833cde-b960-5673-8382-a7cf9ba5cfc6",
+        "vulnerability--71144d9c-9e56-5ecf-a89d-317a62de8e20"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-mediatek-modem-oob-write-cve-2026-68611",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mediatek-modem-oob-write-cve-2026-68611/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-68611"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68611"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.mediatek.com/product-security-bulletin/December-2026"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-mediatek-modem-oob-write-cve-2026-68611",
+      "x_craftedsignal_event_id": "brief-2026-12-07-mediatek-modem-oob-write-cve-2026-68611",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mediatek-modem-oob-write-cve-2026-68611/",
+      "x_craftedsignal_activity_at": "2026-12-07T17:12:42.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "not_observed"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00406,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -89418,6 +89558,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--5d833cde-b960-5673-8382-a7cf9ba5cfc6",
+      "name": "MediaTek chipset",
+      "vendor": "MediaTek, Inc."
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--5d8f43a0-d979-58c1-84e6-d938b99e998c",
       "name": "Avira Password Manager",
       "vendor": "Gen Digital"
@@ -94301,6 +94448,13 @@
       "id": "software--d7e6e0ca-7ade-5e3f-8f1c-376bffd5a43c",
       "name": "Linux kernel (\u003e= 5.15)",
       "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--d7ecc62a-59b1-54d6-8e1c-4965aaf757a9",
+      "name": "MediaTek chipset",
+      "vendor": "MediaTek"
     },
     {
       "type": "software",
@@ -105087,6 +105241,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--71144d9c-9e56-5ecf-a89d-317a62de8e20",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-68611",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-68611",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68611"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--7139c200-9c96-5d2d-975a-5e02b7c6b2ca",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -110431,6 +110601,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--b34bad61-ed81-5c52-9381-f3d20d59bc5b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-68592",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-68592",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68592"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--b38dd9cf-4834-551f-907d-4fc24d8a2dae",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -113583,6 +113769,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--d7d1b49f-380b-5366-b07c-5b611a8daaf7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-68593",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-68593",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68593"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--d854ac69-2fb2-56ff-9415-7b1a32bebd61",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -114905,6 +115107,22 @@
           "source_name": "cve",
           "external_id": "CVE-2025-15041",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15041"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e96894a4-5084-566f-81bd-95bcd74b9c28",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-68594",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-68594",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68594"
         }
       ]
     },
