@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--bd32055e-3467-571f-8c41-d4066864da88",
+  "id": "bundle--11a14ff8-0d5c-5919-bb1a-4f097208b656",
   "objects": [
     {
       "type": "attack-pattern",
@@ -18353,6 +18353,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--1cecbc40-e745-54ee-b048-0a2565727f0e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0e67a4da-9f3f-5c1f-a4a1-0a66cf3d4e70",
+      "target_ref": "vulnerability--8c37e57b-40ab-5843-8070-670f18e8d1e9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--1cf13647-8fa7-5873-9bb1-d611961c4790",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T23:29:39.000Z",
@@ -22661,6 +22672,17 @@
       "relationship_type": "has",
       "source_ref": "software--f458946e-92a8-51b1-8f0a-75ae92c0033b",
       "target_ref": "vulnerability--b8cab7a8-f423-5963-a9b2-5c0062ef7201"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--25b15e8d-f527-5885-a1fa-d58ebce174a4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T22:33:10.000Z",
+      "modified": "2026-12-07T22:33:10.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--9c4b1875-a254-5e63-909a-563dbaf06132",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -42784,6 +42806,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--52ac2278-afbb-5778-9062-77b36897819a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--becdd051-4476-56c5-91e1-5f59796b0280",
+      "target_ref": "vulnerability--3deedace-cd72-53be-b0d0-b97340d86064"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--52b108f8-037f-5ec9-afb6-a604e856ca96",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T15:27:39.000Z",
@@ -44089,6 +44122,17 @@
       "relationship_type": "has",
       "source_ref": "software--16052894-1434-5cce-a0cd-2f915c4fb359",
       "target_ref": "vulnerability--35b89e1e-68c8-5723-8cf8-566d9d9e7ec2"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5529845e-b8aa-510d-96c5-b1fa6379cb55",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T22:33:20.000Z",
+      "modified": "2026-12-07T22:33:20.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--6266fcca-420d-5521-b3a1-3020b291617e",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -75710,7 +75754,7 @@
       "id": "relationship--9af4305d-2800-5401-99c3-7ce005ef47d0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T09:57:30.000Z",
-      "modified": "2026-12-07T09:57:30.000Z",
+      "modified": "2026-12-07T22:34:07.000Z",
       "relationship_type": "uses",
       "source_ref": "report--51cbc47d-3d31-58a8-8d1d-25bfa8e69bcb",
       "target_ref": "attack-pattern--c4489928-de90-5790-a03c-dc56a4c9d32b"
@@ -195881,7 +195925,7 @@
       "id": "report--51cbc47d-3d31-58a8-8d1d-25bfa8e69bcb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T09:57:30.000Z",
-      "modified": "2026-12-07T09:57:30.000Z",
+      "modified": "2026-12-07T22:34:07.000Z",
       "name": "ONLYOFFICE Workspace authentication token forgery (CVE-2026-142118)",
       "description": "## Overview\nONLYOFFICE Workspace versions 12.8.0 and earlier utilize a shared, default key to sign authentication tokens. An unauthenticated remote attacker who obtains or knows this key can forge authentication tokens to impersonate users, including obtaining administrator-level access to the Workspace portal.\n\n## Impact\nSuccessful exploitation allows an unauthenticated remote attacker to gain full administrative access to the affected Workspace portal, resulting in potential unauthorized data access, modification, or portal compromise. The vulnerability is rated with a CVSS v3.1 base score of 9.8 (Critical).\n\n## Recommendation\n- Upgrade to ONLYOFFICE Workspace 12.9.0 or later immediately to resolve the vulnerable authentication signing mechanism.\n- Audit existing Workspace logs for unauthorized administrative sessions that may have occurred prior to patching.",
       "published": "2026-12-07T09:57:30.000Z",
@@ -195904,20 +195948,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142118"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=47A4639B-FEA0-5B0B-942D-F6857099A3F5\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-07-onlyoffice-workspace-authentication-cve-2026-142118",
       "x_craftedsignal_event_id": "brief-2026-12-07-onlyoffice-workspace-authentication-cve-2026-142118",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-onlyoffice-workspace-authentication-cve-2026-142118/",
-      "x_craftedsignal_activity_at": "2026-12-07T09:57:30.000Z",
+      "x_craftedsignal_activity_at": "2026-12-07T22:34:07.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.00706,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -210543,6 +210592,66 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6266fcca-420d-5521-b3a1-3020b291617e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T22:33:20.000Z",
+      "modified": "2026-12-07T22:33:20.000Z",
+      "name": "Advance Product Search: Unauthenticated SQL injection (CVE-2026-56070)",
+      "description": "## Overview\nAdvance Product Search (th-advance-product-search), a WooCommerce live-search plugin, is vulnerable to unauthenticated time-based blind SQL injection in versions 1.4.4 and earlier. The vulnerability exists because the plugin uses `$wpdb-\u003eesc_like()` which does not escape single quotes, allowing an attacker to break out of the SQL string via the `?s=` search parameter.\n\n## Attack Chain\nAn unauthenticated remote attacker can inject SQL commands through the front-end search functionality by sending a crafted request to the `/?s=` endpoint. The vulnerable code handles the search term using `sanitize_text_field()` (which does not strip quotes) and inserts it directly into raw SQL fragments for post titles, content, and excerpts.\n\n## Impact\nSuccessful exploitation allows an unauthenticated attacker to execute time-based blind SQL injection, which can be used to extract database information.\n\n## Recommendation\nUpgrade the Advance Product Search plugin to version 1.4.5 or later. The vendor remediated the issue by replacing raw LIKE string interpolation with `$wpdb-\u003eprepare()`.",
+      "published": "2026-12-07T22:33:20.000Z",
+      "labels": [
+        "cve",
+        "sql-injection",
+        "vulnerability",
+        "wordpress"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0e67a4da-9f3f-5c1f-a4a1-0a66cf3d4e70",
+        "vulnerability--8c37e57b-40ab-5843-8070-670f18e8d1e9"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-cve-2026-56070",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-cve-2026-56070/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-56070"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://patchstack.com/database/wordpress/plugin/th-advance-product-search/vulnerability/wordpress-advance-product-search-plugin-1-4-4-sql-injection-vulnerability?_s_id=cve"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=D59ED452-5A68-591D-937E-598954E06A3A"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=D59ED452-5A68-591D-937E-598954E06A3A\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-cve-2026-56070",
+      "x_craftedsignal_event_id": "brief-2026-12-07-cve-2026-56070",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-cve-2026-56070/",
+      "x_craftedsignal_activity_at": "2026-12-07T22:33:20.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.3,
+      "x_craftedsignal_epss_max": 0.01232,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -262665,6 +262774,66 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9c4b1875-a254-5e63-909a-563dbaf06132",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T22:33:10.000Z",
+      "modified": "2026-12-07T22:33:10.000Z",
+      "name": "Quotes llama: Unauthenticated SQL injection (CVE-2026-56062)",
+      "description": "## Overview\nThe Quotes llama WordPress plugin, version 3.1.5 and earlier, contains a critical unauthenticated SQL injection vulnerability (CVE-2026-56062). The flaw originates in the select_search() function, which utilizes the WordPress wpdb::prepare() method with a malformed, unquoted '%1s' placeholder. This allows an attacker to inject SQL metacharacters into the database query via the 'sc' parameter, triggering time-based blind injection through SLEEP(7) commands.\n\n## Attack Chain\n1. Attacker requests the target WordPress homepage.\n2. Attacker scrapes the 'ql_token' or nonce value from the page HTML.\n3. Attacker constructs a malicious POST request to /wp-admin/admin-ajax.php.\n4. Request body includes action=select_search, the scraped nonce, and a SQL payload injected into the 'sc' parameter.\n5. The plugin fails to sanitize the input, passing it to the database query.\n6. The database executes the injected SLEEP command, creating a time-based oracle for data exfiltration.\n\n## Impact\nAn unauthenticated attacker can perform time-based blind SQL injection to extract sensitive data from the WordPress database, including user credentials and stored information. The vulnerability has a CVSS base score of 9.3.\n\n## Recommendation\n- Upgrade the WordPress Quotes llama plugin to version 3.1.6 or later immediately.\n- Monitor web server access logs for anomalous POST requests to /wp-admin/admin-ajax.php involving the 'select_search' action.",
+      "published": "2026-12-07T22:33:10.000Z",
+      "labels": [
+        "cve-2026-56062",
+        "sql-injection",
+        "vulnerability",
+        "wordpress"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--becdd051-4476-56c5-91e1-5f59796b0280",
+        "vulnerability--3deedace-cd72-53be-b0d0-b97340d86064"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-quotes-llama-sqli-cve-2026-56062",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-quotes-llama-sqli-cve-2026-56062/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-56062"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://patchstack.com/database/wordpress/plugin/quotes-llama/vulnerability/wordpress-quotes-llama-plugin-3-1-5-sql-injection-vulnerability"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=85017DC6-4BA3-588F-8DD2-FC5CAE5CE3DB"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=85017DC6-4BA3-588F-8DD2-FC5CAE5CE3DB\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-quotes-llama-sqli-cve-2026-56062",
+      "x_craftedsignal_event_id": "brief-2026-12-07-quotes-llama-sqli-cve-2026-56062",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-quotes-llama-sqli-cve-2026-56062/",
+      "x_craftedsignal_activity_at": "2026-12-07T22:33:10.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.3,
+      "x_craftedsignal_epss_max": 0.01166,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -356273,6 +356442,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0e67a4da-9f3f-5c1f-a4a1-0a66cf3d4e70",
+      "name": "Advance Product Search",
+      "vendor": "ThemeHunk"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--0e772dfe-9492-5002-9423-5b715faa554d",
       "name": "Microsoft Configuration Manager",
       "vendor": "Microsoft"
@@ -382001,6 +382177,12 @@
       "id": "software--becbd131-89b6-5d21-b4b8-9c51819609d1",
       "name": "DIR-629 (= 1.03.B01)",
       "vendor": "D-Link"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--becdd051-4476-56c5-91e1-5f59796b0280",
+      "name": "Quotes llama (\u003c= 3.1.5)"
     },
     {
       "type": "software",
@@ -410905,6 +411087,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--3deedace-cd72-53be-b0d0-b97340d86064",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-56062",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-56062",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-56062"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--3e1619ed-ec49-5948-8271-f9f4d9aba791",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -435715,6 +435913,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-129496",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129496"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--8c37e57b-40ab-5843-8070-670f18e8d1e9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-56070",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-56070",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-56070"
         }
       ]
     },
