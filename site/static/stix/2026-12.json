@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--203bead8-56fc-5f53-8486-1417622680bb",
+  "id": "bundle--83a865d4-eb81-5daf-abcb-8502f9e3c2ea",
   "objects": [
     {
       "type": "attack-pattern",
@@ -847,6 +847,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1047",
           "url": "https://attack.mitre.org/techniques/T1047"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--aafc6e56-00f6-56b2-8fd2-cc0e966553df",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "LLMNR/NBT-NS Poisoning and SMB Relay",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1557.001",
+          "url": "https://attack.mitre.org/techniques/T1557/001"
         }
       ]
     },
@@ -10149,6 +10165,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--55efa70a-1972-5ed3-8ad4-b82bc1ea1152",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--aa7e47f9-36fd-5737-8f79-09accc95be8e",
+      "target_ref": "vulnerability--2bbdcc8d-1b3c-5dc8-9364-40124a7fcdbf"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5622777a-1fbe-5e1b-9001-4f70036defbc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -10222,6 +10249,17 @@
       "relationship_type": "has",
       "source_ref": "software--99a8bc94-f5bf-5253-8eae-787b607bfb04",
       "target_ref": "vulnerability--6bc33c40-b4e7-5b85-9c08-6a24c1fd0a46"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--56b59b4f-156e-59b9-94aa-b756d5b96607",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--aa4b063d-4d70-5b1a-aeb3-cb61c0b43ac6",
+      "target_ref": "vulnerability--2bbdcc8d-1b3c-5dc8-9364-40124a7fcdbf"
     },
     {
       "type": "relationship",
@@ -10629,6 +10667,17 @@
       "relationship_type": "has",
       "source_ref": "software--104a2efc-da48-51fb-b268-87efb82f6481",
       "target_ref": "vulnerability--3cc415ca-99f1-5565-8e24-cf04ecf79ebe"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5a768783-43e9-51b4-b23e-799390750928",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--85475315-041c-542e-bcae-560f82ce7f95",
+      "target_ref": "vulnerability--2bbdcc8d-1b3c-5dc8-9364-40124a7fcdbf"
     },
     {
       "type": "relationship",
@@ -17277,6 +17326,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--9c1fc144-71f8-57e8-b862-36c6e5d14cb8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T06:19:23.000Z",
+      "modified": "2026-12-07T06:19:23.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--b9b17344-d8a9-5b4e-a92b-b04c30705699",
+      "target_ref": "attack-pattern--aafc6e56-00f6-56b2-8fd2-cc0e966553df"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--9c33431e-0b28-529e-b63a-f2cd50aa4271",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T18:19:56.000Z",
@@ -22722,6 +22782,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--d13daf6a-7dc8-517e-9b62-59acfe071f92",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--27683134-795a-521e-941a-230e8afe235f",
+      "target_ref": "vulnerability--2bbdcc8d-1b3c-5dc8-9364-40124a7fcdbf"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--d166bd7c-c202-5024-b30c-98861d40c173",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -23961,6 +24032,17 @@
       "relationship_type": "has",
       "source_ref": "software--692efc45-77b0-53e8-9c68-a7125790cb91",
       "target_ref": "vulnerability--90774c09-335b-59d6-8e1a-957c5a5b9e39"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--dd0ef196-a352-59c3-a8e7-b6517b14258b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ab10ddef-f7a9-50ac-a095-bc82df9e2d51",
+      "target_ref": "vulnerability--2bbdcc8d-1b3c-5dc8-9364-40124a7fcdbf"
     },
     {
       "type": "relationship",
@@ -65218,6 +65300,69 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--b9b17344-d8a9-5b4e-a92b-b04c30705699",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T06:19:23.000Z",
+      "modified": "2026-12-07T06:19:23.000Z",
+      "name": "Microsoft Outlook: NetNTLM exfiltration via TNEF meeting request (CVE-2023-23397)",
+      "description": "## Overview\nCVE-2023-23397 is an elevation of privilege vulnerability in Microsoft Outlook that enables attackers to trigger an SMB connection to a remote share by manipulating the TNEF (Transport Neutral Encapsulation Format) headers of a message. This process causes the client to attempt to authenticate using NetNTLM credentials, which are then exposed to the attacker-controlled share. A public exploit script is available that facilitates the creation of these malicious TNEF-encoded messages using the `IPM.TaskRequest` class, which triggers a notification to the victim without requiring user interaction beyond the client processing the item.\n\n## Impact\nSuccessful exploitation allows for the exfiltration of a user's NetNTLM hash, which can be relayed or cracked to gain unauthorized access to the victim's account or perform further lateral movement within the network.\n\n## Recommendation\n- Upgrade Microsoft Outlook 2013 Service Pack 1 to 15.0.5537.1000 or later.\n- Upgrade Microsoft Outlook 2016 to 16.0.5387.1000 or later.\n- For other products like Microsoft 365 Apps, Office 2019, and Office LTSC 2021, consult the latest vendor security guidance for version-specific patches.\n- Implement network egress filtering to restrict outbound SMB connections (port 445) from end-user workstations to external IP addresses.",
+      "published": "2026-12-07T06:19:23.000Z",
+      "labels": [
+        "credential-theft",
+        "cve-2023-23397",
+        "elevation-of-privilege",
+        "microsoft-outlook"
+      ],
+      "object_refs": [
+        "attack-pattern--aafc6e56-00f6-56b2-8fd2-cc0e966553df",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--27683134-795a-521e-941a-230e8afe235f",
+        "software--85475315-041c-542e-bcae-560f82ce7f95",
+        "software--aa4b063d-4d70-5b1a-aeb3-cb61c0b43ac6",
+        "software--aa7e47f9-36fd-5737-8f79-09accc95be8e",
+        "software--ab10ddef-f7a9-50ac-a095-bc82df9e2d51",
+        "vulnerability--2bbdcc8d-1b3c-5dc8-9364-40124a7fcdbf"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-cve-2023-23397",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-cve-2023-23397/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2023-23397"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-BRONZEBEE-CVE-2023-23397"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-BRONZEBEE-CVE-2023-23397\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-cve-2023-23397",
+      "x_craftedsignal_event_id": "brief-2026-12-07-cve-2023-23397",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-cve-2023-23397/",
+      "x_craftedsignal_activity_at": "2026-12-07T06:19:23.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "threat",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "confirmed_active",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "observed_at": "2026-12-07T06:19:23.000Z",
+        "confidence": "high"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.97159,
+      "x_craftedsignal_kev_status": "true"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--b9b6f38c-8d4f-557a-8cf9-5fd93328d6b0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:36:29.000Z",
@@ -82071,6 +82216,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--27683134-795a-521e-941a-230e8afe235f",
+      "name": "Microsoft Office 2019",
+      "vendor": "Microsoft"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--2799fcfa-0e12-531e-941b-03e45d170b75",
       "name": "PostGIS (\u003c 3.7.0)",
       "vendor": "PostGIS"
@@ -85443,6 +85595,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--85475315-041c-542e-bcae-560f82ce7f95",
+      "name": "Microsoft 365 Apps for Enterprise",
+      "vendor": "Microsoft"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--85498ef2-17e5-5ee5-b728-3a1e7ecd45cf",
       "name": "dokan-lite (\u003c 5.3.8)",
       "vendor": "weDevs"
@@ -86915,9 +87074,23 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--aa4b063d-4d70-5b1a-aeb3-cb61c0b43ac6",
+      "name": "Microsoft Outlook 2016 (16.0.0.0 \u003c 16.0.5387.1000)",
+      "vendor": "Microsoft"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--aa695217-226b-5c06-9420-4c81f6ce7f78",
       "name": "SiYuan (\u003c 3.8.12)",
       "vendor": "SiYuan"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--aa7e47f9-36fd-5737-8f79-09accc95be8e",
+      "name": "Microsoft Outlook 2013 Service Pack 1 (15.0.0.0 \u003c 15.0.5537.1000)",
+      "vendor": "Microsoft"
     },
     {
       "type": "software",
@@ -86951,6 +87124,13 @@
       "spec_version": "2.1",
       "id": "software--aafe9dbe-a986-5a4e-a0b9-a76939058060",
       "name": "LELANDP-AL00C Firmware (\u003c 9.1.0.130(c00e112r2p10t8))"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--ab10ddef-f7a9-50ac-a095-bc82df9e2d51",
+      "name": "Microsoft Office LTSC 2021",
+      "vendor": "Microsoft"
     },
     {
       "type": "software",
@@ -93340,6 +93520,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-109416",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109416"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--2bbdcc8d-1b3c-5dc8-9364-40124a7fcdbf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2023-23397",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2023-23397",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-23397"
         }
       ]
     },
