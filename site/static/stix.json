@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--2409b57b-ba78-503a-a6e0-a35f12e6bddb",
+  "id": "bundle--2750eab3-7342-5b17-8dac-553400fd9cf0",
   "objects": [
     {
       "type": "attack-pattern",
@@ -29228,6 +29228,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3552c698-86ee-5611-9ce8-c10ae57ae90c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f8cd1a04-023f-5455-96e0-5b9dbcec4b9e",
+      "target_ref": "vulnerability--e75e375b-5505-5b62-9fc1-cf32dbff8038"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--355566a1-66ed-53d8-8d36-6cce9cf9afeb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -35208,6 +35219,17 @@
       "relationship_type": "has",
       "source_ref": "software--7f8e2ab5-a025-5890-9cf9-4bc6f4c4ea0a",
       "target_ref": "vulnerability--95839dd2-a96f-5417-891b-67eff91419ef"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--424c311e-1bcc-5ba8-937d-b9263fb40692",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--1358a865-64a0-5afd-8cc0-514d716c471b",
+      "target_ref": "vulnerability--e75e375b-5505-5b62-9fc1-cf32dbff8038"
     },
     {
       "type": "relationship",
@@ -54847,6 +54869,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6d8aaf10-773e-54fe-b48c-37e6b9f800e9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f8cd1a04-023f-5455-96e0-5b9dbcec4b9e",
+      "target_ref": "vulnerability--13171af4-44da-5ca4-8c48-36873e8bcb86"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--6d9235d2-7fce-5570-b0fa-dd9ea397004e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -60831,6 +60864,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--7aa8d036-4c75-5f3c-90b6-f0cf99dd2c68",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--1358a865-64a0-5afd-8cc0-514d716c471b",
+      "target_ref": "vulnerability--13171af4-44da-5ca4-8c48-36873e8bcb86"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--7ab694b7-5214-5817-9aa0-7c8f73ae81b9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T23:12:42.000Z",
@@ -63049,6 +63093,17 @@
       "relationship_type": "has",
       "source_ref": "software--c60cefff-e0c0-50d6-9ce6-8ca5413e5977",
       "target_ref": "vulnerability--77763d53-d67d-53ec-97fd-c1a66ff8c430"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7f54307b-dddf-5e55-a593-da902aaa9e3b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T17:47:08.000Z",
+      "modified": "2026-12-07T17:47:08.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--efd42668-e561-5c87-857f-250c520db68d",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -110591,6 +110646,17 @@
       "relationship_type": "uses",
       "source_ref": "report--b7fe3a35-b4aa-5229-9c40-26174963a310",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e7dc69e6-6584-5965-b773-70c32f6e6d91",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f6e00fff-9558-5afd-a750-d698aebf7c60",
+      "target_ref": "vulnerability--abe21c40-07a5-5292-aeb7-7d7af92242eb"
     },
     {
       "type": "relationship",
@@ -277671,6 +277737,53 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--ae4c6189-9f8b-526d-bd74-683469773ff8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T17:48:25.000Z",
+      "modified": "2026-12-07T17:48:25.000Z",
+      "name": "Labstack Echo Path Normalization Middleware Bypass",
+      "description": "## Overview\nEcho, a Go web framework, is affected by a path normalization vulnerability in its static file handlers. This issue occurs when static file handlers normalize dot segments after route matching, which can permit the service of a file through a public static route even if the direct path to that file is restricted by route-level middleware. This vulnerability is reported as an incomplete fix for CVE-2026-55677.\n\n## Impact\nAn unauthenticated attacker can potentially bypass route-level middleware protections to read files that are also reachable through a static filesystem mount.\n\n## Recommendation\nUpgrade to Echo version 4.16.0 or 5.4.0 to remediate this vulnerability.",
+      "published": "2026-12-07T17:48:25.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1358a865-64a0-5afd-8cc0-514d716c471b",
+        "software--f8cd1a04-023f-5455-96e0-5b9dbcec4b9e",
+        "vulnerability--13171af4-44da-5ca4-8c48-36873e8bcb86",
+        "vulnerability--e75e375b-5505-5b62-9fc1-cf32dbff8038"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-echo-path-traversal-cve-2026-118654",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-echo-path-traversal-cve-2026-118654/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-118654"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118654"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-echo-path-traversal-cve-2026-118654",
+      "x_craftedsignal_event_id": "brief-2026-12-07-echo-path-traversal-cve-2026-118654",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-echo-path-traversal-cve-2026-118654/",
+      "x_craftedsignal_activity_at": "2026-12-07T17:48:25.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 5.9,
+      "x_craftedsignal_epss_max": 0.00546,
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--ae65f068-b237-53f4-b365-d789cf25a43f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T03:31:45.000Z",
@@ -336836,6 +336949,57 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--efd42668-e561-5c87-857f-250c520db68d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T17:47:08.000Z",
+      "modified": "2026-12-07T17:47:08.000Z",
+      "name": "Progress WhatsUp Gold: Missing authentication in network service (CVE-2026-124049)",
+      "description": "## Overview\nProgress WhatsUp Gold versions prior to 26.1.0 contain a missing authentication vulnerability in a network service. This issue is tracked under CVE-2026-124049.\n\n## Attack Chain\nThe vulnerability allows an unauthenticated remote attacker to execute arbitrary code. The CVSS v3.1 vector is CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:H, which indicates network attack vector, high attack complexity, low privileges required, and required user interaction.\n\n## Impact\nSuccessful exploitation allows an unauthenticated remote attacker to execute arbitrary code.\n\n## Recommendation\nUpgrade to WhatsUp Gold version 26.1.0 or later to address this vulnerability.",
+      "published": "2026-12-07T17:47:08.000Z",
+      "labels": [
+        "CVE-2026-124049"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f6e00fff-9558-5afd-a750-d698aebf7c60",
+        "vulnerability--abe21c40-07a5-5292-aeb7-7d7af92242eb"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-whatsup-gold-auth-bypass-cve-2026-124049",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-whatsup-gold-auth-bypass-cve-2026-124049/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-124049"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://docs.progress.com/bundle/whatsupgold-release-notes-26-1/page/WhatsUp-Gold-2026.1-Release-Notes.html"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124049"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-whatsup-gold-auth-bypass-cve-2026-124049",
+      "x_craftedsignal_event_id": "brief-2026-12-07-whatsup-gold-auth-bypass-cve-2026-124049",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-whatsup-gold-auth-bypass-cve-2026-124049/",
+      "x_craftedsignal_activity_at": "2026-12-07T17:47:08.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--efe5cb3a-d0e9-5f48-9f88-04ae013a4315",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-22T22:38:16.000Z",
@@ -354506,6 +354670,13 @@
       "spec_version": "2.1",
       "id": "software--134b55b6-5f0b-594c-9c7e-af0d88c80102",
       "name": "The Grand Job (\u003c= 1.2.1)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--1358a865-64a0-5afd-8cc0-514d716c471b",
+      "name": "echo \u003c 4.16.0",
+      "vendor": "labstack"
     },
     {
       "type": "software",
@@ -387848,6 +388019,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--f8cd1a04-023f-5455-96e0-5b9dbcec4b9e",
+      "name": "echo \u003e= 5.0.0, \u003c 5.4.0",
+      "vendor": "labstack"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--f8ee903d-2bf3-5c7d-806d-92cf16ab930c",
       "name": "CA1200-PoE (= 5.9c.3994_B20190326)",
       "vendor": "TOTOLINK"
@@ -394975,6 +395153,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-126166",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126166"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--13171af4-44da-5ca4-8c48-36873e8bcb86",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-55677",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-55677",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-55677"
         }
       ]
     },
@@ -443573,6 +443767,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--abe21c40-07a5-5292-aeb7-7d7af92242eb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-124049",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-124049",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124049"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--abef9d13-9b17-504b-a11e-7b726e86c04f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -462815,6 +463025,22 @@
           "source_name": "cve",
           "external_id": "CVE-2019-14514",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-14514"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e75e375b-5505-5b62-9fc1-cf32dbff8038",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-118654",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-118654",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118654"
         }
       ]
     },
