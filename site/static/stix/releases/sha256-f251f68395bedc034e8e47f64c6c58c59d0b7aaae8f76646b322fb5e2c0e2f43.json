@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--2750eab3-7342-5b17-8dac-553400fd9cf0",
+  "id": "bundle--b8e30bd4-4c11-5ef2-bded-b8216e3cb0b0",
   "objects": [
     {
       "type": "attack-pattern",
@@ -9336,6 +9336,17 @@
       "relationship_type": "has",
       "source_ref": "software--2f0754b8-da5a-5822-aee9-74f14ade0095",
       "target_ref": "vulnerability--167b38b2-84d8-5e87-93a5-0ad4213c90e3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--09ceae83-1bc6-57f4-b6ce-936f116662b7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T18:33:38.000Z",
+      "modified": "2026-12-07T18:33:38.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--cb19b24f-d9d7-589e-9854-288ace89d602",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -60475,6 +60486,17 @@
       "relationship_type": "has",
       "source_ref": "software--037b7c15-3a66-5c4b-aa2e-f1971f2fa3ad",
       "target_ref": "vulnerability--64e8df14-507c-5f4a-ba11-0f32047a9051"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--79d2230c-0cf0-5e1e-a6fa-7b268df32db1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ea67bd2a-48cc-5a71-aa86-30be2ff3addc",
+      "target_ref": "vulnerability--4ed7fdaf-0b45-54d4-b7a3-73c792947d4b"
     },
     {
       "type": "relationship",
@@ -302651,6 +302673,67 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--cb19b24f-d9d7-589e-9854-288ace89d602",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T18:33:38.000Z",
+      "modified": "2026-12-07T18:33:38.000Z",
+      "name": "cve-search: Unauthenticated NoSQL Injection in /fetch_cve_data (CVE-2026-59509)",
+      "description": "## Overview\ncve-search versions 4.0 through 6.0.0 are vulnerable to an unauthenticated NoSQL injection flaw in the POST /fetch_cve_data endpoint. The issue arises from insufficient input validation when building MongoDB queries from user-supplied parameters, enabling an attacker to read any application collection without authentication.\n\n## Attack Chain\nThe DataTables AJAX endpoint (/fetch_cve_data) processes request parameters such as 'retrieve' and column descriptors directly into MongoDB queries. An unauthenticated attacker can manipulate these inputs to exfiltrate data, including usernames and PBKDF2 password hashes from the mgmt_users collection, or conduct blind boolean-based character extraction using regex filters.\n\n## Impact\nSuccessful exploitation allows an attacker to read arbitrary MongoDB collections. When authentication is enabled, this can lead to the exposure of administrative credentials and potential account compromise.\n\n## Recommendation\nUpgrade to cve-search version 6.0.1 or later, which restricts the endpoint to the 'cves' collection, implements an allow-list for column fields, and introduces bounds on pagination parameters.",
+      "published": "2026-12-07T18:33:38.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--ea67bd2a-48cc-5a71-aa86-30be2ff3addc",
+        "vulnerability--4ed7fdaf-0b45-54d4-b7a3-73c792947d4b"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-cve-2026-59509",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-cve-2026-59509/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-59509"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/cve-search/cve-search/issues/1217"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/cve-search/cve-search/pull/1218"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59509"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=468C1526-1CE8-53C6-A20E-115878983A6F"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=468C1526-1CE8-53C6-A20E-115878983A6F\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-cve-2026-59509",
+      "x_craftedsignal_event_id": "brief-2026-12-07-cve-2026-59509",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-cve-2026-59509/",
+      "x_craftedsignal_activity_at": "2026-12-07T18:33:38.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_epss_max": 0.01196,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--cb25c026-db65-5652-bb80-4fd9d2853f02",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-13T12:18:35.000Z",
@@ -385898,6 +385981,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--ea67bd2a-48cc-5a71-aa86-30be2ff3addc",
+      "name": "cve-search (\u003e= v4.0, \u003c= v6.0.0)",
+      "vendor": "cve-search"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--ea8009bb-df6d-5952-b848-e9b5bea06a28",
       "name": "FlashSystem",
       "vendor": "IBM"
@@ -413393,6 +413483,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-119779",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119779"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--4ed7fdaf-0b45-54d4-b7a3-73c792947d4b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-59509",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-59509",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59509"
         }
       ]
     },

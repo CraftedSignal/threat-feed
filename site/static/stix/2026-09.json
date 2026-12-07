@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--64b19d49-1bbd-5391-b3b4-24c28f303cd5",
+  "id": "bundle--9b329dd5-c343-5cce-96f3-4f6850fad45e",
   "objects": [
     {
       "type": "attack-pattern",
@@ -11716,17 +11716,6 @@
       "relationship_type": "uses",
       "source_ref": "report--2632bd86-a985-58d8-89f4-2e7138bb9ced",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--3a8966c9-b352-50c7-8682-59fe22b73dab",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--29e64bbc-859a-55de-838f-0f0862b1d782",
-      "target_ref": "vulnerability--ada5f73f-5e6d-5bb7-aceb-67e337b587e3"
     },
     {
       "type": "relationship",
@@ -87206,55 +87195,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--f9ebbf1d-a3f9-5ac5-a948-e8caeec3b153",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-08T18:54:27.000Z",
-      "modified": "2026-11-19T18:13:06.000Z",
-      "name": "Apache Tomcat Remote Code Execution Vulnerability (CVE-2025-24813)",
-      "description": "## Overview\n\nApache Tomcat is vulnerable to a critical remote code execution (RCE) flaw tracked as CVE-2025-24813. The vulnerability is rated at CVSS 10.0 and allows unauthenticated attackers to execute arbitrary code over the network without requiring user interaction. Impacted versions include Apache Tomcat releases prior to 9.0.99, 10.1.35, and 11.0.3, as well as specific earlier iterations in the 10.1.x and 11.0.x branches. Following the public disclosure, exploit scripts and multi-threaded scanning tools have been released on platforms like GitHub, significantly lowering the barrier for entry for malicious actors to identify and compromise exposed instances. Given the severity of the RCE and the presence of functional PoC code, organizations running affected Tomcat servers are at high risk of immediate compromise.\n\n## Impact\n\nSuccessful exploitation of CVE-2025-24813 grants attackers full control over the vulnerable Apache Tomcat instance. As the vulnerability allows unauthenticated RCE, attackers can achieve complete system compromise, data exfiltration, and lateral movement within the network. The CVSS 10.0 score indicates that the impact on confidentiality, integrity, and availability is total, potentially affecting any enterprise environment using these versions of Tomcat for application hosting.\n\n## Recommendation\n\n1. Patch Apache Tomcat to the latest versions (9.0.99, 10.1.35, or 11.0.3) immediately.\n2. Inventory internet-facing Apache Tomcat instances and move them behind WAF/authentication layers if patching cannot be performed immediately.\n3. Monitor web server logs for suspicious requests involving unexpected command injection attempts or unusual POST methods aimed at Tomcat endpoints.\n4. Deploy detection logic to monitor for unexpected child processes spawned by the Tomcat Java process (e.g., cmd.exe, sh, or powershell.exe).\n",
-      "published": "2026-09-08T18:54:27.000Z",
-      "labels": [
-        "rce",
-        "vulnerability",
-        "webserver"
-      ],
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--29e64bbc-859a-55de-838f-0f0862b1d782",
-        "vulnerability--ada5f73f-5e6d-5bb7-aceb-67e337b587e3"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-cve-2025-24813-tomcat-rce",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2025-24813-tomcat-rce/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-MSADEGHKARIMI-CVE-2025-24813-EXPLOIT"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-09-cve-2025-24813-tomcat-rce",
-      "x_craftedsignal_event_id": "brief-2026-09-cve-2025-24813-tomcat-rce",
-      "x_craftedsignal_revision": 2,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2025-24813-tomcat-rce/",
-      "x_craftedsignal_activity_at": "2026-11-19T18:13:06.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "threat",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "confirmed_active",
-        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-        "observed_at": "2025-04-01T00:00:00.000Z",
-        "confidence": "high"
-      },
-      "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.99942,
-      "x_craftedsignal_kev_status": "true"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--fa0ce5cd-6ad0-52cd-809e-6ba788f8875f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T19:13:41.000Z",
@@ -90188,13 +90128,6 @@
       "id": "software--29d04f92-072c-59ce-8d8d-fc059c00456e",
       "name": "PocketBase (\u003c 0.22.48, \u003e= 0.23.0, \u003c 0.39.7)",
       "vendor": "PocketBase"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--29e64bbc-859a-55de-838f-0f0862b1d782",
-      "name": "Tomcat (\u003c 9.0.99, 10.1.35, 11.0.3, 10.1.0, 11.0.0)",
-      "vendor": "Apache"
     },
     {
       "type": "software",
@@ -108718,22 +108651,6 @@
           "source_name": "cve",
           "external_id": "CVE-2021-38003",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-38003"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--ada5f73f-5e6d-5bb7-aceb-67e337b587e3",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2025-24813",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2025-24813",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-24813"
         }
       ]
     },
