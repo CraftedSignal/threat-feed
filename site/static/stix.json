@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--725fb20e-f89c-5405-9278-d61624773670",
+  "id": "bundle--a9d34e97-7465-54b4-b125-a781e8ee673c",
   "objects": [
     {
       "type": "attack-pattern",
@@ -431,6 +431,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1499",
           "url": "https://attack.mitre.org/techniques/T1499"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--1657bf45-8ce1-5ed4-89ff-e822bd06e74a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Video Capture",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125",
+          "url": "https://attack.mitre.org/techniques/T1125"
         }
       ]
     },
@@ -1749,6 +1765,22 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
+      "id": "attack-pattern--7335ec21-9716-5ef3-b856-4172abdb853c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Pluggable Authentication Modules",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1556.003",
+          "url": "https://attack.mitre.org/techniques/T1556/003"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
       "id": "attack-pattern--745c9492-77e4-5572-9132-308959464536",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2863,6 +2895,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1204",
           "url": "https://attack.mitre.org/techniques/T1204"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--d8320f89-a858-5577-9fe5-4eca9c758c84",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Screen Capture",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1113",
+          "url": "https://attack.mitre.org/techniques/T1113"
         }
       ]
     },
@@ -14752,6 +14800,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--15787169-efad-54a2-b0ad-2f2feef2b750",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T21:35:12.000Z",
+      "modified": "2026-12-07T21:35:12.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--90c2f146-1ebd-504f-b860-514b2a8ec0db",
+      "target_ref": "attack-pattern--7335ec21-9716-5ef3-b856-4172abdb853c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--15888417-addf-55d8-bca5-74666b5635ba",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -15331,6 +15390,17 @@
       "relationship_type": "has",
       "source_ref": "software--01653a97-63ab-5cac-9c4d-b92ff84fcb50",
       "target_ref": "vulnerability--985dfe49-d3aa-50e4-8e26-e289a2cbd4ee"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--16977a92-d6a4-554f-9d01-b0914c9a5419",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T21:35:47.000Z",
+      "modified": "2026-12-07T21:36:31.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--19f3b283-29a5-5fcc-accb-7468ffaa01af",
+      "target_ref": "attack-pattern--e36dde55-a247-51ae-915b-0aac12302837"
     },
     {
       "type": "relationship",
@@ -21733,6 +21803,17 @@
       "relationship_type": "has",
       "source_ref": "software--62b84619-fe01-50d3-8205-a296188cc948",
       "target_ref": "vulnerability--7fffea83-960e-59c7-996c-b0a537e126ae"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--242e46f9-17e5-509d-b7a6-891fea78e071",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T21:36:13.000Z",
+      "modified": "2026-12-07T21:36:13.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--a7a54106-1070-5532-9d0f-3d14df22aa80",
+      "target_ref": "attack-pattern--e36dde55-a247-51ae-915b-0aac12302837"
     },
     {
       "type": "relationship",
@@ -44474,6 +44555,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--564ccbc3-ead3-5580-abd3-d7fc5bc81c9b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T21:34:49.000Z",
+      "modified": "2026-12-07T21:34:49.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--2f256368-667b-57f3-bd4b-4b22fd397769",
+      "target_ref": "attack-pattern--d8320f89-a858-5577-9fe5-4eca9c758c84"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--56507af0-5873-5e48-ab7c-51c995e1424f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -46652,6 +46744,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--5afe85d5-76f0-53e8-b322-e032eb0fa0c7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T21:34:49.000Z",
+      "modified": "2026-12-07T21:34:49.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--2f256368-667b-57f3-bd4b-4b22fd397769",
+      "target_ref": "attack-pattern--1657bf45-8ce1-5ed4-89ff-e822bd06e74a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5b0ed62b-6309-5984-a7f7-d310cdb45d2c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -47891,6 +47994,17 @@
       "relationship_type": "has",
       "source_ref": "software--23d1cade-229a-5e47-8637-b62989bbc02c",
       "target_ref": "vulnerability--775780ec-0ac6-5ba1-9610-b58964b1bb34"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5e018548-6d77-595e-94de-18f1eda9aa27",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T21:35:47.000Z",
+      "modified": "2026-12-07T21:36:31.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--19f3b283-29a5-5fcc-accb-7468ffaa01af",
+      "target_ref": "attack-pattern--e26451c2-381a-5681-88b3-9fe88c4d5e5a"
     },
     {
       "type": "relationship",
@@ -62433,17 +62547,6 @@
       "relationship_type": "uses",
       "source_ref": "report--7415086b-9f74-5fb5-a1e9-acb83caae508",
       "target_ref": "attack-pattern--94afc18a-e28b-5cfc-8590-dcc0c02113cb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--7d730b8e-2c3b-56dd-979f-f17039022b9b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--e5d9f204-c533-52f6-b0fa-f5b0df25c9a3",
-      "target_ref": "vulnerability--80393bef-1fd2-5afa-9d82-8b27bd4f90fd"
     },
     {
       "type": "relationship",
@@ -105843,6 +105946,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--dc907e46-38d9-535f-a273-825e2ab9ab8b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T21:35:40.000Z",
+      "modified": "2026-12-07T21:35:40.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--958ae6bf-4868-51d8-a2ff-5b9edd0265eb",
+      "target_ref": "attack-pattern--f6527a2b-c69f-519b-8d31-d89eafd2aae8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--dc9173eb-448f-534b-93d8-ec24e30422a8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -106180,6 +106294,17 @@
       "relationship_type": "has",
       "source_ref": "software--75708b38-8519-5ee8-8e81-b60ebaaa2429",
       "target_ref": "vulnerability--915dd365-0cc9-5f4a-b463-f5e266725da3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--dd3e58e0-0aeb-58fd-a0d7-187d9afa451a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T21:35:47.000Z",
+      "modified": "2026-12-07T21:36:31.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--19f3b283-29a5-5fcc-accb-7468ffaa01af",
+      "target_ref": "attack-pattern--942c509a-a6cb-5ec1-bdbc-488dbadf021d"
     },
     {
       "type": "relationship",
@@ -143752,6 +143877,82 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--19f3b283-29a5-5fcc-accb-7468ffaa01af",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T21:35:47.000Z",
+      "modified": "2026-12-07T21:36:31.000Z",
+      "name": "NVIDIA OpenShell: Unusual binary egress detection",
+      "description": "## Overview\n\nThis detection rule monitors NVIDIA OpenShell sandbox environments for potential unauthorized command and control (C2) activity. It baselines process executables over a 14-day window and triggers an alert when a previously unseen binary successfully initiates an allowed outbound network connection. Such activity may indicate the introduction of malicious tools, unauthorized use of interpreters, or prompt-injected agents communicating through established policy apertures.\n\n## Impact\n\nSuccessful identification of new binaries making outbound connections allows security teams to identify potential policy scope drift, unauthorized tool execution, or malicious agent activity.\n\n## Recommendation\n\n- Deploy the Elastic OpenShell integration, which requires Elastic Stack 9.4.0 or later.\n- Ensure OCSF-formatted logs from the OpenShell Sandbox Supervisor are ingested.\n- Audit existing OpenShell sandbox policies to ensure binary and destination authorizations are scoped to the minimum necessary requirements.\n- Use the provided investigation fields to validate the origin of unexpected binaries, reviewing command-line arguments and parent processes to differentiate between legitimate updates and malicious activity.",
+      "published": "2026-12-07T21:35:47.000Z",
+      "labels": [
+        "Data Source: OpenShell",
+        "Domain: Container",
+        "Domain: GenAI",
+        "Tactic: Command and Control",
+        "Use Case: Threat Detection"
+      ],
+      "object_refs": [
+        "attack-pattern--942c509a-a6cb-5ec1-bdbc-488dbadf021d",
+        "attack-pattern--e26451c2-381a-5681-88b3-9fe88c4d5e5a",
+        "attack-pattern--e36dde55-a247-51ae-915b-0aac12302837",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a09d6e45-a5be-5178-94c9-cc07763bb0b4"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-openshell-egress-detection",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-openshell-egress-detection/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://docs.nvidia.com/openshell/observability/logging"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://docs.nvidia.com/openshell/observability/ocsf-json-export"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/integrations/openshell/command_and_control_openshell_allowed_egress_unusual_binary.toml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/integrations/openshell/command_and_control_openshell_http_authority_mismatch.toml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/integrations/openshell/command_and_control_openshell_ip_literal_or_nonweb_port_egress.toml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/integrations/openshell/command_and_control_openshell_unauthorized_binary_egress.toml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/integrations/openshell/discovery_openshell_sandbox_private_network_connection.toml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.elastic.co/docs/reference/integrations/openshell"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-openshell-egress-detection",
+      "x_craftedsignal_event_id": "brief-2026-12-07-openshell-egress-detection",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-openshell-egress-detection/",
+      "x_craftedsignal_activity_at": "2026-12-07T21:36:31.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--1a03fa6b-2206-5aac-af33-9a59014281ca",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-08T19:35:07.000Z",
@@ -162627,6 +162828,50 @@
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-kubernetes-privileged-pod/",
       "x_craftedsignal_activity_at": "2026-11-16T10:21:50.000Z",
       "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2f256368-667b-57f3-bd4b-4b22fd397769",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T21:34:49.000Z",
+      "modified": "2026-12-07T21:34:49.000Z",
+      "name": "Linux Video Recording or Screenshot Activity Detected",
+      "description": "## Overview\n\nThis rule identifies the launch of common Linux screenshot or screen-recording tools - such as scrot, gnome-screenshot, flameshot, grim, or obs - when triggered by an atypical parent process. Adversaries may use these utilities for reconnaissance, credential theft, or the collection of sensitive visual data.\n\n## Attack Chain\n\nAttackers may use compromised user sessions or remote shells to spawn screenshot utilities during credential entry to capture MFA codes or application windows, or initiate screen recording to persistently capture desktop activity.\n\n## Impact\n\nUnauthorized capture of visual data can lead to espionage, credential theft, and the exposure of sensitive information displayed on the user's desktop or within application windows.\n\n## Recommendation\n\n- Investigate process lineage to determine if the capture was launched interactively or via non-standard means (e.g., SSH, cron, or systemd).\n- Inspect environment variables (DISPLAY, WAYLAND_DISPLAY, XAUTHORITY) and command-line arguments for anomalous capture targets.\n- Monitor for the creation of new media files (.png, .jpg, .webm, .mkv) in temporary or user-writable directories.\n- Harden environments by uninstalling unneeded utilities and enforcing access control policies like AppArmor or SELinux.",
+      "published": "2026-12-07T21:34:49.000Z",
+      "labels": [
+        "collection",
+        "linux",
+        "threat-detection"
+      ],
+      "object_refs": [
+        "attack-pattern--1657bf45-8ce1-5ed4-89ff-e822bd06e74a",
+        "attack-pattern--d8320f89-a858-5577-9fe5-4eca9c758c84",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-linux-screen-capture",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-screen-capture/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/linux/collection_potential_video_recording_or_screenshot_activity.toml"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-linux-screen-capture",
+      "x_craftedsignal_event_id": "brief-2026-12-07-linux-screen-capture",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-screen-capture/",
+      "x_craftedsignal_activity_at": "2026-12-07T21:34:49.000Z",
+      "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -251515,6 +251760,66 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--90c2f146-1ebd-504f-b860-514b2a8ec0db",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T21:35:12.000Z",
+      "modified": "2026-12-07T21:35:12.000Z",
+      "name": "Linux: Unauthorized modification of Pluggable Authentication Modules",
+      "description": "## Overview\n\nAdversaries targeting Linux systems may manipulate Pluggable Authentication Modules (PAM) to achieve persistence or intercept credentials. This activity involves the creation or modification of shared object files (.so) within system security directories (e.g., /lib/security/, /etc/pam.d/) or the alteration of configuration files such as /etc/pam.conf. This detection logic flags suspicious file creation and renaming operations within these sensitive paths while excluding known legitimate processes, such as package managers and system update utilities.\n\n## Recommendation\n\n- Deploy the provided detection logic to monitor file operations in critical PAM directories.\n- Investigate any alerts by verifying the parent process, user context, and command-line arguments to distinguish between legitimate system maintenance and unauthorized modifications.\n- If unauthorized changes are detected, restore affected PAM configurations from known good backups, rotate potentially compromised credentials, and conduct a thorough system scan for malicious payloads.\n- Maintain an updated allowlist of authorized system management processes to reduce false positives in the detection logic.",
+      "published": "2026-12-07T21:35:12.000Z",
+      "labels": [
+        "credential-access",
+        "linux",
+        "pam",
+        "persistence"
+      ],
+      "object_refs": [
+        "attack-pattern--7335ec21-9716-5ef3-b856-4172abdb853c",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-linux-pam-mod",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-pam-mod/"
+        },
+        {
+          "source_name": "reference",
+          "url": "http://0x90909090.blogspot.com/2016/06/creating-backdoor-in-pam-in-5-line-of.html"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/linux/persistence_pluggable_authentication_module_creation.toml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/eurialo/pambd"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/zephrax/linux-pam-backdoor"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.trendmicro.com/en_us/research/19/i/skidmap-linux-malware-uses-rootkit-capabilities-to-hide-cryptocurrency-mining-payload.html"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-linux-pam-mod",
+      "x_craftedsignal_event_id": "brief-2026-12-07-linux-pam-mod",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-pam-mod/",
+      "x_craftedsignal_activity_at": "2026-12-07T21:35:12.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--90da4d5e-6321-5773-a23c-3bcdeef36fec",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-14T08:22:24.000Z",
@@ -255664,6 +255969,63 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--958ae6bf-4868-51d8-a2ff-5b9edd0265eb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T21:35:40.000Z",
+      "modified": "2026-12-07T21:35:40.000Z",
+      "name": "Okta: Administrator role assignment detection",
+      "description": "## Overview\nThis detection rule monitors Okta system logs for the assignment of administrative roles to users or groups. Attackers who have compromised an Okta account may manipulate privileges to establish persistent access and maintain control over identity infrastructure. Authorized changes during normal IT operations such as onboarding or organizational restructuring may trigger this rule, necessitating investigation to confirm legitimacy.\n\n## Impact\nUnauthorized assignment of administrative roles enables adversaries to manage users, applications, policies, and security settings, facilitating broader environment compromise and data theft.\n\n## Recommendation\n- Deploy the provided detection logic to monitor Okta system logs for privilege grants involving administrator roles.\n- Investigate alerts by reviewing the actor and target account IDs, the specific privilege granted, and the client context (IP, user agent, session history).\n- Enforce administrative approval workflows for role assignments.\n- Revoke unauthorized roles immediately, reset credentials, and require MFA re-enrollment for compromised accounts.",
+      "published": "2026-12-07T21:35:40.000Z",
+      "labels": [
+        "Identity",
+        "Okta",
+        "Persistence",
+        "Privilege Escalation"
+      ],
+      "object_refs": [
+        "attack-pattern--f6527a2b-c69f-519b-8d31-d89eafd2aae8",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0ad5f62a-631d-5465-b953-a5f590928d6d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-okta-admin-privilege-assignment",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-okta-admin-privilege-assignment/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://developer.okta.com/docs/reference/api/event-types/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://developer.okta.com/docs/reference/api/system-log/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/integrations/okta/persistence_administrator_role_assigned_to_okta_user.toml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://help.okta.com/en/prod/Content/Topics/Security/administrators-admin-comparison.htm"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-okta-admin-privilege-assignment",
+      "x_craftedsignal_event_id": "brief-2026-12-07-okta-admin-privilege-assignment",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-okta-admin-privilege-assignment/",
+      "x_craftedsignal_activity_at": "2026-12-07T21:35:40.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -273130,6 +273492,64 @@
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-macos-network-share-discovery/",
       "x_craftedsignal_activity_at": "2026-11-28T20:42:55.000Z",
       "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a7a54106-1070-5532-9d0f-3d14df22aa80",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T21:36:13.000Z",
+      "modified": "2026-12-07T21:36:13.000Z",
+      "name": "NVIDIA OpenShell Sandbox Denied Connection Burst",
+      "description": "## Overview\n\nThe Elastic detection rule for NVIDIA OpenShell identifies a burst of policy-denied outbound connections from a single OpenShell sandbox to multiple distinct destination hostnames within a short window. This activity suggests that an agent is enumerating allowed network paths, which may precede exfiltration or command-and-control communication.\n\n## Attack Chain\n\nAn agent inside an OpenShell sandbox attempts to connect to multiple distinct destinations. If these requests are blocked by the sandbox network policy, the OpenShell Sandbox Supervisor generates audit events. This rule triggers when at least 25 denied connections to at least 10 distinct hostnames are observed for a single `container.id` within the 5-minute rule window.\n\n## Impact\n\nAdversaries may probe sandbox network boundaries to identify reachable egress paths for data theft or remote control. Normal agent workloads typically retry the same host rather than fanning out across multiple distinct hostnames.\n\n## Recommendation\n\n- Implement the rule using Elastic Stack 9.4.0 or later.\n- Enable OCSF logging in the OpenShell configuration to populate the required audit events.\n- Investigate alerts by reviewing the distinct destination domains and IPs, checking sandbox owner tasks, and looking for associated allowed connections in the same time window to identify the agent's intent.",
+      "published": "2026-12-07T21:36:13.000Z",
+      "labels": [
+        "Container",
+        "Discovery",
+        "GenAI",
+        "OpenShell",
+        "Threat Detection"
+      ],
+      "object_refs": [
+        "attack-pattern--e36dde55-a247-51ae-915b-0aac12302837",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--17b2154d-90e3-5af1-b440-63ee80a8ba08"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-openshell-denied-connection-burst",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-openshell-denied-connection-burst/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://docs.nvidia.com/openshell/observability/logging"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://docs.nvidia.com/openshell/observability/ocsf-json-export"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/integrations/openshell/discovery_openshell_denied_connection_burst.toml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.elastic.co/docs/reference/integrations/openshell"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-openshell-denied-connection-burst",
+      "x_craftedsignal_event_id": "brief-2026-12-07-openshell-denied-connection-burst",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-openshell-denied-connection-burst/",
+      "x_craftedsignal_activity_at": "2026-12-07T21:36:13.000Z",
+      "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -333900,49 +334320,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--eadf6c6c-b74a-5c69-beca-18cf18d53c29",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-07T20:20:47.000Z",
-      "modified": "2026-11-07T20:20:47.000Z",
-      "name": "RRD::CGI::Image: Denial of service via tzset() (CVE-2026-123776)",
-      "description": "## Overview\n\nRRD::CGI::Image versions through 0.01 are vulnerable to a denial-of-service condition where the tz parameter in a CGI query is passed directly to the Perl tzset() function. By supplying a FIFO or device path as the value for this parameter, an attacker can cause the underlying CGI process to block indefinitely, impacting application availability.\n\n## Impact\n\nAn attacker can induce a denial-of-service by blocking the CGI process, which may lead to resource exhaustion if multiple requests are sent to the affected Perl-based web application.\n\n## Recommendation\n\n- Audit web server access logs for requests to RRD::CGI::Image endpoints containing unusual 'tz' parameter values such as '/dev/' or pipe-like paths.\n- Patch or upgrade the RRD::CGI::Image module if a secure version becomes available via CPAN.\n- Implement request validation on the web server or application firewall level to restrict the 'tz' parameter to expected time zone format strings.\n",
-      "published": "2026-11-07T20:20:47.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--e5d9f204-c533-52f6-b0fa-f5b0df25c9a3",
-        "vulnerability--80393bef-1fd2-5afa-9d82-8b27bd4f90fd"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-07-rrd-cgi-image-denial-of-service",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-rrd-cgi-image-denial-of-service/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://metacpan.org/dist/RRD-CGI-Image"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://seclists.org/oss-sec/2026/q4/575"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-11-07-rrd-cgi-image-denial-of-service",
-      "x_craftedsignal_event_id": "brief-2026-11-07-rrd-cgi-image-denial-of-service",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-rrd-cgi-image-denial-of-service/",
-      "x_craftedsignal_activity_at": "2026-11-07T20:20:47.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--eaee3390-08e6-5b49-acbf-9be2fa8f5635",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-16T16:20:45.000Z",
@@ -354934,6 +355311,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0ad5f62a-631d-5465-b953-a5f590928d6d",
+      "name": "Okta",
+      "vendor": "Okta"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--0ae5c0e6-0bc3-5c24-aaa6-9c9ae7d523c1",
       "name": "yii2-cms (\u003c= 1.0.2)",
       "vendor": "weison-tech"
@@ -356870,6 +357254,13 @@
       "id": "software--17840450-684d-574e-886c-84132337c120",
       "name": "OpenSSL",
       "vendor": "OpenSSL"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--17b2154d-90e3-5af1-b440-63ee80a8ba08",
+      "name": "NVIDIA OpenShell (requires Elastic Stack 9.4.0 or later)",
+      "vendor": "NVIDIA"
     },
     {
       "type": "software",
@@ -386784,12 +387175,6 @@
       "id": "software--e5c7a40b-8f92-5327-879b-2e8d524ed60a",
       "name": "Apache TomEE (org.apache.tomee:openejb-http: 10.0.0-M1 to 10.2.0)",
       "vendor": "Apache Software Foundation"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--e5d9f204-c533-52f6-b0fa-f5b0df25c9a3",
-      "name": "RRD::CGI::Image (through 0.01)"
     },
     {
       "type": "software",
@@ -430705,22 +431090,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-123475",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123475"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--80393bef-1fd2-5afa-9d82-8b27bd4f90fd",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-123776",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-123776",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123776"
         }
       ]
     },

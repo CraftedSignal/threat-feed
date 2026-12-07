@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--006b229e-0a45-54e8-990e-7a9c1391565d",
+  "id": "bundle--07fc3b29-f9b7-58b9-a49a-604781d99885",
   "objects": [
     {
       "type": "attack-pattern",
@@ -6810,17 +6810,6 @@
       "relationship_type": "uses",
       "source_ref": "report--1fe03c1f-c9dd-55db-839f-4b1c08420f7e",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--16175a23-e9b6-5aa5-a511-559f51fa63bb",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-08T20:37:26.000Z",
-      "modified": "2026-09-08T20:37:26.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--4a5f6ab6-d52f-5dc9-ab07-c253ba85c65a",
-      "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
     },
     {
       "type": "relationship",
@@ -18008,17 +17997,6 @@
       "relationship_type": "has",
       "source_ref": "software--02f73230-8646-5ec8-a19e-62c79bcbcc1d",
       "target_ref": "vulnerability--8f5f8ca5-fdfa-5abd-a70f-216e26c17279"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--6e2ace6c-c5a1-571b-b4bc-536dd840b20e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--e0164733-90e3-5d18-8fbe-3beff175d5d3",
-      "target_ref": "vulnerability--df3933bc-fd8b-53fa-bd22-b0c56208df8f"
     },
     {
       "type": "relationship",
@@ -51350,47 +51328,6 @@
       },
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_epss_max": 0.0035,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--4a5f6ab6-d52f-5dc9-ab07-c253ba85c65a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-08T20:37:26.000Z",
-      "modified": "2026-09-08T20:37:26.000Z",
-      "name": "Remote Code Execution in Graphic Fonts Component",
-      "description": "## Overview\n\nMicrosoft has disclosed a critical heap-based buffer overflow vulnerability identified as CVE-2026-72986 affecting the Graphic Fonts component. This vulnerability is classified as remote code execution, enabling an unauthorized attacker to send specially crafted data over a network to the target system. Successful exploitation results in the attacker executing arbitrary code within the context of the affected process. As this component handles font rendering, it is frequently invoked when processing documents, images, or web content containing embedded fonts. Defenders should prioritize patching systems where this component is active, as the ability to trigger the overflow remotely without authentication presents a significant risk for lateral movement or initial system compromise.\n\n## Impact\n\nSuccessful exploitation of CVE-2026-72986 allows unauthenticated attackers to gain remote code execution on the target host. This can lead to full system compromise, data exfiltration, or the deployment of secondary malicious payloads within the targeted network environment. Organizations using Windows environments where the Graphic Fonts component parses untrusted or external data are at the highest risk.\n\n## Recommendation\n\nPrioritize applying the relevant security updates provided by Microsoft for CVE-2026-72986 across all Windows systems. Ensure automated patch management systems are configured to deploy security-only updates to mitigate this vulnerability. If patching cannot be performed immediately, restrict network access to the affected systems from untrusted zones to reduce the attack surface for remote exploitation.\n",
-      "published": "2026-09-08T20:37:26.000Z",
-      "object_refs": [
-        "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--e0164733-90e3-5d18-8fbe-3beff175d5d3",
-        "vulnerability--df3933bc-fd8b-53fa-bd22-b0c56208df8f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-08-cve-2026-72986-graphic-fonts-rce",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-graphic-fonts-rce/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72986"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-08-cve-2026-72986-graphic-fonts-rce",
-      "x_craftedsignal_event_id": "brief-2026-09-08-cve-2026-72986-graphic-fonts-rce",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-graphic-fonts-rce/",
-      "x_craftedsignal_activity_at": "2026-09-08T20:37:26.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -96661,12 +96598,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--e0164733-90e3-5d18-8fbe-3beff175d5d3",
-      "name": "Graphic Fonts"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--e01cd750-9374-5f84-ba2e-1b950c3249e9",
       "name": "jshERP (3.6)",
       "vendor": "jshERP"
@@ -111871,22 +111802,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-41293",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41293"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--df3933bc-fd8b-53fa-bd22-b0c56208df8f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-72986",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-72986",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72986"
         }
       ]
     },
