@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--274e553c-d0c8-54a4-8d42-079be6b8e068",
+  "id": "bundle--f9778920-1bd5-52c5-9393-68ded70669d8",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1055,6 +1055,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1589.001",
           "url": "https://attack.mitre.org/techniques/T1589/001"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--ce03e15a-3e03-5639-98e6-b790ad78c8fb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Subvert Trust Controls",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1553",
+          "url": "https://attack.mitre.org/techniques/T1553"
         }
       ]
     },
@@ -3259,6 +3275,17 @@
       "relationship_type": "uses",
       "source_ref": "report--a724e2a6-ff96-5def-8829-8a5c25c459ca",
       "target_ref": "attack-pattern--67193ec2-dec7-586e-a385-cc0f1baa8526"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0ef1d3b3-a197-5372-9e01-15cfe66eec5d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--91c2c8c2-66aa-5ef3-b020-c0f4dddd7ecd",
+      "target_ref": "vulnerability--a0c41810-8852-51bf-9e88-f1797b7778d1"
     },
     {
       "type": "relationship",
@@ -8433,6 +8460,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3bc8ab31-7895-5788-8f5f-794b328eccf5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--91c2c8c2-66aa-5ef3-b020-c0f4dddd7ecd",
+      "target_ref": "vulnerability--bd00d160-0563-5783-95e3-8831b8e012ad"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--3bd44c60-b1b5-51c6-b05f-0b2e6b152189",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -9346,6 +9384,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--438f0d90-71b7-5c72-9f48-9a4cba5d0565",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--91c2c8c2-66aa-5ef3-b020-c0f4dddd7ecd",
+      "target_ref": "vulnerability--1391030c-8f91-56f9-9ed2-d40cd0b8061a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--43974c52-abdd-50d6-88da-6b26f7cc00cb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:25:02.000Z",
@@ -9991,6 +10040,17 @@
       "relationship_type": "has",
       "source_ref": "software--3a511e88-474f-521d-a8cc-ba7a27ec7377",
       "target_ref": "vulnerability--6c24aa2e-f4c0-5b2a-a040-e8e35fdc3622"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--49b4aa65-4ca8-5e29-a3ba-984188f2c109",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--91c2c8c2-66aa-5ef3-b020-c0f4dddd7ecd",
+      "target_ref": "vulnerability--4a233c8f-c2f9-591f-a68f-b54e7d31ab37"
     },
     {
       "type": "relationship",
@@ -14065,6 +14125,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6c6bf15e-cf5b-530f-8660-5891739fe83a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f1d9b469-461e-56b9-b987-8b9bf85f0122",
+      "target_ref": "vulnerability--83130d0b-6c95-5a05-a2d8-741d15fd11a3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--6c7eaab3-53b2-55db-8bcb-88f4719b5f1b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -15491,6 +15562,17 @@
       "relationship_type": "has",
       "source_ref": "software--36da0ba3-6524-536f-aaf5-999b30189950",
       "target_ref": "vulnerability--fe1d8991-6600-5da8-9762-7e716581059c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--79f82160-9beb-5b65-aae0-a26f7977cb45",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T23:53:54.000Z",
+      "modified": "2026-12-07T23:53:54.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--0756220b-0a3d-5ef9-a3de-d6c78396fa10",
+      "target_ref": "attack-pattern--ce03e15a-3e03-5639-98e6-b790ad78c8fb"
     },
     {
       "type": "relationship",
@@ -17134,6 +17216,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--8a84a719-68c5-50a5-af7e-cc858f5d6a54",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--91c2c8c2-66aa-5ef3-b020-c0f4dddd7ecd",
+      "target_ref": "vulnerability--ad481a1c-3f83-55a7-a582-b9e4736876d8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--8aa10229-7e03-5fc6-8bb1-2ec5da0eabaf",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -17669,6 +17762,17 @@
       "relationship_type": "has",
       "source_ref": "software--394ebe9f-100b-5db8-b879-379feb9d0ed5",
       "target_ref": "vulnerability--6dc8dd41-3edd-5afa-8cb4-29c1cfda95e1"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8f836cbd-a409-5561-843d-28a0edc1820d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T23:54:00.000Z",
+      "modified": "2026-12-07T23:54:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--1b986b8b-3aa5-5d56-b2cf-d4284b66f884",
+      "target_ref": "attack-pattern--ce03e15a-3e03-5639-98e6-b790ad78c8fb"
     },
     {
       "type": "relationship",
@@ -18978,6 +19082,17 @@
       "relationship_type": "uses",
       "source_ref": "report--cc1b2bed-25e8-524a-83db-25247301a729",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9ada9f5e-7f56-507a-b599-eb3d455fc55a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--91c2c8c2-66aa-5ef3-b020-c0f4dddd7ecd",
+      "target_ref": "vulnerability--53faf98d-ac23-53e8-85e0-e6a80530e5ab"
     },
     {
       "type": "relationship",
@@ -20621,6 +20736,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a85a1011-da83-5477-843d-c300582f6490",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--91c2c8c2-66aa-5ef3-b020-c0f4dddd7ecd",
+      "target_ref": "vulnerability--b1a87d50-c7c2-53ea-9aa2-0df060192402"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a8862df5-545d-5d6e-89ba-2a760de17c60",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -22102,6 +22228,17 @@
       "relationship_type": "has",
       "source_ref": "software--baac28d6-658d-5dd7-af48-eea7d862c5c9",
       "target_ref": "vulnerability--e3248d39-7297-5d0c-8ef8-f60edf574c3b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b5c20739-bb11-5b5b-9aae-0f7abcbd0070",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T23:53:31.000Z",
+      "modified": "2026-12-07T23:53:31.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--a924bdbc-1935-547c-a712-3ccf4fd7b4ad",
+      "target_ref": "attack-pattern--06c109c8-8e07-5b04-b7b8-bf0681292f05"
     },
     {
       "type": "relationship",
@@ -24621,6 +24758,17 @@
       "relationship_type": "has",
       "source_ref": "software--f479f07c-0648-551c-b6ca-3d4b65eb4400",
       "target_ref": "vulnerability--4ae68079-cc20-55f9-a9f2-71d63f3dabfd"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--cac11a0b-50f3-5227-a5c3-96a42043d8e0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T23:54:23.000Z",
+      "modified": "2026-12-07T23:54:23.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--419bf6d2-42e0-54d6-8677-03959be68d31",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
     },
     {
       "type": "relationship",
@@ -32155,6 +32303,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--0756220b-0a3d-5ef9-a3de-d6c78396fa10",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T23:53:54.000Z",
+      "modified": "2026-12-07T23:53:54.000Z",
+      "name": "Crypt::OpenPGP: Signature validation bypass (CVE-2026-134729)",
+      "description": "## Overview\nCrypt::OpenPGP versions before 1.22 for Perl incorrectly validate signatures on text data. The library performs two hash operations - one with trailing whitespace and one without - and accepts the signature if either matches. This behavior allows an attacker who can modify a signed message to append trailing whitespace to any line while the library continues to report the signature as valid. The vulnerability persists because the signature verification process relies on the literal data packet mode rather than the signature type.\n\n## Impact\nAn attacker capable of altering a signed message can append whitespace to lines within the data. This bypasses cryptographic integrity checks, allowing for the modification of signed communications or data without triggering a validation failure.\n\n## Recommendation\n- Upgrade Crypt::OpenPGP to version 1.22 or later.",
+      "published": "2026-12-07T23:53:54.000Z",
+      "object_refs": [
+        "attack-pattern--ce03e15a-3e03-5639-98e6-b790ad78c8fb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--91c2c8c2-66aa-5ef3-b020-c0f4dddd7ecd",
+        "vulnerability--b1a87d50-c7c2-53ea-9aa2-0df060192402"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-crypt-openpgp-signature-bypass-cve-2026-134729",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-crypt-openpgp-signature-bypass-cve-2026-134729/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-134729"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134729"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-crypt-openpgp-signature-bypass-cve-2026-134729",
+      "x_craftedsignal_event_id": "brief-2026-12-07-crypt-openpgp-signature-bypass-cve-2026-134729",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-crypt-openpgp-signature-bypass-cve-2026-134729/",
+      "x_craftedsignal_activity_at": "2026-12-07T23:53:54.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00222,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--0774a2ad-dfab-5549-b546-205886a6382d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T20:22:07.000Z",
@@ -36554,6 +36748,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--1b986b8b-3aa5-5d56-b2cf-d4284b66f884",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T23:54:00.000Z",
+      "modified": "2026-12-07T23:54:00.000Z",
+      "name": "Crypt::OpenPGP: Signature verification bypass (CVE-2026-134760)",
+      "description": "## Overview\nCrypt::OpenPGP versions before 1.22 contain a vulnerability where the library incorrectly parses input, potentially leading to a successful signature verification of arbitrary data. When the library's verify function processes input, it may ignore the intended file or data and instead verify an embedded signed message or compressed packet within the signature block. This occurs because the parser incorrectly identifies armored text within binary packets.\n\n## Impact\nAn attacker who can supply the signature input and possesses a signed message from a trusted key can cause the library to report that arbitrary files or text are signed by that trusted key. This undermines the authenticity and integrity of processed cryptographic data.\n\n## Recommendation\n- Upgrade to Crypt-OpenPGP 1.22 or later.\n- If an upgrade is not feasible, implement a workaround by providing only detached signatures and avoiding the use of verify for clear-signed input received from untrusted sources.",
+      "published": "2026-12-07T23:54:00.000Z",
+      "object_refs": [
+        "attack-pattern--ce03e15a-3e03-5639-98e6-b790ad78c8fb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--91c2c8c2-66aa-5ef3-b020-c0f4dddd7ecd",
+        "vulnerability--53faf98d-ac23-53e8-85e0-e6a80530e5ab"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-crypt-openpgp-signature-bypass-cve-2026-134760",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-crypt-openpgp-signature-bypass-cve-2026-134760/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-134760"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134760"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-crypt-openpgp-signature-bypass-cve-2026-134760",
+      "x_craftedsignal_event_id": "brief-2026-12-07-crypt-openpgp-signature-bypass-cve-2026-134760",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-crypt-openpgp-signature-bypass-cve-2026-134760/",
+      "x_craftedsignal_activity_at": "2026-12-07T23:54:00.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00222,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--1c046805-aba3-5597-b08e-2edcd9ca6069",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T20:45:33.000Z",
@@ -39613,6 +39853,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--289f4d44-bb6e-5a1a-b33c-2e438d198285",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T23:54:06.000Z",
+      "modified": "2026-12-07T23:54:06.000Z",
+      "name": "Crypt::OpenPGP: Signature verification failure in pgplet --decrypt (CVE-2026-134869)",
+      "description": "## Overview\nCrypt::OpenPGP versions prior to 1.22 are vulnerable to a signature verification failure within the pgplet utility. When using the --decrypt command, the tool fails to trigger a warning when a signature on a signed and encrypted message cannot be verified. This occurs because the warning logic erroneously compares an error string containing a trailing newline against a bare string, causing the warning check to fail. Furthermore, the utility returns an exit status of 0 regardless of whether the signature is valid or unverified.\n\n## Attack Chain\n1. The attacker obtains the recipient's public key and a legitimate signed message previously sent by the claimed sender.\n2. The attacker modifies the signed text content.\n3. The attacker re-encrypts the altered text for the recipient.\n4. The victim uses pgplet --decrypt to process the message.\n5. The tool processes the decrypted output, prints the altered text, and returns an exit status of 0.\n6. The system or user processes the decrypted text as if it were an authentic, signed message due to the lack of a failure warning.\n\n## Impact\nAn attacker can successfully bypass message integrity and authenticity checks. Automated systems or users relying on the pgplet exit status or warning output may trust the modified, unsigned, or improperly verified message as authentic.\n\n## Recommendation\n- Upgrade to Crypt-OpenPGP 1.22 or later.\n- For environments unable to upgrade, utilize the workaround of running pgplet on the file without the --decrypt command, or modify internal code to validate the decryption output independently of the utility's return code.",
+      "published": "2026-12-07T23:54:06.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--91c2c8c2-66aa-5ef3-b020-c0f4dddd7ecd",
+        "vulnerability--bd00d160-0563-5783-95e3-8831b8e012ad"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-crypt-openpgp-signature-verification-cve-2026-134869",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-crypt-openpgp-signature-verification-cve-2026-134869/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-134869"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134869"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-crypt-openpgp-signature-verification-cve-2026-134869",
+      "x_craftedsignal_event_id": "brief-2026-12-07-crypt-openpgp-signature-verification-cve-2026-134869",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-crypt-openpgp-signature-verification-cve-2026-134869/",
+      "x_craftedsignal_activity_at": "2026-12-07T23:54:06.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00333,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -45073,6 +45358,52 @@
       },
       "x_craftedsignal_cvss_max": 7.1,
       "x_craftedsignal_epss_max": 0.00178,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--419bf6d2-42e0-54d6-8677-03959be68d31",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T23:54:23.000Z",
+      "modified": "2026-12-07T23:54:23.000Z",
+      "name": "Text-Minify-XS: Denial of service (CVE-2026-145760)",
+      "description": "## Overview\nText-Minify-XS versions prior to 0.7.10 contain a vulnerability where calling the minify, minify_ascii, or minify_utf8 functions with a non-string argument causes an uncatchable process termination. The vulnerability arises because these functions attempt to read the argument's string buffer directly. For numbers or references, the resulting pointer and length are invalid, leading to an \"Out of memory\" error or a crash that cannot be caught by eval.\n\n## Impact\nAn attacker who controls input data - such as a JSON request body where an application expects a string but receives a number or a boolean - can trigger this condition to terminate the application process, resulting in a denial-of-service (DoS).\n\n## Recommendation\n- Upgrade to Text-Minify-XS version 0.7.10 or later.\n- For deployments that cannot immediately upgrade, sanitize inputs by converting all arguments to strings before passing them to minify, minify_utf8, or minify_ascii (e.g., minify(\"$text\")).",
+      "published": "2026-12-07T23:54:23.000Z",
+      "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f1d9b469-461e-56b9-b987-8b9bf85f0122",
+        "vulnerability--83130d0b-6c95-5a05-a2d8-741d15fd11a3"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-text-minify-xs-dos-cve-2026-145760",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-text-minify-xs-dos-cve-2026-145760/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145760"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145760"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-text-minify-xs-dos-cve-2026-145760",
+      "x_craftedsignal_event_id": "brief-2026-12-07-text-minify-xs-dos-cve-2026-145760",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-text-minify-xs-dos-cve-2026-145760/",
+      "x_craftedsignal_activity_at": "2026-12-07T23:54:23.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00316,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -51925,6 +52256,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--5eadfa52-c236-598b-89e7-d053e499fad9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T23:54:10.000Z",
+      "modified": "2026-12-07T23:54:10.000Z",
+      "name": "Crypt::OpenPGP: Signature identity spoofing vulnerability (CVE-2026-137701)",
+      "description": "## Overview\nCrypt::OpenPGP versions before 1.22 for Perl do not verify the self-certification of a user ID within a key block. When processing a key, the library accepts the first user ID packet encountered without confirming its association with the primary key through a certification signature. An attacker capable of modifying a keyring file or providing a malicious key block can rewrite the primary user ID; subsequent operations such as signature verification will incorrectly attribute the signature to the attacker-supplied identity, while encryption and signing operations may also associate the key with the spoofed owner.\n\n## Impact\nSuccessful exploitation allows an attacker to manipulate the reported signer of a valid cryptographic signature, leading to trust misrepresentation and potential identity spoofing within applications relying on Crypt::OpenPGP for authentication or data integrity. The vulnerability carries a CVSS base score of 9.1.\n\n## Recommendation\n- Upgrade to Crypt-OpenPGP 1.22 or later to ensure proper validation of user ID packets.",
+      "published": "2026-12-07T23:54:10.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--91c2c8c2-66aa-5ef3-b020-c0f4dddd7ecd",
+        "vulnerability--a0c41810-8852-51bf-9e88-f1797b7778d1"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-crypt-openpgp-identity-spoofing-cve-2026-137701",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-crypt-openpgp-identity-spoofing-cve-2026-137701/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-137701"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137701"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-crypt-openpgp-identity-spoofing-cve-2026-137701",
+      "x_craftedsignal_event_id": "brief-2026-12-07-crypt-openpgp-identity-spoofing-cve-2026-137701",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-crypt-openpgp-identity-spoofing-cve-2026-137701/",
+      "x_craftedsignal_activity_at": "2026-12-07T23:54:10.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.00222,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--5ecca2c7-dab5-55b7-8b9b-b254ed3c0ffe",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-05T15:08:55.000Z",
@@ -53927,6 +54303,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--6674c76c-2d82-5815-bfe2-184e187f6b8b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T23:53:38.000Z",
+      "modified": "2026-12-07T23:53:38.000Z",
+      "name": "Crypt-OpenPGP: Missing integrity validation in message decryption (CVE-2026-134727)",
+      "description": "## Overview\nCrypt-OpenPGP versions before 1.22 for Perl do not enforce the use of a modification detection code (MDC) for decryption. When processing Symmetrically Encrypted Data packets, the library does not require an integrity check. Because the library uses Cipher Feedback (CFB) mode, an attacker capable of intercepting and modifying the ciphertext can perform bit-flipping attacks to alter the plaintext without detection by the consuming application.\n\n## Impact\nAn attacker who can intercept and modify ciphertext can alter the underlying plaintext during decryption, as the library accepts packets lacking MDC by default. This enables bit-flipping attacks where chosen bits of the plaintext are manipulated without the receiving application detecting the modification.\n\n## Recommendation\nUpgrade the Crypt-OpenPGP package to version 1.22 or later immediately.",
+      "published": "2026-12-07T23:53:38.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--91c2c8c2-66aa-5ef3-b020-c0f4dddd7ecd",
+        "vulnerability--1391030c-8f91-56f9-9ed2-d40cd0b8061a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-crypt-openpgp-cve-2026-134727",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-crypt-openpgp-cve-2026-134727/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-134727"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134727"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-crypt-openpgp-cve-2026-134727",
+      "x_craftedsignal_event_id": "brief-2026-12-07-crypt-openpgp-cve-2026-134727",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-crypt-openpgp-cve-2026-134727/",
+      "x_craftedsignal_activity_at": "2026-12-07T23:53:38.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.00256,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--675ad35e-ed2b-53b0-91ee-12c1d14aee10",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T18:14:37.000Z",
@@ -54598,6 +55019,51 @@
       },
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_epss_max": 0.00487,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--695a6ea2-a317-5485-8b3d-496302978c23",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T23:53:42.000Z",
+      "modified": "2026-12-07T23:53:42.000Z",
+      "name": "Crypt::OpenPGP: Improper subkey binding signature validation (CVE-2026-134728)",
+      "description": "## Overview\n\nCrypt::OpenPGP versions before 1.22 for Perl contain a vulnerability where the library fails to verify the binding signature of subkeys. A subkey packet is tied to a primary key by a binding signature that the primary key makes over both; Crypt::OpenPGP fails to check for this signature. Consequently, functions such as key_by_id, signing_key, encrypting_key, and find_keyblock_by_keyid treat unverified subkeys as legitimate components of a key block.\n\n## Impact\n\nAn attacker who can modify a keyring file or intercept and alter a key server's response can inject their own subkey into a target key block. This results in the following impact:\n- Signature Spoofing: Messages signed with the attacker's injected subkey will incorrectly verify as signed by the primary key owner.\n- Encryption Interception: Messages intended for the legitimate primary key owner may be encrypted to the attacker's subkey, particularly when the primary key is not capable of encryption.\n\n## Recommendation\n\nUpgrade the Crypt-OpenPGP library to version 1.22 or later. Ensure that any infrastructure relying on this library for PGP key processing, such as key servers or automated message decryption services, is audited to ensure the patched version is utilized.",
+      "published": "2026-12-07T23:53:42.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--91c2c8c2-66aa-5ef3-b020-c0f4dddd7ecd",
+        "vulnerability--4a233c8f-c2f9-591f-a68f-b54e7d31ab37"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-crypt-openpgp-subkey-validation-cve-2026-134728",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-crypt-openpgp-subkey-validation-cve-2026-134728/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-134728"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134728"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-crypt-openpgp-subkey-validation-cve-2026-134728",
+      "x_craftedsignal_event_id": "brief-2026-12-07-crypt-openpgp-subkey-validation-cve-2026-134728",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-crypt-openpgp-subkey-validation-cve-2026-134728/",
+      "x_craftedsignal_activity_at": "2026-12-07T23:53:42.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00222,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -70085,6 +70551,52 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a924bdbc-1935-547c-a712-3ccf4fd7b4ad",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T23:53:31.000Z",
+      "modified": "2026-12-07T23:53:31.000Z",
+      "name": "Crypt::OpenPGP: Short key ID collision vulnerability (CVE-2026-134622)",
+      "description": "## Overview\nCrypt::OpenPGP versions before 1.22 for Perl contain a vulnerability in key lookup logic that allows an attacker to substitute a malicious key for an intended one. The library performs lookups using only the last 4 bytes of a key ID, even when a full 8-byte ID is provided. \n\n## Attack Chain\n1. Attacker generates a PGP key with a 32-bit (4-byte) ID that collides with a legitimate user's key ID.\n2. Attacker injects this colliding key into a shared keyring or a reachable PGP key server.\n3. Victim library performs a key lookup, which matches the attacker's colliding key due to the truncation of the key ID to the last 4 bytes.\n4. During encryption, the library uses the colliding key, sending a copy of the encrypted data to the attacker.\n5. During signature verification, the library accepts the attacker's key as valid, allowing the attacker to spoof signatures under a chosen user ID.\n\n## Impact\nSuccessful exploitation allows an attacker to perform unauthorized decryption of messages encrypted to the target's ID and to forge digital signatures, which are reported as valid by the affected library.\n\n## Recommendation\n- Upgrade Crypt::OpenPGP to version 1.22 or later.\n- If an upgrade is not immediately possible, implement the following workarounds:\n - Use full 16-character (8-byte) hex key IDs for `encrypt` and `find_keyblock_by_keyid` calls.\n - Set `AutoKeyRetrieve` to unset to prevent automatic retrieval of malicious keys from key servers.\n - Manually compare the fingerprint of any returned certificate against a known good value before usage.",
+      "published": "2026-12-07T23:53:31.000Z",
+      "object_refs": [
+        "attack-pattern--06c109c8-8e07-5b04-b7b8-bf0681292f05",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--91c2c8c2-66aa-5ef3-b020-c0f4dddd7ecd",
+        "vulnerability--ad481a1c-3f83-55a7-a582-b9e4736876d8"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-crypt-openpgp-key-id-collision-cve-2026-134622",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-crypt-openpgp-key-id-collision-cve-2026-134622/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-134622"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134622"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-crypt-openpgp-key-id-collision-cve-2026-134622",
+      "x_craftedsignal_event_id": "brief-2026-12-07-crypt-openpgp-key-id-collision-cve-2026-134622",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-crypt-openpgp-key-id-collision-cve-2026-134622/",
+      "x_craftedsignal_activity_at": "2026-12-07T23:53:31.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00807,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -100238,6 +100750,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--f1d9b469-461e-56b9-b987-8b9bf85f0122",
+      "name": "Text-Minify-XS (\u003c 0.7.10)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--f227d6b9-b4b9-5232-bea7-d1900db4297b",
       "name": "websocket-driver-node (\u003c 0.8.0)",
       "vendor": "faye"
@@ -102420,6 +102938,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-88991",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88991"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--1391030c-8f91-56f9-9ed2-d40cd0b8061a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-134727",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-134727",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134727"
         }
       ]
     },
@@ -107018,6 +107552,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--4a233c8f-c2f9-591f-a68f-b54e7d31ab37",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-134728",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-134728",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134728"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--4a2e67c2-38dc-5dc8-b23f-dda1d7ce9b26",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -107828,6 +108378,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-70049",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-70049"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--53faf98d-ac23-53e8-85e0-e6a80530e5ab",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-134760",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-134760",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134760"
         }
       ]
     },
@@ -111962,6 +112528,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--83130d0b-6c95-5a05-a2d8-741d15fd11a3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-145760",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-145760",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145760"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--8317a2e8-6d18-58fd-b91e-bad51b082c51",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -114426,6 +115008,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--a0c41810-8852-51bf-9e88-f1797b7778d1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-137701",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137701",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137701"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--a0ce0036-cdf8-5495-8237-459f366d4379",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -115578,6 +116176,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--ad481a1c-3f83-55a7-a582-b9e4736876d8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-134622",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-134622",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134622"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--ad722d03-23fc-596b-aef2-792e72c7d4d4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -115988,6 +116602,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-133540",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133540"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--b1a87d50-c7c2-53ea-9aa2-0df060192402",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-134729",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-134729",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134729"
         }
       ]
     },
@@ -116932,6 +117562,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-126604",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126604"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--bd00d160-0563-5783-95e3-8831b8e012ad",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-134869",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-134869",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134869"
         }
       ]
     },
