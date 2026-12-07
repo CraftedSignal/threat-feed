@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--a9d34e97-7465-54b4-b125-a781e8ee673c",
+  "id": "bundle--997cc14d-7839-54ea-9a11-5f5e4632230a",
   "objects": [
     {
       "type": "attack-pattern",
@@ -21906,6 +21906,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--244aad2a-d9bb-50fe-890d-4c0776a86db0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--40d9d750-72b2-59dc-bd25-3a53f5fa7cce",
+      "target_ref": "vulnerability--0076b43b-5760-5849-89e5-d2f33216b39d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--2452da76-d36f-51a9-a982-2eac74159987",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-30T17:11:46.000Z",
@@ -25734,6 +25745,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--2be8ca20-7b01-52c3-a1bf-cf44bb0eff64",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T21:56:01.000Z",
+      "modified": "2026-12-07T21:56:01.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--1d9b2231-4613-5d61-bfb7-7c7b16605464",
+      "target_ref": "attack-pattern--119922bc-1709-5c39-a91d-5cfccacef48a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--2beb8a47-d589-5d8c-8a65-4985f7669f6e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -26896,6 +26918,17 @@
       "relationship_type": "has",
       "source_ref": "software--15342e84-33d8-5a62-a730-089c090b28d3",
       "target_ref": "vulnerability--b0cd8d92-fece-55df-a5cb-138ade3b55e6"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2ea53c05-2829-5111-aa4f-64725db7b387",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T21:55:48.000Z",
+      "modified": "2026-12-07T21:55:48.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--46035dbe-5b05-5652-b56e-6c55437acec6",
+      "target_ref": "attack-pattern--6321d9e8-1495-5cee-9dc7-66574584ff1b"
     },
     {
       "type": "relationship",
@@ -52409,6 +52442,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--67a2e700-e087-51e5-82dc-80f0bb5d2ef9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--be14af4f-ab71-52d9-b446-b6a48ad25dd0",
+      "target_ref": "vulnerability--6f26ce9a-1509-52fc-a141-da3580d0b6bd"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--67a50f6f-dfa4-586c-a8fa-aa964660d0ea",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:47:30.000Z",
@@ -53560,6 +53604,17 @@
       "relationship_type": "has",
       "source_ref": "software--071a51d9-9ac6-5640-b53e-748cd96f6a23",
       "target_ref": "vulnerability--9ec6928f-ce67-5288-b163-be14ff6daa80"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6a612688-31b6-5479-8dc4-1222bba3b405",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--40d9d750-72b2-59dc-bd25-3a53f5fa7cce",
+      "target_ref": "vulnerability--0e533e1b-3ce4-58f1-ab06-d2c1c0c2adb7"
     },
     {
       "type": "relationship",
@@ -87429,6 +87484,17 @@
       "relationship_type": "has",
       "source_ref": "software--07ef3f91-7a00-5deb-be9f-b564a5017cac",
       "target_ref": "vulnerability--7e34a9ba-19f8-5cba-8655-42cf72b4f49d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b3a32476-1695-5619-8b7d-935bfb6367d2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T21:56:01.000Z",
+      "modified": "2026-12-07T21:56:01.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--1d9b2231-4613-5d61-bfb7-7c7b16605464",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -147917,6 +147983,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--1d9b2231-4613-5d61-bfb7-7c7b16605464",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T21:56:01.000Z",
+      "modified": "2026-12-07T21:56:01.000Z",
+      "name": "Versity Gateway: LDAP injection and blind oracle (CVE-2026-64854)",
+      "description": "## Overview\nVersity Gateway is an S3 object storage server for filesystems. In versions prior to 1.7.0, an LDAP injection vulnerability exists in LdapIAMService.buildSearchFilter() within auth/iam_ldap.go when LDAP IAM is configured. The application improperly interpolates an unescaped access-key ID into an LDAP filter before the request signature is verified.\n\n## Impact\nAn unauthenticated network attacker can use crafted X-Amz-Credential values (in presigned URLs or browser POST requests) to inject filter syntax. Although the Authorization header path limits full sub-filter injection, it allows wildcard enumeration. The application returns different responses for InvalidAccessKeyId and SignatureDoesNotMatch, creating a blind oracle. This allows attackers to recover S3 secrets and other LDAP-backed user attributes readable by the gateway bind account, subsequently allowing the attacker to authenticate as the victim. This issue does not affect the CLI-configured gateway root account or the internal, IPA, Vault, and S3 IAM backends.\n\n## Recommendation\n- Upgrade Versity Gateway to version 1.7.0 or later to remediate this vulnerability.",
+      "published": "2026-12-07T21:56:01.000Z",
+      "object_refs": [
+        "attack-pattern--119922bc-1709-5c39-a91d-5cfccacef48a",
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--40d9d750-72b2-59dc-bd25-3a53f5fa7cce",
+        "vulnerability--0e533e1b-3ce4-58f1-ab06-d2c1c0c2adb7"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-versity-gateway-ldap-injection-cve-2026-64854",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-versity-gateway-ldap-injection-cve-2026-64854/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-64854"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64854"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-versity-gateway-ldap-injection-cve-2026-64854",
+      "x_craftedsignal_event_id": "brief-2026-12-07-versity-gateway-ldap-injection-cve-2026-64854",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-versity-gateway-ldap-injection-cve-2026-64854/",
+      "x_craftedsignal_activity_at": "2026-12-07T21:56:01.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--1dba2c37-b51b-5d71-ad72-d6bc5745c11d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-17T14:57:30.000Z",
@@ -154787,6 +154899,50 @@
       },
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_epss_max": 0.00173,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2520c686-e24e-5aee-a11f-a1e2b9cf1c7b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T21:55:55.000Z",
+      "modified": "2026-12-07T21:55:55.000Z",
+      "name": "Versity Gateway path traversal in CopyObject and UploadPartCopy (CVE-2026-64853)",
+      "description": "## Overview\nVersity Gateway is an S3 object storage server for filesystems. It has been identified that prior to version 1.7.0, the CopyObject and UploadPartCopy operations process the X-Amz-Copy-Source header inconsistently between validation and backend operations. Specifically, utils.ValidateCopySource decodes the header before removing the ?versionId= suffix, whereas backend.ParseCopySource performs these actions in the reverse order. This discrepancy allows an attacker to use encoded separators to bypass object name validation, enabling the retrieval of files that the gateway process has permissions to read, even if they reside outside the intended gateway root. The vulnerability is limited to POSIX and ScoutFS backends; S3-proxy and Azure backends are not affected. This issue is resolved in version 1.7.0.\n\n## Impact\nAn authenticated user with read permissions for a source bucket and write permissions for a destination bucket can exfiltrate files readable by the gateway process from outside the defined root path. The impact is restricted by the CopyObjectThreshold configuration.\n\n## Recommendation\n- Upgrade all instances of Versity Gateway running POSIX or ScoutFS backends to version 1.7.0 or later immediately.\n- Audit existing storage bucket permission assignments to ensure the principle of least privilege is applied to users with bucket read/write access.",
+      "published": "2026-12-07T21:55:55.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--40d9d750-72b2-59dc-bd25-3a53f5fa7cce",
+        "vulnerability--0076b43b-5760-5849-89e5-d2f33216b39d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-versity-gateway-path-traversal-cve-2026-64853",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-versity-gateway-path-traversal-cve-2026-64853/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-64853"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64853"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-versity-gateway-path-traversal-cve-2026-64853",
+      "x_craftedsignal_event_id": "brief-2026-12-07-versity-gateway-path-traversal-cve-2026-64853",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-versity-gateway-path-traversal-cve-2026-64853/",
+      "x_craftedsignal_activity_at": "2026-12-07T21:55:55.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.7,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -184837,6 +184993,51 @@
       },
       "x_craftedsignal_cvss_max": 7.8,
       "x_craftedsignal_epss_max": 0.00167,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--46035dbe-5b05-5652-b56e-6c55437acec6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T21:55:48.000Z",
+      "modified": "2026-12-07T21:55:48.000Z",
+      "name": "node-tar: Denial of service via deeply nested linkpath (CVE-2026-140118)",
+      "description": "## Overview\nnode-tar (versions prior to 8.0.0) contains a denial of service vulnerability affecting the asynchronous extraction path (`tar.x`, `tar.extract`). The issue stems from the `PathReservations.getDirs()` function, which performs quadratic O(n^2) path normalization on `entry.linkpath` components without enforcing a depth or length bound. An attacker can supply a malicious tar archive containing a GNU 'K' long-linkpath meta entry with an extremely high number of path components. This operation consumes excessive CPU and heap memory on the main thread, resulting in a permanent event-loop freeze and an uncatchable Node.js process crash (`SIGABRT`, exit code 134).\n\n## Attack Chain\n1. **Payload Creation:** Attacker crafts a 42 KB uncompressed tar archive containing a GNU 'K' meta entry with ~20,000 single-character components (~900 KB) followed by a link entry.\n2. **Archive Submission:** The archive is delivered to a service using the default `tar.x` async path for processing (e.g., CI artifact restores, import handlers).\n3. **Parsing Bypass:** The `maxMetaEntrySize` check (1 MB) accepts the long linkpath. The existing `maxDepth` check in `[CHECKPATH]` only validates `entry.path`, allowing the deep `entry.linkpath` to pass through.\n4. **Trigger:** The Node.js application executes the extract function, which calls `[ONENTRY]` and routes the malicious entry to `[CHECKFS]`.\n5. **Resource Exhaustion:** `PathReservations.reserve()` invokes `getDirs()`, which attempts to build ancestor directory strings in memory. This causes massive O(n^2) allocations and CPU usage.\n6. **Service Impact:** The main thread event loop freezes, and the Node.js process exhausts the heap, triggering an uncatchable fatal error that terminates the process.\n\n## Impact\nSuccessful exploitation causes an immediate, uncatchable process-wide denial of service. The vulnerability affects services that extract untrusted tar archives on POSIX hosts using standard async extraction methods. The crash cannot be intercepted by application-level handlers like `try/catch` or `process.on('uncaughtException')`.\n\n## Recommendation\n- Upgrade `node-tar` to version 8.0.0 or later immediately.\n- If an upgrade is not immediately possible, implement strict sanitization for incoming tar files, ensuring that path component counts and linkpath lengths are validated before being passed to `node-tar` extract functions.\n- Review all internal services performing automated tar extraction on untrusted data to ensure they are configured to run with restricted resources or isolated execution environments.",
+      "published": "2026-12-07T21:55:48.000Z",
+      "object_refs": [
+        "attack-pattern--6321d9e8-1495-5cee-9dc7-66574584ff1b",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--be14af4f-ab71-52d9-b446-b6a48ad25dd0",
+        "vulnerability--6f26ce9a-1509-52fc-a141-da3580d0b6bd"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-node-tar-linkpath-dos-ghsa-343g-5v7x-x325",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-node-tar-linkpath-dos-ghsa-343g-5v7x-x325/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-140118"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-343g-5v7x-x325"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-node-tar-linkpath-dos-ghsa-343g-5v7x-x325",
+      "x_craftedsignal_event_id": "brief-2026-12-07-node-tar-linkpath-dos-ghsa-343g-5v7x-x325",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-node-tar-linkpath-dos-ghsa-343g-5v7x-x325/",
+      "x_craftedsignal_activity_at": "2026-12-07T21:55:48.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_epss_max": 0.00517,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -363008,6 +363209,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--40d9d750-72b2-59dc-bd25-3a53f5fa7cce",
+      "name": "Versity Gateway (\u003c 1.7.0)",
+      "vendor": "Versity"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--40f426b2-9955-5972-abed-6467494408d7",
       "name": "amqtt (\u003e= 0.11.0, \u003c= 0.12.0)",
       "vendor": "Yakifo"
@@ -391736,6 +391944,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--0076b43b-5760-5849-89e5-d2f33216b39d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-64853",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-64853",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64853"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--009b7f31-cf2f-5dc8-91e0-1b8a43eb0084",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -396130,6 +396354,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-144268",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144268"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--0e533e1b-3ce4-58f1-ab06-d2c1c0c2adb7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-64854",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-64854",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64854"
         }
       ]
     },
@@ -425666,6 +425906,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-140005",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140005"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--6f26ce9a-1509-52fc-a141-da3580d0b6bd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-140118",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-140118",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140118"
         }
       ]
     },
