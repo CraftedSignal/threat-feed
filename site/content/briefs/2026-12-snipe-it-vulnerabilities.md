@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-04-snipe-it-vulnerabilities
 event_id: brief-2026-12-04-snipe-it-vulnerabilities
-revision: 2
-activity_at: "2026-12-04T18:42:54Z"
+revision: 3
+activity_at: "2026-12-07T12:50:12Z"
 revision_history:
   - revision: 2
     at: "2026-12-04T18:42:54Z"
@@ -18,11 +18,26 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-145088
+  - revision: 3
+    at: "2026-12-07T12:50:12Z"
+    checksum: sha256:0b61775065e4b4477f161201bcda13b43b3b28ec5b3ea9b6caf1dfdc31decd46
+    summary: added coverage for Snipe-IT
+    changed_fields:
+      - action_plan
+      - affected_products
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - ttps
+      - updates
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4649
 title: 'Snipe-IT: Multiple vulnerabilities'
 slug: 2026-12-snipe-it-vulnerabilities
 description: Multiple vulnerabilities in Snipe-IT allow attackers to bypass access controls, perform account takeover, escalate privileges, disclose or manipulate data, perform XSS, or cause a denial-of-service condition.
 date: "2026-12-04T14:00:10Z"
-lastmod: "2026-12-04T18:41:33Z"
+lastmod: "2026-12-07T12:48:09Z"
 type: advisory
 types:
   - advisory
@@ -49,18 +64,27 @@ product_versions:
     range: < 8.8.1
   - product: Snipe-IT
     range: '>= 8.8.0, < 8.8.1'
+mitre_ttps:
+  - tactic_id: TA0004
+    tactic_name: Privilege Escalation
+    technique_id: T1068
+    technique_name: Exploitation for Privilege Escalation
+    evidence: Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in Snipe-IT ausnutzen, um Benutzerrechte bis hin zu Superuser-Rechte zu erlangen.
 cve_verification:
   CVE-2026-145088:
     status: verified
     source: nvd
-    checked_at: 2026-12-04T18:41:33.769293364Z
+    checked_at: 2026-12-07T12:47:45.735059619Z
 cves:
   - id: CVE-2026-145088
     cvss: 8.1
+    epss: 0.00784
     kev_status: "false"
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5008
   - https://nvd.nist.gov/vuln/detail/CVE-2026-145088
+  - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4727
+  - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4649
 action_plan:
   priority: elevated
   owners:
@@ -79,20 +103,46 @@ action_plan:
       confidence: medium
       disposition: hunt_now
       evidence: Source identifies potential DoS and XSS vectors.
+    - lead: Monitor application audit logs for unauthorized role modification or elevation events within Snipe-IT, specifically looking for standard user accounts transitioning to Superuser/Admin roles.
+      technique_id: T1068
+      data_needed:
+        - Application Audit Logs
+        - Authentication Logs
+      priority: high
+      confidence: medium
+      disposition: hunt_now
+      evidence: Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in Snipe-IT ausnutzen, um Benutzerrechte bis hin zu Superuser-Rechte zu erlangen.
   mitigation_plan:
     - priority: immediate
       action: Apply the latest security patches provided by Snipe-IT.
       owner: IT Operations
       addresses: Multiple vulnerabilities
       evidence: Source identifies multiple vulnerabilities in Snipe-IT.
+    - priority: immediate
+      action: Audit current user access levels within Snipe-IT to identify any unauthorized accounts with elevated privileges.
+      evidence: Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in Snipe-IT ausnutzen, um Benutzerrechte bis hin zu Superuser-Rechte zu erlangen.
 updates:
   - at: "2026-12-04T18:41:33Z"
     level: L2
-    summary: added CVE-2026-145088; snipe-it version >= 8.8.0, < 8.8.1
+    summary: added CVE-2026-145088;
     sources:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-145088
+  - at: "2026-12-07T12:47:46Z"
+    level: L1
+    summary: new product
+    sources:
+      - bsi
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4727
+  - at: "2026-12-07T12:48:09Z"
+    level: L1
+    summary: added coverage for Snipe-IT
+    sources:
+      - bsi
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4649
 ---
 
 ## Overview
