@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--89a4c401-712d-51a7-80b6-328b24a44e1f",
+  "id": "bundle--a1cbc32f-306a-52c7-870b-302f64e7a459",
   "objects": [
     {
       "type": "attack-pattern",
@@ -10082,6 +10082,17 @@
       "relationship_type": "has",
       "source_ref": "software--470c5597-64da-5879-8875-d5361ce4c21b",
       "target_ref": "vulnerability--4afd165a-0856-5e78-81dc-5799025e605b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4bccd439-5ebb-53c6-8c2a-71a9c370f62b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--af8b4e4a-8d17-58c9-ad44-31bea364166d",
+      "target_ref": "vulnerability--37d0bcfd-27e0-5023-a2d5-c631ff137f88"
     },
     {
       "type": "relationship",
@@ -81643,6 +81654,57 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e111dec7-fbd6-5ab4-8dfc-86e103242fd1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T19:55:28.000Z",
+      "modified": "2026-12-07T19:55:28.000Z",
+      "name": "Drupal Database Export UI: Information disclosure (CVE-2026-142413)",
+      "description": "## Overview\nThe Drupal Database Export UI module (db_export_ui) contains an information disclosure vulnerability (CVE-2026-142413). The module fails to adequately restrict access to generated database dump files, and its data sanitization process does not reliably remove all sensitive information as intended. Exploitation requires an attacker to discover the file name of a previously generated export, and a site administrator must have initiated an export via the module prior to the exploit attempt. The vulnerability is rated with a CVSS base score of 7.5.\n\n## Impact\nSuccessful exploitation could allow unauthorized access to sensitive site database contents, potentially leading to full site compromise, credential theft, or leakage of sensitive user or system data.\n\n## Recommendation\n- Upgrade to Database Export UI version 1.0.6 or later immediately.\n- Following the upgrade, manually delete any existing database dump files located in 'sites/default/files/db_exports/' as the patch does not retroactively remove files written to the old, insecure path.\n- Ensure the Drupal environment is configured to use a private file system, as the updated module now requires this configuration and will fail closed if it is not present.",
+      "published": "2026-12-07T19:55:28.000Z",
+      "labels": [
+        "cms-security",
+        "cve-2026-142413",
+        "drupal",
+        "information-disclosure"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--af8b4e4a-8d17-58c9-ad44-31bea364166d",
+        "vulnerability--37d0bcfd-27e0-5023-a2d5-c631ff137f88"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-drupal-database-export-ui-vulnerability-cve-2026-142413",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-drupal-database-export-ui-vulnerability-cve-2026-142413/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142413"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.drupal.org/sa-contrib-2026-359"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-drupal-database-export-ui-vulnerability-cve-2026-142413",
+      "x_craftedsignal_event_id": "brief-2026-12-07-drupal-database-export-ui-vulnerability-cve-2026-142413",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-drupal-database-export-ui-vulnerability-cve-2026-142413/",
+      "x_craftedsignal_activity_at": "2026-12-07T19:55:28.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.0025,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e1c484e6-e289-55ca-a1db-2b341169acb0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T20:47:08.000Z",
@@ -96007,6 +96069,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--af8b4e4a-8d17-58c9-ad44-31bea364166d",
+      "name": "Database Export UI (\u003c1.0.6)",
+      "vendor": "Drupal"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--afab44fb-e5c1-5b9e-920d-ee92ebfd6151",
       "name": "Wavefront Datasource (\u003e= 1.0.0, \u003c 2.5.27)",
       "vendor": "Grafana"
@@ -103714,6 +103783,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-77291",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77291"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--37d0bcfd-27e0-5023-a2d5-c631ff137f88",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142413",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142413",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142413"
         }
       ]
     },
