@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--16fb835c-90b1-5b7c-a63d-168739c25f38",
+  "id": "bundle--1ed92851-95cf-5fb1-950f-5ba638bdc2f6",
   "objects": [
     {
       "type": "attack-pattern",
@@ -10319,6 +10319,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--56ceb9e1-673e-5e13-97d5-b6779e48d48a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T10:17:00.000Z",
+      "modified": "2026-12-07T10:17:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--5ef1814c-8b01-53b3-9862-4ada2a67028a",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--57065e9e-cd3d-530e-9b5e-7924f8123d29",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T14:21:32.000Z",
@@ -13186,6 +13197,17 @@
       "relationship_type": "has",
       "source_ref": "software--41c9c4c2-0c34-534e-b963-f20186902455",
       "target_ref": "vulnerability--c1f8c797-65e2-57e2-94e8-7928ff6d5012"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--70dcc521-f8a0-5add-8613-517fd0b2da6f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8da52203-f522-5946-a8bc-86e57aa09a44",
+      "target_ref": "vulnerability--fa30a265-b9fe-5b6f-9503-b98dbbccca00"
     },
     {
       "type": "relationship",
@@ -18488,6 +18510,17 @@
       "relationship_type": "has",
       "source_ref": "software--8e467d47-ffab-5c3c-a3f0-e903a693bf5f",
       "target_ref": "vulnerability--f109c68d-966b-5253-aad1-18afea7f3491"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a4f90409-2ac2-5f97-bd73-a1272acbb353",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--6a7ab3fe-2de3-5910-ac91-5e2ed00a21b7",
+      "target_ref": "vulnerability--0324eeda-a855-51b4-b961-96aba49018d4"
     },
     {
       "type": "relationship",
@@ -25521,6 +25554,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--e866267d-2581-5ac8-9d9b-6ab6cd095682",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T10:17:30.000Z",
+      "modified": "2026-12-07T10:17:30.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--192d9701-2a57-57ae-8bdc-48d0b9f8b830",
+      "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--e86e9f6d-6fc2-53b2-b09a-3dacd71f0834",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -32357,6 +32401,56 @@
       },
       "x_craftedsignal_cvss_max": 9.8,
       "x_craftedsignal_epss_max": 0.01026,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--192d9701-2a57-57ae-8bdc-48d0b9f8b830",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T10:17:30.000Z",
+      "modified": "2026-12-07T10:17:30.000Z",
+      "name": "Eclipse MWE: Arbitrary class instantiation vulnerability (CVE-2026-103383)",
+      "description": "## Overview\n\nEclipse MWE versions through 2.27.0 are vulnerable to an arbitrary class instantiation flaw (CVE-2026-103383). The issue occurs within the workflow debugging path, which fails to validate classes before instantiation. An attacker can leverage this by sending a crafted request to trigger the instantiation of any class with a zero-argument constructor present on the application's classpath. This behavior stems from unsafe reflection practices where the application does not restrict class loading to an allowed list.\n\n## Impact\n\nSuccessful exploitation allows an attacker to instantiate arbitrary classes, which can lead to integrity and availability impacts by invoking unintended code paths or state changes within the application.\n\n## Recommendation\n\n- Upgrade Eclipse MWE to version 2.28.0 or later to apply the fix for CVE-2026-103383.\n- Audit and restrict access to the MWE workflow debugging interface, ensuring it is not exposed to untrusted networks.\n- Review the application classpath to identify and remove unnecessary or sensitive classes that could be abused via reflection.",
+      "published": "2026-12-07T10:17:30.000Z",
+      "object_refs": [
+        "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--6a7ab3fe-2de3-5910-ac91-5e2ed00a21b7",
+        "vulnerability--0324eeda-a855-51b4-b961-96aba49018d4"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-eclipse-mwe-cve-2026-103383",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-eclipse-mwe-cve-2026-103383/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/355"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GOOGLESKY-CVE-2026-103383\u0026utm_source=rss\u0026utm_medium=rss"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-103383"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-eclipse-mwe-cve-2026-103383",
+      "x_craftedsignal_event_id": "brief-2026-12-07-eclipse-mwe-cve-2026-103383",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-eclipse-mwe-cve-2026-103383/",
+      "x_craftedsignal_activity_at": "2026-12-07T10:17:30.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.00838,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -46693,6 +46787,65 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5ef1814c-8b01-53b3-9862-4ada2a67028a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T10:17:00.000Z",
+      "modified": "2026-12-07T10:17:00.000Z",
+      "name": "Loom for AWS: Authentication Bypass (CVE-2026-103956)",
+      "description": "## Overview\nLoom for AWS (maintained by awslabs) before version 1.6.1 is vulnerable to an authentication bypass in the `get_current_user()` function. When no identity provider (such as Cognito or an external IdP) is configured, the system defaults to a \"bypass mode\" that grants unauthenticated requests a super-admin identity, including memberships in the 't-admin' and 'g-admins-super' groups.\n\n## Attack Chain\nAn unauthenticated remote attacker can submit any request to the application API. If no identity provider is configured, the application fails to validate the request, allowing the attacker to perform actions as a super-admin. This includes registering tool servers, reading stored integration credentials, and rewriting IAM role policies attached to managed agents.\n\n## Impact\nSuccessful exploitation results in full super-admin authority over the agent control plane, enabling unauthorized access to credentials and the ability to modify infrastructure security configurations.\n\n## Recommendation\nUpgrade to version 1.6.1 or later. In version 1.6.1, the application fails closed; it rejects requests with a 401 status unless an identity provider is configured or the specific loopback-only environment variable `LOOM_ALLOW_UNAUTHENTICATED_LOCAL_DEV` is explicitly enabled.",
+      "published": "2026-12-07T10:17:00.000Z",
+      "labels": [
+        "auth-bypass",
+        "cve-2026-103956",
+        "privilege-escalation"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--8da52203-f522-5946-a8bc-86e57aa09a44",
+        "vulnerability--fa30a265-b9fe-5b6f-9503-b98dbbccca00"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-loom-auth-bypass-cve-2026-103956",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-loom-auth-bypass-cve-2026-103956/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-103956"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/awslabs/loom/releases/tag/v1.6.1"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/awslabs/loom/security/advisories/GHSA-vgmj-998f-r8mp"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-JONATHAN1010-CVE-2026-103956\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-loom-auth-bypass-cve-2026-103956",
+      "x_craftedsignal_event_id": "brief-2026-12-07-loom-auth-bypass-cve-2026-103956",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-loom-auth-bypass-cve-2026-103956/",
+      "x_craftedsignal_activity_at": "2026-12-07T10:17:00.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.02494,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -85143,6 +85296,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--6a7ab3fe-2de3-5910-ac91-5e2ed00a21b7",
+      "name": "Eclipse MWE (\u003c= 2.27.0)",
+      "vendor": "Eclipse Foundation"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--6adf38a0-90d1-5cae-8b6e-f49d7f961c78",
       "name": "Flexible Checkout Fields for WooCommerce – WooCommerce Checkout Manager (\u003c= 4.1.46)",
       "vendor": "wpdesk"
@@ -86378,6 +86538,13 @@
       "spec_version": "2.1",
       "id": "software--8d50df48-3f36-55ba-80fc-03d6b143b925",
       "name": "Google Chrome Helper"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--8da52203-f522-5946-a8bc-86e57aa09a44",
+      "name": "Loom for AWS (\u003c 1.6.1)",
+      "vendor": "awslabs"
     },
     {
       "type": "software",
@@ -91028,6 +91195,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-144510",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144510"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--0324eeda-a855-51b4-b961-96aba49018d4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-103383",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-103383",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103383"
         }
       ]
     },
@@ -110132,6 +110315,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-144665",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144665"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--fa30a265-b9fe-5b6f-9503-b98dbbccca00",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-103956",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-103956",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103956"
         }
       ]
     },
