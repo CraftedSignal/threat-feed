@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--6b6ec2ac-c896-56c8-a5cb-4f0b0e7a0426",
+  "id": "bundle--c0d6499b-ca73-5773-bf27-63714786f591",
   "objects": [
     {
       "type": "attack-pattern",
@@ -88605,7 +88605,7 @@
       "id": "relationship--be120fd2-29d9-58ae-ad96-c4184e7158a3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T15:20:38.000Z",
-      "modified": "2026-12-04T14:01:45.000Z",
+      "modified": "2026-12-07T12:45:49.000Z",
       "relationship_type": "uses",
       "source_ref": "report--b6c59e3f-2716-530a-9fe0-2869bd82927d",
       "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
@@ -99752,6 +99752,17 @@
       "relationship_type": "has",
       "source_ref": "software--6954d962-fb3c-5b6b-ab09-b698ac6edf6d",
       "target_ref": "vulnerability--b6b9a276-871d-5da9-a389-7082d38e55b9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d8ea2afb-a46d-5255-af19-80a6edfabca9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-27T15:20:38.000Z",
+      "modified": "2026-12-07T12:45:49.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--b6c59e3f-2716-530a-9fe0-2869bd82927d",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
     },
     {
       "type": "relationship",
@@ -262088,12 +262099,13 @@
       "id": "report--b6c59e3f-2716-530a-9fe0-2869bd82927d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T15:20:38.000Z",
-      "modified": "2026-12-04T14:01:45.000Z",
+      "modified": "2026-12-07T12:45:49.000Z",
       "name": "FFmpeg: Heap buffer overflow in boxblur filter (CVE-2026-137907)",
       "description": "## Overview\n\nFFmpeg versions earlier than 8.1.3 contain a heap buffer overflow vulnerability in libavfilter/vf_boxblur.c. The vulnerability occurs because the query_formats() function accepts pixel formats deeper than 16 bits, while the blur temporary buffers are sized for only 2 bytes per pixel. \n\n## Attack Chain\n\nAn attacker can supply crafted 32-bit float media, such as PFM or OpenEXR images, that when processed by the boxblur filter, overflow the temporary buffers.\n\n## Impact\n\nSuccessful exploitation can result in application crashes or the potential execution of arbitrary code.\n\n## Recommendation\n\nUpgrade FFmpeg to version 8.1.3 or later to remediate the vulnerability.",
       "published": "2026-11-27T15:20:38.000Z",
       "object_refs": [
         "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--19558579-ae03-5d9c-878b-d9aecea11c4d",
         "software--4c3f1aaa-4764-5164-a8a5-e07b1769112e",
@@ -262116,14 +262128,18 @@
         {
           "source_name": "reference",
           "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5009"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5019"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-27-ffmpeg-heap-overflow-cve-2026-137907",
       "x_craftedsignal_event_id": "brief-2026-11-27-ffmpeg-heap-overflow-cve-2026-137907",
-      "x_craftedsignal_revision": 2,
+      "x_craftedsignal_revision": 3,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-ffmpeg-heap-overflow-cve-2026-137907/",
-      "x_craftedsignal_activity_at": "2026-12-04T14:01:45.000Z",
+      "x_craftedsignal_activity_at": "2026-12-07T12:45:49.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {

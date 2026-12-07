@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--deac70a4-fdd5-53e9-a201-9ff08045d360",
+  "id": "bundle--6ac282b0-3790-53b8-8beb-bd131b504146",
   "objects": [
     {
       "type": "attack-pattern",
@@ -50718,6 +50718,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--662dcf9a-ff4d-5810-82bb-44d9e571a586",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T12:44:02.000Z",
+      "modified": "2026-12-07T12:44:02.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--609983a8-cd32-539f-899c-3c5b4f627ad8",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--662e5b1e-af5c-5ad8-a89b-e85d115fc8b4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -86248,6 +86259,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--b3f8b792-56fb-5a24-b02f-db4908d29e07",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-03T20:27:50.000Z",
+      "modified": "2026-12-07T12:45:49.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--6ade7e3e-5d1b-5791-8b99-805ec008913a",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--b3ff3e72-63c5-5c20-8926-30716a7cdc8e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -90772,7 +90794,7 @@
       "id": "relationship--be120fd2-29d9-58ae-ad96-c4184e7158a3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T15:20:38.000Z",
-      "modified": "2026-12-04T14:01:45.000Z",
+      "modified": "2026-12-07T12:45:49.000Z",
       "relationship_type": "uses",
       "source_ref": "report--b6c59e3f-2716-530a-9fe0-2869bd82927d",
       "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
@@ -102535,6 +102557,17 @@
       "relationship_type": "has",
       "source_ref": "software--f9576a88-9396-5c1f-8a47-7565e154153b",
       "target_ref": "vulnerability--ee089d5f-493d-583e-bbf2-9d46effa9c6d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d8ea2afb-a46d-5255-af19-80a6edfabca9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-27T15:20:38.000Z",
+      "modified": "2026-12-07T12:45:49.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--b6c59e3f-2716-530a-9fe0-2869bd82927d",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
     },
     {
       "type": "relationship",
@@ -205176,6 +205209,45 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--609983a8-cd32-539f-899c-3c5b4f627ad8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T12:44:02.000Z",
+      "modified": "2026-12-07T12:44:02.000Z",
+      "name": "less: Denial of Service vulnerability",
+      "description": "## Overview\n\nThe BSI (German Federal Office for Information Security) has reported a vulnerability in the less utility that allows a remote, anonymous attacker to perform a Denial of Service attack. Technical details, such as affected versions or remediation steps, are not provided in the source.\n\n## Impact\n\nA remote, anonymous attacker can cause a Denial of Service on the affected system.\n\n## Recommendation\n\nRefer to the official security advisory from the BSI for updates regarding this vulnerability. The source provides no specific remediation or fixed version information.",
+      "published": "2026-12-07T12:44:02.000Z",
+      "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a17ed258-69f3-533e-96c1-2455b454efa2"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-less-dos",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-less-dos/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-1529"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-less-dos",
+      "x_craftedsignal_event_id": "brief-2026-12-07-less-dos",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-less-dos/",
+      "x_craftedsignal_activity_at": "2026-12-07T12:44:02.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--60aed6be-8f88-5d00-9a04-2f15d9c5b987",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-19T22:36:32.000Z",
@@ -213065,11 +213137,12 @@
       "id": "report--6ade7e3e-5d1b-5791-8b99-805ec008913a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T20:27:50.000Z",
-      "modified": "2026-12-04T14:05:42.000Z",
+      "modified": "2026-12-07T12:45:49.000Z",
       "name": "ImageMagick: Heap-based buffer overflow in MAC decoder (CVE-2026-140370)",
       "description": "## Overview\nImageMagick is susceptible to a heap-based buffer overflow (CWE-122) and an out-of-bounds write (CWE-787) vulnerability in the MAC image decoder. The vulnerability arises when the decoder processes a crafted MAC image, triggering a failure that causes the application to write data past the allocated end of a heap buffer.\n\n## Impact\nSuccessful exploitation can cause an application crash or lead to heap memory corruption. The vulnerability is exploitable over the network, though it requires an attacker to successfully supply a malicious file to a vulnerable ImageMagick instance. The issue was identified through research contributions from Microsoft's Codename MDASH and validated by Microsoft Security FORGE Lab.\n\n## Recommendation\n- Upgrade to ImageMagick version 6.9.13-61 or later for the 6.x release branch.\n- Upgrade to ImageMagick version 7.1.2-36 or later for the 7.x release branch.\n- Audit systems using ImageMagick for processing untrusted image inputs and prioritize patching internet-facing or automated file-processing pipelines.",
       "published": "2026-12-03T20:27:50.000Z",
       "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--1fa05324-7453-519c-82fa-92963ffef07a",
         "software--5188e64f-0da7-5061-9f4f-ac319800309c",
@@ -213092,16 +213165,20 @@
         },
         {
           "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2339"
+        },
+        {
+          "source_name": "reference",
           "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2888"
         }
       ],
-      "confidence": 40,
+      "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-12-03-imagemagick-buffer-overflow-cve-2026-140370",
       "x_craftedsignal_event_id": "brief-2026-12-03-imagemagick-buffer-overflow-cve-2026-140370",
-      "x_craftedsignal_revision": 2,
+      "x_craftedsignal_revision": 3,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-imagemagick-buffer-overflow-cve-2026-140370/",
-      "x_craftedsignal_activity_at": "2026-12-04T14:05:42.000Z",
-      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_activity_at": "2026-12-07T12:45:49.000Z",
+      "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -228118,6 +228195,44 @@
       },
       "x_craftedsignal_cvss_max": 7,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7bd9271e-c33e-5ca3-a013-38113410f687",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T12:43:47.000Z",
+      "modified": "2026-12-07T12:43:47.000Z",
+      "name": "IBM Storage Scale multiple vulnerabilities",
+      "description": "## Overview\n\nIBM has disclosed multiple vulnerabilities affecting IBM Storage Scale. These vulnerabilities may allow an authenticated remote attacker to execute arbitrary code or trigger a denial-of-service condition on the targeted system.\n\n## Recommendation\n\n1. Review the official IBM security advisory referenced below for specific affected versions and available patches.\n2. Inventory all deployments of IBM Storage Scale within the environment to assess exposure.\n3. Apply security updates or patches provided by IBM as soon as they become available to remediate the identified vulnerabilities.",
+      "published": "2026-12-07T12:43:47.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--9985ce49-3456-5265-8f0d-7f88434272bb"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-ibm-storage-scale-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-ibm-storage-scale-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0996"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-ibm-storage-scale-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-07-ibm-storage-scale-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ibm-storage-scale-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-07T12:43:47.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -268612,6 +268727,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--a7cca232-e7df-501a-9258-6e0fb7afbf66",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T12:43:05.000Z",
+      "modified": "2026-12-07T12:43:05.000Z",
+      "name": "Icinga: Information disclosure and file manipulation vulnerabilities",
+      "description": "## Overview\n\nIcinga is affected by multiple vulnerabilities that can be exploited by a remote, authenticated attacker. These flaws allow for the disclosure of sensitive information and the unauthorized manipulation of files on the affected system.\n\n## Recommendation\n\nIdentify all Icinga installations within the environment. Consult the official vendor advisory for the specific versions affected by these vulnerabilities and the corresponding security patches. Apply the latest vendor-supplied updates as soon as they are available to mitigate the risk of exploitation.",
+      "published": "2026-12-07T12:43:05.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--77b52033-118d-561f-8a9d-183bdc040a8b"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-icinga-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-icinga-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5027"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-icinga-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-07-icinga-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-icinga-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-07T12:43:05.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--a7dcc469-ff97-566d-b465-cbed03018a5e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T13:06:14.000Z",
@@ -280125,12 +280278,13 @@
       "id": "report--b6c59e3f-2716-530a-9fe0-2869bd82927d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T15:20:38.000Z",
-      "modified": "2026-12-04T14:01:45.000Z",
+      "modified": "2026-12-07T12:45:49.000Z",
       "name": "FFmpeg: Heap buffer overflow in boxblur filter (CVE-2026-137907)",
       "description": "## Overview\n\nFFmpeg versions earlier than 8.1.3 contain a heap buffer overflow vulnerability in libavfilter/vf_boxblur.c. The vulnerability occurs because the query_formats() function accepts pixel formats deeper than 16 bits, while the blur temporary buffers are sized for only 2 bytes per pixel. \n\n## Attack Chain\n\nAn attacker can supply crafted 32-bit float media, such as PFM or OpenEXR images, that when processed by the boxblur filter, overflow the temporary buffers.\n\n## Impact\n\nSuccessful exploitation can result in application crashes or the potential execution of arbitrary code.\n\n## Recommendation\n\nUpgrade FFmpeg to version 8.1.3 or later to remediate the vulnerability.",
       "published": "2026-11-27T15:20:38.000Z",
       "object_refs": [
         "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--19558579-ae03-5d9c-878b-d9aecea11c4d",
         "software--4c3f1aaa-4764-5164-a8a5-e07b1769112e",
@@ -280153,14 +280307,18 @@
         {
           "source_name": "reference",
           "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5009"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5019"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-27-ffmpeg-heap-overflow-cve-2026-137907",
       "x_craftedsignal_event_id": "brief-2026-11-27-ffmpeg-heap-overflow-cve-2026-137907",
-      "x_craftedsignal_revision": 2,
+      "x_craftedsignal_revision": 3,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-ffmpeg-heap-overflow-cve-2026-137907/",
-      "x_craftedsignal_activity_at": "2026-12-04T14:01:45.000Z",
+      "x_craftedsignal_activity_at": "2026-12-07T12:45:49.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -291008,6 +291166,44 @@
       },
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c273a043-1b5f-503d-bfd4-e84e03122b22",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T12:42:52.000Z",
+      "modified": "2026-12-07T12:42:52.000Z",
+      "name": "ProFTPD: Multiple vulnerabilities",
+      "description": "## Overview\nProFTPD is affected by multiple vulnerabilities. A remote, authenticated attacker can leverage these flaws to bypass security controls, perform data manipulation or disclosure, or induce a denial-of-service (DoS) condition. The BSI advisory notes these findings but does not provide specific CVE IDs or fixed version information at this time.\n\n## Recommendation\n- Inventory all instances of ProFTPD within the environment.\n- Monitor the ProFTPD project's official security bulletins for specific CVE identifiers and patch releases.\n- Restrict access to ProFTPD services to trusted network segments to mitigate the risk from remote, unauthenticated, or unauthorized actors.",
+      "published": "2026-12-07T12:42:52.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--3cca7dd7-359e-5615-be99-729a303be1ee"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-proftpd-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-proftpd-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5029"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-proftpd-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-07-proftpd-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-proftpd-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-07T12:42:52.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -355675,6 +355871,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--3cca7dd7-359e-5615-be99-729a303be1ee",
+      "name": "ProFTPD",
+      "vendor": "ProFTPD"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--3cd4271b-b74e-5c10-98a9-238b929e0adb",
       "name": "enterprise_linux_update_services_for_sap_solutions"
     },
@@ -364171,6 +364374,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--77b52033-118d-561f-8a9d-183bdc040a8b",
+      "name": "Icinga",
+      "vendor": "Icinga"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--77c67735-f292-5fa3-b2b4-3bd8858683cc",
       "name": "go/github.com/kubeflow/pipelines (\u003c 0.0.0-20260420170029-186dd1f3b040)"
     },
@@ -369035,6 +369245,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--9985ce49-3456-5265-8f0d-7f88434272bb",
+      "name": "Storage Scale",
+      "vendor": "IBM"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--998b99b6-cc6d-58eb-83dd-08f4f4635c25",
       "name": "Sitefinity (\u003e= 15.2.8400, \u003c 15.2.8444)",
       "vendor": "Progress Software"
@@ -370124,6 +370341,12 @@
       "id": "software--a178e821-479a-5711-920b-5a40a5f3ee84",
       "name": "EIM",
       "vendor": "Honeywell International Inc."
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--a17ed258-69f3-533e-96c1-2455b454efa2",
+      "name": "less"
     },
     {
       "type": "software",
