@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--97a1e3b7-73cc-5134-9991-9714a11a1b07",
+  "id": "bundle--6b6ec2ac-c896-56c8-a5cb-4f0b0e7a0426",
   "objects": [
     {
       "type": "attack-pattern",
@@ -281848,7 +281848,7 @@
       "id": "report--d0170126-5703-5da1-b478-2c728ba59513",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-12T22:52:24.000Z",
-      "modified": "2026-11-12T22:52:24.000Z",
+      "modified": "2026-12-07T05:11:54.000Z",
       "name": "Algernon: Unauthenticated path traversal authorization bypass (CVE-2026-68548)",
       "description": "## Overview\nAlgernon is a self-contained Go web server that uses case-sensitive string matching for URL-prefix authorization gates. On case-insensitive filesystems such as Windows NTFS and macOS APFS/HFS+, a request using mixed-case characters can evade these checks and resolve to protected directories on the filesystem.\n\n## Impact\nThis vulnerability allows an unauthenticated bypass of authorization boundaries for the /admin, /repo, and /data paths, enabling unauthorized reading or execution of protected content.\n\n## Recommendation\nUpgrade the Algernon web server to version 1.17.10, where this issue has been addressed.",
       "published": "2026-11-12T22:52:24.000Z",
@@ -281866,20 +281866,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68548"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=EBD50348-98C9-5F67-B488-178AA4261CBF\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-11-12-algernon-path-traversal-cve-2026-68548",
       "x_craftedsignal_event_id": "brief-2026-11-12-algernon-path-traversal-cve-2026-68548",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-algernon-path-traversal-cve-2026-68548/",
-      "x_craftedsignal_activity_at": "2026-11-12T22:52:24.000Z",
+      "x_craftedsignal_activity_at": "2026-12-07T05:11:54.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.4,
+      "x_craftedsignal_epss_max": 0.00754,
       "x_craftedsignal_kev_status": "false"
     },
     {
