@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 15
-activity_at: "2026-12-07T17:50:45Z"
+revision: 16
+activity_at: "2026-12-07T18:23:59Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -175,6 +175,16 @@ revision_history:
       - priority_signals
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-70571
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-77910
+  - revision: 16
+    at: "2026-12-07T18:23:59Z"
+    checksum: sha256:89d4e5004d6fda8994eb896f460393a84969672e0d249b602789250fe80652b1
+    summary: added CVE-2026-70571, CVE-2026-77910
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-70571
       - https://nvd.nist.gov/vuln/detail/CVE-2026-77910
@@ -375,6 +385,7 @@ cves:
     product: Exchange Server (2016 cumulative update 23)
     kev_status: "false"
   - id: CVE-2026-77910
+    product: Exchange Server (2016 CU23)
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-77910
@@ -412,7 +423,7 @@ updates:
 
 ## Overview
 
-This roundup covers 15 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure Portal, Configuration Manager, Copilot, Exchange Server, Mono, Profile Data Roaming Service, Visual Studio Code.
+This roundup covers 16 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure Portal, Configuration Manager, Copilot, Exchange Server, Mono, Profile Data Roaming Service, Visual Studio Code.
 
 ## Summary
 
@@ -433,11 +444,12 @@ This roundup covers 15 Microsoft security vulnerabilities. CVSS base scores rang
 | [CVE-2020-17141](#cve-2020-17141) | Exchange Server (2016 CU17, 2016 CU18, 2019 CU6, 2019 CU7) | High | 8.4 | 6.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-17141) (authoritative) |
 | [CVE-2021-24112](#cve-2021-24112) | .NET Core | High | 8.1 | 3.76% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112) (authoritative) |
 | [CVE-2026-70571](#cve-2026-70571) | Exchange Server (2016 cumulative update 23) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70571) (authoritative) |
+| [CVE-2026-77910](#cve-2026-77910) | Exchange Server (2016 CU23) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-77910) (authoritative) |
 
 
 ## By product
 
-- **Exchange Server**: [CVE-2020-17141](#cve-2020-17141), [CVE-2026-70571](#cve-2026-70571)
+- **Exchange Server**: [CVE-2020-17141](#cve-2020-17141), [CVE-2026-70571](#cve-2026-70571), [CVE-2026-77910](#cve-2026-77910)
 - **Visual Studio Code**: [CVE-2026-102232](#cve-2026-102232), [CVE-2026-69370](#cve-2026-69370)
 
 ## Recommendation
@@ -596,3 +608,15 @@ Affected products:
 - Exchange Server Subscription Edition
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-70571
+
+## CVE-2026-77910
+
+CVE-2026-77910 is an incorrect authorization vulnerability in Microsoft Exchange Server that allows an authenticated attacker to elevate privileges over the network. The vulnerability impacts various versions of Exchange Server 2016, 2019, and the Subscription Edition.
+
+Affected products:
+- Exchange Server (2016 CU23)
+- Exchange Server (2019 CU14)
+- Exchange Server (2019 CU15)
+- Exchange Server Subscription Edition
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-77910

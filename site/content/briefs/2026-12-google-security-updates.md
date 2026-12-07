@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 28
-activity_at: "2026-12-07T17:50:45Z"
+revision: 29
+activity_at: "2026-12-07T18:23:59Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -303,6 +303,15 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2020-26269
+  - revision: 29
+    at: "2026-12-07T18:23:59Z"
+    checksum: sha256:7f01d6e94d28a721d620eb132193341f15092aab23163e4e5ac0b81413e48f77
+    summary: added CVE-2020-26269
+    changed_fields:
+      - content
+      - cves
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2020-26269
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
@@ -493,6 +502,7 @@ cves:
     epss: 0.00179
     kev_status: "false"
   - id: CVE-2020-26269
+    product: TensorFlow (2.4.0rc0, 2.4.0rc1, 2.4.0rc2, 2.4.0rc3, 2.4.0rc4)
     cvss: 7.5
     epss: 0.00697
     kev_status: "false"
@@ -526,7 +536,7 @@ updates:
 
 ## Overview
 
-This roundup covers 18 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
+This roundup covers 19 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android, TensorFlow.
 
 ## Summary
 
@@ -550,6 +560,7 @@ This roundup covers 18 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-58952](#cve-2026-58952) | Android (17.0.qpr2) | High | 7.5 | 0.54% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58952) (authoritative) |
 | [CVE-2026-55291](#cve-2026-55291) | Android (17.0:qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55291) (authoritative) |
 | [CVE-2026-59040](#cve-2026-59040) | Android (17.0:qpr2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59040) (authoritative) |
+| [CVE-2020-26269](#cve-2020-26269) | TensorFlow (2.4.0rc0, 2.4.0rc1, 2.4.0rc2, 2.4.0rc3, 2.4.0rc4) | High | 7.5 | 0.70% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-26269) (authoritative) |
 
 
 ## By product
@@ -721,3 +732,12 @@ Affected products:
 - Android (17.0:qpr2)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-59040
+
+## CVE-2020-26269
+
+TensorFlow versions 2.4.0rc* contain an out-of-bounds access vulnerability in the implementation of filesystem path globbing within the GetMatchingPaths function. The issue arises from unverified assumptions regarding filesystem path matching invariants, which can lead to memory safety issues during path operations.
+
+Affected products:
+- TensorFlow (2.4.0rc0, 2.4.0rc1, 2.4.0rc2, 2.4.0rc3, 2.4.0rc4)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2020-26269
