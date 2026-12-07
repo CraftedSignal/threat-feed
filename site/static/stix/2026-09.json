@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b3e84557-8c6b-5eb2-a1e6-c24417cfd28c",
+  "id": "bundle--362d8451-4bb2-5b04-b712-561ebb81222b",
   "objects": [
     {
       "type": "attack-pattern",
@@ -8515,17 +8515,6 @@
       "relationship_type": "uses",
       "source_ref": "report--e9323de8-080b-5abc-af43-a50d8ffd6578",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--21d614eb-a52a-51f6-a0f7-053d11e079a2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-08T11:40:26.000Z",
-      "modified": "2026-09-08T11:40:26.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--4bc460f2-f413-5257-b8b4-481290a93970",
-      "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
     },
     {
       "type": "relationship",
@@ -22705,17 +22694,6 @@
       "relationship_type": "uses",
       "source_ref": "report--61a22667-b12e-5272-85c9-d5b2608f29ee",
       "target_ref": "attack-pattern--465a38e0-65ed-5b24-b51b-228c2afdc195"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--8dd414ea-4d23-56b0-b961-58b54889983d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--89b12f7a-19a7-5d92-a43b-447ba3bd8185",
-      "target_ref": "vulnerability--65e67e2d-b21e-50fc-9387-5113d6a12ade"
     },
     {
       "type": "relationship",
@@ -52642,52 +52620,6 @@
       },
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_epss_max": 0.01518,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--4bc460f2-f413-5257-b8b4-481290a93970",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-08T11:40:26.000Z",
-      "modified": "2026-09-08T11:40:26.000Z",
-      "name": "Authorization Vulnerability in EDD Product Catalog Feed Plugin for WordPress",
-      "description": "## Overview\n\nThe EDD Product Catalog Feed plugin for WordPress, developed by PixelYourSite, contains a critical authorization flaw identified as CVE-2026-9331. The vulnerability exists within the wpeddpcf_delete_feed function, which lacks appropriate capability checks. All versions up to and including 1.0.2 are affected. This flaw permits any authenticated user, including those with minimal subscriber-level permissions, to invoke the function and delete arbitrary option values from the WordPress database. By targeting critical site configuration options, an attacker can trigger internal server errors or catastrophic site misconfigurations, effectively resulting in a denial-of-service condition for legitimate users and administrators. This vulnerability highlights the necessity of strict privilege verification for all administrative actions within WordPress plugins.\n\n## Impact\n\nSuccessful exploitation allows authenticated attackers to perform unauthorized modification of site settings. By deleting essential options, attackers can render the WordPress site inaccessible or non-functional, causing significant service disruption. The risk is heightened by the low level of access required to exploit the flaw, as any user account can trigger the deletion.\n\n## Recommendation\n\nUpdate the EDD Product Catalog Feed plugin to the latest version available that addresses this authorization flaw. Ensure that site administrators audit plugin-related database activity to identify unauthorized modifications to the wp_options table. Restrict registration for untrusted users to minimize the pool of potential attackers who could exploit this flaw.\n",
-      "published": "2026-09-08T11:40:26.000Z",
-      "labels": [
-        "denial-of-service",
-        "plugin-vulnerability",
-        "wordpress"
-      ],
-      "object_refs": [
-        "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--89b12f7a-19a7-5d92-a43b-447ba3bd8185",
-        "vulnerability--65e67e2d-b21e-50fc-9387-5113d6a12ade"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-08-cve-2026-9331",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-9331/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-9331"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-08-cve-2026-9331",
-      "x_craftedsignal_event_id": "brief-2026-09-08-cve-2026-9331",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-9331/",
-      "x_craftedsignal_activity_at": "2026-09-08T11:40:26.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.1,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -95382,13 +95314,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--89b12f7a-19a7-5d92-a43b-447ba3bd8185",
-      "name": "EDD Product Catalog Feed (\u003c= 1.0.2)",
-      "vendor": "PixelYourSite"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--89d72148-46a0-5ead-8eba-c8e54b46c098",
       "name": "Pardus LightDM Greeter (\u003c 0.4.15)",
       "vendor": "TÜBİTAK BİLGEM"
@@ -106024,22 +105949,6 @@
           "source_name": "cve",
           "external_id": "CVE-2021-48008",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-48008"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--65e67e2d-b21e-50fc-9387-5113d6a12ade",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-9331",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-9331",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-9331"
         }
       ]
     },
