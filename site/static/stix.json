@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--f23947cb-6aa1-55e2-9774-f4e503f49a2b",
+  "id": "bundle--54e81876-5278-5b52-a6de-b361a7d51d7c",
   "objects": [
     {
       "type": "attack-pattern",
@@ -34137,6 +34137,17 @@
       "relationship_type": "has",
       "source_ref": "software--9b100b4b-ffda-5a40-9649-f662ad407b2d",
       "target_ref": "vulnerability--35361e8f-6427-5dac-9440-9c3418fc51c4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--403cec41-b8ea-5b1c-9ebf-3d2ef4514b5a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--81bf2a7c-79ea-5c27-b1aa-ea31869ddb4b",
+      "target_ref": "vulnerability--d151ea02-e1df-577e-b7e3-234d83f54d3e"
     },
     {
       "type": "relationship",
@@ -88481,6 +88492,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--b7a7d2e9-58e3-56ac-a3e5-e113c0854337",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T16:45:05.000Z",
+      "modified": "2026-12-07T16:45:05.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--208eeaa6-1a69-58e4-88cd-a97d275789ea",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--b7a7f635-37f9-5b38-9677-6e1af0ba0f90",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-18T16:41:32.000Z",
@@ -117165,6 +117187,17 @@
       "relationship_type": "has",
       "source_ref": "software--c2fbe24b-3a7e-5719-844f-c42296c2ce6f",
       "target_ref": "vulnerability--74d4fe91-47c1-5bef-b095-4508e93729b9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f6a9b2a5-1a08-5c0e-8d64-93aca2a0fee3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T16:45:05.000Z",
+      "modified": "2026-12-07T16:45:05.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--208eeaa6-1a69-58e4-88cd-a97d275789ea",
+      "target_ref": "attack-pattern--5d4f3482-da19-5c2a-9f5c-b4aebcbb7c04"
     },
     {
       "type": "relationship",
@@ -148764,6 +148797,63 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--208eeaa6-1a69-58e4-88cd-a97d275789ea",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T16:45:05.000Z",
+      "modified": "2026-12-07T16:45:05.000Z",
+      "name": "Zereight gitlab-mcp: Authentication bypass and arbitrary file read (CVE-2026-61560)",
+      "description": "## Overview\n\nThe @zereight/mcp-gitlab Model Context Protocol server (all versions before 2.1.27) contains a critical vulnerability where the SSE transport mode (SSE=true) exposes all MCP tools without authentication. This allows network-reachable, unauthenticated attackers to invoke tools and read arbitrary files from the server's filesystem using an unsanitized `file_path` parameter in the `upload_markdown` tool. Attackers can leverage this to exfiltrate sensitive environment variables, such as `GITLAB_PERSONAL_ACCESS_TOKEN`, leading to full GitLab account takeover.\n\n## Attack Chain\n\n1. Attacker identifies a network-exposed instance of gitlab-mcp with `SSE=true` enabled.\n2. Attacker interacts with the `/sse` endpoint to establish an unauthenticated MCP session.\n3. Attacker uses the `list_projects` tool to identify a GitLab project where they have write access.\n4. Attacker invokes the `upload_markdown` tool with a malicious `file_path` (e.g., `/proc/self/environ`).\n5. The server reads the target file and uploads it to the identified GitLab project.\n6. Attacker retrieves the file via the GitLab project upload URL.\n7. Attacker parses the stolen `GITLAB_PERSONAL_ACCESS_TOKEN` from the uploaded file and gains access to the GitLab account.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated attackers to read arbitrary files from the filesystem where the gitlab-mcp server resides, including configuration files, environment variables, and system credentials, resulting in full GitLab account takeover.\n\n## Recommendation\n\n1. Update `@zereight/mcp-gitlab` to version 2.1.27 or later immediately.\n2. If upgrading is not immediately possible, disable SSE transport mode or restrict network access to the service port (3002) to authorized IP ranges only.\n3. Configure `SSE_AUTH_TOKEN` for any remaining instances and ensure `SSE_DANGEROUSLY_ALLOW_UNAUTHENTICATED_REMOTE` is not enabled in production environments.",
+      "published": "2026-12-07T16:45:05.000Z",
+      "labels": [
+        "auth-bypass",
+        "cve",
+        "gitlab",
+        "rce"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--5d4f3482-da19-5c2a-9f5c-b4aebcbb7c04",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--81bf2a7c-79ea-5c27-b1aa-ea31869ddb4b",
+        "vulnerability--d151ea02-e1df-577e-b7e3-234d83f54d3e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-gitlab-mcp-rce-cve-2026-61560",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-gitlab-mcp-rce-cve-2026-61560/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/zereight/gitlab-mcp/security/advisories/GHSA-cv3r-c5h8-f4g5"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61560"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=76284A28-4CF8-5025-95DA-50EAF079C0D5\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-gitlab-mcp-rce-cve-2026-61560",
+      "x_craftedsignal_event_id": "brief-2026-12-07-gitlab-mcp-rce-cve-2026-61560",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-gitlab-mcp-rce-cve-2026-61560/",
+      "x_craftedsignal_activity_at": "2026-12-07T16:45:05.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.03162,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -368541,6 +368631,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--81bf2a7c-79ea-5c27-b1aa-ea31869ddb4b",
+      "name": "gitlab-mcp (\u003c 2.1.27)",
+      "vendor": "Zereight"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--81dd7cb5-2ff5-590b-baec-0e44ef4ca279",
       "name": "The Events Calendar (6.15.12 - 6.16.2)"
     },
@@ -453309,6 +453406,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-134488",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134488"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--d151ea02-e1df-577e-b7e3-234d83f54d3e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-61560",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-61560",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61560"
         }
       ]
     },
