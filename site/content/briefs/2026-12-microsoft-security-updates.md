@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 16
-activity_at: "2026-12-07T18:23:59Z"
+revision: 17
+activity_at: "2026-12-07T19:53:52Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -188,11 +188,28 @@ revision_history:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-70571
       - https://nvd.nist.gov/vuln/detail/CVE-2026-77910
+  - revision: 17
+    at: "2026-12-07T19:53:52Z"
+    checksum: sha256:18588f77e8d3707b9562577c1fdf2e87ff3fdbae8c1f60ddf1f8a72b9268b2b2
+    summary: added CVE-2019-1301 +3
+    changed_fields:
+      - content
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2019-1301
+      - https://nvd.nist.gov/vuln/detail/CVE-2020-1108
+      - https://nvd.nist.gov/vuln/detail/CVE-2021-26423
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-69877
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-07T17:48:16Z"
+lastmod: "2026-12-07T19:48:49Z"
 type: threat
 types:
   - threat
@@ -206,7 +223,23 @@ exploitation_evidence:
   confidence: high
 cpes:
   - cpe:2.3:a:microsoft:.net:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net:5.0:preview1:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:.net_core:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_core:2.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_core:2.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_core:3.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_framework:2.0:sp2:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_framework:3.0:sp2:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_framework:3.5.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_framework:3.5:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_framework:4.5.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_framework:4.6.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_framework:4.6.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_framework:4.6:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_framework:4.7.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_framework:4.7.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_framework:4.7:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_framework:4.8:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:365_apps:-:*:*:*:enterprise:*:x64:*
   - cpe:2.3:a:microsoft:365_copilot:*:*:*:*:*:android:*:*
   - cpe:2.3:a:microsoft:azure_api_management:-:*:*:*:*:*:*:*
@@ -225,7 +258,16 @@ cpes:
   - cpe:2.3:a:microsoft:office_2021:-:*:*:*:ltsc:macos:-:*
   - cpe:2.3:a:microsoft:office_2024:-:*:*:*:ltsc:-:x64:*
   - cpe:2.3:a:microsoft:office_2024:-:*:*:*:ltsc:macos:-:*
+  - cpe:2.3:a:microsoft:powershell:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:powershell:6.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:powershell:6.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:powershell:7.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:visual_studio_2017:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:visual_studio_2017:15.9:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:visual_studio_2019:*:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:visual_studio_2019:-:*:*:*:*:macos:*:*
+  - cpe:2.3:a:microsoft:visual_studio_2019:16.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:visual_studio_2019:8.10:*:*:*:*:macos:*:*
   - cpe:2.3:a:microsoft:visual_studio_code:*:*:*:*:*:*:*:*
   - cpe:2.3:o:microsoft:windows_10_1607:*:*:*:*:*:*:x64:*
   - cpe:2.3:o:microsoft:windows_10_1809:*:*:*:*:*:*:x64:*
@@ -246,6 +288,14 @@ tags:
 vendors:
   - Microsoft
 cve_verification:
+  CVE-2019-1301:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-07T19:48:09.894228418Z
+  CVE-2020-1108:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-07T19:48:11.621814604Z
   CVE-2020-17141:
     status: verified
     source: nvd
@@ -254,6 +304,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-07T17:48:11.319383424Z
+  CVE-2021-26423:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-07T19:48:23.104079062Z
   CVE-2023-35373:
     status: verified
     source: nvd
@@ -266,6 +320,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-07T17:48:13.263532772Z
+  CVE-2026-69877:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-07T19:48:49.792721595Z
   CVE-2026-70049:
     status: verified
     source: cve_program
@@ -387,43 +445,48 @@ cves:
   - id: CVE-2026-77910
     product: Exchange Server (2016 CU23)
     kev_status: "false"
+  - id: CVE-2019-1301
+    product: .NET Core (2.1, 2.2)
+    cvss: 7.5
+    epss: 0.05374
+    kev_status: "false"
+  - id: CVE-2020-1108
+    product: .NET Core
+    cvss: 7.5
+    epss: 0.06462
+    kev_status: "false"
+  - id: CVE-2021-26423
+    product: .NET
+    cvss: 7.5
+    epss: 0.03902
+    kev_status: "false"
+  - id: CVE-2026-69877
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-77910
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-69877
 updates:
-  - at: "2026-12-04T06:21:36Z"
+  - at: "2026-12-07T17:48:16Z"
     level: L2
-    summary: added CVE-2020-17141
+    summary: added CVE-2026-77910
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2020-17141
-  - at: "2026-12-04T20:06:26Z"
-    level: L3
-    summary: exploited:true; KEV CVE-2026-139934
-    sources:
-      - cisa-kev
-    source_urls:
-      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
-  - at: "2026-12-06T11:31:41Z"
-    level: L2
-    summary: added CVE-2021-24112
-    sources:
-      - msrc
-    source_urls:
-      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112
-  - at: "2026-12-07T17:48:14Z"
-    level: L2
-    summary: added CVE-2026-70571, CVE-2026-77910
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-70571
       - https://nvd.nist.gov/vuln/detail/CVE-2026-77910
+  - at: "2026-12-07T19:48:10Z"
+    level: L2
+    summary: added CVE-2019-1301 +3
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2019-1301
+      - https://nvd.nist.gov/vuln/detail/CVE-2020-1108
+      - https://nvd.nist.gov/vuln/detail/CVE-2021-26423
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-69877
 ---
 
 ## Overview
 
-This roundup covers 16 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure Portal, Configuration Manager, Copilot, Exchange Server, Mono, Profile Data Roaming Service, Visual Studio Code.
+This roundup covers 19 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure Portal, Configuration Manager, Copilot, Exchange Server, Mono, Profile Data Roaming Service, Visual Studio Code.
 
 ## Summary
 
@@ -445,10 +508,14 @@ This roundup covers 16 Microsoft security vulnerabilities. CVSS base scores rang
 | [CVE-2021-24112](#cve-2021-24112) | .NET Core | High | 8.1 | 3.76% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112) (authoritative) |
 | [CVE-2026-70571](#cve-2026-70571) | Exchange Server (2016 cumulative update 23) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70571) (authoritative) |
 | [CVE-2026-77910](#cve-2026-77910) | Exchange Server (2016 CU23) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-77910) (authoritative) |
+| [CVE-2019-1301](#cve-2019-1301) | .NET Core (2.1, 2.2) | High | 7.5 | 5.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2019-1301) (authoritative) |
+| [CVE-2020-1108](#cve-2020-1108) | .NET Core | High | 7.5 | 6.46% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-1108) (authoritative) |
+| [CVE-2021-26423](#cve-2021-26423) | .NET | High | 7.5 | 3.90% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2021-26423) (authoritative) |
 
 
 ## By product
 
+- **.NET Core**: [CVE-2021-24112](#cve-2021-24112), [CVE-2019-1301](#cve-2019-1301), [CVE-2020-1108](#cve-2020-1108)
 - **Exchange Server**: [CVE-2020-17141](#cve-2020-17141), [CVE-2026-70571](#cve-2026-70571), [CVE-2026-77910](#cve-2026-77910)
 - **Visual Studio Code**: [CVE-2026-102232](#cve-2026-102232), [CVE-2026-69370](#cve-2026-69370)
 
@@ -620,3 +687,38 @@ Affected products:
 - Exchange Server Subscription Edition
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-77910
+
+## CVE-2019-1301
+
+A denial of service vulnerability exists in .NET Core and PowerShell due to improper handling of web requests. An attacker could exploit this flaw to cause the service to stop responding to requests, resulting in a denial of service condition.
+
+Affected products:
+- .NET Core (2.1, 2.2)
+- PowerShell (6.1, 6.2)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2019-1301
+
+## CVE-2020-1108
+
+CVE-2020-1108 is a denial-of-service vulnerability in .NET Core and .NET Framework. The flaw arises from improper handling of web requests, allowing a remote, unauthenticated attacker to cause a denial-of-service condition by sending specially crafted web requests to an affected application.
+
+Affected products:
+- .NET Core
+- .NET Framework
+- Visual Studio
+- PowerShell
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2020-1108
+
+## CVE-2021-26423
+
+A denial of service vulnerability exists in .NET Core, .NET, PowerShell, and Visual Studio that could allow an attacker to cause an application or service to stop responding or crash.
+
+Affected products:
+- .NET
+- .NET Core
+- PowerShell
+- Visual Studio 2017
+- Visual Studio 2019
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2021-26423
