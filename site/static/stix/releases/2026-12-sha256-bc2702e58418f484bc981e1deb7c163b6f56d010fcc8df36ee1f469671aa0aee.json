@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b7d695ed-64ef-586b-9015-729d8749afd9",
+  "id": "bundle--979c64b9-224f-59bd-9055-606812820f96",
   "objects": [
     {
       "type": "attack-pattern",
@@ -11645,6 +11645,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--64d7aa9f-456e-5507-8f1e-2fd13868fc30",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T03:45:25.000Z",
+      "modified": "2026-12-07T03:45:25.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--a4669110-dabb-5e40-8172-74b361441f22",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--64ec6620-b71f-54ca-82f5-6e5041ac303c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -14252,6 +14263,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--7daa6e73-ad8a-56b9-a368-384fb7d86008",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b40a5b26-5851-5d1b-91c0-3f25bb278725",
+      "target_ref": "vulnerability--cdcbf2b2-aae9-50a0-a17c-836ea7889eec"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--7dec7866-50f3-5d79-97e0-93b03ab62fd7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T14:16:55.000Z",
@@ -16404,6 +16426,17 @@
       "relationship_type": "has",
       "source_ref": "software--0d9adace-4407-554e-93ed-3a99af5ecf9f",
       "target_ref": "vulnerability--172a716f-1575-531a-83b1-3ed940031b0c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--94055ed7-126a-5cf7-a793-a96a40789cf3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b40a5b26-5851-5d1b-91c0-3f25bb278725",
+      "target_ref": "vulnerability--f0aa9441-853e-5d23-ab66-f2a2bf372792"
     },
     {
       "type": "relationship",
@@ -61139,6 +61172,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--a4669110-dabb-5e40-8172-74b361441f22",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T03:45:25.000Z",
+      "modified": "2026-12-07T03:45:25.000Z",
+      "name": "Tenda AC5 Firmware Upgrade Handler code integrity flaw (CVE-2026-145835)",
+      "description": "## Overview\nA vulnerability identified as CVE-2026-145835 exists in the firmware upgrade component of Tenda AC5 router version 03.03.14.11. The vulnerability exists within the /cgi-bin/upgrade file, where the device fails to perform an integrity check during the download of code. An attacker can initiate this attack remotely to potentially download and execute unauthorized code.\n\n## Impact\nSuccessful exploitation allows a remote, authenticated attacker with high privileges (as specified in CVSS vector PR:H) to influence the firmware upgrade process. The potential impact includes full compromise of the device's confidentiality, integrity, and availability.\n\n## Recommendation\n- The vendor has not yet disclosed a fixed firmware version; users should monitor the official Tenda support portal for security advisories and firmware updates for the AC5 model.\n- Until a patch is available, restrict administrative access to the device management interface (typically on the LAN or via specific VLANs) to trusted IP addresses only.\n- Monitor network traffic for unusual outbound connections originating from the AC5 device, particularly those targeting unknown or unauthorized update repositories.",
+      "published": "2026-12-07T03:45:25.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--b40a5b26-5851-5d1b-91c0-3f25bb278725",
+        "vulnerability--cdcbf2b2-aae9-50a0-a17c-836ea7889eec"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-tenda-ac5-firmware-vulnerability-cve-2026-145835",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-tenda-ac5-firmware-vulnerability-cve-2026-145835/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145835"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145835"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-tenda-ac5-firmware-vulnerability-cve-2026-145835",
+      "x_craftedsignal_event_id": "brief-2026-12-07-tenda-ac5-firmware-vulnerability-cve-2026-145835",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-tenda-ac5-firmware-vulnerability-cve-2026-145835/",
+      "x_craftedsignal_activity_at": "2026-12-07T03:45:25.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--a4b40e6d-8ce5-57b8-9dc9-246cfde8c32e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-06T23:03:12.000Z",
@@ -80073,6 +80151,50 @@
       "x_craftedsignal_revision": 1,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hugsun-hs86pro14-credentials-cve-2026-142473/",
       "x_craftedsignal_activity_at": "2026-12-03T01:26:15.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--fe9a4cbd-062f-5061-b00d-9eb3fc748f7b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T03:45:33.000Z",
+      "modified": "2026-12-07T03:45:33.000Z",
+      "name": "Tenda AC5 hard-coded cryptographic key (CVE-2026-145836)",
+      "description": "## Overview\nA vulnerability identified in Tenda AC5 firmware version 03.03.14.11 involves the use of hard-coded cryptographic keys within the file '/js/aes/util.js' of the Web Management Portal component. An attacker can perform remote exploitation of this weakness to impact the integrity or confidentiality of cryptographic operations managed by the portal.\n\n## Impact\nSuccessful exploitation could allow an attacker to compromise sensitive data or cryptographic processes handled by the Tenda AC5 Web Management Portal. The vulnerability is remotely exploitable without authentication.\n\n## Recommendation\nCurrently, there is no disclosed firmware update from the vendor to remediate this issue. Administrators should restrict access to the Web Management Portal of the Tenda AC5 device to trusted management networks only to minimize exposure to remote attack vectors. Monitor for official security advisories from Tenda for future patches.",
+      "published": "2026-12-07T03:45:33.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--b40a5b26-5851-5d1b-91c0-3f25bb278725",
+        "vulnerability--f0aa9441-853e-5d23-ab66-f2a2bf372792"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-tenda-ac5-hardcoded-key-cve-2026-145836",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-tenda-ac5-hardcoded-key-cve-2026-145836/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145836"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145836"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-tenda-ac5-hardcoded-key-cve-2026-145836",
+      "x_craftedsignal_event_id": "brief-2026-12-07-tenda-ac5-hardcoded-key-cve-2026-145836",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-tenda-ac5-hardcoded-key-cve-2026-145836/",
+      "x_craftedsignal_activity_at": "2026-12-07T03:45:33.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -105819,6 +105941,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--cdcbf2b2-aae9-50a0-a17c-836ea7889eec",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-145835",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-145835",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145835"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--cdf8558b-fb55-568c-9c61-317a606b669f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -108389,6 +108527,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-124324",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124324"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f0aa9441-853e-5d23-ab66-f2a2bf372792",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-145836",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-145836",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145836"
         }
       ]
     },
