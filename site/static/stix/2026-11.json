@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--f0a5bb8e-a192-50e3-8742-fa9dd5679641",
+  "id": "bundle--7d55aad4-f2ac-5a97-9e9f-b00012f625ee",
   "objects": [
     {
       "type": "attack-pattern",
@@ -71313,7 +71313,7 @@
       "id": "relationship--968601b8-d357-510a-957f-d8424726531d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T03:03:36.000Z",
-      "modified": "2026-11-27T03:03:36.000Z",
+      "modified": "2026-12-07T18:35:07.000Z",
       "relationship_type": "uses",
       "source_ref": "report--c04cc12f-a428-54fc-9d02-a2b1f5a48780",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -73634,7 +73634,7 @@
       "id": "relationship--9be8b8ac-373e-5e94-a90e-7ffc8f55453b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T03:03:36.000Z",
-      "modified": "2026-11-27T03:03:36.000Z",
+      "modified": "2026-12-07T18:35:07.000Z",
       "relationship_type": "uses",
       "source_ref": "report--c04cc12f-a428-54fc-9d02-a2b1f5a48780",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
@@ -269605,7 +269605,7 @@
       "id": "report--c04cc12f-a428-54fc-9d02-a2b1f5a48780",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T03:03:36.000Z",
-      "modified": "2026-11-27T03:03:36.000Z",
+      "modified": "2026-12-07T18:35:07.000Z",
       "name": "Sneeit Framework: Remote Code Execution (CVE-2026-106125)",
       "description": "## Overview\nThe Sneeit Framework plugin for WordPress is vulnerable to Remote Code Execution in versions up to and including 8.7. The vulnerability exists in the 'sneeit_compact_menu_mega_content' AJAX action, which uses the 'callback' parameter to call PHP functions directly. The handler, 'sneeit_compact_menu_mega_content_callback()', is registered on the 'wp_ajax_nopriv_' hook, allowing unauthenticated attackers to invoke arbitrary existing PHP or WordPress functions. The 'callback' parameter is passed into 'call_user_func()' after only a 'function_exists()' check, and the argument is supplied via a JSON-decoded 'args' parameter. There is no authentication, capability check, nonce, or allow-list of functions.\n\n## Impact\nUnauthenticated attackers can execute arbitrary existing PHP or WordPress functions with controlled arguments, leading to potential system compromise.\n\n## Recommendation\n- Inventory all WordPress installations using the Sneeit Framework.\n- As no fixed release is identified in the source evidence, monitor the vendor for security updates.\n- Implement a web application firewall (WAF) rule to block unauthorized access to the 'admin-ajax.php' endpoint where 'action=sneeit_compact_menu_mega_content' is present.",
       "published": "2026-11-27T03:03:36.000Z",
@@ -269629,21 +269629,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106125"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=1E793EBD-664D-598C-8553-6E838FBAF03F\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-11-27-sneeit-framework-rce-cve-2026-106125",
       "x_craftedsignal_event_id": "brief-2026-11-27-sneeit-framework-rce-cve-2026-106125",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-sneeit-framework-rce-cve-2026-106125/",
-      "x_craftedsignal_activity_at": "2026-11-27T03:03:36.000Z",
+      "x_craftedsignal_activity_at": "2026-12-07T18:35:07.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.01239,
+      "x_craftedsignal_epss_max": 0.0207,
       "x_craftedsignal_kev_status": "false"
     },
     {

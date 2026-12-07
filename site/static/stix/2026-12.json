@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--a55e5994-00f6-5a6f-8982-22c256d98e5a",
+  "id": "bundle--1c9a3afa-0f60-5cda-ae4c-d75e020be342",
   "objects": [
     {
       "type": "attack-pattern",
@@ -3365,6 +3365,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--1113ddc9-2fcc-5a4f-ac00-2468474c5105",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--4140b9c5-a2ef-5e9e-8819-7ad54ed20114",
+      "target_ref": "vulnerability--e26b659d-b91a-5a3c-ac1b-a40ae43615d7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--1142dd69-65eb-57d2-8e67-e5c54b68d1ad",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -5264,6 +5275,17 @@
       "relationship_type": "has",
       "source_ref": "software--2ecb539c-5b9c-539f-a44a-de54b0cbf56f",
       "target_ref": "vulnerability--c8a9a609-5fb2-580a-a48d-1c2a1b25bb7d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--21d51ecd-a733-52ba-920d-2404f40b2672",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d50e54e5-fdc0-5c8d-98b2-e4c3c848f6e7",
+      "target_ref": "vulnerability--a5209660-140c-500a-bd65-78c6ba5d74c0"
     },
     {
       "type": "relationship",
@@ -9147,6 +9169,17 @@
       "relationship_type": "has",
       "source_ref": "software--dbab0e92-0bc0-5847-96fa-54d111361c38",
       "target_ref": "vulnerability--71fe7497-a2b0-5469-9bb4-1c86309d0420"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--44f971e1-adb4-546f-a623-4d0e2afc844f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T18:34:36.000Z",
+      "modified": "2026-12-07T18:34:36.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--3a2bfdf9-3662-52de-b828-18f4b2543abf",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -13393,6 +13426,17 @@
       "relationship_type": "has",
       "source_ref": "software--effaed2b-e66c-5777-aa51-7b17dd4dbbd5",
       "target_ref": "vulnerability--3a5b4a7d-d97e-5dc5-855f-72feb7472f5b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6b77dbe5-2b0d-5b18-8681-22b70141e8c1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5f885711-a731-5d17-bd3f-f2516f53291c",
+      "target_ref": "vulnerability--a5209660-140c-500a-bd65-78c6ba5d74c0"
     },
     {
       "type": "relationship",
@@ -41660,6 +41704,63 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--3a2bfdf9-3662-52de-b828-18f4b2543abf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T18:34:36.000Z",
+      "modified": "2026-12-07T18:34:36.000Z",
+      "name": "Gitea: Arbitrary file read and remote code execution (CVE-2026-59774)",
+      "description": "## Overview\n\nGitea is affected by a critical arbitrary file read vulnerability (CVE-2026-59774) in its Org-mode markup renderer. An unauthenticated attacker can exploit this by sending a crafted #+INCLUDE directive to the repository markup rendering endpoint. The application fails to restrict access to server-side files, allowing the service account to read files from the host filesystem.\n\n## Attack Chain\n\n1. Attacker discovers a public repository on the target Gitea instance via the /api/v1/repos/search endpoint.\n2. Attacker sends a POST request to the /{owner}/{repo}/markup endpoint.\n3. The request includes a malicious Org-mode #+INCLUDE directive targeting an absolute file path (e.g., /etc/passwd or app.ini) within the file_path parameter.\n4. The Org-mode renderer processes the directive and reads the requested file content using the default file system read callback.\n5. The file contents are rendered into the HTTP response body as a chroma-highlighted bash source block.\n6. If the attacker retrieves sensitive configuration files such as app.ini containing the INTERNAL_TOKEN, they can gain unauthorized access to internal logging features.\n7. The attacker injects a malicious Git hook through the logger, resulting in remote code execution as the Gitea service user.\n\n## Impact\n\nSuccessful exploitation leads to unauthorized disclosure of sensitive server files, including database credentials and configuration tokens. Chaining this vulnerability allows for full remote code execution on the server running the Gitea service.\n\n## Recommendation\n\n- Immediately upgrade all Gitea instances to version 1.27.1 or later to apply the fix which replaces the vulnerable ReadFile callback with a plain-text placeholder.\n- Audit Gitea server logs for unusual repository markup requests containing #+INCLUDE directives.\n- Review access controls for the Gitea service account and minimize filesystem permissions where possible.",
+      "published": "2026-12-07T18:34:36.000Z",
+      "labels": [
+        "cve",
+        "file-read",
+        "gitea",
+        "path-traversal",
+        "rce"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--4140b9c5-a2ef-5e9e-8819-7ad54ed20114",
+        "vulnerability--e26b659d-b91a-5a3c-ac1b-a40ae43615d7"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-gitea-file-read-cve-2026-59774",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-gitea-file-read-cve-2026-59774/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/go-gitea/gitea/security/advisories/GHSA-6v53-hr58-556r"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59774"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=A7E9BCDA-8A4F-5A16-AF30-77C907B18D85\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-gitea-file-read-cve-2026-59774",
+      "x_craftedsignal_event_id": "brief-2026-12-07-gitea-file-read-cve-2026-59774",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-gitea-file-read-cve-2026-59774/",
+      "x_craftedsignal_activity_at": "2026-12-07T18:34:36.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.26983,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--3a914852-d3a0-5b1d-8b1c-21bf21ae8b01",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T18:12:55.000Z",
@@ -52196,6 +52297,56 @@
       },
       "x_craftedsignal_cvss_max": 10,
       "x_craftedsignal_epss_max": 0.02101,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--682e72e7-d503-5aec-87c9-fe2603429d6d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T18:33:55.000Z",
+      "modified": "2026-12-07T18:33:55.000Z",
+      "name": "Roundcube Webmail Remote Content Blocking Bypass",
+      "description": "## Overview\nRoundcube Webmail versions before 1.6.20 and 1.7.x before 1.7.5 are affected by a remote content blocking bypass. The vulnerability exists within the handling of FuncIRI attributes in the rcube_washtml library. The sanitizer uses a regex pattern that does not account for all CSS escape sequences, allowing attackers to use variations such as \\000075rl( or u\\72l( to bypass the blocking mechanism.\n\n## Attack Chain\nAn attacker sends a crafted HTML or SVG message containing an attribute using CSS escape sequences. When the victim views the message, the sanitizer fails to recognize the encoded URL. The victim's browser subsequently decodes the escape sequence and fetches the remote resource, even if the user has disabled remote content loading.\n\n## Impact\nSuccessful exploitation allows the loading of remote content from an HTML message without the user's consent. This can be used to issue outbound requests to attacker-controlled servers, enabling the collection of information such as the victim's IP address, User-Agent, and timestamps for tracking purposes.\n\n## Recommendation\nUpgrade to Roundcube Webmail version 1.6.20 or 1.7.5 to resolve this vulnerability.",
+      "published": "2026-12-07T18:33:55.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--5f885711-a731-5d17-bd3f-f2516f53291c",
+        "software--d50e54e5-fdc0-5c8d-98b2-e4c3c848f6e7",
+        "vulnerability--a5209660-140c-500a-bd65-78c6ba5d74c0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-roundcube-webmail-bypass-cve-2026-114728",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-roundcube-webmail-bypass-cve-2026-114728/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-114728"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-NEO-XED-CVE-2026-114728"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-NEO-XED-CVE-2026-114728\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-roundcube-webmail-bypass-cve-2026-114728",
+      "x_craftedsignal_event_id": "brief-2026-12-07-roundcube-webmail-bypass-cve-2026-114728",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-roundcube-webmail-bypass-cve-2026-114728/",
+      "x_craftedsignal_activity_at": "2026-12-07T18:33:55.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 5.3,
+      "x_craftedsignal_epss_max": 0.0047,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -89547,6 +89698,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--4140b9c5-a2ef-5e9e-8819-7ad54ed20114",
+      "name": "Gitea (\u003c 1.27.1)",
+      "vendor": "Gitea"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--416554f4-efb1-5c00-844c-c6eece0d62b6",
       "name": "pound (\u003e= 4.17, \u003c 4.24)",
       "vendor": "graygnuorg"
@@ -90853,6 +91011,13 @@
       "id": "software--5f860d27-38cd-5afd-abf9-14928f0072a8",
       "name": "CS-C2C (5.3)",
       "vendor": "EZVIZ"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--5f885711-a731-5d17-bd3f-f2516f53291c",
+      "name": "Webmail (\u003e= 1.7.0, \u003c 1.7.5)",
+      "vendor": "Roundcube"
     },
     {
       "type": "software",
@@ -95598,6 +95763,13 @@
       "id": "software--d5063df7-4f96-5dde-89f1-bdbcb8d77fcf",
       "name": "Host (Legacy Windows 7 \u0026 8 \u003c 15.64.11)",
       "vendor": "TeamViewer"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--d50e54e5-fdc0-5c8d-98b2-e4c3c848f6e7",
+      "name": "Webmail (\u003e= 1.6.0, \u003c 1.6.20)",
+      "vendor": "Roundcube"
     },
     {
       "type": "software",
@@ -110895,6 +111067,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--a5209660-140c-500a-bd65-78c6ba5d74c0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-114728",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-114728",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114728"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--a537464b-32b2-5a83-aa60-0dd6596036d9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -116057,6 +116245,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-144969",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144969"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e26b659d-b91a-5a3c-ac1b-a40ae43615d7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-59774",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-59774",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59774"
         }
       ]
     },
