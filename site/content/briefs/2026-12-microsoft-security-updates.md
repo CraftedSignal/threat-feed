@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 14
-activity_at: "2026-12-06T11:35:50Z"
+revision: 15
+activity_at: "2026-12-07T17:50:45Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -161,11 +161,28 @@ revision_history:
       - cves
     source_urls:
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112
+  - revision: 15
+    at: "2026-12-07T17:50:45Z"
+    checksum: sha256:f7a1d8a448318dc18bf5f0de45d05367829bb63c8c9bfa3fa28cb04c463371af
+    summary: added CVE-2026-70571, CVE-2026-77910
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - priority
+      - priority_score
+      - priority_signals
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-70571
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-77910
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-06T11:31:41Z"
+lastmod: "2026-12-07T17:48:16Z"
 type: threat
 types:
   - threat
@@ -222,59 +239,67 @@ cve_verification:
   CVE-2020-17141:
     status: verified
     source: nvd
-    checked_at: 2026-12-06T11:31:37.544900181Z
+    checked_at: 2026-12-07T17:48:11.092901049Z
   CVE-2021-24112:
     status: verified
     source: nvd
-    checked_at: 2026-12-06T11:31:38.202753183Z
+    checked_at: 2026-12-07T17:48:11.319383424Z
   CVE-2023-35373:
     status: verified
     source: nvd
-    checked_at: 2026-12-06T11:31:38.47344221Z
+    checked_at: 2026-12-07T17:48:11.53541124Z
   CVE-2026-69370:
     status: verified
-    source: nvd
-    checked_at: 2026-12-06T11:31:40.11825423Z
+    source: cve_program
+    checked_at: 2026-12-07T17:48:13.082827336Z
   CVE-2026-69515:
     status: verified
     source: cve_program
-    checked_at: 2026-12-06T11:31:40.401444827Z
+    checked_at: 2026-12-07T17:48:13.263532772Z
   CVE-2026-70049:
     status: verified
     source: cve_program
-    checked_at: 2026-12-06T11:31:40.598731034Z
+    checked_at: 2026-12-07T17:48:13.441220458Z
+  CVE-2026-70571:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-07T17:48:13.620926534Z
+  CVE-2026-77910:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-07T17:48:16.160892127Z
   CVE-2026-78439:
     status: verified
     source: cve_program
-    checked_at: 2026-12-06T11:31:40.795277592Z
+    checked_at: 2026-12-07T17:48:13.7999534Z
   CVE-2026-81955:
     status: verified
     source: cve_program
-    checked_at: 2026-12-06T11:31:40.991247229Z
+    checked_at: 2026-12-07T17:48:13.984446426Z
   CVE-2026-102232:
     status: verified
     source: nvd
-    checked_at: 2026-12-06T11:31:38.702262768Z
+    checked_at: 2026-12-07T17:48:11.745932525Z
   CVE-2026-106473:
     status: verified
     source: nvd
-    checked_at: 2026-12-06T11:31:38.956951924Z
+    checked_at: 2026-12-07T17:48:11.98687972Z
   CVE-2026-109480:
     status: verified
     source: nvd
-    checked_at: 2026-12-06T11:31:39.180647561Z
+    checked_at: 2026-12-07T17:48:12.189681916Z
   CVE-2026-118743:
     status: verified
     source: nvd
-    checked_at: 2026-12-06T11:31:39.405948779Z
+    checked_at: 2026-12-07T17:48:12.45001248Z
   CVE-2026-133300:
     status: verified
-    source: nvd
-    checked_at: 2026-12-06T11:31:39.625744586Z
+    source: cve_program
+    checked_at: 2026-12-07T17:48:12.716729105Z
   CVE-2026-139934:
     status: verified
-    source: nvd
-    checked_at: 2026-12-06T11:31:39.900222523Z
+    source: cve_program
+    checked_at: 2026-12-07T17:48:12.896253441Z
 cves:
   - id: CVE-2023-35373
     product: Mono
@@ -346,17 +371,14 @@ cves:
     cvss: 8.1
     epss: 0.0376
     kev_status: "false"
+  - id: CVE-2026-70571
+    product: Exchange Server (2016 cumulative update 23)
+    kev_status: "false"
+  - id: CVE-2026-77910
+    kev_status: "false"
 references:
-  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-77910
 updates:
-  - at: "2026-12-04T01:51:01Z"
-    level: L2
-    summary: added CVE-2026-118743, CVE-2026-139934
-    sources:
-      - msrc
-    source_urls:
-      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743
-      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934
   - at: "2026-12-04T06:21:36Z"
     level: L2
     summary: added CVE-2020-17141
@@ -378,11 +400,19 @@ updates:
       - msrc
     source_urls:
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112
+  - at: "2026-12-07T17:48:14Z"
+    level: L2
+    summary: added CVE-2026-70571, CVE-2026-77910
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-70571
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-77910
 ---
 
 ## Overview
 
-This roundup covers 14 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure Portal, Configuration Manager, Copilot, Exchange Server, Mono, Profile Data Roaming Service, Visual Studio Code.
+This roundup covers 15 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure Portal, Configuration Manager, Copilot, Exchange Server, Mono, Profile Data Roaming Service, Visual Studio Code.
 
 ## Summary
 
@@ -402,10 +432,12 @@ This roundup covers 14 Microsoft security vulnerabilities. CVSS base scores rang
 | [CVE-2026-139934](#cve-2026-139934) | Azure API Management | Critical | 9.8 | 2.77% | yes | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934) (authoritative) |
 | [CVE-2020-17141](#cve-2020-17141) | Exchange Server (2016 CU17, 2016 CU18, 2019 CU6, 2019 CU7) | High | 8.4 | 6.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-17141) (authoritative) |
 | [CVE-2021-24112](#cve-2021-24112) | .NET Core | High | 8.1 | 3.76% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112) (authoritative) |
+| [CVE-2026-70571](#cve-2026-70571) | Exchange Server (2016 cumulative update 23) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70571) (authoritative) |
 
 
 ## By product
 
+- **Exchange Server**: [CVE-2020-17141](#cve-2020-17141), [CVE-2026-70571](#cve-2026-70571)
 - **Visual Studio Code**: [CVE-2026-102232](#cve-2026-102232), [CVE-2026-69370](#cve-2026-69370)
 
 ## Recommendation
@@ -552,3 +584,15 @@ Affected products:
 - .NET Core
 
 Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112
+
+## CVE-2026-70571
+
+CVE-2026-70571 is a stack-based buffer overflow vulnerability in Microsoft Exchange Server that permits unauthenticated, remote attackers to achieve arbitrary code execution via network requests. This vulnerability affects specific cumulative updates of Exchange Server 2016 and 2019, as well as the Subscription Edition.
+
+Affected products:
+- Exchange Server (2016 cumulative update 23)
+- Exchange Server (2019 cumulative update 14)
+- Exchange Server (2019 cumulative update 15)
+- Exchange Server Subscription Edition
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-70571

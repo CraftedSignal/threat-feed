@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 27
-activity_at: "2026-12-07T16:50:33Z"
+revision: 28
+activity_at: "2026-12-07T17:50:45Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -290,11 +290,24 @@ revision_history:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-55291
       - https://nvd.nist.gov/vuln/detail/CVE-2026-59040
+  - revision: 28
+    at: "2026-12-07T17:50:45Z"
+    checksum: sha256:44d8882f5894a9ff718d29ecb1fedefc52485301dd7d91406fecc34b7340912e
+    summary: added CVE-2020-26269
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2020-26269
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-07T16:47:19Z"
+lastmod: "2026-12-07T17:47:53Z"
 type: threat
 types:
   - threat
@@ -303,12 +316,21 @@ severities:
 exploitation_evidence:
   status: unknown
 cpes:
+  - cpe:2.3:a:google:tensorflow:2.4.0:rc0:*:*:*:*:*:*
+  - cpe:2.3:a:google:tensorflow:2.4.0:rc1:*:*:*:*:*:*
+  - cpe:2.3:a:google:tensorflow:2.4.0:rc2:*:*:*:*:*:*
+  - cpe:2.3:a:google:tensorflow:2.4.0:rc3:*:*:*:*:*:*
+  - cpe:2.3:a:google:tensorflow:2.4.0:rc4:*:*:*:*:*:*
   - cpe:2.3:o:google:android:17.0:qpr2:*:*:*:*:*:*
 tags:
   - roundup
 vendors:
   - Google
 cve_verification:
+  CVE-2020-26269:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-07T17:47:53.205352266Z
   CVE-2026-28592:
     status: verified
     source: nvd
@@ -470,16 +492,13 @@ cves:
     cvss: 8.4
     epss: 0.00179
     kev_status: "false"
+  - id: CVE-2020-26269
+    cvss: 7.5
+    epss: 0.00697
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-59040
+  - https://nvd.nist.gov/vuln/detail/CVE-2020-26269
 updates:
-  - at: "2026-12-04T19:15:13Z"
-    level: L2
-    summary: added CVE-2026-59038
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-59038
   - at: "2026-12-07T15:48:19Z"
     level: L2
     summary: added CVE-2026-58950, CVE-2026-58952
@@ -496,6 +515,13 @@ updates:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-55291
       - https://nvd.nist.gov/vuln/detail/CVE-2026-59040
+  - at: "2026-12-07T17:47:53Z"
+    level: L2
+    summary: added CVE-2020-26269
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2020-26269
 ---
 
 ## Overview
