@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--3ca108a2-dd22-5d94-af1c-70be6e392377",
+  "id": "bundle--f405c3a2-a0f5-5ae5-9025-bbbc6a39131b",
   "objects": [
     {
       "type": "attack-pattern",
@@ -207618,6 +207618,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--61990214-611f-59ab-a80d-75f4bc20df1b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T17:43:14.000Z",
+      "modified": "2026-12-07T17:43:14.000Z",
+      "name": "zip4j: Multiple security vulnerabilities in archive parsing and extraction",
+      "description": "## Overview\nA security assessment of the zip4j library has identified seven distinct vulnerabilities within the library's archive-parsing and extraction logic. The researchers confirmed multiple issues including path traversal (CWE-22/CWE-59) via symbolic link manipulation, which allows for arbitrary file writes outside the intended extraction root, and memory exhaustion (CWE-770) scenarios triggered by malicious ZIP64 headers and symlink entries that cause unbounded memory allocation. The original disclosure includes patches for these issues.\n\n## Impact\nExploitation of the identified vulnerabilities can lead to arbitrary file writes on the host system or denial-of-service conditions through memory exhaustion. The severity varies based on the library's implementation in downstream applications.\n\n## Recommendation\n- Inventory all applications in your environment that utilize the zip4j library.\n- Review the security disclosure from the zip4j maintainers or the oss-security mailing list to access the provided patches.\n- Prioritize updating applications using zip4j to versions that incorporate these patches once the specific fixed version is identified in the project's tracking system.\n- Monitor for anomalous file system activity or high memory consumption originating from applications that handle untrusted ZIP archives.",
+      "published": "2026-12-07T17:43:14.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--6556e53e-f720-5334-91ff-06648a2a053e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-zip4j-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-zip4j-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/1023"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-zip4j-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-07-zip4j-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-zip4j-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-07T17:43:14.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--61a97953-59cb-53cd-bdf6-7f11cd516bfa",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-11T20:07:32.000Z",
@@ -365064,6 +365102,13 @@
       "id": "software--65460c16-0f94-55cb-bf1d-a77388994580",
       "name": "Easy Social Share Buttons for WordPress (\u003c= 11.6.1)",
       "vendor": "appscreo"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--6556e53e-f720-5334-91ff-06648a2a053e",
+      "name": "zip4j",
+      "vendor": "zip4j"
     },
     {
       "type": "software",
