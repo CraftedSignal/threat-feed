@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--1dad2602-4cf1-5cb5-883e-c9007269dfb1",
+  "id": "bundle--8d69245e-ecad-5d12-9e6f-cf62442d683d",
   "objects": [
     {
       "type": "attack-pattern",
@@ -9398,6 +9398,17 @@
       "relationship_type": "uses",
       "source_ref": "report--4e1fc88a-2b3b-5efd-b381-4e7815d88678",
       "target_ref": "attack-pattern--d1ed5799-980b-5d2c-bc5a-beb8d47d4d92"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0a17a129-8073-57c3-916a-3b5f4ca5090a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--32cc858b-2270-55d4-89be-2c79255556f5",
+      "target_ref": "vulnerability--8d8850b8-016d-5945-93fb-1841c3bebbd4"
     },
     {
       "type": "relationship",
@@ -81078,6 +81089,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a7790d27-22fb-5190-9d36-e69eaa490095",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--32cc858b-2270-55d4-89be-2c79255556f5",
+      "target_ref": "vulnerability--11b2273d-5f1d-56f8-96b2-c775caca32a1"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a7835c79-46c6-53e9-8a03-e9eba8f13c35",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T06:01:43.000Z",
@@ -81184,6 +81206,17 @@
       "relationship_type": "has",
       "source_ref": "software--2d170122-1442-5d14-8e17-00ab6d8f1320",
       "target_ref": "vulnerability--26544d5d-a417-5486-9f5c-3f1ee66daad9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a7fe3d43-078d-5fdb-b670-64db0dacb300",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--32cc858b-2270-55d4-89be-2c79255556f5",
+      "target_ref": "vulnerability--96cf7696-2e29-54a8-8251-0b505b57f3d6"
     },
     {
       "type": "relationship",
@@ -84308,6 +84341,17 @@
       "relationship_type": "uses",
       "source_ref": "report--62a45406-17b9-53eb-b60f-c498b1a992d3",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ae21075d-2159-5c09-96f1-50dcb5ff8251",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--32cc858b-2270-55d4-89be-2c79255556f5",
+      "target_ref": "vulnerability--7b144a8a-a8eb-5dd4-9445-f4e6f940527b"
     },
     {
       "type": "relationship",
@@ -157368,6 +157412,51 @@
       },
       "x_craftedsignal_cvss_max": 8.6,
       "x_craftedsignal_epss_max": 0.00337,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2b1cdea4-b95b-58aa-aeb6-6d7c32e0d137",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T15:58:18.000Z",
+      "modified": "2026-12-07T15:58:18.000Z",
+      "name": "Linux Kernel: RDMA/srpt integer overflow in context counters (CVE-2026-143551)",
+      "description": "## Overview\nA vulnerability in the Linux kernel RDMA/srpt component involves the n_rdma and n_rw_ctx counters, which are defined as 8-bit unsigned integers. When these counters exceed 255, they wrap, causing failures in memory management and send queue work request accounting.\n\n## Impact\n- Memory Leaks: When n_rw_ctx wraps to zero, the kernel fails to free allocated scatterlist and RDMA contexts, resulting in repeatable allocations that can lead to host kernel out-of-memory (OOM) conditions.\n- Resource Accounting Drift: A wrapped n_rdma value results in drift in the send queue work request accounting (sq_wr_avail).\n\n## Recommendation\nRemediation status for specific kernel versions is currently unknown based on available evidence. Organizations are advised to consult their Linux distribution vendor regarding the applicability of this vulnerability to their specific kernel branch and the availability of patches. Do not infer fixed release status from version bounds provided in the CVE record metadata.",
+      "published": "2026-12-07T15:58:18.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--32cc858b-2270-55d4-89be-2c79255556f5",
+        "vulnerability--96cf7696-2e29-54a8-8251-0b505b57f3d6"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-linux-rdma-srpt-integer-overflow-cve-2026-143551",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-rdma-srpt-integer-overflow-cve-2026-143551/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-143551"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143551"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-linux-rdma-srpt-integer-overflow-cve-2026-143551",
+      "x_craftedsignal_event_id": "brief-2026-12-07-linux-rdma-srpt-integer-overflow-cve-2026-143551",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-rdma-srpt-integer-overflow-cve-2026-143551/",
+      "x_craftedsignal_activity_at": "2026-12-07T15:58:18.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.4,
+      "x_craftedsignal_epss_max": 0.00362,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -281520,6 +281609,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--b520f13e-1aa6-55dd-962d-018fd5dec21b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T16:26:59.000Z",
+      "modified": "2026-12-07T16:26:59.000Z",
+      "name": "Linux Kernel amdkfd Driver Race Condition in SVM Evictions",
+      "description": "## Overview\nA race condition exists in the Linux kernel amdkfd driver within the Shared Virtual Memory (SVM) subsystem. When XNACK is disabled, the svm_range_evict function relies on process queues being stopped before an MMU notifier returns. Improper locking during concurrent evictions allows subsequent eviction attempts to return prematurely while the first evictor is still quiescing the GPU queues. This causes the core memory management system to free, migrate, or reuse a page while active GPU DMA operations still reference the old Physical Frame Number (PFN).\n\n## Attack Chain\nAn attacker can trigger this condition by registering SVM ranges and submitting an SDMA or blit operation. When the host memory is under pressure (e.g., reclaim, compaction, or allocator purge), the range is invalidated. If concurrent evictions occur, the race condition allows the GPU to continue DMA operations on a page that the kernel has reallocated.\n\n## Impact\nSuccessful exploitation can result in silent data corruption of an in-flight copy or of a process that has been assigned the reused page. It may lead to kernel memory corruption, system oops, or the termination of processes that own the reused memory. This is not a guest-to-host escape.\n\n## Recommendation\nThe vulnerability is addressed by commit d443bd2512c04a5d34c4473ce9ce2f2a6f7bf8f5. The primary record provides version information with conflicting statuses; consult vendor-specific security guidance to determine the applicability of patches to specific Linux distributions.",
+      "published": "2026-12-07T16:26:59.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--32cc858b-2270-55d4-89be-2c79255556f5",
+        "vulnerability--7b144a8a-a8eb-5dd4-9445-f4e6f940527b"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-linux-amdkfd-race-cve-2026-143645",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-amdkfd-race-cve-2026-143645/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-143645"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143645"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-linux-amdkfd-race-cve-2026-143645",
+      "x_craftedsignal_event_id": "brief-2026-12-07-linux-amdkfd-race-cve-2026-143645",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-amdkfd-race-cve-2026-143645/",
+      "x_craftedsignal_activity_at": "2026-12-07T16:26:59.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_epss_max": 0.00168,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--b5348f4d-29da-51dc-8083-694c63cdfa69",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-13T16:35:26.000Z",
@@ -325038,6 +325172,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e3fea71e-00bd-5822-b710-1bbbf88ce129",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T16:21:39.000Z",
+      "modified": "2026-12-07T16:21:39.000Z",
+      "name": "Linux Kernel RDMA/srpt zero-length buffer descriptor vulnerability",
+      "description": "## Overview\n\nThe Linux kernel's `ib_srpt` (SCSI RDMA Protocol target) implementation lacks validation for buffer descriptor lengths received from the network. When `srpt_alloc_rw_ctxs()` processes a zero-length buffer descriptor, `sgl_alloc_order()` performs an incorrect memory allocation, resulting in a general protection fault within the kernel during the execution of `sg_init_marker()`.\n\n## Attack Chain\n\nAn attacker may send a specially crafted `SRP_CMD` IU over an RDMA channel. The `ib_srpt` target module processes this input in `srpt_recv_done`, eventually reaching `srpt_alloc_rw_ctxs()`. Because the code does not reject zero-length descriptors, an invalid index is passed to `sg_mark_end()`, triggering an oops.\n\n## Impact\n\nThe kernel oops results in a denial of service on the target host. The fault is localized to the kernel's security authority and does not cross VM or IOMMU boundaries.\n\n## Recommendation\n\nThe Linux kernel vulnerability has been resolved. Users should apply vendor-supplied patches for the Linux kernel that reject zero-length buffer descriptors. The specific fixed release depends on the kernel branch in use; check current vendor guidance for the appropriate update.",
+      "published": "2026-12-07T16:21:39.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--32cc858b-2270-55d4-89be-2c79255556f5",
+        "vulnerability--8d8850b8-016d-5945-93fb-1841c3bebbd4"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-linux-kernel-rdma-srpt-cve-2026-143552",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-rdma-srpt-cve-2026-143552/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-143552"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143552"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-linux-kernel-rdma-srpt-cve-2026-143552",
+      "x_craftedsignal_event_id": "brief-2026-12-07-linux-kernel-rdma-srpt-cve-2026-143552",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-rdma-srpt-cve-2026-143552/",
+      "x_craftedsignal_activity_at": "2026-12-07T16:21:39.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00362,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e4019efc-5c30-5c8c-8833-689a7fb2c903",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T09:58:31.000Z",
@@ -331364,6 +331543,51 @@
       },
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_epss_max": 0.00384,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--eb3c959e-9983-51f5-b641-6ba910c7176a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T16:27:49.000Z",
+      "modified": "2026-12-07T16:27:49.000Z",
+      "name": "Linux Kernel: amdgpu driver VCE buffer size calculation vulnerability (CVE-2026-143654)",
+      "description": "## Overview\n\nThe Linux kernel amdgpu driver contains a vulnerability (CVE-2026-143654) in the Video Compression Engine (VCE) command parsing logic. The driver fails to correctly calculate buffer requirements for the Decoded Picture Buffer (DPB) and input surfaces when considering different luma and chroma pitches. An attacker can submit specially crafted VCE commands via the AMDGPU_CS ioctl to trigger DMA operations that read from or write to memory addresses outside the bounds of the allocated buffer.\n\n## Attack Chain\n\nA local user with access to /dev/dri/renderD* can reach the vulnerable amdgpu_vce_ring_parse_cs function. Exploitation is possible through crafted VCE session-create and encode commands submitted through the AMDGPU_CS ioctl. The vulnerability does not require elevated privileges or DRM master status, and it does not depend on other user activity.\n\n## Impact\n\nSuccessful exploitation allows a local user to cause host kernel or GPU memory corruption. Observed impacts include reading memory from the bitstream buffer (information disclosure) or causing the GPU engine to fault, resulting in a denial-of-service (GPU reset).\n\n## Recommendation\n\nThe Linux kernel project resolved this by applying the fix from commit 24c0be8ac3ef2eaa20f614b540e41382b5e97afc. Users should consult their distribution's security guidance to confirm if the fix has been backported.",
+      "published": "2026-12-07T16:27:49.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--32cc858b-2270-55d4-89be-2c79255556f5",
+        "vulnerability--11b2273d-5f1d-56f8-96b2-c775caca32a1"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-linux-kernel-amdgpu-vce-buffer-overflow-cve-2026-143654",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-amdgpu-vce-buffer-overflow-cve-2026-143654/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-143654"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143654"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-linux-kernel-amdgpu-vce-buffer-overflow-cve-2026-143654",
+      "x_craftedsignal_event_id": "brief-2026-12-07-linux-kernel-amdgpu-vce-buffer-overflow-cve-2026-143654",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-amdgpu-vce-buffer-overflow-cve-2026-143654/",
+      "x_craftedsignal_activity_at": "2026-12-07T16:27:49.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_epss_max": 0.00206,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -392832,6 +393056,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--11b2273d-5f1d-56f8-96b2-c775caca32a1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-143654",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-143654",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143654"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--11b67b12-d9ae-5db5-95c0-590008d8f07e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -425040,6 +425280,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--7b144a8a-a8eb-5dd4-9445-f4e6f940527b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-143645",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-143645",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143645"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--7b2b9a7e-a050-5221-a088-26e6f6151320",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -431248,6 +431504,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--8d8850b8-016d-5945-93fb-1841c3bebbd4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-143552",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-143552",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143552"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--8d9738a8-cac5-5f2a-bd7a-778cd6d1abf6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -434394,6 +434666,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-55171",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-55171"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--96cf7696-2e29-54a8-8251-0b505b57f3d6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-143551",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-143551",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143551"
         }
       ]
     },
