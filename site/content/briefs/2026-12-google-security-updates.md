@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 23
-activity_at: "2026-12-04T19:18:30Z"
+revision: 24
+activity_at: "2026-12-07T15:49:00Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -242,11 +242,25 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-59038
+  - revision: 24
+    at: "2026-12-07T15:49:00Z"
+    checksum: sha256:07214e007d717566811ae5436b4504c1b3f5d2175d0b8cc9a3af0d91a53deec5
+    summary: added CVE-2026-58950, CVE-2026-58952
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58950
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58952
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-04T19:15:13Z"
+lastmod: "2026-12-07T15:48:24Z"
 type: threat
 types:
   - threat
@@ -264,64 +278,72 @@ cve_verification:
   CVE-2026-28592:
     status: verified
     source: nvd
-    checked_at: 2026-12-04T18:56:46.51914978Z
+    checked_at: 2026-12-07T15:48:16.778474011Z
   CVE-2026-28646:
     status: verified
     source: nvd
-    checked_at: 2026-12-04T18:56:47.080983829Z
+    checked_at: 2026-12-07T15:48:17.010283667Z
   CVE-2026-45530:
     status: verified
     source: nvd
-    checked_at: 2026-12-04T07:46:26.497667961Z
+    checked_at: 2026-12-07T15:48:17.233361152Z
   CVE-2026-49936:
     status: verified
     source: nvd
-    checked_at: 2026-12-04T18:56:47.320044304Z
+    checked_at: 2026-12-07T15:48:17.487611737Z
   CVE-2026-55267:
     status: verified
-    source: nvd
-    checked_at: 2026-12-04T19:05:44.24306963Z
+    source: cve_program
+    checked_at: 2026-12-07T15:48:17.763984292Z
   CVE-2026-55296:
     status: verified
-    source: nvd
-    checked_at: 2026-12-04T18:56:47.55436189Z
+    source: cve_program
+    checked_at: 2026-12-07T15:48:17.955811088Z
   CVE-2026-58849:
     status: verified
-    source: nvd
-    checked_at: 2026-12-04T18:56:47.788395865Z
+    source: cve_program
+    checked_at: 2026-12-07T15:48:18.149280574Z
   CVE-2026-58887:
     status: verified
-    source: nvd
-    checked_at: 2026-12-04T18:56:48.015231201Z
+    source: cve_program
+    checked_at: 2026-12-07T15:48:18.342613611Z
   CVE-2026-58889:
     status: verified
-    source: nvd
-    checked_at: 2026-12-04T18:56:48.280982016Z
+    source: cve_program
+    checked_at: 2026-12-07T15:48:18.537658107Z
   CVE-2026-58948:
     status: verified
+    source: cve_program
+    checked_at: 2026-12-07T15:48:18.725802343Z
+  CVE-2026-58950:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-07T15:48:18.91615497Z
+  CVE-2026-58952:
+    status: verified
     source: nvd
-    checked_at: 2026-12-04T19:14:58.238415287Z
+    checked_at: 2026-12-07T15:48:24.111907861Z
   CVE-2026-58999:
     status: verified
-    source: nvd
-    checked_at: 2026-12-04T18:56:48.512662322Z
+    source: cve_program
+    checked_at: 2026-12-07T15:48:19.112138246Z
   CVE-2026-59036:
     status: verified
-    source: nvd
-    checked_at: 2026-12-04T19:10:24.374629734Z
+    source: cve_program
+    checked_at: 2026-12-07T15:48:19.301965913Z
   CVE-2026-59038:
     status: verified
-    source: nvd
-    checked_at: 2026-12-04T19:15:13.772921596Z
+    source: cve_program
+    checked_at: 2026-12-07T15:48:19.492896119Z
   CVE-2026-59041:
     status: verified
-    source: nvd
-    checked_at: 2026-12-04T18:56:48.738638687Z
+    source: cve_program
+    checked_at: 2026-12-07T15:48:19.681870965Z
 cves:
   - id: CVE-2026-28592
     product: Android
     cvss: 8.4
-    epss: 0.00177
+    epss: 0.00168
     kev_status: "false"
   - id: CVE-2026-49936
     product: Android (<= 17 QPR2)
@@ -341,12 +363,12 @@ cves:
   - id: CVE-2026-28646
     product: Android
     cvss: 8.4
-    epss: 0.00193
+    epss: 0.00183
     kev_status: "false"
   - id: CVE-2026-45530
     product: Android
     cvss: 8.4
-    epss: 0.00184
+    epss: 0.00175
     kev_status: "false"
   - id: CVE-2026-58887
     product: Android (17 QPR2)
@@ -388,23 +410,16 @@ cves:
     cvss: 8.4
     epss: 0.00188
     kev_status: "false"
+  - id: CVE-2026-58950
+    product: Android (17.0:qpr2)
+    kev_status: "false"
+  - id: CVE-2026-58952
+    cvss: 7.5
+    epss: 0.00537
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-59038
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-58952
 updates:
-  - at: "2026-12-04T18:56:48Z"
-    level: L2
-    summary: added CVE-2026-58999
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-58999
-  - at: "2026-12-04T19:05:44Z"
-    level: L2
-    summary: added CVE-2026-55267
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-55267
   - at: "2026-12-04T19:10:24Z"
     level: L2
     summary: added CVE-2026-59036
@@ -426,21 +441,29 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-59038
+  - at: "2026-12-07T15:48:19Z"
+    level: L2
+    summary: added CVE-2026-58950, CVE-2026-58952
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58950
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58952
 ---
 
 ## Overview
 
-This roundup covers 14 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
+This roundup covers 15 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
-| [CVE-2026-28592](#cve-2026-28592) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28592) (authoritative) |
+| [CVE-2026-28592](#cve-2026-28592) | Android | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28592) (authoritative) |
 | [CVE-2026-49936](#cve-2026-49936) | Android (<= 17 QPR2) | High | 7.5 | 0.60% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-49936) (authoritative) |
 | [CVE-2026-55296](#cve-2026-55296) | Android (17 QPR2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55296) (authoritative) |
 | [CVE-2026-59041](#cve-2026-59041) | Android (17 QPR2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59041) (authoritative) |
-| [CVE-2026-28646](#cve-2026-28646) | Android | High | 8.4 | 0.19% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28646) (authoritative) |
+| [CVE-2026-28646](#cve-2026-28646) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28646) (authoritative) |
 | [CVE-2026-45530](#cve-2026-45530) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-45530) (authoritative) |
 | [CVE-2026-58887](#cve-2026-58887) | Android (17 QPR2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58887) (authoritative) |
 | [CVE-2026-58889](#cve-2026-58889) | Android | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58889) (authoritative) |
@@ -450,11 +473,12 @@ This roundup covers 14 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-59036](#cve-2026-59036) | Android (17.0:qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59036) (authoritative) |
 | [CVE-2026-58948](#cve-2026-58948) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58948) (authoritative) |
 | [CVE-2026-59038](#cve-2026-59038) | Android (17.0:qpr2) | High | 8.4 | 0.19% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59038) (authoritative) |
+| [CVE-2026-58950](#cve-2026-58950) | Android (17.0:qpr2) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58950) (authoritative) |
 
 
 ## By product
 
-- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889), [CVE-2026-58849](#cve-2026-58849), [CVE-2026-58999](#cve-2026-58999), [CVE-2026-55267](#cve-2026-55267), [CVE-2026-59036](#cve-2026-59036), [CVE-2026-58948](#cve-2026-58948), [CVE-2026-59038](#cve-2026-59038)
+- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889), [CVE-2026-58849](#cve-2026-58849), [CVE-2026-58999](#cve-2026-58999), [CVE-2026-55267](#cve-2026-55267), [CVE-2026-59036](#cve-2026-59036), [CVE-2026-58948](#cve-2026-58948), [CVE-2026-59038](#cve-2026-59038), [CVE-2026-58950](#cve-2026-58950)
 
 ## Recommendation
 
@@ -585,3 +609,12 @@ Affected products:
 - Android (17.0:qpr2)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-59038
+
+## CVE-2026-58950
+
+CVE-2026-58950 is a race condition vulnerability in Android 17 QPR2 that allows a local attacker to perform an elevation of privilege (EoP). The vulnerability can be exploited without requiring additional privileges or user interaction.
+
+Affected products:
+- Android (17.0:qpr2)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58950
