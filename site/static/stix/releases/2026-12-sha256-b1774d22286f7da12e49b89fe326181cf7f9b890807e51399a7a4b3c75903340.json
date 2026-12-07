@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--2e3fe24e-8a12-5c91-a763-9085a5d6b9b0",
+  "id": "bundle--2ee10fd5-57e5-5c6c-b1bb-a81069647cee",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1768,6 +1768,17 @@
       "relationship_type": "has",
       "source_ref": "software--8a78ec7f-24ae-55e1-8b91-77210bb69791",
       "target_ref": "vulnerability--9e976524-90d7-5336-8c3c-d3f546fe82d9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--028c0c11-75fc-58d8-b246-68f7cfc34218",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--12a1e331-4532-5f9d-b6fc-7cc1070ef3ba",
+      "target_ref": "vulnerability--50127d1f-9bc8-5763-ac00-d3c7bdf69c0e"
     },
     {
       "type": "relationship",
@@ -4830,6 +4841,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--20200735-582f-590e-993d-dd976bb6926c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--9cd5155c-84ff-5ad5-bfe7-891780ada8fd",
+      "target_ref": "vulnerability--50127d1f-9bc8-5763-ac00-d3c7bdf69c0e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--20233c58-4889-55ec-926a-96651a23a247",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T15:55:37.000Z",
@@ -7818,6 +7840,17 @@
       "relationship_type": "has",
       "source_ref": "software--df7631b2-3fb6-5f62-a11a-7310600bc791",
       "target_ref": "vulnerability--48510b78-2e4d-58df-a43b-24766e266f9f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3d3312ca-87bd-5dc5-9507-ea88b390066e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0f06f766-e363-50d9-ac36-7b640089380c",
+      "target_ref": "vulnerability--90f83d69-5ed8-5655-9160-7de609c2d02d"
     },
     {
       "type": "relationship",
@@ -11250,6 +11283,17 @@
       "relationship_type": "uses",
       "source_ref": "report--8592dc73-26a2-55b8-a304-bcba8eeb0d50",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5f03dd51-aa6e-5d51-a403-89002cceaa92",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T12:51:31.000Z",
+      "modified": "2026-12-07T13:08:51.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--0e09c4f9-3e3d-5550-af95-995b1594f6fd",
+      "target_ref": "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c"
     },
     {
       "type": "relationship",
@@ -21990,6 +22034,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c4eefe32-865e-5759-a0c2-6ad750ae9f39",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--12a1e331-4532-5f9d-b6fc-7cc1070ef3ba",
+      "target_ref": "vulnerability--90f83d69-5ed8-5655-9160-7de609c2d02d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c4fcb1d1-1194-5160-9358-4153575b1fab",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -23871,6 +23926,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--d81c523a-919c-53b9-a554-57cda6aa0ed0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0f06f766-e363-50d9-ac36-7b640089380c",
+      "target_ref": "vulnerability--50127d1f-9bc8-5763-ac00-d3c7bdf69c0e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--d83d15ac-88c8-588a-bbbc-4f07fe7aa193",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -25620,6 +25686,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--e66f1573-e8f3-573a-925d-791c5a298c80",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T12:51:31.000Z",
+      "modified": "2026-12-07T13:08:51.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--0e09c4f9-3e3d-5550-af95-995b1594f6fd",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--e67904f6-6bb6-59cd-b7cf-0445d08abf8a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T22:27:12.000Z",
@@ -26870,6 +26947,17 @@
       "relationship_type": "has",
       "source_ref": "software--8bf231c6-22a2-5310-b01f-723e0c2d9260",
       "target_ref": "vulnerability--28ed15a6-b93b-59cb-bd2e-4ab179aef6bc"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f1466ca0-fe5e-550f-968d-5ad813cb91e0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--9cd5155c-84ff-5ad5-bfe7-891780ada8fd",
+      "target_ref": "vulnerability--90f83d69-5ed8-5655-9160-7de609c2d02d"
     },
     {
       "type": "relationship",
@@ -30884,6 +30972,59 @@
       },
       "x_craftedsignal_cvss_max": 7.8,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0e09c4f9-3e3d-5550-af95-995b1594f6fd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T12:51:31.000Z",
+      "modified": "2026-12-07T13:08:51.000Z",
+      "name": "Microsoft Exchange Server: Spoofing Vulnerability (CVE-2026-145693)",
+      "description": "## Overview\nMicrosoft has identified a spoofing vulnerability in Exchange Server, tracked as CVE-2026-145693, with a CVSS score of 9.3. An attacker can exploit this issue without authentication by sending a specially crafted email to a user. If the user opens the email in Outlook Web Access (OWA) and specific interaction conditions are met, arbitrary JavaScript is executed in the browser context. All on-premises Exchange Server Subscription Edition (SE) deployments are affected, as are Exchange Server 2016 and 2019, which are no longer supported and will remain vulnerable. Exchange Online is not affected. Microsoft warns that the vulnerability has been exploited in the wild and that no patch is available yet.\n\n## Attack Chain\nThe vulnerability is triggered when a user opens a specially crafted email within Outlook Web Access. Successful execution requires specific user interaction conditions to be met, allowing for arbitrary JavaScript execution in the browser context.\n\n## Impact\nThe flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf.\n\n## Recommendation\nMicrosoft has not released a patch. Apply the Microsoft mitigation now. On Exchange Server SE servers running the June 2026 or later updates, use the Exchange Emergency Mitigation (EM) Service to check that the mitigation is in place; otherwise apply it manually with the Exchange on-premises Mitigation Tool (EOMT), following Microsoft's instructions. The mitigation for CVE-2026-145693 is the same one Microsoft released for CVE-2026-42897; servers that still have the CVE-2026-42897 mitigation in place are already protected. The mitigation causes several operational issues and does not protect sessions in Internet Explorer or Edge in IE mode. Microsoft says it will release a security update for Exchange Server SE; Exchange Server 2016 and 2019 are unsupported and should be considered permanently vulnerable.",
+      "published": "2026-12-07T12:51:31.000Z",
+      "labels": [
+        "cve",
+        "email",
+        "exploitation",
+        "spoofing"
+      ],
+      "object_refs": [
+        "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c",
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0f06f766-e363-50d9-ac36-7b640089380c",
+        "software--12a1e331-4532-5f9d-b6fc-7cc1070ef3ba",
+        "software--9cd5155c-84ff-5ad5-bfe7-891780ada8fd",
+        "vulnerability--50127d1f-9bc8-5763-ac00-d3c7bdf69c0e",
+        "vulnerability--90f83d69-5ed8-5655-9160-7de609c2d02d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-exchange-spoofing-cve-2026-145693",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-exchange-spoofing-cve-2026-145693/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-exchange-spoofing-cve-2026-145693",
+      "x_craftedsignal_event_id": "brief-2026-12-07-exchange-spoofing-cve-2026-145693",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-exchange-spoofing-cve-2026-145693/",
+      "x_craftedsignal_activity_at": "2026-12-07T13:08:51.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "threat",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "confirmed_active",
+        "source_url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+        "observed_at": "2026-12-07T02:48:00.000Z",
+        "confidence": "high"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -82926,6 +83067,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0f06f766-e363-50d9-ac36-7b640089380c",
+      "name": "Exchange Server 2019",
+      "vendor": "Microsoft"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--0f46f8e9-f242-55b8-b489-f6a601573edb",
       "name": "http4s-ember-core_2.13 (\u003e= 1.0.0-M2, \u003c 1.0.0-M47)",
       "vendor": "http4s"
@@ -83081,6 +83229,13 @@
       "id": "software--129d379e-b5de-5501-8066-9309c239263b",
       "name": "Foxit PDF Reader",
       "vendor": "Foxit"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--12a1e331-4532-5f9d-b6fc-7cc1070ef3ba",
+      "name": "Exchange Server 2016",
+      "vendor": "Microsoft"
     },
     {
       "type": "software",
@@ -88323,6 +88478,13 @@
       "id": "software--9cb7533a-93e9-59e9-9c05-15d7641ee2a1",
       "name": "PingIDM (8.1 through 8.1.1)",
       "vendor": "Ping Identity"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--9cd5155c-84ff-5ad5-bfe7-891780ada8fd",
+      "name": "Exchange Server Subscription Edition",
+      "vendor": "Microsoft"
     },
     {
       "type": "software",
@@ -98218,6 +98380,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--50127d1f-9bc8-5763-ac00-d3c7bdf69c0e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-145693",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-145693",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--5044f8ff-c0c4-5859-9e7c-edb6ec83071b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -103396,6 +103574,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-87287",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87287"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--90f83d69-5ed8-5655-9160-7de609c2d02d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-42897",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-42897",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42897"
         }
       ]
     },
