@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--27230fe2-68ca-50b4-8bcd-1f1eba1f7acb",
+  "id": "bundle--3bf276b8-4656-55de-ac4d-a1315c4e2f82",
   "objects": [
     {
       "type": "attack-pattern",
@@ -7812,6 +7812,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3e86af4a-bdb0-5faf-9cf1-386ec401c23f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T01:44:00.000Z",
+      "modified": "2026-12-07T01:44:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--682b4058-7e38-5467-ab84-968973e0225c",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--3eba0f1d-cdf5-5b3e-a39b-1cedfc22ace0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -12817,6 +12828,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6ebe6e2c-0680-5051-8eb2-731a57b3a191",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--4b53298e-c24a-5ebf-adab-105bd061d126",
+      "target_ref": "vulnerability--6e0562ad-46d7-5a4a-86d1-a7f885cd116f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--6ee09b42-c02f-5354-8339-e27a1ea81235",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-06T19:43:56.000Z",
@@ -13605,6 +13627,17 @@
       "relationship_type": "uses",
       "source_ref": "report--9c980cf3-323f-56ab-97c8-1978bcf6e16c",
       "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--77dd01d8-7b6e-5e78-ae9b-5614d425c988",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ec495ae9-530b-56cd-87bf-c6b6c0a9f4cd",
+      "target_ref": "vulnerability--cdf8558b-fb55-568c-9c61-317a606b669f"
     },
     {
       "type": "relationship",
@@ -26413,6 +26446,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--f3aff088-9fe5-53d8-912d-584fe4a7fc26",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T01:44:36.000Z",
+      "modified": "2026-12-07T01:44:36.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--3692a2ff-d870-5d0a-af6a-29bf36be8768",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--f3bdb2ac-5799-56d5-988d-0b1acc226c8a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -26794,6 +26838,17 @@
       "relationship_type": "has",
       "source_ref": "software--34272410-33aa-54c3-99ac-2a2872b94ba4",
       "target_ref": "vulnerability--b0b67dab-3075-583d-a934-a0be4b3175cb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f6ed4d24-5dac-528e-acab-39f86838bc1c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T01:44:45.000Z",
+      "modified": "2026-12-07T01:44:45.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d52b3923-b56a-5a44-9b80-3e4008f95541",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -27564,6 +27619,17 @@
       "relationship_type": "has",
       "source_ref": "software--ad807fd7-c41b-525d-813d-822826993a58",
       "target_ref": "vulnerability--a9a02d30-eed4-5fe1-9580-c0722131bae0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--fe38bc63-e9e1-5ba0-909d-6e87701963a6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--dadc22fe-51d6-5ea7-8ab8-4b89b1ec99b6",
+      "target_ref": "vulnerability--9b5996cc-004b-5f04-8e52-9b36944e8f0c"
     },
     {
       "type": "relationship",
@@ -37497,6 +37563,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3692a2ff-d870-5d0a-af6a-29bf36be8768",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T01:44:36.000Z",
+      "modified": "2026-12-07T01:44:36.000Z",
+      "name": "Edimax BR-6288ACL command injection (CVE-2026-145770)",
+      "description": "## Overview\n\nEdimax BR-6288ACL firmware version 1.12 is vulnerable to command injection within the 'formWlbasic' function, located in the '/goform/formWlbasic' component. Attackers can trigger this vulnerability by manipulating the 'repeaterSSID' argument during a POST request. The vulnerability is remotely exploitable and public exploit code is available.\n\n## Impact\n\nSuccessful exploitation allows for unauthenticated remote code execution, resulting in full compromise of the affected router. The vulnerability is rated with a CVSS v3.1 score of 10.0 (Critical).\n\n## Recommendation\n\nMonitor network traffic directed at the '/goform/formWlbasic' endpoint for suspicious 'repeaterSSID' arguments. As no patch or fixed release is currently confirmed, consider isolating the device from the public internet or applying access control restrictions to the device management interface.",
+      "published": "2026-12-07T01:44:36.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--4b53298e-c24a-5ebf-adab-105bd061d126",
+        "vulnerability--6e0562ad-46d7-5a4a-86d1-a7f885cd116f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-edimax-br-6288acl-command-injection-cve-2026-145770",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-edimax-br-6288acl-command-injection-cve-2026-145770/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145770"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145770"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-edimax-br-6288acl-command-injection-cve-2026-145770",
+      "x_craftedsignal_event_id": "brief-2026-12-07-edimax-br-6288acl-command-injection-cve-2026-145770",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-edimax-br-6288acl-command-injection-cve-2026-145770/",
+      "x_craftedsignal_activity_at": "2026-12-07T01:44:36.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -47880,6 +47991,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--682b4058-7e38-5467-ab84-968973e0225c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T01:44:00.000Z",
+      "modified": "2026-12-07T01:44:00.000Z",
+      "name": "Edimax BR-6288ACL command injection (CVE-2026-145767)",
+      "description": "## Overview\nA remote command injection vulnerability has been identified in the Edimax BR-6288ACL router, version 1.12. The vulnerability exists in the function 'formAccept' within the file '/goform/formAccept'. An attacker can trigger this vulnerability by manipulating the 'submit-url' argument.\n\n## Impact\nSuccessful exploitation allows for command injection, which can be performed remotely. The vulnerability has been disclosed to the public.\n\n## Recommendation\nRemediation information is currently unknown; monitor the manufacturer for security updates.",
+      "published": "2026-12-07T01:44:00.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--dadc22fe-51d6-5ea7-8ab8-4b89b1ec99b6",
+        "vulnerability--9b5996cc-004b-5f04-8e52-9b36944e8f0c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-edimax-br-6288acl-command-injection-cve-2026-145767",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-edimax-br-6288acl-command-injection-cve-2026-145767/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145767"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145767"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-edimax-br-6288acl-command-injection-cve-2026-145767",
+      "x_craftedsignal_event_id": "brief-2026-12-07-edimax-br-6288acl-command-injection-cve-2026-145767",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-edimax-br-6288acl-command-injection-cve-2026-145767/",
+      "x_craftedsignal_activity_at": "2026-12-07T01:44:00.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -70650,6 +70806,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--d52b3923-b56a-5a44-9b80-3e4008f95541",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T01:44:45.000Z",
+      "modified": "2026-12-07T01:44:45.000Z",
+      "name": "Edimax BR-6288ACL OS command injection (CVE-2026-145771)",
+      "description": "## Overview\nEdimax BR-6288ACL routers running firmware version 1.12 and earlier contain a critical vulnerability in the wlgetHiddenSSIDinfo5g function within the /goform/formWlbasic5G file. An unauthenticated remote attacker can inject arbitrary OS commands by manipulating the repeaterSSID argument. Public exploit code for this vulnerability is currently available.\n\n## Impact\nSuccessful exploitation allows for arbitrary OS command execution on the affected device, potentially leading to full system compromise. The vulnerability is remotely exploitable and does not require authentication or user interaction.\n\n## Recommendation\n- As no fixed firmware release has been confirmed, limit management interface access to trusted local networks only to mitigate the remote attack vector.\n- Monitor network traffic for unexpected requests directed at /goform/formWlbasic5G.\n- Prepare to update device firmware as soon as a patch is released by Edimax.",
+      "published": "2026-12-07T01:44:45.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--ec495ae9-530b-56cd-87bf-c6b6c0a9f4cd",
+        "vulnerability--cdf8558b-fb55-568c-9c61-317a606b669f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-edimax-br-6288acl-command-injection-cve-2026-145771",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-edimax-br-6288acl-command-injection-cve-2026-145771/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145771"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145771"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-edimax-br-6288acl-command-injection-cve-2026-145771",
+      "x_craftedsignal_event_id": "brief-2026-12-07-edimax-br-6288acl-command-injection-cve-2026-145771",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-edimax-br-6288acl-command-injection-cve-2026-145771/",
+      "x_craftedsignal_activity_at": "2026-12-07T01:44:45.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--d5386c3a-c0ec-5053-b8b4-1d1c1ae6036c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T12:59:37.000Z",
@@ -82674,6 +82875,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--4b53298e-c24a-5ebf-adab-105bd061d126",
+      "name": "BR-6288ACL (1.12)",
+      "vendor": "Edimax"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--4b606a55-f7c9-599c-ac2f-57cd673950f4",
       "name": "Red Hat Directory Server 12",
       "vendor": "Red Hat"
@@ -88084,6 +88292,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--dadc22fe-51d6-5ea7-8ab8-4b89b1ec99b6",
+      "name": "BR-6288ACL (= 1.12)",
+      "vendor": "Edimax"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--db21ad52-222d-5803-b7e4-9d83164d70df",
       "name": "ARES-AL00B Firmware (\u003c 9.1.0.165(c00e165r2p5t8))"
     },
@@ -88815,6 +89030,13 @@
       "spec_version": "2.1",
       "id": "software--ec359bf3-3ea6-518d-8fa1-f0e9f896ef44",
       "name": "Survey Project (= 2.3)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--ec495ae9-530b-56cd-87bf-c6b6c0a9f4cd",
+      "name": "BR-6288ACL (\u003c= 1.12)",
+      "vendor": "Edimax"
     },
     {
       "type": "software",
@@ -97723,6 +97945,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--6e0562ad-46d7-5a4a-86d1-a7f885cd116f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-145770",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-145770",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145770"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--6e1cbc35-fcad-5e83-9b07-91c79c974576",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -101045,6 +101283,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-141017",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141017"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--9b5996cc-004b-5f04-8e52-9b36944e8f0c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-145767",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-145767",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145767"
         }
       ]
     },
@@ -105317,6 +105571,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-145823",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145823"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--cdf8558b-fb55-568c-9c61-317a606b669f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-145771",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-145771",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145771"
         }
       ]
     },
