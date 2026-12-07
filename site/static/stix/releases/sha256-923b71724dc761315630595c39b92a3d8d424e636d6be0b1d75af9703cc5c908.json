@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--26396676-61c8-5ffe-b148-46ed9f55056d",
+  "id": "bundle--399cf10a-4ca9-5a23-b824-272b73689fd8",
   "objects": [
     {
       "type": "attack-pattern",
@@ -5666,17 +5666,6 @@
       "relationship_type": "has",
       "source_ref": "software--2f0754b8-da5a-5822-aee9-74f14ade0095",
       "target_ref": "vulnerability--eeed4c2b-f8d0-5c27-a52a-23c11e810e69"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--02fed84c-a94b-5f1c-8621-830671d15380",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-07T22:10:33.000Z",
-      "modified": "2026-11-07T22:10:33.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--30bc924c-b3bc-5d3b-8ea5-937f46428b70",
-      "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
     },
     {
       "type": "relationship",
@@ -43220,17 +43209,6 @@
       "relationship_type": "has",
       "source_ref": "software--84d776c2-6c3e-5ef7-9e53-53376c8db328",
       "target_ref": "vulnerability--f5bd6825-62e9-5fe3-a3fe-8f5dba8b0d74"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--5385ee6a-07ce-5fd0-86fd-d32fd704f24b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--1edd1c7a-9c5a-55cf-88b1-fa465bd14d04",
-      "target_ref": "vulnerability--6449d04d-3c5d-5f80-931d-6b94afb8d575"
     },
     {
       "type": "relationship",
@@ -89915,17 +89893,6 @@
       "relationship_type": "has",
       "source_ref": "software--1366632e-5451-596c-a82c-831db3ce2905",
       "target_ref": "vulnerability--65bdeb68-a818-51e8-94da-a854a80ba83f"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--b8b78125-fb92-58d5-be11-e78bc52d500f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--4fa261b6-6185-5f97-8c1a-af7a8ae9638a",
-      "target_ref": "vulnerability--0d0ea68b-9c57-5807-aa41-ed31c95ed685"
     },
     {
       "type": "relationship",
@@ -164265,55 +164232,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--30bc924c-b3bc-5d3b-8ea5-937f46428b70",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-07T22:10:33.000Z",
-      "modified": "2026-11-07T22:10:33.000Z",
-      "name": "TOTOLINK CA300-PoE: Remote buffer overflow in cstecgi.cgi (CVE-2026-124059)",
-      "description": "## Overview\n\nA remote buffer overflow vulnerability (CVE-2026-124059) exists in the TOTOLINK CA300-PoE firmware version 6.2c.884. The vulnerability is triggered via the setWiFiWdsAddConfig function within the /cgi-bin/cstecgi.cgi script. An attacker with high privileges can manipulate the ApCliKeyStr argument to induce a buffer overflow. Publicly available exploit code has been disclosed, increasing the risk of exploitation.\n\n## Impact\n\nSuccessful exploitation may result in memory corruption, potentially leading to unauthorized code execution or denial of service on the affected network device. The CVSS 4.0 score is 9.4, reflecting high impact on confidentiality, integrity, and availability.\n\n## Recommendation\n\n* Inventory all TOTOLINK CA300-PoE devices within the environment.\n* Restrict administrative access to the device management interface (cstecgi.cgi) to trusted IP addresses or internal subnets only.\n* Monitor for unauthorized administrative access or attempts to access /cgi-bin/cstecgi.cgi with unusual parameters.\n* Disable unnecessary services, such as WDS (Wireless Distribution System) configurations, if not required for network operations.\n* Consult the vendor for firmware updates addressing this vulnerability.\n",
-      "published": "2026-11-07T22:10:33.000Z",
-      "object_refs": [
-        "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--4fa261b6-6185-5f97-8c1a-af7a8ae9638a",
-        "vulnerability--0d0ea68b-9c57-5807-aa41-ed31c95ed685"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-07-totolink-buffer-overflow-01b187fa",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-totolink-buffer-overflow-01b187fa/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=CVE-2026-124059"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=CVE-2026-124059\u0026utm_source=rss\u0026utm_medium=rss"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://vuldb.com/cve/CVE-2026-124059"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-07-totolink-buffer-overflow-01b187fa",
-      "x_craftedsignal_event_id": "brief-2026-11-07-totolink-buffer-overflow-01b187fa",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-totolink-buffer-overflow-01b187fa/",
-      "x_craftedsignal_activity_at": "2026-11-07T22:10:33.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.1,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--30be341f-841a-5da1-aa29-fc6ed70fd95b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-08T15:29:37.000Z",
@@ -188790,9 +188708,9 @@
       "id": "report--497f74e3-a139-5408-8e8e-2928517f4074",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:46:13.000Z",
-      "modified": "2026-12-07T22:01:42.000Z",
+      "modified": "2026-12-07T22:13:20.000Z",
       "name": "Microsoft Security Updates - December 2026",
-      "description": "## Overview\n\nThis roundup covers 20 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure DevOps CLI, Azure Portal, Configuration Manager, Copilot, Exchange Server, Mono, Profile Data Roaming Service, Visual Studio Code.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2023-35373](#cve-2023-35373) | Mono | Medium | 5.3 | 0.80% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373) (authoritative) |\n| [CVE-2026-106473](#cve-2026-106473) | Azure Data Explorer plugin (\u003c 8.0.0) | High | 7.7 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-106473) (authoritative) |\n| [CVE-2026-78439](#cve-2026-78439) | 365 Copilot | High | 8.8 | 0.76% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-78439) (authoritative) |\n| [CVE-2026-81955](#cve-2026-81955) | 365 Apps | High | 8.8 | 0.84% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-81955) (authoritative) |\n| [CVE-2026-102232](#cve-2026-102232) | Visual Studio Code | High | 7.0 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-102232) (authoritative) |\n| [CVE-2026-69370](#cve-2026-69370) | Visual Studio Code | High | 8.8 | 0.86% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69370) (authoritative) |\n| [CVE-2026-70049](#cve-2026-70049) | Configuration Manager | High | 8.0 | 2.66% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70049) (authoritative) |\n| [CVE-2026-109480](#cve-2026-109480) | Profile Data Roaming Service | Critical | 9.6 | 1.07% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109480) (authoritative) |\n| [CVE-2026-69515](#cve-2026-69515) | Azure Portal | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515) (authoritative) |\n| [CVE-2026-133300](#cve-2026-133300) | Azure Center for SAP Solutions | Critical | 10.0 | 1.50% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300) (authoritative) |\n| [CVE-2026-118743](#cve-2026-118743) | Copilot | Critical | 9.6 | 1.15% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743) (authoritative) |\n| [CVE-2026-139934](#cve-2026-139934) | Azure API Management | Critical | 9.8 | 2.77% | yes | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934) (authoritative) |\n| [CVE-2020-17141](#cve-2020-17141) | Exchange Server (2016 CU17, 2016 CU18, 2019 CU6, 2019 CU7) | High | 8.4 | 6.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-17141) (authoritative) |\n| [CVE-2021-24112](#cve-2021-24112) | .NET Core | High | 8.1 | 3.76% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112) (authoritative) |\n| [CVE-2026-70571](#cve-2026-70571) | Exchange Server (2016 cumulative update 23) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70571) (authoritative) |\n| [CVE-2026-77910](#cve-2026-77910) | Exchange Server (2016 CU23) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-77910) (authoritative) |\n| [CVE-2019-1301](#cve-2019-1301) | .NET Core (2.1, 2.2) | High | 7.5 | 5.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2019-1301) (authoritative) |\n| [CVE-2020-1108](#cve-2020-1108) | .NET Core | High | 7.5 | 6.46% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-1108) (authoritative) |\n| [CVE-2021-26423](#cve-2021-26423) | .NET | High | 7.5 | 3.90% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2021-26423) (authoritative) |\n| [CVE-2026-69877](#cve-2026-69877) | Azure DevOps CLI |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69877) (authoritative) |\n\n\n## By product\n\n- **.NET Core**: [CVE-2021-24112](#cve-2021-24112), [CVE-2019-1301](#cve-2019-1301), [CVE-2020-1108](#cve-2020-1108)\n- **Exchange Server**: [CVE-2020-17141](#cve-2020-17141), [CVE-2026-70571](#cve-2026-70571), [CVE-2026-77910](#cve-2026-77910)\n- **Visual Studio Code**: [CVE-2026-102232](#cve-2026-102232), [CVE-2026-69370](#cve-2026-69370)\n\n## Recommendation\n\nReview affected products and apply Microsoft's December 2026 security updates.\n\n## CVE-2023-35373\n\nCVE-2023-35373 describes a spoofing vulnerability in Microsoft's implementation of Mono related to Authenticode signature validation. An attacker could exploit this issue to bypass security features that rely on the integrity of Authenticode signatures.\n\nAffected products:\n- Mono\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373\n\n## CVE-2026-106473\n\nThe Azure Data Explorer plugin is vulnerable to server-side request forgery (SSRF) due to improper validation of the cluster URL. An authenticated user with query access can manipulate the cluster URL in a resource request, forcing the plugin to send internal requests and sensitive Azure access tokens to an attacker-controlled host.\n\nAffected products:\n- Azure Data Explorer plugin (\u003c 8.0.0)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-106473\n\n## CVE-2026-78439\n\nCVE-2026-78439 is a stack-based buffer overflow vulnerability in the Microsoft Graphics Component. An unauthorized remote attacker could leverage this flaw to execute arbitrary code on affected versions of Microsoft 365 and Office software running on macOS or Android platforms.\n\nAffected products:\n- 365 Copilot\n- Microsoft 365\n- Office 2021\n- Office 2024\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-78439\n\n## CVE-2026-81955\n\nCVE-2026-81955 describes a heap-based buffer overflow vulnerability within the Microsoft Graphics Component. This flaw allows an unauthorized attacker to achieve remote code execution over a network. The vulnerability impacts a wide range of current and legacy Microsoft Office versions and Windows operating systems.\n\nAffected products:\n- 365 Apps\n- Microsoft 365\n- Office 2016\n- Office 2019\n- Office 2021\n- Office 2024\n- Windows 10\n- Windows 11\n- Windows Server 2012\n- Windows Server 2016\n- Windows Server 2019\n- Windows Server 2022\n- Windows Server 2025\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-81955\n\n## CVE-2026-102232\n\nAn incorrect authorization vulnerability exists in Visual Studio Code that permits a local unauthorized attacker to bypass security features.\n\nAffected products:\n- Visual Studio Code\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-102232\n\n## CVE-2026-69370\n\nCVE-2026-69370 is a command injection vulnerability in Visual Studio Code that allows an unauthorized attacker to execute arbitrary code over a network. The vulnerability exists due to improper neutralization of special elements used in commands, potentially allowing remote code execution if an attacker can leverage the flaw.\n\nAffected products:\n- Visual Studio Code\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-69370\n\n## CVE-2026-70049\n\nCVE-2026-70049 describes an SQL injection vulnerability in Microsoft Configuration Manager that allows an authorized attacker on an adjacent network to achieve privilege escalation.\n\nAffected products:\n- Configuration Manager\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-70049\n\n## CVE-2026-109480\n\nCVE-2026-109480 is a Server-Side Request Forgery (SSRF) vulnerability in the Microsoft Profile Data Roaming Service (PDRS). An authorized attacker can leverage this vulnerability to perform unauthorized requests, potentially leading to privilege escalation over a network.\n\nAffected products:\n- Profile Data Roaming Service\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-109480\n\n## CVE-2026-69515\n\nCVE-2026-69515 is an elevation of privilege vulnerability in Azure Portal caused by improper input validation, allowing an authorized attacker to escalate their privileges over a network.\n\nAffected products:\n- Azure Portal\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515\n\n## CVE-2026-133300\n\nMicrosoft has disclosed a Remote Code Execution (RCE) vulnerability in Azure Center for SAP Solutions (CVE-2026-133300) resulting from incorrect authorization. An unauthorized attacker could leverage this flaw to execute arbitrary code over a network environment.\n\nAffected products:\n- Azure Center for SAP Solutions\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300\n\n## CVE-2026-118743\n\nMicrosoft Copilot contains a server-side request forgery (SSRF) vulnerability that allows an authorized attacker to achieve privilege escalation over a network.\n\nAffected products:\n- Copilot\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743\n\n## CVE-2026-139934\n\nMicrosoft has identified an elevation of privilege vulnerability in Azure API Management due to incorrect authorization checks. An unauthorized, remote attacker could exploit this flaw over the network to gain elevated privileges within the service environment.\n\nAffected products:\n- Azure API Management\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934\n\n## CVE-2020-17141\n\nCVE-2020-17141 is a remote code execution vulnerability in Microsoft Exchange Server. It affects specific cumulative updates of Exchange Server 2016 and 2019, potentially allowing an authenticated attacker to execute arbitrary code on the server.\n\nAffected products:\n- Exchange Server (2016 CU17, 2016 CU18, 2019 CU6, 2019 CU7)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2020-17141\n\n## CVE-2021-24112\n\nCVE-2021-24112 is a remote code execution vulnerability in .NET Core that occurs due to improper handling of objects in memory. Successful exploitation allows an attacker to execute arbitrary code within the context of the current process.\n\nAffected products:\n- .NET Core\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112\n\n## CVE-2026-70571\n\nCVE-2026-70571 is a stack-based buffer overflow vulnerability in Microsoft Exchange Server that permits unauthenticated, remote attackers to achieve arbitrary code execution via network requests. This vulnerability affects specific cumulative updates of Exchange Server 2016 and 2019, as well as the Subscription Edition.\n\nAffected products:\n- Exchange Server (2016 cumulative update 23)\n- Exchange Server (2019 cumulative update 14)\n- Exchange Server (2019 cumulative update 15)\n- Exchange Server Subscription Edition\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-70571\n\n## CVE-2026-77910\n\nCVE-2026-77910 is an incorrect authorization vulnerability in Microsoft Exchange Server that allows an authenticated attacker to elevate privileges over the network. The vulnerability impacts various versions of Exchange Server 2016, 2019, and the Subscription Edition.\n\nAffected products:\n- Exchange Server (2016 CU23)\n- Exchange Server (2019 CU14)\n- Exchange Server (2019 CU15)\n- Exchange Server Subscription Edition\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-77910\n\n## CVE-2019-1301\n\nA denial of service vulnerability exists in .NET Core and PowerShell due to improper handling of web requests. An attacker could exploit this flaw to cause the service to stop responding to requests, resulting in a denial of service condition.\n\nAffected products:\n- .NET Core (2.1, 2.2)\n- PowerShell (6.1, 6.2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2019-1301\n\n## CVE-2020-1108\n\nCVE-2020-1108 is a denial-of-service vulnerability in .NET Core and .NET Framework. The flaw arises from improper handling of web requests, allowing a remote, unauthenticated attacker to cause a denial-of-service condition by sending specially crafted web requests to an affected application.\n\nAffected products:\n- .NET Core\n- .NET Framework\n- Visual Studio\n- PowerShell\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2020-1108\n\n## CVE-2021-26423\n\nA denial of service vulnerability exists in .NET Core, .NET, PowerShell, and Visual Studio that could allow an attacker to cause an application or service to stop responding or crash.\n\nAffected products:\n- .NET\n- .NET Core\n- PowerShell\n- Visual Studio 2017\n- Visual Studio 2019\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2021-26423\n\n## CVE-2026-69877\n\nAn origin validation error in the Microsoft Azure DevOps CLI allows an unauthenticated, remote attacker to perform information disclosure over the network by bypassing cross-origin restrictions.\n\nAffected products:\n- Azure DevOps CLI\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-69877",
+      "description": "## Overview\n\nThis roundup covers 21 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure DevOps CLI, Azure Portal, Configuration Manager, Copilot, Dynamics NAV, Exchange Server, Mono, Profile Data Roaming Service, Visual Studio Code.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2023-35373](#cve-2023-35373) | Mono | Medium | 5.3 | 0.80% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373) (authoritative) |\n| [CVE-2026-106473](#cve-2026-106473) | Azure Data Explorer plugin (\u003c 8.0.0) | High | 7.7 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-106473) (authoritative) |\n| [CVE-2026-78439](#cve-2026-78439) | 365 Copilot | High | 8.8 | 0.76% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-78439) (authoritative) |\n| [CVE-2026-81955](#cve-2026-81955) | 365 Apps | High | 8.8 | 0.84% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-81955) (authoritative) |\n| [CVE-2026-102232](#cve-2026-102232) | Visual Studio Code | High | 7.0 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-102232) (authoritative) |\n| [CVE-2026-69370](#cve-2026-69370) | Visual Studio Code | High | 8.8 | 0.86% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69370) (authoritative) |\n| [CVE-2026-70049](#cve-2026-70049) | Configuration Manager | High | 8.0 | 2.66% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70049) (authoritative) |\n| [CVE-2026-109480](#cve-2026-109480) | Profile Data Roaming Service | Critical | 9.6 | 1.07% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109480) (authoritative) |\n| [CVE-2026-69515](#cve-2026-69515) | Azure Portal | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515) (authoritative) |\n| [CVE-2026-133300](#cve-2026-133300) | Azure Center for SAP Solutions | Critical | 10.0 | 1.50% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300) (authoritative) |\n| [CVE-2026-118743](#cve-2026-118743) | Copilot | Critical | 9.6 | 1.15% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743) (authoritative) |\n| [CVE-2026-139934](#cve-2026-139934) | Azure API Management | Critical | 9.8 | 2.77% | yes | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934) (authoritative) |\n| [CVE-2020-17141](#cve-2020-17141) | Exchange Server (2016 CU17, 2016 CU18, 2019 CU6, 2019 CU7) | High | 8.4 | 6.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-17141) (authoritative) |\n| [CVE-2021-24112](#cve-2021-24112) | .NET Core | High | 8.1 | 3.76% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112) (authoritative) |\n| [CVE-2026-70571](#cve-2026-70571) | Exchange Server (2016 cumulative update 23) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70571) (authoritative) |\n| [CVE-2026-77910](#cve-2026-77910) | Exchange Server (2016 CU23) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-77910) (authoritative) |\n| [CVE-2019-1301](#cve-2019-1301) | .NET Core (2.1, 2.2) | High | 7.5 | 5.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2019-1301) (authoritative) |\n| [CVE-2020-1108](#cve-2020-1108) | .NET Core | High | 7.5 | 6.46% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-1108) (authoritative) |\n| [CVE-2021-26423](#cve-2021-26423) | .NET | High | 7.5 | 3.90% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2021-26423) (authoritative) |\n| [CVE-2026-69877](#cve-2026-69877) | Azure DevOps CLI |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69877) (authoritative) |\n| [CVE-2026-105727](#cve-2026-105727) | Dynamics NAV (2018) | High | 8.8 | 1.04% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-105727) (authoritative) |\n\n\n## By product\n\n- **.NET Core**: [CVE-2021-24112](#cve-2021-24112), [CVE-2019-1301](#cve-2019-1301), [CVE-2020-1108](#cve-2020-1108)\n- **Exchange Server**: [CVE-2020-17141](#cve-2020-17141), [CVE-2026-70571](#cve-2026-70571), [CVE-2026-77910](#cve-2026-77910)\n- **Visual Studio Code**: [CVE-2026-102232](#cve-2026-102232), [CVE-2026-69370](#cve-2026-69370)\n\n## Recommendation\n\nReview affected products and apply Microsoft's December 2026 security updates.\n\n## CVE-2023-35373\n\nCVE-2023-35373 describes a spoofing vulnerability in Microsoft's implementation of Mono related to Authenticode signature validation. An attacker could exploit this issue to bypass security features that rely on the integrity of Authenticode signatures.\n\nAffected products:\n- Mono\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373\n\n## CVE-2026-106473\n\nThe Azure Data Explorer plugin is vulnerable to server-side request forgery (SSRF) due to improper validation of the cluster URL. An authenticated user with query access can manipulate the cluster URL in a resource request, forcing the plugin to send internal requests and sensitive Azure access tokens to an attacker-controlled host.\n\nAffected products:\n- Azure Data Explorer plugin (\u003c 8.0.0)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-106473\n\n## CVE-2026-78439\n\nCVE-2026-78439 is a stack-based buffer overflow vulnerability in the Microsoft Graphics Component. An unauthorized remote attacker could leverage this flaw to execute arbitrary code on affected versions of Microsoft 365 and Office software running on macOS or Android platforms.\n\nAffected products:\n- 365 Copilot\n- Microsoft 365\n- Office 2021\n- Office 2024\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-78439\n\n## CVE-2026-81955\n\nCVE-2026-81955 describes a heap-based buffer overflow vulnerability within the Microsoft Graphics Component. This flaw allows an unauthorized attacker to achieve remote code execution over a network. The vulnerability impacts a wide range of current and legacy Microsoft Office versions and Windows operating systems.\n\nAffected products:\n- 365 Apps\n- Microsoft 365\n- Office 2016\n- Office 2019\n- Office 2021\n- Office 2024\n- Windows 10\n- Windows 11\n- Windows Server 2012\n- Windows Server 2016\n- Windows Server 2019\n- Windows Server 2022\n- Windows Server 2025\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-81955\n\n## CVE-2026-102232\n\nAn incorrect authorization vulnerability exists in Visual Studio Code that permits a local unauthorized attacker to bypass security features.\n\nAffected products:\n- Visual Studio Code\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-102232\n\n## CVE-2026-69370\n\nCVE-2026-69370 is a command injection vulnerability in Visual Studio Code that allows an unauthorized attacker to execute arbitrary code over a network. The vulnerability exists due to improper neutralization of special elements used in commands, potentially allowing remote code execution if an attacker can leverage the flaw.\n\nAffected products:\n- Visual Studio Code\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-69370\n\n## CVE-2026-70049\n\nCVE-2026-70049 describes an SQL injection vulnerability in Microsoft Configuration Manager that allows an authorized attacker on an adjacent network to achieve privilege escalation.\n\nAffected products:\n- Configuration Manager\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-70049\n\n## CVE-2026-109480\n\nCVE-2026-109480 is a Server-Side Request Forgery (SSRF) vulnerability in the Microsoft Profile Data Roaming Service (PDRS). An authorized attacker can leverage this vulnerability to perform unauthorized requests, potentially leading to privilege escalation over a network.\n\nAffected products:\n- Profile Data Roaming Service\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-109480\n\n## CVE-2026-69515\n\nCVE-2026-69515 is an elevation of privilege vulnerability in Azure Portal caused by improper input validation, allowing an authorized attacker to escalate their privileges over a network.\n\nAffected products:\n- Azure Portal\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515\n\n## CVE-2026-133300\n\nMicrosoft has disclosed a Remote Code Execution (RCE) vulnerability in Azure Center for SAP Solutions (CVE-2026-133300) resulting from incorrect authorization. An unauthorized attacker could leverage this flaw to execute arbitrary code over a network environment.\n\nAffected products:\n- Azure Center for SAP Solutions\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300\n\n## CVE-2026-118743\n\nMicrosoft Copilot contains a server-side request forgery (SSRF) vulnerability that allows an authorized attacker to achieve privilege escalation over a network.\n\nAffected products:\n- Copilot\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743\n\n## CVE-2026-139934\n\nMicrosoft has identified an elevation of privilege vulnerability in Azure API Management due to incorrect authorization checks. An unauthorized, remote attacker could exploit this flaw over the network to gain elevated privileges within the service environment.\n\nAffected products:\n- Azure API Management\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934\n\n## CVE-2020-17141\n\nCVE-2020-17141 is a remote code execution vulnerability in Microsoft Exchange Server. It affects specific cumulative updates of Exchange Server 2016 and 2019, potentially allowing an authenticated attacker to execute arbitrary code on the server.\n\nAffected products:\n- Exchange Server (2016 CU17, 2016 CU18, 2019 CU6, 2019 CU7)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2020-17141\n\n## CVE-2021-24112\n\nCVE-2021-24112 is a remote code execution vulnerability in .NET Core that occurs due to improper handling of objects in memory. Successful exploitation allows an attacker to execute arbitrary code within the context of the current process.\n\nAffected products:\n- .NET Core\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112\n\n## CVE-2026-70571\n\nCVE-2026-70571 is a stack-based buffer overflow vulnerability in Microsoft Exchange Server that permits unauthenticated, remote attackers to achieve arbitrary code execution via network requests. This vulnerability affects specific cumulative updates of Exchange Server 2016 and 2019, as well as the Subscription Edition.\n\nAffected products:\n- Exchange Server (2016 cumulative update 23)\n- Exchange Server (2019 cumulative update 14)\n- Exchange Server (2019 cumulative update 15)\n- Exchange Server Subscription Edition\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-70571\n\n## CVE-2026-77910\n\nCVE-2026-77910 is an incorrect authorization vulnerability in Microsoft Exchange Server that allows an authenticated attacker to elevate privileges over the network. The vulnerability impacts various versions of Exchange Server 2016, 2019, and the Subscription Edition.\n\nAffected products:\n- Exchange Server (2016 CU23)\n- Exchange Server (2019 CU14)\n- Exchange Server (2019 CU15)\n- Exchange Server Subscription Edition\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-77910\n\n## CVE-2019-1301\n\nA denial of service vulnerability exists in .NET Core and PowerShell due to improper handling of web requests. An attacker could exploit this flaw to cause the service to stop responding to requests, resulting in a denial of service condition.\n\nAffected products:\n- .NET Core (2.1, 2.2)\n- PowerShell (6.1, 6.2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2019-1301\n\n## CVE-2020-1108\n\nCVE-2020-1108 is a denial-of-service vulnerability in .NET Core and .NET Framework. The flaw arises from improper handling of web requests, allowing a remote, unauthenticated attacker to cause a denial-of-service condition by sending specially crafted web requests to an affected application.\n\nAffected products:\n- .NET Core\n- .NET Framework\n- Visual Studio\n- PowerShell\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2020-1108\n\n## CVE-2021-26423\n\nA denial of service vulnerability exists in .NET Core, .NET, PowerShell, and Visual Studio that could allow an attacker to cause an application or service to stop responding or crash.\n\nAffected products:\n- .NET\n- .NET Core\n- PowerShell\n- Visual Studio 2017\n- Visual Studio 2019\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2021-26423\n\n## CVE-2026-69877\n\nAn origin validation error in the Microsoft Azure DevOps CLI allows an unauthenticated, remote attacker to perform information disclosure over the network by bypassing cross-origin restrictions.\n\nAffected products:\n- Azure DevOps CLI\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-69877\n\n## CVE-2026-105727\n\nCVE-2026-105727 is a path traversal vulnerability in Microsoft Dynamics NAV 2018 that allows an authorized attacker to gain elevated privileges over a network by controlling file names or paths.\n\nAffected products:\n- Dynamics NAV (2018)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-105727",
       "published": "2026-12-01T09:46:13.000Z",
       "labels": [
         "roundup"
@@ -188835,9 +188753,9 @@
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-microsoft-security-updates",
       "x_craftedsignal_event_id": "brief-2026-12-microsoft-security-updates",
-      "x_craftedsignal_revision": 19,
+      "x_craftedsignal_revision": 20,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-microsoft-security-updates/",
-      "x_craftedsignal_activity_at": "2026-12-07T22:01:42.000Z",
+      "x_craftedsignal_activity_at": "2026-12-07T22:13:20.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
@@ -314039,54 +313957,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--d5566f08-a8f9-54f0-b605-7c094561b644",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-07T22:10:38.000Z",
-      "modified": "2026-11-07T22:10:38.000Z",
-      "name": "TOTOLINK CA300-PoE: Remote buffer overflow in setWiFiMultipleConfig (CVE-2026-124057)",
-      "description": "CVE-2026-124057 is a remote buffer overflow vulnerability in the TOTOLINK CA300-PoE. The flaw exists in the `setWiFiMultipleConfig` function within `/cgi-bin/cstecgi.cgi`. Manipulation of the `Key1Str1` argument triggers the overflow. A public exploit for this vulnerability is available.\n",
-      "published": "2026-11-07T22:10:38.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--1edd1c7a-9c5a-55cf-88b1-fa465bd14d04",
-        "vulnerability--6449d04d-3c5d-5f80-931d-6b94afb8d575"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-07-totolink-buffer-overflow-664a7234",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-totolink-buffer-overflow-664a7234/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=CVE-2026-124057"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=CVE-2026-124057\u0026utm_source=rss\u0026utm_medium=rss"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://vuldb.com/vuln/432112"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-07-totolink-buffer-overflow-664a7234",
-      "x_craftedsignal_event_id": "brief-2026-11-07-totolink-buffer-overflow-664a7234",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-totolink-buffer-overflow-664a7234/",
-      "x_craftedsignal_activity_at": "2026-11-07T22:10:38.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.1,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--d55791fa-5df9-5d88-93b3-7213870d6d25",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-06T13:42:55.000Z",
@@ -358722,13 +358592,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--1edd1c7a-9c5a-55cf-88b1-fa465bd14d04",
-      "name": "CA300-PoE",
-      "vendor": "TOTOLINK"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--1edfeb55-27e1-5902-b73a-a579755e07c3",
       "name": "Splunk Cloud"
     },
@@ -396291,22 +396154,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--0d0ea68b-9c57-5807-aa41-ed31c95ed685",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-124059",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-124059",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124059"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--0d137635-1c9f-59eb-b816-1f0289e0a76e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -422925,22 +422772,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-134325",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134325"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--6449d04d-3c5d-5f80-931d-6b94afb8d575",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-124057",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-124057",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124057"
         }
       ]
     },
