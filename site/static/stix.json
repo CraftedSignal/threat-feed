@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--11a14ff8-0d5c-5919-bb1a-4f097208b656",
+  "id": "bundle--faacb584-fd31-5079-8818-cdd7d2a31fe9",
   "objects": [
     {
       "type": "attack-pattern",
@@ -12534,6 +12534,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--10654c44-3aba-5994-b3d8-78082a7111e5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--eb553808-f808-5682-a708-c0c61d5e36ea",
+      "target_ref": "vulnerability--15172da5-e1c6-50ca-a406-18f74ab5334d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--106e77da-d43e-5ce5-8ffe-7bf598b27eb3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-18T22:13:37.000Z",
@@ -13927,6 +13938,17 @@
       "relationship_type": "has",
       "source_ref": "software--deee4ec7-404c-58ce-b7d7-39607623eaf5",
       "target_ref": "vulnerability--381361de-f476-59a1-91ea-d5b07a092dde"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1341659c-1f75-58ea-9f1e-c9be7551c3a3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T23:42:58.000Z",
+      "modified": "2026-12-07T23:42:58.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--acb19538-3e49-5d55-9d36-b0987a94623d",
+      "target_ref": "attack-pattern--2a0eb82d-9673-5f53-b588-4a05cef9a7de"
     },
     {
       "type": "relationship",
@@ -20538,17 +20560,6 @@
       "relationship_type": "has",
       "source_ref": "software--3a4bc2f3-a7ed-551e-b00a-0d3765580c39",
       "target_ref": "vulnerability--2bdbe916-602c-5da0-b8f4-f8d52dae6bc5"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--2183560d-b136-5df7-aa54-eb6f581c8035",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--4fa261b6-6185-5f97-8c1a-af7a8ae9638a",
-      "target_ref": "vulnerability--f7d672ce-5e28-5d88-9a10-5ab5e6fea4c7"
     },
     {
       "type": "relationship",
@@ -42949,6 +42960,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--52f21ded-f7fa-5ed9-b4cd-aca9b9f80091",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b94b7435-5f62-5d37-bda0-0985b456c90d",
+      "target_ref": "vulnerability--5ab869ca-cd3c-5803-b9f1-ffac45a863d7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--52f22d69-61bb-5f01-b4c9-1a1386bdf50e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T14:47:02.000Z",
@@ -57927,17 +57949,6 @@
       "relationship_type": "has",
       "source_ref": "software--484fe36d-5e91-5a2d-b3da-5decd96a1d5a",
       "target_ref": "vulnerability--ab33992f-8208-58a7-b1f5-9f97bd9a43b2"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--738ac91d-0150-5a71-977e-bc031260a918",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--4fa261b6-6185-5f97-8c1a-af7a8ae9638a",
-      "target_ref": "vulnerability--67a7187e-fb9f-5519-a0f6-7aa0dbcf16c2"
     },
     {
       "type": "relationship",
@@ -94286,6 +94297,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c1c69e95-d89f-5b9b-888d-132946730e0c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0363b803-cfee-57c4-9d7f-aa088fed4209",
+      "target_ref": "vulnerability--15172da5-e1c6-50ca-a406-18f74ab5334d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c1cae5c1-9a79-58a6-ac86-305c9fd87e49",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:59:51.000Z",
@@ -95503,6 +95525,17 @@
       "relationship_type": "uses",
       "source_ref": "report--91fc0298-577e-54f1-b031-17733292c8a1",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c4ec4d46-6125-51c0-9230-25a4efd84940",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--91c2c8c2-66aa-5ef3-b020-c0f4dddd7ecd",
+      "target_ref": "vulnerability--47d9f6f7-0b0c-56cd-bd4e-377a9318a3ed"
     },
     {
       "type": "relationship",
@@ -103742,6 +103775,17 @@
       "relationship_type": "uses",
       "source_ref": "report--1a2823e7-c9c5-528a-86bc-96491a418bde",
       "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d76e9317-2fe3-5eef-8c62-df3c998e8d6a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T23:42:58.000Z",
+      "modified": "2026-12-07T23:42:58.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--acb19538-3e49-5d55-9d36-b0987a94623d",
+      "target_ref": "attack-pattern--3f9163d1-482c-5aeb-b396-d70a5cf9d27b"
     },
     {
       "type": "relationship",
@@ -126807,46 +126851,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--0577e227-87df-557c-9fc0-ad666b6908de",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-07T22:45:56.000Z",
-      "modified": "2026-11-07T22:45:56.000Z",
-      "name": "TOTOLINK CA300-PoE: Buffer overflow in UploadCustomModule (CVE-2026-124060)",
-      "description": "A buffer overflow vulnerability was detected in the TOTOLINK CA300-PoE firmware version 6.2c.884. The issue resides in the UploadCustomModule function within the /cgi-bin/cstecgi.cgi file. The vulnerability can be triggered remotely by manipulating the 'File' argument. Public exploit information is available.\n",
-      "published": "2026-11-07T22:45:56.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--4fa261b6-6185-5f97-8c1a-af7a8ae9638a",
-        "vulnerability--67a7187e-fb9f-5519-a0f6-7aa0dbcf16c2"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-07-totolink-buffer-overflow-4b90d979",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-totolink-buffer-overflow-4b90d979/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124060"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-11-07-totolink-buffer-overflow-4b90d979",
-      "x_craftedsignal_event_id": "brief-2026-11-07-totolink-buffer-overflow-4b90d979",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-totolink-buffer-overflow-4b90d979/",
-      "x_craftedsignal_activity_at": "2026-11-07T22:45:56.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.1,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -166048,6 +166052,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--32531e0b-4b3e-591f-9e52-8bb53425adfe",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T23:43:08.000Z",
+      "modified": "2026-12-07T23:43:08.000Z",
+      "name": "Crypt::OpenPGP: Memory exhaustion via compressed data inflation (CVE-2026-107442)",
+      "description": "## Overview\n\nCrypt::OpenPGP versions before 1.22 allow memory exhaustion through the unbounded inflation of compressed data packets within the decompress functionality. The library uses a single Compress::Zlib call to inflate packets without output size limitations, holding the entire inflated result in memory before parsing. This behavior impacts the library's handle, verify, and decrypt operations. Public-key encryption allows any attacker in possession of a recipient's public key to generate a specially crafted message that triggers this memory exhaustion upon processing.\n\n## Impact\n\nA remote attacker supplying a maliciously crafted PGP message can trigger process-wide memory exhaustion, leading to application denial-of-service.\n\n## Recommendation\n\nUpgrade the Crypt::OpenPGP package to version 1.22 or later. Organizations utilizing applications that link against this library should prioritize updating the library dependency in their environments.",
+      "published": "2026-12-07T23:43:08.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--b94b7435-5f62-5d37-bda0-0985b456c90d",
+        "vulnerability--5ab869ca-cd3c-5803-b9f1-ffac45a863d7"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-crypt-openpgp-dos-cve-2026-107442",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-crypt-openpgp-dos-cve-2026-107442/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-107442"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107442"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-crypt-openpgp-dos-cve-2026-107442",
+      "x_craftedsignal_event_id": "brief-2026-12-07-crypt-openpgp-dos-cve-2026-107442",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-crypt-openpgp-dos-cve-2026-107442/",
+      "x_craftedsignal_activity_at": "2026-12-07T23:43:08.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00312,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--327173ba-cec7-5ece-8a10-d63904d4c5bb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-08T15:36:45.000Z",
@@ -179854,46 +179903,6 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--41074c28-8445-5dcf-9060-526c2b9c1082",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-07T22:45:49.000Z",
-      "modified": "2026-11-07T22:45:49.000Z",
-      "name": "TOTOLINK CA300-PoE: Buffer overflow in setWiFiRepeaterConfig (CVE-2026-124058)",
-      "description": "A weakness has been identified in TOTOLINK CA300-PoE version 6.2c.884. The function setWiFiRepeaterConfig within /cgi-bin/cstecgi.cgi is affected. Manipulating the ApCliKeyStr argument can lead to a buffer overflow. The attack can be launched remotely, and the exploit has been made available to the public.\n",
-      "published": "2026-11-07T22:45:49.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--4fa261b6-6185-5f97-8c1a-af7a8ae9638a",
-        "vulnerability--f7d672ce-5e28-5d88-9a10-5ab5e6fea4c7"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-07-totolink-buffer-overflow",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-07-totolink-buffer-overflow/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124058"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-11-07-totolink-buffer-overflow",
-      "x_craftedsignal_event_id": "brief-2026-11-07-totolink-buffer-overflow",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-07-totolink-buffer-overflow/",
-      "x_craftedsignal_activity_at": "2026-11-07T22:45:49.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.1,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -278673,6 +278682,57 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--acb19538-3e49-5d55-9d36-b0987a94623d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T23:42:58.000Z",
+      "modified": "2026-12-07T23:42:58.000Z",
+      "name": "Western Digital: Installer privilege escalation (CVE-2026-100282)",
+      "description": "## Overview\nA time-of-check time-of-use (TOCTOU) race condition in the installers for Western Digital WD Drive Utilities and WD Security for Windows allows local users with standard privileges to escalate to administrator privileges. The vulnerability affects WDDriveUtilitiesSetup.exe and WDSecuritySetup.exe before version 2.1.6.524.\n\n## Attack Chain\n1. A local standard user executes an affected installer.\n2. The installer setup engine copies itself to a folder within the user's temporary directory.\n3. The setup engine triggers a User Account Control (UAC) prompt for administrative elevation.\n4. While the UAC prompt is waiting for approval, a malicious actor (or the same standard user) replaces the copied installer executable in the temporary directory with an arbitrary file.\n5. An administrator approves the pending UAC prompt.\n6. Because the system still displays the genuine Western Digital publisher in the prompt, the administrator approval grants elevated permissions to the replacement executable, which then runs with administrator privileges.\n\n## Recommendation\n- Upgrade WD Drive Utilities to version 2.1.6.524 or later.\n- Upgrade WD Security to version 2.1.6.524 or later.\n- Delete any stored copies of previous installer files to prevent accidental execution.",
+      "published": "2026-12-07T23:42:58.000Z",
+      "object_refs": [
+        "attack-pattern--2a0eb82d-9673-5f53-b588-4a05cef9a7de",
+        "attack-pattern--3f9163d1-482c-5aeb-b396-d70a5cf9d27b",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0363b803-cfee-57c4-9d7f-aa088fed4209",
+        "software--eb553808-f808-5682-a708-c0c61d5e36ea",
+        "vulnerability--15172da5-e1c6-50ca-a406-18f74ab5334d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-western-digital-toctou-cve-2026-100282",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-western-digital-toctou-cve-2026-100282/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-100282"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100282"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://support-en.wd.com/app/products/downloads/softwaredownloads"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-western-digital-toctou-cve-2026-100282",
+      "x_craftedsignal_event_id": "brief-2026-12-07-western-digital-toctou-cve-2026-100282",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-western-digital-toctou-cve-2026-100282/",
+      "x_craftedsignal_activity_at": "2026-12-07T23:42:58.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--acb35671-8927-5793-9507-3aaf512ddc9b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T14:25:16.000Z",
@@ -337112,6 +337172,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--ed909088-5682-54bd-9ac8-5112635e0bc7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T23:43:16.000Z",
+      "modified": "2026-12-07T23:43:16.000Z",
+      "name": "Crypt::OpenPGP: Signature verification vulnerability (CVE-2026-125429)",
+      "description": "## Overview\n\nCrypt::OpenPGP versions prior to 1.22 contain a flaw in the signature verification process. The library fails to check the signature packet's type against document signature requirements. Instead, it only uses the packet type to determine if data requires text canonicalization. Consequently, an attacker can pair an existing signature issued by a key - such as a user ID certification, subkey binding, or key revocation - with data that matches the signature's original covered content. The verify operation will incorrectly report this as a valid document signature.\n\n## Impact\n\nAn attacker can force successful signature verification for arbitrary or unauthorized data, provided they can pair it with a valid signature previously issued by the target key. This bypasses security controls relying on the integrity and authenticity of document signatures produced by the library.\n\n## Recommendation\n\nUpgrade the Crypt-OpenPGP library to version 1.22 or later immediately. There is no known workaround for this vulnerability in affected versions.",
+      "published": "2026-12-07T23:43:16.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--91c2c8c2-66aa-5ef3-b020-c0f4dddd7ecd",
+        "vulnerability--47d9f6f7-0b0c-56cd-bd4e-377a9318a3ed"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-crypt-openpgp-signature-verification-cve-2026-125429",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-crypt-openpgp-signature-verification-cve-2026-125429/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-125429"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125429"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-crypt-openpgp-signature-verification-cve-2026-125429",
+      "x_craftedsignal_event_id": "brief-2026-12-07-crypt-openpgp-signature-verification-cve-2026-125429",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-crypt-openpgp-signature-verification-cve-2026-125429/",
+      "x_craftedsignal_activity_at": "2026-12-07T23:43:16.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.00242,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--ed95a750-740f-57ad-8e84-f7b215f68dfc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-18T14:48:05.000Z",
@@ -354801,6 +354906,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0363b803-cfee-57c4-9d7f-aa088fed4209",
+      "name": "WD Drive Utilities (\u003c 2.1.6.524)",
+      "vendor": "Western Digital"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--0365f947-77ee-5172-b42f-b9e567e5a481",
       "name": "DataSketches C++",
       "vendor": "Apache"
@@ -365920,13 +366032,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--4fa261b6-6185-5f97-8c1a-af7a8ae9638a",
-      "name": "CA300-PoE (6.2c.884)",
-      "vendor": "TOTOLINK"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--4fadd1a7-b71c-5745-b0e8-b01edbb202b0",
       "name": "POSTAL 2 (\u003c 26810491)",
       "vendor": "Running With Scissors"
@@ -375445,6 +375550,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--91c2c8c2-66aa-5ef3-b020-c0f4dddd7ecd",
+      "name": "Crypt-OpenPGP (\u003c 1.22)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--91d534e2-254a-566b-8efb-6d3986d6d073",
       "name": "C-Kermit (7.0.197 \u003c= version \u003c 11.1.515)",
       "vendor": "Kermit Project"
@@ -381447,6 +381558,12 @@
       "id": "software--b9419855-6a7c-50e1-b9c4-a7755eff4d46",
       "name": "Orphanage_Management_System_Php",
       "vendor": "Dipali-Patil-11"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--b94b7435-5f62-5d37-bda0-0985b456c90d",
+      "name": "Crypt::OpenPGP (\u003c 1.22)"
     },
     {
       "type": "software",
@@ -388649,6 +388766,13 @@
       "id": "software--eb2e31ef-6e0d-5013-bcfc-4a212acbd335",
       "name": "Vvveb",
       "vendor": "Vvveb"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--eb553808-f808-5682-a708-c0c61d5e36ea",
+      "name": "WD Security (\u003c 2.1.6.524)",
+      "vendor": "Western Digital"
     },
     {
       "type": "software",
@@ -398537,6 +398661,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-114516",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114516"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--15172da5-e1c6-50ca-a406-18f74ab5334d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-100282",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-100282",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100282"
         }
       ]
     },
@@ -414207,6 +414347,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--47d9f6f7-0b0c-56cd-bd4e-377a9318a3ed",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-125429",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-125429",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125429"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--47e3aef2-3cd8-5295-adc8-0ace8ef8aa42",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -419551,6 +419707,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--5ab869ca-cd3c-5803-b9f1-ffac45a863d7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-107442",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-107442",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107442"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--5aba852b-5da2-55e8-a817-91966b0d788f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -424105,22 +424277,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-68172",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68172"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--67a7187e-fb9f-5519-a0f6-7aa0dbcf16c2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-124060",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-124060",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124060"
         }
       ]
     },
@@ -471785,22 +471941,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-138331",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138331"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--f7d672ce-5e28-5d88-9a10-5ab5e6fea4c7",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-124058",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-124058",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124058"
         }
       ]
     },
