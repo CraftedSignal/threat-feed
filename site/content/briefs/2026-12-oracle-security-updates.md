@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 27
-activity_at: "2026-12-07T15:49:00Z"
+revision: 28
+activity_at: "2026-12-07T16:35:52Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -348,6 +348,17 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101783
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-83407
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-83409
+  - revision: 28
+    at: "2026-12-07T16:35:52Z"
+    checksum: sha256:c0e1d43bbab3c6954bcdd71ea95d344abd032ad1bb7de304681f93836239f563
+    summary: added CVE-2026-101783, CVE-2026-83407, CVE-2026-83409
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101783
       - https://nvd.nist.gov/vuln/detail/CVE-2026-83407
@@ -1114,6 +1125,7 @@ cves:
     product: Oracle Access Manager (12.2.1.4.0, 14.1.2.0.0)
     kev_status: "false"
   - id: CVE-2026-83409
+    product: Access Manager (12.2.1.4.0, 14.1.2.0.0)
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-83409
@@ -1139,7 +1151,7 @@ updates:
 
 ## Overview
 
-This roundup covers 90 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iSupport.
+This roundup covers 91 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iSupport.
 
 ## Summary
 
@@ -1235,6 +1247,7 @@ This roundup covers 90 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-91610](#cve-2026-91610) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91610) (authoritative) |
 | [CVE-2026-101783](#cve-2026-101783) | MySQL Router (26.7.0) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101783) (authoritative) |
 | [CVE-2026-83407](#cve-2026-83407) | Oracle Access Manager (12.2.1.4.0, 14.1.2.0.0) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83407) (authoritative) |
+| [CVE-2026-83409](#cve-2026-83409) | Access Manager (12.2.1.4.0, 14.1.2.0.0) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83409) (authoritative) |
 
 
 ## By product
@@ -1992,3 +2005,12 @@ Affected products:
 - Oracle Access Manager (12.2.1.4.0, 14.1.2.0.0)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-83407
+
+## CVE-2026-83409
+
+CVE-2026-83409 is a critical vulnerability in the Authentication Engine of Oracle Access Manager within Oracle Fusion Middleware. An unauthenticated attacker with network access can exploit this flaw via SAML to potentially achieve a full system takeover. The vulnerability carries a CVSS 3.1 base score of 8.1 and impacts the confidentiality, integrity, and availability of the affected system.
+
+Affected products:
+- Access Manager (12.2.1.4.0, 14.1.2.0.0)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-83409
