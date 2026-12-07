@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--6c7200dd-c189-5e2c-aabc-617422081c89",
+  "id": "bundle--e9efa208-21a5-5ec6-b3dc-e80bc7950c50",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2793,6 +2793,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--0c29b640-f539-584e-bc67-de4e37ae1eb4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c4845838-edb8-54d1-b75a-b32ddc4567b8",
+      "target_ref": "vulnerability--cb54dcd6-2f42-5bd5-8f08-686cc7d537df"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--0c62aa9e-342f-5b43-8964-713a929cbf1c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -3636,6 +3647,17 @@
       "relationship_type": "uses",
       "source_ref": "report--7c60d57f-302a-569d-8020-d9e4aac4b205",
       "target_ref": "attack-pattern--745c9492-77e4-5572-9132-308959464536"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--14281f5c-1277-582d-875b-68529f3d7628",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--195e6667-2172-5ba6-a6e7-3869ace0375a",
+      "target_ref": "vulnerability--544c879e-8601-51ff-8275-aa454c85db69"
     },
     {
       "type": "relationship",
@@ -4956,6 +4978,17 @@
       "relationship_type": "has",
       "source_ref": "software--db620802-d088-53a8-998c-9f6aa784925a",
       "target_ref": "vulnerability--e79beabf-ccd6-553e-93a1-55f225833046"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1f43e618-8f41-501f-86b6-3cbc5dcd3002",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--21afa6d4-0986-5e19-8860-79a554b3598e",
+      "target_ref": "vulnerability--cb54dcd6-2f42-5bd5-8f08-686cc7d537df"
     },
     {
       "type": "relationship",
@@ -7545,6 +7578,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--382dc72d-2e58-5a65-a11b-7aa2118db3da",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0a898ecb-cd69-5293-9ebf-8cb51689c2a9",
+      "target_ref": "vulnerability--544c879e-8601-51ff-8275-aa454c85db69"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--386c70cd-597e-59df-a516-20a89a4d1be0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -8150,6 +8194,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3c820b87-5026-56f9-b166-131e8f4e5684",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--507a74b0-b1ea-5c5b-91a9-e66f9e122bad",
+      "target_ref": "vulnerability--cb54dcd6-2f42-5bd5-8f08-686cc7d537df"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--3c96c3ad-f423-5d18-be46-09df6b3023fa",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -8311,6 +8366,17 @@
       "relationship_type": "has",
       "source_ref": "software--694d9386-ce4e-5753-ac5e-f3c81f3e4cd2",
       "target_ref": "vulnerability--1f921a41-c36f-5da0-97c2-73c3e60ac208"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3df29328-0f3e-5457-8b79-4a7ce793a87d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T18:04:17.000Z",
+      "modified": "2026-12-07T18:04:17.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d27c4189-0dc2-50ea-9dd2-266c58ed8e14",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -14013,6 +14079,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--71e66b0e-2f16-5030-8e08-794047666d57",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0aeb436c-34c6-5a32-8b0d-72c142fa1203",
+      "target_ref": "vulnerability--544c879e-8601-51ff-8275-aa454c85db69"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--7207056c-ebe2-5232-a226-b9263706b897",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -15296,6 +15373,17 @@
       "relationship_type": "has",
       "source_ref": "software--5bb57924-63fe-5888-9e39-7ee11cb89697",
       "target_ref": "vulnerability--ee089d5f-493d-583e-bbf2-9d46effa9c6d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7ebfb4ce-a500-50ae-ad0b-43a99735bd92",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5d833cde-b960-5673-8382-a7cf9ba5cfc6",
+      "target_ref": "vulnerability--77845882-cb3e-50ef-82f6-084a8bc1ce60"
     },
     {
       "type": "relationship",
@@ -17984,6 +18072,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--98767045-1e2a-520a-ae76-aa1efd339e2d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--045752f9-bff1-5767-8114-975757932be4",
+      "target_ref": "vulnerability--cb54dcd6-2f42-5bd5-8f08-686cc7d537df"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--9882b10f-b47a-521e-b8ea-e25bc1cacaf8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -19931,6 +20030,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a9dc05f9-5e7e-54d2-a408-d3d29c74e38a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d7ecc62a-59b1-54d6-8e1c-4965aaf757a9",
+      "target_ref": "vulnerability--59c2ee83-5970-539b-9821-2146b03827f4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a9e47c9d-b97b-5efd-b585-22942ede3de2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -21240,6 +21350,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--b60b0927-91bc-581f-98fc-1546f3a3daa0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e92c3d2f-e6e2-55ae-a8e5-540445aa001d",
+      "target_ref": "vulnerability--544c879e-8601-51ff-8275-aa454c85db69"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--b6163393-33f7-53c1-9b45-969999f36674",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-06T17:46:37.000Z",
@@ -21445,6 +21566,17 @@
       "relationship_type": "has",
       "source_ref": "software--52756fb0-d924-55b7-841e-5713c5597e5f",
       "target_ref": "vulnerability--2084cdc7-e293-564a-93d2-fb4462cac8ee"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b8081fda-e9ad-52d4-b504-8e95628c75e4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f30fcf77-07db-51d5-b043-3e83c4571443",
+      "target_ref": "vulnerability--cb54dcd6-2f42-5bd5-8f08-686cc7d537df"
     },
     {
       "type": "relationship",
@@ -22527,6 +22659,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c0cd12eb-ec72-575f-8a7a-47d93fb55fe9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--95d79185-1d0e-5ebc-9aa2-a4ff31e71c07",
+      "target_ref": "vulnerability--544c879e-8601-51ff-8275-aa454c85db69"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c0d53566-1cc8-563a-ac57-0ee40221dc58",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T15:46:29.000Z",
@@ -22864,6 +23007,17 @@
       "relationship_type": "uses",
       "source_ref": "report--a60258d3-c165-5802-88c6-ac2440bc54f3",
       "target_ref": "attack-pattern--d14a8d82-ce61-5344-abe4-5d71bb25404b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c4456c94-817a-538e-9c49-26a7f3020fdd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8f4f49e0-1543-538e-b405-9ac903848a0e",
+      "target_ref": "vulnerability--cb54dcd6-2f42-5bd5-8f08-686cc7d537df"
     },
     {
       "type": "relationship",
@@ -23249,6 +23403,17 @@
       "relationship_type": "has",
       "source_ref": "software--9c139fd0-bc02-514b-a899-5a69a5421099",
       "target_ref": "vulnerability--cecca4bb-905d-5c04-82b4-0b11de03b882"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c7b7a703-b4cd-5d1a-b3ac-0f4e3db59ef5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T18:03:54.000Z",
+      "modified": "2026-12-07T18:03:54.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--9c922e9d-19e2-5d30-8ed0-5734a79bcfc2",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -24063,6 +24228,17 @@
       "relationship_type": "has",
       "source_ref": "software--6b649285-f3b8-569c-b65b-f4b63f82ec12",
       "target_ref": "vulnerability--5c271175-d312-52c3-bd61-8db8d8848d82"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d087304b-1df6-5c0c-93de-b8e44b30a3a6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f388939f-8d95-59f7-80ce-ac0f520e9891",
+      "target_ref": "vulnerability--cb54dcd6-2f42-5bd5-8f08-686cc7d537df"
     },
     {
       "type": "relationship",
@@ -25031,6 +25207,17 @@
       "relationship_type": "has",
       "source_ref": "software--32cc858b-2270-55d4-89be-2c79255556f5",
       "target_ref": "vulnerability--70951cfb-c208-56e4-b861-a15c3f01860d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d9368d39-d0eb-5ff5-bfe4-d6eeb768701f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--00d7c55e-1bc1-5162-a16c-9b77da97e670",
+      "target_ref": "vulnerability--cb54dcd6-2f42-5bd5-8f08-686cc7d537df"
     },
     {
       "type": "relationship",
@@ -26175,6 +26362,17 @@
       "relationship_type": "has",
       "source_ref": "software--f6b4d360-ac9e-550f-96c8-e5fa7850c76d",
       "target_ref": "vulnerability--e6008d6e-7072-58f5-b07e-2f6d18e9e99f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e240439a-7ee7-5cd4-b7d1-3887d1bebe59",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8813ff1d-5573-57b7-86b5-102e8ac55a59",
+      "target_ref": "vulnerability--544c879e-8601-51ff-8275-aa454c85db69"
     },
     {
       "type": "relationship",
@@ -27587,6 +27785,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--ecb71e2a-4e2a-58b5-a02a-a64b48d078fb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f610d5eb-f327-5032-9c24-c425bd6aa298",
+      "target_ref": "vulnerability--544c879e-8601-51ff-8275-aa454c85db69"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--ecbb617c-ec5c-5f7f-9d7d-33a0be966fb7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -28518,6 +28727,17 @@
       "relationship_type": "has",
       "source_ref": "software--10c38908-c7ac-5120-8419-7e0da14f4f32",
       "target_ref": "vulnerability--6875e7d5-0465-581a-9977-cf35cdaa2037"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f4692948-01e9-5a9b-8676-642594941177",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8c04a021-6d0c-5018-bad8-d4ab5b48cca4",
+      "target_ref": "vulnerability--544c879e-8601-51ff-8275-aa454c85db69"
     },
     {
       "type": "relationship",
@@ -29556,6 +29776,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--fcd3ee50-f280-56ba-9fcd-98b6ccd3a90f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ee0a9df7-5a35-5e7e-ae79-2b2e958e4460",
+      "target_ref": "vulnerability--544c879e-8601-51ff-8275-aa454c85db69"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--fcf8cf0d-2b0c-5244-8a5a-ed6789ff6f46",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -30263,6 +30494,55 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--01bed57d-2e9c-5c9c-957f-2873e0757037",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T18:08:43.000Z",
+      "modified": "2026-12-07T18:08:43.000Z",
+      "name": "MediaTek Modem Out-of-bounds Write (CVE-2026-68617)",
+      "description": "## Overview\nMediaTek modems are affected by an out-of-bounds write vulnerability (CVE-2026-68617) caused by a missing bounds check. This vulnerability can lead to remote privilege escalation if a User Equipment (UE) connects to a rogue base station controlled by an attacker. The vulnerability does not require additional execution privileges or user interaction for exploitation.\n\n## Impact\nSuccessful exploitation allows for remote privilege escalation. MediaTek has stated it is not aware of any active exploitation of this vulnerability in the wild.\n\n## Recommendation\nDevice OEMs have been notified of this vulnerability and the corresponding security patches (Patch ID: MOLY01879173 / MOLY01874017; Issue ID: MSV-9819). Users should coordinate with their device manufacturer to obtain and apply security firmware updates.",
+      "published": "2026-12-07T18:08:43.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--5d833cde-b960-5673-8382-a7cf9ba5cfc6",
+        "vulnerability--77845882-cb3e-50ef-82f6-084a8bc1ce60"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-mediatek-modem-oob-write-cve-2026-68617",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mediatek-modem-oob-write-cve-2026-68617/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-68617"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68617"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.mediatek.com/product-security-bulletin/December-2026"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-mediatek-modem-oob-write-cve-2026-68617",
+      "x_craftedsignal_event_id": "brief-2026-12-07-mediatek-modem-oob-write-cve-2026-68617",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mediatek-modem-oob-write-cve-2026-68617/",
+      "x_craftedsignal_activity_at": "2026-12-07T18:08:43.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "not_observed"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00389,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -64246,6 +64526,59 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--9c922e9d-19e2-5d30-8ed0-5734a79bcfc2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T18:03:54.000Z",
+      "modified": "2026-12-07T18:03:54.000Z",
+      "name": "MediaTek Chipsets: WLAN stack-based buffer overflow (CVE-2026-68599)",
+      "description": "## Overview\n\nThe MediaTek WLAN subcomponent is affected by a stack-based buffer overflow (CWE-121) due to a missing bounds check, identified as CVE-2026-68599. This vulnerability allows an unauthenticated attacker to achieve remote, proximal or adjacent escalation of privilege. User interaction is not required for exploitation. The issue is assigned Patch ID WCNCR00543193 and Issue ID MSV-10523.\n\n## Impact\n\nThe vulnerability facilitates remote (proximal/adjacent) privilege escalation. No additional execution privileges are required by an attacker to reach the vulnerable subcomponent.\n\n## Recommendation\n\n1. Inventory all devices utilizing the affected MediaTek chipsets: MT6880, MT6890, MT6988, MT6990, MT7615, MT7916, MT7981, and MT7986.\n2. Apply firmware updates provided by device OEMs that incorporate security patches for Issue MSV-10523 (Patch ID WCNCR00543193).\n3. Consult the December 2026 MediaTek Security Bulletin for vendor-specific patch availability and guidance.",
+      "published": "2026-12-07T18:03:54.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--00d7c55e-1bc1-5162-a16c-9b77da97e670",
+        "software--045752f9-bff1-5767-8114-975757932be4",
+        "software--21afa6d4-0986-5e19-8860-79a554b3598e",
+        "software--507a74b0-b1ea-5c5b-91a9-e66f9e122bad",
+        "software--8f4f49e0-1543-538e-b405-9ac903848a0e",
+        "software--c4845838-edb8-54d1-b75a-b32ddc4567b8",
+        "software--f30fcf77-07db-51d5-b043-3e83c4571443",
+        "software--f388939f-8d95-59f7-80ce-ac0f520e9891",
+        "vulnerability--cb54dcd6-2f42-5bd5-8f08-686cc7d537df"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-mediatek-wlan-buffer-overflow-cve-2026-68599",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mediatek-wlan-buffer-overflow-cve-2026-68599/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68599"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.mediatek.com/product-security-bulletin/December-2026"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-mediatek-wlan-buffer-overflow-cve-2026-68599",
+      "x_craftedsignal_event_id": "brief-2026-12-07-mediatek-wlan-buffer-overflow-cve-2026-68599",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mediatek-wlan-buffer-overflow-cve-2026-68599/",
+      "x_craftedsignal_activity_at": "2026-12-07T18:03:54.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.00315,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--9c980cf3-323f-56ab-97c8-1978bcf6e16c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T13:39:51.000Z",
@@ -76160,6 +76493,64 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--d27c4189-0dc2-50ea-9dd2-266c58ed8e14",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T18:04:17.000Z",
+      "modified": "2026-12-07T18:04:17.000Z",
+      "name": "MediaTek Chipset: WLAN component out-of-bounds write (CVE-2026-68603)",
+      "description": "## Overview\n\nThe MediaTek WLAN component contains an out-of-bounds write vulnerability (CVE-2026-68603) due to a missing bounds check. This vulnerability, identified as MSV-10232 and tracked with patch ID WCNCR00542443, enables local privilege escalation. Successful exploitation requires an attacker to already possess user-level execution privileges on the affected device, but does not require any user interaction. MediaTek has reported that they are not currently aware of any active exploitation of this vulnerability in the wild.\n\n## Impact\n\nSuccessful exploitation of this vulnerability could allow an attacker with existing user-level access to escalate their privileges locally on the device. The vulnerability is rated with a CVSS v3.1 base score of 7.8.\n\n## Recommendation\n\nReview device firmware update channels and prioritize the application of security patches provided by device OEMs that include MediaTek security updates for December 2026. Audit device configurations to limit the set of applications with user-level execution privileges on hardware utilizing the affected MediaTek chipsets.",
+      "published": "2026-12-07T18:04:17.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0a898ecb-cd69-5293-9ebf-8cb51689c2a9",
+        "software--0aeb436c-34c6-5a32-8b0d-72c142fa1203",
+        "software--195e6667-2172-5ba6-a6e7-3869ace0375a",
+        "software--8813ff1d-5573-57b7-86b5-102e8ac55a59",
+        "software--8c04a021-6d0c-5018-bad8-d4ab5b48cca4",
+        "software--95d79185-1d0e-5ebc-9aa2-a4ff31e71c07",
+        "software--e92c3d2f-e6e2-55ae-a8e5-540445aa001d",
+        "software--ee0a9df7-5a35-5e7e-ae79-2b2e958e4460",
+        "software--f610d5eb-f327-5032-9c24-c425bd6aa298",
+        "vulnerability--544c879e-8601-51ff-8275-aa454c85db69"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-mediatek-wlan-oob-write-cve-2026-68603",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mediatek-wlan-oob-write-cve-2026-68603/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-68603"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68603"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.mediatek.com/product-security-bulletin/December-2026"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-mediatek-wlan-oob-write-cve-2026-68603",
+      "x_craftedsignal_event_id": "brief-2026-12-07-mediatek-wlan-oob-write-cve-2026-68603",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mediatek-wlan-oob-write-cve-2026-68603/",
+      "x_craftedsignal_activity_at": "2026-12-07T18:04:17.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_epss_max": 0.0028,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--d29c145e-f018-5602-985f-31e26b338bcb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T20:50:05.000Z",
@@ -82018,6 +82409,55 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--eafbb994-3416-54f3-b4ac-e8894ab69c12",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T18:11:44.000Z",
+      "modified": "2026-12-07T18:11:44.000Z",
+      "name": "MediaTek chipset: Modem out-of-bounds write (CVE-2026-68619)",
+      "description": "## Overview\n\nMediaTek has disclosed a high-severity vulnerability (CVE-2026-68619) in the modem subcomponent of numerous chipsets. The issue arises from an incorrect bounds check, which can lead to an out-of-bounds write. An attacker can exploit this by establishing a rogue base station to interact with a target device. Successful exploitation enables remote privilege escalation without user interaction. \n\n## Impact\n\nA successful attack allows an unauthorized party to gain escalated privileges on the device by leveraging the modem's connection to a malicious base station. No user interaction or additional execution permissions are required for exploitation.\n\n## Recommendation\n\nMediaTek has notified device OEMs of this issue and provided the necessary security patches. Organizations using devices equipped with affected MediaTek chipsets should check with their device manufacturer for available firmware updates. Monitor vendor security portals for the latest patches associated with Issue ID MSV-9809 and Patch ID MOLY01874017.",
+      "published": "2026-12-07T18:11:44.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--d7ecc62a-59b1-54d6-8e1c-4965aaf757a9",
+        "vulnerability--59c2ee83-5970-539b-9821-2146b03827f4"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-mediatek-modem-vuln-cve-2026-68619",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mediatek-modem-vuln-cve-2026-68619/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-68619"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68619"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.mediatek.com/product-security-bulletin/December-2026"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-mediatek-modem-vuln-cve-2026-68619",
+      "x_craftedsignal_event_id": "brief-2026-12-07-mediatek-modem-vuln-cve-2026-68619",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mediatek-modem-vuln-cve-2026-68619/",
+      "x_craftedsignal_activity_at": "2026-12-07T18:11:44.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00406,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--eb076def-91be-5e9f-8d1f-4827ae94a9f6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T21:56:17.000Z",
@@ -86614,6 +87054,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--00d7c55e-1bc1-5162-a16c-9b77da97e670",
+      "name": "MT6880",
+      "vendor": "MediaTek"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--0106477b-5556-566d-bbeb-0f5d2efa16de",
       "name": "language-servers (\u003c 1.81.0)",
       "vendor": "AWS"
@@ -86775,6 +87222,13 @@
       "spec_version": "2.1",
       "id": "software--0451c746-c9fb-55c6-98e2-47959e769675",
       "name": "executor-engine (= 0.3.5)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--045752f9-bff1-5767-8114-975757932be4",
+      "name": "MT7916",
+      "vendor": "MediaTek"
     },
     {
       "type": "software",
@@ -87017,9 +87471,23 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0a898ecb-cd69-5293-9ebf-8cb51689c2a9",
+      "name": "MediaTek chipset (MT7986)",
+      "vendor": "MediaTek, Inc."
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--0a8a3c0d-9d40-5448-8fb4-fd7c987df7e3",
       "name": "Core",
       "vendor": "Kiteworks"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--0aeb436c-34c6-5a32-8b0d-72c142fa1203",
+      "name": "MediaTek chipset (MT7615)",
+      "vendor": "MediaTek, Inc."
     },
     {
       "type": "software",
@@ -87587,6 +88055,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--195e6667-2172-5ba6-a6e7-3869ace0375a",
+      "name": "MediaTek chipset (MT7915)",
+      "vendor": "MediaTek, Inc."
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--1993bef0-a7d6-5080-a0ee-30b12362b38d",
       "name": "Linux Kernel (7.2:rc3)",
       "vendor": "Linux"
@@ -87902,6 +88377,13 @@
       "id": "software--21a5dded-5142-5535-a34d-9d8d31c06b5c",
       "name": "OpenSearch Datasource (2.19.0 to \u003c 2.34.7)",
       "vendor": "Grafana"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--21afa6d4-0986-5e19-8860-79a554b3598e",
+      "name": "MT6990",
+      "vendor": "MediaTek"
     },
     {
       "type": "software",
@@ -89712,6 +90194,13 @@
       "id": "software--5052168c-0c77-5565-a2c0-4febb57c8b23",
       "name": "Rack (\u003e= 3.2.0, \u003c 3.2.9)",
       "vendor": "Rack"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--507a74b0-b1ea-5c5b-91a9-e66f9e122bad",
+      "name": "MT7981",
+      "vendor": "MediaTek"
     },
     {
       "type": "software",
@@ -91855,6 +92344,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--8813ff1d-5573-57b7-86b5-102e8ac55a59",
+      "name": "MediaTek chipset (MT6890)",
+      "vendor": "MediaTek, Inc."
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--881686ab-0fe7-5775-82cf-d5688123b908",
       "name": "MiVoice Connect",
       "vendor": "Mitel"
@@ -92058,6 +92554,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--8c04a021-6d0c-5018-bad8-d4ab5b48cca4",
+      "name": "MediaTek chipset (MT7916)",
+      "vendor": "MediaTek, Inc."
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--8c0cdfea-a674-53f0-994a-163eab88c10d",
       "name": "Spring Cloud Gateway (\u003e= 5.0.0, \u003c 5.0.5)",
       "vendor": "Spring"
@@ -92189,6 +92692,13 @@
       "id": "software--8f173885-14d9-5f99-aab5-0b5ab9d7c1ef",
       "name": "Langflow OSS (1.0.0-1.13.0)",
       "vendor": "IBM"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--8f4f49e0-1543-538e-b405-9ac903848a0e",
+      "name": "MT6890",
+      "vendor": "MediaTek"
     },
     {
       "type": "software",
@@ -92440,6 +92950,13 @@
       "id": "software--9576e258-5102-5f75-95e8-a663d5d6f5fd",
       "name": "Ironic (\u003e= 32.0.0, \u003c 35.0.2)",
       "vendor": "OpenStack"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--95d79185-1d0e-5ebc-9aa2-a4ff31e71c07",
+      "name": "MediaTek chipset (MT7981)",
+      "vendor": "MediaTek, Inc."
     },
     {
       "type": "software",
@@ -94420,6 +94937,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--c4845838-edb8-54d1-b75a-b32ddc4567b8",
+      "name": "MT6988",
+      "vendor": "MediaTek"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--c4a1228d-9351-58c1-80ba-fae0714b212a",
       "name": "LR350 (= 9.3.5u)",
       "vendor": "TOTOLINK"
@@ -95923,6 +96447,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--e92c3d2f-e6e2-55ae-a8e5-540445aa001d",
+      "name": "MediaTek chipset (MT6880)",
+      "vendor": "MediaTek, Inc."
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--e934842a-b531-52e6-bdc7-b56d7fa2b91b",
       "name": "Kiteworks (\u003c 9.5.1)",
       "vendor": "Accellion"
@@ -96095,6 +96626,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--ee0a9df7-5a35-5e7e-ae79-2b2e958e4460",
+      "name": "MediaTek chipset (MT7613)",
+      "vendor": "MediaTek, Inc."
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--ee6c172e-471a-597c-b434-b9746a293b24",
       "name": "Post Sliders \u0026 Post Grids (\u003c 1.0.24)",
       "vendor": "Nks"
@@ -96226,6 +96764,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--f30fcf77-07db-51d5-b043-3e83c4571443",
+      "name": "MT7615",
+      "vendor": "MediaTek"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--f315be23-a515-5fe8-9c6a-781c067ebdf9",
       "name": "UOC",
       "vendor": "Honeywell International Inc."
@@ -96263,6 +96808,13 @@
       "id": "software--f38685c5-8f11-504a-830f-919d53d9892c",
       "name": "Linux Kernel (\u003e= 4.9, \u003c 6.12.13)",
       "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--f388939f-8d95-59f7-80ce-ac0f520e9891",
+      "name": "MT7986",
+      "vendor": "MediaTek"
     },
     {
       "type": "software",
@@ -96396,6 +96948,13 @@
       "id": "software--f5dfe72e-4194-5c67-b046-7c51ac9a4686",
       "name": "Tanium Zone Server (\u003e= 7.8.4, \u003c 7.8.4.1399)",
       "vendor": "Tanium"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--f610d5eb-f327-5032-9c24-c425bd6aa298",
+      "name": "MediaTek chipset (MT7629)",
+      "vendor": "MediaTek, Inc."
     },
     {
       "type": "software",
@@ -103520,6 +104079,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--544c879e-8601-51ff-8275-aa454c85db69",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-68603",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-68603",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68603"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--54511264-d167-57cf-8368-f2b1a87744b7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -103866,6 +104441,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-135265",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135265"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--59c2ee83-5970-539b-9821-2146b03827f4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-68619",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-68619",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68619"
         }
       ]
     },
@@ -106618,6 +107209,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-135273",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135273"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--77845882-cb3e-50ef-82f6-084a8bc1ce60",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-68617",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-68617",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68617"
         }
       ]
     },
@@ -113578,6 +114185,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-127920",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127920"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--cb54dcd6-2f42-5bd5-8f08-686cc7d537df",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-68599",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-68599",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68599"
         }
       ]
     },
