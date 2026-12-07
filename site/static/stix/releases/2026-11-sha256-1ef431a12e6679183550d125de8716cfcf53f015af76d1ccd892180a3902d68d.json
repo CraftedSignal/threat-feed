@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--c0d6499b-ca73-5773-bf27-63714786f591",
+  "id": "bundle--a5bf9458-9023-5684-b74c-202bbe5fc417",
   "objects": [
     {
       "type": "attack-pattern",
@@ -105633,7 +105633,7 @@
       "id": "relationship--e782ddbf-3dc1-5c71-889e-39cad3e46e4c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-21T13:21:02.000Z",
-      "modified": "2026-11-21T13:21:02.000Z",
+      "modified": "2026-12-07T14:04:42.000Z",
       "relationship_type": "uses",
       "source_ref": "report--6c9cb1c0-691f-5680-8325-dfc58285e0ae",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -202868,7 +202868,7 @@
       "id": "report--6c9cb1c0-691f-5680-8325-dfc58285e0ae",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-21T13:21:02.000Z",
-      "modified": "2026-11-21T13:21:02.000Z",
+      "modified": "2026-12-07T14:04:42.000Z",
       "name": "SQL Injection in One to one user Chat by WPGuppy",
       "description": "## Overview\n\nThe 'One to one user Chat by WPGuppy' plugin for WordPress, developed by 'amentotechpvtltd', contains a generic SQL injection vulnerability in all versions up to and including 1.1.6. The flaw exists due to insufficient escaping on the 'userId' parameter and lack of preparation in the SQL query. Furthermore, the plugin's permission callback is trivially bypassed by validating a JWT signed using an attacker-supplied value from the 'guppy_guest_account' cookie; this allows the guest code path to skip user authentication checks.\n\n## Impact\n\nUnauthenticated attackers can append additional SQL queries to existing ones, enabling the unauthorized extraction of sensitive information from the database.\n\n## Recommendation\n\n- The vendor has not disclosed a patched version as of the latest advisory data. Users are advised to monitor the vendor's site for updates and consider disabling the plugin if it is not business-critical.",
       "published": "2026-11-21T13:21:02.000Z",
@@ -202895,14 +202895,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107654"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-CVEFORGE-CVE-2026-107654\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-21-wpguppy-sqli-cve-2026-107654",
       "x_craftedsignal_event_id": "brief-2026-11-21-wpguppy-sqli-cve-2026-107654",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-wpguppy-sqli-cve-2026-107654/",
-      "x_craftedsignal_activity_at": "2026-11-21T13:21:02.000Z",
+      "x_craftedsignal_activity_at": "2026-12-07T14:04:42.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -260537,7 +260541,7 @@
       "id": "report--b4989f0c-d8fe-5e35-88f5-e1881b863774",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-11T20:06:38.000Z",
-      "modified": "2026-11-11T20:06:38.000Z",
+      "modified": "2026-12-07T14:04:42.000Z",
       "name": "Progress Telerik Report Server: Configuration setting vulnerability (CVE-2026-106152)",
       "description": "## Overview\nProgress Telerik Report Server versions prior to 12.3.26.1110 contain a vulnerability regarding external control of system configuration settings (CVE-2026-106152). An unauthenticated remote attacker can influence the server address used by the Report Server when generating notification links and system communications.\n\n## Impact\nExploitation of this vulnerability, combined with user interaction, may lead to the disclosure of sensitive information and potential account takeover.\n\n## Recommendation\n- Upgrade Progress Telerik Report Server to version 12.3.26.1110 or later immediately.\n- Review server access logs for anomalous requests to Report Server configuration endpoints that may indicate attempts to influence system settings.",
       "published": "2026-11-11T20:06:38.000Z",
@@ -260555,20 +260559,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106152"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-FUMIORYOTO-CVE-2026-106152\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-11-telerik-report-server-config-cve-2026-106152",
       "x_craftedsignal_event_id": "brief-2026-11-11-telerik-report-server-config-cve-2026-106152",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-telerik-report-server-config-cve-2026-106152/",
-      "x_craftedsignal_activity_at": "2026-11-11T20:06:38.000Z",
+      "x_craftedsignal_activity_at": "2026-12-07T14:04:42.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.00636,
       "x_craftedsignal_kev_status": "false"
     },
     {

@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--9b6aac07-dfd0-5636-aca4-da92dbcfcd9d",
+  "id": "bundle--00bf8cb0-927e-51e4-8462-803fa0f57071",
   "objects": [
     {
       "type": "attack-pattern",
@@ -3543,6 +3543,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--14aba468-5e44-5a19-b06b-c3955a3dc949",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T14:02:52.000Z",
+      "modified": "2026-12-07T14:02:52.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--88a888a2-51cd-5949-af81-81fa2e995ac1",
+      "target_ref": "attack-pattern--b904ac24-2b91-5953-b88c-2b09a819c39b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--1508be0b-4b83-5967-a7ac-0ae3435477bd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -7063,6 +7074,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3647f964-5221-5ddb-934a-d230d0d13eb1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T14:02:32.000Z",
+      "modified": "2026-12-07T14:02:32.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--95d3c6a1-2c7d-52b9-894d-34f1523c015d",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--3666a4b5-e6b7-5ded-8ae0-d45598eb5e9c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -10359,6 +10381,17 @@
       "relationship_type": "has",
       "source_ref": "software--aa7e47f9-36fd-5737-8f79-09accc95be8e",
       "target_ref": "vulnerability--2bbdcc8d-1b3c-5dc8-9364-40124a7fcdbf"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--55f7d0f3-bedc-5439-b465-47fbc3a9ef5e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T14:02:10.000Z",
+      "modified": "2026-12-07T14:02:10.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--603b048a-687f-53c3-9d9d-1a959ab2cae2",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -14554,6 +14587,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--7c2cb817-0dc9-5b93-8175-da6ff484dce8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d809c055-a31c-578e-a0ef-ed8ff4dfdebb",
+      "target_ref": "vulnerability--52e504cb-b1d1-54bb-89b0-9773692776b3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--7c8d2a90-fb36-5da0-a5c6-4bec6785aea6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -15272,7 +15316,7 @@
       "id": "relationship--84fb001c-b8cc-5dcd-9ac4-9550198cf542",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:46:18.000Z",
-      "modified": "2026-12-01T09:46:18.000Z",
+      "modified": "2026-12-07T14:04:42.000Z",
       "relationship_type": "uses",
       "source_ref": "report--3e36b401-3de3-5a29-abab-051a3bdd40c1",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
@@ -17036,6 +17080,17 @@
       "relationship_type": "has",
       "source_ref": "software--d857d6ec-5362-5f6a-b856-4c92829d5c44",
       "target_ref": "vulnerability--2506ea47-5dbf-5c66-a51f-96dcf6f0984f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--96110558-c2a7-5255-95eb-e145da91214b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5600ddaa-558c-50df-beef-475eadd7ae6c",
+      "target_ref": "vulnerability--d2aa43a3-ddab-5619-b765-21aaadb403cf"
     },
     {
       "type": "relationship",
@@ -19482,6 +19537,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--ac5d3f1a-c264-580c-abc6-62793fb93c5d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2fea5f79-6138-52c4-bee5-812ee0401284",
+      "target_ref": "vulnerability--d2aa43a3-ddab-5619-b765-21aaadb403cf"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--ac65519e-f17c-52e8-9a45-c1198576d447",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -19621,6 +19687,17 @@
       "relationship_type": "has",
       "source_ref": "software--ed44f9ac-c2aa-515a-a093-5953dc62cb6d",
       "target_ref": "vulnerability--5edb5583-0a07-52eb-a918-c5660dd61a9c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ad259057-51f3-55f6-b617-7438c530b4b3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--632b5f19-956a-5685-bcd7-b12b62afe91c",
+      "target_ref": "vulnerability--cd45a688-d1e9-551b-a60d-c87d2acd7bab"
     },
     {
       "type": "relationship",
@@ -23827,6 +23904,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--d72bbea0-ef22-51c1-967e-b246100a41d3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--47e5572d-72fb-589e-9cd4-fa73d674a295",
+      "target_ref": "vulnerability--f1ff9f8d-3654-52a8-aeb3-e842f4188d90"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--d73a27a2-0320-505f-9828-c52871f5b29b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -26870,6 +26958,17 @@
       "relationship_type": "has",
       "source_ref": "software--db8fa2a6-e77c-50f0-935a-e455b3039352",
       "target_ref": "vulnerability--587922e9-bdeb-5ab9-9b3f-7b4352158504"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f021174f-9c40-5212-bea2-ffc6e6dd46b2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T14:03:04.000Z",
+      "modified": "2026-12-07T14:03:04.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--bb73ce02-e520-5480-ba5c-322c15fbdda9",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -40265,7 +40364,7 @@
       "id": "report--3e36b401-3de3-5a29-abab-051a3bdd40c1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:46:18.000Z",
-      "modified": "2026-12-01T09:46:18.000Z",
+      "modified": "2026-12-07T14:04:42.000Z",
       "name": "FreeIPA: Privilege escalation to domain administrator (CVE-2026-107934)",
       "description": "## Overview\nA privilege escalation vulnerability exists in the FreeIPA project due to improper normalization of Kerberos principal names within the krbPrincipalMatch matching rule. The application fails to perform RFC 4517 insignificant-space normalization when enforcing uniqueness constraints, allowing a user who controls a service principal (such as an enrolled host) to create a principal whose names (krbCanonicalName, krbPrincipalName, or ipaKrbPrincipalAlias) differ from a protected name (e.g., admin@REALM) only by leading, trailing, or duplicated whitespace. While the system treats these as unique, the KDC, native LDAP attribute comparisons, and SASL-to-DN identity mappings treat the whitespace as insignificant and resolve the name to the privileged identity.\n\n## Impact\nSuccessful exploitation allows an attacker to obtain a Kerberos ticket for the impersonated identity, leading to full administrative access over the realm.\n\n## Recommendation\nNo mitigation is currently available that meets Red Hat Product Security's standards for usability, deployment, applicability, or stability.",
       "published": "2026-12-01T09:46:18.000Z",
@@ -40290,14 +40389,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107934"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-PIRATEMOO-CVE-2026-107934-NDAY-MOOIPA\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-01-freeipa-privilege-escalation-cve-2026-107934",
       "x_craftedsignal_event_id": "brief-2026-12-01-freeipa-privilege-escalation-cve-2026-107934",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-freeipa-privilege-escalation-cve-2026-107934/",
-      "x_craftedsignal_activity_at": "2026-12-01T09:46:18.000Z",
+      "x_craftedsignal_activity_at": "2026-12-07T14:04:42.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -48042,6 +48145,62 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--603b048a-687f-53c3-9d9d-1a959ab2cae2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T14:02:10.000Z",
+      "modified": "2026-12-07T14:02:10.000Z",
+      "name": "PraisonAI: Authentication bypass via unprefixed routes (CVE-2026-140348)",
+      "description": "## Overview\nPraisonAIUI (distributed as the 'aiui' package on PyPI) contains an authentication bypass vulnerability (CVE-2026-140348). The application's `AuthEnforcementMiddleware` only validates requests routed through the `/api/` prefix. Consequently, sensitive handlers such as `/agents`, `/teams`, `/sessions`, and `/run` are reachable without authentication when accessed through unprefixed paths. Attackers can leverage this flaw to read configurations, create sessions, and execute agents without credentials.\n\n## Impact\nUnauthenticated attackers can gain unauthorized access to internal application data and administrative functionality, including the execution of agents and management of user sessions.\n\n## Recommendation\n- Upgrade PraisonAIUI to version 0.3.155 or later immediately. This version introduces a deny-by-default guard to secure all routes.\n- If patching is not immediately feasible, restrict network access to the PraisonAIUI management interface to trusted segments only.",
+      "published": "2026-12-07T14:02:10.000Z",
+      "labels": [
+        "authentication-bypass",
+        "cve-2026-140348",
+        "praisonai"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2fea5f79-6138-52c4-bee5-812ee0401284",
+        "software--5600ddaa-558c-50df-beef-475eadd7ae6c",
+        "vulnerability--d2aa43a3-ddab-5619-b765-21aaadb403cf"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-praisonai-auth-bypass-cve-2026-140348",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-praisonai-auth-bypass-cve-2026-140348/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/MervinPraison/PraisonAI/security/advisories/GHSA-2v5m-57pq-r9j3"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140348"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=C21D5377-5B05-5731-9B95-8B5034DF193B\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-praisonai-auth-bypass-cve-2026-140348",
+      "x_craftedsignal_event_id": "brief-2026-12-07-praisonai-auth-bypass-cve-2026-140348",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-praisonai-auth-bypass-cve-2026-140348/",
+      "x_craftedsignal_activity_at": "2026-12-07T14:02:10.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.00904,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -56911,6 +57070,57 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--88a888a2-51cd-5949-af81-81fa2e995ac1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T14:02:52.000Z",
+      "modified": "2026-12-07T14:02:52.000Z",
+      "name": "Microsoft Entra: Reflected Cross-Site Scripting in Authentication Methods Portal (CVE-2026-109490)",
+      "description": "## Overview\n\nCVE-2026-109490 is a critical (CVSS 9.3) reflected cross-site scripting (XSS) vulnerability in the Microsoft Auth Methods Portal. The vulnerability originates from improper sanitization of the error_description OAuth parameter, which is reflected on the page without sufficient HTML encoding. This allows an attacker to craft malicious URLs that execute arbitrary JavaScript within the context of a victim's authenticated session.\n\n## Attack Chain\n\n1. The attacker crafts a URL embedding malicious JavaScript into the error_description parameter.\n2. The attacker delivers the malicious URL to the victim via a phishing campaign.\n3. The victim clicks the URL, causing the Auth Methods Portal to process the request.\n4. The portal renders the unsanitized error_description content directly in the browser.\n5. The browser executes the malicious JavaScript in the victim's authentication session context.\n6. The script triggers a fake credential prompt overlay or initiates session token exfiltration.\n\n## Impact\n\nSuccessful exploitation allows an attacker to execute arbitrary scripts in the victim's session, leading to potential account compromise through session token theft or the use of UI overlays to harvest user credentials.\n\n## Recommendation\n\nInventory exposure of the Microsoft Auth Methods Portal and monitor for suspicious requests containing encoded or script-based strings in the error_description parameter. As of the current advisory, formal remediation guidance is pending from the vendor; security teams should monitor official Microsoft security bulletins for patch availability.",
+      "published": "2026-12-07T14:02:52.000Z",
+      "labels": [
+        "cloud",
+        "cross-site-scripting",
+        "web-vulnerability"
+      ],
+      "object_refs": [
+        "attack-pattern--b904ac24-2b91-5953-b88c-2b09a819c39b",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--d809c055-a31c-578e-a0ef-ed8ff4dfdebb",
+        "vulnerability--52e504cb-b1d1-54bb-89b0-9773692776b3"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-microsoft-entra-xss-cve-2026-109490",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-microsoft-entra-xss-cve-2026-109490/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109490"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-CVEFORGE-CVE-2026-109490\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-microsoft-entra-xss-cve-2026-109490",
+      "x_craftedsignal_event_id": "brief-2026-12-07-microsoft-entra-xss-cve-2026-109490",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-microsoft-entra-xss-cve-2026-109490/",
+      "x_craftedsignal_activity_at": "2026-12-07T14:02:52.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.3,
+      "x_craftedsignal_epss_max": 0.01157,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--88ba118c-c7f7-595b-9c23-79c1e2cd2716",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T21:36:45.000Z",
@@ -59929,6 +60139,66 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--95d3c6a1-2c7d-52b9-894d-34f1523c015d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T14:02:32.000Z",
+      "modified": "2026-12-07T14:02:32.000Z",
+      "name": "Elementor Website Builder: Unauthenticated reflected cross-site scripting (CVE-2026-109883)",
+      "description": "## Overview\nElementor Website Builder versions 4.3.5 and earlier contain a reflected cross-site scripting (XSS) vulnerability (CVE-2026-109883). The flaw exists because the active-tab GET parameter is not properly sanitized before being reflected in the Edit with Elementor row action on WordPress admin pages. An unauthenticated attacker can craft a malicious link that, if opened by an authenticated administrator or editor, executes arbitrary JavaScript within their active session.\n\n## Impact\nSuccessful exploitation allows an attacker to execute arbitrary code within the context of an authenticated user's session. This could lead to administrative actions being performed on behalf of the victim, such as unauthorized plugin changes, site configuration modifications, or content injection.\n\n## Recommendation\n- Update the Elementor Website Builder plugin to version 4.3.6 or later immediately.\n- Implement strict input validation for all administrative entry points in WordPress.\n- Audit administrative activity logs for unusual requests to wp-admin/edit.php containing the active-tab parameter.",
+      "published": "2026-12-07T14:02:32.000Z",
+      "labels": [
+        "cve-2026-109883",
+        "web-application",
+        "wordpress",
+        "xss"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--47e5572d-72fb-589e-9cd4-fa73d674a295",
+        "vulnerability--f1ff9f8d-3654-52a8-aeb3-e842f4188d90"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-elementor-xss-cve-2026-109883",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-elementor-xss-cve-2026-109883/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109883"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://patchstack.com/database/wordpress/plugin/elementor/vulnerability/wordpress-elementor-website-builder-plugin-4-3-5-cross-site-scripting-xss-vulnerability-3"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-Z6UGL6U-ELEMENTOR-CVE-2026-109883-POC"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-Z6UGL6U-ELEMENTOR-CVE-2026-109883-POC\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-elementor-xss-cve-2026-109883",
+      "x_craftedsignal_event_id": "brief-2026-12-07-elementor-xss-cve-2026-109883",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-elementor-xss-cve-2026-109883/",
+      "x_craftedsignal_activity_at": "2026-12-07T14:02:32.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_epss_max": 0.00221,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -67358,6 +67628,62 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--bb73ce02-e520-5480-ba5c-322c15fbdda9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T14:03:04.000Z",
+      "modified": "2026-12-07T14:03:04.000Z",
+      "name": "Microsoft Profile Data Roaming Service: Authenticated Server-Side Request Forgery (CVE-2026-109480)",
+      "description": "## Overview\n\nCVE-2026-109480 is a critical SSRF vulnerability in the Microsoft Profile Data Roaming Service (PDRS). The profile synchronization endpoint accepts a user-supplied `source_url` parameter without proper allowlist validation (CWE-918). An authenticated user can abuse this to perform unauthorized requests to internal resources, including the Azure Instance Metadata Service (IMDS), internal APIs, or to read local system files using file:// URI schemes.\n\n## Impact\n\nSuccessful exploitation allows an authenticated attacker to bypass network boundaries, access sensitive internal metadata, interact with intranet services, or perform local file reads. This vulnerability carries a CVSS base score of 9.6.\n\n## Recommendation\n\nInventory all instances of the Microsoft Profile Data Roaming Service (PDRS) within your infrastructure. Currently, no specific remediation or patch release information is provided by the CVE record; monitor official Microsoft security advisories for updates or mitigation guidance regarding CVE-2026-109480.",
+      "published": "2026-12-07T14:03:04.000Z",
+      "labels": [
+        "cloud-security",
+        "cve",
+        "microsoft",
+        "ssrf"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--632b5f19-956a-5685-bcd7-b12b62afe91c",
+        "vulnerability--cd45a688-d1e9-551b-a60d-c87d2acd7bab"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-microsoft-pdrs-ssrf-cve-2026-109480",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-microsoft-pdrs-ssrf-cve-2026-109480/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-109480"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-CVEFORGE-CVE-2026-109480"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-CVEFORGE-CVE-2026-109480\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-microsoft-pdrs-ssrf-cve-2026-109480",
+      "x_craftedsignal_event_id": "brief-2026-12-07-microsoft-pdrs-ssrf-cve-2026-109480",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-microsoft-pdrs-ssrf-cve-2026-109480/",
+      "x_craftedsignal_activity_at": "2026-12-07T14:03:04.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.6,
+      "x_craftedsignal_epss_max": 0.01071,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -84326,6 +84652,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--2fea5f79-6138-52c4-bee5-812ee0401284",
+      "name": "PraisonAI (\u003c= 0.3.154)",
+      "vendor": "MervinPraison"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--300151fb-13e1-51fd-93b5-19b5f0bd36ea",
       "name": "Spring Boot (\u003c 2.7.36)",
       "vendor": "Spring"
@@ -85114,6 +85447,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--47e5572d-72fb-589e-9cd4-fa73d674a295",
+      "name": "Elementor Website Builder (\u003c= 4.3.5)",
+      "vendor": "Elementor"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--47e7240b-daba-537d-95c1-ebd8a5c119ae",
       "name": "Kubio AI Page Builder (\u003c= 2.5.1)"
     },
@@ -85725,6 +86065,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--5600ddaa-558c-50df-beef-475eadd7ae6c",
+      "name": "PraisonAIUI (\u003c= 0.3.154)",
+      "vendor": "MervinPraison"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--5606b6d4-c05d-5760-8333-9e7351a5e431",
       "name": "Linux Kernel (6.15)",
       "vendor": "Linux"
@@ -86275,6 +86622,13 @@
       "id": "software--6225de76-b5db-5bb2-afdc-0db50145a0cb",
       "name": "Wren:AM (\u003c 15.3.1)",
       "vendor": "Wren Security"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--632b5f19-956a-5685-bcd7-b12b62afe91c",
+      "name": "Profile Data Roaming Service (PDRS)",
+      "vendor": "Microsoft"
     },
     {
       "type": "software",
@@ -90789,6 +91143,13 @@
       "id": "software--d7e6e0ca-7ade-5e3f-8f1c-376bffd5a43c",
       "name": "Linux kernel (\u003e= 5.15)",
       "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--d809c055-a31c-578e-a0ef-ed8ff4dfdebb",
+      "name": "Microsoft Entra (Auth Methods Portal)",
+      "vendor": "Microsoft"
     },
     {
       "type": "software",
@@ -98614,6 +98975,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-139861",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139861"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--52e504cb-b1d1-54bb-89b0-9773692776b3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-109490",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-109490",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109490"
         }
       ]
     },
@@ -108892,6 +109269,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--d2aa43a3-ddab-5619-b765-21aaadb403cf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-140348",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-140348",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140348"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--d2afaa68-f50e-5d50-9a30-a9f9041ed509",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -111270,6 +111663,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-137286",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137286"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f1ff9f8d-3654-52a8-aeb3-e842f4188d90",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-109883",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-109883",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109883"
         }
       ]
     },
