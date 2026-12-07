@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--979c64b9-224f-59bd-9055-606812820f96",
+  "id": "bundle--203bead8-56fc-5f53-8486-1417622680bb",
   "objects": [
     {
       "type": "attack-pattern",
@@ -13592,6 +13592,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--76fe1dde-2772-59b1-820b-81026967f64c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--245ffe38-d2f6-5c30-94ac-b3e0371c8da5",
+      "target_ref": "vulnerability--5ed5d3f0-85ea-5783-8eea-bedd1580a419"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--770a1ac8-1692-5f80-a86d-bf534ad29578",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -23708,6 +23719,17 @@
       "relationship_type": "has",
       "source_ref": "software--e240b3a4-38d5-54fe-94be-86d213fa652a",
       "target_ref": "vulnerability--28ed15a6-b93b-59cb-bd2e-4ab179aef6bc"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--da3c1829-cc86-56cb-966b-8d33ada6fe6c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T05:46:33.000Z",
+      "modified": "2026-12-07T05:46:33.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--2ea394b7-18c2-5c7f-97d5-c9c1201e5004",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -36351,6 +36373,54 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2ea394b7-18c2-5c7f-97d5-c9c1201e5004",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T05:46:33.000Z",
+      "modified": "2026-12-07T05:46:33.000Z",
+      "name": "itsourcecode Restaurant Management System: SQL injection (CVE-2026-145863)",
+      "description": "## Overview\nA security flaw has been discovered in itsourcecode Restaurant Management System 1.0. The affected element is an unknown function of the file admin/event_save.php of the component Admin Panel. Performing a manipulation of the argument 'what' results in SQL injection.\n\n## Impact\nRemote exploitation of the attack is possible. The exploit has been released to the public and may be used for attacks.\n\n## Recommendation\nNo official remediation information is currently provided by the vendor.",
+      "published": "2026-12-07T05:46:33.000Z",
+      "labels": [
+        "sql-injection"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--245ffe38-d2f6-5c30-94ac-b3e0371c8da5",
+        "vulnerability--5ed5d3f0-85ea-5783-8eea-bedd1580a419"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-restaurant-management-system-sql-injection-cve-2026-145863",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-restaurant-management-system-sql-injection-cve-2026-145863/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145863"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145863"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-restaurant-management-system-sql-injection-cve-2026-145863",
+      "x_craftedsignal_event_id": "brief-2026-12-07-restaurant-management-system-sql-injection-cve-2026-145863",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-restaurant-management-system-sql-injection-cve-2026-145863/",
+      "x_craftedsignal_activity_at": "2026-12-07T05:46:33.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -81877,6 +81947,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--245ffe38-d2f6-5c30-94ac-b3e0371c8da5",
+      "name": "Restaurant Management System (= 1.0)",
+      "vendor": "itsourcecode"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--2477ba0c-927d-5943-ba44-1bf7becef389",
       "name": "lvm_read (\u003c 2.0)",
       "vendor": "ladisk"
@@ -96911,6 +96988,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-141087",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141087"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--5ed5d3f0-85ea-5783-8eea-bedd1580a419",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-145863",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-145863",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145863"
         }
       ]
     },
