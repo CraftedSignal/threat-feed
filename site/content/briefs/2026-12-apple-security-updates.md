@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 6
-activity_at: "2026-12-07T14:41:12Z"
+revision: 7
+activity_at: "2026-12-07T14:44:09Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -67,6 +67,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-113961
+  - revision: 7
+    at: "2026-12-07T14:44:09Z"
+    checksum: sha256:05a927d6146731f8252a02278381db566056155328bcb804ae42de1e56d301bb
+    summary: added CVE-2026-113961
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-113961
 title: Apple Security Updates - December 2026
@@ -196,19 +204,20 @@ updates:
 
 ## Overview
 
-This roundup covers 7 Apple security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
+This roundup covers 8 Apple security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
-| [CVE-2026-113954](#cve-2026-113954) | iOS | High | 7.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113954) (authoritative) |
+| [CVE-2026-113954](#cve-2026-113954) | iOS | High | 7.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113954) (authoritative) |
 | [CVE-2026-112465](#cve-2026-112465) | iPadOS (< 27.2) | High | 7.5 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112465) (authoritative) |
-| [CVE-2026-112603](#cve-2026-112603) | Xcode (< 27.2) | High | 7.8 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112603) (authoritative) |
-| [CVE-2026-113953](#cve-2026-113953) | iOS (< 27.2) | High | 7.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113953) (authoritative) |
-| [CVE-2026-114025](#cve-2026-114025) | iPadOS (< 26.7.2, < 27.2) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-114025) (authoritative) |
-| [CVE-2026-113969](#cve-2026-113969) | HomeView Software (< 27.2) | High | 7.5 | 0.95% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113969) (authoritative) |
+| [CVE-2026-112603](#cve-2026-112603) | Xcode (< 27.2) | High | 7.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112603) (authoritative) |
+| [CVE-2026-113953](#cve-2026-113953) | iOS (< 27.2) | High | 7.8 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113953) (authoritative) |
+| [CVE-2026-114025](#cve-2026-114025) | iPadOS (< 26.7.2, < 27.2) | High | 7.8 | 0.29% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-114025) (authoritative) |
+| [CVE-2026-113969](#cve-2026-113969) | HomeView Software (< 27.2) | High | 7.5 | 0.89% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113969) (authoritative) |
 | [CVE-2026-113970](#cve-2026-113970) | n/a | High | 8.8 | 0.59% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113970) (authoritative) |
+| [CVE-2026-113961](#cve-2026-113961) | n/a | High | 7.5 | 0.88% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113961) (authoritative) |
 
 
 ## By product
@@ -299,3 +308,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-113969
 A use-after-free vulnerability in various Apple software products allows a local attacker within Bluetooth range to corrupt process memory. This could potentially lead to arbitrary code execution or system instability. Users should update to the patched versions specified by Apple to mitigate this risk.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-113970
+
+## CVE-2026-113961
+
+CVE-2026-113961 is an authorization vulnerability in Apple software, including HomeView, iOS, iPadOS, macOS, visionOS, and watchOS. The vulnerability allows a remote attacker to bypass authorization mechanisms to join an iMessage group chat and intercept sensitive messages.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-113961
