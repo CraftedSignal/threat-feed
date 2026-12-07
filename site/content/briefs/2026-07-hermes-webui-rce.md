@@ -1,13 +1,39 @@
 ---
+brief_id: brief-2026-07-hermes-webui-rce
+event_id: brief-2026-07-hermes-webui-rce
+revision: 2
+activity_at: "2026-12-07T19:34:42Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-07T19:34:42Z"
+    checksum: sha256:15787371b92eb736f83cb283f20fa304a6aa21e6836eca97f2f558114cb856a9
+    summary: poc_available
+    changed_fields:
+      - cve_verification
+      - cves
+      - has_poc
+      - lastmod
+      - poc_references
+      - priority_signals
+      - references
+      - updates
+    source_urls:
+      - https://sploitus.com/exploit?id=1C02B6B1-19EE-5518-8F0B-73956C2E8888&utm_source=rss&utm_medium=rss
 title: Critical RCE Vulnerability in Hermes WebUI (CVE-2026-58123)
 slug: 2026-07-hermes-webui-rce
 description: An unauthenticated remote code execution vulnerability, CVE-2026-58123, exists in Hermes WebUI versions prior to 0.51.788, allowing remote attackers to execute arbitrary shell commands by accessing exposed terminal API endpoints without credentials, leading to full command execution as the server process user.
 date: "2026-07-09T22:19:47Z"
+lastmod: "2026-12-07T19:33:34Z"
 type: advisory
 types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
+has_poc: true
+poc_references:
+  - https://sploitus.com/exploit?id=1C02B6B1-19EE-5518-8F0B-73956C2E8888&utm_source=rss&utm_medium=rss
 tags:
   - cve
   - rce
@@ -29,11 +55,18 @@ mitre_ttps:
     technique_name: Command and Scripting Interpreter
     evidence: Attackers can [...] write arbitrary commands through the terminal input endpoint to achieve full command execution as the server process user.
     confidence_band: high
+cve_verification:
+  CVE-2026-58123:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-07T19:33:34.619358162Z
 cves:
   - id: CVE-2026-58123
     cvss: 9.8
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-58123
+  - https://sploitus.com/exploit?id=1C02B6B1-19EE-5518-8F0B-73956C2E8888&utm_source=rss&utm_medium=rss
 rules:
   - title: Detects CVE-2026-58123 Exploitation - Hermes WebUI Unauthenticated RCE
     description: Detects CVE-2026-58123 exploitation attempts targeting Hermes WebUI by identifying suspicious HTTP requests to terminal API endpoints containing common shell command injection characters.
@@ -48,7 +81,17 @@ rules:
     data_sources:
       - webserver
 rules_count: 1
+updates:
+  - at: "2026-12-07T19:33:34Z"
+    level: L2
+    summary: poc_available
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=1C02B6B1-19EE-5518-8F0B-73956C2E8888&utm_source=rss&utm_medium=rss
 ---
+
+## Overview
 
 CVE-2026-58123 is a critical unauthenticated remote code execution (RCE) vulnerability affecting Hermes WebUI versions before 0.51.788. Published on July 9, 2026, this flaw allows any remote attacker to execute arbitrary shell commands on the underlying server. Attackers can leverage this by directly accessing embedded terminal API endpoints that are exposed without proper authentication. The exploitation involves a sequence of four unauthenticated HTTP requests: establishing a session, attaching a pseudo-terminal (PTY) shell, and subsequently writing arbitrary commands to the terminal input endpoint. This grants the attacker full command execution privileges under the context of the server process user, posing a severe risk of system compromise, data exfiltration, or further network penetration.
 

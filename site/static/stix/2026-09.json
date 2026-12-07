@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--9b329dd5-c343-5cce-96f3-4f6850fad45e",
+  "id": "bundle--006b229e-0a45-54e8-990e-7a9c1391565d",
   "objects": [
     {
       "type": "attack-pattern",
@@ -17297,17 +17297,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--676025de-0f7e-58f6-9c40-355d919cc757",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--72fe441e-5344-5cba-aa51-ab354a73f316",
-      "target_ref": "vulnerability--5c287978-6145-57f0-af7c-13b8ea389eb9"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--6765ea69-cbe0-52ba-b4d2-a615cbf7fd6f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -33698,17 +33687,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--e53fef8c-0d0c-59c4-8787-5216a9bc8ce5",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-08T19:34:58.000Z",
-      "modified": "2026-09-08T19:34:58.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--390a7dbf-9a06-549b-aff2-7a5aac8b818b",
-      "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--e571b737-212d-5762-8339-d8d17c88385f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T19:09:19.000Z",
@@ -47849,53 +47827,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--390a7dbf-9a06-549b-aff2-7a5aac8b818b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-08T19:34:58.000Z",
-      "modified": "2026-09-08T19:34:58.000Z",
-      "name": "Denial of Service Vulnerability in libtpms",
-      "description": "## Overview\n\nA vulnerability has been identified in libtpms, a library providing software emulation of a Trusted Platform Module (TPM). The flaw, tracked as CVE-2024-0230, allows an unauthenticated attacker located on an adjacent network to cause a denial of service (DoS) condition. This vulnerability is triggered by improper processing of specific requests sent to the library, which can lead to system instability or service disruption for applications relying on libtpms for TPM functionality. Because the attack requires access to an adjacent network, the impact is primarily relevant to hypervisors, virtualization hosts, or container environments utilizing emulated TPMs where network segmentation might be bypassed or misconfigured. Organizations using virtualization stacks that incorporate libtpms should prioritize evaluating their exposure and applying updates provided by their distribution or vendor.\n\n## Impact\n\nThe vulnerability impacts the availability of systems and services that depend on libtpms. A successful exploit results in a denial of service, forcing a restart or crash of the affected TPM-reliant component. This is particularly concerning for cloud infrastructure providers or high-density virtualization environments where a single host service failure could disrupt multiple hosted workloads.\n\n## Recommendation\n\n- Monitor virtualization host logs for unexpected service restarts of TPM-related processes.\n- Apply the latest security updates for libtpms provided by your Linux distribution maintainer to address CVE-2024-0230.\n- Review network segmentation policies to ensure that management interfaces or virtualization backends are not exposed to untrusted adjacent network segments.\n",
-      "published": "2026-09-08T19:34:58.000Z",
-      "labels": [
-        "denial-of-service",
-        "virtualization",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--72fe441e-5344-5cba-aa51-ab354a73f316",
-        "vulnerability--5c287978-6145-57f0-af7c-13b8ea389eb9"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-08-libtpms-dos",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-libtpms-dos/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3216"
-        }
-      ],
-      "confidence": 40,
-      "x_craftedsignal_brief_id": "brief-2026-09-08-libtpms-dos",
-      "x_craftedsignal_event_id": "brief-2026-09-08-libtpms-dos",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-libtpms-dos/",
-      "x_craftedsignal_activity_at": "2026-09-08T19:34:58.000Z",
-      "x_craftedsignal_severity": "low",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 2.4,
-      "x_craftedsignal_epss_max": 0.01223,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -92776,13 +92707,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--72fe441e-5344-5cba-aa51-ab354a73f316",
-      "name": "libtpms",
-      "vendor": "IBM"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--73596acd-2d54-59b5-b2fd-ca3ec0cd6fc4",
       "name": "Post Views Stats Counter (\u003c= 1.1.7)",
       "vendor": "WordPress"
@@ -103611,22 +103535,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-92782",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92782"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--5c287978-6145-57f0-af7c-13b8ea389eb9",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2024-0230",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2024-0230",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-0230"
         }
       ]
     },

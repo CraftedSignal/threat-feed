@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--45af1b94-1952-5e1e-b4df-ff23d6bff012",
+  "id": "bundle--a73a770b-9b47-5095-be7c-23607aeabf09",
   "objects": [
     {
       "type": "attack-pattern",
@@ -7116,6 +7116,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--32ddad03-b1b6-592e-b69b-67ec5c438ab3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T19:34:07.000Z",
+      "modified": "2026-12-07T19:34:07.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--596fed10-52f0-56ae-a6fa-e06033cc70f3",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--32f96da2-f034-574e-98a2-aee1c158d847",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-06T01:34:21.000Z",
@@ -13276,6 +13287,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6a412d5b-d945-5868-949a-219f54d8cbb6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--396549cf-3169-506c-9ddf-31af817b0bda",
+      "target_ref": "vulnerability--6527dd93-7c22-55e9-85b4-1e90f4ad4301"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--6a4f97e5-d0bb-54d6-aa02-809a045853fe",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -17302,6 +17324,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--90f7d06e-59de-5f09-a376-e4efb173b031",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e47575ed-41b0-5a85-94c1-d6bc9e645e5f",
+      "target_ref": "vulnerability--5ce41f92-c622-5247-a0c7-6f7fb270ef10"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--90fb9d6a-f08c-5cba-89a3-4ef5ce27677f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -19887,6 +19920,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a70cd7f2-9cb2-5eaa-8bee-379e93a564a3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e47575ed-41b0-5a85-94c1-d6bc9e645e5f",
+      "target_ref": "vulnerability--47ba5a57-ff45-50a4-b50b-ae459e2145ab"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a712b23b-93c9-5f02-8461-5b9ca4d8d3d4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T07:31:46.000Z",
@@ -20213,6 +20257,17 @@
       "relationship_type": "has",
       "source_ref": "software--2203308c-74bc-5974-af52-0023337a2718",
       "target_ref": "vulnerability--4b121f03-31ac-53df-bf24-1ba56086c2e4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--aa0d3f7a-0d59-5bf9-b2ea-53a41c418bc1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T19:34:07.000Z",
+      "modified": "2026-12-07T19:34:07.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--596fed10-52f0-56ae-a6fa-e06033cc70f3",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -23546,6 +23601,17 @@
       "relationship_type": "uses",
       "source_ref": "report--dc536ecb-5978-5b25-8034-f563b378cd24",
       "target_ref": "attack-pattern--80d9a00f-f83e-56c4-ba06-1abdbfa337ae"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c7c98eea-56f6-56fc-94b8-cff60695594d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T19:33:49.000Z",
+      "modified": "2026-12-07T19:33:49.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--0c27dd9e-d8cb-500f-998b-bce5b54222af",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -32353,6 +32419,59 @@
       },
       "x_craftedsignal_epss_max": 0.00733,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0c27dd9e-d8cb-500f-998b-bce5b54222af",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T19:33:49.000Z",
+      "modified": "2026-12-07T19:33:49.000Z",
+      "name": "GeoNetwork: Remote code execution via Saxon XSLT processor (CVE-2026-58400)",
+      "description": "## Overview\nGeoNetwork, a catalog application for managing spatially referenced resources, is vulnerable to remote code execution (CVE-2026-58400). The Saxon XSLT processor used to render formatters is configured without secure processing (`FEATURE_SECURE_PROCESSING`) and without disabling Java extension functions (`ALLOW_EXTERNAL_FUNCTIONS`). This enables an attacker with sufficient privileges to upload a formatter to deliver a `.xsl` file containing Java extension calls that execute arbitrary OS commands with the privileges of the GeoNetwork process.\n\n## Attack Chain\nAn attacker with privileges to upload a formatter can upload a malicious `.xsl` file. By loading this stylesheet, the application triggers the execution of `java.lang.Runtime.exec()` or `java.lang.ProcessBuilder`, resulting in arbitrary command execution on the host system.\n\n## Impact\nSuccessful exploitation allows arbitrary command execution with the privileges of the GeoNetwork process user. The vulnerability is assigned a CVSS v3.1 base score of 9.1 (Critical).\n\n## Recommendation\nUpdate GeoNetwork to version 4.4.12 or 4.2.17 or later to address this vulnerability.",
+      "published": "2026-12-07T19:33:49.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--e47575ed-41b0-5a85-94c1-d6bc9e645e5f",
+        "vulnerability--47ba5a57-ff45-50a4-b50b-ae459e2145ab",
+        "vulnerability--5ce41f92-c622-5247-a0c7-6f7fb270ef10"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-geonetwork-rce",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-geonetwork-rce/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-58400"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/geonetwork/core-geonetwork/security/advisories/GHSA-mh22-prqr-vf42"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/geonetwork/core-geonetwork/security/advisories/GHSA-x898-729x-cc3r"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=E78A0704-412D-50FD-85FE-19C55ADA1929\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-geonetwork-rce",
+      "x_craftedsignal_event_id": "brief-2026-12-07-geonetwork-rce",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-geonetwork-rce/",
+      "x_craftedsignal_activity_at": "2026-12-07T19:33:49.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -48760,6 +48879,53 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--596fed10-52f0-56ae-a6fa-e06033cc70f3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T19:34:07.000Z",
+      "modified": "2026-12-07T19:34:07.000Z",
+      "name": "NASA Trick Simulation Environment: Arbitrary code execution (CVE-2026-141353)",
+      "description": "## Overview\nNASA Trick Simulation Environment versions prior to 25.1.0 enable the 'variable server' function by default without authentication or IP allowlisting. \n\n## Attack Chain\nA remote, unauthenticated attacker who establishes a connection to a simulation with the variable server enabled can execute arbitrary python commands on the simulation host.\n\n## Impact\nSuccessful exploitation allows an unauthenticated attacker to execute arbitrary python commands on the host as the user who initiated the simulation.\n\n## Recommendation\nUpgrade to version 25.1.0 or later to remediate this vulnerability.",
+      "published": "2026-12-07T19:34:07.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--396549cf-3169-506c-9ddf-31af817b0bda",
+        "vulnerability--6527dd93-7c22-55e9-85b4-1e90f4ad4301"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-nasa-trick-simulation-cve-2026-141353",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-nasa-trick-simulation-cve-2026-141353/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141353"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/IT/white/2026/va-26-335-01.json"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-nasa-trick-simulation-cve-2026-141353",
+      "x_craftedsignal_event_id": "brief-2026-12-07-nasa-trick-simulation-cve-2026-141353",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-nasa-trick-simulation-cve-2026-141353/",
+      "x_craftedsignal_activity_at": "2026-12-07T19:34:07.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.01376,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -89636,6 +89802,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--396549cf-3169-506c-9ddf-31af817b0bda",
+      "name": "Trick Simulation Environment (\u003c 25.1.0)",
+      "vendor": "NASA"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--39afb1d3-1eeb-57cb-9f35-b947eda7e61a",
       "name": "Zephyr (\u003e= 3.5.0, \u003c 4.3.2)",
       "vendor": "Zephyr Project"
@@ -96651,6 +96824,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--e47575ed-41b0-5a85-94c1-d6bc9e645e5f",
+      "name": "core-geonetwork",
+      "vendor": "geonetwork"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--e4865661-84cf-583c-9de9-c80918546fca",
       "name": "gremlin-server (3.8.0 through 3.8.2)",
       "vendor": "Apache"
@@ -103463,6 +103643,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--47ba5a57-ff45-50a4-b50b-ae459e2145ab",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-58400",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-58400",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58400"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--47d08eb3-6983-560b-ad65-cb7055f6492b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -105159,6 +105355,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--5ce41f92-c622-5247-a0c7-6f7fb270ef10",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-63219",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-63219",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63219"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--5d525076-3b2c-54ea-9d07-b3045c6b5da1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -105921,6 +106133,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-102132",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102132"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--6527dd93-7c22-55e9-85b4-1e90f4ad4301",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-141353",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-141353",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141353"
         }
       ]
     },
