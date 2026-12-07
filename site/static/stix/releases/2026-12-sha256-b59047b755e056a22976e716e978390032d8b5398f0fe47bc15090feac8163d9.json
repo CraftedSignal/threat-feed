@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--043a1208-c852-51d1-8526-a24022170784",
+  "id": "bundle--14aab37a-8bda-5f7a-9837-028ba6532370",
   "objects": [
     {
       "type": "attack-pattern",
@@ -11424,6 +11424,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--5ca6d67c-c7e9-552a-8d04-6c8d6542bed6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--1af8505a-0f9f-593e-b36b-3fd4c00df3dd",
+      "target_ref": "vulnerability--57179035-554c-5b9d-9c4c-7b719623c9b2"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5cb4ca3c-8a91-5ccc-a822-71fb61c5ff35",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -16645,6 +16656,17 @@
       "relationship_type": "has",
       "source_ref": "software--8cb26b87-3e56-53ef-b2b5-1aeec97fc99e",
       "target_ref": "vulnerability--148fb063-ff28-596e-9b20-058cfb764db6"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8e3880bc-1b89-5fc0-abd0-442a60db4c34",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--22c291eb-2652-54a9-a08a-50963082c783",
+      "target_ref": "vulnerability--048c55a5-862b-5ec0-b095-56e6e5ef73d1"
     },
     {
       "type": "relationship",
@@ -22490,6 +22512,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c29d214a-e1d8-55e7-871d-56acb0d81d26",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--71515764-f11d-5c30-ae13-6460c2fb5f83",
+      "target_ref": "vulnerability--57179035-554c-5b9d-9c4c-7b719623c9b2"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c2a4d5c9-f7c7-5546-bf14-a1168f079f80",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T12:48:41.000Z",
@@ -25698,6 +25731,17 @@
       "relationship_type": "has",
       "source_ref": "software--9d1db937-2a2f-52ca-8e6d-786e6ad8f16e",
       "target_ref": "vulnerability--c20ace83-0eba-51b7-8fbd-72e5f3b2e80f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e0784d9c-23e3-58ed-ab7a-804dd21d4c00",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--27c7861c-2254-5c2c-adf7-7feb8d7ed3dc",
+      "target_ref": "vulnerability--df4a8014-1ba1-5407-94a0-df83d6086ae5"
     },
     {
       "type": "relationship",
@@ -40680,6 +40724,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--39776a00-21bd-5a2b-acbe-7fbfef7b5d9c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T15:41:27.000Z",
+      "modified": "2026-12-07T15:41:27.000Z",
+      "name": "Buggregator Trap: Cross-site WebSocket hijacking (CVE-2026-146578)",
+      "description": "## Overview\nBuggregator Trap before 1.26.0 contains a cross-site WebSocket hijacking vulnerability. The trap --ui WebSocket server accepts handshakes from any origin without a token.\n\n## Attack Chain\nMalicious websites visited by a developer can call the get:api/events, delete:api/events and pin RPC methods on the trap --ui WebSocket server.\n\n## Impact\nAttackers can read, subscribe to, and delete captured events, potentially exposing cookies, API keys, emails, and Xdebug sessions.\n\n## Recommendation\nUpgrade to 1.26.0 or later.",
+      "published": "2026-12-07T15:41:27.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--27c7861c-2254-5c2c-adf7-7feb8d7ed3dc",
+        "vulnerability--df4a8014-1ba1-5407-94a0-df83d6086ae5"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-buggregator-trap-cve-2026-146578",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-buggregator-trap-cve-2026-146578/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-146578"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146578"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-buggregator-trap-cve-2026-146578",
+      "x_craftedsignal_event_id": "brief-2026-12-07-buggregator-trap-cve-2026-146578",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-buggregator-trap-cve-2026-146578/",
+      "x_craftedsignal_activity_at": "2026-12-07T15:41:27.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--397ad8db-d885-5da7-9297-8cd1ef771208",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T21:38:11.000Z",
@@ -45473,6 +45561,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--4f393494-6428-5524-84f3-6cbcf714c92b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T15:43:01.000Z",
+      "modified": "2026-12-07T15:43:01.000Z",
+      "name": "SuperTokens supertokens-golang: Apple OAuth open redirect vulnerability (CVE-2026-146636)",
+      "description": "## Overview\nsupertokens-golang before 0.26.1 contains an open redirect vulnerability in the appleRedirectHandlerPOST function due to an unsigned state parameter.\n\n## Attack Chain\nAn unauthenticated attacker can send victims crafted Apple sign-in links where the frontendRedirectURI is manipulated to forward the authorization code and id_token. The attacker can then redeem these credentials at the /auth/signinup endpoint to hijack user accounts.\n\n## Impact\nThis vulnerability allows unauthenticated attackers to steal OAuth credentials, which can lead to account hijacking.\n\n## Recommendation\nUpgrade the supertokens-golang library to version 0.26.1 or later.",
+      "published": "2026-12-07T15:43:01.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--22c291eb-2652-54a9-a08a-50963082c783",
+        "vulnerability--048c55a5-862b-5ec0-b095-56e6e5ef73d1"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-supertokens-golang-open-redirect-cve-2026-146636",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-supertokens-golang-open-redirect-cve-2026-146636/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-146636"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146636"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-supertokens-golang-open-redirect-cve-2026-146636",
+      "x_craftedsignal_event_id": "brief-2026-12-07-supertokens-golang-open-redirect-cve-2026-146636",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-supertokens-golang-open-redirect-cve-2026-146636/",
+      "x_craftedsignal_activity_at": "2026-12-07T15:43:01.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--4f5bbc91-0306-5eb8-a5d3-b705676a310c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-06T01:40:03.000Z",
@@ -46097,6 +46229,54 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--52a0e499-fe95-5429-a635-b9073688969a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T15:47:34.000Z",
+      "modified": "2026-12-07T15:47:34.000Z",
+      "name": "Labstack Echo: Static middleware double-unescape path traversal (CVE-2026-118655)",
+      "description": "## Overview\nEcho, a Go web framework, contains a vulnerability where the `middleware.Static` component unconditionally calls `url.PathUnescape()` on paths already decoded by the Go `net/http` package. This leads to double-unescaping, which can reconstruct path traversal sequences from double-encoded input (e.g., `%252F`).\n\n## Impact\nMaintainer analysis stated that reading files outside the configured root could not be reproduced. The confirmed impact is that a double-encoded slash (`%252F`) can reach a file under a guarded route when the static middleware is registered globally.\n\n## Recommendation\nUpgrade to version 4.15.3 (for the v4 branch) or 5.2.0 (for the v5 branch) to address the vulnerability. If immediate patching is not possible, keep files that require protection outside the static middleware's configured root directory.",
+      "published": "2026-12-07T15:47:34.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1af8505a-0f9f-593e-b36b-3fd4c00df3dd",
+        "software--71515764-f11d-5c30-ae13-6460c2fb5f83",
+        "vulnerability--57179035-554c-5b9d-9c4c-7b719623c9b2"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-echo-static-middleware-traversal-cve-2026-118655",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-echo-static-middleware-traversal-cve-2026-118655/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-118655"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/labstack/echo/security/advisories/GHSA-xwq5-6cqp-vx96"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118655"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-echo-static-middleware-traversal-cve-2026-118655",
+      "x_craftedsignal_event_id": "brief-2026-12-07-echo-static-middleware-traversal-cve-2026-118655",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-echo-static-middleware-traversal-cve-2026-118655/",
+      "x_craftedsignal_activity_at": "2026-12-07T15:47:34.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -86384,6 +86564,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--1af8505a-0f9f-593e-b36b-3fd4c00df3dd",
+      "name": "echo v5 (\u003e= 5.0.0, \u003c 5.2.0)",
+      "vendor": "labstack"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--1b0af390-c3f8-55fd-9e93-9fddc6c52b97",
       "name": "Honor 9i Firmware (\u003c 9.1.0.130(c00e112r2p10t8))"
     },
@@ -86934,6 +87121,13 @@
       "id": "software--2799fcfa-0e12-531e-941b-03e45d170b75",
       "name": "PostGIS (\u003c 3.7.0)",
       "vendor": "PostGIS"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--27c7861c-2254-5c2c-adf7-7feb8d7ed3dc",
+      "name": "trap (\u003c 1.26.0)",
+      "vendor": "buggregator"
     },
     {
       "type": "software",
@@ -89751,6 +89945,13 @@
       "id": "software--70b551f5-9ee6-55ab-a220-d5a71d62fbae",
       "name": "tools.jackson.dataformat:jackson-dataformat-protobuf",
       "vendor": "FasterXML"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--71515764-f11d-5c30-ae13-6460c2fb5f83",
+      "name": "echo v4 (\u003c 4.15.3)",
+      "vendor": "labstack"
     },
     {
       "type": "software",
@@ -95808,6 +96009,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-141997",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141997"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--048c55a5-862b-5ec0-b095-56e6e5ef73d1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-146636",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-146636",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146636"
         }
       ]
     },
@@ -102288,6 +102505,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-141547",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141547"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--57179035-554c-5b9d-9c4c-7b719623c9b2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-118655",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-118655",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118655"
         }
       ]
     },
@@ -113488,6 +113721,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-102121",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102121"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--df4a8014-1ba1-5407-94a0-df83d6086ae5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-146578",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-146578",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146578"
         }
       ]
     },
