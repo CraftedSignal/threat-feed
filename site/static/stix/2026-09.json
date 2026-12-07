@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b001cdc6-62e2-5e95-ac88-91ade6ccf22d",
+  "id": "bundle--b3e84557-8c6b-5eb2-a1e6-c24417cfd28c",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1759,22 +1759,6 @@
           "source_name": "mitre-attack",
           "external_id": "T1569",
           "url": "https://attack.mitre.org/techniques/T1569"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--aa4a3022-19bc-57a4-b7ca-78b6316d10ac",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Stage Capabilities",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1608",
-          "url": "https://attack.mitre.org/techniques/T1608"
         }
       ]
     },
@@ -10709,17 +10693,6 @@
       "relationship_type": "uses",
       "source_ref": "report--bb61e23f-8246-50cc-81fa-50efd329b1bc",
       "target_ref": "attack-pattern--4c3e7380-a536-599a-8a1e-e402b95df8d6"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--3094b007-4c26-5a77-9155-b224debce587",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-08T07:31:36.000Z",
-      "modified": "2026-09-08T07:31:36.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--06d52b8d-cea3-504e-bfad-1b8a0e025e42",
-      "target_ref": "attack-pattern--aa4a3022-19bc-57a4-b7ca-78b6316d10ac"
     },
     {
       "type": "relationship",
@@ -30854,17 +30827,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--cc318919-5e45-5f79-b368-24ecd4be21c9",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-08T07:31:52.000Z",
-      "modified": "2026-09-08T07:31:52.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--c87db636-b625-5490-a643-14fd5855d7e4",
-      "target_ref": "attack-pattern--df700e48-7d2c-59e3-b11f-85d870ac4a51"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--cc4138ca-8223-5ded-b017-62cbd79da0c2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T19:10:59.000Z",
@@ -31796,17 +31758,6 @@
       "relationship_type": "uses",
       "source_ref": "report--68d8f742-b8df-530a-a28e-51f66bdf0241",
       "target_ref": "attack-pattern--59f348cb-9ef6-5341-9b2e-325eadda7b79"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--d3ecd277-cd5b-5ee8-9485-fcc4affbb10c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-08T07:31:45.000Z",
-      "modified": "2026-09-08T07:31:45.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--e76baaea-6668-58fd-b4d2-4071fcb31432",
-      "target_ref": "attack-pattern--c70a2e65-c065-55f2-9e9e-0ff6d591826b"
     },
     {
       "type": "relationship",
@@ -39197,63 +39148,6 @@
       "x_craftedsignal_cvss_max": 9.8,
       "x_craftedsignal_epss_max": 0.0461,
       "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--06d52b8d-cea3-504e-bfad-1b8a0e025e42",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-08T07:31:36.000Z",
-      "modified": "2026-09-08T07:31:36.000Z",
-      "name": "Abuse of AWS SES Account-Level Email Sending",
-      "description": "## Overview\n\nAttackers who compromise AWS environments frequently seek to leverage existing cloud services for malicious operations. A specific tactic involves re-enabling email sending capabilities within Amazon Simple Email Service (SES). By invoking the v1 `UpdateAccountSendingEnabled` API or the v2 `PutAccountSendingAttributes` API, an attacker can override an existing administrative pause on email sending. This capability is critical for establishing phishing infrastructure that utilizes the victim organization's trusted, high-reputation domain to bypass email security filters. Because these APIs are rarely invoked in standard production environments, successful execution by unauthorized identities serves as a high-fidelity indicator of potential infrastructure staging for further abuse.\n\n## Impact\n\nSuccessful abuse of this capability allows attackers to conduct bulk email campaigns using the compromised entity's reputation, significantly increasing the probability of phishing success. This activity often precedes large-scale email fraud, brand impersonation, or credential theft campaigns, potentially leading to reputational damage and the blacklisting of the organization's legitimate sending domains by major mail providers.\n\n## Recommendation\n\n- Deploy the provided Sigma rule to monitor `aws.cloudtrail` logs for successful calls to `UpdateAccountSendingEnabled` or `PutAccountSendingAttributes` where the sending status is enabled.\n- Establish an alert for any manual change to SES account sending status that does not correlate with an authorized change management ticket.\n- Review SES sending statistics and identity configurations for unauthorized verified domains or templates immediately following any alert trigger.\n- Ensure that IAM roles and users with `ses:UpdateAccountSendingEnabled` or `ses:PutAccountSendingAttributes` permissions are restricted according to the principle of least privilege.\n",
-      "published": "2026-09-08T07:31:36.000Z",
-      "labels": [
-        "aws",
-        "cloud",
-        "resource-development",
-        "ses"
-      ],
-      "object_refs": [
-        "attack-pattern--aa4a3022-19bc-57a4-b7ca-78b6316d10ac",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--8e079996-1592-5944-ad6a-32ed1a850f53"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-aws-ses-abuse",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-aws-ses-abuse/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://docs.aws.amazon.com/ses/latest/APIReference-V2/API_PutAccountSendingAttributes.html"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://docs.aws.amazon.com/ses/latest/APIReference/API_UpdateAccountSendingEnabled.html"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://permiso.io/blog/s/aws-ses-pionage-detecting-ses-abuse/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.rapid7.com/blog/post/dr-threat-actors-aws-workmail-phishing-campaigns/"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-aws-ses-abuse",
-      "x_craftedsignal_event_id": "brief-2026-09-aws-ses-abuse",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-aws-ses-abuse/",
-      "x_craftedsignal_activity_at": "2026-09-08T07:31:36.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -70651,54 +70545,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--a798b23f-ec95-5547-aa97-e6dcceb6440d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-08T09:40:10.000Z",
-      "modified": "2026-09-08T09:40:33.000Z",
-      "name": "Siemens Security Updates - September 2026",
-      "description": "## Overview\n\nThis roundup covers 8 Siemens security vulnerabilities. CVSS base scores range from 7.4 to 9.8. None are reported as actively exploited at the time of release. The issues affect Desigo CC ClickOnce Client, Reyrolle 7SR5, Siveillance Control Pro.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-50093](#cve-2026-50093) | Siveillance Control Pro (\u003c V3.0.12.2173) | Critical | 9.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-50093) (authoritative) |\n| [CVE-2026-62645](#cve-2026-62645) | Reyrolle 7SR5 (\u003c V2.70) | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-62645) (authoritative) |\n| [CVE-2026-34223](#cve-2026-34223) | Desigo CC ClickOnce Client | High | 8.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-34223) (authoritative) |\n| [CVE-2026-62646](#cve-2026-62646) | Reyrolle 7SR5 (\u003c V2.70) | High | 7.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-62646) (authoritative) |\n| [CVE-2026-62647](#cve-2026-62647) | Reyrolle 7SR5 (\u003c V2.70) | High | 7.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-62647) (authoritative) |\n| [CVE-2026-62648](#cve-2026-62648) | Reyrolle 7SR5 (\u003c V2.70) | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-62648) (authoritative) |\n| [CVE-2026-62649](#cve-2026-62649) | Reyrolle 7SR5 (\u003c V2.70) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-62649) (authoritative) |\n| [CVE-2026-62650](#cve-2026-62650) | Reyrolle 7SR5 (\u003c V2.70) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-62650) (authoritative) |\n\n\n## CVE-2026-50093\n\nA vulnerability in the OIS web module of Siemens Siveillance Control and Siveillance Control Pro allows an unauthenticated remote attacker to perform arbitrary file uploads. Exploitation of this flaw can lead to remote code execution and the attainment of root-level privileges on the host system, resulting in a full compromise of the affected environment.\n\nAffected products:\n- Siveillance Control Pro (\u003c V3.0.12.2173)\n- Siveillance Control Pro (\u003c V4.0.9.2178)\n- Siveillance Control (\u003c V3.0.22.2177)\n- Siveillance Control (\u003c V4.0.11.2177)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-50093\n\n## CVE-2026-62645\n\nA vulnerability in the Reyrolle 7SR5 web interface allows for the calculation of valid session IDs due to weak session management. An attacker can exploit this to bypass authentication and gain unauthorized administrative access to the device, potentially leading to full control over the relay unit.\n\nAffected products:\n- Reyrolle 7SR5 (\u003c V2.70)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-62645\n\n\n\n\n\nRelated in this roundup: [CVE-2026-62646](#cve-2026-62646), [CVE-2026-62647](#cve-2026-62647), [CVE-2026-62648](#cve-2026-62648), [CVE-2026-62649](#cve-2026-62649), [CVE-2026-62650](#cve-2026-62650).\n\n## CVE-2026-34223\n\nThe Desigo CC family of products is vulnerable to arbitrary file write via a Client Code Execution (CCE) flaw triggered by insufficient input validation of scripts embedded in user-defined graphics documents. An attacker can craft a malicious document that, when opened by a privileged user, executes scripts to write arbitrary files to the host filesystem, potentially leading to full system compromise.\n\nAffected products:\n- Desigo CC ClickOnce Client\n- Desigo CC family\n- Desigo CC Flex Client\n- Desigo CC Installed Client\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-34223\n\n## CVE-2026-62646\n\nA vulnerability in Siemens Reyrolle 7SR5 relays versions prior to V2.70 allows an unauthenticated remote attacker to predict or brute-force session identifiers due to insufficient entropy in the generation algorithm. This flaw permits session hijacking and authentication bypass.\n\nAffected products:\n- Reyrolle 7SR5 (\u003c V2.70)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-62646\n\n\n\n\n\nRelated in this roundup: [CVE-2026-62645](#cve-2026-62645), [CVE-2026-62647](#cve-2026-62647), [CVE-2026-62648](#cve-2026-62648), [CVE-2026-62649](#cve-2026-62649), [CVE-2026-62650](#cve-2026-62650).\n\n## CVE-2026-62647\n\nSiemens Reyrolle 7SR5 relays prior to version V2.70 utilize an insufficiently initialized random number generator for security-sensitive values, such as session identifiers. This flaw allows an unauthenticated remote attacker to predict these values, facilitating session hijacking and unauthorized access to the device.\n\nAffected products:\n- Reyrolle 7SR5 (\u003c V2.70)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-62647\n\n\n\n\nRelated in this roundup: [CVE-2026-62645](#cve-2026-62645), [CVE-2026-62646](#cve-2026-62646), [CVE-2026-62648](#cve-2026-62648), [CVE-2026-62649](#cve-2026-62649), [CVE-2026-62650](#cve-2026-62650).\n\n## CVE-2026-62648\n\nA vulnerability in the Reyrolle 7SR5 protective relay device allows an unauthenticated remote attacker to trigger an out-of-bounds write via an overly long URL component in pre-authenticated HTTP messages. This vulnerability results in a device crash and reboot, leading to a denial-of-service condition.\n\nAffected products:\n- Reyrolle 7SR5 (\u003c V2.70)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-62648\n\n\n\nRelated in this roundup: [CVE-2026-62645](#cve-2026-62645), [CVE-2026-62646](#cve-2026-62646), [CVE-2026-62647](#cve-2026-62647), [CVE-2026-62649](#cve-2026-62649), [CVE-2026-62650](#cve-2026-62650).\n\n## CVE-2026-62649\n\nA denial-of-service vulnerability exists in the web server component of Siemens Reyrolle 7SR5 devices. An unauthenticated remote attacker can exploit the improper management of system resources during high-volume HTTP request processing to trigger a device crash and reboot.\n\nAffected products:\n- Reyrolle 7SR5 (\u003c V2.70)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-62649\n\n\nRelated in this roundup: [CVE-2026-62645](#cve-2026-62645), [CVE-2026-62646](#cve-2026-62646), [CVE-2026-62647](#cve-2026-62647), [CVE-2026-62648](#cve-2026-62648), [CVE-2026-62650](#cve-2026-62650).\n\n## CVE-2026-62650\n\nA vulnerability in the web-based management interface of Reyrolle 7SR5 relays allows an authenticated, low-privileged remote attacker to bypass RBAC restrictions due to insufficient server-side authorization checks. This flaw enables privilege escalation to an administrative level.\n\nAffected products:\n- Reyrolle 7SR5 (\u003c V2.70)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-62650\n\nRelated in this roundup: [CVE-2026-62645](#cve-2026-62645), [CVE-2026-62646](#cve-2026-62646), [CVE-2026-62647](#cve-2026-62647), [CVE-2026-62648](#cve-2026-62648), [CVE-2026-62649](#cve-2026-62649).",
-      "published": "2026-09-08T09:40:10.000Z",
-      "labels": [
-        "roundup"
-      ],
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "vulnerability--0caa2b73-1fa6-5cae-97f3-180c7b9f551e",
-        "vulnerability--279c2f6e-6ca5-50ca-b208-e3aafc5192b1",
-        "vulnerability--71249e66-7ce1-5dfc-ba96-f14388ecaf68",
-        "vulnerability--da3c6f31-6039-514a-bcd9-cddc5403b3f6",
-        "vulnerability--dde80b46-b4c6-50a4-b1c9-1ac8194b8360",
-        "vulnerability--ec42b613-928a-584b-b339-6fd89cc5697c",
-        "vulnerability--f244598f-6080-54af-9352-166603e02911"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-siemens-security-updates",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-siemens-security-updates/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67367"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-siemens-security-updates",
-      "x_craftedsignal_event_id": "brief-2026-09-siemens-security-updates",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-siemens-security-updates/",
-      "x_craftedsignal_activity_at": "2026-09-08T09:40:33.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "threat",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--a7ad0599-c690-5e68-b0ee-f7a513f7b6c0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-23T01:59:03.000Z",
@@ -78027,55 +77873,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--c87db636-b625-5490-a643-14fd5855d7e4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-08T07:31:52.000Z",
-      "modified": "2026-09-08T07:31:52.000Z",
-      "name": "AWS Root Console Password Spraying Campaign",
-      "description": "## Overview\n\nThreat actors are actively utilizing password spraying techniques to compromise AWS root accounts. Unlike traditional brute-force attacks that focus on a single account, this campaign employs a low-volume strategy, attempting a limited number of common passwords across a wide array of AWS accounts. This methodology is specifically designed to circumvent per-account lockout policies and traditional high-volume authentication monitoring. \n\nThe attacks originate from single source IPs, which are often routed through proxy or residential IP infrastructure to further obfuscate the source. Defenders are advised that successful authentication in this context is a critical security event that frequently precedes persistence-building activities, such as the creation of unauthorized IAM users, the generation of new access keys, or the modification of CloudTrail logging configurations. Effective detection requires visibility at the AWS Organizations level, aggregating events from all member accounts to identify the cross-account breadth of the spray.\n\n## Impact\n\nSuccessful compromise of an AWS root account provides an attacker with unrestricted access to the AWS environment. Observed damage includes the deployment of unauthorized IAM users and access keys for persistent access, as well as the potential tampering with security audit logs to hide follow-on malicious activity. Organizations targeted by this spray campaign risk significant data exfiltration, service disruption, and long-term environment backdooring if the root identity is not immediately secured.\n\n## Recommendation\n\n* Enable and configure an AWS Organizations-level CloudTrail trail that aggregates management events from all member accounts.\n* Implement cross-account cardinality monitoring for failed root ConsoleLogin events to detect low-volume password spraying.\n* Enforce hardware-based Multi-Factor Authentication (MFA) on all root accounts to neutralize the impact of compromised passwords.\n* Establish automated alerting for high-risk IAM operations (e.g., CreateAccessKey, AttachRolePolicy) immediately following a successful root login.\n* Review CloudTrail logs for outdated or suspicious User-Agent strings often associated with automated spray tooling.\n",
-      "published": "2026-09-08T07:31:52.000Z",
-      "labels": [
-        "aws",
-        "cloud",
-        "credential-access",
-        "identity"
-      ],
-      "object_refs": [
-        "attack-pattern--df700e48-7d2c-59e3-b11f-85d870ac4a51",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--62a9fd92-3653-5284-b021-fbc81def5e2f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-aws-root-spraying",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-aws-root-spraying/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/credential_access_root_console_password_spraying.toml"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://securitylabs.datadoghq.com/articles/aws-root-user-bruteforce-campaign/"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-aws-root-spraying",
-      "x_craftedsignal_event_id": "brief-2026-09-aws-root-spraying",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-aws-root-spraying/",
-      "x_craftedsignal_activity_at": "2026-09-08T07:31:52.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--c885f896-c7e1-5f84-a722-73779cc2f480",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-10T00:51:11.000Z",
@@ -84852,46 +84649,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--e76baaea-6668-58fd-b4d2-4071fcb31432",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-08T07:31:45.000Z",
-      "modified": "2026-09-08T07:31:45.000Z",
-      "name": "Defense Evasion via Disabling AWS Security Hub",
-      "description": "## Overview\n\nAttackers target AWS Security Hub to blind security operations teams by breaking the centralized aggregation of findings from services such as Amazon GuardDuty, Amazon Inspector, AWS IAM Access Analyzer, and Amazon Macie. Disabling Security Hub via the 'DisableSecurityHub' API call is a highly effective defense evasion technique that immediately stops the generation of new findings and halts continuous compliance checks. This activity is frequently observed as a precursor to high-impact malicious operations, including ransomware deployment and large-scale data exfiltration, where the attacker seeks to minimize the likelihood of detection by security platforms. Security teams should monitor for this activity within CloudTrail logs to identify potential credential misuse or unauthorized administrative changes.\n\n## Attack Chain\n\n1. Attacker gains initial access to an AWS environment, typically through compromised IAM access keys or over-privileged identity roles.\n2. Attacker performs reconnaissance to identify enabled security services and monitoring capabilities.\n3. Attacker targets centralized logging and monitoring services to reduce noise and prevent automated alerting.\n4. Attacker executes the 'DisableSecurityHub' API call to cease security findings aggregation.\n5. Attacker proceeds to disable additional services such as GuardDuty or Macie, or modifies Event Selectors to further minimize activity logging.\n6. Attacker initiates the primary objective, such as deploying ransomware, exfiltrating data, or creating backdoors for persistence.\n\n## Impact\n\nSuccessful exploitation results in total loss of visibility into automated security findings and compliance posture for the targeted AWS account. This blind spot allows attackers to move laterally, exfiltrate data, or deploy malicious infrastructure without triggering existing automated response or alerting workflows that rely on Security Hub integration.\n\n## Recommendation\n\nPrioritized actions for detection engineering and security operations teams:\n- Deploy the provided Sigma rule to monitor for 'DisableSecurityHub' events in CloudTrail logs.\n- Establish alerting for high-risk API calls such as 'DeleteDetector' (GuardDuty), 'DisableMacie', or 'DeleteTrail'.\n- Verify existing AWS Config rules are enabled to trigger alerts on security service configuration changes.\n- Audit IAM identities with 'securityhub:DisableSecurityHub' permissions and restrict access to the minimum required for legitimate operations.\n- Investigate any 'DisableSecurityHub' event that does not correlate with a known change management ticket or authorized operational window.\n",
-      "published": "2026-09-08T07:31:45.000Z",
-      "labels": [
-        "aws",
-        "cloud-security",
-        "defense-evasion"
-      ],
-      "object_refs": [
-        "attack-pattern--c70a2e65-c065-55f2-9e9e-0ff6d591826b",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--cd479d6c-ac09-51e3-8edf-c264f54264e4"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-aws-security-hub-disabled",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-aws-security-hub-disabled/"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-aws-security-hub-disabled",
-      "x_craftedsignal_event_id": "brief-2026-09-aws-security-hub-disabled",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-aws-security-hub-disabled/",
-      "x_craftedsignal_activity_at": "2026-09-08T07:31:45.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -95779,13 +95536,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--8e079996-1592-5944-ad6a-32ed1a850f53",
-      "name": "AWS SES",
-      "vendor": "Amazon"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--8e3fedcd-151b-5a33-a6db-8ccf5a8cd5b5",
       "name": "SolarWinds Observability Self-Hosted",
       "vendor": "SolarWinds"
@@ -98125,13 +97875,6 @@
       "id": "software--cd0c0bc2-4418-53f6-ad81-026fdc197fa5",
       "name": "DIR-868L (2.01b05)",
       "vendor": "D-Link"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--cd479d6c-ac09-51e3-8edf-c264f54264e4",
-      "name": "AWS Security Hub",
-      "vendor": "Amazon"
     },
     {
       "type": "software",
@@ -102655,22 +102398,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--279c2f6e-6ca5-50ca-b208-e3aafc5192b1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-34223",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-34223",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34223"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--282e43af-16f2-5af1-81c9-53499c78b98e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -106937,22 +106664,6 @@
           "source_name": "cve",
           "external_id": "CVE-2024-39503",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-39503"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--71249e66-7ce1-5dfc-ba96-f14388ecaf68",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-62647",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-62647",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62647"
         }
       ]
     },
@@ -114015,22 +113726,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--dde80b46-b4c6-50a4-b1c9-1ac8194b8360",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-62646",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-62646",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62646"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--de056e44-4b01-5a21-9875-276ec9589a94",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -115119,22 +114814,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--ec42b613-928a-584b-b339-6fd89cc5697c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-62648",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-62648",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62648"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--ec9169a8-b6ec-53da-acf9-dc3ad430308b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -115449,22 +115128,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-90782",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90782"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--f244598f-6080-54af-9352-166603e02911",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-62645",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-62645",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62645"
         }
       ]
     },
