@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 17
-activity_at: "2026-12-07T19:53:52Z"
+revision: 18
+activity_at: "2026-12-07T19:59:08Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -200,6 +200,18 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2019-1301
+      - https://nvd.nist.gov/vuln/detail/CVE-2020-1108
+      - https://nvd.nist.gov/vuln/detail/CVE-2021-26423
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-69877
+  - revision: 18
+    at: "2026-12-07T19:59:08Z"
+    checksum: sha256:dae2b39bbd0ab92d4d7eb24bb8e64e4642b16e5853644f8a7d7a11b4391e2123
+    summary: added CVE-2019-1301 +3
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2019-1301
       - https://nvd.nist.gov/vuln/detail/CVE-2020-1108
@@ -461,6 +473,7 @@ cves:
     epss: 0.03902
     kev_status: "false"
   - id: CVE-2026-69877
+    product: Azure DevOps CLI
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-69877
@@ -486,7 +499,7 @@ updates:
 
 ## Overview
 
-This roundup covers 19 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure Portal, Configuration Manager, Copilot, Exchange Server, Mono, Profile Data Roaming Service, Visual Studio Code.
+This roundup covers 20 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure DevOps CLI, Azure Portal, Configuration Manager, Copilot, Exchange Server, Mono, Profile Data Roaming Service, Visual Studio Code.
 
 ## Summary
 
@@ -511,6 +524,7 @@ This roundup covers 19 Microsoft security vulnerabilities. CVSS base scores rang
 | [CVE-2019-1301](#cve-2019-1301) | .NET Core (2.1, 2.2) | High | 7.5 | 5.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2019-1301) (authoritative) |
 | [CVE-2020-1108](#cve-2020-1108) | .NET Core | High | 7.5 | 6.46% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-1108) (authoritative) |
 | [CVE-2021-26423](#cve-2021-26423) | .NET | High | 7.5 | 3.90% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2021-26423) (authoritative) |
+| [CVE-2026-69877](#cve-2026-69877) | Azure DevOps CLI |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69877) (authoritative) |
 
 
 ## By product
@@ -722,3 +736,12 @@ Affected products:
 - Visual Studio 2019
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2021-26423
+
+## CVE-2026-69877
+
+An origin validation error in the Microsoft Azure DevOps CLI allows an unauthenticated, remote attacker to perform information disclosure over the network by bypassing cross-origin restrictions.
+
+Affected products:
+- Azure DevOps CLI
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-69877
