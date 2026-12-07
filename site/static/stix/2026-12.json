@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--3bf276b8-4656-55de-ac4d-a1315c4e2f82",
+  "id": "bundle--b7d695ed-64ef-586b-9015-729d8749afd9",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1087,6 +1087,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1012",
           "url": "https://attack.mitre.org/techniques/T1012"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--da402016-f1f1-58aa-8cdc-47cc92cb6ca1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Local Account",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1087.001",
+          "url": "https://attack.mitre.org/techniques/T1087/001"
         }
       ]
     },
@@ -2323,6 +2339,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--0866677d-eb4c-558d-b242-6aedb197d5b2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T03:06:09.000Z",
+      "modified": "2026-12-07T03:06:09.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--cbbddfed-e007-53af-a0da-8e765ab181a8",
+      "target_ref": "attack-pattern--04c2e9fd-cd35-5064-9038-e567400baac3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--088192a2-580d-53df-b049-fa5400d5c5d6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T11:17:40.000Z",
@@ -2770,6 +2797,17 @@
       "relationship_type": "has",
       "source_ref": "software--8bf231c6-22a2-5310-b01f-723e0c2d9260",
       "target_ref": "vulnerability--ee5202fa-ff14-5a67-af2b-4cd36b9168cd"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0d86824f-2de5-5b26-9952-fc2109e2851b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T03:04:06.000Z",
+      "modified": "2026-12-07T03:04:06.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--8dd962e4-78f1-50fa-adca-f5c7005218ae",
+      "target_ref": "attack-pattern--da402016-f1f1-58aa-8cdc-47cc92cb6ca1"
     },
     {
       "type": "relationship",
@@ -3650,6 +3688,17 @@
       "relationship_type": "has",
       "source_ref": "software--32cc858b-2270-55d4-89be-2c79255556f5",
       "target_ref": "vulnerability--49444342-9084-547b-a3dd-d9875a92f15f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--16dd42d8-1354-5471-84c8-088d06957882",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T03:04:51.000Z",
+      "modified": "2026-12-07T03:04:51.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--58f790e5-f493-5429-9363-0b5521d6b0ce",
+      "target_ref": "attack-pattern--942c509a-a6cb-5ec1-bdbc-488dbadf021d"
     },
     {
       "type": "relationship",
@@ -10272,6 +10321,17 @@
       "relationship_type": "has",
       "source_ref": "software--a6357d9a-0539-5a7b-a1ab-0c09cbcbb5ce",
       "target_ref": "vulnerability--fbfcab58-e4c5-5f77-ad8c-a7f687668438"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5824297d-3647-5bff-92b9-04b993e5c69f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T03:03:55.000Z",
+      "modified": "2026-12-07T03:03:55.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--24eed53c-c5c1-5e83-b504-32afe4157d3d",
+      "target_ref": "attack-pattern--f8a5616a-53f6-5d8f-940e-1f38c11312fa"
     },
     {
       "type": "relationship",
@@ -34468,6 +34528,56 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--24eed53c-c5c1-5e83-b504-32afe4157d3d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T03:03:55.000Z",
+      "modified": "2026-12-07T03:03:55.000Z",
+      "name": "Linux Base64 Encoded Pipe to Shell",
+      "description": "## Overview\n\nThe Sigma rule detects suspicious process command lines on Linux systems that use base64-encoded input piped to a shell interpreter (bash or sh) for execution.\n\n## Attack Chain\n\n- Tactic: Defense Evasion\n- Technique: Deobfuscate/Decode Files or Information (T1140)\n\n## Impact\n\nExecution of base64-encoded commands allows for the execution of code in memory, potentially facilitating fileless execution or obfuscating malicious activity.\n\n## Recommendation\n\nDeploy the Sigma rule to monitor process creation events for the specified command-line patterns. Investigate alerts by reviewing the parent process and the contents of the piped input.",
+      "published": "2026-12-07T03:03:55.000Z",
+      "labels": [
+        "attack.stealth",
+        "attack.t1140"
+      ],
+      "object_refs": [
+        "attack-pattern--f8a5616a-53f6-5d8f-940e-1f38c11312fa",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-linux-base64-pipe-execution",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-base64-pipe-execution/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/SigmaHQ/sigma/blob/main/rules/linux/process_creation/proc_creation_lnx_base64_execution.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/arget13/DDexec"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.mandiant.com/resources/blog/barracuda-esg-exploited-globally"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-linux-base64-pipe-execution",
+      "x_craftedsignal_event_id": "brief-2026-12-07-linux-base64-pipe-execution",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-base64-pipe-execution/",
+      "x_craftedsignal_activity_at": "2026-12-07T03:03:55.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--25453e12-d837-52dc-974d-7ad0684f9ce4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-05T02:10:08.000Z",
@@ -44521,6 +44631,53 @@
       },
       "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--58f790e5-f493-5429-9363-0b5521d6b0ce",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T03:04:51.000Z",
+      "modified": "2026-12-07T03:04:51.000Z",
+      "name": "Suspicious File Download From File Sharing Domain Via Curl.EXE",
+      "description": "## Overview\n\nThe detection rule identifies the use of the native Windows `curl.exe` binary to download files from a list of predefined file-sharing and content-hosting domains. Attackers may leverage these services to host and retrieve payloads.\n\n## Attack Chain\n\nThe rule monitors for `curl.exe` process creation on Windows where the command line includes specific download flags (`-O`, `--remote-name`, or `--output`), a URL containing 'http', and a destination domain from a predefined list of file-sharing services, targeting files with common extensions (e.g., .ps1, .exe, .bat, .dll).\n\n## Impact\n\nAdversaries may use this technique to facilitate the retrieval of tools or payloads during the execution phase of an attack.\n\n## Recommendation\n\nDeploy the Sigma rule to monitor for suspicious process execution patterns involving `curl.exe`. Evaluate the results against established baselines for authorized activity.",
+      "published": "2026-12-07T03:04:51.000Z",
+      "object_refs": [
+        "attack-pattern--942c509a-a6cb-5ec1-bdbc-488dbadf021d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--10d92f73-8f68-5d0c-81db-df1f19e85e2d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-curl-file-sharing",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-curl-file-sharing/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/SigmaHQ/sigma/blob/main/rules/windows/process_creation/proc_creation_win_curl_download_susp_file_sharing_domains.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/WithSecureLabs/iocs/blob/344203de742bb7e68bd56618f66d34be95a9f9fc/FIN7VEEAM/iocs.csv"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://labs.withsecure.com/publications/fin7-target-veeam-servers"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-curl-file-sharing",
+      "x_craftedsignal_event_id": "brief-2026-12-07-curl-file-sharing",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-curl-file-sharing/",
+      "x_craftedsignal_activity_at": "2026-12-07T03:04:51.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -56412,6 +56569,49 @@
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_epss_max": 0.01,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8dd962e4-78f1-50fa-adca-f5c7005218ae",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T03:04:06.000Z",
+      "modified": "2026-12-07T03:04:06.000Z",
+      "name": "Linux local system account discovery techniques",
+      "description": "## Overview\n\nAdversaries often attempt to enumerate local user accounts and examine sensitive system configuration files to map the environment and identify privilege escalation paths. This activity involves reading files like /etc/passwd, /etc/shadow, and /etc/sudoers, or executing system utilities such as getent, id, who, and finger. This brief provides a detection approach for monitoring these processes on Linux systems.\n\n## Recommendation\n\n- Deploy the provided Sigma rule to your SIEM to monitor for unauthorized account discovery attempts.\n- Baseline administrative activity in your environment to distinguish legitimate system management from potentially malicious enumeration.\n- Prioritize alerts originating from non-administrative service accounts or web servers.",
+      "published": "2026-12-07T03:04:06.000Z",
+      "labels": [
+        "discovery",
+        "linux",
+        "threat-detection"
+      ],
+      "object_refs": [
+        "attack-pattern--da402016-f1f1-58aa-8cdc-47cc92cb6ca1",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-linux-account-discovery",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-account-discovery/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/SigmaHQ/sigma/blob/main/rules/linux/process_creation/proc_creation_lnx_local_account.yml"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-linux-account-discovery",
+      "x_craftedsignal_event_id": "brief-2026-12-07-linux-account-discovery",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-account-discovery/",
+      "x_craftedsignal_activity_at": "2026-12-07T03:04:06.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -68963,6 +69163,48 @@
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-android-components/",
       "x_craftedsignal_activity_at": "2026-12-03T15:10:17.000Z",
       "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--cbbddfed-e007-53af-a0da-8e765ab181a8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T03:06:09.000Z",
+      "modified": "2026-12-07T03:06:09.000Z",
+      "name": "Windows RunMRU Registry Key Deletion",
+      "description": "## Overview\n\nAdversaries may attempt to clear the history of commands executed via the Windows Run dialog (Win + R) by deleting the RunMRU registry key. This activity has been observed in association with 'clickfix' techniques, where phishing lures instruct users to execute malicious commands through the Run dialog. Deleting these keys serves as a anti-forensic measure to hinder incident response and investigation.\n\n## Recommendation\n\nDeploy the provided Sigma rule to detect registry deletion events targeting the RunMRU path. Investigate any instances where this key or its values are removed, as this is typically indicative of malicious clean-up activity rather than standard system operations.",
+      "published": "2026-12-07T03:06:09.000Z",
+      "labels": [
+        "attack.stealth",
+        "attack.t1070.003"
+      ],
+      "object_refs": [
+        "attack-pattern--04c2e9fd-cd35-5064-9038-e567400baac3",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-runmru-registry-deletion",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-runmru-registry-deletion/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/SigmaHQ/sigma/blob/main/rules/windows/registry/registry_delete/registry_delete_runmru.yml"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-runmru-registry-deletion",
+      "x_craftedsignal_event_id": "brief-2026-12-07-runmru-registry-deletion",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-runmru-registry-deletion/",
+      "x_craftedsignal_activity_at": "2026-12-07T03:06:09.000Z",
+      "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
