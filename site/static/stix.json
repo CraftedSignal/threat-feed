@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--59c0c77a-4c09-5ee2-a08c-ad9b7d345191",
+  "id": "bundle--3ca108a2-dd22-5d94-af1c-70be6e392377",
   "objects": [
     {
       "type": "attack-pattern",
@@ -4058,6 +4058,19 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--9338a9cb-8402-58b7-b35f-a21e4ff047cf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T16:56:39.000Z",
+      "modified": "2026-12-07T16:56:39.000Z",
+      "name": "ip: 84.75.40.95",
+      "description": "C2 server IP address observed during the campaign",
+      "pattern": "[ipv4-addr:value = '84.75.40.95']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-07T16:56:39.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--9968747b-8d25-5d53-98a1-e437e62e9f44",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-16T10:20:36.000Z",
@@ -4301,6 +4314,19 @@
       "pattern": "[domain-name:value = 'npoint.io']",
       "pattern_type": "stix",
       "valid_from": "2026-12-03T18:19:56.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f0807760-2ef8-577b-ad34-f496f01c4c1b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T16:56:39.000Z",
+      "modified": "2026-12-07T16:56:39.000Z",
+      "name": "hash_sha256: a69d65015a03d12c92875baf311ff000f7937089aeda55165d17fc1208dacc6b",
+      "description": "Exploit binary (ELF) identified on compromised host",
+      "pattern": "[file:hashes.'SHA-256' = 'a69d65015a03d12c92875baf311ff000f7937089aeda55165d17fc1208dacc6b']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-07T16:56:39.000Z"
     },
     {
       "type": "indicator",
@@ -46362,6 +46388,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--5b247cd1-11c6-538f-8f0f-a50e60821b1a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T16:56:39.000Z",
+      "modified": "2026-12-07T16:56:39.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d66c5d2d-4cbb-5930-8ef2-43b4c86cf55c",
+      "target_ref": "indicator--9338a9cb-8402-58b7-b35f-a21e4ff047cf"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5b2c92db-a38d-5fd8-a032-1bed7499b108",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -48723,6 +48760,17 @@
       "relationship_type": "uses",
       "source_ref": "report--b397ffb4-94a7-5eb0-9c5b-9d92d04c48e6",
       "target_ref": "attack-pattern--da9f21b3-a4eb-5207-a56d-5c817f7f9765"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--60cd2db1-3af4-5c61-a9b4-8835bc2c96dd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T16:56:39.000Z",
+      "modified": "2026-12-07T16:56:39.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d66c5d2d-4cbb-5930-8ef2-43b4c86cf55c",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -91733,6 +91781,17 @@
       "relationship_type": "has",
       "source_ref": "software--f702199d-a3d4-567c-83ee-3b61791dcff7",
       "target_ref": "vulnerability--31742592-67f2-5ccb-b40e-157f7a423a58"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--bec4a0e8-daed-5c85-842f-923304d96445",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T16:56:39.000Z",
+      "modified": "2026-12-07T16:56:39.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d66c5d2d-4cbb-5930-8ef2-43b4c86cf55c",
+      "target_ref": "indicator--f0807760-2ef8-577b-ad34-f496f01c4c1b"
     },
     {
       "type": "relationship",
@@ -311660,6 +311719,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--d66c5d2d-4cbb-5930-8ef2-43b4c86cf55c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T16:56:39.000Z",
+      "modified": "2026-12-07T16:56:39.000Z",
+      "name": "LLM-Assisted Campaign Targeting Apereo CAS",
+      "description": "## Overview\nBetween October 4 and October 9, 2026, CrowdStrike Counter Adversary Operations observed an unknown threat actor operating with human-guided LLM-assisted workflows to compromise Apereo Central Authentication Service (CAS) installations at a U.S. logistics company, a multinational insurance company, and a U.S. insurance company. The activity was characterized by the threat actor's ability to adapt to target environments and tool for specific objectives at machine speed, rendering signature-based detection ineffective.\n\n## Attack Chain\nThe threat actor utilized an unauthenticated Spring Expression Language (SpEL) injection vulnerability in Apereo CAS as the likely initial entry point. Once access was established, the operator utilized host-resident tools to perform reconnaissance, credential harvesting, and lateral movement. Specific post-exploitation activities included dumping LDAP directories, exfiltrating MFA TOTP seeds, Kerberos keytabs, SAML signing keys, OAuth/JWT materials, and attempting container escape maneuvers. The operator demonstrated iterative learning, with each successive intrusion exhibiting increased technical refinement.\n\n## Impact\nSuccessful exploitation allows for unauthorized access to SSO infrastructure, credential theft, MFA bypass, and potential lateral movement across federated systems. The compromise poses a significant risk to downstream enterprise applications.\n\n## Recommendation\nRemediation status is unknown as the source states the vulnerability does not have an assigned CVE. CrowdStrike recommends that users verify the security posture of their Apereo CAS deployments against known SpEL injection vulnerabilities. Defenders should monitor authentication infrastructure for unusual command-line activity and the deployment of reverse-engineering tools by web service accounts.",
+      "published": "2026-12-07T16:56:39.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "indicator--9338a9cb-8402-58b7-b35f-a21e4ff047cf",
+        "indicator--f0807760-2ef8-577b-ad34-f496f01c4c1b",
+        "software--ac8178eb-1aa5-584e-befd-72d6789578ce"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-apereo-cas-llm-campaign",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apereo-cas-llm-campaign/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-apereo-cas-llm-campaign",
+      "x_craftedsignal_event_id": "brief-2026-12-07-apereo-cas-llm-campaign",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apereo-cas-llm-campaign/",
+      "x_craftedsignal_activity_at": "2026-12-07T16:56:39.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "threat",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "confirmed_active",
+        "source_url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
+        "observed_at": "2026-12-07T16:56:39.000Z",
+        "confidence": "medium"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--d67ddb67-cb9d-508b-9902-e19b4332e774",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-14T02:26:35.000Z",
@@ -375255,6 +375358,13 @@
       "id": "software--ac33b0f7-1836-502c-b572-074528bc9390",
       "name": "Dispatcharr (\u003c 0.33.0)",
       "vendor": "Dispatcharr"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--ac8178eb-1aa5-584e-befd-72d6789578ce",
+      "name": "Apereo Central Authentication Service (CAS)",
+      "vendor": "Apereo"
     },
     {
       "type": "software",
