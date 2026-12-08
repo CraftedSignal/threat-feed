@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 36
-activity_at: "2026-12-08T15:19:01Z"
+revision: 37
+activity_at: "2026-12-08T15:21:54Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -394,6 +394,15 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58820
+  - revision: 37
+    at: "2026-12-08T15:21:54Z"
+    checksum: sha256:2a1597c768b53e9332b584466f1880f07560bf9e4d01cddad9300a55abf8b55b
+    summary: added CVE-2026-58820
+    changed_fields:
+      - content
+      - cves
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58820
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
@@ -638,6 +647,7 @@ cves:
     cvss: 8.4
     kev_status: "false"
   - id: CVE-2026-58820
+    product: Android (16.0)
     cvss: 7.8
     epss: 0.00079
     kev_status: "false"
@@ -683,7 +693,7 @@ updates:
 
 ## Overview
 
-This roundup covers 24 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, TensorFlow.
+This roundup covers 25 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, TensorFlow.
 
 ## Summary
 
@@ -713,11 +723,12 @@ This roundup covers 24 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-6306](#cve-2026-6306) | Chrome (< 147.0.7727.101) | High | 8.8 | 0.35% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-6306) (authoritative) |
 | [CVE-2026-55268](#cve-2026-55268) | n/a | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55268) (authoritative) |
 | [CVE-2026-58860](#cve-2026-58860) | n/a | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58860) (authoritative) |
+| [CVE-2026-58820](#cve-2026-58820) | Android (16.0) | High | 7.8 | 0.08% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58820) (authoritative) |
 
 
 ## By product
 
-- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889), [CVE-2026-58849](#cve-2026-58849), [CVE-2026-58999](#cve-2026-58999), [CVE-2026-55267](#cve-2026-55267), [CVE-2026-59036](#cve-2026-59036), [CVE-2026-58948](#cve-2026-58948), [CVE-2026-59038](#cve-2026-59038), [CVE-2026-58950](#cve-2026-58950), [CVE-2026-58952](#cve-2026-58952), [CVE-2026-55291](#cve-2026-55291), [CVE-2026-59040](#cve-2026-59040)
+- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889), [CVE-2026-58849](#cve-2026-58849), [CVE-2026-58999](#cve-2026-58999), [CVE-2026-55267](#cve-2026-55267), [CVE-2026-59036](#cve-2026-59036), [CVE-2026-58948](#cve-2026-58948), [CVE-2026-59038](#cve-2026-59038), [CVE-2026-58950](#cve-2026-58950), [CVE-2026-58952](#cve-2026-58952), [CVE-2026-55291](#cve-2026-55291), [CVE-2026-59040](#cve-2026-59040), [CVE-2026-58820](#cve-2026-58820)
 - **Chrome**: [CVE-2026-2648](#cve-2026-2648), [CVE-2026-4455](#cve-2026-4455), [CVE-2026-6306](#cve-2026-6306)
 
 ## Recommendation
@@ -933,3 +944,14 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-55268
 A heap buffer overflow exists in MediaBuffer.h within the Android MediaFramework component. The vulnerability can be triggered without user interaction, potentially allowing a local attacker to achieve privilege escalation on the affected device.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58860
+
+## CVE-2026-58820
+
+CVE-2026-58820 is a critical vulnerability in the Android System component that allows for local escalation of privilege due to an integer overflow leading to an out-of-bounds read/write condition. The vulnerability does not require additional execution privileges or user interaction for successful exploitation.
+
+Affected products:
+- Android (16.0)
+- Android (16.0 qpr2)
+- Android (17.0)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58820
