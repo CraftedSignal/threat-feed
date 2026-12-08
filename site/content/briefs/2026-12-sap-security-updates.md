@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-sap-security-updates
 event_id: brief-2026-12-sap-security-updates
-revision: 4
-activity_at: "2026-12-08T08:09:03Z"
+revision: 5
+activity_at: "2026-12-08T08:29:27Z"
 revision_history:
   - revision: 2
     at: "2026-12-08T04:02:16Z"
@@ -44,6 +44,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-120164
+  - revision: 5
+    at: "2026-12-08T08:29:27Z"
+    checksum: sha256:430082d7d88cc981b72d2831f41ef5c70fdc5c4503688d38ace9ed519b538b6d
+    summary: added CVE-2026-120164
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-120164
 title: SAP Security Updates - December 2026
@@ -172,6 +181,7 @@ cves:
     cvss: 7.5
     kev_status: "false"
   - id: CVE-2026-120164
+    product: Kyma
     cvss: 10
     kev_status: "false"
 references:
@@ -198,7 +208,7 @@ updates:
 
 ## Overview
 
-This roundup covers 13 SAP security vulnerabilities. CVSS base scores range from 7.4 to 10.0. None are reported as actively exploited at the time of release. The issues affect Commerce Cloud, CommonCryptoLib, Extended Passport, HANA, NetWeaver, NetWeaver Application Server ABAP, NetWeaver Application Server for ABAP, SAP Cloud SDK for JavaScript, SAP Gateway, SNC, Web Dispatcher.
+This roundup covers 14 SAP security vulnerabilities. CVSS base scores range from 7.4 to 10.0. None are reported as actively exploited at the time of release. The issues affect Commerce Cloud, CommonCryptoLib, Extended Passport, HANA, Kyma, NetWeaver, NetWeaver Application Server ABAP, NetWeaver Application Server for ABAP, SAP Cloud SDK for JavaScript, SAP Gateway, SNC, Web Dispatcher.
 
 ## Summary
 
@@ -217,6 +227,7 @@ This roundup covers 13 SAP security vulnerabilities. CVSS base scores range from
 | [CVE-2026-89109](#cve-2026-89109) | NetWeaver Application Server ABAP | High | 8.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89109) (authoritative) |
 | [CVE-2026-89123](#cve-2026-89123) | NetWeaver Application Server for ABAP |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89123) (authoritative) |
 | [CVE-2026-89132](#cve-2026-89132) | SNC | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89132) (authoritative) |
+| [CVE-2026-120164](#cve-2026-120164) | Kyma | Critical | 10.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120164) (authoritative) |
 
 
 ## By product
@@ -345,3 +356,12 @@ Affected products:
 - SNC
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-89132
+
+## CVE-2026-120164
+
+SAP Kyma API Gateway contains an authorization bypass vulnerability caused by improper enforcement of rules when routing configurations overlap. An unauthenticated attacker can exploit this via crafted requests to access protected backend functionality, leading to unauthorized data read or modification capabilities.
+
+Affected products:
+- Kyma
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-120164
