@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--1f8cb4c6-354e-59cf-8be6-95978bc33185",
+  "id": "bundle--a10cd73a-5e1d-518c-af63-c992e44c6afc",
   "objects": [
     {
       "type": "attack-pattern",
@@ -17235,6 +17235,17 @@
       "relationship_type": "has",
       "source_ref": "software--835986d6-4e4a-5359-9ffd-83ed767d9815",
       "target_ref": "vulnerability--e970d8d0-a94b-5765-b7cf-93a6f31099ae"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--721feb45-4d7a-5a61-b8f2-b21570428d2a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--27a84767-5d2b-5c0f-91f1-f3d4f5efc122",
+      "target_ref": "vulnerability--fa7e6e01-2bda-521d-8299-840b4b848ce3"
     },
     {
       "type": "relationship",
@@ -43340,6 +43351,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.4,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1be0d656-db4a-518b-9e0e-d2b395329b4d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T19:00:33.000Z",
+      "modified": "2026-12-08T19:00:33.000Z",
+      "name": "Chaterm: Path traversal in handleDirectoryDownload (CVE-2026-146396)",
+      "description": "## Overview\nChaterm versions 0.9.0 through 0.12.4 contain a path traversal vulnerability in the handleDirectoryDownload function. An attacker operating a malicious SFTP server can exploit this by providing directory or entry names that contain parent-directory sequences (such as ../) or backslashes. This allows the attacker to write or overwrite files outside the intended download directory, restricted only by the permissions of the user running the Chaterm application.\n\n## Impact\nSuccessful exploitation allows for arbitrary file creation or modification on the victim's machine. This could be used to overwrite sensitive configuration files, system binaries, or startup scripts, potentially leading to unauthorized code execution or persistence.\n\n## Recommendation\nUpgrade Chaterm to version 0.12.5 or later. Ensure that any connections to untrusted or potentially malicious SFTP servers are avoided until the patch has been applied.",
+      "published": "2026-12-08T19:00:33.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--27a84767-5d2b-5c0f-91f1-f3d4f5efc122",
+        "vulnerability--fa7e6e01-2bda-521d-8299-840b4b848ce3"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-chaterm-path-traversal-cve-2026-146396",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-chaterm-path-traversal-cve-2026-146396/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-146396"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146396"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-chaterm-path-traversal-cve-2026-146396",
+      "x_craftedsignal_event_id": "brief-2026-12-08-chaterm-path-traversal-cve-2026-146396",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-chaterm-path-traversal-cve-2026-146396/",
+      "x_craftedsignal_activity_at": "2026-12-08T19:00:33.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_epss_max": 0.00439,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -106257,6 +106313,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--27a84767-5d2b-5c0f-91f1-f3d4f5efc122",
+      "name": "Chaterm (0.9.0 through 0.12.4)",
+      "vendor": "Chaterm"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--27c7861c-2254-5c2c-adf7-7feb8d7ed3dc",
       "name": "trap (\u003c 1.26.0)",
       "vendor": "buggregator"
@@ -142333,6 +142396,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-135208",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135208"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--fa7e6e01-2bda-521d-8299-840b4b848ce3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-146396",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-146396",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146396"
         }
       ]
     },
