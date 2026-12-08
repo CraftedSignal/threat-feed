@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-adobe-security-updates
 event_id: brief-2026-12-adobe-security-updates
-revision: 7
-activity_at: "2026-12-03T16:36:15Z"
+revision: 8
+activity_at: "2026-12-08T20:33:07Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:29:15Z"
@@ -80,11 +80,23 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-125675
       - https://nvd.nist.gov/vuln/detail/CVE-2026-125676
       - https://nvd.nist.gov/vuln/detail/CVE-2026-125716
+  - revision: 8
+    at: "2026-12-08T20:33:07Z"
+    checksum: sha256:4c1c69e0bd92a9d7d9a9894a01a2b090477fe52f9dd15d0c15d3a88915b22437
+    summary: added CVE-2026-141500
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141500
 title: Adobe Security Updates - December 2026
 slug: 2026-12-adobe-security-updates
 description: Roundup of Adobe security advisories published in December 2026.
 date: "2026-12-01T19:27:09Z"
-lastmod: "2026-12-03T16:29:17Z"
+lastmod: "2026-12-08T20:32:24Z"
 type: threat
 types:
   - threat
@@ -118,43 +130,47 @@ cve_verification:
   CVE-2026-113516:
     status: verified
     source: nvd
-    checked_at: 2026-12-03T16:29:07.520432299Z
+    checked_at: 2026-12-08T20:32:22.585298792Z
   CVE-2026-121900:
     status: verified
-    source: nvd
-    checked_at: 2026-12-03T16:29:08.209716446Z
+    source: cve_program
+    checked_at: 2026-12-08T20:32:22.877494707Z
   CVE-2026-121913:
     status: verified
-    source: nvd
-    checked_at: 2026-12-03T16:29:08.454298751Z
+    source: cve_program
+    checked_at: 2026-12-08T20:32:23.089190733Z
   CVE-2026-123256:
     status: verified
     source: nvd
-    checked_at: 2026-12-03T16:29:08.739644815Z
+    checked_at: 2026-12-08T20:32:23.261119181Z
   CVE-2026-123722:
     status: verified
-    source: nvd
-    checked_at: 2026-12-03T16:29:09.047877849Z
+    source: cve_program
+    checked_at: 2026-12-08T20:32:23.549782315Z
   CVE-2026-123723:
     status: verified
-    source: nvd
-    checked_at: 2026-12-03T16:29:10.727321727Z
+    source: cve_program
+    checked_at: 2026-12-08T20:32:23.753138092Z
   CVE-2026-123986:
     status: verified
-    source: nvd
-    checked_at: 2026-12-03T16:29:12.529010672Z
+    source: cve_program
+    checked_at: 2026-12-08T20:32:23.963570838Z
   CVE-2026-125675:
     status: verified
-    source: nvd
-    checked_at: 2026-12-03T16:29:14.1673397Z
+    source: cve_program
+    checked_at: 2026-12-08T20:32:24.168368154Z
   CVE-2026-125676:
     status: verified
-    source: nvd
-    checked_at: 2026-12-03T16:29:15.66826385Z
+    source: cve_program
+    checked_at: 2026-12-08T20:32:24.380276351Z
   CVE-2026-125716:
     status: verified
-    source: nvd
-    checked_at: 2026-12-03T16:29:16.946851975Z
+    source: cve_program
+    checked_at: 2026-12-08T20:32:24.582818597Z
+  CVE-2026-141500:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:32:24.786969614Z
 cves:
   - id: CVE-2026-121900
     product: Connect
@@ -206,20 +222,28 @@ cves:
     cvss: 9.3
     epss: 0.01151
     kev_status: "false"
+  - id: CVE-2026-141500
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-125716
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-141500
 updates:
-  - at: "2026-12-03T16:29:10Z"
+  - at: "2026-12-03T16:29:12Z"
     level: L2
-    summary: added CVE-2026-123723 +4
+    summary: added CVE-2026-123986 +3
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-123723
       - https://nvd.nist.gov/vuln/detail/CVE-2026-123986
       - https://nvd.nist.gov/vuln/detail/CVE-2026-125675
       - https://nvd.nist.gov/vuln/detail/CVE-2026-125676
       - https://nvd.nist.gov/vuln/detail/CVE-2026-125716
+  - at: "2026-12-08T20:32:24Z"
+    level: L2
+    summary: added CVE-2026-141500
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141500
 ---
 
 ## Overview

@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 24
-activity_at: "2026-12-08T19:05:40Z"
+revision: 25
+activity_at: "2026-12-08T20:33:07Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -296,11 +296,29 @@ revision_history:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-100214
       - https://nvd.nist.gov/vuln/detail/CVE-2026-102226
+  - revision: 25
+    at: "2026-12-08T20:33:07Z"
+    checksum: sha256:297b96bb556a9d45822014c44273306a7a1e0f365c97ca39e0f9ba7a0fa51d7d
+    summary: added CVE-2026-118155 +4
+    changed_fields:
+      - content
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-118155
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-118281
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-118284
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-119973
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-121666
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-08T18:36:29Z"
+lastmod: "2026-12-08T20:32:40Z"
 type: threat
 types:
   - threat
@@ -334,6 +352,7 @@ cpes:
   - cpe:2.3:a:microsoft:365_apps:-:*:*:*:enterprise:*:x64:*
   - cpe:2.3:a:microsoft:365_copilot:*:*:*:*:*:android:*:*
   - cpe:2.3:a:microsoft:azure_api_management:-:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:azure_devops_cli:*:*:*:*:*:azure_cli:*:*
   - cpe:2.3:a:microsoft:configuration_manager_2503:-:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:configuration_manager_2509:-:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:configuration_manager_2603:-:*:*:*:*:*:*:*
@@ -385,11 +404,11 @@ cve_verification:
   CVE-2019-1301:
     status: verified
     source: nvd
-    checked_at: 2026-12-07T19:48:09.894228418Z
+    checked_at: 2026-12-08T20:31:52.17513233Z
   CVE-2020-1108:
     status: verified
     source: nvd
-    checked_at: 2026-12-07T19:48:11.621814604Z
+    checked_at: 2026-12-08T20:31:52.835475309Z
   CVE-2020-17141:
     status: verified
     source: nvd
@@ -401,7 +420,7 @@ cve_verification:
   CVE-2021-26423:
     status: verified
     source: nvd
-    checked_at: 2026-12-07T19:48:23.104079062Z
+    checked_at: 2026-12-08T20:31:53.128844574Z
   CVE-2023-35373:
     status: verified
     source: nvd
@@ -416,8 +435,8 @@ cve_verification:
     checked_at: 2026-12-08T18:27:55.48773037Z
   CVE-2026-69877:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-07T19:48:49.792721595Z
+    source: nvd
+    checked_at: 2026-12-08T20:31:53.666800235Z
   CVE-2026-70049:
     status: verified
     source: cve_program
@@ -482,10 +501,90 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-08T18:27:54.416085439Z
+  CVE-2026-116709:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:32:26.272570508Z
+  CVE-2026-116711:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:32:27.818472591Z
+  CVE-2026-116713:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:32:29.649141089Z
+  CVE-2026-118121:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T20:32:31.28786413Z
+  CVE-2026-118155:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:32:32.972980411Z
+  CVE-2026-118158:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T20:31:53.405646159Z
+  CVE-2026-118281:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:32:34.7670439Z
+  CVE-2026-118284:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:32:36.538984169Z
   CVE-2026-118743:
     status: verified
     source: cve_program
     checked_at: 2026-12-08T18:27:54.697247624Z
+  CVE-2026-119973:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T20:32:38.314190487Z
+  CVE-2026-121666:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:32:40.316825272Z
+  CVE-2026-122851:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T20:31:55.235069177Z
+  CVE-2026-128173:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T20:31:58.41812359Z
+  CVE-2026-130095:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T20:31:59.901411883Z
+  CVE-2026-130098:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T20:32:01.949364615Z
+  CVE-2026-130134:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T20:32:03.735987804Z
+  CVE-2026-130196:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T20:32:05.613088081Z
+  CVE-2026-131664:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:32:07.359683411Z
+  CVE-2026-132566:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T20:32:08.886182033Z
+  CVE-2026-132573:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:32:10.771807559Z
+  CVE-2026-132575:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:32:12.348850053Z
   CVE-2026-133300:
     status: verified
     source: cve_program
@@ -494,6 +593,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-08T18:27:55.106118047Z
+  CVE-2026-145700:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:32:13.866468666Z
 cves:
   - id: CVE-2023-35373
     product: Mono
@@ -588,6 +691,8 @@ cves:
     kev_status: "false"
   - id: CVE-2026-69877
     product: Azure DevOps CLI
+    cvss: 6.5
+    epss: 0.00447
     kev_status: "false"
   - id: CVE-2026-105727
     product: Dynamics NAV (2018)
@@ -624,31 +729,97 @@ cves:
     cvss: 8.8
     epss: 0.01039
     kev_status: "false"
+  - id: CVE-2026-118158
+    product: Exchange Server
+    cvss: 9.8
+    kev_status: "false"
+  - id: CVE-2026-122851
+    product: Windows DNS
+    cvss: 9.8
+    kev_status: "false"
+  - id: CVE-2026-128173
+    product: Exchange Online
+    cvss: 9.8
+    kev_status: "false"
+  - id: CVE-2026-130095
+    product: Office Visio
+    cvss: 9.8
+    kev_status: "false"
+  - id: CVE-2026-130098
+    product: Office Visio
+    cvss: 9.8
+    kev_status: "false"
+  - id: CVE-2026-130134
+    product: Office Visio
+    cvss: 9.8
+    kev_status: "false"
+  - id: CVE-2026-130196
+    product: SharePoint
+    cvss: 9.8
+    kev_status: "false"
+  - id: CVE-2026-131664
+    product: Exchange Online
+    kev_status: "false"
+  - id: CVE-2026-132566
+    product: Windows
+    cvss: 9.8
+    kev_status: "false"
+  - id: CVE-2026-132573
+    product: Exchange Server
+    kev_status: "false"
+  - id: CVE-2026-132575
+    product: Exchange Server
+    kev_status: "false"
+  - id: CVE-2026-145700
+    product: Intune
+    kev_status: "false"
+  - id: CVE-2026-116709
+    product: Windows Hyper-V
+    kev_status: "false"
+  - id: CVE-2026-116711
+    product: Hyper-V
+    kev_status: "false"
+  - id: CVE-2026-116713
+    product: Windows Hyper-V
+    kev_status: "false"
+  - id: CVE-2026-118121
+    product: Hyper-V
+    cvss: 7.5
+    kev_status: "false"
+  - id: CVE-2026-118155
+    product: Exchange Server
+    kev_status: "false"
+  - id: CVE-2026-118281
+    product: Hyper-V
+    kev_status: "false"
+  - id: CVE-2026-118284
+    product: Windows Hyper-V
+    kev_status: "false"
+  - id: CVE-2026-119973
+    product: Hyper-V
+    cvss: 8.2
+    kev_status: "false"
+  - id: CVE-2026-121666
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-102226
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-121666
 updates:
-  - at: "2026-12-08T18:30:44Z"
+  - at: "2026-12-08T20:32:32Z"
     level: L2
-    summary: added CVE-2026-105555, CVE-2026-105730, CVE-2026-109458
+    summary: added CVE-2026-118155 +4
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-105555
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-105730
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-109458
-  - at: "2026-12-08T18:36:27Z"
-    level: L2
-    summary: added CVE-2026-100214, CVE-2026-102226
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-100214
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-102226
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-118155
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-118281
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-118284
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-119973
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-121666
 ---
 
 ## Overview
 
-This roundup covers 28 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure DevOps CLI, Azure Portal, Configuration Manager, Copilot, Dynamics NAV, Exchange Server, Hyper-V, Mono, Profile Data Roaming Service, Remote Desktop Client, Visual Studio Code, Windows, Windows Maps, Windows Subsystem for Linux.
+This roundup covers 48 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure DevOps CLI, Azure Portal, Configuration Manager, Copilot, Dynamics NAV, Exchange Online, Exchange Server, Hyper-V, Intune, Mono, Office Visio, Profile Data Roaming Service, Remote Desktop Client, SharePoint, Visual Studio Code, Windows, Windows DNS, Windows Hyper-V, Windows Maps, Windows Subsystem for Linux.
 
 ## Summary
 
@@ -673,7 +844,7 @@ This roundup covers 28 Microsoft security vulnerabilities. CVSS base scores rang
 | [CVE-2019-1301](#cve-2019-1301) | .NET Core (2.1, 2.2) | High | 7.5 | 5.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2019-1301) (authoritative) |
 | [CVE-2020-1108](#cve-2020-1108) | .NET Core | High | 7.5 | 6.46% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-1108) (authoritative) |
 | [CVE-2021-26423](#cve-2021-26423) | .NET | High | 7.5 | 3.90% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2021-26423) (authoritative) |
-| [CVE-2026-69877](#cve-2026-69877) | Azure DevOps CLI |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69877) (authoritative) |
+| [CVE-2026-69877](#cve-2026-69877) | Azure DevOps CLI | Medium | 6.5 | 0.45% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69877) (authoritative) |
 | [CVE-2026-105727](#cve-2026-105727) | Dynamics NAV (2018) | High | 8.8 | 1.04% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-105727) (authoritative) |
 | [CVE-2026-109470](#cve-2026-109470) | Remote Desktop Client | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109470) (authoritative) |
 | [CVE-2026-103566](#cve-2026-103566) | Hyper-V | High | 8.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-103566) (authoritative) |
@@ -682,14 +853,39 @@ This roundup covers 28 Microsoft security vulnerabilities. CVSS base scores rang
 | [CVE-2026-109458](#cve-2026-109458) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109458) (authoritative) |
 | [CVE-2026-100214](#cve-2026-100214) | Dynamics NAV (2017, 2018) | High | 8.8 | 2.07% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-100214) (authoritative) |
 | [CVE-2026-102226](#cve-2026-102226) | Dynamics NAV (2018) | High | 8.8 | 1.04% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-102226) (authoritative) |
+| [CVE-2026-118158](#cve-2026-118158) | Exchange Server | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-118158) (authoritative) |
+| [CVE-2026-122851](#cve-2026-122851) | Windows DNS | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122851) (authoritative) |
+| [CVE-2026-128173](#cve-2026-128173) | Exchange Online | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128173) (authoritative) |
+| [CVE-2026-130095](#cve-2026-130095) | Office Visio | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130095) (authoritative) |
+| [CVE-2026-130098](#cve-2026-130098) | Office Visio | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130098) (authoritative) |
+| [CVE-2026-130134](#cve-2026-130134) | Office Visio | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130134) (authoritative) |
+| [CVE-2026-130196](#cve-2026-130196) | SharePoint | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130196) (authoritative) |
+| [CVE-2026-131664](#cve-2026-131664) | Exchange Online |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-131664) (authoritative) |
+| [CVE-2026-132566](#cve-2026-132566) | Windows | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132566) (authoritative) |
+| [CVE-2026-132573](#cve-2026-132573) | Exchange Server |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132573) (authoritative) |
+| [CVE-2026-132575](#cve-2026-132575) | Exchange Server |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132575) (authoritative) |
+| [CVE-2026-145700](#cve-2026-145700) | Intune |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145700) (authoritative) |
+| [CVE-2026-116709](#cve-2026-116709) | Windows Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-116709) (authoritative) |
+| [CVE-2026-116711](#cve-2026-116711) | Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-116711) (authoritative) |
+| [CVE-2026-116713](#cve-2026-116713) | Windows Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-116713) (authoritative) |
+| [CVE-2026-118121](#cve-2026-118121) | Hyper-V | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-118121) (authoritative) |
+| [CVE-2026-118155](#cve-2026-118155) | Exchange Server |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-118155) (authoritative) |
+| [CVE-2026-118281](#cve-2026-118281) | Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-118281) (authoritative) |
+| [CVE-2026-118284](#cve-2026-118284) | Windows Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-118284) (authoritative) |
+| [CVE-2026-119973](#cve-2026-119973) | Hyper-V | High | 8.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-119973) (authoritative) |
 
 
 ## By product
 
 - **.NET Core**: [CVE-2021-24112](#cve-2021-24112), [CVE-2019-1301](#cve-2019-1301), [CVE-2020-1108](#cve-2020-1108)
 - **Dynamics NAV**: [CVE-2026-105727](#cve-2026-105727), [CVE-2026-100214](#cve-2026-100214), [CVE-2026-102226](#cve-2026-102226)
-- **Exchange Server**: [CVE-2020-17141](#cve-2020-17141), [CVE-2026-70571](#cve-2026-70571), [CVE-2026-77910](#cve-2026-77910)
+- **Exchange Online**: [CVE-2026-128173](#cve-2026-128173), [CVE-2026-131664](#cve-2026-131664)
+- **Exchange Server**: [CVE-2020-17141](#cve-2020-17141), [CVE-2026-70571](#cve-2026-70571), [CVE-2026-77910](#cve-2026-77910), [CVE-2026-118158](#cve-2026-118158), [CVE-2026-132573](#cve-2026-132573), [CVE-2026-132575](#cve-2026-132575), [CVE-2026-118155](#cve-2026-118155)
+- **Hyper-V**: [CVE-2026-103566](#cve-2026-103566), [CVE-2026-116711](#cve-2026-116711), [CVE-2026-118121](#cve-2026-118121), [CVE-2026-118281](#cve-2026-118281), [CVE-2026-119973](#cve-2026-119973)
+- **Office Visio**: [CVE-2026-130095](#cve-2026-130095), [CVE-2026-130098](#cve-2026-130098), [CVE-2026-130134](#cve-2026-130134)
 - **Visual Studio Code**: [CVE-2026-102232](#cve-2026-102232), [CVE-2026-69370](#cve-2026-69370)
+- **Windows**: [CVE-2026-109458](#cve-2026-109458), [CVE-2026-132566](#cve-2026-132566)
+- **Windows Hyper-V**: [CVE-2026-116709](#cve-2026-116709), [CVE-2026-116713](#cve-2026-116713), [CVE-2026-118284](#cve-2026-118284)
 
 ## Recommendation
 
@@ -975,3 +1171,183 @@ Affected products:
 - Dynamics NAV (2018)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-102226
+
+## CVE-2026-118158
+
+A use-after-free vulnerability in Microsoft Exchange Server allows a remote, unauthorized attacker to achieve remote code execution (RCE). The vulnerability carries a CVSS base score of 9.8, indicating high severity and potential for network-based exploitation.
+
+Affected products:
+- Exchange Server
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-118158
+
+## CVE-2026-122851
+
+CVE-2026-122851 describes a heap-based buffer overflow vulnerability within the Windows DNS component, enabling a remote, unauthorized attacker to achieve privilege escalation.
+
+Affected products:
+- Windows DNS
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122851
+
+## CVE-2026-128173
+
+CVE-2026-128173 is a heap-based buffer overflow vulnerability in Microsoft Exchange Online that could allow an unauthorized, remote attacker to achieve arbitrary code execution via the network. This vulnerability carries a high severity score, indicating significant risk to the availability and integrity of affected cloud environments.
+
+Affected products:
+- Exchange Online
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-128173
+
+## CVE-2026-130095
+
+Microsoft Office Visio contains a use-after-free vulnerability that enables an unauthorized remote attacker to achieve remote code execution (RCE) via network-based exploitation vectors. This vulnerability carries a high CVSS score of 9.8, indicating significant risk to systems with Visio installed.
+
+Affected products:
+- Office Visio
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130095
+
+## CVE-2026-130098
+
+A use-after-free vulnerability exists in Microsoft Office Visio that allows an unauthorized attacker to achieve remote code execution over a network. The vulnerability carries a CVSS base score of 9.8, indicating high severity and potential for significant impact.
+
+Affected products:
+- Office Visio
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130098
+
+## CVE-2026-130134
+
+An incorrect type conversion or cast vulnerability in Microsoft Office Visio enables an unauthenticated remote attacker to achieve remote code execution (RCE) via network-based exploitation, as indicated by a CVSS v3.1 base score of 9.8.
+
+Affected products:
+- Office Visio
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130134
+
+## CVE-2026-130196
+
+CVE-2026-130196 is a remote code execution vulnerability in Microsoft SharePoint caused by insecure deserialization of untrusted data. An unauthorized network attacker can exploit this flaw to execute arbitrary code on the target server, resulting in a CVSS v3.1 base score of 9.8.
+
+Affected products:
+- SharePoint
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130196
+
+## CVE-2026-131664
+
+CVE-2026-131664 describes a heap-based buffer overflow vulnerability in Microsoft Exchange Online that permits remote code execution by an unauthorized attacker over a network. The vulnerability carries a CVSS v3.1 base score of 9.8, indicating a critical severity level, and requires defensive patching via the Microsoft Security Response Center guidance.
+
+Affected products:
+- Exchange Online
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-131664
+
+## CVE-2026-132566
+
+An out-of-bounds write vulnerability exists in the Windows Kerberos implementation, which could allow an unauthenticated attacker to achieve remote code execution over a network. The vulnerability carries a high CVSS severity score of 9.8, indicating the potential for significant impact.
+
+Affected products:
+- Windows
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132566
+
+## CVE-2026-132573
+
+CVE-2026-132573 is a cross-site scripting (XSS) vulnerability in Microsoft Exchange Server that allows an unauthorized attacker to perform spoofing over a network. The vulnerability involves improper neutralization of input during web page generation.
+
+Affected products:
+- Exchange Server
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132573
+
+## CVE-2026-132575
+
+CVE-2026-132575 is a use-after-free vulnerability in Microsoft Exchange Server that enables an unauthenticated attacker to achieve remote code execution over a network. The vulnerability carries a CVSS base score of 9.8, indicating high severity and the potential for significant impact on affected email infrastructure.
+
+Affected products:
+- Exchange Server
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132575
+
+## CVE-2026-145700
+
+CVE-2026-145700 is a heap-based buffer overflow vulnerability in Microsoft Intune that permits an unauthenticated attacker to achieve remote code execution over a network. The vulnerability carries a CVSS score of 9.8, indicating a critical severity level, and requires remediation via official security updates from Microsoft.
+
+Affected products:
+- Intune
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145700
+
+## CVE-2026-116709
+
+A use-after-free vulnerability exists in Windows Hyper-V that allows an authorized local attacker to achieve code execution. The vulnerability is categorized under privilege escalation, as it permits an attacker with local access to gain elevated privileges or execute code within the context of the Hyper-V host.
+
+Affected products:
+- Windows Hyper-V
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-116709
+
+## CVE-2026-116711
+
+A use-after-free vulnerability in the Windows Hyper-V hypervisor allows a locally authenticated attacker to achieve arbitrary code execution. This vulnerability typically impacts the security boundary between a guest virtual machine or a user-space process and the host hypervisor, necessitating monitoring for unusual kernel-mode activity or unexpected process termination within the Hyper-V host environment.
+
+Affected products:
+- Hyper-V
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-116711
+
+## CVE-2026-116713
+
+CVE-2026-116713 is a local privilege escalation vulnerability in Windows Hyper-V caused by a null pointer dereference. An attacker must have authorized local access to the system to exploit this vulnerability, potentially gaining higher privileges.
+
+Affected products:
+- Windows Hyper-V
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-116713
+
+## CVE-2026-118121
+
+A use-after-free vulnerability exists in Windows Hyper-V that allows a locally authenticated attacker to achieve privilege escalation on the host system.
+
+Affected products:
+- Hyper-V
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-118121
+
+## CVE-2026-118155
+
+CVE-2026-118155 is an incorrect authorization vulnerability in Microsoft Exchange Server that enables an already authorized attacker to perform privilege escalation over a network. The vulnerability holds a CVSS v3.1 base score of 8.8.
+
+Affected products:
+- Exchange Server
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-118155
+
+## CVE-2026-118281
+
+CVE-2026-118281 is a vulnerability in Windows Hyper-V caused by improper handling of length parameter inconsistency, which allows an authorized local attacker to perform privilege escalation.
+
+Affected products:
+- Hyper-V
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-118281
+
+## CVE-2026-118284
+
+A use-after-free vulnerability in the Microsoft Windows Hyper-V hypervisor allows a locally authenticated attacker to elevate privileges or execute code by manipulating memory after it has been freed. The vulnerability requires the attacker to already have local access to the system.
+
+Affected products:
+- Windows Hyper-V
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-118284
+
+## CVE-2026-119973
+
+A use-after-free vulnerability exists in Windows Hyper-V that allows an authenticated local attacker to escalate privileges and execute arbitrary code within the host system environment.
+
+Affected products:
+- Hyper-V
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-119973

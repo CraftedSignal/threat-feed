@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--e6face30-d493-5578-8420-7ad19e677470",
+  "id": "bundle--b0f86d39-9abd-5068-9536-4ac01f461339",
   "objects": [
     {
       "type": "attack-pattern",
@@ -7480,6 +7480,17 @@
       "relationship_type": "has",
       "source_ref": "software--955bec94-5ae2-5579-9b77-08ff84c09058",
       "target_ref": "vulnerability--ef4838ff-713d-59ee-abe3-a304067e3358"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0640b3b6-73d9-550d-b229-a3502e437dce",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T20:32:17.000Z",
+      "modified": "2026-12-08T20:32:17.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--b4572c21-2fa0-506a-be81-f290711b7243",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -66763,6 +66774,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--81942fe4-6754-57d0-a06d-3c5150618d98",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T20:32:17.000Z",
+      "modified": "2026-12-08T20:32:17.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--b4572c21-2fa0-506a-be81-f290711b7243",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--819a4e5b-81b5-52b2-aaa9-8199a32fc0d0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -114290,6 +114312,17 @@
       "relationship_type": "has",
       "source_ref": "software--a819abe8-32fc-516a-bb46-1206b077de8b",
       "target_ref": "vulnerability--05b1e5c5-633a-552b-a541-63278a8cc68f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e58ae16a-d336-5b0e-8a68-1ed86cee91f3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--efd5412c-ce6b-5e3e-8a83-bd356a7a9c40",
+      "target_ref": "vulnerability--bdb8ae8f-2722-547c-b13e-6f59c6500be4"
     },
     {
       "type": "relationship",
@@ -194320,30 +194353,43 @@
       "id": "report--497f74e3-a139-5408-8e8e-2928517f4074",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:46:13.000Z",
-      "modified": "2026-12-08T19:05:40.000Z",
+      "modified": "2026-12-08T20:33:07.000Z",
       "name": "Microsoft Security Updates - December 2026",
-      "description": "## Overview\n\nThis roundup covers 28 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure DevOps CLI, Azure Portal, Configuration Manager, Copilot, Dynamics NAV, Exchange Server, Hyper-V, Mono, Profile Data Roaming Service, Remote Desktop Client, Visual Studio Code, Windows, Windows Maps, Windows Subsystem for Linux.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2023-35373](#cve-2023-35373) | Mono | Medium | 5.3 | 0.80% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373) (authoritative) |\n| [CVE-2026-106473](#cve-2026-106473) | Azure Data Explorer plugin (\u003c 8.0.0) | High | 7.7 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-106473) (authoritative) |\n| [CVE-2026-78439](#cve-2026-78439) | 365 Copilot | High | 8.8 | 0.76% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-78439) (authoritative) |\n| [CVE-2026-81955](#cve-2026-81955) | 365 Apps | High | 8.8 | 0.84% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-81955) (authoritative) |\n| [CVE-2026-102232](#cve-2026-102232) | Visual Studio Code | High | 7.0 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-102232) (authoritative) |\n| [CVE-2026-69370](#cve-2026-69370) | Visual Studio Code | High | 8.8 | 0.86% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69370) (authoritative) |\n| [CVE-2026-70049](#cve-2026-70049) | Configuration Manager | High | 8.0 | 2.66% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70049) (authoritative) |\n| [CVE-2026-109480](#cve-2026-109480) | Profile Data Roaming Service | Critical | 9.6 | 1.11% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109480) (authoritative) |\n| [CVE-2026-69515](#cve-2026-69515) | Azure Portal | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515) (authoritative) |\n| [CVE-2026-133300](#cve-2026-133300) | Azure Center for SAP Solutions | Critical | 10.0 | 1.50% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300) (authoritative) |\n| [CVE-2026-118743](#cve-2026-118743) | Copilot | Critical | 9.6 | 1.15% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743) (authoritative) |\n| [CVE-2026-139934](#cve-2026-139934) | Azure API Management | Critical | 9.8 | 2.77% | yes | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934) (authoritative) |\n| [CVE-2020-17141](#cve-2020-17141) | Exchange Server (2016 CU17, 2016 CU18, 2019 CU6, 2019 CU7) | High | 8.4 | 6.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-17141) (authoritative) |\n| [CVE-2021-24112](#cve-2021-24112) | .NET Core | High | 8.1 | 3.76% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112) (authoritative) |\n| [CVE-2026-70571](#cve-2026-70571) | Exchange Server (2016 cumulative update 23) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70571) (authoritative) |\n| [CVE-2026-77910](#cve-2026-77910) | Exchange Server (2016 CU23) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-77910) (authoritative) |\n| [CVE-2019-1301](#cve-2019-1301) | .NET Core (2.1, 2.2) | High | 7.5 | 5.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2019-1301) (authoritative) |\n| [CVE-2020-1108](#cve-2020-1108) | .NET Core | High | 7.5 | 6.46% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-1108) (authoritative) |\n| [CVE-2021-26423](#cve-2021-26423) | .NET | High | 7.5 | 3.90% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2021-26423) (authoritative) |\n| [CVE-2026-69877](#cve-2026-69877) | Azure DevOps CLI |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69877) (authoritative) |\n| [CVE-2026-105727](#cve-2026-105727) | Dynamics NAV (2018) | High | 8.8 | 1.04% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-105727) (authoritative) |\n| [CVE-2026-109470](#cve-2026-109470) | Remote Desktop Client | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109470) (authoritative) |\n| [CVE-2026-103566](#cve-2026-103566) | Hyper-V | High | 8.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-103566) (authoritative) |\n| [CVE-2026-105555](#cve-2026-105555) | Windows Maps | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-105555) (authoritative) |\n| [CVE-2026-105730](#cve-2026-105730) | Windows Subsystem for Linux | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-105730) (authoritative) |\n| [CVE-2026-109458](#cve-2026-109458) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109458) (authoritative) |\n| [CVE-2026-100214](#cve-2026-100214) | Dynamics NAV (2017, 2018) | High | 8.8 | 2.07% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-100214) (authoritative) |\n| [CVE-2026-102226](#cve-2026-102226) | Dynamics NAV (2018) | High | 8.8 | 1.04% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-102226) (authoritative) |\n\n\n## By product\n\n- **.NET Core**: [CVE-2021-24112](#cve-2021-24112), [CVE-2019-1301](#cve-2019-1301), [CVE-2020-1108](#cve-2020-1108)\n- **Dynamics NAV**: [CVE-2026-105727](#cve-2026-105727), [CVE-2026-100214](#cve-2026-100214), [CVE-2026-102226](#cve-2026-102226)\n- **Exchange Server**: [CVE-2020-17141](#cve-2020-17141), [CVE-2026-70571](#cve-2026-70571), [CVE-2026-77910](#cve-2026-77910)\n- **Visual Studio Code**: [CVE-2026-102232](#cve-2026-102232), [CVE-2026-69370](#cve-2026-69370)\n\n## Recommendation\n\nReview affected products and apply Microsoft's December 2026 security updates.\n\n## CVE-2023-35373\n\nCVE-2023-35373 describes a spoofing vulnerability in Microsoft's implementation of Mono related to Authenticode signature validation. An attacker could exploit this issue to bypass security features that rely on the integrity of Authenticode signatures.\n\nAffected products:\n- Mono\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373\n\n## CVE-2026-106473\n\nThe Azure Data Explorer plugin is vulnerable to server-side request forgery (SSRF) due to improper validation of the cluster URL. An authenticated user with query access can manipulate the cluster URL in a resource request, forcing the plugin to send internal requests and sensitive Azure access tokens to an attacker-controlled host.\n\nAffected products:\n- Azure Data Explorer plugin (\u003c 8.0.0)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-106473\n\n## CVE-2026-78439\n\nCVE-2026-78439 is a stack-based buffer overflow vulnerability in the Microsoft Graphics Component. An unauthorized remote attacker could leverage this flaw to execute arbitrary code on affected versions of Microsoft 365 and Office software running on macOS or Android platforms.\n\nAffected products:\n- 365 Copilot\n- Microsoft 365\n- Office 2021\n- Office 2024\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-78439\n\n## CVE-2026-81955\n\nCVE-2026-81955 describes a heap-based buffer overflow vulnerability within the Microsoft Graphics Component. This flaw allows an unauthorized attacker to achieve remote code execution over a network. The vulnerability impacts a wide range of current and legacy Microsoft Office versions and Windows operating systems.\n\nAffected products:\n- 365 Apps\n- Microsoft 365\n- Office 2016\n- Office 2019\n- Office 2021\n- Office 2024\n- Windows 10\n- Windows 11\n- Windows Server 2012\n- Windows Server 2016\n- Windows Server 2019\n- Windows Server 2022\n- Windows Server 2025\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-81955\n\n## CVE-2026-102232\n\nAn incorrect authorization vulnerability exists in Visual Studio Code that permits a local unauthorized attacker to bypass security features.\n\nAffected products:\n- Visual Studio Code\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-102232\n\n## CVE-2026-69370\n\nCVE-2026-69370 is a command injection vulnerability in Visual Studio Code that allows an unauthorized attacker to execute arbitrary code over a network. The vulnerability exists due to improper neutralization of special elements used in commands, potentially allowing remote code execution if an attacker can leverage the flaw.\n\nAffected products:\n- Visual Studio Code\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-69370\n\n## CVE-2026-70049\n\nCVE-2026-70049 describes an SQL injection vulnerability in Microsoft Configuration Manager that allows an authorized attacker on an adjacent network to achieve privilege escalation.\n\nAffected products:\n- Configuration Manager\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-70049\n\n## CVE-2026-109480\n\nCVE-2026-109480 is a Server-Side Request Forgery (SSRF) vulnerability in the Microsoft Profile Data Roaming Service (PDRS). An authorized attacker can leverage this vulnerability to perform unauthorized requests, potentially leading to privilege escalation over a network.\n\nAffected products:\n- Profile Data Roaming Service\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-109480\n\n## CVE-2026-69515\n\nCVE-2026-69515 is an elevation of privilege vulnerability in Azure Portal caused by improper input validation, allowing an authorized attacker to escalate their privileges over a network.\n\nAffected products:\n- Azure Portal\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515\n\n## CVE-2026-133300\n\nMicrosoft has disclosed a Remote Code Execution (RCE) vulnerability in Azure Center for SAP Solutions (CVE-2026-133300) resulting from incorrect authorization. An unauthorized attacker could leverage this flaw to execute arbitrary code over a network environment.\n\nAffected products:\n- Azure Center for SAP Solutions\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300\n\n## CVE-2026-118743\n\nMicrosoft Copilot contains a server-side request forgery (SSRF) vulnerability that allows an authorized attacker to achieve privilege escalation over a network.\n\nAffected products:\n- Copilot\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743\n\n## CVE-2026-139934\n\nMicrosoft has identified an elevation of privilege vulnerability in Azure API Management due to incorrect authorization checks. An unauthorized, remote attacker could exploit this flaw over the network to gain elevated privileges within the service environment.\n\nAffected products:\n- Azure API Management\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934\n\n## CVE-2020-17141\n\nCVE-2020-17141 is a remote code execution vulnerability in Microsoft Exchange Server. It affects specific cumulative updates of Exchange Server 2016 and 2019, potentially allowing an authenticated attacker to execute arbitrary code on the server.\n\nAffected products:\n- Exchange Server (2016 CU17, 2016 CU18, 2019 CU6, 2019 CU7)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2020-17141\n\n## CVE-2021-24112\n\nCVE-2021-24112 is a remote code execution vulnerability in .NET Core that occurs due to improper handling of objects in memory. Successful exploitation allows an attacker to execute arbitrary code within the context of the current process.\n\nAffected products:\n- .NET Core\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112\n\n## CVE-2026-70571\n\nCVE-2026-70571 is a stack-based buffer overflow vulnerability in Microsoft Exchange Server that permits unauthenticated, remote attackers to achieve arbitrary code execution via network requests. This vulnerability affects specific cumulative updates of Exchange Server 2016 and 2019, as well as the Subscription Edition.\n\nAffected products:\n- Exchange Server (2016 cumulative update 23)\n- Exchange Server (2019 cumulative update 14)\n- Exchange Server (2019 cumulative update 15)\n- Exchange Server Subscription Edition\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-70571\n\n## CVE-2026-77910\n\nCVE-2026-77910 is an incorrect authorization vulnerability in Microsoft Exchange Server that allows an authenticated attacker to elevate privileges over the network. The vulnerability impacts various versions of Exchange Server 2016, 2019, and the Subscription Edition.\n\nAffected products:\n- Exchange Server (2016 CU23)\n- Exchange Server (2019 CU14)\n- Exchange Server (2019 CU15)\n- Exchange Server Subscription Edition\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-77910\n\n## CVE-2019-1301\n\nA denial of service vulnerability exists in .NET Core and PowerShell due to improper handling of web requests. An attacker could exploit this flaw to cause the service to stop responding to requests, resulting in a denial of service condition.\n\nAffected products:\n- .NET Core (2.1, 2.2)\n- PowerShell (6.1, 6.2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2019-1301\n\n## CVE-2020-1108\n\nCVE-2020-1108 is a denial-of-service vulnerability in .NET Core and .NET Framework. The flaw arises from improper handling of web requests, allowing a remote, unauthenticated attacker to cause a denial-of-service condition by sending specially crafted web requests to an affected application.\n\nAffected products:\n- .NET Core\n- .NET Framework\n- Visual Studio\n- PowerShell\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2020-1108\n\n## CVE-2021-26423\n\nA denial of service vulnerability exists in .NET Core, .NET, PowerShell, and Visual Studio that could allow an attacker to cause an application or service to stop responding or crash.\n\nAffected products:\n- .NET\n- .NET Core\n- PowerShell\n- Visual Studio 2017\n- Visual Studio 2019\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2021-26423\n\n## CVE-2026-69877\n\nAn origin validation error in the Microsoft Azure DevOps CLI allows an unauthenticated, remote attacker to perform information disclosure over the network by bypassing cross-origin restrictions.\n\nAffected products:\n- Azure DevOps CLI\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-69877\n\n## CVE-2026-105727\n\nCVE-2026-105727 is a path traversal vulnerability in Microsoft Dynamics NAV 2018 that allows an authorized attacker to gain elevated privileges over a network by controlling file names or paths.\n\nAffected products:\n- Dynamics NAV (2018)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-105727\n\n## CVE-2026-109470\n\nA trust boundary violation vulnerability in the Microsoft Remote Desktop Client allows a remote, unauthorized attacker to achieve arbitrary code execution via the network. This vulnerability carries a high CVSS base score of 9.6, indicating significant potential for impact and ease of remote exploitation.\n\nAffected products:\n- Remote Desktop Client\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-109470\n\n## CVE-2026-103566\n\nCVE-2026-103566 describes a stack-based buffer overflow vulnerability in Windows Hyper-V that allows an authorized attacker to escalate privileges locally. The vulnerability is triggered during interactions with the hypervisor, necessitating existing local access to the system.\n\nAffected products:\n- Hyper-V\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-103566\n\n## CVE-2026-105555\n\nCVE-2026-105555 is an integer underflow vulnerability in the Windows Maps application. An authorized local attacker can exploit this flaw to escalate privileges on the affected Windows system.\n\nAffected products:\n- Windows Maps\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-105555\n\n## CVE-2026-105730\n\nA use-after-free vulnerability exists in the Windows Subsystem for Linux (WSL) that allows a locally authenticated attacker to elevate their privileges. Successful exploitation requires the attacker to already have local access to the system.\n\nAffected products:\n- Windows Subsystem for Linux\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-105730\n\n## CVE-2026-109458\n\nAn out-of-bounds read vulnerability in Windows Parental Controls allows an authorized local attacker to escalate privileges. The vulnerability has been assigned a CVSS 3.1 base score of 7.0.\n\nAffected products:\n- Windows\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-109458\n\n## CVE-2026-100214\n\nMicrosoft Dynamics NAV 2017 and 2018 are vulnerable to a deserialization of untrusted data flaw, which enables an authorized attacker to achieve remote code execution over a network. The vulnerability requires the attacker to be authorized within the environment to exploit the deserialization mechanism.\n\nAffected products:\n- Dynamics NAV (2017, 2018)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-100214\n\n## CVE-2026-102226\n\nCVE-2026-102226 is a path traversal vulnerability in Microsoft Dynamics NAV 2018 that allows an authorized attacker to escalate privileges. The vulnerability occurs due to improper limitation of pathnames to a restricted directory.\n\nAffected products:\n- Dynamics NAV (2018)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-102226",
+      "description": "## Overview\n\nThis roundup covers 48 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure DevOps CLI, Azure Portal, Configuration Manager, Copilot, Dynamics NAV, Exchange Online, Exchange Server, Hyper-V, Intune, Mono, Office Visio, Profile Data Roaming Service, Remote Desktop Client, SharePoint, Visual Studio Code, Windows, Windows DNS, Windows Hyper-V, Windows Maps, Windows Subsystem for Linux.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2023-35373](#cve-2023-35373) | Mono | Medium | 5.3 | 0.80% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373) (authoritative) |\n| [CVE-2026-106473](#cve-2026-106473) | Azure Data Explorer plugin (\u003c 8.0.0) | High | 7.7 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-106473) (authoritative) |\n| [CVE-2026-78439](#cve-2026-78439) | 365 Copilot | High | 8.8 | 0.76% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-78439) (authoritative) |\n| [CVE-2026-81955](#cve-2026-81955) | 365 Apps | High | 8.8 | 0.84% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-81955) (authoritative) |\n| [CVE-2026-102232](#cve-2026-102232) | Visual Studio Code | High | 7.0 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-102232) (authoritative) |\n| [CVE-2026-69370](#cve-2026-69370) | Visual Studio Code | High | 8.8 | 0.86% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69370) (authoritative) |\n| [CVE-2026-70049](#cve-2026-70049) | Configuration Manager | High | 8.0 | 2.66% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70049) (authoritative) |\n| [CVE-2026-109480](#cve-2026-109480) | Profile Data Roaming Service | Critical | 9.6 | 1.11% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109480) (authoritative) |\n| [CVE-2026-69515](#cve-2026-69515) | Azure Portal | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515) (authoritative) |\n| [CVE-2026-133300](#cve-2026-133300) | Azure Center for SAP Solutions | Critical | 10.0 | 1.50% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300) (authoritative) |\n| [CVE-2026-118743](#cve-2026-118743) | Copilot | Critical | 9.6 | 1.15% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743) (authoritative) |\n| [CVE-2026-139934](#cve-2026-139934) | Azure API Management | Critical | 9.8 | 2.77% | yes | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934) (authoritative) |\n| [CVE-2020-17141](#cve-2020-17141) | Exchange Server (2016 CU17, 2016 CU18, 2019 CU6, 2019 CU7) | High | 8.4 | 6.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-17141) (authoritative) |\n| [CVE-2021-24112](#cve-2021-24112) | .NET Core | High | 8.1 | 3.76% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112) (authoritative) |\n| [CVE-2026-70571](#cve-2026-70571) | Exchange Server (2016 cumulative update 23) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70571) (authoritative) |\n| [CVE-2026-77910](#cve-2026-77910) | Exchange Server (2016 CU23) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-77910) (authoritative) |\n| [CVE-2019-1301](#cve-2019-1301) | .NET Core (2.1, 2.2) | High | 7.5 | 5.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2019-1301) (authoritative) |\n| [CVE-2020-1108](#cve-2020-1108) | .NET Core | High | 7.5 | 6.46% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-1108) (authoritative) |\n| [CVE-2021-26423](#cve-2021-26423) | .NET | High | 7.5 | 3.90% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2021-26423) (authoritative) |\n| [CVE-2026-69877](#cve-2026-69877) | Azure DevOps CLI | Medium | 6.5 | 0.45% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69877) (authoritative) |\n| [CVE-2026-105727](#cve-2026-105727) | Dynamics NAV (2018) | High | 8.8 | 1.04% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-105727) (authoritative) |\n| [CVE-2026-109470](#cve-2026-109470) | Remote Desktop Client | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109470) (authoritative) |\n| [CVE-2026-103566](#cve-2026-103566) | Hyper-V | High | 8.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-103566) (authoritative) |\n| [CVE-2026-105555](#cve-2026-105555) | Windows Maps | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-105555) (authoritative) |\n| [CVE-2026-105730](#cve-2026-105730) | Windows Subsystem for Linux | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-105730) (authoritative) |\n| [CVE-2026-109458](#cve-2026-109458) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109458) (authoritative) |\n| [CVE-2026-100214](#cve-2026-100214) | Dynamics NAV (2017, 2018) | High | 8.8 | 2.07% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-100214) (authoritative) |\n| [CVE-2026-102226](#cve-2026-102226) | Dynamics NAV (2018) | High | 8.8 | 1.04% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-102226) (authoritative) |\n| [CVE-2026-118158](#cve-2026-118158) | Exchange Server | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-118158) (authoritative) |\n| [CVE-2026-122851](#cve-2026-122851) | Windows DNS | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122851) (authoritative) |\n| [CVE-2026-128173](#cve-2026-128173) | Exchange Online | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128173) (authoritative) |\n| [CVE-2026-130095](#cve-2026-130095) | Office Visio | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130095) (authoritative) |\n| [CVE-2026-130098](#cve-2026-130098) | Office Visio | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130098) (authoritative) |\n| [CVE-2026-130134](#cve-2026-130134) | Office Visio | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130134) (authoritative) |\n| [CVE-2026-130196](#cve-2026-130196) | SharePoint | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130196) (authoritative) |\n| [CVE-2026-131664](#cve-2026-131664) | Exchange Online |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-131664) (authoritative) |\n| [CVE-2026-132566](#cve-2026-132566) | Windows | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132566) (authoritative) |\n| [CVE-2026-132573](#cve-2026-132573) | Exchange Server |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132573) (authoritative) |\n| [CVE-2026-132575](#cve-2026-132575) | Exchange Server |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132575) (authoritative) |\n| [CVE-2026-145700](#cve-2026-145700) | Intune |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145700) (authoritative) |\n| [CVE-2026-116709](#cve-2026-116709) | Windows Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-116709) (authoritative) |\n| [CVE-2026-116711](#cve-2026-116711) | Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-116711) (authoritative) |\n| [CVE-2026-116713](#cve-2026-116713) | Windows Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-116713) (authoritative) |\n| [CVE-2026-118121](#cve-2026-118121) | Hyper-V | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-118121) (authoritative) |\n| [CVE-2026-118155](#cve-2026-118155) | Exchange Server |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-118155) (authoritative) |\n| [CVE-2026-118281](#cve-2026-118281) | Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-118281) (authoritative) |\n| [CVE-2026-118284](#cve-2026-118284) | Windows Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-118284) (authoritative) |\n| [CVE-2026-119973](#cve-2026-119973) | Hyper-V | High | 8.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-119973) (authoritative) |\n\n\n## By product\n\n- **.NET Core**: [CVE-2021-24112](#cve-2021-24112), [CVE-2019-1301](#cve-2019-1301), [CVE-2020-1108](#cve-2020-1108)\n- **Dynamics NAV**: [CVE-2026-105727](#cve-2026-105727), [CVE-2026-100214](#cve-2026-100214), [CVE-2026-102226](#cve-2026-102226)\n- **Exchange Online**: [CVE-2026-128173](#cve-2026-128173), [CVE-2026-131664](#cve-2026-131664)\n- **Exchange Server**: [CVE-2020-17141](#cve-2020-17141), [CVE-2026-70571](#cve-2026-70571), [CVE-2026-77910](#cve-2026-77910), [CVE-2026-118158](#cve-2026-118158), [CVE-2026-132573](#cve-2026-132573), [CVE-2026-132575](#cve-2026-132575), [CVE-2026-118155](#cve-2026-118155)\n- **Hyper-V**: [CVE-2026-103566](#cve-2026-103566), [CVE-2026-116711](#cve-2026-116711), [CVE-2026-118121](#cve-2026-118121), [CVE-2026-118281](#cve-2026-118281), [CVE-2026-119973](#cve-2026-119973)\n- **Office Visio**: [CVE-2026-130095](#cve-2026-130095), [CVE-2026-130098](#cve-2026-130098), [CVE-2026-130134](#cve-2026-130134)\n- **Visual Studio Code**: [CVE-2026-102232](#cve-2026-102232), [CVE-2026-69370](#cve-2026-69370)\n- **Windows**: [CVE-2026-109458](#cve-2026-109458), [CVE-2026-132566](#cve-2026-132566)\n- **Windows Hyper-V**: [CVE-2026-116709](#cve-2026-116709), [CVE-2026-116713](#cve-2026-116713), [CVE-2026-118284](#cve-2026-118284)\n\n## Recommendation\n\nReview affected products and apply Microsoft's December 2026 security updates.\n\n## CVE-2023-35373\n\nCVE-2023-35373 describes a spoofing vulnerability in Microsoft's implementation of Mono related to Authenticode signature validation. An attacker could exploit this issue to bypass security features that rely on the integrity of Authenticode signatures.\n\nAffected products:\n- Mono\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373\n\n## CVE-2026-106473\n\nThe Azure Data Explorer plugin is vulnerable to server-side request forgery (SSRF) due to improper validation of the cluster URL. An authenticated user with query access can manipulate the cluster URL in a resource request, forcing the plugin to send internal requests and sensitive Azure access tokens to an attacker-controlled host.\n\nAffected products:\n- Azure Data Explorer plugin (\u003c 8.0.0)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-106473\n\n## CVE-2026-78439\n\nCVE-2026-78439 is a stack-based buffer overflow vulnerability in the Microsoft Graphics Component. An unauthorized remote attacker could leverage this flaw to execute arbitrary code on affected versions of Microsoft 365 and Office software running on macOS or Android platforms.\n\nAffected products:\n- 365 Copilot\n- Microsoft 365\n- Office 2021\n- Office 2024\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-78439\n\n## CVE-2026-81955\n\nCVE-2026-81955 describes a heap-based buffer overflow vulnerability within the Microsoft Graphics Component. This flaw allows an unauthorized attacker to achieve remote code execution over a network. The vulnerability impacts a wide range of current and legacy Microsoft Office versions and Windows operating systems.\n\nAffected products:\n- 365 Apps\n- Microsoft 365\n- Office 2016\n- Office 2019\n- Office 2021\n- Office 2024\n- Windows 10\n- Windows 11\n- Windows Server 2012\n- Windows Server 2016\n- Windows Server 2019\n- Windows Server 2022\n- Windows Server 2025\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-81955\n\n## CVE-2026-102232\n\nAn incorrect authorization vulnerability exists in Visual Studio Code that permits a local unauthorized attacker to bypass security features.\n\nAffected products:\n- Visual Studio Code\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-102232\n\n## CVE-2026-69370\n\nCVE-2026-69370 is a command injection vulnerability in Visual Studio Code that allows an unauthorized attacker to execute arbitrary code over a network. The vulnerability exists due to improper neutralization of special elements used in commands, potentially allowing remote code execution if an attacker can leverage the flaw.\n\nAffected products:\n- Visual Studio Code\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-69370\n\n## CVE-2026-70049\n\nCVE-2026-70049 describes an SQL injection vulnerability in Microsoft Configuration Manager that allows an authorized attacker on an adjacent network to achieve privilege escalation.\n\nAffected products:\n- Configuration Manager\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-70049\n\n## CVE-2026-109480\n\nCVE-2026-109480 is a Server-Side Request Forgery (SSRF) vulnerability in the Microsoft Profile Data Roaming Service (PDRS). An authorized attacker can leverage this vulnerability to perform unauthorized requests, potentially leading to privilege escalation over a network.\n\nAffected products:\n- Profile Data Roaming Service\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-109480\n\n## CVE-2026-69515\n\nCVE-2026-69515 is an elevation of privilege vulnerability in Azure Portal caused by improper input validation, allowing an authorized attacker to escalate their privileges over a network.\n\nAffected products:\n- Azure Portal\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515\n\n## CVE-2026-133300\n\nMicrosoft has disclosed a Remote Code Execution (RCE) vulnerability in Azure Center for SAP Solutions (CVE-2026-133300) resulting from incorrect authorization. An unauthorized attacker could leverage this flaw to execute arbitrary code over a network environment.\n\nAffected products:\n- Azure Center for SAP Solutions\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300\n\n## CVE-2026-118743\n\nMicrosoft Copilot contains a server-side request forgery (SSRF) vulnerability that allows an authorized attacker to achieve privilege escalation over a network.\n\nAffected products:\n- Copilot\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743\n\n## CVE-2026-139934\n\nMicrosoft has identified an elevation of privilege vulnerability in Azure API Management due to incorrect authorization checks. An unauthorized, remote attacker could exploit this flaw over the network to gain elevated privileges within the service environment.\n\nAffected products:\n- Azure API Management\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934\n\n## CVE-2020-17141\n\nCVE-2020-17141 is a remote code execution vulnerability in Microsoft Exchange Server. It affects specific cumulative updates of Exchange Server 2016 and 2019, potentially allowing an authenticated attacker to execute arbitrary code on the server.\n\nAffected products:\n- Exchange Server (2016 CU17, 2016 CU18, 2019 CU6, 2019 CU7)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2020-17141\n\n## CVE-2021-24112\n\nCVE-2021-24112 is a remote code execution vulnerability in .NET Core that occurs due to improper handling of objects in memory. Successful exploitation allows an attacker to execute arbitrary code within the context of the current process.\n\nAffected products:\n- .NET Core\n\nSource: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112\n\n## CVE-2026-70571\n\nCVE-2026-70571 is a stack-based buffer overflow vulnerability in Microsoft Exchange Server that permits unauthenticated, remote attackers to achieve arbitrary code execution via network requests. This vulnerability affects specific cumulative updates of Exchange Server 2016 and 2019, as well as the Subscription Edition.\n\nAffected products:\n- Exchange Server (2016 cumulative update 23)\n- Exchange Server (2019 cumulative update 14)\n- Exchange Server (2019 cumulative update 15)\n- Exchange Server Subscription Edition\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-70571\n\n## CVE-2026-77910\n\nCVE-2026-77910 is an incorrect authorization vulnerability in Microsoft Exchange Server that allows an authenticated attacker to elevate privileges over the network. The vulnerability impacts various versions of Exchange Server 2016, 2019, and the Subscription Edition.\n\nAffected products:\n- Exchange Server (2016 CU23)\n- Exchange Server (2019 CU14)\n- Exchange Server (2019 CU15)\n- Exchange Server Subscription Edition\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-77910\n\n## CVE-2019-1301\n\nA denial of service vulnerability exists in .NET Core and PowerShell due to improper handling of web requests. An attacker could exploit this flaw to cause the service to stop responding to requests, resulting in a denial of service condition.\n\nAffected products:\n- .NET Core (2.1, 2.2)\n- PowerShell (6.1, 6.2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2019-1301\n\n## CVE-2020-1108\n\nCVE-2020-1108 is a denial-of-service vulnerability in .NET Core and .NET Framework. The flaw arises from improper handling of web requests, allowing a remote, unauthenticated attacker to cause a denial-of-service condition by sending specially crafted web requests to an affected application.\n\nAffected products:\n- .NET Core\n- .NET Framework\n- Visual Studio\n- PowerShell\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2020-1108\n\n## CVE-2021-26423\n\nA denial of service vulnerability exists in .NET Core, .NET, PowerShell, and Visual Studio that could allow an attacker to cause an application or service to stop responding or crash.\n\nAffected products:\n- .NET\n- .NET Core\n- PowerShell\n- Visual Studio 2017\n- Visual Studio 2019\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2021-26423\n\n## CVE-2026-69877\n\nAn origin validation error in the Microsoft Azure DevOps CLI allows an unauthenticated, remote attacker to perform information disclosure over the network by bypassing cross-origin restrictions.\n\nAffected products:\n- Azure DevOps CLI\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-69877\n\n## CVE-2026-105727\n\nCVE-2026-105727 is a path traversal vulnerability in Microsoft Dynamics NAV 2018 that allows an authorized attacker to gain elevated privileges over a network by controlling file names or paths.\n\nAffected products:\n- Dynamics NAV (2018)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-105727\n\n## CVE-2026-109470\n\nA trust boundary violation vulnerability in the Microsoft Remote Desktop Client allows a remote, unauthorized attacker to achieve arbitrary code execution via the network. This vulnerability carries a high CVSS base score of 9.6, indicating significant potential for impact and ease of remote exploitation.\n\nAffected products:\n- Remote Desktop Client\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-109470\n\n## CVE-2026-103566\n\nCVE-2026-103566 describes a stack-based buffer overflow vulnerability in Windows Hyper-V that allows an authorized attacker to escalate privileges locally. The vulnerability is triggered during interactions with the hypervisor, necessitating existing local access to the system.\n\nAffected products:\n- Hyper-V\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-103566\n\n## CVE-2026-105555\n\nCVE-2026-105555 is an integer underflow vulnerability in the Windows Maps application. An authorized local attacker can exploit this flaw to escalate privileges on the affected Windows system.\n\nAffected products:\n- Windows Maps\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-105555\n\n## CVE-2026-105730\n\nA use-after-free vulnerability exists in the Windows Subsystem for Linux (WSL) that allows a locally authenticated attacker to elevate their privileges. Successful exploitation requires the attacker to already have local access to the system.\n\nAffected products:\n- Windows Subsystem for Linux\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-105730\n\n## CVE-2026-109458\n\nAn out-of-bounds read vulnerability in Windows Parental Controls allows an authorized local attacker to escalate privileges. The vulnerability has been assigned a CVSS 3.1 base score of 7.0.\n\nAffected products:\n- Windows\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-109458\n\n## CVE-2026-100214\n\nMicrosoft Dynamics NAV 2017 and 2018 are vulnerable to a deserialization of untrusted data flaw, which enables an authorized attacker to achieve remote code execution over a network. The vulnerability requires the attacker to be authorized within the environment to exploit the deserialization mechanism.\n\nAffected products:\n- Dynamics NAV (2017, 2018)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-100214\n\n## CVE-2026-102226\n\nCVE-2026-102226 is a path traversal vulnerability in Microsoft Dynamics NAV 2018 that allows an authorized attacker to escalate privileges. The vulnerability occurs due to improper limitation of pathnames to a restricted directory.\n\nAffected products:\n- Dynamics NAV (2018)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-102226\n\n## CVE-2026-118158\n\nA use-after-free vulnerability in Microsoft Exchange Server allows a remote, unauthorized attacker to achieve remote code execution (RCE). The vulnerability carries a CVSS base score of 9.8, indicating high severity and potential for network-based exploitation.\n\nAffected products:\n- Exchange Server\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-118158\n\n## CVE-2026-122851\n\nCVE-2026-122851 describes a heap-based buffer overflow vulnerability within the Windows DNS component, enabling a remote, unauthorized attacker to achieve privilege escalation.\n\nAffected products:\n- Windows DNS\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-122851\n\n## CVE-2026-128173\n\nCVE-2026-128173 is a heap-based buffer overflow vulnerability in Microsoft Exchange Online that could allow an unauthorized, remote attacker to achieve arbitrary code execution via the network. This vulnerability carries a high severity score, indicating significant risk to the availability and integrity of affected cloud environments.\n\nAffected products:\n- Exchange Online\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-128173\n\n## CVE-2026-130095\n\nMicrosoft Office Visio contains a use-after-free vulnerability that enables an unauthorized remote attacker to achieve remote code execution (RCE) via network-based exploitation vectors. This vulnerability carries a high CVSS score of 9.8, indicating significant risk to systems with Visio installed.\n\nAffected products:\n- Office Visio\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-130095\n\n## CVE-2026-130098\n\nA use-after-free vulnerability exists in Microsoft Office Visio that allows an unauthorized attacker to achieve remote code execution over a network. The vulnerability carries a CVSS base score of 9.8, indicating high severity and potential for significant impact.\n\nAffected products:\n- Office Visio\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-130098\n\n## CVE-2026-130134\n\nAn incorrect type conversion or cast vulnerability in Microsoft Office Visio enables an unauthenticated remote attacker to achieve remote code execution (RCE) via network-based exploitation, as indicated by a CVSS v3.1 base score of 9.8.\n\nAffected products:\n- Office Visio\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-130134\n\n## CVE-2026-130196\n\nCVE-2026-130196 is a remote code execution vulnerability in Microsoft SharePoint caused by insecure deserialization of untrusted data. An unauthorized network attacker can exploit this flaw to execute arbitrary code on the target server, resulting in a CVSS v3.1 base score of 9.8.\n\nAffected products:\n- SharePoint\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-130196\n\n## CVE-2026-131664\n\nCVE-2026-131664 describes a heap-based buffer overflow vulnerability in Microsoft Exchange Online that permits remote code execution by an unauthorized attacker over a network. The vulnerability carries a CVSS v3.1 base score of 9.8, indicating a critical severity level, and requires defensive patching via the Microsoft Security Response Center guidance.\n\nAffected products:\n- Exchange Online\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-131664\n\n## CVE-2026-132566\n\nAn out-of-bounds write vulnerability exists in the Windows Kerberos implementation, which could allow an unauthenticated attacker to achieve remote code execution over a network. The vulnerability carries a high CVSS severity score of 9.8, indicating the potential for significant impact.\n\nAffected products:\n- Windows\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-132566\n\n## CVE-2026-132573\n\nCVE-2026-132573 is a cross-site scripting (XSS) vulnerability in Microsoft Exchange Server that allows an unauthorized attacker to perform spoofing over a network. The vulnerability involves improper neutralization of input during web page generation.\n\nAffected products:\n- Exchange Server\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-132573\n\n## CVE-2026-132575\n\nCVE-2026-132575 is a use-after-free vulnerability in Microsoft Exchange Server that enables an unauthenticated attacker to achieve remote code execution over a network. The vulnerability carries a CVSS base score of 9.8, indicating high severity and the potential for significant impact on affected email infrastructure.\n\nAffected products:\n- Exchange Server\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-132575\n\n## CVE-2026-145700\n\nCVE-2026-145700 is a heap-based buffer overflow vulnerability in Microsoft Intune that permits an unauthenticated attacker to achieve remote code execution over a network. The vulnerability carries a CVSS score of 9.8, indicating a critical severity level, and requires remediation via official security updates from Microsoft.\n\nAffected products:\n- Intune\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-145700\n\n## CVE-2026-116709\n\nA use-after-free vulnerability exists in Windows Hyper-V that allows an authorized local attacker to achieve code execution. The vulnerability is categorized under privilege escalation, as it permits an attacker with local access to gain elevated privileges or execute code within the context of the Hyper-V host.\n\nAffected products:\n- Windows Hyper-V\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-116709\n\n## CVE-2026-116711\n\nA use-after-free vulnerability in the Windows Hyper-V hypervisor allows a locally authenticated attacker to achieve arbitrary code execution. This vulnerability typically impacts the security boundary between a guest virtual machine or a user-space process and the host hypervisor, necessitating monitoring for unusual kernel-mode activity or unexpected process termination within the Hyper-V host environment.\n\nAffected products:\n- Hyper-V\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-116711\n\n## CVE-2026-116713\n\nCVE-2026-116713 is a local privilege escalation vulnerability in Windows Hyper-V caused by a null pointer dereference. An attacker must have authorized local access to the system to exploit this vulnerability, potentially gaining higher privileges.\n\nAffected products:\n- Windows Hyper-V\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-116713\n\n## CVE-2026-118121\n\nA use-after-free vulnerability exists in Windows Hyper-V that allows a locally authenticated attacker to achieve privilege escalation on the host system.\n\nAffected products:\n- Hyper-V\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-118121\n\n## CVE-2026-118155\n\nCVE-2026-118155 is an incorrect authorization vulnerability in Microsoft Exchange Server that enables an already authorized attacker to perform privilege escalation over a network. The vulnerability holds a CVSS v3.1 base score of 8.8.\n\nAffected products:\n- Exchange Server\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-118155\n\n## CVE-2026-118281\n\nCVE-2026-118281 is a vulnerability in Windows Hyper-V caused by improper handling of length parameter inconsistency, which allows an authorized local attacker to perform privilege escalation.\n\nAffected products:\n- Hyper-V\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-118281\n\n## CVE-2026-118284\n\nA use-after-free vulnerability in the Microsoft Windows Hyper-V hypervisor allows a locally authenticated attacker to elevate privileges or execute code by manipulating memory after it has been freed. The vulnerability requires the attacker to already have local access to the system.\n\nAffected products:\n- Windows Hyper-V\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-118284\n\n## CVE-2026-119973\n\nA use-after-free vulnerability exists in Windows Hyper-V that allows an authenticated local attacker to escalate privileges and execute arbitrary code within the host system environment.\n\nAffected products:\n- Hyper-V\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-119973",
       "published": "2026-12-01T09:46:13.000Z",
       "labels": [
         "roundup"
       ],
       "object_refs": [
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "vulnerability--0cc8836e-3847-54cd-8752-9aa406100431",
         "vulnerability--1a5e2776-a34b-5baa-a6be-fae6bb4f8377",
         "vulnerability--1ff59a6c-ed4a-51cb-b50b-44622d62f992",
+        "vulnerability--20100715-b5db-5289-94ba-0c61fdfd5ced",
+        "vulnerability--270242c6-bb60-5992-a84f-b4868d7f5947",
         "vulnerability--36161e6a-c50e-517a-871d-97226b132a15",
         "vulnerability--36d283ee-db22-5db4-9f6e-aacc07a8b2cc",
         "vulnerability--36f96a76-602b-5514-b9c9-2d769de9dac3",
+        "vulnerability--39302c49-b425-5308-a49e-9c350264a24d",
+        "vulnerability--40541356-e81b-5a04-bcd3-763065dd8de5",
         "vulnerability--47022568-f11f-599b-b477-5d1905d15e59",
         "vulnerability--4b3aa01e-7dd8-5fd8-b701-b454c3352951",
         "vulnerability--53817dcd-4731-578c-8c15-cb65a2123619",
+        "vulnerability--54a1fa02-fa0b-54b3-aaea-29c4324e16a7",
         "vulnerability--54d3a9c0-ebb0-5847-a3d8-1a6c23ded14c",
+        "vulnerability--62380433-8c0b-5df7-a7a0-4f8fa936aadb",
+        "vulnerability--655bdb3f-9f15-588a-9f7d-24187e7f887e",
         "vulnerability--6afd385f-10c9-57f4-ac20-ad9456919cf8",
         "vulnerability--6ebb2fba-019d-59d7-a764-818d82de0967",
+        "vulnerability--77e0547a-7ccd-5ef9-a825-e1f2564085ac",
+        "vulnerability--783046e9-d965-5aff-bf92-52678ce67f5b",
         "vulnerability--8156e404-0175-53bc-bca9-dea68bd7e86e",
         "vulnerability--825ebd59-e2ea-55bc-a7fe-171e90859886",
+        "vulnerability--890c1fa2-4c72-50fe-8392-490576a3532d",
         "vulnerability--8e48e691-b6ba-55af-8f54-43bfc1e45738",
         "vulnerability--8ea5a7fc-6f19-50df-87f0-7bdc45734d37",
+        "vulnerability--90717444-a5e1-5014-b882-5c4791ef6dca",
+        "vulnerability--91458ed3-2650-5ac7-a263-d5b62adc4a7b",
         "vulnerability--92bf2415-1289-5130-ac35-f2cb83f2282a",
         "vulnerability--9312d7b9-a976-5d9c-8acd-f0270c6e5016",
         "vulnerability--ae76de95-ace2-5ec1-b782-16086c1e25a3",
@@ -194351,11 +194397,19 @@
         "vulnerability--b6ffa28e-5f76-5a57-b7d2-6eeffcd0cb9b",
         "vulnerability--bd1c2441-c2b1-5ffd-ac15-e1ddb3f21b51",
         "vulnerability--c116f7ad-68fb-5258-8686-e3eb45b1abd1",
+        "vulnerability--c97c222f-1b03-5166-b6ed-1875cbe3d453",
         "vulnerability--cd45a688-d1e9-551b-a60d-c87d2acd7bab",
+        "vulnerability--ce78d0e1-8e72-5998-9173-685b213717c8",
         "vulnerability--d7db7c66-07b5-5d9b-9a9e-e579726a91d5",
+        "vulnerability--dad2af10-1d0d-5640-a744-ac7d649c0a12",
         "vulnerability--dbece222-d6f4-5002-97de-c37bf4b5ed13",
+        "vulnerability--e5dda104-c022-53e1-bee5-4a9c787caf8e",
         "vulnerability--e73ea711-452a-55b2-9013-f8674ac15450",
         "vulnerability--e868b757-3fb7-59c4-9ab8-822edac13acf",
+        "vulnerability--ea2c70ef-1c40-544a-9bd7-d372e13bf180",
+        "vulnerability--ee2a3d61-a916-5675-a8d3-678042fa65f2",
+        "vulnerability--f2d73a67-004f-533f-bd95-9f6340d478b9",
+        "vulnerability--f9cb8912-3f6d-5bf5-99bb-9e0c2b6da49e",
         "vulnerability--fbb8dd44-d4f7-51ad-b43c-5f0dc1893a70"
       ],
       "external_references": [
@@ -194366,15 +194420,15 @@
         },
         {
           "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102226"
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121666"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-microsoft-security-updates",
       "x_craftedsignal_event_id": "brief-2026-12-microsoft-security-updates",
-      "x_craftedsignal_revision": 24,
+      "x_craftedsignal_revision": 25,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-microsoft-security-updates/",
-      "x_craftedsignal_activity_at": "2026-12-08T19:05:40.000Z",
+      "x_craftedsignal_activity_at": "2026-12-08T20:33:07.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
@@ -242173,7 +242227,7 @@
       "id": "report--7e7c62fe-9de6-5c83-ad5d-1cc99b557ec5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T19:27:09.000Z",
-      "modified": "2026-12-03T16:36:15.000Z",
+      "modified": "2026-12-08T20:33:07.000Z",
       "name": "Adobe Security Updates - December 2026",
       "description": "## Overview\n\nThis roundup covers 10 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 9.9. None are reported as actively exploited at the time of release. The issues affect After Effects, Campaign Classic, Connect, Experience Manager.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-121900](#cve-2026-121900) | Connect | High | 8.3 | 0.96% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121900) (authoritative) |\n| [CVE-2026-121913](#cve-2026-121913) | Connect | High | 8.8 | 0.87% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121913) (authoritative) |\n| [CVE-2026-123256](#cve-2026-123256) | Experience Manager | High | 7.1 | 0.58% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123256) (authoritative) |\n| [CVE-2026-113516](#cve-2026-113516) | After Effects (\u003c= 26.5) | High | 7.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113516) (authoritative) |\n| [CVE-2026-123722](#cve-2026-123722) | Campaign Classic (\u003c= 7.4.5:9420) | Critical | 9.9 | 1.06% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123722) (authoritative) |\n| [CVE-2026-123723](#cve-2026-123723) | Campaign Classic (\u003c= 7.4.5:9420) | Critical | 9.9 | 1.06% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123723) (authoritative) |\n| [CVE-2026-123986](#cve-2026-123986) | Campaign Classic | Critical | 9.9 | 0.89% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123986) (authoritative) |\n| [CVE-2026-125675](#cve-2026-125675) | Campaign Classic (\u003c= 7.4.5:9420) | Critical | 9.9 | 1.06% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125675) (authoritative) |\n| [CVE-2026-125676](#cve-2026-125676) | Campaign Classic (* \u003c 7.4.5:9420) | Critical | 9.9 | 1.06% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125676) (authoritative) |\n| [CVE-2026-125716](#cve-2026-125716) | Campaign Classic (\u003c= 7.4.5:9420) | Critical | 9.3 | 1.15% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125716) (authoritative) |\n\n\n## By product\n\n- **Campaign Classic**: [CVE-2026-123722](#cve-2026-123722), [CVE-2026-123723](#cve-2026-123723), [CVE-2026-123986](#cve-2026-123986), [CVE-2026-125675](#cve-2026-125675), [CVE-2026-125676](#cve-2026-125676), [CVE-2026-125716](#cve-2026-125716)\n- **Connect**: [CVE-2026-121900](#cve-2026-121900), [CVE-2026-121913](#cve-2026-121913)\n\n## Recommendation\n\nReview affected products and apply Adobe's December 2026 security updates.\n\n## CVE-2026-121900\n\nAdobe Connect is vulnerable to SQL injection, which could allow a low-privileged attacker to execute arbitrary SQL commands and potentially lead to arbitrary code execution in the context of the application user. This vulnerability does not require user interaction for exploitation.\n\nAffected products:\n- Connect\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-121900\n\n## CVE-2026-121913\n\nAdobe Connect is vulnerable to an incorrect authorization flaw that allows a low-privileged attacker to escalate their privileges to access sensitive information or restricted functionality without requiring user interaction.\n\nAffected products:\n- Connect\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-121913\n\n## CVE-2026-123256\n\nAdobe Experience Manager contains an incorrect authorization vulnerability that allows a low-privileged attacker to bypass security controls and obtain unauthorized write access to the system. The vulnerability does not require user interaction for exploitation.\n\nAffected products:\n- Experience Manager\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-123256\n\n## CVE-2026-113516\n\nAdobe released a security update addressing multiple vulnerabilities in After Effects, including out-of-bounds writes, buffer overflows, path traversal, and input validation issues. These vulnerabilities could lead to arbitrary code execution, denial-of-service, or memory exposure if a user is tricked into opening a malicious file. There are no reports of active exploitation in the wild.\n\nAffected products:\n- After Effects (\u003c= 26.5)\n- After Effects (\u003c= 25.6.6)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-113516\n\n## CVE-2026-123722\n\nAdobe Campaign Classic is vulnerable to improper control of code generation, allowing a low-privileged attacker to execute arbitrary code without user interaction. The vulnerability involves a changed scope and carries a high CVSS severity, suggesting that successful exploitation could facilitate remote code execution in the context of the running application user.\n\nAffected products:\n- Campaign Classic (\u003c= 7.4.5:9420)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-123722\n\n## CVE-2026-123723\n\nAdobe Campaign Classic (ACC) is vulnerable to code injection, allowing a low-privileged attacker to execute arbitrary code without user interaction. The vulnerability is characterized by improper control of code generation and carries a CVSS base score of 9.9, indicating critical severity due to the potential for unauthenticated or low-privilege remote execution.\n\nAffected products:\n- Campaign Classic (\u003c= 7.4.5:9420)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-123723\n\n## CVE-2026-123986\n\nAdobe Campaign Classic (ACC) is vulnerable to a code injection vulnerability that allows low-privileged, unauthenticated attackers to execute arbitrary code with the privileges of the current user. The vulnerability does not require user interaction and involves a scope change, presenting a high risk for remote code execution within affected environments.\n\nAffected products:\n- Campaign Classic\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-123986\n\n## CVE-2026-125675\n\nAdobe Campaign Classic (ACC) is vulnerable to a code injection flaw that allows a low-privileged attacker to execute arbitrary code without user interaction. The vulnerability results in a change of scope, indicating a significant impact on system integrity and confidentiality.\n\nAffected products:\n- Campaign Classic (\u003c= 7.4.5:9420)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-125675\n\n## CVE-2026-125676\n\nAdobe Campaign Classic is vulnerable to an improper control of generation of code (code injection) flaw, allowing low-privileged authenticated attackers to execute arbitrary code within the context of the current user. The vulnerability does not require user interaction for exploitation and results in a change of scope.\n\nAffected products:\n- Campaign Classic (* \u003c 7.4.5:9420)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-125676\n\n## CVE-2026-125716\n\nAdobe Campaign Classic (ACC) contains a reflected cross-site scripting (XSS) vulnerability. An attacker can exploit this via a crafted URL or compromised webpage to execute arbitrary scripts in the context of the user's session, potentially leading to session hijacking or unauthorized actions.\n\nAffected products:\n- Campaign Classic (\u003c= 7.4.5:9420)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-125716",
       "published": "2026-12-01T19:27:09.000Z",
@@ -242188,6 +242242,7 @@
         "vulnerability--4caa1095-25cf-5fec-ae5e-e50daabb90d7",
         "vulnerability--55466bb2-a315-550b-86a7-e98f4c107f89",
         "vulnerability--60cacba2-6939-5612-b297-336c312128f7",
+        "vulnerability--8a7147ac-3b2b-5a07-83fb-ad10c76ee7c3",
         "vulnerability--a1c067b0-6dd5-5d6a-b8a3-b6ea578e36ae",
         "vulnerability--a2aa9b6d-8a3d-5df7-897c-28f8f69669f0",
         "vulnerability--cd8829ec-af06-5f62-8756-a2f38a9e4bef",
@@ -242201,15 +242256,15 @@
         },
         {
           "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125716"
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141500"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-adobe-security-updates",
       "x_craftedsignal_event_id": "brief-2026-12-adobe-security-updates",
-      "x_craftedsignal_revision": 7,
+      "x_craftedsignal_revision": 8,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-adobe-security-updates/",
-      "x_craftedsignal_activity_at": "2026-12-03T16:36:15.000Z",
+      "x_craftedsignal_activity_at": "2026-12-08T20:33:07.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
@@ -292745,6 +292800,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b4572c21-2fa0-506a-be81-f290711b7243",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T20:32:17.000Z",
+      "modified": "2026-12-08T20:32:17.000Z",
+      "name": "AIO Sandbox: Authentication bypass and privilege escalation (CVE-2026-147579)",
+      "description": "## Overview\nAIO Sandbox through 1.11.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to skip API-key checks. The issue stems from an Nginx static-file exemption regular expression that matches the $request_uri, including the query string. By appending a query string such as ?x=.json to protected GET endpoints, an attacker can bypass authorization.\n\n## Impact\nExploitation allows unauthenticated attackers to access sensitive endpoints, including /v1/file/download and /v1/shell/ws. Successful exploitation enables arbitrary file reading and provides unauthorized access to a gem user shell, which contains a passwordless sudo configuration allowing escalation to root privileges.\n\n## Recommendation\nThere is no known fixed release provided in the primary evidence. Organizations should restrict network access to AIO Sandbox management interfaces and monitor Nginx logs for suspicious query string patterns until a vendor patch is available.",
+      "published": "2026-12-08T20:32:17.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--efd5412c-ce6b-5e3e-8a83-bd356a7a9c40",
+        "vulnerability--bdb8ae8f-2722-547c-b13e-6f59c6500be4"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-aio-sandbox-auth-bypass-cve-2026-147579",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-aio-sandbox-auth-bypass-cve-2026-147579/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147579"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147579"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-aio-sandbox-auth-bypass-cve-2026-147579",
+      "x_craftedsignal_event_id": "brief-2026-12-08-aio-sandbox-auth-bypass-cve-2026-147579",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-aio-sandbox-auth-bypass-cve-2026-147579/",
+      "x_craftedsignal_activity_at": "2026-12-08T20:32:17.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -400736,6 +400836,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--efd5412c-ce6b-5e3e-8a83-bd356a7a9c40",
+      "name": "AIO Sandbox (\u003c= 1.11.0)",
+      "vendor": "bytedance"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--efd9c04d-0d9b-5ec2-87f4-284f6fdb5d40",
       "name": "ManageEngine DDI Central",
       "vendor": "Zoho"
@@ -407786,6 +407893,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--0cc8836e-3847-54cd-8752-9aa406100431",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-122851",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-122851",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122851"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--0ccd1a54-918d-533b-a58b-1572b19c43e3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -413674,6 +413797,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--20100715-b5db-5289-94ba-0c61fdfd5ced",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-130134",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-130134",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130134"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--204255eb-ac12-59d4-9a0b-f1188ae9c025",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -415668,6 +415807,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-102112",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102112"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--270242c6-bb60-5992-a84f-b4868d7f5947",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-131664",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-131664",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131664"
         }
       ]
     },
@@ -421802,6 +421957,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--39302c49-b425-5308-a49e-9c350264a24d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-130098",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-130098",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130098"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--39488eee-5786-5236-9c4b-fcee3b64520d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -424068,6 +424239,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-126617",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126617"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--40541356-e81b-5a04-bcd3-763065dd8de5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-132573",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-132573",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132573"
         }
       ]
     },
@@ -430458,6 +430645,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--54a1fa02-fa0b-54b3-aaea-29c4324e16a7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-130196",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-130196",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130196"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--54adc186-be70-505e-8a40-c1bb4814b3a6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -434746,6 +434949,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--62380433-8c0b-5df7-a7a0-4f8fa936aadb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-116713",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-116713",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116713"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--62392322-d511-5d56-b469-a2e3fc46a756",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -436100,6 +436319,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-133469",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--655bdb3f-9f15-588a-9f7d-24187e7f887e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-132566",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-132566",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132566"
         }
       ]
     },
@@ -442234,6 +442469,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--77e0547a-7ccd-5ef9-a825-e1f2564085ac",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-118155",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-118155",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118155"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--77e805e1-9174-5fcc-a758-4677ae307c73",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -442356,6 +442607,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-21377",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21377"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--783046e9-d965-5aff-bf92-52678ce67f5b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-128173",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-128173",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128173"
         }
       ]
     },
@@ -448154,6 +448421,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--890c1fa2-4c72-50fe-8392-490576a3532d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-119973",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-119973",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119973"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--89203ec0-4294-58a1-b7fe-901d873b8d3a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -448564,6 +448847,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-133415",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133415"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--8a7147ac-3b2b-5a07-83fb-ad10c76ee7c3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-141500",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-141500",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141500"
         }
       ]
     },
@@ -450730,6 +451029,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--90717444-a5e1-5014-b882-5c4791ef6dca",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-132575",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-132575",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132575"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--90774c09-335b-59d6-8e1a-957c5a5b9e39",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -451012,6 +451327,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-140040",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140040"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--91458ed3-2650-5ac7-a263-d5b62adc4a7b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-118284",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-118284",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118284"
         }
       ]
     },
@@ -466250,6 +466581,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--bdb8ae8f-2722-547c-b13e-6f59c6500be4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147579",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147579",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147579"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--bdc6d271-4eec-59a5-9f57-8d30bdca79b8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -470250,6 +470597,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--c97c222f-1b03-5166-b6ed-1875cbe3d453",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-116709",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-116709",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116709"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--c99908cb-efdb-51ff-8fec-403e2237446b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -471988,6 +472351,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-139982",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139982"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--ce78d0e1-8e72-5998-9173-685b213717c8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-118121",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-118121",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118121"
         }
       ]
     },
@@ -476074,6 +476453,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--dad2af10-1d0d-5640-a744-ac7d649c0a12",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-116711",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-116711",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116711"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--dae5f213-0596-5d9e-a1d2-8974e4095839",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -480106,6 +480501,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--e5dda104-c022-53e1-bee5-4a9c787caf8e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-118158",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-118158",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118158"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--e5e14ae7-e449-5d1f-a1eb-7ee71f799d10",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -481786,6 +482197,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--ea2c70ef-1c40-544a-9bd7-d372e13bf180",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-145700",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-145700",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145700"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--ea3a13db-a492-540b-9d5c-4b6e5a320aa7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -483284,6 +483711,22 @@
           "source_name": "cve",
           "external_id": "CVE-2019-2215",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-2215"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--ee2a3d61-a916-5675-a8d3-678042fa65f2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-118281",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-118281",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118281"
         }
       ]
     },
@@ -484868,6 +485311,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-120068",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120068"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f2d73a67-004f-533f-bd95-9f6340d478b9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-130095",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-130095",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130095"
         }
       ]
     },
@@ -487188,6 +487647,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-129351",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129351"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f9cb8912-3f6d-5bf5-99bb-9e0c2b6da49e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-121666",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-121666",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121666"
         }
       ]
     },
