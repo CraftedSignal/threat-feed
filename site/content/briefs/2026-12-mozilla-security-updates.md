@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-mozilla-security-updates
 event_id: brief-2026-12-mozilla-security-updates
-revision: 9
-activity_at: "2026-12-08T16:28:48Z"
+revision: 10
+activity_at: "2026-12-08T16:46:14Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:32:23Z"
@@ -106,11 +106,24 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147118
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147137
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147140
+  - revision: 10
+    at: "2026-12-08T16:46:14Z"
+    checksum: sha256:ec2cb53476af6e875fc7171a6476f67006b35000035f3beda3fc5d63fffb7c58
+    summary: added CVE-2026-124866
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-124866
 title: Mozilla Security Updates - December 2026
 slug: 2026-12-mozilla-security-updates
 description: Roundup of Mozilla security advisories published in December 2026.
 date: "2026-12-01T19:27:25Z"
-lastmod: "2026-12-08T16:26:14Z"
+lastmod: "2026-12-08T16:45:41Z"
 type: threat
 types:
   - threat
@@ -123,6 +136,10 @@ tags:
 vendors:
   - Mozilla
 cve_verification:
+  CVE-2026-124866:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T16:45:41.535343298Z
   CVE-2026-135564:
     status: verified
     source: nvd
@@ -471,27 +488,36 @@ cves:
     cvss: 8.8
     kev_status: "false"
   - id: CVE-2026-147140
+    product: Firefox ESR (< 153.9)
     cvss: 8.8
     kev_status: "false"
+  - id: CVE-2026-124866
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-147140
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-124866
 updates:
-  - at: "2026-12-08T16:26:04Z"
+  - at: "2026-12-08T16:26:07Z"
     level: L2
-    summary: added CVE-2026-147095 +4
+    summary: added CVE-2026-147116 +3
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147095
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147116
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147118
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147137
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147140
+  - at: "2026-12-08T16:45:41Z"
+    level: L2
+    summary: added CVE-2026-124866
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-124866
 ---
 
 ## Overview
 
-This roundup covers 44 Mozilla security vulnerabilities. CVSS base scores range from 8.1 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR.
+This roundup covers 45 Mozilla security vulnerabilities. CVSS base scores range from 8.1 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR.
 
 ## Summary
 
@@ -541,12 +567,13 @@ This roundup covers 44 Mozilla security vulnerabilities. CVSS base scores range 
 | [CVE-2026-147116](#cve-2026-147116) | Firefox (< 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147116) (authoritative) |
 | [CVE-2026-147118](#cve-2026-147118) | Firefox (< 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147118) (authoritative) |
 | [CVE-2026-147137](#cve-2026-147137) | Firefox (< 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147137) (authoritative) |
+| [CVE-2026-147140](#cve-2026-147140) | Firefox ESR (< 153.9) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147140) (authoritative) |
 
 
 ## By product
 
 - **Firefox**: [CVE-2026-135564](#cve-2026-135564), [CVE-2026-135573](#cve-2026-135573), [CVE-2026-135609](#cve-2026-135609), [CVE-2026-147027](#cve-2026-147027), [CVE-2026-147030](#cve-2026-147030), [CVE-2026-147032](#cve-2026-147032), [CVE-2026-147033](#cve-2026-147033), [CVE-2026-147036](#cve-2026-147036), [CVE-2026-147038](#cve-2026-147038), [CVE-2026-147039](#cve-2026-147039), [CVE-2026-147040](#cve-2026-147040), [CVE-2026-147048](#cve-2026-147048), [CVE-2026-147051](#cve-2026-147051), [CVE-2026-147053](#cve-2026-147053), [CVE-2026-147054](#cve-2026-147054), [CVE-2026-147056](#cve-2026-147056), [CVE-2026-147060](#cve-2026-147060), [CVE-2026-147065](#cve-2026-147065), [CVE-2026-147066](#cve-2026-147066), [CVE-2026-147067](#cve-2026-147067), [CVE-2026-147068](#cve-2026-147068), [CVE-2026-147069](#cve-2026-147069), [CVE-2026-147070](#cve-2026-147070), [CVE-2026-147071](#cve-2026-147071), [CVE-2026-147072](#cve-2026-147072), [CVE-2026-147074](#cve-2026-147074), [CVE-2026-147076](#cve-2026-147076), [CVE-2026-147078](#cve-2026-147078), [CVE-2026-147079](#cve-2026-147079), [CVE-2026-147080](#cve-2026-147080), [CVE-2026-147083](#cve-2026-147083), [CVE-2026-147085](#cve-2026-147085), [CVE-2026-147086](#cve-2026-147086), [CVE-2026-147087](#cve-2026-147087), [CVE-2026-147090](#cve-2026-147090), [CVE-2026-147092](#cve-2026-147092), [CVE-2026-147094](#cve-2026-147094), [CVE-2026-147095](#cve-2026-147095), [CVE-2026-147116](#cve-2026-147116), [CVE-2026-147118](#cve-2026-147118), [CVE-2026-147137](#cve-2026-147137)
-- **Firefox ESR**: [CVE-2026-135613](#cve-2026-135613), [CVE-2026-135612](#cve-2026-135612)
+- **Firefox ESR**: [CVE-2026-135613](#cve-2026-135613), [CVE-2026-135612](#cve-2026-135612), [CVE-2026-147140](#cve-2026-147140)
 
 ## Recommendation
 
@@ -1004,3 +1031,12 @@ Affected products:
 - Firefox ESR (< 153.9)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147137
+
+## CVE-2026-147140
+
+A use-after-free vulnerability exists in the cubeb audio/video component of Mozilla Firefox ESR, which could potentially allow an attacker to trigger memory corruption and achieve remote code execution if successfully exploited.
+
+Affected products:
+- Firefox ESR (< 153.9)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147140
