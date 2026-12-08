@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--2b8d8793-06c4-5d0a-babd-e9dd7392b3ac",
+  "id": "bundle--9069fc89-c2eb-5d5c-a052-257ced35a5c2",
   "objects": [
     {
       "type": "attack-pattern",
@@ -58942,6 +58942,17 @@
       "relationship_type": "uses",
       "source_ref": "report--e9ea8297-56cf-5a06-83d6-b30704ccbc1b",
       "target_ref": "attack-pattern--e051365d-4c28-5c94-afb1-0ddd8a074fea"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--75f22b86-be6f-5d9e-8e10-e0c6a84cdc8e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--65130a16-bd0c-5d6d-95f0-166c8eff2175",
+      "target_ref": "vulnerability--cfcb059f-ffc3-5d88-8bc7-011065702e58"
     },
     {
       "type": "relationship",
@@ -158351,6 +158362,49 @@
       },
       "x_craftedsignal_cvss_max": 9.8,
       "x_craftedsignal_epss_max": 0.5537,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--28d13fc5-2a84-598e-ad4a-9caef0fef881",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T03:58:31.000Z",
+      "modified": "2026-12-08T03:58:31.000Z",
+      "name": "Excellent Infotek Electronic Bulletin Board System: SQL Injection (CVE-2026-146462)",
+      "description": "## Overview\nThe Electronic Bulletin Board System developed by Excellent Infotek is affected by a SQL injection vulnerability. Unauthenticated remote attackers can inject arbitrary SQL commands to read, modify, and delete database contents.\n\n## Impact\nSuccessful exploitation allows unauthenticated remote attackers to perform unauthorized database operations, including reading, modifying, or deleting data.\n\n## Recommendation\nExcellent Infotek has released a patch for this vulnerability. Users should contact the vendor to confirm and apply the update. According to vulnerability data, versions of the Electronic Bulletin Board System up to and including 2026.04.24_v2 are affected.",
+      "published": "2026-12-08T03:58:31.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--65130a16-bd0c-5d6d-95f0-166c8eff2175",
+        "vulnerability--cfcb059f-ffc3-5d88-8bc7-011065702e58"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-excellent-infotek-sql-injection-cve-2026-146462",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-excellent-infotek-sql-injection-cve-2026-146462/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-146462"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146462"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-excellent-infotek-sql-injection-cve-2026-146462",
+      "x_craftedsignal_event_id": "brief-2026-12-08-excellent-infotek-sql-injection-cve-2026-146462",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-excellent-infotek-sql-injection-cve-2026-146462/",
+      "x_craftedsignal_activity_at": "2026-12-08T03:58:31.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -345338,6 +345392,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--f61c036c-da63-557b-a57a-6f3ea4255e9a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T03:58:13.000Z",
+      "modified": "2026-12-08T03:58:18.000Z",
+      "name": "SAP Security Updates - December 2026",
+      "description": "## Overview\n\nThis roundup covers 3 SAP security vulnerabilities. CVSS base scores range from 9.0 to 10.0. None are reported as actively exploited at the time of release. The issues affect Commerce Cloud, SAP Cloud SDK for JavaScript, Web Dispatcher.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-120161](#cve-2026-120161) | Web Dispatcher | Critical | 9.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120161) (authoritative) |\n| [CVE-2026-120166](#cve-2026-120166) | SAP Cloud SDK for JavaScript | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120166) (authoritative) |\n| [CVE-2026-120171](#cve-2026-120171) | Commerce Cloud | Critical | 10.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120171) (authoritative) |\n\n\n## Recommendation\n\nReview affected products and apply SAP's December 2026 security updates.\n\n## CVE-2026-120161\n\nSAP Web Dispatcher is vulnerable to a memory corruption flaw within its Extended Passport Protocol (EPP) processing library. An unauthenticated remote attacker can trigger this vulnerability by sending a crafted network request with a malformed EPP header under specific, undocumented configuration conditions, potentially leading to a denial-of-service or remote code execution scenario.\n\nAffected products:\n- Web Dispatcher\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-120161\n\n## CVE-2026-120166\n\nThe SAP Cloud SDK for JavaScript OpenAPI Generator is vulnerable to code injection because the 'operation.pathPattern' value is not properly escaped before being interpolated into generated JavaScript code. An attacker can supply a crafted OpenAPI specification to achieve arbitrary JavaScript execution, which can lead to OS command injection, credential theft, and unauthorized file access.\n\nAffected products:\n- SAP Cloud SDK for JavaScript\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-120166\n\n## CVE-2026-120171\n\nSAP Commerce Cloud contains a configuration vulnerability that allows unauthenticated, remote attackers to access internal components. Successful exploitation enables unauthorized operations and content modification, posing a critical risk to the confidentiality, integrity, and availability of the application.\n\nAffected products:\n- Commerce Cloud\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-120171",
+      "published": "2026-12-08T03:58:13.000Z",
+      "labels": [
+        "roundup"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "vulnerability--3b2a4580-eb42-5957-9e6c-6a684477f86b",
+        "vulnerability--a5a302ef-6768-53ca-afde-51ec593e6a55",
+        "vulnerability--ce24e4bc-6015-5384-bf75-2769d89adae6",
+        "vulnerability--e929e685-048e-5d9c-8b0d-e44900a6dd2c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-sap-security-updates",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-sap-security-updates/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120172"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-sap-security-updates",
+      "x_craftedsignal_event_id": "brief-2026-12-sap-security-updates",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-sap-security-updates/",
+      "x_craftedsignal_activity_at": "2026-12-08T03:58:18.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "threat",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--f61f2ca3-cfe1-592f-bebe-028a0fa024cb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:01:27.000Z",
@@ -410829,6 +410928,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--3b2a4580-eb42-5957-9e6c-6a684477f86b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-120172",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-120172",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120172"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--3b2ab267-230d-5b3b-8542-726a1ffedee1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -445261,6 +445376,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--a5a302ef-6768-53ca-afde-51ec593e6a55",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-120171",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-120171",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--a5c4466b-849b-5910-b923-81fb2070e3f5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -458653,6 +458784,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--ce24e4bc-6015-5384-bf75-2769d89adae6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-120161",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-120161",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120161"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--ce38b1c3-6c8c-5a90-a942-8f91408b27d0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -459303,6 +459450,22 @@
           "source_name": "cve",
           "external_id": "CVE-2012-10023",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2012-10023"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--cfcb059f-ffc3-5d88-8bc7-011065702e58",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-146462",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-146462",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146462"
         }
       ]
     },
@@ -467671,6 +467834,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-14492",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-14492"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e929e685-048e-5d9c-8b0d-e44900a6dd2c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-120166",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-120166",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120166"
         }
       ]
     },
