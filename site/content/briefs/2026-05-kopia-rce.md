@@ -1,13 +1,25 @@
 ---
+brief_id: brief-2026-05-kopia-rce
+event_id: brief-2026-05-kopia-rce
+revision: 1
+activity_at: "2026-05-19T19:20:30Z"
 title: Kopia RCE via SSH ProxyCommand Injection (CVE-2026-45695)
 slug: 2026-05-kopia-rce
 description: 'Kopia''s HTTP server, when started without `--without-password`, accepts unauthenticated requests which can lead to arbitrary command execution as the Kopia process user via `-oProxyCommand` in `sshArguments` for SFTP backends with `externalSSH: true`. An attacker-supplied storage configuration is forwarded to `blob.NewStorage`, and the `sshArguments` are split on spaces and passed directly to `exec.CommandContext("ssh")`, resulting in command injection.'
 date: "2026-05-19T19:20:30Z"
+lastmod: "2026-12-08T15:54:37Z"
 type: advisory
 types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
+cpes:
+  - cpe:2.3:a:github:kopia:*:*:*:*:*:*:*:*
+has_poc: true
+poc_references:
+  - https://sploitus.com/exploit?id=56BA7CD6-7953-5FEE-B337-D478CCC97E57&utm_source=rss&utm_medium=rss
 tags:
   - rce
   - vulnerability
@@ -17,20 +29,34 @@ tags:
 vendors:
   - github
 products:
-  - kopia (<= 0.22.3)
+  - kopia
+product_versions:
+  - product: kopia
+    range: <= 0.22.3
 mitre_ttps:
   - tactic_id: TA0002
     tactic_name: Execution
     technique_id: T1552
-    technique_name: Unprotected Credentials
+    technique_name: Unsecured Credentials
+cve_verification:
+  CVE-2026-45695:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T15:54:37.817433852Z
+cves:
+  - id: CVE-2026-45695
+    cvss: 9.8
+    epss: 0.01407
+    kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-2q4c-3mrw-63c3
   - https://github.com/kopia/kopia/blob/v0.22.3/internal/server/server_authz_checks.go#L61-L73
   - https://github.com/kopia/kopia/blob/v0.22.3/repo/blob/sftp/sftp_storage.go#L448-L468
   - https://github.com/kopia/kopia/pull/5354
+  - https://sploitus.com/exploit?id=56BA7CD6-7953-5FEE-B337-D478CCC97E57&utm_source=rss&utm_medium=rss
 rules:
-  - title: Detects CVE-2026-45695 Exploitation - Kopia Unauthenticated RCE via SSH ProxyCommand Injection
-    description: Detects CVE-2026-45695 exploitation - HTTP POST to /api/v1/repo/exists with ProxyCommand in the request body indicating command injection attempt
+  - title: Detects CVE-2026-45695 Exploitation — Kopia Unauthenticated RCE via SSH ProxyCommand Injection
+    description: Detects CVE-2026-45695 exploitation — HTTP POST to /api/v1/repo/exists with ProxyCommand in the request body indicating command injection attempt
     platform: sigma
     severity: high
     tactics:
@@ -40,7 +66,7 @@ rules:
       - T1552
     data_sources:
       - webserver
-  - title: Detects CVE-2026-45695 Exploitation - Suspicious SSH Command Line Arguments
+  - title: Detects CVE-2026-45695 Exploitation — Suspicious SSH Command Line Arguments
     description: Detects suspicious process executions of ssh with ProxyCommand or other potentially malicious command line arguments.
     platform: sigma
     severity: medium
@@ -52,7 +78,17 @@ rules:
       - process_creation
       - linux
 rules_count: 2
+updates:
+  - at: "2026-12-08T15:54:37Z"
+    level: L2
+    summary: poc_available; added CVE-2026-45695
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=56BA7CD6-7953-5FEE-B337-D478CCC97E57&utm_source=rss&utm_medium=rss
 ---
+
+## Overview
 
 Kopia is vulnerable to remote command execution (CVE-2026-45695) when its HTTP server is started without authentication (`--without-password`) and configured to use an SFTP backend with `externalSSH: true`. This configuration flaw allows unauthenticated attackers to send a crafted HTTP request to the `/api/v1/repo/exists` endpoint. The vulnerability stems from the lack of proper input validation of `sshArguments` within the SFTP storage configuration. An attacker can inject arbitrary commands by including `-oProxyCommand=<cmd>` in the `sshArguments`. This leads to command execution as the Kopia process user due to how OpenSSH handles the `ProxyCommand` option. This issue affects Kopia versions 0.22.3 and earlier.
 

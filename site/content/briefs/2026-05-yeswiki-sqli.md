@@ -1,13 +1,41 @@
 ---
+brief_id: brief-2026-05-yeswiki-sqli
+event_id: brief-2026-05-yeswiki-sqli
+revision: 2
+activity_at: "2026-12-08T15:55:44Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-08T15:55:44Z"
+    checksum: sha256:ffcb7a767b07109ecc758d15f0757014706357695b4ec121f953691c11c2ad0d
+    summary: poc_available; added CVE-2026-46670
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - has_poc
+      - lastmod
+      - poc_references
+      - references
+      - updates
+    source_urls:
+      - https://sploitus.com/exploit?id=FC7A6F38-DEFD-58D5-888B-15E0A6EB969C&utm_source=rss&utm_medium=rss
 title: YesWiki Unauthenticated SQL Injection Vulnerability
 slug: 2026-05-yeswiki-sqli
 description: YesWiki versions prior to 4.6.4 are vulnerable to an unauthenticated SQL injection in the Bazar form-import path (`FormManager::create()`), allowing an unauthenticated attacker to inject arbitrary SQL into an `INSERT` statement and read the full database, including `yeswiki_users.password` hashes (CVE-2026-46670).
 date: "2026-05-22T15:40:07Z"
+lastmod: "2026-12-08T15:55:04Z"
 type: advisory
 types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
+cpes:
+  - cpe:2.3:a:yeswiki:yeswiki_yeswiki:*:*:*:*:*:*:*:*
+has_poc: true
+poc_references:
+  - https://sploitus.com/exploit?id=FC7A6F38-DEFD-58D5-888B-15E0A6EB969C&utm_source=rss&utm_medium=rss
 tags:
   - sqli
   - web-application
@@ -15,18 +43,32 @@ tags:
 vendors:
   - YesWiki
 products:
-  - yeswiki/yeswiki (< 4.6.4)
+  - yeswiki/yeswiki
+product_versions:
+  - product: yeswiki/yeswiki
+    range: < 4.6.4
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
     technique_id: T1190
     technique_name: Exploit Public-Facing Application
+cve_verification:
+  CVE-2026-46670:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T15:55:04.757954158Z
+cves:
+  - id: CVE-2026-46670
+    cvss: 9.8
+    epss: 0.01905
+    kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-jwvv-qr7q-cv8j
   - CVE-2026-46670
+  - https://sploitus.com/exploit?id=FC7A6F38-DEFD-58D5-888B-15E0A6EB969C&utm_source=rss&utm_medium=rss
 rules:
   - title: Detect YesWiki Unauthenticated SQL Injection Attempt
-    description: Detects CVE-2026-46670 exploitation - detects HTTP POST requests to the Bazar form import endpoint with potential SQL injection attempts in the imported-form parameter.
+    description: Detects CVE-2026-46670 exploitation — detects HTTP POST requests to the Bazar form import endpoint with potential SQL injection attempts in the imported-form parameter.
     platform: sigma
     severity: high
     tactics:
@@ -46,7 +88,17 @@ rules:
     data_sources:
       - webserver
 rules_count: 2
+updates:
+  - at: "2026-12-08T15:55:04Z"
+    level: L2
+    summary: poc_available; added CVE-2026-46670
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=FC7A6F38-DEFD-58D5-888B-15E0A6EB969C&utm_source=rss&utm_medium=rss
 ---
+
+## Overview
 
 YesWiki is susceptible to an unauthenticated SQL injection vulnerability within the Bazar form-import functionality, specifically affecting versions prior to 4.6.4. The vulnerability resides in the `FormManager::create()` function, where unsanitized input is concatenated into an SQL INSERT statement. This allows any unauthenticated visitor to inject arbitrary SQL code and potentially extract sensitive information, including user credentials, from the database. The issue was identified and analyzed against commit `1f485c049db030b94c047ec219e63534ac81142e`. Exploitation is straightforward, requiring only a crafted HTTP POST request, making this a critical vulnerability for any publicly accessible YesWiki instance.
 
