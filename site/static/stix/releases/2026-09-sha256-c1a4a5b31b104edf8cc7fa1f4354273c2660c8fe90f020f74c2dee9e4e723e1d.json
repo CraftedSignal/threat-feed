@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b09508e1-d371-54c8-8c8a-993027bb6b92",
+  "id": "bundle--c43731ac-42d8-585a-a694-1c234f2aceb8",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2948,19 +2948,6 @@
       "pattern": "[file:hashes.'SHA-256' = 'd7a3c7eb94edc0e020f74c678743d71d61e944634aade4a67a96c3589e828b3a']",
       "pattern_type": "stix",
       "valid_from": "2026-09-11T08:29:40.000Z"
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--4caa3b14-fa8a-548a-bc31-ff31834f4f34",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-09T10:52:51.000Z",
-      "modified": "2026-09-09T10:52:51.000Z",
-      "name": "domain: cdn.bloom.io",
-      "description": "External resource hosting the initial payload that triggers the browser-based blob URL phishing page.",
-      "pattern": "[domain-name:value = 'cdn.bloom.io']",
-      "pattern_type": "stix",
-      "valid_from": "2026-09-09T10:52:51.000Z"
     },
     {
       "type": "indicator",
@@ -7063,17 +7050,6 @@
       "relationship_type": "has",
       "source_ref": "software--00299c27-b74e-5380-a925-3d277e0d7dae",
       "target_ref": "vulnerability--4732d8ce-3026-5334-9b0a-c5cc35679930"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--193894a7-d715-5433-91e7-20dd0bcf6f47",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-09T10:52:51.000Z",
-      "modified": "2026-09-09T10:52:51.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--f4ea733f-247d-5835-b80e-f21fe18ea10c",
-      "target_ref": "attack-pattern--d8100894-0062-563c-a81b-7f4820e4cb88"
     },
     {
       "type": "relationship",
@@ -20322,17 +20298,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--828044ac-a889-56db-80d1-9e7a322ad6c2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-09T10:52:51.000Z",
-      "modified": "2026-09-09T10:52:51.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--f4ea733f-247d-5835-b80e-f21fe18ea10c",
-      "target_ref": "indicator--4caa3b14-fa8a-548a-bc31-ff31834f4f34"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--82881ed3-7b97-51ca-a3d2-7b8870897edb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-13T21:17:50.000Z",
@@ -23750,17 +23715,6 @@
       "relationship_type": "has",
       "source_ref": "software--04c75bcb-578c-52b1-af90-b13cb0c13eb3",
       "target_ref": "vulnerability--15f7e55b-bf62-504c-a759-7a0d352a3d19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--9e33a0d4-28db-5cff-a3ea-4ad9327af300",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-09T10:52:51.000Z",
-      "modified": "2026-09-09T10:52:51.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--f4ea733f-247d-5835-b80e-f21fe18ea10c",
-      "target_ref": "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c"
     },
     {
       "type": "relationship",
@@ -83730,53 +83684,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--f4ea733f-247d-5835-b80e-f21fe18ea10c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-09T10:52:51.000Z",
-      "modified": "2026-09-09T10:52:51.000Z",
-      "name": "Phishing Campaign Leveraging Blob URLs and Microsoft Teams Redirects",
-      "description": "## Overview\n\nA novel phishing campaign identified in September 2026 utilizes legitimate Microsoft services to deliver malicious content without the use of static, hosted phishing pages. The attack leverages Microsoft Teams as a trusted conduit to redirect victims to an external resource hosted on cdn.bloom.io. Once the victim is navigated to this resource, the browser dynamically generates a blob URL, which renders a full phishing interface directly within the user's session.\n\nBy utilizing blob URLs and browser-native rendering, the phishing interface exists entirely within the victim's memory, evading traditional email security gateways and URL scanning tools that rely on static analysis of domain content. The attack utilizes service workers, iframes, and backend controls to manage user interaction, effectively creating a centrally managed, platform-based phishing workflow that can be updated in real-time. This technique prioritizes stealth by embedding the delivery mechanism within trusted Microsoft infrastructure.\n\n## Attack Chain\n\n1. Attacker sends a spearphishing email with a Docusign-themed message and a calendar invite attachment.\n2. The email contains a link that initiates a redirect sequence through legitimate Microsoft services, specifically Microsoft Teams.\n3. The redirect routes the user to an attacker-controlled external resource hosted on cdn.bloom.io.\n4. The browser executes scripts from the external resource to generate a dynamic blob URL (e.g., blob:https://...).\n5. The blob URL renders a phishing interface inside the victim's browser session.\n6. Service workers and iframes are initialized to maintain the session and manage the navigation flow.\n7. Interaction data and credentials are exfiltrated via backend controls managed by a central command-and-control platform.\n\n## Impact\n\nThis campaign represents a significant shift in phishing delivery by eliminating the physical landing page typically used by security controls for blocking and reputation analysis. By leveraging trusted infrastructure (Microsoft Teams) and dynamic client-side rendering (blob URLs), attackers significantly increase the success rate of credential harvesting. This technique enables attackers to update phishing interfaces in real-time without hosting new domains, complicating long-term detection and takedown efforts.\n\n## Recommendation\n\n1. Implement advanced browser security controls that inspect and restrict the creation of blob URLs from untrusted or low-reputation third-party domains.\n2. Enhance email security gateways to perform full-path analysis and behavioral execution of URLs rather than relying on static categorization of initial landing domains.\n3. Monitor OAuth authorization flows and web proxy logs for unexpected destinations triggered immediately following navigation to Microsoft services, specifically looking for traffic patterns leading to cdn.bloom.io.\n4. Educate users on the risks associated with calendar invites and redirects emanating from trusted collaboration platforms.\n5. Deploy behavioral detection rules for unusual browser service worker activity associated with suspicious redirection chains.\n",
-      "published": "2026-09-09T10:52:51.000Z",
-      "labels": [
-        "browser-security",
-        "credential-theft",
-        "microsoft-teams",
-        "phishing"
-      ],
-      "object_refs": [
-        "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c",
-        "attack-pattern--d8100894-0062-563c-a81b-7f4820e4cb88",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "indicator--4caa3b14-fa8a-548a-bc31-ff31834f4f34",
-        "software--80036964-1b69-5c23-a1c3-85adb2a294d9"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-blob-url-phishing",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-blob-url-phishing/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.securityweek.com/new-phishing-attack-creates-malicious-pages-inside-the-victims-browser/"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-blob-url-phishing",
-      "x_craftedsignal_event_id": "brief-2026-09-blob-url-phishing",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-blob-url-phishing/",
-      "x_craftedsignal_activity_at": "2026-09-09T10:52:51.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--f51dfab1-6804-5008-a86a-06c644672739",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-19T14:12:01.000Z",
@@ -90909,13 +90816,6 @@
       "id": "software--7f6de334-838d-5c3c-a772-22b1e05922f6",
       "name": "MediaWiki",
       "vendor": "MediaWiki"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--80036964-1b69-5c23-a1c3-85adb2a294d9",
-      "name": "Microsoft Teams",
-      "vendor": "Microsoft"
     },
     {
       "type": "software",
