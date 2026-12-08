@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--98ff3c30-9a06-52d6-844a-4a1313399f8c",
+  "id": "bundle--acf29cd8-c460-5470-b6da-663e5dfa568b",
   "objects": [
     {
       "type": "attack-pattern",
@@ -3521,6 +3521,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--1134725d-43df-58a6-898f-dd49f829eaa5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T01:44:29.000Z",
+      "modified": "2026-12-08T01:44:29.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--f5e65faf-15fd-5670-8c85-6f21b2a455e5",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--11395e0b-ea36-59cc-ab2c-cf8e5a64bbee",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -3814,6 +3825,17 @@
       "relationship_type": "has",
       "source_ref": "software--9723091a-83ff-59af-a77e-fb52f24ff314",
       "target_ref": "vulnerability--5817da57-4e5a-5de5-85de-cbcd3d43ef18"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--138105d7-1383-5f21-8f0f-fd151612d401",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f17fc751-9da4-50ff-b2b7-d0afe9a9e81d",
+      "target_ref": "vulnerability--a81152f5-fb58-55fb-9576-493a16f71f84"
     },
     {
       "type": "relationship",
@@ -20164,6 +20186,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a3007c59-d070-54e1-b953-c494346db386",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--6595e28d-7fe2-5ae1-b338-52d967d87fea",
+      "target_ref": "vulnerability--3e3216b8-2cd5-5009-b712-01221e8d1271"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a301cde9-5d2c-55c0-a7a4-589160de7f0d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T18:13:04.000Z",
@@ -21656,6 +21689,17 @@
       "relationship_type": "has",
       "source_ref": "software--5f70c50f-aa02-5ec0-a913-ee687e092456",
       "target_ref": "vulnerability--b8ecde5a-ee0a-546f-a777-e119e56189af"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b07e6a14-9796-55d5-825e-0620da91ce89",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2bf11469-08d7-564e-8331-3242009e558e",
+      "target_ref": "vulnerability--3e3216b8-2cd5-5009-b712-01221e8d1271"
     },
     {
       "type": "relationship",
@@ -24410,6 +24454,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c6d719f6-1faa-5884-8353-8ea0cb0b8e8b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--823a3704-45b8-5340-827f-7bcaec99b06d",
+      "target_ref": "vulnerability--afc9a896-6886-5b3b-bccd-ee23bb4b5cd5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c6ef27ec-44f4-5d6b-9e71-f504e030d2f8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-06T13:54:52.000Z",
@@ -26815,6 +26870,17 @@
       "relationship_type": "has",
       "source_ref": "software--57ec5897-2efb-5f7d-9ced-16fcf6ef1545",
       "target_ref": "vulnerability--de0892d2-59ec-5d1e-a7d8-66cc429793ce"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--dc672d17-21dd-524d-a31f-65c8dbadb224",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3c26c0ae-1f33-519d-9971-ecaa93bc1c13",
+      "target_ref": "vulnerability--afc9a896-6886-5b3b-bccd-ee23bb4b5cd5"
     },
     {
       "type": "relationship",
@@ -48258,6 +48324,50 @@
       "x_craftedsignal_revision": 1,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hendrics-eval-injection-cve-2026-141593/",
       "x_craftedsignal_activity_at": "2026-12-02T03:30:40.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4cf70b43-2395-5af1-a0ac-769bb0d21eae",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T01:44:54.000Z",
+      "modified": "2026-12-08T01:44:54.000Z",
+      "name": "GitKraken Desktop: Arbitrary code execution (CVE-2026-146836)",
+      "description": "## Overview\nGitKraken Desktop versions before 12.7.1 contain a code execution vulnerability. An attacker can set the core.fsmonitor parameter within a repository's .git/config file to trigger the execution of arbitrary commands when the repository is opened. This vulnerability allows for code execution with the privileges of the user running the application.\n\n## Attack Chain\n1. An attacker delivers a crafted repository, typically via a zip archive or USB drive, to a user.\n2. The target user opens the repository in GitKraken Desktop.\n3. The application executes the command specified in the repository's core.fsmonitor configuration.\n\n## Impact\nSuccessful exploitation allows an attacker to execute arbitrary commands with the privileges of the user running GitKraken Desktop.\n\n## Recommendation\nUpgrade to GitKraken Desktop version 12.7.1 or later.",
+      "published": "2026-12-08T01:44:54.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f17fc751-9da4-50ff-b2b7-d0afe9a9e81d",
+        "vulnerability--a81152f5-fb58-55fb-9576-493a16f71f84"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-gitkraken-desktop-rce-cve-2026-146836",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-gitkraken-desktop-rce-cve-2026-146836/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-146836"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146836"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-gitkraken-desktop-rce-cve-2026-146836",
+      "x_craftedsignal_event_id": "brief-2026-12-08-gitkraken-desktop-rce-cve-2026-146836",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-gitkraken-desktop-rce-cve-2026-146836/",
+      "x_craftedsignal_activity_at": "2026-12-08T01:44:54.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -72491,6 +72601,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--b0224da6-4cd6-573f-a519-ba5f37cc6e54",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T01:45:07.000Z",
+      "modified": "2026-12-08T01:45:07.000Z",
+      "name": "Payload: Missing authorization in payload-jobs collection (CVE-2026-144465)",
+      "description": "## Overview\nPayload versions 3.0.0 through 3.88.x and 4.0.0-canary.0 through 4.0.0-canary.28 contain a missing authorization vulnerability in the internal payload-jobs collection. The getDefaultJobsCollection() function in packages/payload/src/queues/config/collection.ts fails to define explicit access rules, causing the collection to inherit Payload's default access settings. This configuration permits any authenticated user to create, read, update, or delete job documents via REST or GraphQL APIs.\n\n## Impact\nAn authenticated user can read or manipulate queued jobs and their input. For example, by tampering with the inputs of @payloadcms/plugin-import-export jobs, an attacker can modify the userID or userCollection parameters, potentially forcing an administrative job to write to or export data from collections that the attacker is not authorized to access.\n\n## Recommendation\nUpgrade Payload to version 3.89.0 or later, or 4.0.0-canary.29 or later, to remediate this vulnerability.",
+      "published": "2026-12-08T01:45:07.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2bf11469-08d7-564e-8331-3242009e558e",
+        "software--6595e28d-7fe2-5ae1-b338-52d967d87fea",
+        "vulnerability--3e3216b8-2cd5-5009-b712-01221e8d1271"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-payload-auth-bypass-cve-2026-144465",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-payload-auth-bypass-cve-2026-144465/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144465"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144465"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-payload-auth-bypass-cve-2026-144465",
+      "x_craftedsignal_event_id": "brief-2026-12-08-payload-auth-bypass-cve-2026-144465",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-payload-auth-bypass-cve-2026-144465/",
+      "x_craftedsignal_activity_at": "2026-12-08T01:45:07.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--b03f262f-a44b-5ac7-bc90-52da1b6f4184",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T20:50:11.000Z",
@@ -88366,6 +88521,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--f5e65faf-15fd-5670-8c85-6f21b2a455e5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T01:44:29.000Z",
+      "modified": "2026-12-08T01:44:29.000Z",
+      "name": "D-Link DCS-931L command injection (CVE-2026-146728)",
+      "description": "## Overview\n\nA security flaw exists in the D-Link DCS-931L versions 1.12.02 and 1.12.03. The vulnerability involves the `setSystemNetwork` function of the `alphapd` component, where manipulation of the `BonjourName` argument leads to OS command injection. The vendor states this product is no longer supported.\n\n## Impact\n\nSuccessful exploitation allows for OS command injection. The vulnerability is exploitable by a remote attacker with low privileges. Public exploit code is available for this vulnerability.\n\n## Recommendation\n\nNo remediation is available from the maintainer due to the product's end-of-life status.",
+      "published": "2026-12-08T01:44:29.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--3c26c0ae-1f33-519d-9971-ecaa93bc1c13",
+        "software--823a3704-45b8-5340-827f-7bcaec99b06d",
+        "vulnerability--afc9a896-6886-5b3b-bccd-ee23bb4b5cd5"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-dlink-dcs-931l-rce-cve-2026-146728",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-dlink-dcs-931l-rce-cve-2026-146728/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-146728"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146728"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-dlink-dcs-931l-rce-cve-2026-146728",
+      "x_craftedsignal_event_id": "brief-2026-12-08-dlink-dcs-931l-rce-cve-2026-146728",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-dlink-dcs-931l-rce-cve-2026-146728/",
+      "x_craftedsignal_activity_at": "2026-12-08T01:44:29.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--f5e9bc15-727b-5a72-a9f4-d9aa4fffc3c3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-06T01:37:56.000Z",
@@ -92881,6 +93082,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--2bf11469-08d7-564e-8331-3242009e558e",
+      "name": "Payload (3.0.0 - 3.88.x)",
+      "vendor": "Payload"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--2c4aa974-3ab7-5a32-99be-0bcc30b28380",
       "name": "A2Reviews WordPress plugin (\u003c 1.3.0)"
     },
@@ -93456,6 +93664,13 @@
       "id": "software--3c1cef3d-03f9-58a2-b664-fff1394e53c4",
       "name": "openSUSE Leap 15.6",
       "vendor": "SUSE"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--3c26c0ae-1f33-519d-9971-ecaa93bc1c13",
+      "name": "DCS-931L (= 1.12.02)",
+      "vendor": "D-Link"
     },
     {
       "type": "software",
@@ -95240,6 +95455,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--6595e28d-7fe2-5ae1-b338-52d967d87fea",
+      "name": "Payload (4.0.0-canary.0 - 4.0.0-canary.28)",
+      "vendor": "Payload"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--65ff04d5-daa6-55cf-ac65-7bb982f23d22",
       "name": "Spring Framework (\u003e= 6.2.0, \u003c 6.2.21)",
       "vendor": "Spring"
@@ -96301,6 +96523,13 @@
       "id": "software--8219781e-e5a5-5923-b4cb-6bcbfa5c1b84",
       "name": "ONLYOFFICE Workspace (\u003c= 12.8)",
       "vendor": "ONLYOFFICE"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--823a3704-45b8-5340-827f-7bcaec99b06d",
+      "name": "DCS-931L (= 1.12.03)",
+      "vendor": "D-Link"
     },
     {
       "type": "software",
@@ -101050,6 +101279,13 @@
       "id": "software--f15369fc-1696-53ca-9006-34a84f2c1edf",
       "name": "ROOT (\u003c 6.40.00)",
       "vendor": "CERN"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--f17fc751-9da4-50ff-b2b7-d0afe9a9e81d",
+      "name": "GitKraken Desktop (\u003c 12.7.1)",
+      "vendor": "GitKraken"
     },
     {
       "type": "software",
@@ -106783,6 +107019,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-144940",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144940"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--3e3216b8-2cd5-5009-b712-01221e8d1271",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-144465",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-144465",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144465"
         }
       ]
     },
@@ -116133,6 +116385,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--a81152f5-fb58-55fb-9576-493a16f71f84",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-146836",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-146836",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146836"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--a8515e5b-788e-594a-977b-f5e1f9153721",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -116815,6 +117083,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-138511",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138511"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--afc9a896-6886-5b3b-bccd-ee23bb4b5cd5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-146728",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-146728",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146728"
         }
       ]
     },
