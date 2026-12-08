@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--6c4ed8c4-ab22-5cc4-8663-d425b1d9e47a",
+  "id": "bundle--b6f5cede-49ca-516c-9f53-df6fba919aa8",
   "objects": [
     {
       "type": "attack-pattern",
@@ -4234,17 +4234,6 @@
       "relationship_type": "uses",
       "source_ref": "report--6d3ac991-8ebf-5899-a351-b7661a81a467",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--02201814-45a0-5e77-b57b-6d2f97f0f7e6",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--f34643cc-d1d4-5e81-9f9b-de0da756ec39",
-      "target_ref": "vulnerability--a02fdc93-4951-5553-a3e2-cbefafc607c1"
     },
     {
       "type": "relationship",
@@ -11835,17 +11824,6 @@
       "relationship_type": "uses",
       "source_ref": "report--6633f646-0ab4-5f4c-afbb-7146ef465cdb",
       "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--3e59570e-4e8d-53d1-b70c-1b0ac60b851f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--3592d8b9-4ed7-5865-aaba-63f8fb5ca4d9",
-      "target_ref": "vulnerability--499f3e46-5f33-5a4b-b264-603563722582"
     },
     {
       "type": "relationship",
@@ -32332,17 +32310,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--e267ca7b-3c08-5516-9e5c-bf9f9c1d3641",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-09T12:57:47.000Z",
-      "modified": "2026-09-09T12:57:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--590b5680-404c-56e6-bf30-064533130e1b",
-      "target_ref": "attack-pattern--26ef37e6-18b0-51e5-b888-57037be44a7c"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--e268896f-e67c-572a-8e9b-9ce5da712323",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T19:22:47.000Z",
@@ -51688,47 +51655,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--590b5680-404c-56e6-bf30-064533130e1b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-09T12:57:47.000Z",
-      "modified": "2026-09-09T12:57:47.000Z",
-      "name": "CVE-2026-87816: TOCTOU Race Condition in PasswordPusher View Limit Enforcement",
-      "description": "## Overview\n\nPasswordPusher versions before 2.11.1 contain a time-of-check-to-time-of-use (TOCTOU) race condition in the logic responsible for enforcing 'expire_after_views' limits. This vulnerability impacts the application's ability to properly invalidate one-time secrets after they have been accessed the configured number of times. By sending high-concurrency requests to the show endpoint, an unauthenticated attacker can retrieve a secret multiple times before the backend application process increments the view counter and marks the object as expired. This failure in synchronization effectively neutralizes the primary security feature of the PasswordPusher platform, which is designed to ensure sensitive data is only viewed once or a limited number of times. Defenders should prioritize patching, as this vulnerability allows for the unauthorized extraction of credentials or secrets that were intended to be transient.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated users to bypass security controls designed to limit secret access. This leads to the unauthorized exfiltration of sensitive information, such as credentials or API keys, stored in PasswordPusher, violating the intended data expiration policies. Any organization utilizing PasswordPusher for secure transmission of secrets is at risk of credential theft if an attacker has visibility into the secret links.\n\n## Recommendation\n\n- Upgrade all PasswordPusher instances to version 2.11.1 or later to remediate the TOCTOU race condition in the view limit enforcement logic.\n- Review access logs for the 'show' endpoint to identify patterns of high-frequency or concurrent requests from single IP addresses targeting the same secret URL, which may indicate exploitation attempts.\n- Implement rate-limiting at the reverse proxy or WAF layer to mitigate the impact of high-concurrency request floods used to trigger race conditions.\n",
-      "published": "2026-09-09T12:57:47.000Z",
-      "object_refs": [
-        "attack-pattern--26ef37e6-18b0-51e5-b888-57037be44a7c",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--f34643cc-d1d4-5e81-9f9b-de0da756ec39",
-        "vulnerability--a02fdc93-4951-5553-a3e2-cbefafc607c1"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-passwordpusher-race-condition",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-passwordpusher-race-condition/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87816"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-passwordpusher-race-condition",
-      "x_craftedsignal_event_id": "brief-2026-09-passwordpusher-race-condition",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-passwordpusher-race-condition/",
-      "x_craftedsignal_activity_at": "2026-09-09T12:57:47.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--59423893-06c2-572c-b850-31966315b366",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T19:08:56.000Z",
@@ -70828,51 +70754,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--ba501d5f-8f98-58f0-a3a9-23268ac28bbb",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-09T12:57:23.000Z",
-      "modified": "2026-09-09T12:57:23.000Z",
-      "name": "Authentication Bypass in Parse Server LDAP Adapter (CVE-2026-87806)",
-      "description": "## Overview\n\nParse Server versions \u003c= 8.6.87 and \u003e= 9.0.0 \u003c 9.10.1-alpha.7 contain a critical authentication bypass vulnerability (CVE-2026-87806) within the built-in LDAP authentication adapter. The vulnerability stems from improper input validation where the adapter fails to verify the presence of a user-supplied password before initiating a bind request to the directory. If an attacker submits a zero-length password, the application proceeds with an LDAP simple bind request. When integrated with directories that support unauthenticated simple binds, such as Active Directory in its default configuration, the directory treats this request as an anonymous bind and returns a success response. Parse Server interprets this success as a valid authentication event, resulting in the issuance of a session token for the target username. This allows unauthenticated attackers who possess knowledge of a valid directory username to gain unauthorized access to the application. This vulnerability does not affect deployments using directories that explicitly reject unauthenticated binds.\n\n## Impact\n\nSuccessful exploitation leads to full account takeover, allowing attackers to access private user data, modify account configurations, or gain escalated privileges depending on the permissions associated with the targeted directory account. This affects any Parse Server deployment utilizing the affected LDAP authentication adapter in conjunction with permissive directory services.\n\n## Recommendation\n\n* Immediately upgrade Parse Server instances to version 8.6.88 or 9.10.1-alpha.7 to ensure proper enforcement of non-empty password requirements.\n* Audit LDAP directory configurations to ensure they are configured to reject unauthenticated simple binds, which serves as a defense-in-depth measure against this class of vulnerability.\n* Review application logs for anomalous authentication patterns, specifically frequent successful logins associated with empty credentials or unexpected authentication source behavior.\n",
-      "published": "2026-09-09T12:57:23.000Z",
-      "labels": [
-        "account-takeover",
-        "authentication-bypass",
-        "cve-2026-87806"
-      ],
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--3592d8b9-4ed7-5865-aaba-63f8fb5ca4d9",
-        "vulnerability--499f3e46-5f33-5a4b-b264-603563722582"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-09-parse-server-auth-bypass",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-parse-server-auth-bypass/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87806"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-09-parse-server-auth-bypass",
-      "x_craftedsignal_event_id": "brief-2026-09-09-parse-server-auth-bypass",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-parse-server-auth-bypass/",
-      "x_craftedsignal_activity_at": "2026-09-09T12:57:23.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.4,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--ba7ad83e-8c9f-503a-a087-53a342e58401",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-30T22:37:20.000Z",
@@ -87767,13 +87648,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--3592d8b9-4ed7-5865-aaba-63f8fb5ca4d9",
-      "name": "Parse Server (\u003c= 8.6.87, \u003e= 9.0.0 \u003c 9.10.1-alpha.7)",
-      "vendor": "Parse Platform"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--35aed8da-5a56-5e07-abd7-43aeaef1f72f",
       "name": "kyverno (\u003c 1.19.1)",
       "vendor": "Kyverno"
@@ -94323,13 +94197,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--f34643cc-d1d4-5e81-9f9b-de0da756ec39",
-      "name": "PasswordPusher (\u003c 2.11.1)",
-      "vendor": "PasswordPusher"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--f36e2006-1b98-5d7b-baec-1208732ba3e2",
       "name": "react/http (\u003e= 0.6.0, \u003c= 1.11.0)",
       "vendor": "ReactPHP"
@@ -99336,22 +99203,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--499f3e46-5f33-5a4b-b264-603563722582",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-87806",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-87806",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87806"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--49f078a4-c3b0-5759-9337-11f6ab1927b4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -104322,22 +104173,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-27551",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-27551"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--a02fdc93-4951-5553-a3e2-cbefafc607c1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-87816",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-87816",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87816"
         }
       ]
     },
