@@ -1,0 +1,316 @@
+---
+brief_id: brief-2026-12-qualcomm-security-updates
+event_id: brief-2026-12-qualcomm-security-updates
+revision: 1
+activity_at: "2026-12-08T18:27:57Z"
+title: Qualcomm Security Updates - December 2026
+slug: 2026-12-qualcomm-security-updates
+description: Roundup of Qualcomm security advisories published in December 2026.
+date: "2026-12-08T18:27:57Z"
+lastmod: "2026-12-08T18:28:17Z"
+type: threat
+types:
+  - threat
+severities:
+  - high
+exploitation_evidence:
+  status: unknown
+tags:
+  - roundup
+vendors:
+  - Qualcomm
+cve_verification:
+  CVE-2026-21377:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T18:27:58.525948825Z
+  CVE-2026-25296:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T18:27:58.716543891Z
+  CVE-2026-66120:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T18:28:00.016549768Z
+  CVE-2026-66121:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T18:28:01.258061155Z
+  CVE-2026-66123:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T18:28:02.711401399Z
+  CVE-2026-66124:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T18:28:03.892646368Z
+  CVE-2026-66125:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T18:28:05.141296345Z
+  CVE-2026-66126:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T18:28:06.404982733Z
+  CVE-2026-66127:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T18:28:07.514536463Z
+  CVE-2026-66128:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T18:28:09.190131443Z
+  CVE-2026-66129:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T18:28:10.576729019Z
+  CVE-2026-66130:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T18:28:11.896799465Z
+  CVE-2026-66131:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T18:28:13.160939102Z
+  CVE-2026-66136:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T18:28:14.646045965Z
+  CVE-2026-66137:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T18:28:16.157974308Z
+  CVE-2026-79997:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T18:28:17.669298011Z
+cves:
+  - id: CVE-2026-21377
+    product: Qualcomm Trusted Execution Environment
+    kev_status: "false"
+  - id: CVE-2026-25296
+    product: TrustZone
+    kev_status: "false"
+  - id: CVE-2026-66120
+    product: Camera Driver
+    kev_status: "false"
+  - id: CVE-2026-66121
+    product: FastRPC
+    cvss: 7.8
+    kev_status: "false"
+  - id: CVE-2026-66123
+    product: WiFi beacon
+    kev_status: "false"
+  - id: CVE-2026-66124
+    product: Wi-Fi chipsets
+    kev_status: "false"
+  - id: CVE-2026-66125
+    product: Qualcomm products
+    kev_status: "false"
+  - id: CVE-2026-66126
+    product: Qualcomm DSP Firmware
+    kev_status: "false"
+  - id: CVE-2026-66127
+    product: LTM configuration
+    cvss: 7.8
+    kev_status: "false"
+  - id: CVE-2026-66128
+    product: Powerline communication hardware
+    kev_status: "false"
+  - id: CVE-2026-66129
+    product: Qualcomm Wireless Chipsets
+    kev_status: "false"
+  - id: CVE-2026-66130
+    product: Wi-Fi chips
+    kev_status: "false"
+  - id: CVE-2026-66131
+    product: Qualcomm Processor
+    cvss: 7.8
+    kev_status: "false"
+  - id: CVE-2026-66136
+    product: PMIC driver
+    kev_status: "false"
+  - id: CVE-2026-66137
+    product: Qualcomm Product
+    kev_status: "false"
+  - id: CVE-2026-79997
+    kev_status: "false"
+references:
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-79997
+updates:
+  - at: "2026-12-08T18:28:11Z"
+    level: L2
+    summary: added CVE-2026-66130 +4
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-66130
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-66131
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-66136
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-66137
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-79997
+---
+
+## Overview
+
+This roundup covers 15 Qualcomm security vulnerabilities. All have a CVSS base score of 7.8. None are reported as actively exploited at the time of release. The issues affect Camera Driver, FastRPC, LTM configuration, PMIC driver, Powerline communication hardware, Qualcomm DSP Firmware, Qualcomm Processor, Qualcomm Product, Qualcomm Trusted Execution Environment, Qualcomm Wireless Chipsets, Qualcomm products, TrustZone, Wi-Fi chips, Wi-Fi chipsets, WiFi beacon.
+
+## Summary
+
+| CVE | Product | Severity | CVSS | EPSS | KEV | Source |
+|-----|---------|----------|------|------|-----|--------|
+| [CVE-2026-21377](#cve-2026-21377) | Qualcomm Trusted Execution Environment |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-21377) (authoritative) |
+| [CVE-2026-25296](#cve-2026-25296) | TrustZone |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-25296) (authoritative) |
+| [CVE-2026-66120](#cve-2026-66120) | Camera Driver |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66120) (authoritative) |
+| [CVE-2026-66121](#cve-2026-66121) | FastRPC | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66121) (authoritative) |
+| [CVE-2026-66123](#cve-2026-66123) | WiFi beacon |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66123) (authoritative) |
+| [CVE-2026-66124](#cve-2026-66124) | Wi-Fi chipsets |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66124) (authoritative) |
+| [CVE-2026-66125](#cve-2026-66125) | Qualcomm products |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66125) (authoritative) |
+| [CVE-2026-66126](#cve-2026-66126) | Qualcomm DSP Firmware |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66126) (authoritative) |
+| [CVE-2026-66127](#cve-2026-66127) | LTM configuration | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66127) (authoritative) |
+| [CVE-2026-66128](#cve-2026-66128) | Powerline communication hardware |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66128) (authoritative) |
+| [CVE-2026-66129](#cve-2026-66129) | Qualcomm Wireless Chipsets |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66129) (authoritative) |
+| [CVE-2026-66130](#cve-2026-66130) | Wi-Fi chips |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66130) (authoritative) |
+| [CVE-2026-66131](#cve-2026-66131) | Qualcomm Processor | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66131) (authoritative) |
+| [CVE-2026-66136](#cve-2026-66136) | PMIC driver |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66136) (authoritative) |
+| [CVE-2026-66137](#cve-2026-66137) | Qualcomm Product |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66137) (authoritative) |
+
+
+## Recommendation
+
+Review affected products and apply Qualcomm's December 2026 security updates.
+
+## CVE-2026-21377
+
+A memory corruption vulnerability exists within a trusted application on Qualcomm hardware responsible for video decryption. This flaw could potentially be leveraged to cause system instability or enable arbitrary code execution within the secure processing environment.
+
+Affected products:
+- Qualcomm Trusted Execution Environment
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-21377
+
+## CVE-2026-25296
+
+A vulnerability exists in the Qualcomm TrustZone component where processing multiple concurrent client registration attempts can lead to a transient denial-of-service (DoS) condition. An attacker capable of triggering concurrent registration requests could potentially cause service instability within the Trusted Execution Environment.
+
+Affected products:
+- TrustZone
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-25296
+
+## CVE-2026-66120
+
+CVE-2026-66120 is a memory corruption vulnerability in Qualcomm camera drivers caused by insufficient validation of AXI path data, which leads to a negative array index calculation. This flaw could potentially allow an attacker to escalate privileges or cause a system crash by triggering out-of-bounds memory operations.
+
+Affected products:
+- Camera Driver
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-66120
+
+## CVE-2026-66121
+
+CVE-2026-66121 is a memory corruption vulnerability in Qualcomm's FastRPC subsystem caused by a use-after-free condition when destroying contexts by client ID. The flaw occurs due to continued access of a freed context entry during iteration, potentially allowing an attacker to achieve privilege escalation.
+
+Affected products:
+- FastRPC
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-66121
+
+## CVE-2026-66123
+
+CVE-2026-66123 is a heap out-of-bounds write vulnerability in Qualcomm WiFi hardware triggered by processing malformed transmit power envelope information elements in WiFi beacon frames. The vulnerability results in a transient denial-of-service condition due to insufficient bounds checking on the power level count field.
+
+Affected products:
+- WiFi beacon
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-66123
+
+## CVE-2026-66124
+
+Qualcomm Wi-Fi chipsets are vulnerable to a transient denial-of-service condition triggered by a malformed UHR Operation information element within a crafted management frame. An attacker in proximity to an access point can transmit this malicious frame, causing the wireless subsystem to process an undersized payload, resulting in a temporary service interruption.
+
+Affected products:
+- Wi-Fi chipsets
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-66124
+
+## CVE-2026-66125
+
+A memory corruption vulnerability exists in Qualcomm products due to improper parsing of XML configuration data when the number of configurations exceeds defined limits. This flaw could potentially be leveraged to trigger a crash or allow arbitrary code execution.
+
+Affected products:
+- Qualcomm products
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-66125
+
+## CVE-2026-66126
+
+CVE-2026-66126 describes an out-of-bounds read vulnerability within Qualcomm DSP firmware. The vulnerability stems from an uninitialized domain file context when retrieving DSP attributes on a DMA buffer handle, potentially allowing an attacker to cause memory corruption or information disclosure.
+
+Affected products:
+- Qualcomm DSP Firmware
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-66126
+
+## CVE-2026-66127
+
+A memory corruption vulnerability exists in the processing of LTM configuration tables from XML files due to improper validation of table length values. Attackers providing a specially crafted XML file with invalid length values (exceeding array bounds or set to zero) can trigger memory corruption, potentially leading to a crash or arbitrary code execution.
+
+Affected products:
+- LTM configuration
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-66127
+
+## CVE-2026-66128
+
+CVE-2026-66128 describes a vulnerability in Qualcomm powerline communication systems where the device accepts unencrypted spoofed management messages from a man-in-the-middle attacker. This leads to a transient denial-of-service condition where the affected station may unexpectedly drop off the network or suffer corruption of bridge tables.
+
+Affected products:
+- Powerline communication hardware
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-66128
+
+## CVE-2026-66129
+
+CVE-2026-66129 describes a vulnerability in Qualcomm wireless chipsets where a malformed management frame containing a Non-Transmitting BSSID Profile within an MBSSID Information Element triggers a transient denial-of-service (DOS) condition. This occurs specifically when the sub-IE contains an invalid content length field, causing the processing logic to crash or hang.
+
+Affected products:
+- Qualcomm Wireless Chipsets
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-66129
+
+## CVE-2026-66130
+
+CVE-2026-66130 describes a transient denial-of-service (DoS) vulnerability in Qualcomm Wi-Fi chipsets caused by an out-of-bounds read/write during the processing of a malformed Transmit Power Envelope Information Element within beacon or probe response messages.
+
+Affected products:
+- Wi-Fi chips
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-66130
+
+## CVE-2026-66131
+
+CVE-2026-66131 is a use-after-free vulnerability in Qualcomm processor firmware occurring during the processing of socket connection requests. The flaw is triggered specifically during the network connect operation when handling DNS-resolved addresses, potentially leading to memory corruption and arbitrary code execution.
+
+Affected products:
+- Qualcomm Processor
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-66131
+
+## CVE-2026-66136
+
+CVE-2026-66136 describes an out-of-bounds memory read vulnerability in the Qualcomm PMIC driver. The flaw arises due to insufficient validation of the user-controlled data size field when processing a block read IOCTL request, which could potentially result in a system crash or information disclosure.
+
+Affected products:
+- PMIC driver
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-66136
+
+## CVE-2026-66137
+
+CVE-2026-66137 describes a memory corruption vulnerability in Qualcomm products triggered when processing command-line inputs that contain consecutive whitespace characters during display operations. This vulnerability could potentially lead to arbitrary code execution or system instability.
+
+Affected products:
+- Qualcomm Product
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-66137

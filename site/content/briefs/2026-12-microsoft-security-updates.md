@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 20
-activity_at: "2026-12-07T22:13:20Z"
+revision: 21
+activity_at: "2026-12-08T18:28:44Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -239,11 +239,27 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-105727
+  - revision: 21
+    at: "2026-12-08T18:28:44Z"
+    checksum: sha256:5f83cdd3cb865109048299bfc77918b16fda9ce5afc38747aae0221e85054618
+    summary: added CVE-2026-109470
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - priority
+      - priority_score
+      - priority_signals
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-109470
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-07T21:59:33Z"
+lastmod: "2026-12-08T18:27:56Z"
 type: threat
 types:
   - threat
@@ -297,6 +313,7 @@ cpes:
   - cpe:2.3:a:microsoft:powershell:6.1:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:powershell:6.2:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:powershell:7.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:profile_data_roaming_service:-:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:visual_studio_2017:*:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:visual_studio_2017:15.9:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:visual_studio_2019:*:*:*:*:*:*:*:*
@@ -334,11 +351,11 @@ cve_verification:
   CVE-2020-17141:
     status: verified
     source: nvd
-    checked_at: 2026-12-07T17:48:11.092901049Z
+    checked_at: 2026-12-08T18:27:52.961213746Z
   CVE-2021-24112:
     status: verified
     source: nvd
-    checked_at: 2026-12-07T17:48:11.319383424Z
+    checked_at: 2026-12-08T18:27:53.192025902Z
   CVE-2021-26423:
     status: verified
     source: nvd
@@ -346,15 +363,15 @@ cve_verification:
   CVE-2023-35373:
     status: verified
     source: nvd
-    checked_at: 2026-12-07T17:48:11.53541124Z
+    checked_at: 2026-12-08T18:27:53.424905197Z
   CVE-2026-69370:
     status: verified
     source: cve_program
-    checked_at: 2026-12-07T17:48:13.082827336Z
+    checked_at: 2026-12-08T18:27:55.298797093Z
   CVE-2026-69515:
     status: verified
     source: cve_program
-    checked_at: 2026-12-07T17:48:13.263532772Z
+    checked_at: 2026-12-08T18:27:55.48773037Z
   CVE-2026-69877:
     status: verified
     source: cve_program
@@ -362,27 +379,27 @@ cve_verification:
   CVE-2026-70049:
     status: verified
     source: cve_program
-    checked_at: 2026-12-07T17:48:13.441220458Z
+    checked_at: 2026-12-08T18:27:55.679014616Z
   CVE-2026-70571:
     status: verified
     source: cve_program
-    checked_at: 2026-12-07T17:48:13.620926534Z
+    checked_at: 2026-12-08T18:27:55.868586593Z
   CVE-2026-77910:
     status: verified
     source: cve_program
-    checked_at: 2026-12-07T17:48:16.160892127Z
+    checked_at: 2026-12-08T18:27:56.062022709Z
   CVE-2026-78439:
     status: verified
     source: cve_program
-    checked_at: 2026-12-07T17:48:13.7999534Z
+    checked_at: 2026-12-08T18:27:56.252372376Z
   CVE-2026-81955:
     status: verified
     source: cve_program
-    checked_at: 2026-12-07T17:48:13.984446426Z
+    checked_at: 2026-12-08T18:27:56.442288562Z
   CVE-2026-102232:
     status: verified
     source: nvd
-    checked_at: 2026-12-07T17:48:11.745932525Z
+    checked_at: 2026-12-08T18:27:53.658006093Z
   CVE-2026-105727:
     status: verified
     source: nvd
@@ -390,23 +407,27 @@ cve_verification:
   CVE-2026-106473:
     status: verified
     source: nvd
-    checked_at: 2026-12-07T17:48:11.98687972Z
+    checked_at: 2026-12-08T18:27:53.918435528Z
+  CVE-2026-109470:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T18:27:54.149768134Z
   CVE-2026-109480:
     status: verified
     source: nvd
-    checked_at: 2026-12-07T17:48:12.189681916Z
+    checked_at: 2026-12-08T18:27:54.416085439Z
   CVE-2026-118743:
     status: verified
-    source: nvd
-    checked_at: 2026-12-07T17:48:12.45001248Z
+    source: cve_program
+    checked_at: 2026-12-08T18:27:54.697247624Z
   CVE-2026-133300:
     status: verified
     source: cve_program
-    checked_at: 2026-12-07T17:48:12.716729105Z
+    checked_at: 2026-12-08T18:27:54.91590135Z
   CVE-2026-139934:
     status: verified
     source: cve_program
-    checked_at: 2026-12-07T17:48:12.896253441Z
+    checked_at: 2026-12-08T18:27:55.106118047Z
 cves:
   - id: CVE-2023-35373
     product: Mono
@@ -446,7 +467,7 @@ cves:
   - id: CVE-2026-109480
     product: Profile Data Roaming Service
     cvss: 9.6
-    epss: 0.01071
+    epss: 0.01114
     kev_status: "false"
   - id: CVE-2026-69515
     product: Azure Portal
@@ -507,16 +528,18 @@ cves:
     cvss: 8.8
     epss: 0.01039
     kev_status: "false"
+  - id: CVE-2026-109470
+    cvss: 9.6
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-105727
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-109470
 updates:
-  - at: "2026-12-07T19:48:10Z"
+  - at: "2026-12-07T19:48:11Z"
     level: L2
-    summary: added CVE-2019-1301 +3
+    summary: added CVE-2020-1108, CVE-2021-26423, CVE-2026-69877
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2019-1301
       - https://nvd.nist.gov/vuln/detail/CVE-2020-1108
       - https://nvd.nist.gov/vuln/detail/CVE-2021-26423
       - https://nvd.nist.gov/vuln/detail/CVE-2026-69877
@@ -527,6 +550,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-105727
+  - at: "2026-12-08T18:27:56Z"
+    level: L2
+    summary: added CVE-2026-109470
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-109470
 ---
 
 ## Overview
