@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 33
-activity_at: "2026-12-08T14:37:06Z"
+revision: 34
+activity_at: "2026-12-08T14:42:11Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -361,11 +361,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-55268
+  - revision: 34
+    at: "2026-12-08T14:42:11Z"
+    checksum: sha256:e5bcb48d313d02d8a07475568ad83b8ad19c9997dd505dfc455a162a62716204
+    summary: added CVE-2026-58860
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58860
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-08T14:33:09Z"
+lastmod: "2026-12-08T14:41:35Z"
 type: threat
 types:
   - threat
@@ -438,6 +450,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-07T15:48:18.149280574Z
+  CVE-2026-58860:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T14:41:34.732845345Z
   CVE-2026-58887:
     status: verified
     source: cve_program
@@ -590,16 +606,12 @@ cves:
   - id: CVE-2026-55268
     cvss: 8.8
     kev_status: "false"
+  - id: CVE-2026-58860
+    cvss: 8.4
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-55268
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-58860
 updates:
-  - at: "2026-12-07T17:47:53Z"
-    level: L2
-    summary: added CVE-2020-26269
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2020-26269
   - at: "2026-12-08T14:12:10Z"
     level: L2
     summary: added CVE-2026-2648, CVE-2026-4455
@@ -622,6 +634,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-55268
+  - at: "2026-12-08T14:41:35Z"
+    level: L2
+    summary: added CVE-2026-58860
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58860
 ---
 
 ## Overview
