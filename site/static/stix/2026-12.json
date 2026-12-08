@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--14c1a138-4413-56d6-b3f5-2bd43b9b5693",
+  "id": "bundle--4e79e3cf-5ecd-5721-b068-4971fc6bc83f",
   "objects": [
     {
       "type": "attack-pattern",
@@ -27035,6 +27035,17 @@
       "relationship_type": "uses",
       "source_ref": "report--2ea394b7-18c2-5c7f-97d5-c9c1201e5004",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--da3f4442-36ae-5381-8f0c-bf41de106f25",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T06:35:43.000Z",
+      "modified": "2026-12-08T06:35:43.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--6db366ef-bc05-5348-8ef7-8fa7c03e4bb9",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -57220,6 +57231,62 @@
       "x_craftedsignal_cvss_max": 8.1,
       "x_craftedsignal_epss_max": 0.01071,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6db366ef-bc05-5348-8ef7-8fa7c03e4bb9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T06:35:43.000Z",
+      "modified": "2026-12-08T06:35:43.000Z",
+      "name": "HackTool - Koadic Execution",
+      "description": "## Overview\nThe Koadic C2 implant executes commands via cmd.exe by chaining a codepage switch (chcp) with output redirection to a temporary file.\n\n## Attack Chain\nThe command execution pattern involves the execution of cmd.exe with \"/q /c\" flags, followed by a \"chcp\" command, an ampersand, and output redirection using \"1\u003e\" to a temporary file.\n\n## Impact\nExecution of commands via the Koadic C2 implant.\n\n## Recommendation\nMonitor process creation events for cmd.exe executions matching the described command line pattern.",
+      "published": "2026-12-08T06:35:43.000Z",
+      "labels": [
+        "attack.execution",
+        "attack.t1059.003",
+        "attack.t1059.005",
+        "attack.t1059.007"
+      ],
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-koadic-execution",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-koadic-execution/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://blog.f-secure.com/hunting-for-koadic-a-com-based-rootkit/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/SigmaHQ/sigma/blob/main/rules/windows/process_creation/proc_creation_win_hktl_koadic.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/offsecginger/koadic/blob/457f9a3ff394c989cdb4c599ab90eb34fb2c762c/data/stager/js/stdlib.js#L955"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://unit42.paloaltonetworks.com/unit42-sofacy-groups-parallel-attacks/"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-koadic-execution",
+      "x_craftedsignal_event_id": "brief-2026-12-08-koadic-execution",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-koadic-execution/",
+      "x_craftedsignal_activity_at": "2026-12-08T06:35:43.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
