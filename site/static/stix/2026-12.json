@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--35d123a8-aafc-5de2-a21d-dbc6be3ec697",
+  "id": "bundle--c29780b4-2af9-5a56-9412-fa451476c617",
   "objects": [
     {
       "type": "attack-pattern",
@@ -27557,6 +27557,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--bfcdf0aa-6258-5e55-b26d-83ffd9ce0288",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ab7197a4-116b-5051-a64f-d5e84a05eb62",
+      "target_ref": "vulnerability--3698931a-811e-5004-b782-57cecdf32986"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--bfd98391-248e-51bf-bb39-f04a6e7b1d1e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T00:32:54.000Z",
@@ -32173,6 +32184,17 @@
       "relationship_type": "uses",
       "source_ref": "report--d92bc2c4-5610-528d-a61d-a7a7031730c8",
       "target_ref": "attack-pattern--a22493f4-a6a9-597f-b1fe-78e2c4e61694"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--dfdbeecf-dd6f-5d1f-8a01-35706bdc138f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T20:06:54.000Z",
+      "modified": "2026-12-08T20:06:54.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--1fd04053-4702-5230-a06a-0f5fcb14b960",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -44718,6 +44740,59 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1fd04053-4702-5230-a06a-0f5fcb14b960",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T20:06:54.000Z",
+      "modified": "2026-12-08T20:06:54.000Z",
+      "name": "Unauthenticated network exposure in mobile-mcp",
+      "description": "## Overview\nMobile Next mobile-mcp, an MCP server for mobile development and automation, contains an improper access control vulnerability (CVE-2026-108391). When started in SSE mode using the --port flag, the application binds to all network interfaces (0.0.0.0) instead of localhost. The affected endpoints lack authentication middleware, permitting unrestricted access.\n\n## Attack Chain\nAn attacker on the same network as a developer running an affected version of mobile-mcp in SSE mode can connect to the server and invoke MCP tools. This does not require authentication or specific user interaction.\n\n## Impact\nSuccessful exploitation allows an unauthorized network-adjacent attacker to perform operations on attached mobile devices, including capturing screenshots, injecting keystrokes, installing applications, and opening URLs.\n\n## Recommendation\nUpgrade mobile-mcp to version 0.0.51 or later to resolve the binding and authentication issues. The default stdio transport is not affected.",
+      "published": "2026-12-08T20:06:54.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--ab7197a4-116b-5051-a64f-d5e84a05eb62",
+        "vulnerability--3698931a-811e-5004-b782-57cecdf32986"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-mobile-mcp-unauthenticated-access-cve-2026-108391",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mobile-mcp-unauthenticated-access-cve-2026-108391/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-108391"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/mobile-next/mobile-mcp/commit/f223952d"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/mobile-next/mobile-mcp/security/advisories/GHSA-7fcv-4hr6-54fw"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=EB8F0AAD-DD96-5B65-9B0B-444DC7930640\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-mobile-mcp-unauthenticated-access-cve-2026-108391",
+      "x_craftedsignal_event_id": "brief-2026-12-08-mobile-mcp-unauthenticated-access-cve-2026-108391",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mobile-mcp-unauthenticated-access-cve-2026-108391/",
+      "x_craftedsignal_activity_at": "2026-12-08T20:06:54.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_epss_max": 0.00628,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -113087,6 +113162,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--ab7197a4-116b-5051-a64f-d5e84a05eb62",
+      "name": "mobile-mcp (\u003c 0.0.51)",
+      "vendor": "mobile-next"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--ab720669-3d6f-58e0-b2fe-7bc811e1907e",
       "name": "FortiWeb 7.0.0-7.0.11",
       "vendor": "Fortinet"
@@ -122364,6 +122446,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-138129",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138129"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--3698931a-811e-5004-b782-57cecdf32986",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-108391",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-108391",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108391"
         }
       ]
     },
