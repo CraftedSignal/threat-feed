@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b0131ff3-5497-5bd4-8556-5b2989977511",
+  "id": "bundle--dcc2693f-8c10-57b1-ab16-2474b2e4a4ea",
   "objects": [
     {
       "type": "attack-pattern",
@@ -201523,6 +201523,44 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5603841d-8b83-5b9e-839f-40be1e500bf6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T09:45:24.000Z",
+      "modified": "2026-12-08T09:45:24.000Z",
+      "name": "Qt: Security bypass vulnerability",
+      "description": "## Overview\n\nThe Qt framework is affected by a vulnerability that allows an attacker located on an adjacent network to bypass security controls. Successful exploitation may result in the unauthorized disclosure of information or the manipulation of files.\n\n## Recommendation\n\n- Monitor security advisories from the Qt Group for patches addressing this vulnerability.\n- Restrict network access to Qt-based applications to trusted segments to mitigate risks from adjacent network attackers until a patch is applied.",
+      "published": "2026-12-08T09:45:24.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--6156f721-ddad-54f2-9437-af18d044740b"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-qt-security-bypass",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-qt-security-bypass/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5037"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-qt-security-bypass",
+      "x_craftedsignal_event_id": "brief-2026-12-08-qt-security-bypass",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-qt-security-bypass/",
+      "x_craftedsignal_activity_at": "2026-12-08T09:45:24.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
