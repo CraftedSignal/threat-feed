@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--8e4e9c6a-8948-5091-adb2-750149ecf86c",
+  "id": "bundle--c4a1311e-e3a9-56fc-9541-75e2709a5a4b",
   "objects": [
     {
       "type": "attack-pattern",
@@ -7560,17 +7560,6 @@
       "relationship_type": "has",
       "source_ref": "software--7af597cb-3f32-5b32-a5f4-ef0f608d67c7",
       "target_ref": "vulnerability--03b36975-6a03-566b-9969-d1b38a14b472"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--1e22fcf8-f587-57a6-ae48-6ec70e9fa7cf",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-09T23:02:46.000Z",
-      "modified": "2026-09-10T01:02:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--ed76b76d-db80-5ec9-b7e8-634d5b0e2e0f",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -17629,17 +17618,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--708152ff-d8b3-5d33-a193-037688a82457",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--7b5ff586-432f-5ada-8ed6-bff0ce26b984",
-      "target_ref": "vulnerability--87f42113-066a-5a26-8f72-c4adbd6d09e2"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--708c6698-6bb7-5b17-9923-2d886dcb46ce",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T19:45:57.000Z",
@@ -22795,17 +22773,6 @@
       "relationship_type": "has",
       "source_ref": "software--388118e6-1498-5786-b4f6-a94585fb2922",
       "target_ref": "vulnerability--3108a637-839f-58f9-adca-414c2c0033a8"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--9afe1497-4a1a-56da-86aa-51bca4596276",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--03bbbafa-3ec4-5ceb-a970-6288ecf25ce5",
-      "target_ref": "vulnerability--87f42113-066a-5a26-8f72-c4adbd6d09e2"
     },
     {
       "type": "relationship",
@@ -80269,57 +80236,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--ed76b76d-db80-5ec9-b7e8-634d5b0e2e0f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-09T23:02:46.000Z",
-      "modified": "2026-09-10T01:02:56.000Z",
-      "name": "Unauthenticated Category Addition in Rizwan17 inventory-management-system",
-      "description": "## Overview\n\nA security vulnerability exists in the Rizwan17 inventory-management-system (commits up to bfe78a330d01bb26b9daec5dc9ecd5c77900e03f). The flaw is located within the DBOperation.addCategory function in the includes/process.php file, which handles AJAX backend requests. An attacker can manipulate the userid argument to bypass authentication checks, allowing for unauthorized modifications to the inventory categories. Because the project utilizes a rolling release model, no specific version numbers are assigned to the affected or patched code. Publicly available exploit code currently exists for this vulnerability, increasing the risk of active exploitation by remote threat actors. The project maintainers have been notified of the issue but have not yet provided a fix or response.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated remote attackers to add unauthorized categories to the inventory system. This can be used to manipulate business logic, disrupt inventory tracking, or serve as a vector for further unauthorized database interactions within the application.\n\n## Recommendation\n\n* Monitor web server access logs for anomalous POST requests directed at /includes/process.php.\n* Audit the application source code for the DBOperation.addCategory function and implement robust session validation checks for the userid parameter.\n* Given the lack of a vendor-provided patch, consider placing the inventory-management-system behind a Web Application Firewall (WAF) or restricting access to the includes/ directory via IP-based access control lists (ACLs).\n",
-      "published": "2026-09-09T23:02:46.000Z",
-      "labels": [
-        "auth-bypass",
-        "cve-2026-87922",
-        "web-vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--03bbbafa-3ec4-5ceb-a970-6288ecf25ce5",
-        "software--7b5ff586-432f-5ada-8ed6-bff0ce26b984",
-        "vulnerability--87f42113-066a-5a26-8f72-c4adbd6d09e2"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-09-inventory-system-auth-bypass",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-inventory-system-auth-bypass/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87921"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87922"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-09-inventory-system-auth-bypass",
-      "x_craftedsignal_event_id": "brief-2026-09-09-inventory-system-auth-bypass",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-inventory-system-auth-bypass/",
-      "x_craftedsignal_activity_at": "2026-09-10T01:02:56.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "threat",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.3,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--ed958e08-99be-53f5-9ef8-fda9d0341073",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T19:30:13.000Z",
@@ -84456,13 +84372,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--03bbbafa-3ec4-5ceb-a970-6288ecf25ce5",
-      "name": "inventory-management-system (\u003c= bfe78a330d01bb26b9daec5dc9ecd5c77900e03f)",
-      "vendor": "Rizwan17"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--0438ff53-80ec-5d96-9c06-e03475aa84ab",
       "name": "IODD (firmware versions vulnerable to CVE-2026-27561)"
     },
@@ -88577,13 +88486,6 @@
       "id": "software--7b2201f9-483c-5cc4-b809-eb325728417e",
       "name": "netty-codec-http (4.2.0.Final \u003c= 4.2.16.Final, \u003c= 4.1.136.Final)",
       "vendor": "Netty"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--7b5ff586-432f-5ada-8ed6-bff0ce26b984",
-      "name": "inventory-management-system (up to bfe78a330d01bb26b9daec5dc9ecd5c77900e03f)",
-      "vendor": "Rizwan17"
     },
     {
       "type": "software",
@@ -101037,22 +100939,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-91087",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91087"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--87f42113-066a-5a26-8f72-c4adbd6d09e2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-87922",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-87922",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87922"
         }
       ]
     },
