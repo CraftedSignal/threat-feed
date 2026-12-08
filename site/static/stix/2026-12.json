@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--f826cb82-9944-5a7d-94fa-17744b59c959",
+  "id": "bundle--990ed71c-a71a-5879-9727-297c6cf0a185",
   "objects": [
     {
       "type": "attack-pattern",
@@ -9820,6 +9820,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3d597a68-5687-562b-9477-47aefbf02a5d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3ca695aa-4a1c-568c-9907-cf28ecb4db88",
+      "target_ref": "vulnerability--29c4aa62-1ad7-5540-80da-38bf91a5fbac"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--3d59ad55-ef45-5520-a9c2-be8202485ac3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -19540,6 +19551,17 @@
       "relationship_type": "has",
       "source_ref": "software--291c659f-1e10-5b23-987e-7f5abc96c3fe",
       "target_ref": "vulnerability--1c7b7baf-2735-5bab-a652-97bd8e1e5dc9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--881ab036-bba4-5e9e-91f4-a5dade42aec8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--16c4b49e-7015-5680-a2fb-24d4078d7b55",
+      "target_ref": "vulnerability--29c4aa62-1ad7-5540-80da-38bf91a5fbac"
     },
     {
       "type": "relationship",
@@ -57590,6 +57612,52 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5935e7eb-1771-5088-844f-925e45997946",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T17:14:19.000Z",
+      "modified": "2026-12-08T17:14:19.000Z",
+      "name": "Labstack Echo Proxy middleware denial of service (CVE-2026-118262)",
+      "description": "## Overview\n\nLabstack Echo, a Go web framework, contains a resource management vulnerability in its Proxy middleware. The raw proxy can retain a handler, copy goroutines, and network connections when the upstream keeps its connection open, including scenarios where a WebSocket client disconnects or a rejected upgrade response uses HTTP keep-alive. The proxy fails to reliably close the peer connection when one direction of the copy ends.\n\n## Attack Chain\n\nRepeated connections can accumulate resources such as handlers, goroutines, and network connections. The actual impact is dependent on factors including proxy-route accessibility, upstream behavior, and connection deadlines.\n\n## Impact\n\nExploitation can result in denial of service (DoS) due to resource exhaustion.\n\n## Recommendation\n\nThis issue is fixed in Echo versions 4.16.1 and 5.4.1. Users should upgrade to these versions or later.",
+      "published": "2026-12-08T17:14:19.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--16c4b49e-7015-5680-a2fb-24d4078d7b55",
+        "software--3ca695aa-4a1c-568c-9907-cf28ecb4db88",
+        "vulnerability--29c4aa62-1ad7-5540-80da-38bf91a5fbac"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-echo-proxy-dos-cve-2026-118262",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-echo-proxy-dos-cve-2026-118262/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-118262"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118262"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-echo-proxy-dos-cve-2026-118262",
+      "x_craftedsignal_event_id": "brief-2026-12-08-echo-proxy-dos-cve-2026-118262",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-echo-proxy-dos-cve-2026-118262/",
+      "x_craftedsignal_activity_at": "2026-12-08T17:14:19.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00378,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -103204,6 +103272,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--16c4b49e-7015-5680-a2fb-24d4078d7b55",
+      "name": "echo (\u003e= 4.15.0, \u003c 4.16.1)",
+      "vendor": "labstack"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--17215b34-a223-5cc4-abc5-a120382bfa6e",
       "name": "HENDRICS (6.0 through 8.5.1)",
       "vendor": "StingraySoftware"
@@ -104861,6 +104936,13 @@
       "id": "software--3ca25030-4840-5308-b8fa-3a1ac8fa1945",
       "name": "AC5 (03.03.14.11_multi_TDE01)",
       "vendor": "Tenda"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--3ca695aa-4a1c-568c-9907-cf28ecb4db88",
+      "name": "echo (\u003e= 5.0.0, \u003c 5.4.1)",
+      "vendor": "labstack"
     },
     {
       "type": "software",
@@ -117889,6 +117971,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-4455",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-4455"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--29c4aa62-1ad7-5540-80da-38bf91a5fbac",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-118262",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-118262",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118262"
         }
       ]
     },
