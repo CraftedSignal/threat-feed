@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--fc4c35fc-7fe2-53b5-8310-46ee38f73c6d",
+  "id": "bundle--a1bd50e7-f88d-5126-a431-4cb354de40e5",
   "objects": [
     {
       "type": "attack-pattern",
@@ -319692,7 +319692,7 @@
       "id": "report--ff0e6c9e-67f0-5dc5-9634-bf6bf46980d9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T02:04:32.000Z",
-      "modified": "2026-11-20T02:04:32.000Z",
+      "modified": "2026-12-08T10:50:23.000Z",
       "name": "jane-php: OpenAPI $ref resolution SSRF and path traversal (CVE-2026-63415)",
       "description": "## Overview\r\n\r\njane-php, a set of PHP libraries for generating models and API clients from JSON Schema and OpenAPI specifications, is vulnerable to Server-Side Request Forgery (SSRF) and Local File Inclusion (LFI). Prior to version 7.12.0, the `Reference.php::doResolve` method passes an attacker-controlled OpenAPI `$ref` target to `file_get_contents` without restricting the scheme or the resolved local path.\r\n\r\n## Attack Chain\r\n\r\nAn attacker provides a malicious OpenAPI specification during the code generation process. When `jane-php` parses the `$ref` field, the `doResolve` function executes `file_get_contents` on the provided URI. \r\n- If the URI is an HTTP/HTTPS scheme, it performs an outgoing request (SSRF). \r\n- If the URI is a local path, it attempts to read files (LFI), including traversal using `..`.\r\n- The retrieved content is inlined into the generated output.\r\n\r\n## Impact\r\n\r\nExploitation occurs during code generation or CI processing. It can lead to the disclosure of local files (including JSON/YAML) or interactions with internal services, with the results appearing in the generated code or build logs.\r\n\r\n## Recommendation\r\n\r\nUpgrade `composer/jane-php/open-api-3` to version 7.12.0 or later, which addresses the issue.",
       "published": "2026-11-20T02:04:32.000Z",
@@ -319718,20 +319718,24 @@
         {
           "source_name": "reference",
           "url": "https://github.com/advisories/GHSA-c3cj-3p6p-j822"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GOOGLESKY-CVE-2026-63415\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-20-janephp-ssrf-lfi-ghsa-c3cj-3p6p-j822",
       "x_craftedsignal_event_id": "brief-2026-11-20-janephp-ssrf-lfi-ghsa-c3cj-3p6p-j822",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-janephp-ssrf-lfi-ghsa-c3cj-3p6p-j822/",
-      "x_craftedsignal_activity_at": "2026-11-20T02:04:32.000Z",
+      "x_craftedsignal_activity_at": "2026-12-08T10:50:23.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_epss_max": 0.00348,
+      "x_craftedsignal_epss_max": 0.00512,
       "x_craftedsignal_kev_status": "false"
     },
     {

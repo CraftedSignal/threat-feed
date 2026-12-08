@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--85a4d88f-7d72-5b93-9af4-345737eda465",
+  "id": "bundle--3d0ba232-8998-5399-9a58-ace10c9cd321",
   "objects": [
     {
       "type": "attack-pattern",
@@ -10209,6 +10209,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--485d9fac-2781-5429-9271-b83d2b09e5cb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T10:49:14.000Z",
+      "modified": "2026-12-08T10:49:14.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--69258d54-6ba5-5cee-827a-afded00535ae",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--4879a999-47f6-5bd2-9053-108cc3a28d26",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:48:27.000Z",
@@ -11892,6 +11903,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--56b2099c-de2b-555b-82f6-ef6d82b90dd1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--186131f0-006f-51ac-9fc2-fdda23cdf242",
+      "target_ref": "vulnerability--2ab910db-0840-5084-9a36-a837539b2f86"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--56b59b4f-156e-59b9-94aa-b756d5b96607",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -12669,6 +12691,17 @@
       "relationship_type": "uses",
       "source_ref": "report--0774a2ad-dfab-5549-b546-205886a6382d",
       "target_ref": "attack-pattern--65c46ec0-1d8a-5475-ac40-da65faef6306"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5d2bc7db-8f1d-5711-bd97-451572e29227",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--bc3b1d1f-4c5e-584e-8c97-e35dc8b3e9a2",
+      "target_ref": "vulnerability--3f27324a-5fd6-59a8-aeb1-8aa8855b1484"
     },
     {
       "type": "relationship",
@@ -15550,6 +15583,17 @@
       "modified": "2026-12-02T11:26:03.000Z",
       "relationship_type": "uses",
       "source_ref": "report--564dc15d-9c4c-5a0e-bb96-0e3816da8b44",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--74703650-4a28-513e-a806-588e254ce981",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T10:47:47.000Z",
+      "modified": "2026-12-08T10:47:47.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--2853f908-5dc7-5081-a6c9-adf7dcb282fe",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
@@ -24861,6 +24905,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c2a44a2c-4f64-5c48-babd-b313c0f270a0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T10:48:27.000Z",
+      "modified": "2026-12-08T10:48:27.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--3081e865-0d22-5e47-90da-754435c2724a",
+      "target_ref": "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c2a4d5c9-f7c7-5546-bf14-a1168f079f80",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T12:48:41.000Z",
@@ -25385,6 +25440,17 @@
       "relationship_type": "has",
       "source_ref": "software--cdc8452f-fa9e-5975-ad57-723681e7c963",
       "target_ref": "vulnerability--c9d0f852-86db-54c9-875a-9151ec57d88e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c692c86b-6c4a-577d-a7af-0d5ae50aaf96",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--bc3b1d1f-4c5e-584e-8c97-e35dc8b3e9a2",
+      "target_ref": "vulnerability--d214deba-0990-5601-bd24-6da9c093d593"
     },
     {
       "type": "relationship",
@@ -30533,6 +30599,17 @@
       "relationship_type": "has",
       "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
       "target_ref": "vulnerability--beb68620-6ba7-5de8-925a-3da6975cb325"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--edb61339-4887-5174-9763-22d512276126",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T10:47:47.000Z",
+      "modified": "2026-12-08T10:47:47.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--2853f908-5dc7-5081-a6c9-adf7dcb282fe",
+      "target_ref": "attack-pattern--c4489928-de90-5790-a03c-dc56a4c9d32b"
     },
     {
       "type": "relationship",
@@ -41976,6 +42053,67 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--2853f908-5dc7-5081-a6c9-adf7dcb282fe",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T10:47:47.000Z",
+      "modified": "2026-12-08T10:47:47.000Z",
+      "name": "9Router: Authentication bypass via hardcoded JWT secret (CVE-2026-49352)",
+      "description": "## Overview\n9Router (an AI router and token saver) is vulnerable to an authentication bypass (CVE-2026-49352) caused by the use of a hardcoded fallback JWT secret (`9router-default-secret-change-me`) when the `JWT_SECRET` environment variable is unset. This affects versions 0.2.21 through 0.4.43. Attackers can leverage this secret to forge valid JWT cookies, gaining unauthorized access to the application dashboard and sensitive administrative interfaces.\n\n## Impact\nSuccessful exploitation allows unauthenticated remote attackers to bypass login protections, gain full access to the dashboard, and extract sensitive information. Observed activities include accessing `/api/settings/database` to export the database and stored API keys. The flaw represents a significant risk to the integrity and confidentiality of the 9Router instance.\n\n## Recommendation\n- Upgrade to 9Router version 0.4.44 or later immediately.\n- Ensure a unique, strong `JWT_SECRET` environment variable is configured for every instance to prevent fallback to default values.\n- If an instance was exposed, treat it as compromised: rotate all stored API keys, invalidate existing sessions, and investigate the logs for unauthorized access to sensitive endpoints like `/api/settings/database`.\n- Implement network-level access controls for the dashboard and administrative API endpoints to limit exposure to trusted management networks.",
+      "published": "2026-12-08T10:47:47.000Z",
+      "labels": [
+        "authentication-bypass",
+        "cve-2026-49352",
+        "cwe-798",
+        "web-application"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--c4489928-de90-5790-a03c-dc56a4c9d32b",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--186131f0-006f-51ac-9fc2-fdda23cdf242",
+        "vulnerability--2ab910db-0840-5084-9a36-a837539b2f86"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-9router-auth-bypass-cve-2026-49352",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-9router-auth-bypass-cve-2026-49352/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/decolua/9router/releases/tag/v0.4.44"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/decolua/9router/security/advisories/GHSA-jphh-m39h-6gwx"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49352"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=1BB86B38-663E-53E0-9B5D-93F338DD5CD6\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-9router-auth-bypass-cve-2026-49352",
+      "x_craftedsignal_event_id": "brief-2026-12-08-9router-auth-bypass-cve-2026-49352",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-9router-auth-bypass-cve-2026-49352/",
+      "x_craftedsignal_activity_at": "2026-12-08T10:47:47.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01601,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--289f4d44-bb6e-5a1a-b33c-2e438d198285",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T23:54:06.000Z",
@@ -43800,6 +43938,65 @@
       },
       "x_craftedsignal_cvss_max": 8,
       "x_craftedsignal_epss_max": 0.0047,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3081e865-0d22-5e47-90da-754435c2724a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T10:48:27.000Z",
+      "modified": "2026-12-08T10:48:27.000Z",
+      "name": "Bolt CMS: Open redirect on login endpoint (CVE-2026-77376)",
+      "description": "## Overview\nBolt CMS versions prior to 6.1.4 are vulnerable to an open redirect attack within the LoginFormAuthenticator component. The vulnerability arises because the application fails to validate the `target_path` session variable during successful authentication and trusts the client-supplied `Referer` header during authentication failure. This flaw allows an unauthenticated attacker to redirect users to attacker-controlled domains.\n\n## Attack Chain\n1. Attacker identifies an instance of Bolt CMS vulnerable to CVE-2026-77376.\n2. Attacker crafts a malicious login redirect URL containing an external domain.\n3. Attacker induces a victim to click the malicious link or forces the session state.\n4. Victim interacts with the login page (either succeeding or failing authentication).\n5. The application processes the untrusted input and issues a `RedirectResponse` to the external domain.\n6. Victim is redirected to an attacker-controlled site, facilitating phishing or token theft.\n\n## Impact\nSuccessful exploitation allows attackers to redirect users to arbitrary external domains, which can be leveraged for phishing attacks and the potential theft of session tokens or credentials.\n\n## Recommendation\nUpgrade all instances of Bolt CMS to version 6.1.4 or later, which implements proper validation using `HttpUtils::createRedirectResponse()` for successful redirects and replaces the `Referer`-based redirect with a local static route for failures.",
+      "published": "2026-12-08T10:48:27.000Z",
+      "labels": [
+        "cve",
+        "open-redirect",
+        "webserver"
+      ],
+      "object_refs": [
+        "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--bc3b1d1f-4c5e-584e-8c97-e35dc8b3e9a2",
+        "vulnerability--3f27324a-5fd6-59a8-aeb1-8aa8855b1484"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-bolt-cms-open-redirect-cve-2026-77376",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-bolt-cms-open-redirect-cve-2026-77376/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-77376"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/bolt/core/commit/db37ed5d7563f19e57597671598e284c9b34456c"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/bolt/core/security/advisories/GHSA-xr6g-7g83-j865"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GOOGLESKY-CVE-2026-77376\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-bolt-cms-open-redirect-cve-2026-77376",
+      "x_craftedsignal_event_id": "brief-2026-12-08-bolt-cms-open-redirect-cve-2026-77376",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-bolt-cms-open-redirect-cve-2026-77376/",
+      "x_craftedsignal_activity_at": "2026-12-08T10:48:27.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 6.1,
+      "x_craftedsignal_epss_max": 0.00319,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -57398,6 +57595,62 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--69258d54-6ba5-5cee-827a-afded00535ae",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T10:49:14.000Z",
+      "modified": "2026-12-08T10:49:14.000Z",
+      "name": "Bolt CMS: Server-Side Request Forgery via upload-from-URL endpoint (CVE-2026-77377)",
+      "description": "## Overview\n\nBolt CMS versions prior to 6.1.4 contain a Server-Side Request Forgery (SSRF) vulnerability in its authenticated URL-upload and embed endpoints. The affected components, specifically in `UploadController.php`, only performed basic URL format and scheme validation before invoking `Filesystem::copy()`. This allowed authenticated attackers to direct the server to fetch content from internal services, loopback interfaces, or cloud metadata endpoints like `169.254.169.254`.\n\n## Impact\n\nSuccessful exploitation allows an authenticated attacker to perform SSRF, potentially leading to the disclosure of sensitive credentials or unauthorized access to internal network resources. The vulnerability impact is mitigated by the fact that the attacker must have backend permissions and the server-side request is made with the application's privileges.\n\n## Recommendation\n\n1. Upgrade Bolt CMS to version 6.1.4 or later immediately. This version introduces `UrlSafetyChecker` to validate and reject non-public IP addresses, reserved ranges, and unauthorized schemes before any fetch operation.\n2. Audit web server logs for suspicious outgoing requests initiated by the application's backend processes, specifically targeting internal IP addresses or reserved CIDR ranges.\n3. Restrict the application server's network egress to only required external endpoints to minimize the impact of potential SSRF vectors.",
+      "published": "2026-12-08T10:49:14.000Z",
+      "labels": [
+        "bolt-cms",
+        "cve-2026-77377",
+        "ssrf",
+        "web-application"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--bc3b1d1f-4c5e-584e-8c97-e35dc8b3e9a2",
+        "vulnerability--d214deba-0990-5601-bd24-6da9c093d593"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-bolt-cms-ssrf-cve-2026-77377",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-bolt-cms-ssrf-cve-2026-77377/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/bolt/core/commit/4be8861fb5dd3706db363598631026d683bbf4b7"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/bolt/core/security/advisories/GHSA-2535-j2pq-qq4r"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GOOGLESKY-CVE-2026-77377\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-bolt-cms-ssrf-cve-2026-77377",
+      "x_craftedsignal_event_id": "brief-2026-12-08-bolt-cms-ssrf-cve-2026-77377",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-bolt-cms-ssrf-cve-2026-77377/",
+      "x_craftedsignal_activity_at": "2026-12-08T10:49:14.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 5.2,
+      "x_craftedsignal_epss_max": 0.00349,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -96119,6 +96372,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--186131f0-006f-51ac-9fc2-fdda23cdf242",
+      "name": "9Router (\u003c 0.4.44)",
+      "vendor": "decolua"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--186aa308-62d7-5d99-bd70-b14b2358fbe0",
       "name": "OpenTofu",
       "vendor": "OpenTofu"
@@ -103237,6 +103497,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--bc3b1d1f-4c5e-584e-8c97-e35dc8b3e9a2",
+      "name": "Bolt CMS (\u003c 6.1.4)",
+      "vendor": "Bolt"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--bc4ab38b-9cab-569c-9c28-720e172b9db7",
       "name": "Red Hat OpenShift Container Platform 5 (openshift/ose-rhel-coreos-9)",
       "vendor": "Red Hat"
@@ -109837,6 +110104,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--2ab910db-0840-5084-9a36-a837539b2f86",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-49352",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-49352",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49352"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--2adebccb-87bb-5620-8a3a-ca5dd5c24ff4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -111559,6 +111842,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-91527",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91527"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--3f27324a-5fd6-59a8-aeb1-8aa8855b1484",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-77376",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-77376",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77376"
         }
       ]
     },
@@ -125335,6 +125634,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-118788",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118788"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--d214deba-0990-5601-bd24-6da9c093d593",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-77377",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-77377",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77377"
         }
       ]
     },

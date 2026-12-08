@@ -1,12 +1,28 @@
 ---
 brief_id: brief-2026-11-20-janephp-ssrf-lfi-ghsa-c3cj-3p6p-j822
 event_id: brief-2026-11-20-janephp-ssrf-lfi-ghsa-c3cj-3p6p-j822
-revision: 1
-activity_at: "2026-11-20T02:04:32Z"
+revision: 2
+activity_at: "2026-12-08T10:50:23Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-08T10:50:23Z"
+    checksum: sha256:96a1744ddb00609d5346df51e45d157704b58e9f67d891d9515c98bf35e52dff
+    summary: poc_available
+    changed_fields:
+      - cve_verification
+      - cves
+      - has_poc
+      - lastmod
+      - poc_references
+      - references
+      - updates
+    source_urls:
+      - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GOOGLESKY-CVE-2026-63415&utm_source=rss&utm_medium=rss
 title: 'jane-php: OpenAPI $ref resolution SSRF and path traversal (CVE-2026-63415)'
 slug: 2026-11-janephp-ssrf-lfi-ghsa-c3cj-3p6p-j822
 description: The jane-php library is vulnerable to SSRF and LFI via unsanitized $ref resolution during code generation, allowing attacker-controlled OpenAPI documents to leak local files or perform requests to internal services.
 date: "2026-11-20T02:04:32Z"
+lastmod: "2026-12-08T10:48:22Z"
 type: advisory
 types:
   - advisory
@@ -21,6 +37,9 @@ source_assessment:
   likelihood: roughly even chance
 cpes:
   - cpe:2.3:a:janephp:janephp:*:*:*:*:*:*:*:*
+has_poc: true
+poc_references:
+  - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GOOGLESKY-CVE-2026-63415&utm_source=rss&utm_medium=rss
 tags:
   - attack.initial-access
   - attack.execution
@@ -28,13 +47,27 @@ vendors:
   - jane-php
 products:
   - composer/jane-php/open-api-3
+cve_verification:
+  CVE-2026-63415:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T10:48:22.719484723Z
 cves:
   - id: CVE-2026-63415
-    epss: 0.00348
+    epss: 0.00512
     kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-c3cj-3p6p-j822
   - https://cveawg.mitre.org/api/cve/CVE-2026-63415
+  - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GOOGLESKY-CVE-2026-63415&utm_source=rss&utm_medium=rss
+updates:
+  - at: "2026-12-08T10:48:22Z"
+    level: L2
+    summary: poc_available
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GOOGLESKY-CVE-2026-63415&utm_source=rss&utm_medium=rss
 ---
 
 ## Overview
