@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 31
-activity_at: "2026-12-08T14:18:05Z"
+revision: 32
+activity_at: "2026-12-08T14:33:37Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -340,11 +340,24 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-6306
+  - revision: 32
+    at: "2026-12-08T14:33:37Z"
+    checksum: sha256:3eadf1b7d2cf6cd7d5cbbd32504b14c439ac6ca411cc104097afd0abb1531506
+    summary: added CVE-2026-55268
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-55268
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-08T14:13:50Z"
+lastmod: "2026-12-08T14:33:09Z"
 type: threat
 types:
   - threat
@@ -401,6 +414,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-07T15:48:17.763984292Z
+  CVE-2026-55268:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T14:33:09.748688742Z
   CVE-2026-55291:
     status: verified
     source: nvd
@@ -558,19 +575,16 @@ cves:
     epss: 0.0028
     kev_status: "false"
   - id: CVE-2026-6306
+    product: Chrome (< 147.0.7727.101)
     cvss: 8.8
     epss: 0.00349
     kev_status: "false"
+  - id: CVE-2026-55268
+    cvss: 8.8
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-6306
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-55268
 updates:
-  - at: "2026-12-07T16:47:19Z"
-    level: L2
-    summary: added CVE-2026-59040
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-59040
   - at: "2026-12-07T17:47:53Z"
     level: L2
     summary: added CVE-2020-26269
@@ -593,11 +607,18 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-6306
+  - at: "2026-12-08T14:33:09Z"
+    level: L2
+    summary: added CVE-2026-55268
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-55268
 ---
 
 ## Overview
 
-This roundup covers 21 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, TensorFlow.
+This roundup covers 22 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, TensorFlow.
 
 ## Summary
 
@@ -624,12 +645,13 @@ This roundup covers 21 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2020-26269](#cve-2020-26269) | TensorFlow (2.4.0rc0, 2.4.0rc1, 2.4.0rc2, 2.4.0rc3, 2.4.0rc4) | High | 7.5 | 0.70% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-26269) (authoritative) |
 | [CVE-2026-2648](#cve-2026-2648) | Chrome (< 145.0.7632.109) | High | 8.8 | 0.46% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-2648) (authoritative) |
 | [CVE-2026-4455](#cve-2026-4455) | Chrome (< 146.0.7680.153) | High | 8.8 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-4455) (authoritative) |
+| [CVE-2026-6306](#cve-2026-6306) | Chrome (< 147.0.7727.101) | High | 8.8 | 0.35% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-6306) (authoritative) |
 
 
 ## By product
 
 - **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889), [CVE-2026-58849](#cve-2026-58849), [CVE-2026-58999](#cve-2026-58999), [CVE-2026-55267](#cve-2026-55267), [CVE-2026-59036](#cve-2026-59036), [CVE-2026-58948](#cve-2026-58948), [CVE-2026-59038](#cve-2026-59038), [CVE-2026-58950](#cve-2026-58950), [CVE-2026-58952](#cve-2026-58952), [CVE-2026-55291](#cve-2026-55291), [CVE-2026-59040](#cve-2026-59040)
-- **Chrome**: [CVE-2026-2648](#cve-2026-2648), [CVE-2026-4455](#cve-2026-4455)
+- **Chrome**: [CVE-2026-2648](#cve-2026-2648), [CVE-2026-4455](#cve-2026-4455), [CVE-2026-6306](#cve-2026-6306)
 
 ## Recommendation
 
@@ -823,3 +845,12 @@ Affected products:
 - Chrome (< 146.0.7680.153)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-4455
+
+## CVE-2026-6306
+
+A heap buffer overflow vulnerability exists in the PDFium component of Google Chrome prior to version 147.0.7727.101. A remote attacker could exploit this by providing a specially crafted PDF file to execute arbitrary code within the browser sandbox.
+
+Affected products:
+- Chrome (< 147.0.7727.101)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-6306
