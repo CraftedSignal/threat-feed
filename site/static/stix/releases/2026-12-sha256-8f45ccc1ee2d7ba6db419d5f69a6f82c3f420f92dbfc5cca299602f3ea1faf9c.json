@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--acf29cd8-c460-5470-b6da-663e5dfa568b",
+  "id": "bundle--62a7ebf9-7fb1-5950-81cb-c4edabc6ce3d",
   "objects": [
     {
       "type": "attack-pattern",
@@ -24736,6 +24736,17 @@
       "relationship_type": "has",
       "source_ref": "software--d903b4d6-2ae1-56f6-a305-2c7449d3dbf0",
       "target_ref": "vulnerability--4faa4857-732b-5fec-b4f4-91b5bf1a5d61"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c913a6ea-bce0-538c-9a2b-957e33a9980e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--be754b48-7199-5490-95cc-8416f78b755d",
+      "target_ref": "vulnerability--2185fa56-3f2e-5faa-9e7c-d2edffb6323e"
     },
     {
       "type": "relationship",
@@ -70605,6 +70616,54 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--a7969ec0-6c75-5612-bd94-2de8c2dee425",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T03:33:42.000Z",
+      "modified": "2026-12-08T03:33:42.000Z",
+      "name": "Apache Polaris: Incorrect authorization in table rename operation (CVE-2026-129974)",
+      "description": "## Overview\n\nApache Polaris is affected by an incorrect authorization vulnerability (CVE-2026-129974) occurring during table or view rename operations. When an entity is renamed to a different namespace, Polaris fails to properly validate stored locations against the destination namespace boundaries or existing table overlaps. \n\n## Impact\n\nAn authenticated principal with sufficient privileges to create and drop tables can exploit this gap to force a table to point outside its intended namespace. This may allow the table to point to locations claimed by other principals, granting unauthorized access, modification, or deletion of data via storage credentials vended for the renamed table. Views are affected by the same rename gap, though they do not vend credentials.\n\n## Recommendation\n\nUpgrade to Apache Polaris version 1.9.0. This release implements mandatory location validation during table or view renaming and adds checks against parent namespace locations for existing tables at commit and credential vending time. Note that this is a behavior change: if `ALLOW_UNSTRUCTURED_TABLE_LOCATION` is disabled, renaming operations into a namespace where the table location lies outside the destination's boundary will be rejected with an HTTP 403 error.",
+      "published": "2026-12-08T03:33:42.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--be754b48-7199-5490-95cc-8416f78b755d",
+        "vulnerability--2185fa56-3f2e-5faa-9e7c-d2edffb6323e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-apache-polaris-authorization-cve-2026-129974",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apache-polaris-authorization-cve-2026-129974/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1234"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://lists.apache.org/thread.html/hzp2jppq41jhc6hb0lco2srtzvlhx5s7"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://polaris.apache.org/downloads/"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-apache-polaris-authorization-cve-2026-129974",
+      "x_craftedsignal_event_id": "brief-2026-12-08-apache-polaris-authorization-cve-2026-129974",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-polaris-authorization-cve-2026-129974/",
+      "x_craftedsignal_activity_at": "2026-12-08T03:33:42.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_epss_max": 0.00879,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--a7a54106-1070-5532-9d0f-3d14df22aa80",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T21:36:13.000Z",
@@ -99194,6 +99253,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--be754b48-7199-5490-95cc-8416f78b755d",
+      "name": "Apache Polaris (0.9.0-incubating through 1.8.0)",
+      "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--bea25bcb-7fb3-5ef4-80a8-f1aed2c65ce3",
       "name": "Listdom: AI-powered Business Directory with Classifieds Ads Listings (\u003c= 6.4.0)",
       "vendor": "webilia"
@@ -104763,6 +104829,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-146751",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146751"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--2185fa56-3f2e-5faa-9e7c-d2edffb6323e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-129974",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-129974",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129974"
         }
       ]
     },
