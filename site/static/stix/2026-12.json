@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--ab15a2ba-318d-50f5-8ec5-9a2258685469",
+  "id": "bundle--233766c0-353f-5d51-b7cd-96642b6ea3d3",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1680,6 +1680,19 @@
       "pattern": "[file:hashes.'SHA-256' = 'a69d65015a03d12c92875baf311ff000f7937089aeda55165d17fc1208dacc6b']",
       "pattern_type": "stix",
       "valid_from": "2026-12-07T16:56:39.000Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fe46acf2-5fa7-5380-a227-864e6454c7c7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T15:28:07.000Z",
+      "modified": "2026-12-08T15:28:07.000Z",
+      "name": "ip: 204.194.55.189",
+      "description": "Source infrastructure hosting offensive tools including CyberStrikeAI and Cairn",
+      "pattern": "[ipv4-addr:value = '204.194.55.189']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-08T15:28:07.000Z"
     },
     {
       "type": "relationship",
@@ -3748,6 +3761,17 @@
       "relationship_type": "has",
       "source_ref": "software--5d364f43-ee4c-50d2-af7e-9e26c88fc2cf",
       "target_ref": "vulnerability--1e055942-3e02-5c79-979a-66f54c9cb1af"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--12305af7-964b-5cbc-a31b-738860a1bb59",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T15:28:07.000Z",
+      "modified": "2026-12-08T15:28:07.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e44a2ae4-9eef-52ec-bc0e-73fe240d9ec1",
+      "target_ref": "attack-pattern--e36dde55-a247-51ae-915b-0aac12302837"
     },
     {
       "type": "relationship",
@@ -14477,6 +14501,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--68709ef8-9690-5ff0-8505-24a70a2fa204",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T15:28:07.000Z",
+      "modified": "2026-12-08T15:28:07.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e44a2ae4-9eef-52ec-bc0e-73fe240d9ec1",
+      "target_ref": "indicator--fe46acf2-5fa7-5380-a227-864e6454c7c7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--6878cc35-90d6-576e-9718-6dab382360ce",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -16662,6 +16697,17 @@
       "relationship_type": "has",
       "source_ref": "software--783dae32-dcf7-5857-95a2-91977dffba5c",
       "target_ref": "vulnerability--e066556f-483c-5d0e-92c2-e922dca91a4e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7a00c8c6-7534-587d-a12c-10e696687213",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T15:28:07.000Z",
+      "modified": "2026-12-08T15:28:07.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e44a2ae4-9eef-52ec-bc0e-73fe240d9ec1",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -27138,6 +27184,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--cff62878-95a1-59f0-adfa-7d136fb02680",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T15:28:07.000Z",
+      "modified": "2026-12-08T15:28:07.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e44a2ae4-9eef-52ec-bc0e-73fe240d9ec1",
+      "target_ref": "attack-pattern--36fac444-61e3-5e99-a69d-42438a455876"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--d00c8921-c889-5578-a7aa-f8665fe0b06e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -30082,6 +30139,17 @@
       "relationship_type": "has",
       "source_ref": "software--b8f1028c-34fe-5648-a43c-4ed3eacfb030",
       "target_ref": "vulnerability--140c4c1c-668b-5093-a046-dc0034dce83a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e528b390-b3d2-5b29-9e45-dec4a9a312b7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T15:28:07.000Z",
+      "modified": "2026-12-08T15:28:07.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e44a2ae4-9eef-52ec-bc0e-73fe240d9ec1",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -33518,6 +33586,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--fde14d16-540f-5667-bd49-0a0410768872",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T15:28:07.000Z",
+      "modified": "2026-12-08T15:28:07.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e44a2ae4-9eef-52ec-bc0e-73fe240d9ec1",
+      "target_ref": "attack-pattern--a2f453e0-8216-50b7-a1a2-5a6d2469e9e1"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--fe0024ec-0ab0-5cfb-8cfc-61d383303ed9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -34547,8 +34626,8 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
-      "x_craftedsignal_epss_max": 0.00362,
-      "x_craftedsignal_kev_status": "unknown"
+      "x_craftedsignal_epss_max": 0.00444,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -34642,6 +34721,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_epss_max": 0.01189,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -36287,7 +36367,8 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_kev_status": "unknown"
+      "x_craftedsignal_epss_max": 0.05055,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -36806,6 +36887,7 @@
         "observed_at": "2026-12-07T02:48:00.000Z",
         "confidence": "high"
       },
+      "x_craftedsignal_epss_max": 0.57963,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -37624,6 +37706,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_epss_max": 0.01836,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -39213,6 +39296,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01003,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -40562,6 +40646,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.0108,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -46782,6 +46867,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01198,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -47135,6 +47221,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01569,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -52052,6 +52139,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01161,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -55914,6 +56002,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.02466,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -56929,7 +57018,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
-      "x_craftedsignal_epss_max": 0.00904,
+      "x_craftedsignal_epss_max": 0.03036,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -61917,8 +62006,8 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_epss_max": 0.00389,
-      "x_craftedsignal_kev_status": "unknown"
+      "x_craftedsignal_epss_max": 0.00506,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -62973,7 +63062,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.01025,
+      "x_craftedsignal_epss_max": 0.02341,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -63351,6 +63440,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01128,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -65619,6 +65709,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01642,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -67146,6 +67237,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.0109,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -67194,6 +67286,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_epss_max": 0.02381,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -67748,6 +67841,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_epss_max": 0.01036,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -69624,6 +69718,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.3,
+      "x_craftedsignal_epss_max": 0.01013,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -72119,6 +72214,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.0104,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -72438,6 +72534,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.01174,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -77252,8 +77349,8 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 5.9,
-      "x_craftedsignal_epss_max": 0.00546,
-      "x_craftedsignal_kev_status": "unknown"
+      "x_craftedsignal_epss_max": 0.00669,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -77586,6 +77683,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_epss_max": 0.01618,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -77766,7 +77864,7 @@
         "observed_at": "2026-12-04T20:50:11.000Z",
         "confidence": "high"
       },
-      "x_craftedsignal_epss_max": 0.02859,
+      "x_craftedsignal_epss_max": 0.32436,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -78176,6 +78274,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.0105,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -81403,6 +81502,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01325,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -82425,6 +82525,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.01271,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -86818,6 +86919,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01309,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -87821,6 +87923,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.01002,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -89054,6 +89157,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01264,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -90898,6 +91002,56 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e44a2ae4-9eef-52ec-bc0e-73fe240d9ec1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T15:28:07.000Z",
+      "modified": "2026-12-08T15:28:07.000Z",
+      "name": "Agentic AI Frameworks Used in Automated Web Application Exploitation",
+      "description": "## Overview\n\nSophos researchers have identified a rise in the use of agentic offensive frameworks (AOFs) to automate the full intrusion lifecycle against internet-facing services. In a September 2026 incident, attackers exploited an SQL injection vulnerability in an Azure App Service, reaching an internal SQL Server via an Azure worker process. The attackers utilized legitimate SQL Server functionality (xp_cmdshell) to execute commands, perform reconnaissance, and escalate privileges. The activity was characterized by a high operational tempo and the discovery of \"agent_\" prefixed artifact files, indicating AI-orchestrated execution.\n\n## Attack Chain\n\n1. Reconnaissance: Attacker identified an SQL injection vulnerability in an Azure App Service.\n2. Initial Access: Exploitation of the SQL injection allowed access to internal SQL Server systems via an Azure worker process.\n3. Command Execution: Attacker enabled and used xp_cmdshell to execute Windows commands through the SQL Server process.\n4. Discovery: Attacker executed system and network discovery, enumerated SQL links, and probed Azure IMDS and managed identity endpoints.\n5. Privilege Escalation: Attacker retrieved and executed GodPotato and PrintSpoofer utilities to impersonate SeImpersonatePrivilege tokens, obtaining NT AUTHORITY\\SYSTEM access.\n6. Persistence: Attacker created malicious SQL Agent jobs and scheduled tasks to maintain access.\n7. Lateral Movement: Attacker enumerated internal network paths and leveraged existing SQL identities to pivot to downstream systems.\n\n## Impact\n\nThe attack resulted in unauthorized command execution, privilege escalation to SYSTEM level, and potential exposure of sensitive Azure managed identities. The speed and automated nature of the AOF-driven attack generated high volumes of alerts in short timeframes, increasing the difficulty of manual detection.\n\n## Recommendation\n\n- Prioritize patching for all internet-facing web applications to mitigate SQL injection and arbitrary file upload vulnerabilities.\n- Implement strict least-privilege access controls for managed identities and SQL service accounts.\n- Configure security monitoring to detect anomalous spikes in behavioral alerts, which may indicate automated AI-agent activity.\n- Restrict the use of xp_cmdshell within SQL Server environments to authorized administrative users only.",
+      "published": "2026-12-08T15:28:07.000Z",
+      "labels": [
+        "agentic-ai",
+        "automated-exploitation",
+        "web-application"
+      ],
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--36fac444-61e3-5e99-a69d-42438a455876",
+        "attack-pattern--a2f453e0-8216-50b7-a1a2-5a6d2469e9e1",
+        "attack-pattern--e36dde55-a247-51ae-915b-0aac12302837",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "indicator--fe46acf2-5fa7-5380-a227-864e6454c7c7",
+        "software--6be88424-f98a-538d-b08b-a521560d0506",
+        "software--f263fec4-4ded-54eb-9fe5-59771751972e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-agentic-ai-framework-attacks",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-agentic-ai-framework-attacks/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-agentic-ai-framework-attacks",
+      "x_craftedsignal_event_id": "brief-2026-12-08-agentic-ai-framework-attacks",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-agentic-ai-framework-attacks/",
+      "x_craftedsignal_activity_at": "2026-12-08T15:28:07.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e470ec5d-ee98-52e5-8211-7631d6e24bf7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T22:49:38.000Z",
@@ -91455,6 +91609,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01269,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -94712,6 +94867,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_epss_max": 0.01801,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -94813,6 +94969,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.0108,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -96243,6 +96400,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01073,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -96760,7 +96918,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.02769,
+      "x_craftedsignal_epss_max": 0.04036,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -102477,6 +102635,13 @@
       "spec_version": "2.1",
       "id": "software--6b6906ea-92de-5d5c-869d-ca397fd75874",
       "name": "Debian Linux (8.0)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--6be88424-f98a-538d-b08b-a521560d0506",
+      "name": "Azure App Service",
+      "vendor": "Microsoft"
     },
     {
       "type": "software",
@@ -108548,6 +108713,13 @@
       "id": "software--f227d6b9-b4b9-5232-bea7-d1900db4297b",
       "name": "websocket-driver-node (\u003c 0.8.0)",
       "vendor": "faye"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--f263fec4-4ded-54eb-9fe5-59771751972e",
+      "name": "SQL Server",
+      "vendor": "Microsoft"
     },
     {
       "type": "software",
