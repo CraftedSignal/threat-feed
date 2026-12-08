@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--4e79e3cf-5ecd-5721-b068-4971fc6bc83f",
+  "id": "bundle--65b0394a-4b39-5c6b-a211-05b7b804a361",
   "objects": [
     {
       "type": "attack-pattern",
@@ -29851,6 +29851,17 @@
       "relationship_type": "has",
       "source_ref": "software--536cdf6c-edf8-5403-8108-d0834db84525",
       "target_ref": "vulnerability--f5f50e3e-112b-57d0-9738-6134afa757de"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--eed65fc5-2f29-5e13-8f64-045c5fd77f46",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T07:37:10.000Z",
+      "modified": "2026-12-08T07:37:10.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--92a46366-04d3-52ed-aec1-c68160bbfc29",
+      "target_ref": "attack-pattern--a2f453e0-8216-50b7-a1a2-5a6d2469e9e1"
     },
     {
       "type": "relationship",
@@ -66385,6 +66396,57 @@
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_epss_max": 0.01069,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--92a46366-04d3-52ed-aec1-c68160bbfc29",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T07:37:10.000Z",
+      "modified": "2026-12-08T07:37:10.000Z",
+      "name": "Schtasks Creation Or Modification With SYSTEM Privileges",
+      "description": "## Overview\n\nAdversaries can use `schtasks.exe` to create or modify scheduled tasks to run with `NT AUTHORITY\\SYSTEM` privileges. This detection rule identifies such activity, which may be associated with persistence, execution, or privilege escalation.\n\n## Attack Chain\n\n- Execution: The use of `schtasks.exe` to create or modify tasks.\n- Privilege Escalation / Persistence: The configuration of tasks to execute as `NT AUTHORITY\\SYSTEM`.\n\n## Impact\n\nScheduled tasks configured with high-level system privileges can be used to execute arbitrary code with elevated permissions, potentially facilitating persistence or privilege escalation.\n\n## Recommendation\n\nDeploy the provided Sigma rule to monitor for `schtasks.exe` usage involving the `/ru` parameter and `SYSTEM` identifiers. Ensure appropriate process creation logging is enabled to capture command-line arguments.",
+      "published": "2026-12-08T07:37:10.000Z",
+      "labels": [
+        "execution",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "object_refs": [
+        "attack-pattern--a2f453e0-8216-50b7-a1a2-5a6d2469e9e1",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-schtasks-system-privileges",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-schtasks-system-privileges/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/SigmaHQ/sigma/blob/main/rules/windows/process_creation/proc_creation_win_schtasks_system.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/schtasks"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.elastic.co/security-labs/exploring-the-qbot-attack-pattern"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-schtasks-system-privileges",
+      "x_craftedsignal_event_id": "brief-2026-12-08-schtasks-system-privileges",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-schtasks-system-privileges/",
+      "x_craftedsignal_activity_at": "2026-12-08T07:37:10.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",

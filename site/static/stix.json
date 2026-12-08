@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--261c2dd0-50e0-55d8-8c26-118480390406",
+  "id": "bundle--57f52efc-a0c0-5b52-9ccd-bd6fb3b85e30",
   "objects": [
     {
       "type": "attack-pattern",
@@ -115273,6 +115273,17 @@
       "relationship_type": "has",
       "source_ref": "software--1eb0cd4e-f040-5c73-8fb5-1fc844795043",
       "target_ref": "vulnerability--af56f778-7cc0-566f-be2c-c88a819980ba"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--eed65fc5-2f29-5e13-8f64-045c5fd77f46",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T07:37:10.000Z",
+      "modified": "2026-12-08T07:37:10.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--92a46366-04d3-52ed-aec1-c68160bbfc29",
+      "target_ref": "attack-pattern--a2f453e0-8216-50b7-a1a2-5a6d2469e9e1"
     },
     {
       "type": "relationship",
@@ -254927,6 +254938,57 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--92a46366-04d3-52ed-aec1-c68160bbfc29",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T07:37:10.000Z",
+      "modified": "2026-12-08T07:37:10.000Z",
+      "name": "Schtasks Creation Or Modification With SYSTEM Privileges",
+      "description": "## Overview\n\nAdversaries can use `schtasks.exe` to create or modify scheduled tasks to run with `NT AUTHORITY\\SYSTEM` privileges. This detection rule identifies such activity, which may be associated with persistence, execution, or privilege escalation.\n\n## Attack Chain\n\n- Execution: The use of `schtasks.exe` to create or modify tasks.\n- Privilege Escalation / Persistence: The configuration of tasks to execute as `NT AUTHORITY\\SYSTEM`.\n\n## Impact\n\nScheduled tasks configured with high-level system privileges can be used to execute arbitrary code with elevated permissions, potentially facilitating persistence or privilege escalation.\n\n## Recommendation\n\nDeploy the provided Sigma rule to monitor for `schtasks.exe` usage involving the `/ru` parameter and `SYSTEM` identifiers. Ensure appropriate process creation logging is enabled to capture command-line arguments.",
+      "published": "2026-12-08T07:37:10.000Z",
+      "labels": [
+        "execution",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "object_refs": [
+        "attack-pattern--a2f453e0-8216-50b7-a1a2-5a6d2469e9e1",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-schtasks-system-privileges",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-schtasks-system-privileges/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/SigmaHQ/sigma/blob/main/rules/windows/process_creation/proc_creation_win_schtasks_system.yml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/schtasks"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.elastic.co/security-labs/exploring-the-qbot-attack-pattern"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-schtasks-system-privileges",
+      "x_craftedsignal_event_id": "brief-2026-12-08-schtasks-system-privileges",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-schtasks-system-privileges/",
+      "x_craftedsignal_activity_at": "2026-12-08T07:37:10.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--92c83bb6-0b3f-5fdd-905f-cdb918d070dc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-14T00:23:46.000Z",
@@ -345434,53 +345496,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--f5b38b64-f283-56ac-bd6c-57e1cdb132ff",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-08T07:18:30.000Z",
-      "modified": "2026-11-21T22:46:57.000Z",
-      "name": "Vikunja: Uncontrolled resource consumption via page parameter (CVE-2026-123531)",
-      "description": "Vikunja versions from 1.0.0 before 2.7.1 contain an uncontrolled resource consumption vulnerability. Authenticated users can bypass `service.maxitemsperpage` by sending `page=0` to `/api/v1` list endpoints. This allows attackers to force unbounded SQL queries, memory materialization, and per-row query fan-out, degrading availability for other users. A public exploit or Proof of Concept (PoC) is available on Sploitus.\n",
-      "published": "2026-11-08T07:18:30.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "vulnerability--42df2580-abb6-5bd4-b817-27c7725cab84"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-08-vikunja-pagination-bypass",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-vikunja-pagination-bypass/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/go-vikunja/vikunja/security/advisories/GHSA-v579-5fwc-gr28"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=CVE-2026-123531\u0026utm_source=rss\u0026utm_medium=rss"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.vulncheck.com/advisories/vikunja-1.0.0-before-2.7.1-pagination-limit-bypass-via-page-0-parameter"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-08-vikunja-pagination-bypass",
-      "x_craftedsignal_event_id": "brief-2026-11-08-vikunja-pagination-bypass",
-      "x_craftedsignal_revision": 2,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-vikunja-pagination-bypass/",
-      "x_craftedsignal_activity_at": "2026-11-21T22:46:57.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--f5c04642-4f2a-59a7-ab59-ac8c11dfa340",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-05T14:55:13.000Z",
@@ -414478,22 +414493,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-145620",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145620"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--42df2580-abb6-5bd4-b817-27c7725cab84",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-123531",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-123531",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123531"
         }
       ]
     },
