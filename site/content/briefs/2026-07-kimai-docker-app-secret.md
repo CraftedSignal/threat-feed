@@ -1,24 +1,82 @@
 ---
-title: Kimai Docker Image Default APP_SECRET Allows Account Takeover (CVE-2026-52824)
+brief_id: brief-2026-07-kimai-docker-app-secret
+event_id: brief-2026-07-kimai-docker-app-secret
+revision: 2
+activity_at: "2026-12-08T08:37:55Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-08T08:37:55Z"
+    checksum: sha256:1f68e24633c26b8a01ef7036e98ff225841593e957ea5042422e4909ee0b7bfc
+    summary: added coverage for Kimai (<= 2.57.0)
+    changed_fields:
+      - action_plan
+      - affected_products
+      - content
+      - cpes
+      - cves
+      - exploitation_evidence
+      - has_poc
+      - iocs
+      - lastmod
+      - poc_references
+      - priority
+      - priority_score
+      - priority_signals
+      - qa_status
+      - references
+      - source_assessment
+      - summary
+      - tags
+      - title
+      - ttps
+      - updates
+    source_urls:
+      - https://sploitus.com/exploit?id=8D9837B5-FF03-5C59-9398-A0EBFD83CF42&utm_source=rss&utm_medium=rss
+title: 'Kimai: Authentication bypass via insecure default APP_SECRET (CVE-2026-52824)'
 slug: 2026-07-kimai-docker-app-secret
-description: A critical vulnerability, CVE-2026-52824, in the official Kimai Docker image allows unauthenticated attackers to forge authentication tokens and achieve account takeover, including super_admin accounts, due to the image shipping with a default, publicly known APP_SECRET environment variable used by Symfony to HMAC-sign session cookies and login links.
+description: Kimai instances prior to version 2.58.0 using default Docker configurations are vulnerable to authentication bypass and account takeover due to a hardcoded APP_SECRET.
 date: "2026-07-14T00:08:54Z"
+lastmod: "2026-12-08T08:37:27Z"
 type: advisory
 types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: A
+  credibility: "1"
+  rating: A1
+  likelihood: very likely
+qa_status:
+  verdict: pass
+  validation_status: All facts derived from verified primary advisory and CVE documentation.
+cpes:
+  - cpe:2.3:a:kimai:kimai:*:*:*:*:*:*:*:*
+has_poc: true
+poc_references:
+  - https://sploitus.com/exploit?id=530E89E9-E25B-55F7-A1F8-E64A94274AEA&utm_source=rss&utm_medium=rss
+  - https://sploitus.com/exploit?id=8D9837B5-FF03-5C59-9398-A0EBFD83CF42&utm_source=rss&utm_medium=rss
 tags:
   - vulnerability
   - web-application
   - misconfiguration
   - account-takeover
   - docker
+  - authentication-bypass
+  - cve-2026-52824
 vendors:
   - Kimai
 products:
+  - composer/kimai/kimai
+  - Kimai
   - Kimai (Docker image)
-  - composer/kimai/kimai (<= 2.57.0)
+product_versions:
+  - product: composer/kimai/kimai
+    range: <= 2.57.0
+  - product: Kimai
+    range: <= 2.57.0
 affected_os:
   - Linux
 mitre_ttps:
@@ -32,38 +90,87 @@ mitre_ttps:
     tactic_name: Credential Access
     technique_id: T1552
     technique_name: Unsecured Credentials
+    subtechnique_id: T1552.001
+    subtechnique_name: Credentials In Files
     evidence: The official Kimai Docker image ships with `APP_SECRET=change_this_to_something_unique` as the default environment variable.
     confidence_band: high
   - tactic_id: TA0003
     tactic_name: Persistence
     technique_id: T1078
     technique_name: Valid Accounts
+    subtechnique_id: T1078.003
+    subtechnique_name: Local Accounts
     evidence: take over any account including super_admin.
     confidence_band: high
+cves:
+  - id: CVE-2026-52824
+    kev_status: unknown
+  - id: CVE-2026-49865
+    kev_status: unknown
 references:
   - https://github.com/advisories/GHSA-jr9p-4h4j-6c58
   - https://www.kimai.org/en/security/ghsa-jr9p-4h4j-6c58
+  - https://sploitus.com/exploit?id=530E89E9-E25B-55F7-A1F8-E64A94274AEA&utm_source=rss&utm_medium=rss
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-52824
+  - https://github.com/kimai/kimai/releases/tag/2.58.0
+  - https://sploitus.com/exploit?id=8D9837B5-FF03-5C59-9398-A0EBFD83CF42&utm_source=rss&utm_medium=rss
+iocs:
+  - type: url
+    value: https://sploitus.com/exploit?id=530E89E9-E25B-55F7-A1F8-E64A94274AEA
+  - type: url
+    value: https://github.com/cyeezy08/Kimai-CVE-2026-49865-POC.git
+ioc_counts:
+  url: 2
+action_plan:
+  priority: immediate_escalation
+  owners:
+    - IT Operations
+    - SOC
+  immediate_actions:
+    - action: Upgrade Kimai to version 2.58.0 or later on all instances.
+      owner: IT Operations
+      due: 24h
+      evidence: Fixed in version 2.58.0.
+  hunt_leads:
+    - lead: Search for administrative access or login activity originating from unusual sources or associated with anomalous session tokens in application logs.
+      technique_id: T1190
+      data_needed:
+        - Application access logs
+        - Web server access logs
+      priority: medium
+      confidence: medium
+      disposition: hunt_now
+      evidence: Attackers leverage forged KIMAI_REMEMBER cookies to bypass authentication.
+  mitigation_plan:
+    - priority: immediate
+      action: Manually set the APP_SECRET environment variable to a high-entropy, unique string if the instance cannot be immediately upgraded.
+      owner: IT Operations
+      addresses: CVE-2026-52824
+      evidence: The vulnerability exists because Docker image sets APP_SECRET to a public default value.
+updates:
+  - at: "2026-07-30T07:19:18Z"
+    level: L2
+    summary: poc_available; added CVE-2026-49865 +1
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=530E89E9-E25B-55F7-A1F8-E64A94274AEA&utm_source=rss&utm_medium=rss
+  - at: "2026-12-08T08:37:27Z"
+    level: L1
+    summary: added coverage for Kimai (<= 2.57.0)
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=8D9837B5-FF03-5C59-9398-A0EBFD83CF42&utm_source=rss&utm_medium=rss
 ---
 
-A critical vulnerability (CVE-2026-52824) affects the official Kimai Docker image, enabling unauthenticated attackers to achieve full account takeover. The root cause is the Docker image shipping with a hardcoded `APP_SECRET=change_this_to_something_unique` environment variable, which is a known secret. This `APP_SECRET` is used by the underlying Symfony framework to HMAC-sign sensitive data such as the `KIMAI_REMEMBER` cookie, login links, and password reset URLs. If a Kimai instance is deployed via Docker without explicitly overriding this default `APP_SECRET`, an attacker can leverage this known value to forge valid authentication tokens. This allows them to bypass authentication and log in as any user, including `super_admin`, provided the attacker knows the username, can guess the sequential user ID, and the target account does not have 2FA enabled. The vulnerability affects Kimai versions up to and including 2.57.0.
-
-## Attack Chain
-
-1. **Reconnaissance**: An unauthenticated attacker identifies an internet-exposed Kimai instance.
-2. **Vulnerability Identification**: The attacker determines that the Kimai instance is running the official Docker image with the default, known `APP_SECRET`.
-3. **Target Identification**: The attacker identifies a target username (e.g., `super_admin`) and guesses the corresponding sequential user ID (often 1 for the initial admin account).
-4. **Token Forgery**: Using the publicly known default `APP_SECRET` (`change_this_to_something_unique`), the attacker crafts a valid HMAC-signed `KIMAI_REMEMBER` cookie or a login link URL for the target user ID.
-5. **Authentication Bypass**: The attacker sends the forged cookie in an HTTP request to the Kimai instance or navigates directly to the forged login link.
-6. **Account Takeover**: The vulnerable Kimai instance validates the forged cookie or login link using the default `APP_SECRET` and grants the attacker authenticated access to the target user's account without requiring valid credentials.
-7. **Post-Exploitation**: The attacker gains full control over the compromised user's account, potentially performing further actions like privilege escalation, data exfiltration, or establishing additional persistence.
+## Overview
+Kimai, an open-source time tracking application, contains a vulnerability (CVE-2026-52824) in its Docker image configuration where a hardcoded default value is assigned to the APP_SECRET environment variable. When this value is not overridden by an administrator, an unauthenticated attacker can leverage the known secret to forge HMAC-protected authentication artifacts, including KIMAI_REMEMBER cookies and login links. This allows the attacker to bypass authentication and gain full access to any user account, including administrative accounts, provided the account does not have two-factor authentication enabled. This issue was fixed in version 2.58.0, which now forces the generation of a random secret if no operator-provided value exists.
 
 ## Impact
-
-Any Kimai instance deployed via its official Docker image without overriding the default `APP_SECRET` is critically vulnerable to unauthenticated account takeover. An attacker can compromise `super_admin` accounts, leading to full control over the Kimai application, its data, and potentially integrated systems. This can result in unauthorized access to sensitive project and user data, manipulation of timesheets, or disruption of business operations. The attacker only needs to know a username, guess a sequential user ID, and the account must not have active two-factor authentication. This vulnerability affects a broad range of organizations using Kimai for time tracking and project management.
+Successful exploitation allows unauthenticated attackers to perform account takeover, granting full unauthorized access to the target Kimai installation and associated data.
 
 ## Recommendation
-
-* **Patch CVE-2026-52824**: Immediately update all Kimai instances to a patched version (newer than 2.57.0), which includes updates to `entrypoint.sh` to generate a random `APP_SECRET` and removes the default from the Dockerfile.
-* **Configure APP_SECRET**: For all Kimai Docker deployments, explicitly set a unique and strong `APP_SECRET` environment variable using Docker secrets or Kubernetes secrets management. Do not rely on the default value.
-* **Review Documentation**: Refer to the updated Kimai security documentation (linked in references) for best practices regarding `APP_SECRET` configuration.
-* **Enable Multi-Factor Authentication**: For critical accounts, enable 2FA where available to add an additional layer of security, as the attack is mitigated if 2FA is active.
+- Upgrade Kimai to version 2.58.0 or later immediately.
+- Audit existing Docker deployments to ensure the APP_SECRET environment variable is set to a unique, securely generated value.
+- If an immediate upgrade is not possible, rotate the APP_SECRET to a unique value and ensure all active sessions are invalidated.
