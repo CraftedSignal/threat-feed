@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--91dcc5ed-d4f8-5c71-87f7-4d6aa07252a4",
+  "id": "bundle--e6face30-d493-5578-8420-7ad19e677470",
   "objects": [
     {
       "type": "attack-pattern",
@@ -27999,6 +27999,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--2f5d2c85-f549-515d-8da8-41ddfac527dc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--84749115-8769-525a-a86c-6be2d5067e1d",
+      "target_ref": "vulnerability--8eecc2e1-d122-56ba-b053-c488e5ca400a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--2f6211c3-b125-5b87-a702-aaad51db49f5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -38335,6 +38346,17 @@
       "relationship_type": "uses",
       "source_ref": "report--6da24c27-456e-5117-8874-7f917e6a6b6e",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--46223d72-b468-5eb2-956a-1d4a6109baa5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--390c37a0-589f-5b8c-a07c-8a2101960cc4",
+      "target_ref": "vulnerability--45c8c615-8546-5fc3-b7f9-091fd8324369"
     },
     {
       "type": "relationship",
@@ -100808,6 +100830,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c90781a2-4f95-59c6-bb9d-6c0e65321d72",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T20:19:06.000Z",
+      "modified": "2026-12-08T20:19:06.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--288057d0-31fa-5683-96e7-4632211d52d2",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c90ad8c5-e6ff-504b-8c71-825944fc287c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-13T12:13:53.000Z",
@@ -163141,6 +163174,46 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--288057d0-31fa-5683-96e7-4632211d52d2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T20:19:06.000Z",
+      "modified": "2026-12-08T20:19:06.000Z",
+      "name": "Kubernetes: Garbage collector service account token disclosure (CVE-2026-126533)",
+      "description": "## Overview\n\nA security vulnerability exists in Kubernetes where an authenticated user with permissions to create and manage Services, Pods, or Nodes can exploit the garbage collector's handling of owner references. This manipulation can cause the system to disclose the kube-controller-manager service account token to the user. This service account possesses broad cluster-level permissions, including the ability to perform CRUD operations on any resource, such as Secrets, across all namespaces.\n\n## Impact\n\nSuccessful exploitation grants an attacker the privileges of the kube-controller-manager service account. This enables unauthorized access to cluster secrets, potentially leading to total cluster compromise, data exfiltration, or persistence.\n\n## Recommendation\n\n1. Review cluster RBAC policies to restrict the ability of untrusted users to create or modify critical resources like Pods, Services, and Nodes.\n2. Monitor API server audit logs for unusual resource creation or modification patterns, particularly involving owner references.\n3. Monitor for unusual token usage or activity associated with the kube-controller-manager service account.\n4. Apply security patches for Kubernetes as soon as they become available from official distribution channels.",
+      "published": "2026-12-08T20:19:06.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--84749115-8769-525a-a86c-6be2d5067e1d",
+        "vulnerability--8eecc2e1-d122-56ba-b053-c488e5ca400a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-kubernetes-token-disclosure-cve-2026-126533",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-kubernetes-token-disclosure-cve-2026-126533/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/1043"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-kubernetes-token-disclosure-cve-2026-126533",
+      "x_craftedsignal_event_id": "brief-2026-12-08-kubernetes-token-disclosure-cve-2026-126533",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-kubernetes-token-disclosure-cve-2026-126533/",
+      "x_craftedsignal_activity_at": "2026-12-08T20:19:06.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -253545,6 +253618,49 @@
         "status": "unknown"
       },
       "x_craftedsignal_epss_max": 0.01036,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8a7fc5a4-485d-5883-b950-33530c531a15",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T20:19:37.000Z",
+      "modified": "2026-12-08T20:19:37.000Z",
+      "name": "rsyslog: Memory disclosure via template options (CVE-2026-146712)",
+      "description": "## Overview\n\nThe rsyslog project has identified a memory disclosure vulnerability affecting templates using option.json, option.sql, or option.stdsql. The issue occurs when these templates process log messages containing a NUL byte, which can lead to the disclosure of memory contents. The vulnerability is tracked as CVE-2026-146712.\n\n## Recommendation\n\n- Update rsyslog to the 2026-12-08 daily stable release or later to remediate CVE-2026-146712.\n- Review logging configurations that utilize JSON, SQL, or StdSQL template options to determine exposure to untrusted log input containing binary data.",
+      "published": "2026-12-08T20:19:37.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--390c37a0-589f-5b8c-a07c-8a2101960cc4",
+        "vulnerability--45c8c615-8546-5fc3-b7f9-091fd8324369"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-rsyslog-memory-disclosure-cve-2026-146712",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-rsyslog-memory-disclosure-cve-2026-146712/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/rsyslog/rsyslog/pull/8211"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/1037"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-rsyslog-memory-disclosure-cve-2026-146712",
+      "x_craftedsignal_event_id": "brief-2026-12-08-rsyslog-memory-disclosure-cve-2026-146712",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-rsyslog-memory-disclosure-cve-2026-146712/",
+      "x_craftedsignal_activity_at": "2026-12-08T20:19:37.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -372722,6 +372838,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--390c37a0-589f-5b8c-a07c-8a2101960cc4",
+      "name": "rsyslog (prior to 2026-12-08 daily stable)",
+      "vendor": "rsyslog"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--3914dfeb-13f9-51ba-ab43-86cddbb3a0e2",
       "name": "FFmpeg (through 9.0.2)"
     },
@@ -384212,6 +384335,13 @@
       "id": "software--845b1cb8-642f-5328-9271-c7557dcfc577",
       "name": "Guardian (\u003e= 2.0.0, \u003c 2.4.1)",
       "vendor": "Ueberauth"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--84749115-8769-525a-a86c-6be2d5067e1d",
+      "name": "Kubernetes",
+      "vendor": "Kubernetes"
     },
     {
       "type": "software",
@@ -425704,6 +425834,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--45c8c615-8546-5fc3-b7f9-091fd8324369",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-146712",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-146712",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146712"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--45d6ef7e-983e-5af1-a5ea-35ff0f434c61",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -449922,6 +450068,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-130235",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130235"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--8eecc2e1-d122-56ba-b053-c488e5ca400a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-126533",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-126533",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126533"
         }
       ]
     },
