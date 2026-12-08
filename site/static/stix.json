@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--259e2fd8-86ea-53a6-9e62-021efc49796b",
+  "id": "bundle--e4e57ffa-c6a5-5c3f-84cc-4edf57376623",
   "objects": [
     {
       "type": "attack-pattern",
@@ -43436,6 +43436,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--537f4733-b351-57e9-bffa-2f3131c70965",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--13784b72-7ae6-50b8-a200-f58c84b2e654",
+      "target_ref": "vulnerability--942b88c4-5707-57bd-976f-83edb442b937"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5385ea58-8ad7-5c30-9b25-252e92a5c097",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -62693,6 +62704,17 @@
       "relationship_type": "has",
       "source_ref": "software--bea8ff4b-c380-5867-be21-21365daba626",
       "target_ref": "vulnerability--ae5bb2e8-afd9-5a42-8821-15c52c0a37c3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7cb84536-6a76-58bf-95d3-728ab15330db",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--9682d829-02b2-56ba-ae76-4b5ffc7a194b",
+      "target_ref": "vulnerability--ab1f3910-d2e8-51e4-8410-1814c15b01f4"
     },
     {
       "type": "relationship",
@@ -106840,6 +106862,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--dc7287dd-4cb2-58bf-8c07-24de4cd1e49a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d6b3d32f-91e5-58f5-a084-ad10d528b6fe",
+      "target_ref": "vulnerability--73235584-388c-53fe-9596-702deaa26f37"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--dc861eb4-bf05-5ae9-9e9e-394e28c8e940",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T01:02:46.000Z",
@@ -116487,6 +116520,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--f0983c20-ccac-5d70-897d-10df3d523758",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a13776ed-727a-5487-91c7-dbf2a6de1d80",
+      "target_ref": "vulnerability--e15552d8-ded3-5643-828a-f3454c34e8d8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--f09c2a86-0f48-5748-856f-bde54486277c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-30T17:29:55.000Z",
@@ -118089,6 +118133,17 @@
       "relationship_type": "has",
       "source_ref": "software--43de24d9-6785-5f4e-b91b-2a69385550c3",
       "target_ref": "vulnerability--d75878b1-56c5-5b42-b283-152fab2ac8d2"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f3f45ee4-5226-59ce-8fac-31d65a8371c3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0741569e-6935-59f2-8a75-aed8a25bded2",
+      "target_ref": "vulnerability--e15552d8-ded3-5643-828a-f3454c34e8d8"
     },
     {
       "type": "relationship",
@@ -231943,6 +231998,49 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--79620d3d-747e-505b-b7b5-e9ed15703d82",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T08:25:11.000Z",
+      "modified": "2026-12-08T08:25:11.000Z",
+      "name": "Hitachi JP1/File Transmission Server/FTP Path Traversal (CVE-2026-110388)",
+      "description": "## Overview\n\nA path traversal vulnerability in Hitachi JP1/File Transmission Server/FTP allows unauthenticated remote attackers to access files outside the intended directory structure. This vulnerability, tracked as CVE-2026-110388, carries a CVSS base score of 9.8 (Critical).\n\n## Impact\n\nThe vulnerability allows unauthorized access to files on the host system. Given the nature of path traversal in a file transmission server, this may result in unauthorized data disclosure or potential system compromise.\n\n## Recommendation\n\nIdentify all instances of JP1/File Transmission Server/FTP in the environment. Per the vendor-provided data, versions from 11-00 up to but not including 13-00-06 are affected. Verify current versioning against the specific branch release notes provided by Hitachi. If the installed software falls within the affected range, contact Hitachi support or consult the official vendor portal for the specific patch release for your environment.",
+      "published": "2026-12-08T08:25:11.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--d6b3d32f-91e5-58f5-a084-ad10d528b6fe",
+        "vulnerability--73235584-388c-53fe-9596-702deaa26f37"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-hitachi-jp1-ft-path-traversal-cve-2026-110388",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hitachi-jp1-ft-path-traversal-cve-2026-110388/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-110388"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110388"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-hitachi-jp1-ft-path-traversal-cve-2026-110388",
+      "x_craftedsignal_event_id": "brief-2026-12-08-hitachi-jp1-ft-path-traversal-cve-2026-110388",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hitachi-jp1-ft-path-traversal-cve-2026-110388/",
+      "x_craftedsignal_activity_at": "2026-12-08T08:25:11.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--79637a85-f605-51a2-a373-f02d53779aa7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-25T23:21:03.000Z",
@@ -308743,6 +308841,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--cd33d0e5-be12-5b42-8f8f-f921633c2b3f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T08:24:12.000Z",
+      "modified": "2026-12-08T08:24:12.000Z",
+      "name": "Hitachi JP1/Integrated Management authentication bypass (CVE-2026-107482)",
+      "description": "## Overview\nHitachi JP1/Integrated Management 3 - Manager and JP1/Integrated Management 2 - Manager contain an authentication bypass vulnerability involving spoofing. The vulnerability allows for high impact to confidentiality, integrity, and availability.\n\n## Affected Products\n- JP1/Integrated Management 3 - Manager: versions from 13-00 before 13-50-32.\n- JP1/Integrated Management 2 - Manager: versions from 12-50 before 12-50-71.\n\n## Impact\nThis issue allows an attacker with low privileges to bypass authentication mechanisms, with high impacts on system confidentiality, integrity, and availability.\n\n## Recommendation\nUsers should verify their installed versions against the affected ranges. Contact Hitachi or monitor vendor security channels for official patching guidance, as fixed releases were not explicitly provided in the current vulnerability data.",
+      "published": "2026-12-08T08:24:12.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0741569e-6935-59f2-8a75-aed8a25bded2",
+        "software--a13776ed-727a-5487-91c7-dbf2a6de1d80",
+        "vulnerability--e15552d8-ded3-5643-828a-f3454c34e8d8"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-hitachi-jp1-authentication-bypass-cve-2026-107482",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hitachi-jp1-authentication-bypass-cve-2026-107482/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-107482"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107482"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-hitachi-jp1-authentication-bypass-cve-2026-107482",
+      "x_craftedsignal_event_id": "brief-2026-12-08-hitachi-jp1-authentication-bypass-cve-2026-107482",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hitachi-jp1-authentication-bypass-cve-2026-107482/",
+      "x_craftedsignal_activity_at": "2026-12-08T08:24:12.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--cd400cf8-0b9e-5d1f-b159-0f2a9cf7a5d3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-05T15:01:04.000Z",
@@ -324586,6 +324729,51 @@
       },
       "x_craftedsignal_cvss_max": 8.6,
       "x_craftedsignal_epss_max": 0.00654,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ddd4fa9a-601f-5f27-962a-3a38a1b64246",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T08:26:01.000Z",
+      "modified": "2026-12-08T08:26:01.000Z",
+      "name": "Hamid Alinia Login with phone number: Missing authorization vulnerability (CVE-2024-32832)",
+      "description": "## Overview\n\nThe Login with phone number plugin for WordPress is affected by a missing authorization vulnerability (CVE-2024-32832) that allows unauthorized exploitation of incorrectly configured access control levels. This vulnerability permits unauthenticated remote attackers to perform restricted operations, potentially leading to full compromise of the application. The issue is confirmed in all versions from the initial release through 1.6.93.\n\n## Impact\n\nThe vulnerability is rated as critical (CVSS 9.8) due to its remote, unauthenticated exploit vector and high impact on confidentiality, integrity, and availability. Successful exploitation may allow unauthorized users to gain elevated privileges or manipulate administrative account settings.\n\n## Recommendation\n\nUsers of the Login with phone number WordPress plugin should immediately upgrade to version 1.6.94 or later. Monitor web application access logs for unusual administrative requests originating from unauthenticated sessions or unexpected IP addresses.",
+      "published": "2026-12-08T08:26:01.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--9682d829-02b2-56ba-ae76-4b5ffc7a194b",
+        "vulnerability--ab1f3910-d2e8-51e4-8410-1814c15b01f4"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-login-phone-auth-cve-2024-32832",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-login-phone-auth-cve-2024-32832/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2024-32832"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-32832"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-login-phone-auth-cve-2024-32832",
+      "x_craftedsignal_event_id": "brief-2026-12-08-login-phone-auth-cve-2024-32832",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-login-phone-auth-cve-2024-32832/",
+      "x_craftedsignal_activity_at": "2026-12-08T08:26:01.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.00423,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -348346,6 +348534,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--f7906bb1-634c-53c3-94a3-6b5a9afc4e5f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T08:25:18.000Z",
+      "modified": "2026-12-08T08:25:18.000Z",
+      "name": "Hitachi JP1/SNMP System Observer: Stack-based buffer overflow (CVE-2026-110389)",
+      "description": "## Overview\nHitachi JP1/SNMP System Observer is affected by a stack-based buffer overflow vulnerability. The vulnerability affects JP1/SNMP System Observer from version 11-00 before 13-00-03.\n\n## Impact\nThis vulnerability carries a CVSS v3.1 base score of 9.8. It allows for potential impact on confidentiality, integrity, and availability.\n\n## Recommendation\nUsers of the affected versions should consult official Hitachi documentation to determine the status of their installation and applicable guidance. Remediation steps are not specified in the primary source.",
+      "published": "2026-12-08T08:25:18.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--13784b72-7ae6-50b8-a200-f58c84b2e654",
+        "vulnerability--942b88c4-5707-57bd-976f-83edb442b937"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-jp1-snmp-buffer-overflow-cve-2026-110389",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-jp1-snmp-buffer-overflow-cve-2026-110389/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-110389"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110389"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-jp1-snmp-buffer-overflow-cve-2026-110389",
+      "x_craftedsignal_event_id": "brief-2026-12-08-jp1-snmp-buffer-overflow-cve-2026-110389",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-jp1-snmp-buffer-overflow-cve-2026-110389/",
+      "x_craftedsignal_activity_at": "2026-12-08T08:25:18.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--f79960d6-453d-52b0-a85b-feea0cc47835",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T23:30:43.000Z",
@@ -357395,6 +357627,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0741569e-6935-59f2-8a75-aed8a25bded2",
+      "name": "JP1/Integrated Management 3 - Manager",
+      "vendor": "Hitachi"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--07459445-6390-5ed1-ae73-7552a3ff9204",
       "name": "Full Client (13.2.0 \u003c 13.2.36232)",
       "vendor": "TeamViewer"
@@ -359218,6 +359457,13 @@
       "spec_version": "2.1",
       "id": "software--136ac693-9ab8-586f-b1d6-6c7b623eb501",
       "name": "OpenRouter"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--13784b72-7ae6-50b8-a200-f58c84b2e654",
+      "name": "JP1/SNMP System Observer",
+      "vendor": "Hitachi"
     },
     {
       "type": "software",
@@ -378368,6 +378614,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--9682d829-02b2-56ba-ae76-4b5ffc7a194b",
+      "name": "Login with phone number (\u003c= 1.6.93)",
+      "vendor": "Hamid Alinia"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--968396ac-f4c4-55d3-980d-e2ca9ce70977",
       "name": "Apache TinkerPop: gremlin-server (\u003c 3.7.7)",
       "vendor": "Apache Software Foundation"
@@ -379898,6 +380151,13 @@
       "spec_version": "2.1",
       "id": "software--a0e96cd7-383c-52b6-b9a5-26e4ca120be4",
       "name": "HiRDB Server Version 9 (09-00 \u003c= v \u003c= 09-66-22)",
+      "vendor": "Hitachi"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--a13776ed-727a-5487-91c7-dbf2a6de1d80",
+      "name": "JP1/Integrated Management 2 - Manager",
       "vendor": "Hitachi"
     },
     {
@@ -387904,6 +388164,13 @@
       "id": "software--d6ac2235-526c-5e06-b55a-1834c217c0d8",
       "name": "CodeIgniter4 (\u003c 4.7.5)",
       "vendor": "CodeIgniter"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--d6b3d32f-91e5-58f5-a084-ad10d528b6fe",
+      "name": "JP1/File Transmission Server/FTP (11-00 to \u003c 13-00-06)",
+      "vendor": "Hitachi"
     },
     {
       "type": "software",
@@ -430119,6 +430386,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--73235584-388c-53fe-9596-702deaa26f37",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-110388",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-110388",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110388"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--7336895a-cc8d-58a1-b1b5-5ca6b1aac361",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -441191,6 +441474,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--942b88c4-5707-57bd-976f-83edb442b937",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-110389",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-110389",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110389"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--943bc241-eb04-5d7f-ba25-fd5e51bac494",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -449249,6 +449548,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-136068",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136068"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--ab1f3910-d2e8-51e4-8410-1814c15b01f4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2024-32832",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2024-32832",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-32832"
         }
       ]
     },
@@ -466865,6 +467180,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-121018",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121018"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e15552d8-ded3-5643-828a-f3454c34e8d8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-107482",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-107482",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107482"
         }
       ]
     },
