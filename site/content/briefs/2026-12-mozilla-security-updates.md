@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-mozilla-security-updates
 event_id: brief-2026-12-mozilla-security-updates
-revision: 15
-activity_at: "2026-12-08T17:39:13Z"
+revision: 16
+activity_at: "2026-12-08T21:58:59Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:32:23Z"
@@ -177,11 +177,23 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147050
+  - revision: 16
+    at: "2026-12-08T21:58:59Z"
+    checksum: sha256:e24b7cb4a368e8721de85e7eb82d4c1ddee86fa4c89dc04bfc6e3437adee1a0b
+    summary: added CVE-2026-147061
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147061
 title: Mozilla Security Updates - December 2026
 slug: 2026-12-mozilla-security-updates
 description: Roundup of Mozilla security advisories published in December 2026.
 date: "2026-12-01T19:27:25Z"
-lastmod: "2026-12-08T17:35:49Z"
+lastmod: "2026-12-08T21:58:33Z"
 type: threat
 types:
   - threat
@@ -290,6 +302,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-08T16:24:00.477528246Z
+  CVE-2026-147061:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T21:58:33.116254014Z
   CVE-2026-147065:
     status: verified
     source: nvd
@@ -592,16 +608,18 @@ cves:
     product: Firefox (< 162)
     cvss: 8.8
     kev_status: "false"
+  - id: CVE-2026-147061
+    cvss: 8.8
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-147050
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-147061
 updates:
-  - at: "2026-12-08T17:11:35Z"
+  - at: "2026-12-08T17:11:37Z"
     level: L2
-    summary: added CVE-2026-147029 +3
+    summary: added CVE-2026-147046, CVE-2026-147075, CVE-2026-147109
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147029
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147046
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147075
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147109
@@ -612,6 +630,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147050
+  - at: "2026-12-08T21:58:33Z"
+    level: L2
+    summary: added CVE-2026-147061
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147061
 ---
 
 ## Overview
