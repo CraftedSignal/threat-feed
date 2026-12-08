@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 30
-activity_at: "2026-12-08T16:50:30Z"
+revision: 31
+activity_at: "2026-12-08T17:15:14Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -385,11 +385,23 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101825
+  - revision: 31
+    at: "2026-12-08T17:15:14Z"
+    checksum: sha256:5f6b5ca0f31da62dcdf20b1ba785a1352259571d3394db123dfb2a7ba1589f10
+    summary: added CVE-2026-101672
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101672
 title: Oracle Security Updates - December 2026
 slug: 2026-12-oracle-security-updates
 description: Roundup of Oracle security advisories published in December 2026.
 date: "2026-12-01T15:36:25Z"
-lastmod: "2026-12-08T16:45:37Z"
+lastmod: "2026-12-08T17:14:15Z"
 type: threat
 types:
   - threat
@@ -697,6 +709,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-08T16:45:17.988312763Z
+  CVE-2026-101672:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T17:14:15.101388637Z
   CVE-2026-101719:
     status: verified
     source: nvd
@@ -1160,16 +1176,13 @@ cves:
   - id: CVE-2026-101825
     product: 'Oracle E-Business Suite (HCM Common Architecture: 12.2.3-12.2.15)'
     kev_status: "false"
+  - id: CVE-2026-101672
+    cvss: 8.1
+    epss: 0.00415
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-101825
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-101672
 updates:
-  - at: "2026-12-03T22:32:09Z"
-    level: L2
-    summary: added CVE-2026-91610
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-91610
   - at: "2026-12-07T15:47:25Z"
     level: L2
     summary: added CVE-2026-101783, CVE-2026-83407, CVE-2026-83409
@@ -1186,6 +1199,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101825
+  - at: "2026-12-08T17:14:15Z"
+    level: L2
+    summary: added CVE-2026-101672
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101672
 ---
 
 ## Overview
