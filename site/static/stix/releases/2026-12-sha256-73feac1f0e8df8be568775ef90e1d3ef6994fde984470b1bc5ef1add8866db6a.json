@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--ca741ca9-fc6c-539d-95e7-e02014de0f90",
+  "id": "bundle--824aabec-a2cb-5595-ad13-5ba2c6f0a653",
   "objects": [
     {
       "type": "attack-pattern",
@@ -29437,6 +29437,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--ec2aef68-9a83-50eb-814c-e3b744ee3960",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T05:50:22.000Z",
+      "modified": "2026-12-08T05:50:22.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--2d713e7d-2e36-5be2-a55e-64513b4d6917",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--ec567af0-ee5e-5862-98c8-b06ade3ddf3e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T23:29:39.000Z",
@@ -41849,6 +41860,45 @@
       "x_craftedsignal_revision": 1,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-vlc-vulnerabilities-06c5e17e/",
       "x_craftedsignal_activity_at": "2026-12-01T13:08:50.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2d713e7d-2e36-5be2-a55e-64513b4d6917",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T05:50:22.000Z",
+      "modified": "2026-12-08T05:50:22.000Z",
+      "name": "@shelf/aws-lambda-libreoffice: OS command injection",
+      "description": "## Overview\n\nThe npm package @shelf/aws-lambda-libreoffice, in versions up to and including 8.0.5, contains an OS command injection vulnerability (CWE-78). The exported convertTo(filename, format) function insecurely passes user-provided input directly to the shell via child_process.exec without adequate sanitization or escaping. This allows an attacker who controls the filename or format arguments to execute arbitrary commands within the AWS Lambda environment. As of 2026-12-08, no fixed version has been released.\n\n## Impact\n\nSuccessful exploitation allows for arbitrary code execution within the context of the AWS Lambda function. Depending on the function's permissions, this could lead to unauthorized access to cloud resources, exfiltration of sensitive data, or manipulation of the application's runtime environment.\n\n## Recommendation\n\n1. Inventory all internal applications and projects that utilize the @shelf/aws-lambda-libreoffice package.\n2. Implement strict input validation and sanitization for any data passed to the convertTo function as a temporary mitigation until a patch is released.\n3. Monitor the package repository for the release of version 8.0.6 or higher and update immediately upon availability.\n4. Apply the principle of least privilege to the IAM roles assigned to AWS Lambda functions using this package to limit the potential impact of a successful command injection.",
+      "published": "2026-12-08T05:50:22.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--e49565df-1e3f-5ca3-a668-811c481fde96"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-aws-lambda-libreoffice-rce",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-aws-lambda-libreoffice-rce/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/1027"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-aws-lambda-libreoffice-rce",
+      "x_craftedsignal_event_id": "brief-2026-12-08-aws-lambda-libreoffice-rce",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-aws-lambda-libreoffice-rce/",
+      "x_craftedsignal_activity_at": "2026-12-08T05:50:22.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -101896,6 +101946,13 @@
       "id": "software--e4865661-84cf-583c-9de9-c80918546fca",
       "name": "gremlin-server (3.8.0 through 3.8.2)",
       "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--e49565df-1e3f-5ca3-a668-811c481fde96",
+      "name": "@shelf/aws-lambda-libreoffice (\u003c= 8.0.5)",
+      "vendor": "shelf"
     },
     {
       "type": "software",
