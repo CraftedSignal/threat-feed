@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 25
-activity_at: "2026-12-08T20:33:07Z"
+revision: 26
+activity_at: "2026-12-08T20:35:17Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -314,11 +314,28 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-118284
       - https://nvd.nist.gov/vuln/detail/CVE-2026-119973
       - https://nvd.nist.gov/vuln/detail/CVE-2026-121666
+  - revision: 26
+    at: "2026-12-08T20:35:17Z"
+    checksum: sha256:205f78d13c94627f9dfc8f3d9ce77b1171e6805e138440d4108698f64b1eee4a
+    summary: added CVE-2026-122218 +4
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-122218
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-122219
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-122273
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-122275
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-122277
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-08T20:32:40Z"
+lastmod: "2026-12-08T20:34:50Z"
 type: threat
 types:
   - threat
@@ -545,6 +562,98 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-08T20:32:40.316825272Z
+  CVE-2026-122185:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T20:34:06.765886848Z
+  CVE-2026-122187:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T20:34:08.570787744Z
+  CVE-2026-122195:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T20:34:10.677491884Z
+  CVE-2026-122199:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T20:34:12.547692449Z
+  CVE-2026-122201:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T20:34:15.635669161Z
+  CVE-2026-122202:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T20:34:17.511710807Z
+  CVE-2026-122203:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T20:34:19.328933713Z
+  CVE-2026-122205:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T20:34:21.379118285Z
+  CVE-2026-122206:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T20:34:23.323520618Z
+  CVE-2026-122207:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T20:34:25.248131112Z
+  CVE-2026-122208:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:34:27.065733538Z
+  CVE-2026-122209:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:34:28.835726994Z
+  CVE-2026-122212:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:34:30.731911519Z
+  CVE-2026-122213:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:34:32.79125504Z
+  CVE-2026-122214:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:34:34.523685748Z
+  CVE-2026-122215:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:34:36.190024086Z
+  CVE-2026-122216:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:34:38.005455411Z
+  CVE-2026-122217:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:34:39.943268085Z
+  CVE-2026-122218:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:34:41.772658061Z
+  CVE-2026-122219:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:34:43.606629396Z
+  CVE-2026-122273:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:34:46.691811939Z
+  CVE-2026-122275:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:34:48.707006981Z
+  CVE-2026-122277:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T20:34:50.700670713Z
   CVE-2026-122851:
     status: verified
     source: nvd
@@ -800,26 +909,105 @@ cves:
     cvss: 8.2
     kev_status: "false"
   - id: CVE-2026-121666
+    product: Azure CycleCloud
+    kev_status: "false"
+  - id: CVE-2026-122185
+    product: Microsoft QUIC
+    cvss: 7.4
+    kev_status: "false"
+  - id: CVE-2026-122187
+    product: Microsoft QUIC
+    cvss: 7.4
+    kev_status: "false"
+  - id: CVE-2026-122195
+    product: Dynamics 365
+    cvss: 7.2
+    kev_status: "false"
+  - id: CVE-2026-122199
+    product: Windows Routing and Remote Access Service
+    cvss: 8.1
+    kev_status: "false"
+  - id: CVE-2026-122201
+    product: Hyper-V
+    cvss: 7.8
+    kev_status: "false"
+  - id: CVE-2026-122202
+    product: Local Security Authority
+    cvss: 7.5
+    kev_status: "false"
+  - id: CVE-2026-122203
+    product: Hyper-V
+    cvss: 7.5
+    kev_status: "false"
+  - id: CVE-2026-122205
+    product: Windows Codecs Library
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-122206
+    product: Windows DNS
+    cvss: 8.1
+    kev_status: "false"
+  - id: CVE-2026-122207
+    product: Windows DNS
+    cvss: 8.1
+    kev_status: "false"
+  - id: CVE-2026-122208
+    product: Remote Desktop
+    kev_status: "false"
+  - id: CVE-2026-122209
+    product: Hyper-V
+    kev_status: "false"
+  - id: CVE-2026-122212
+    product: Hyper-V
+    kev_status: "false"
+  - id: CVE-2026-122213
+    product: Remote Desktop
+    kev_status: "false"
+  - id: CVE-2026-122214
+    product: Windows Hyper-V
+    kev_status: "false"
+  - id: CVE-2026-122215
+    product: Windows Cryptographic Services
+    kev_status: "false"
+  - id: CVE-2026-122216
+    product: Hyper-V
+    kev_status: "false"
+  - id: CVE-2026-122217
+    product: Hyper-V
+    kev_status: "false"
+  - id: CVE-2026-122218
+    product: Hyper-V
+    kev_status: "false"
+  - id: CVE-2026-122219
+    product: Windows GDI+
+    kev_status: "false"
+  - id: CVE-2026-122273
+    product: Windows Remote Desktop
+    kev_status: "false"
+  - id: CVE-2026-122275
+    product: Windows Hyper-V
+    kev_status: "false"
+  - id: CVE-2026-122277
     kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-121666
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-122277
 updates:
-  - at: "2026-12-08T20:32:32Z"
+  - at: "2026-12-08T20:34:41Z"
     level: L2
-    summary: added CVE-2026-118155 +4
+    summary: added CVE-2026-122218 +4
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-118155
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-118281
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-118284
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-119973
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-121666
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-122218
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-122219
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-122273
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-122275
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-122277
 ---
 
 ## Overview
 
-This roundup covers 48 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure DevOps CLI, Azure Portal, Configuration Manager, Copilot, Dynamics NAV, Exchange Online, Exchange Server, Hyper-V, Intune, Mono, Office Visio, Profile Data Roaming Service, Remote Desktop Client, SharePoint, Visual Studio Code, Windows, Windows DNS, Windows Hyper-V, Windows Maps, Windows Subsystem for Linux.
+This roundup covers 71 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure CycleCloud, Azure Data Explorer plugin, Azure DevOps CLI, Azure Portal, Configuration Manager, Copilot, Dynamics 365, Dynamics NAV, Exchange Online, Exchange Server, Hyper-V, Intune, Local Security Authority, Microsoft QUIC, Mono, Office Visio, Profile Data Roaming Service, Remote Desktop, Remote Desktop Client, SharePoint, Visual Studio Code, Windows, Windows Codecs Library, Windows Cryptographic Services, Windows DNS, Windows GDI+, Windows Hyper-V, Windows Maps, Windows Remote Desktop, Windows Routing and Remote Access Service, Windows Subsystem for Linux.
 
 ## Summary
 
@@ -873,6 +1061,29 @@ This roundup covers 48 Microsoft security vulnerabilities. CVSS base scores rang
 | [CVE-2026-118281](#cve-2026-118281) | Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-118281) (authoritative) |
 | [CVE-2026-118284](#cve-2026-118284) | Windows Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-118284) (authoritative) |
 | [CVE-2026-119973](#cve-2026-119973) | Hyper-V | High | 8.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-119973) (authoritative) |
+| [CVE-2026-121666](#cve-2026-121666) | Azure CycleCloud |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121666) (authoritative) |
+| [CVE-2026-122185](#cve-2026-122185) | Microsoft QUIC | High | 7.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122185) (authoritative) |
+| [CVE-2026-122187](#cve-2026-122187) | Microsoft QUIC | High | 7.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122187) (authoritative) |
+| [CVE-2026-122195](#cve-2026-122195) | Dynamics 365 | High | 7.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122195) (authoritative) |
+| [CVE-2026-122199](#cve-2026-122199) | Windows Routing and Remote Access Service | High | 8.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122199) (authoritative) |
+| [CVE-2026-122201](#cve-2026-122201) | Hyper-V | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122201) (authoritative) |
+| [CVE-2026-122202](#cve-2026-122202) | Local Security Authority | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122202) (authoritative) |
+| [CVE-2026-122203](#cve-2026-122203) | Hyper-V | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122203) (authoritative) |
+| [CVE-2026-122205](#cve-2026-122205) | Windows Codecs Library | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122205) (authoritative) |
+| [CVE-2026-122206](#cve-2026-122206) | Windows DNS | High | 8.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122206) (authoritative) |
+| [CVE-2026-122207](#cve-2026-122207) | Windows DNS | High | 8.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122207) (authoritative) |
+| [CVE-2026-122208](#cve-2026-122208) | Remote Desktop |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122208) (authoritative) |
+| [CVE-2026-122209](#cve-2026-122209) | Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122209) (authoritative) |
+| [CVE-2026-122212](#cve-2026-122212) | Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122212) (authoritative) |
+| [CVE-2026-122213](#cve-2026-122213) | Remote Desktop |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122213) (authoritative) |
+| [CVE-2026-122214](#cve-2026-122214) | Windows Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122214) (authoritative) |
+| [CVE-2026-122215](#cve-2026-122215) | Windows Cryptographic Services |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122215) (authoritative) |
+| [CVE-2026-122216](#cve-2026-122216) | Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122216) (authoritative) |
+| [CVE-2026-122217](#cve-2026-122217) | Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122217) (authoritative) |
+| [CVE-2026-122218](#cve-2026-122218) | Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122218) (authoritative) |
+| [CVE-2026-122219](#cve-2026-122219) | Windows GDI+ |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122219) (authoritative) |
+| [CVE-2026-122273](#cve-2026-122273) | Windows Remote Desktop |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122273) (authoritative) |
+| [CVE-2026-122275](#cve-2026-122275) | Windows Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122275) (authoritative) |
 
 
 ## By product
@@ -881,11 +1092,14 @@ This roundup covers 48 Microsoft security vulnerabilities. CVSS base scores rang
 - **Dynamics NAV**: [CVE-2026-105727](#cve-2026-105727), [CVE-2026-100214](#cve-2026-100214), [CVE-2026-102226](#cve-2026-102226)
 - **Exchange Online**: [CVE-2026-128173](#cve-2026-128173), [CVE-2026-131664](#cve-2026-131664)
 - **Exchange Server**: [CVE-2020-17141](#cve-2020-17141), [CVE-2026-70571](#cve-2026-70571), [CVE-2026-77910](#cve-2026-77910), [CVE-2026-118158](#cve-2026-118158), [CVE-2026-132573](#cve-2026-132573), [CVE-2026-132575](#cve-2026-132575), [CVE-2026-118155](#cve-2026-118155)
-- **Hyper-V**: [CVE-2026-103566](#cve-2026-103566), [CVE-2026-116711](#cve-2026-116711), [CVE-2026-118121](#cve-2026-118121), [CVE-2026-118281](#cve-2026-118281), [CVE-2026-119973](#cve-2026-119973)
+- **Hyper-V**: [CVE-2026-103566](#cve-2026-103566), [CVE-2026-116711](#cve-2026-116711), [CVE-2026-118121](#cve-2026-118121), [CVE-2026-118281](#cve-2026-118281), [CVE-2026-119973](#cve-2026-119973), [CVE-2026-122201](#cve-2026-122201), [CVE-2026-122203](#cve-2026-122203), [CVE-2026-122209](#cve-2026-122209), [CVE-2026-122212](#cve-2026-122212), [CVE-2026-122216](#cve-2026-122216), [CVE-2026-122217](#cve-2026-122217), [CVE-2026-122218](#cve-2026-122218)
+- **Microsoft QUIC**: [CVE-2026-122185](#cve-2026-122185), [CVE-2026-122187](#cve-2026-122187)
 - **Office Visio**: [CVE-2026-130095](#cve-2026-130095), [CVE-2026-130098](#cve-2026-130098), [CVE-2026-130134](#cve-2026-130134)
+- **Remote Desktop**: [CVE-2026-122208](#cve-2026-122208), [CVE-2026-122213](#cve-2026-122213)
 - **Visual Studio Code**: [CVE-2026-102232](#cve-2026-102232), [CVE-2026-69370](#cve-2026-69370)
 - **Windows**: [CVE-2026-109458](#cve-2026-109458), [CVE-2026-132566](#cve-2026-132566)
-- **Windows Hyper-V**: [CVE-2026-116709](#cve-2026-116709), [CVE-2026-116713](#cve-2026-116713), [CVE-2026-118284](#cve-2026-118284)
+- **Windows DNS**: [CVE-2026-122851](#cve-2026-122851), [CVE-2026-122206](#cve-2026-122206), [CVE-2026-122207](#cve-2026-122207)
+- **Windows Hyper-V**: [CVE-2026-116709](#cve-2026-116709), [CVE-2026-116713](#cve-2026-116713), [CVE-2026-118284](#cve-2026-118284), [CVE-2026-122214](#cve-2026-122214), [CVE-2026-122275](#cve-2026-122275)
 
 ## Recommendation
 
@@ -1351,3 +1565,210 @@ Affected products:
 - Hyper-V
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-119973
+
+## CVE-2026-121666
+
+Azure CycleCloud contains a vulnerability involving missing authentication for a critical function, which enables an unauthenticated attacker to perform privilege escalation over a network. This flaw represents a significant security risk for environments managing HPC clusters via CycleCloud.
+
+Affected products:
+- Azure CycleCloud
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-121666
+
+## CVE-2026-122185
+
+Microsoft QUIC fails to properly validate certificates during the handshake process, specifically regarding host mismatch errors. This vulnerability allows an unauthorized attacker to perform spoofing attacks over a network by intercepting or redirecting traffic relying on the QUIC protocol.
+
+Affected products:
+- Microsoft QUIC
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122185
+
+## CVE-2026-122187
+
+A vulnerability in Microsoft QUIC allows for improper certificate validation, which can be exploited by a network-based attacker to perform spoofing attacks. The flaw enables unauthorized parties to intercept or impersonate communications by bypassing the intended TLS/SSL certificate verification process within the QUIC protocol implementation.
+
+Affected products:
+- Microsoft QUIC
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122187
+
+## CVE-2026-122195
+
+CVE-2026-122195 is a type confusion vulnerability in Microsoft Dynamics 365 (on-premises) that allows an authenticated attacker with network access to execute arbitrary code. The vulnerability stems from improper handling of resource types, potentially leading to memory corruption and remote code execution.
+
+Affected products:
+- Dynamics 365
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122195
+
+## CVE-2026-122199
+
+CVE-2026-122199 is a remote code execution vulnerability in the Windows Routing and Remote Access Service (RRAS). An unauthenticated remote attacker could leverage this flaw to execute arbitrary code on an affected system, leading to unauthorized access.
+
+Affected products:
+- Windows Routing and Remote Access Service
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122199
+
+## CVE-2026-122201
+
+CVE-2026-122201 is a use-after-free vulnerability within the Windows Hyper-V component that enables an already authorized local attacker to perform privilege escalation. Detection efforts should focus on monitoring for unauthorized attempts to interact with hypervisor-related system calls or unexpected memory access patterns associated with Hyper-V processes.
+
+Affected products:
+- Hyper-V
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122201
+
+## CVE-2026-122202
+
+CVE-2026-122202 is a use-after-free vulnerability within the Windows Local Security Authority (LSA) subsystem. The flaw permits an authenticated attacker to achieve remote code execution over a network, potentially leading to unauthorized access or privilege escalation within the Windows environment.
+
+Affected products:
+- Local Security Authority
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122202
+
+## CVE-2026-122203
+
+A use-after-free vulnerability exists in Microsoft Windows Hyper-V, which could allow an authorized local attacker to execute arbitrary code. The vulnerability requires the attacker to be authorized, suggesting it is a privilege escalation or local code execution flaw within the hypervisor component.
+
+Affected products:
+- Hyper-V
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122203
+
+## CVE-2026-122205
+
+A heap-based buffer overflow vulnerability in the Microsoft Windows Codecs Library allows a remote, unauthorized attacker to execute arbitrary code via a malicious payload. The vulnerability carries a high CVSS score, indicating a significant risk for systems handling untrusted image or media files.
+
+Affected products:
+- Windows Codecs Library
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122205
+
+## CVE-2026-122206
+
+A use-after-free vulnerability in the Windows DNS component allows an unauthenticated remote attacker to execute arbitrary code via specially crafted network packets, potentially leading to system compromise.
+
+Affected products:
+- Windows DNS
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122206
+
+## CVE-2026-122207
+
+CVE-2026-122207 is a use-after-free vulnerability in the Windows DNS component that enables an unauthorized remote attacker to execute arbitrary code. The vulnerability carries a CVSS 3.1 base score of 8.1, indicating a significant severity for systems providing DNS services over a network.
+
+Affected products:
+- Windows DNS
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122207
+
+## CVE-2026-122208
+
+A heap-based buffer overflow vulnerability exists in the Microsoft Remote Desktop service. The flaw allows an unauthorized, remote attacker to trigger memory corruption and potentially execute arbitrary code on the target system, carrying a CVSS v3.1 base score of 8.8.
+
+Affected products:
+- Remote Desktop
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122208
+
+## CVE-2026-122209
+
+CVE-2026-122209 is a vulnerability in Windows Hyper-V involving the release of an invalid pointer or reference. An authorized attacker can exploit this flaw to achieve local code execution, likely resulting in privilege escalation within the affected system.
+
+Affected products:
+- Hyper-V
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122209
+
+## CVE-2026-122212
+
+A use-after-free vulnerability in the Windows Hyper-V hypervisor allows a local attacker with existing authorization to execute arbitrary code within the host system context.
+
+Affected products:
+- Hyper-V
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122212
+
+## CVE-2026-122213
+
+CVE-2026-122213 is a use-after-free vulnerability in the Microsoft Windows Remote Desktop component. The vulnerability permits an unauthorized remote attacker to achieve arbitrary code execution by sending specifically crafted traffic over the network.
+
+Affected products:
+- Remote Desktop
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122213
+
+## CVE-2026-122214
+
+CVE-2026-122214 is a heap-based buffer overflow vulnerability in the Windows Hyper-V hypervisor. An authenticated local attacker can exploit this flaw to achieve arbitrary code execution within the host environment, potentially leading to privilege escalation or sandbox escapes.
+
+Affected products:
+- Windows Hyper-V
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122214
+
+## CVE-2026-122215
+
+A double free vulnerability exists in Windows Cryptographic Services that allows an authorized local attacker to execute arbitrary code on the affected system.
+
+Affected products:
+- Windows Cryptographic Services
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122215
+
+## CVE-2026-122216
+
+A race condition vulnerability in Windows Hyper-V allows an authorized, locally authenticated attacker to escalate their privileges. Successful exploitation requires an attacker to win a race condition to manipulate a shared resource, potentially leading to unauthorized system-level access.
+
+Affected products:
+- Hyper-V
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122216
+
+## CVE-2026-122217
+
+CVE-2026-122217 is a vulnerability in Microsoft Windows Hyper-V caused by improper authentication, which allows a network-based attacker to elevate their privileges on an affected system.
+
+Affected products:
+- Hyper-V
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122217
+
+## CVE-2026-122218
+
+CVE-2026-122218 is a use-after-free vulnerability in the Windows Hyper-V component. An authenticated attacker can leverage this flaw to achieve local code execution, likely resulting in privilege escalation or guest-to-host escape.
+
+Affected products:
+- Hyper-V
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122218
+
+## CVE-2026-122219
+
+A heap-based buffer overflow vulnerability in Windows GDI+ allows an unauthorized remote attacker to achieve arbitrary code execution. The vulnerability is accessible over a network, potentially facilitating remote exploitation of affected Windows systems.
+
+Affected products:
+- Windows GDI+
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122219
+
+## CVE-2026-122273
+
+A use-after-free vulnerability exists in the Microsoft Windows Remote Desktop component that allows a remote, unauthorized attacker to achieve remote code execution. The vulnerability is triggered over the network, impacting system availability and integrity.
+
+Affected products:
+- Windows Remote Desktop
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122273
+
+## CVE-2026-122275
+
+CVE-2026-122275 is a heap-based buffer overflow vulnerability in Windows Hyper-V that enables an unauthorized attacker to perform privilege escalation over a network.
+
+Affected products:
+- Windows Hyper-V
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-122275
