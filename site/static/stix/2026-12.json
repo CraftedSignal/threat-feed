@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--f3f952c3-fd87-53bd-926b-3b30a59aa9bd",
+  "id": "bundle--43bde242-4b31-5340-a22c-df10c8a14465",
   "objects": [
     {
       "type": "attack-pattern",
@@ -40640,7 +40640,7 @@
       "id": "report--146f0773-3df2-5e8e-ace9-0f7fbc8476df",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T14:20:48.000Z",
-      "modified": "2026-12-03T14:20:48.000Z",
+      "modified": "2026-12-08T16:55:24.000Z",
       "name": "Apache Camel: Improper Authentication in Netty HTTP component (CVE-2026-115689)",
       "description": "## Overview\n\nAn improper authentication vulnerability exists in the Apache Camel `camel-netty-http` component. When `NettyHttpSecurityConfiguration` is used, endpoints created by the component share the same configuration instance. If an endpoint URI specifies `securityConfiguration.*` options, such as disabling authentication for a specific public route, the shared configuration object is mutated in place. This can result in authentication settings being inadvertently disabled or altered for other routes that share the same configuration, allowing unauthorized access to protected endpoints.\n\n## Impact\n\nSuccessful exploitation allows unauthorized callers to access protected endpoints without credentials. CVSS 3.1 score is 9.1 (CRITICAL).\n\n## Recommendation\n\nAdministrators should upgrade to the following fixed versions of Apache Camel:\n\n- For the 4.18.x LTS stream: Upgrade to 4.18.6 or later.\n- For the 4.22.x LTS stream: Upgrade to 4.22.3 or later.\n- For the 4.23.x release stream: Upgrade to 4.24.0 or later.",
       "published": "2026-12-03T14:20:48.000Z",
@@ -40660,20 +40660,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115689"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=E4180E48-FE34-5004-B508-989D0ADC11A9\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-03-apache-camel-improper-authentication-cve-2026-115689",
       "x_craftedsignal_event_id": "brief-2026-12-03-apache-camel-improper-authentication-cve-2026-115689",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-camel-improper-authentication-cve-2026-115689/",
-      "x_craftedsignal_activity_at": "2026-12-03T14:20:48.000Z",
+      "x_craftedsignal_activity_at": "2026-12-08T16:55:24.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.00649,
       "x_craftedsignal_kev_status": "false"
     },
     {
