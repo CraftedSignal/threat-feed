@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--63bdd894-a610-5100-8a4c-00c2f4f37705",
+  "id": "bundle--b0131ff3-5497-5bd4-8556-5b2989977511",
   "objects": [
     {
       "type": "attack-pattern",
@@ -25872,7 +25872,7 @@
       "id": "relationship--2be8ca20-7b01-52c3-a1bf-cf44bb0eff64",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T21:56:01.000Z",
-      "modified": "2026-12-07T21:56:01.000Z",
+      "modified": "2026-12-08T09:42:43.000Z",
       "relationship_type": "uses",
       "source_ref": "report--1d9b2231-4613-5d61-bfb7-7c7b16605464",
       "target_ref": "attack-pattern--119922bc-1709-5c39-a91d-5cfccacef48a"
@@ -56632,6 +56632,17 @@
       "relationship_type": "uses",
       "source_ref": "report--8a6cf428-4916-5bdb-b913-4750a4020286",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6ff0c9bc-af5c-5efb-8410-5060d0087652",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T09:41:56.000Z",
+      "modified": "2026-12-08T09:41:56.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e20b16ab-dfd4-5a4e-8a70-f8436b4ca651",
+      "target_ref": "attack-pattern--d14a8d82-ce61-5344-abe4-5d71bb25404b"
     },
     {
       "type": "relationship",
@@ -88275,7 +88286,7 @@
       "id": "relationship--b3a32476-1695-5619-8b7d-935bfb6367d2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T21:56:01.000Z",
-      "modified": "2026-12-07T21:56:01.000Z",
+      "modified": "2026-12-08T09:42:43.000Z",
       "relationship_type": "uses",
       "source_ref": "report--1d9b2231-4613-5d61-bfb7-7c7b16605464",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -99239,6 +99250,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--cb1c43ff-a63e-585c-8294-62ff9ea1fac4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T09:41:56.000Z",
+      "modified": "2026-12-08T09:41:56.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e20b16ab-dfd4-5a4e-8a70-f8436b4ca651",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--cb224814-a3f2-5a19-9227-65909cc27e14",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-05T17:34:06.000Z",
@@ -102920,6 +102942,17 @@
       "relationship_type": "has",
       "source_ref": "software--88add3c8-b340-591d-be69-3ff6af750dfa",
       "target_ref": "vulnerability--23ad1ee6-dff5-5349-8310-58396fca7eda"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d323d212-f874-5b3b-9bc0-00558e4960f6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ffea0f81-8117-59f2-9a11-dc6757828bd0",
+      "target_ref": "vulnerability--0bdd3deb-5ed1-5517-8709-8409200beb50"
     },
     {
       "type": "relationship",
@@ -149541,7 +149574,7 @@
       "id": "report--1d9b2231-4613-5d61-bfb7-7c7b16605464",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T21:56:01.000Z",
-      "modified": "2026-12-07T21:56:01.000Z",
+      "modified": "2026-12-08T09:42:43.000Z",
       "name": "Versity Gateway: LDAP injection and blind oracle (CVE-2026-64854)",
       "description": "## Overview\nVersity Gateway is an S3 object storage server for filesystems. In versions prior to 1.7.0, an LDAP injection vulnerability exists in LdapIAMService.buildSearchFilter() within auth/iam_ldap.go when LDAP IAM is configured. The application improperly interpolates an unescaped access-key ID into an LDAP filter before the request signature is verified.\n\n## Impact\nAn unauthenticated network attacker can use crafted X-Amz-Credential values (in presigned URLs or browser POST requests) to inject filter syntax. Although the Authorization header path limits full sub-filter injection, it allows wildcard enumeration. The application returns different responses for InvalidAccessKeyId and SignatureDoesNotMatch, creating a blind oracle. This allows attackers to recover S3 secrets and other LDAP-backed user attributes readable by the gateway bind account, subsequently allowing the attacker to authenticate as the victim. This issue does not affect the CLI-configured gateway root account or the internal, IPA, Vault, and S3 IAM backends.\n\n## Recommendation\n- Upgrade Versity Gateway to version 1.7.0 or later to remediate this vulnerability.",
       "published": "2026-12-07T21:56:01.000Z",
@@ -149564,15 +149597,31 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/versity/versitygw/releases/tag/v1.7.0"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/versity/versitygw/security/advisories/GHSA-h9jm-vfr6-ppcp"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64854"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://pwn.watch/i/versity-gateway-ldap-filter-injection-cve-2026-64854"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=613CF565-284F-5966-AF8F-0A71B07E8932\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-07-versity-gateway-ldap-injection-cve-2026-64854",
       "x_craftedsignal_event_id": "brief-2026-12-07-versity-gateway-ldap-injection-cve-2026-64854",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-versity-gateway-ldap-injection-cve-2026-64854/",
-      "x_craftedsignal_activity_at": "2026-12-07T21:56:01.000Z",
+      "x_craftedsignal_activity_at": "2026-12-08T09:42:43.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -329246,6 +329295,63 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e20b16ab-dfd4-5a4e-8a70-f8436b4ca651",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T09:41:56.000Z",
+      "modified": "2026-12-08T09:41:56.000Z",
+      "name": "Product Slider Pro for WooCommerce: Unauthenticated RCE via supply-chain backdoor (CVE-2026-49777)",
+      "description": "## Overview\n\nProduct Slider Pro for WooCommerce versions prior to 3.5.4 contain a critical supply-chain backdoor implanted through the vendor's distribution channel. The malicious code is located in the plugin's main PHP file and executes on every frontend page load. The backdoor is triggered by the presence of the HTTP header 'X-Cache-Status' set to 'nw9xQmK4'. When present, the plugin reads the 'X-Cache-Key' header, base64-decodes its value, and executes the result via shell_exec().\n\n## Impact\n\nThis vulnerability allows unauthenticated remote code execution with the privileges of the web server. A secondary authenticated backdoor stage keyed by the WordPress option '_wpc_ak' and the '_chk' GET parameter also allows for remote command execution using various PHP functions if the first stage is bypassed or unavailable.\n\n## Recommendation\n\n- Update Product Slider Pro for WooCommerce to version 3.5.4 or later immediately.\n- Treat any environment that installed the backdoored build (e.g., 3.5.2) as fully compromised; perform full credential rotation, audit for persistence mechanisms, and consider rebuilding affected systems from known-clean sources.\n- Deploy the detection logic below to identify exploitation attempts against the unauthenticated header-based backdoor.",
+      "published": "2026-12-08T09:41:56.000Z",
+      "labels": [
+        "backdoor",
+        "rce",
+        "supply-chain",
+        "wordpress"
+      ],
+      "object_refs": [
+        "attack-pattern--d14a8d82-ce61-5344-abe4-5d71bb25404b",
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--ffea0f81-8117-59f2-9a11-dc6757828bd0",
+        "vulnerability--0bdd3deb-5ed1-5517-8709-8409200beb50"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-product-slider-pro-backdoor-cve-2026-49777",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-product-slider-pro-backdoor-cve-2026-49777/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-49777"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=63119B3A-B8D1-5ACE-A3D2-5732614B00E4"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=63119B3A-B8D1-5ACE-A3D2-5732614B00E4\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-product-slider-pro-backdoor-cve-2026-49777",
+      "x_craftedsignal_event_id": "brief-2026-12-08-product-slider-pro-backdoor-cve-2026-49777",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-product-slider-pro-backdoor-cve-2026-49777/",
+      "x_craftedsignal_activity_at": "2026-12-08T09:41:56.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.01897,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e232683a-994a-52f8-9a10-f2a69450e114",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-18T13:53:06.000Z",
@@ -394815,6 +394921,13 @@
       "vendor": "OpenSSL"
     },
     {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--ffea0f81-8117-59f2-9a11-dc6757828bd0",
+      "name": "Product Slider Pro for WooCommerce (\u003c 3.5.4)",
+      "vendor": "ShapedPlugin"
+    },
+    {
       "type": "threat-actor",
       "spec_version": "2.1",
       "id": "threat-actor--04713873-a7a2-5ae8-b1d0-d25c6721366e",
@@ -398870,6 +398983,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-85776",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85776"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--0bdd3deb-5ed1-5517-8709-8409200beb50",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-49777",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-49777",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49777"
         }
       ]
     },
