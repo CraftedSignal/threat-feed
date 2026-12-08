@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 32
-activity_at: "2026-12-08T17:18:08Z"
+revision: 33
+activity_at: "2026-12-08T18:37:39Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -406,11 +406,24 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101672
+  - revision: 33
+    at: "2026-12-08T18:37:39Z"
+    checksum: sha256:a8d740e013d604395b6a31c878a1a54a54982b53201af84cae5160587e161c82
+    summary: added CVE-2026-70906
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-70906
 title: Oracle Security Updates - December 2026
 slug: 2026-12-oracle-security-updates
 description: Roundup of Oracle security advisories published in December 2026.
 date: "2026-12-01T15:36:25Z"
-lastmod: "2026-12-08T17:14:15Z"
+lastmod: "2026-12-08T18:36:17Z"
 type: threat
 types:
   - threat
@@ -450,6 +463,8 @@ cpes:
   - cpe:2.3:a:oracle:jdk:17.0.20.1:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:jdk:21.0.12.1:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:jdk:25.0.4.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:jdk:25.0.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:jdk:26.0.2:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:jdk:27:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:jre:1.8.0:update503:*:*:-:*:*:*
   - cpe:2.3:a:oracle:jre:1.8.0:update503:*:*:enterprise_performance_pack:*:*:*
@@ -457,6 +472,8 @@ cpes:
   - cpe:2.3:a:oracle:jre:17.0.20.1:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:jre:21.0.12.1:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:jre:25.0.4.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:jre:25.0.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:jre:26.0.2:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:jre:27:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:mysql_cluster:26.7.0:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:mysql_cluster:26.7.1:*:*:*:*:*:*:*
@@ -470,6 +487,10 @@ tags:
 vendors:
   - Oracle
 cve_verification:
+  CVE-2026-70906:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T18:36:16.827856987Z
   CVE-2026-83333:
     status: verified
     source: cve_program
@@ -1190,16 +1211,19 @@ cves:
     cvss: 8.1
     epss: 0.00415
     kev_status: "false"
+  - id: CVE-2026-70906
+    cvss: 7.5
+    epss: 0.00453
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-101672
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-70906
 updates:
-  - at: "2026-12-07T15:47:25Z"
+  - at: "2026-12-07T15:47:27Z"
     level: L2
-    summary: added CVE-2026-101783, CVE-2026-83407, CVE-2026-83409
+    summary: added CVE-2026-83407, CVE-2026-83409
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-101783
       - https://nvd.nist.gov/vuln/detail/CVE-2026-83407
       - https://nvd.nist.gov/vuln/detail/CVE-2026-83409
   - at: "2026-12-08T16:45:37Z"
@@ -1216,6 +1240,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101672
+  - at: "2026-12-08T18:36:17Z"
+    level: L2
+    summary: added CVE-2026-70906
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-70906
 ---
 
 ## Overview

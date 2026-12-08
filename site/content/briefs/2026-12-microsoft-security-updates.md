@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 22
-activity_at: "2026-12-08T18:33:11Z"
+revision: 23
+activity_at: "2026-12-08T18:37:39Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -271,11 +271,26 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-105555
       - https://nvd.nist.gov/vuln/detail/CVE-2026-105730
       - https://nvd.nist.gov/vuln/detail/CVE-2026-109458
+  - revision: 23
+    at: "2026-12-08T18:37:39Z"
+    checksum: sha256:d53e0c6cc0885e0237d3a9469cc36950b2380988019adfd570b6e38d3a48ef43
+    summary: added CVE-2026-100214, CVE-2026-102226
+    changed_fields:
+      - content
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-100214
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-102226
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-08T18:30:48Z"
+lastmod: "2026-12-08T18:36:29Z"
 type: threat
 types:
   - threat
@@ -312,6 +327,7 @@ cpes:
   - cpe:2.3:a:microsoft:configuration_manager_2503:-:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:configuration_manager_2509:-:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:configuration_manager_2603:-:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:dynamics_nav:2017:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:dynamics_nav:2018:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_17:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_18:*:*:*:*:*:*
@@ -412,6 +428,14 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-08T18:27:56.442288562Z
+  CVE-2026-100214:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T18:36:26.85290603Z
+  CVE-2026-102226:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T18:36:29.270793697Z
   CVE-2026-102232:
     status: verified
     source: nvd
@@ -577,33 +601,43 @@ cves:
     cvss: 7
     kev_status: "false"
   - id: CVE-2026-109458
+    product: Windows
     cvss: 7
     kev_status: "false"
+  - id: CVE-2026-100214
+    product: Dynamics NAV (2017, 2018)
+    cvss: 8.8
+    epss: 0.02072
+    kev_status: "false"
+  - id: CVE-2026-102226
+    cvss: 8.8
+    epss: 0.01039
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-109458
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-102226
 updates:
-  - at: "2026-12-08T18:27:56Z"
+  - at: "2026-12-08T18:30:44Z"
     level: L2
-    summary: added CVE-2026-109470
+    summary: added CVE-2026-105555, CVE-2026-105730, CVE-2026-109458
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-109470
-  - at: "2026-12-08T18:30:40Z"
-    level: L2
-    summary: added CVE-2026-103566 +3
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-103566
       - https://nvd.nist.gov/vuln/detail/CVE-2026-105555
       - https://nvd.nist.gov/vuln/detail/CVE-2026-105730
       - https://nvd.nist.gov/vuln/detail/CVE-2026-109458
+  - at: "2026-12-08T18:36:27Z"
+    level: L2
+    summary: added CVE-2026-100214, CVE-2026-102226
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-100214
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-102226
 ---
 
 ## Overview
 
-This roundup covers 25 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure DevOps CLI, Azure Portal, Configuration Manager, Copilot, Dynamics NAV, Exchange Server, Hyper-V, Mono, Profile Data Roaming Service, Remote Desktop Client, Visual Studio Code, Windows Maps, Windows Subsystem for Linux.
+This roundup covers 27 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure DevOps CLI, Azure Portal, Configuration Manager, Copilot, Dynamics NAV, Exchange Server, Hyper-V, Mono, Profile Data Roaming Service, Remote Desktop Client, Visual Studio Code, Windows, Windows Maps, Windows Subsystem for Linux.
 
 ## Summary
 
@@ -634,11 +668,14 @@ This roundup covers 25 Microsoft security vulnerabilities. CVSS base scores rang
 | [CVE-2026-103566](#cve-2026-103566) | Hyper-V | High | 8.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-103566) (authoritative) |
 | [CVE-2026-105555](#cve-2026-105555) | Windows Maps | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-105555) (authoritative) |
 | [CVE-2026-105730](#cve-2026-105730) | Windows Subsystem for Linux | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-105730) (authoritative) |
+| [CVE-2026-109458](#cve-2026-109458) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109458) (authoritative) |
+| [CVE-2026-100214](#cve-2026-100214) | Dynamics NAV (2017, 2018) | High | 8.8 | 2.07% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-100214) (authoritative) |
 
 
 ## By product
 
 - **.NET Core**: [CVE-2021-24112](#cve-2021-24112), [CVE-2019-1301](#cve-2019-1301), [CVE-2020-1108](#cve-2020-1108)
+- **Dynamics NAV**: [CVE-2026-105727](#cve-2026-105727), [CVE-2026-100214](#cve-2026-100214)
 - **Exchange Server**: [CVE-2020-17141](#cve-2020-17141), [CVE-2026-70571](#cve-2026-70571), [CVE-2026-77910](#cve-2026-77910)
 - **Visual Studio Code**: [CVE-2026-102232](#cve-2026-102232), [CVE-2026-69370](#cve-2026-69370)
 
@@ -899,3 +936,21 @@ Affected products:
 - Windows Subsystem for Linux
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-105730
+
+## CVE-2026-109458
+
+An out-of-bounds read vulnerability in Windows Parental Controls allows an authorized local attacker to escalate privileges. The vulnerability has been assigned a CVSS 3.1 base score of 7.0.
+
+Affected products:
+- Windows
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-109458
+
+## CVE-2026-100214
+
+Microsoft Dynamics NAV 2017 and 2018 are vulnerable to a deserialization of untrusted data flaw, which enables an authorized attacker to achieve remote code execution over a network. The vulnerability requires the attacker to be authorized within the environment to exploit the deserialization mechanism.
+
+Affected products:
+- Dynamics NAV (2017, 2018)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-100214
