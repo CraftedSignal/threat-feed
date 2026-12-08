@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--11340d56-e5cc-5bbc-8ffe-af4acf0e0c10",
+  "id": "bundle--b6b3b295-c59f-56ec-b1e1-ed5c2416ee27",
   "objects": [
     {
       "type": "attack-pattern",
@@ -20849,6 +20849,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--21379315-ddbb-5298-b646-14aa57203855",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--6f90adcb-eb32-515d-9fa0-2230937d1b4a",
+      "target_ref": "vulnerability--b2479669-5cd4-520b-af81-8da1580e5b10"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--213ecb10-f15a-5e95-90f6-1a677406a8cf",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -31570,6 +31581,17 @@
       "relationship_type": "has",
       "source_ref": "software--486bd136-9016-525d-849f-4e874b4cf833",
       "target_ref": "vulnerability--a5ed892f-75ef-5984-93b3-65bb816471f9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--37c8cf21-eff8-5ebe-8767-2baa06f6cf09",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T18:58:34.000Z",
+      "modified": "2026-12-08T18:58:34.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--70f81f41-09d6-54bf-8953-9104aabfc7dc",
+      "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
     },
     {
       "type": "relationship",
@@ -107855,6 +107877,17 @@
       "relationship_type": "has",
       "source_ref": "software--0e5c83d1-69db-57d7-8e7b-bf35c1bb9f36",
       "target_ref": "vulnerability--63f09d87-db04-5baf-ad74-77c2ce37bf93"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d8780813-4f4f-5a3d-8f85-6686bcd412ba",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--827cf905-e4e4-5f9d-81e2-fee7cc9c1f78",
+      "target_ref": "vulnerability--b2479669-5cd4-520b-af81-8da1580e5b10"
     },
     {
       "type": "relationship",
@@ -229578,6 +229611,53 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--70f81f41-09d6-54bf-8953-9104aabfc7dc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T18:58:34.000Z",
+      "modified": "2026-12-08T18:58:34.000Z",
+      "name": "Valve Team Fortress 2: VScript heap buffer overflow (CVE-2026-145832)",
+      "description": "## Overview\n\nTeam Fortress 2 before build 26876676 contains a heap buffer overflow vulnerability that allows malicious VScripts to write past entity fields via the NetProps.SetPropString function. Attackers can deliver VScripts through community maps or entity commands to overflow 512 bytes into smaller fields such as m_szMaterialVarValue. This flaw can be used to leak heap data and execute arbitrary code on both client and server instances.\n\n## Impact\n\nExploitation allows for heap memory disclosure and arbitrary code execution, impacting the integrity, confidentiality, and availability of both client-side and server-side Team Fortress 2 instances.\n\n## Recommendation\n\n- Update Team Fortress 2 to build 26876676 or later.\n- Source SDK 2013 is also affected; developers and operators using this SDK should verify their installation against the vendor's current security guidance, as the fix status for this product is currently bound only to specific Git commit identifiers rather than a standard version release.\n- Disable or restrict the loading of custom or unverified community-provided scripts and maps on managed game servers until the environment is patched.",
+      "published": "2026-12-08T18:58:34.000Z",
+      "object_refs": [
+        "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--6f90adcb-eb32-515d-9fa0-2230937d1b4a",
+        "software--827cf905-e4e4-5f9d-81e2-fee7cc9c1f78",
+        "vulnerability--b2479669-5cd4-520b-af81-8da1580e5b10"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-team-fortress-buffer-overflow-cve-2026-145832",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-team-fortress-buffer-overflow-cve-2026-145832/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145832"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145832"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-team-fortress-buffer-overflow-cve-2026-145832",
+      "x_craftedsignal_event_id": "brief-2026-12-08-team-fortress-buffer-overflow-cve-2026-145832",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-team-fortress-buffer-overflow-cve-2026-145832/",
+      "x_craftedsignal_activity_at": "2026-12-08T18:58:34.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.00559,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -381080,6 +381160,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--6f90adcb-eb32-515d-9fa0-2230937d1b4a",
+      "name": "Team Fortress 2 (\u003c build 26876676)",
+      "vendor": "Valve"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--6f9d276c-ac59-572f-8b05-d23847b32401",
       "name": "RHEL-9-CNV-4.19 (container-native-virtualization/kubevirt-dpdk-checkup-rhel9 \u003c v4.19.17-5)"
     },
@@ -383826,6 +383913,13 @@
       "id": "software--827a7fd3-4021-58dc-bbe3-c7dbbed1c564",
       "name": "vdequator",
       "vendor": "webriti"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--827cf905-e4e4-5f9d-81e2-fee7cc9c1f78",
+      "name": "Source SDK 2013 (\u003c= 3e957b70b167929f120360115d359d1ecb4c1699)",
+      "vendor": "Valve"
     },
     {
       "type": "software",
@@ -462338,6 +462432,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-141338",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141338"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--b2479669-5cd4-520b-af81-8da1580e5b10",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-145832",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-145832",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145832"
         }
       ]
     },

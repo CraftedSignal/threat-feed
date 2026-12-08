@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--3c487f34-2c70-552f-bd24-5457a6660ee3",
+  "id": "bundle--e28f9482-c81e-508d-bc0a-ed32dc177bdb",
   "objects": [
     {
       "type": "attack-pattern",
@@ -29879,17 +29879,6 @@
       "relationship_type": "uses",
       "source_ref": "report--6354a541-5b34-5d0e-960e-aedea01abaff",
       "target_ref": "attack-pattern--745c9492-77e4-5572-9132-308959464536"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--d2e1242e-40ac-5b4a-a45f-e1a13a56fb22",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-09T18:57:59.000Z",
-      "modified": "2026-09-10T12:54:58.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--d7e10fc8-a3a5-559e-898f-531bb82e92f1",
-      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -75819,57 +75808,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--d7e10fc8-a3a5-559e-898f-531bb82e92f1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-09T18:57:59.000Z",
-      "modified": "2026-09-10T12:54:58.000Z",
-      "name": "GlobalProtect App Local Privilege Escalation Vulnerabilities",
-      "description": "## Overview\n\nPalo Alto Networks has disclosed multiple local privilege escalation vulnerabilities (CVE-2026-0307) affecting the GlobalProtect app across Windows, macOS, and Linux platforms. The issue stems from CWE-426, an untrusted search path vulnerability, which allows a local non-administrative user to manipulate the execution flow of the application to run arbitrary commands with elevated privileges (NT AUTHORITY\\SYSTEM on Windows and root on macOS/Linux). \n\nThe vulnerability is categorized as Medium severity and is documented with a CVSS-BT score of 5.9. Exploitation requires local access, and Palo Alto Networks has confirmed that there is currently no evidence of malicious exploitation in the wild. Full remediation requires a coordinated update of both the client-side GlobalProtect application and the server-side infrastructure (PAN-OS or Prisma Access). iOS, Android, and ChromeOS versions of the app are not affected.\n\n## Impact\n\nSuccessful exploitation allows a low-privileged local user to achieve full administrative control over the affected endpoint. This can lead to total system compromise, unauthorized data access, persistence installation, and further lateral movement within the network. The scope of impact is broad due to the ubiquity of GlobalProtect clients in enterprise environments.\n\n## Recommendation\n\nPrioritize the deployment of updated GlobalProtect client versions across all Windows, macOS, and Linux endpoints. Concurrently, schedule and execute upgrades for all affected PAN-OS and Prisma Access infrastructure components to ensure compatibility and full mitigation.\n\n* Upgrade GlobalProtect App on Linux, macOS, and Windows to the versions specified in the Palo Alto Networks advisory (e.g., 6.3.3-h15 or later).\n* Update all PAN-OS and Prisma Access environments to the patched versions listed in the Solution section of the source advisory to ensure the infrastructure components are no longer vulnerable.\n* Audit endpoint security logs for unauthorized process execution or unexpected binary loading from untrusted directories.\n",
-      "published": "2026-09-09T18:57:59.000Z",
-      "labels": [
-        "endpoint",
-        "privilege-escalation",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--080e4a07-73a0-5f96-be7f-9bbb33c7e54d",
-        "software--9565d1bf-6d85-574e-ad2c-c36aee9408ff",
-        "software--b70c5b40-43f7-5ea3-85e9-bdc872a3c7d6",
-        "software--b9630dd9-be00-5159-9ed6-105125584ea8"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-globalprotect-lpe",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-globalprotect-lpe/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://security.paloaltonetworks.com/CVE-2026-0307"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3283"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-globalprotect-lpe",
-      "x_craftedsignal_event_id": "brief-2026-09-globalprotect-lpe",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-globalprotect-lpe/",
-      "x_craftedsignal_activity_at": "2026-09-10T12:54:58.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "threat",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--d80ff6ca-df20-5212-9535-05e900ab2c3f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T19:08:23.000Z",
@@ -85002,13 +84940,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--080e4a07-73a0-5f96-be7f-9bbb33c7e54d",
-      "name": "GlobalProtect App",
-      "vendor": "Palo Alto Networks"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--0841404a-4705-521f-9f42-884330e441b1",
       "name": "Chat (\u003c= ac63d25297079eed5e4ba7e88d3b7a032637150d)",
       "vendor": "songxinjianqwe"
@@ -89942,13 +89873,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--9565d1bf-6d85-574e-ad2c-c36aee9408ff",
-      "name": "GlobalProtect App (\u003c 6.3.3-h15, \u003c 6.2.8-h14, \u003c 6.0.15)",
-      "vendor": "Palo Alto Networks"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--9581dc63-eb64-5d0f-ac10-c5ad175211a1",
       "name": "Elastic Defend (8.18+)"
     },
@@ -91097,13 +91021,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--b70c5b40-43f7-5ea3-85e9-bdc872a3c7d6",
-      "name": "Prisma Access (12.1.2-12.1.*, 11.2.0-11.2.*, 10.2.0-10.2.*)",
-      "vendor": "Palo Alto Networks"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--b722dd02-db65-5ba9-b3ab-2682bffb294b",
       "name": "Universal Gateway",
       "vendor": "WSO2"
@@ -91211,13 +91128,6 @@
       "id": "software--b9444019-5cc7-5f7d-a55e-3c0b7d8215ee",
       "name": "Administrator",
       "vendor": "TIBCO"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--b9630dd9-be00-5159-9ed6-105125584ea8",
-      "name": "PAN-OS (12.2.0-12.2.2, 12.1.2-12.1.9, 11.2.0-11.2.13, 11.1.0-11.1.16, 10.2.0-10.2.18)",
-      "vendor": "Palo Alto Networks"
     },
     {
       "type": "software",
