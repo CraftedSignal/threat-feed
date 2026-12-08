@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 29
-activity_at: "2026-12-07T18:23:59Z"
+revision: 30
+activity_at: "2026-12-08T14:12:48Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -312,11 +312,26 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2020-26269
+  - revision: 30
+    at: "2026-12-08T14:12:48Z"
+    checksum: sha256:8937686f74a9b4fade0d324b46f3e58e37be299cd90be4891a45fc45c8d446d4
+    summary: added CVE-2026-2648, CVE-2026-4455
+    changed_fields:
+      - content
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-2648
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-4455
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-07T17:47:53Z"
+lastmod: "2026-12-08T14:12:14Z"
 type: threat
 types:
   - threat
@@ -325,6 +340,7 @@ severities:
 exploitation_evidence:
   status: unknown
 cpes:
+  - cpe:2.3:a:google:chrome:*:*:*:*:*:*:*:*
   - cpe:2.3:a:google:tensorflow:2.4.0:rc0:*:*:*:*:*:*
   - cpe:2.3:a:google:tensorflow:2.4.0:rc1:*:*:*:*:*:*
   - cpe:2.3:a:google:tensorflow:2.4.0:rc2:*:*:*:*:*:*
@@ -340,6 +356,14 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-07T17:47:53.205352266Z
+  CVE-2026-2648:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T14:12:09.936871814Z
+  CVE-2026-4455:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T14:12:14.202499032Z
   CVE-2026-28592:
     status: verified
     source: nvd
@@ -506,17 +530,18 @@ cves:
     cvss: 7.5
     epss: 0.00697
     kev_status: "false"
+  - id: CVE-2026-2648
+    product: Chrome (< 145.0.7632.109)
+    cvss: 8.8
+    epss: 0.00461
+    kev_status: "false"
+  - id: CVE-2026-4455
+    cvss: 8.8
+    epss: 0.0028
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2020-26269
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-4455
 updates:
-  - at: "2026-12-07T15:48:19Z"
-    level: L2
-    summary: added CVE-2026-58950, CVE-2026-58952
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-58950
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-58952
   - at: "2026-12-07T16:47:05Z"
     level: L2
     summary: added CVE-2026-55291, CVE-2026-59040
@@ -532,11 +557,19 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2020-26269
+  - at: "2026-12-08T14:12:10Z"
+    level: L2
+    summary: added CVE-2026-2648, CVE-2026-4455
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-2648
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-4455
 ---
 
 ## Overview
 
-This roundup covers 19 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.4. None are reported as actively exploited at the time of release. The issues affect Android, TensorFlow.
+This roundup covers 20 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, TensorFlow.
 
 ## Summary
 
@@ -561,6 +594,7 @@ This roundup covers 19 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-55291](#cve-2026-55291) | Android (17.0:qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55291) (authoritative) |
 | [CVE-2026-59040](#cve-2026-59040) | Android (17.0:qpr2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59040) (authoritative) |
 | [CVE-2020-26269](#cve-2020-26269) | TensorFlow (2.4.0rc0, 2.4.0rc1, 2.4.0rc2, 2.4.0rc3, 2.4.0rc4) | High | 7.5 | 0.70% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-26269) (authoritative) |
+| [CVE-2026-2648](#cve-2026-2648) | Chrome (< 145.0.7632.109) | High | 8.8 | 0.46% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-2648) (authoritative) |
 
 
 ## By product
@@ -741,3 +775,12 @@ Affected products:
 - TensorFlow (2.4.0rc0, 2.4.0rc1, 2.4.0rc2, 2.4.0rc3, 2.4.0rc4)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2020-26269
+
+## CVE-2026-2648
+
+A heap buffer overflow vulnerability in the PDFium component of Google Chrome (versions prior to 145.0.7632.109) allows a remote attacker to achieve an out-of-bounds memory write by supplying a specially crafted PDF file. This vulnerability could be leveraged to execute arbitrary code within the context of the browser.
+
+Affected products:
+- Chrome (< 145.0.7632.109)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-2648
