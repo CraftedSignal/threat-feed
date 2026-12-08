@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 34
-activity_at: "2026-12-08T14:42:11Z"
+revision: 35
+activity_at: "2026-12-08T14:45:18Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -373,6 +373,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58860
+  - revision: 35
+    at: "2026-12-08T14:45:18Z"
+    checksum: sha256:f847c76f6f8daa02b171443dd2781e147f3267b2d3190d40c21eae1a5d8548b0
+    summary: added CVE-2026-58860
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58860
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
@@ -645,7 +653,7 @@ updates:
 
 ## Overview
 
-This roundup covers 23 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, TensorFlow.
+This roundup covers 24 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, TensorFlow.
 
 ## Summary
 
@@ -674,6 +682,7 @@ This roundup covers 23 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-4455](#cve-2026-4455) | Chrome (< 146.0.7680.153) | High | 8.8 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-4455) (authoritative) |
 | [CVE-2026-6306](#cve-2026-6306) | Chrome (< 147.0.7727.101) | High | 8.8 | 0.35% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-6306) (authoritative) |
 | [CVE-2026-55268](#cve-2026-55268) | n/a | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55268) (authoritative) |
+| [CVE-2026-58860](#cve-2026-58860) | n/a | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58860) (authoritative) |
 
 
 ## By product
@@ -888,3 +897,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-6306
 A use-after-free vulnerability exists in the avrcp_service.cc component of the Android Bluetooth service. This vulnerability allows for a paired device to perform an escalation of privilege without requiring user interaction or additional execution privileges.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-55268
+
+## CVE-2026-58860
+
+A heap buffer overflow exists in MediaBuffer.h within the Android MediaFramework component. The vulnerability can be triggered without user interaction, potentially allowing a local attacker to achieve privilege escalation on the affected device.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58860
