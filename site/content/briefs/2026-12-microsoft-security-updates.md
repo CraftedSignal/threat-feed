@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 34
-activity_at: "2026-12-08T21:19:41Z"
+revision: 35
+activity_at: "2026-12-08T21:23:13Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -463,11 +463,28 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-124127
       - https://nvd.nist.gov/vuln/detail/CVE-2026-124129
       - https://nvd.nist.gov/vuln/detail/CVE-2026-124137
+  - revision: 35
+    at: "2026-12-08T21:23:13Z"
+    checksum: sha256:822752f521993fc980d30c85a51cd252262e84a23f4e6916c4b5c7a1d16f1b9a
+    summary: added CVE-2026-124243 +4
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-124243
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-124247
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-125133
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-125141
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-125145
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-08T21:19:12Z"
+lastmod: "2026-12-08T21:22:44Z"
 type: threat
 types:
   - threat
@@ -1562,6 +1579,98 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-08T21:19:12.486642753Z
+  CVE-2026-124139:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T21:20:40.75470838Z
+  CVE-2026-124154:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T21:20:44.428118236Z
+  CVE-2026-124157:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T21:20:48.153378339Z
+  CVE-2026-124162:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T21:20:51.737394375Z
+  CVE-2026-124169:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T21:20:55.063216155Z
+  CVE-2026-124186:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T21:20:58.470233735Z
+  CVE-2026-124189:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T21:21:03.051164245Z
+  CVE-2026-124193:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T21:21:07.632120054Z
+  CVE-2026-124197:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T21:21:12.400237019Z
+  CVE-2026-124202:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T21:21:16.331205489Z
+  CVE-2026-124203:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T21:21:20.426012067Z
+  CVE-2026-124208:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T21:21:24.14629186Z
+  CVE-2026-124232:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T21:21:28.994016535Z
+  CVE-2026-124234:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T21:21:35.289068903Z
+  CVE-2026-124237:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T21:21:39.965205568Z
+  CVE-2026-124238:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T21:21:48.706873133Z
+  CVE-2026-124241:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T21:21:57.272091253Z
+  CVE-2026-124242:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T21:22:12.068555244Z
+  CVE-2026-124243:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T21:22:26.57851226Z
+  CVE-2026-124247:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T21:22:33.460313437Z
+  CVE-2026-125133:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T21:22:37.058618173Z
+  CVE-2026-125141:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T21:22:40.824023427Z
+  CVE-2026-125145:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T21:22:44.324765594Z
   CVE-2026-128173:
     status: verified
     source: nvd
@@ -2588,32 +2697,115 @@ cves:
     cvss: 7.8
     kev_status: "false"
   - id: CVE-2026-124137
+    product: Windows Deployment Services
+    kev_status: "false"
+  - id: CVE-2026-124139
+    product: Office Excel
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-124154
+    product: Windows Device Query Broker
+    cvss: 7.8
+    kev_status: "false"
+  - id: CVE-2026-124157
+    product: Windows
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-124162
+    product: Windows HTTP Protocol Stack
+    cvss: 7.5
+    kev_status: "false"
+  - id: CVE-2026-124169
+    product: Windows Sensor Data Service
+    cvss: 7
+    kev_status: "false"
+  - id: CVE-2026-124186
+    product: Windows Performance Logs and Alerts Service
+    cvss: 7
+    kev_status: "false"
+  - id: CVE-2026-124189
+    product: Windows
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-124193
+    product: Windows Task Scheduler
+    cvss: 7
+    kev_status: "false"
+  - id: CVE-2026-124197
+    product: Windows
+    cvss: 7
+    kev_status: "false"
+  - id: CVE-2026-124202
+    product: Windows Fast FAT Driver
+    cvss: 7.8
+    kev_status: "false"
+  - id: CVE-2026-124203
+    product: Windows Management Instrumentation
+    cvss: 7
+    kev_status: "false"
+  - id: CVE-2026-124208
+    product: Office Excel
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-124232
+    product: Office SharePoint
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-124234
+    product: SQL Server
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-124237
+    product: SQL Server
+    kev_status: "false"
+  - id: CVE-2026-124238
+    product: SQL Server
+    cvss: 7.2
+    kev_status: "false"
+  - id: CVE-2026-124241
+    product: SQL Server
+    cvss: 7.1
+    kev_status: "false"
+  - id: CVE-2026-124242
+    product: SQL Server
+    kev_status: "false"
+  - id: CVE-2026-124243
+    product: SQL Server
+    kev_status: "false"
+  - id: CVE-2026-124247
+    product: SQL Server
+    cvss: 7.2
+    kev_status: "false"
+  - id: CVE-2026-125133
+    product: Office SharePoint
+    cvss: 7.5
+    kev_status: "false"
+  - id: CVE-2026-125141
+    product: Windows
+    cvss: 7
+    kev_status: "false"
+  - id: CVE-2026-125145
+    cvss: 8.8
     kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-124137
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-125145
 updates:
-  - at: "2026-12-08T21:18:56Z"
+  - at: "2026-12-08T21:22:26Z"
     level: L2
-    summary: added CVE-2026-124119, CVE-2026-124120
+    summary: added CVE-2026-124243 +4
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-124119
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-124120
-  - at: "2026-12-08T21:19:04Z"
-    level: L2
-    summary: added CVE-2026-124127, CVE-2026-124129, CVE-2026-124137
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-124127
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-124129
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-124137
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-124243
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-124247
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-125133
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-125141
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-125145
 ---
 
 ## Overview
 
-This roundup covers 264 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, 365 Apps, 365 Copilot, ActiveX Installer Service, Application Information Services, Application Virtualization, Azure API Management, Azure Center for SAP Solutions, Azure CycleCloud, Azure Data Explorer plugin, Azure DevOps CLI, Azure Portal, Bluetooth Driver, Configuration Manager, Console Window Host, Copilot, DHCP Server, Diagnostic Policy Service, Dynamics 365, Dynamics NAV, Encrypting File System, Excel, Exchange Online, Exchange Server, Graphics Component, Host Guardian Service, Hyper-V, Internet Explorer, Intune, Local Security Authority, Microsoft Graphics Component, Microsoft QUIC, Mono, Office, Office Excel, Office SharePoint, Office Visio, Office Word, PowerShell, Profile Data Roaming Service, Push Message Routing Service, PushToInstall Service, Remote Desktop, Remote Desktop Client, Remote Desktop Licensing Service, Routing and Remote Access Service, Servicing Stack Updates, SharePoint, Teams, Trace Data Helper, Visual Studio, Visual Studio Code, Windows, Windows AppX Deployment Service, Windows Audio Service, Windows Autopilot, Windows Biometric Service, Windows CD-ROM Driver, Windows COM+ Event System Service, Windows Camera Frame Server, Windows Cloud Files Mini Filter Driver, Windows Codecs Library, Windows Compatibility Inventory Service, Windows Connected Devices Platform Service, Windows Connected User Experiences and Telemetry, Windows CoreShell, Windows Cryptographic Services, Windows DHCP Client, Windows DHCP Server, Windows DNS, Windows DWM Core Library, Windows Defender Application Control, Windows Diagnostic Policy Service, Windows EAPHost Service, Windows Encrypting File System, Windows Event Logging Service, Windows Fast FAT Driver, Windows Filtering Platform, Windows GDI, Windows GDI+, Windows Graphics Kernel, Windows HTTP Protocol Stack, Windows Hyper-V, Windows Imaging Component, Windows Installer, Windows Kernel, Windows MIDI Service Module, Windows Management Instrumentation, Windows Maps, Windows Media, Windows Mobile Device Management, Windows MultiPoint Services, Windows Narrator, Windows Network Connection Broker, Windows Network Setup Service, Windows Portable Device File System Driver, Windows Push Notification Core, Windows Remote Assistance, Windows Remote Desktop, Windows Remote Procedure Call, Windows Routing and Remote Access Service, Windows SNMP Service, Windows Search Component, Windows Services and Controller App, Windows Shell, Windows Storage Management Provider, Windows Storage Port Driver, Windows Subsystem for Linux, Windows USB Driver, Windows Update Stack, Windows User Manager Service, Windows Web Platform Storage, Winlogon.
+This roundup covers 287 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, 365 Apps, 365 Copilot, ActiveX Installer Service, Application Information Services, Application Virtualization, Azure API Management, Azure Center for SAP Solutions, Azure CycleCloud, Azure Data Explorer plugin, Azure DevOps CLI, Azure Portal, Bluetooth Driver, Configuration Manager, Console Window Host, Copilot, DHCP Server, Diagnostic Policy Service, Dynamics 365, Dynamics NAV, Encrypting File System, Excel, Exchange Online, Exchange Server, Graphics Component, Host Guardian Service, Hyper-V, Internet Explorer, Intune, Local Security Authority, Microsoft Graphics Component, Microsoft QUIC, Mono, Office, Office Excel, Office SharePoint, Office Visio, Office Word, PowerShell, Profile Data Roaming Service, Push Message Routing Service, PushToInstall Service, Remote Desktop, Remote Desktop Client, Remote Desktop Licensing Service, Routing and Remote Access Service, SQL Server, Servicing Stack Updates, SharePoint, Teams, Trace Data Helper, Visual Studio, Visual Studio Code, Windows, Windows AppX Deployment Service, Windows Audio Service, Windows Autopilot, Windows Biometric Service, Windows CD-ROM Driver, Windows COM+ Event System Service, Windows Camera Frame Server, Windows Cloud Files Mini Filter Driver, Windows Codecs Library, Windows Compatibility Inventory Service, Windows Connected Devices Platform Service, Windows Connected User Experiences and Telemetry, Windows CoreShell, Windows Cryptographic Services, Windows DHCP Client, Windows DHCP Server, Windows DNS, Windows DWM Core Library, Windows Defender Application Control, Windows Deployment Services, Windows Device Query Broker, Windows Diagnostic Policy Service, Windows EAPHost Service, Windows Encrypting File System, Windows Event Logging Service, Windows Fast FAT Driver, Windows Filtering Platform, Windows GDI, Windows GDI+, Windows Graphics Kernel, Windows HTTP Protocol Stack, Windows Hyper-V, Windows Imaging Component, Windows Installer, Windows Kernel, Windows MIDI Service Module, Windows Management Instrumentation, Windows Maps, Windows Media, Windows Mobile Device Management, Windows MultiPoint Services, Windows Narrator, Windows Network Connection Broker, Windows Network Setup Service, Windows Performance Logs and Alerts Service, Windows Portable Device File System Driver, Windows Push Notification Core, Windows Remote Assistance, Windows Remote Desktop, Windows Remote Procedure Call, Windows Routing and Remote Access Service, Windows SNMP Service, Windows Search Component, Windows Sensor Data Service, Windows Services and Controller App, Windows Shell, Windows Storage Management Provider, Windows Storage Port Driver, Windows Subsystem for Linux, Windows Task Scheduler, Windows USB Driver, Windows Update Stack, Windows User Manager Service, Windows Web Platform Storage, Winlogon.
 
 ## Summary
 
@@ -2883,6 +3075,29 @@ This roundup covers 264 Microsoft security vulnerabilities. CVSS base scores ran
 | [CVE-2026-124120](#cve-2026-124120) | Windows Event Logging Service |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124120) (authoritative) |
 | [CVE-2026-124127](#cve-2026-124127) | Windows Connected Devices Platform Service | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124127) (authoritative) |
 | [CVE-2026-124129](#cve-2026-124129) | Windows Biometric Service | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124129) (authoritative) |
+| [CVE-2026-124137](#cve-2026-124137) | Windows Deployment Services |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124137) (authoritative) |
+| [CVE-2026-124139](#cve-2026-124139) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124139) (authoritative) |
+| [CVE-2026-124154](#cve-2026-124154) | Windows Device Query Broker | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124154) (authoritative) |
+| [CVE-2026-124157](#cve-2026-124157) | Windows | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124157) (authoritative) |
+| [CVE-2026-124162](#cve-2026-124162) | Windows HTTP Protocol Stack | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124162) (authoritative) |
+| [CVE-2026-124169](#cve-2026-124169) | Windows Sensor Data Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124169) (authoritative) |
+| [CVE-2026-124186](#cve-2026-124186) | Windows Performance Logs and Alerts Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124186) (authoritative) |
+| [CVE-2026-124189](#cve-2026-124189) | Windows | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124189) (authoritative) |
+| [CVE-2026-124193](#cve-2026-124193) | Windows Task Scheduler | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124193) (authoritative) |
+| [CVE-2026-124197](#cve-2026-124197) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124197) (authoritative) |
+| [CVE-2026-124202](#cve-2026-124202) | Windows Fast FAT Driver | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124202) (authoritative) |
+| [CVE-2026-124203](#cve-2026-124203) | Windows Management Instrumentation | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124203) (authoritative) |
+| [CVE-2026-124208](#cve-2026-124208) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124208) (authoritative) |
+| [CVE-2026-124232](#cve-2026-124232) | Office SharePoint | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124232) (authoritative) |
+| [CVE-2026-124234](#cve-2026-124234) | SQL Server | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124234) (authoritative) |
+| [CVE-2026-124237](#cve-2026-124237) | SQL Server |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124237) (authoritative) |
+| [CVE-2026-124238](#cve-2026-124238) | SQL Server | High | 7.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124238) (authoritative) |
+| [CVE-2026-124241](#cve-2026-124241) | SQL Server | High | 7.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124241) (authoritative) |
+| [CVE-2026-124242](#cve-2026-124242) | SQL Server |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124242) (authoritative) |
+| [CVE-2026-124243](#cve-2026-124243) | SQL Server |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124243) (authoritative) |
+| [CVE-2026-124247](#cve-2026-124247) | SQL Server | High | 7.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124247) (authoritative) |
+| [CVE-2026-125133](#cve-2026-125133) | Office SharePoint | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125133) (authoritative) |
+| [CVE-2026-125141](#cve-2026-125141) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125141) (authoritative) |
 
 
 ## By product
@@ -2899,12 +3114,15 @@ This roundup covers 264 Microsoft security vulnerabilities. CVSS base scores ran
 - **Internet Explorer**: [CVE-2026-122597](#cve-2026-122597), [CVE-2026-122600](#cve-2026-122600)
 - **Microsoft QUIC**: [CVE-2026-122185](#cve-2026-122185), [CVE-2026-122187](#cve-2026-122187)
 - **Office**: [CVE-2026-122553](#cve-2026-122553), [CVE-2026-122599](#cve-2026-122599)
+- **Office Excel**: [CVE-2026-122618](#cve-2026-122618), [CVE-2026-124139](#cve-2026-124139), [CVE-2026-124208](#cve-2026-124208)
+- **Office SharePoint**: [CVE-2026-124101](#cve-2026-124101), [CVE-2026-124232](#cve-2026-124232), [CVE-2026-125133](#cve-2026-125133)
 - **Office Visio**: [CVE-2026-130095](#cve-2026-130095), [CVE-2026-130098](#cve-2026-130098), [CVE-2026-130134](#cve-2026-130134), [CVE-2026-122804](#cve-2026-122804)
 - **Remote Desktop**: [CVE-2026-122208](#cve-2026-122208), [CVE-2026-122213](#cve-2026-122213)
+- **SQL Server**: [CVE-2026-124234](#cve-2026-124234), [CVE-2026-124237](#cve-2026-124237), [CVE-2026-124238](#cve-2026-124238), [CVE-2026-124241](#cve-2026-124241), [CVE-2026-124242](#cve-2026-124242), [CVE-2026-124243](#cve-2026-124243), [CVE-2026-124247](#cve-2026-124247)
 - **Servicing Stack Updates**: [CVE-2026-122819](#cve-2026-122819), [CVE-2026-122845](#cve-2026-122845)
 - **SharePoint**: [CVE-2026-130196](#cve-2026-130196), [CVE-2026-122905](#cve-2026-122905), [CVE-2026-122981](#cve-2026-122981)
 - **Visual Studio Code**: [CVE-2026-102232](#cve-2026-102232), [CVE-2026-69370](#cve-2026-69370), [CVE-2026-122789](#cve-2026-122789)
-- **Windows**: [CVE-2026-109458](#cve-2026-109458), [CVE-2026-132566](#cve-2026-132566), [CVE-2026-122499](#cve-2026-122499), [CVE-2026-122505](#cve-2026-122505), [CVE-2026-122537](#cve-2026-122537), [CVE-2026-122538](#cve-2026-122538), [CVE-2026-122566](#cve-2026-122566), [CVE-2026-122572](#cve-2026-122572), [CVE-2026-122585](#cve-2026-122585), [CVE-2026-122589](#cve-2026-122589), [CVE-2026-122591](#cve-2026-122591), [CVE-2026-122622](#cve-2026-122622), [CVE-2026-122626](#cve-2026-122626), [CVE-2026-122649](#cve-2026-122649), [CVE-2026-122683](#cve-2026-122683), [CVE-2026-122688](#cve-2026-122688), [CVE-2026-122690](#cve-2026-122690), [CVE-2026-122704](#cve-2026-122704), [CVE-2026-122705](#cve-2026-122705), [CVE-2026-122711](#cve-2026-122711), [CVE-2026-122739](#cve-2026-122739), [CVE-2026-122743](#cve-2026-122743), [CVE-2026-122762](#cve-2026-122762), [CVE-2026-122779](#cve-2026-122779), [CVE-2026-122801](#cve-2026-122801), [CVE-2026-122821](#cve-2026-122821), [CVE-2026-122840](#cve-2026-122840), [CVE-2026-122853](#cve-2026-122853), [CVE-2026-122906](#cve-2026-122906), [CVE-2026-122907](#cve-2026-122907), [CVE-2026-122908](#cve-2026-122908), [CVE-2026-122951](#cve-2026-122951), [CVE-2026-124088](#cve-2026-124088), [CVE-2026-124103](#cve-2026-124103), [CVE-2026-124109](#cve-2026-124109)
+- **Windows**: [CVE-2026-109458](#cve-2026-109458), [CVE-2026-132566](#cve-2026-132566), [CVE-2026-122499](#cve-2026-122499), [CVE-2026-122505](#cve-2026-122505), [CVE-2026-122537](#cve-2026-122537), [CVE-2026-122538](#cve-2026-122538), [CVE-2026-122566](#cve-2026-122566), [CVE-2026-122572](#cve-2026-122572), [CVE-2026-122585](#cve-2026-122585), [CVE-2026-122589](#cve-2026-122589), [CVE-2026-122591](#cve-2026-122591), [CVE-2026-122622](#cve-2026-122622), [CVE-2026-122626](#cve-2026-122626), [CVE-2026-122649](#cve-2026-122649), [CVE-2026-122683](#cve-2026-122683), [CVE-2026-122688](#cve-2026-122688), [CVE-2026-122690](#cve-2026-122690), [CVE-2026-122704](#cve-2026-122704), [CVE-2026-122705](#cve-2026-122705), [CVE-2026-122711](#cve-2026-122711), [CVE-2026-122739](#cve-2026-122739), [CVE-2026-122743](#cve-2026-122743), [CVE-2026-122762](#cve-2026-122762), [CVE-2026-122779](#cve-2026-122779), [CVE-2026-122801](#cve-2026-122801), [CVE-2026-122821](#cve-2026-122821), [CVE-2026-122840](#cve-2026-122840), [CVE-2026-122853](#cve-2026-122853), [CVE-2026-122906](#cve-2026-122906), [CVE-2026-122907](#cve-2026-122907), [CVE-2026-122908](#cve-2026-122908), [CVE-2026-122951](#cve-2026-122951), [CVE-2026-124088](#cve-2026-124088), [CVE-2026-124103](#cve-2026-124103), [CVE-2026-124109](#cve-2026-124109), [CVE-2026-124157](#cve-2026-124157), [CVE-2026-124189](#cve-2026-124189), [CVE-2026-124197](#cve-2026-124197), [CVE-2026-125141](#cve-2026-125141)
 - **Windows AppX Deployment Service**: [CVE-2026-122642](#cve-2026-122642), [CVE-2026-122744](#cve-2026-122744), [CVE-2026-122973](#cve-2026-122973)
 - **Windows Autopilot**: [CVE-2026-122706](#cve-2026-122706), [CVE-2026-122802](#cve-2026-122802), [CVE-2026-122810](#cve-2026-122810), [CVE-2026-122813](#cve-2026-122813), [CVE-2026-122820](#cve-2026-122820), [CVE-2026-122823](#cve-2026-122823), [CVE-2026-122829](#cve-2026-122829), [CVE-2026-122842](#cve-2026-122842), [CVE-2026-122854](#cve-2026-122854)
 - **Windows Biometric Service**: [CVE-2026-122769](#cve-2026-122769), [CVE-2026-122786](#cve-2026-122786), [CVE-2026-122787](#cve-2026-122787), [CVE-2026-122791](#cve-2026-122791), [CVE-2026-122798](#cve-2026-122798), [CVE-2026-122837](#cve-2026-122837), [CVE-2026-122858](#cve-2026-122858), [CVE-2026-122874](#cve-2026-122874), [CVE-2026-122878](#cve-2026-122878), [CVE-2026-122910](#cve-2026-122910), [CVE-2026-122947](#cve-2026-122947), [CVE-2026-122949](#cve-2026-122949), [CVE-2026-122970](#cve-2026-122970), [CVE-2026-122972](#cve-2026-122972), [CVE-2026-124129](#cve-2026-124129)
@@ -2915,10 +3133,12 @@ This roundup covers 264 Microsoft security vulnerabilities. CVSS base scores ran
 - **Windows Diagnostic Policy Service**: [CVE-2026-124110](#cve-2026-124110), [CVE-2026-124118](#cve-2026-124118)
 - **Windows Encrypting File System**: [CVE-2026-122280](#cve-2026-122280), [CVE-2026-122937](#cve-2026-122937)
 - **Windows Event Logging Service**: [CVE-2026-122594](#cve-2026-122594), [CVE-2026-124120](#cve-2026-124120)
+- **Windows Fast FAT Driver**: [CVE-2026-122738](#cve-2026-122738), [CVE-2026-124202](#cve-2026-124202)
 - **Windows Graphics Kernel**: [CVE-2026-122510](#cve-2026-122510), [CVE-2026-122714](#cve-2026-122714)
+- **Windows HTTP Protocol Stack**: [CVE-2026-122825](#cve-2026-122825), [CVE-2026-124162](#cve-2026-124162)
 - **Windows Hyper-V**: [CVE-2026-116709](#cve-2026-116709), [CVE-2026-116713](#cve-2026-116713), [CVE-2026-118284](#cve-2026-118284), [CVE-2026-122214](#cve-2026-122214), [CVE-2026-122275](#cve-2026-122275), [CVE-2026-122277](#cve-2026-122277)
 - **Windows Kernel**: [CVE-2026-122514](#cve-2026-122514), [CVE-2026-122528](#cve-2026-122528), [CVE-2026-122614](#cve-2026-122614), [CVE-2026-122694](#cve-2026-122694), [CVE-2026-122754](#cve-2026-122754), [CVE-2026-122756](#cve-2026-122756), [CVE-2026-122849](#cve-2026-122849), [CVE-2026-122897](#cve-2026-122897), [CVE-2026-122920](#cve-2026-122920)
-- **Windows Management Instrumentation**: [CVE-2026-122295](#cve-2026-122295), [CVE-2026-122547](#cve-2026-122547)
+- **Windows Management Instrumentation**: [CVE-2026-122295](#cve-2026-122295), [CVE-2026-122547](#cve-2026-122547), [CVE-2026-124203](#cve-2026-124203)
 - **Windows Mobile Device Management**: [CVE-2026-122506](#cve-2026-122506), [CVE-2026-122520](#cve-2026-122520), [CVE-2026-122541](#cve-2026-122541), [CVE-2026-122926](#cve-2026-122926)
 - **Windows SNMP Service**: [CVE-2026-124080](#cve-2026-124080), [CVE-2026-124085](#cve-2026-124085), [CVE-2026-124100](#cve-2026-124100)
 - **Windows Search Component**: [CVE-2026-122716](#cve-2026-122716), [CVE-2026-122899](#cve-2026-122899), [CVE-2026-124096](#cve-2026-124096), [CVE-2026-124119](#cve-2026-124119)
@@ -5334,3 +5554,210 @@ Affected products:
 - Windows Biometric Service
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124129
+
+## CVE-2026-124137
+
+CVE-2026-124137 is a use-after-free vulnerability within the Windows Deployment Services component. A remote, unauthorized attacker can leverage this flaw to achieve arbitrary code execution over the network, posing a significant risk to affected Windows infrastructure.
+
+Affected products:
+- Windows Deployment Services
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124137
+
+## CVE-2026-124139
+
+Microsoft Office Excel contains a stack-based buffer overflow vulnerability that allows an unauthenticated, remote attacker to achieve remote code execution. Successful exploitation requires an attacker to trigger the buffer overflow condition, likely via a specially crafted file, potentially leading to arbitrary code execution within the context of the user running Excel.
+
+Affected products:
+- Office Excel
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124139
+
+## CVE-2026-124154
+
+CVE-2026-124154 is a local privilege escalation vulnerability in the Windows Device Query Broker component caused by improper restriction of communication channels to intended endpoints. The vulnerability allows an already authorized local attacker to elevate their privilege level on the affected system.
+
+Affected products:
+- Windows Device Query Broker
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124154
+
+## CVE-2026-124157
+
+CVE-2026-124157 is a heap-based buffer overflow vulnerability in Windows BitLocker that enables remote code execution by an unauthorized attacker over a network. The vulnerability poses a critical risk to systems with BitLocker enabled, as it allows for arbitrary code execution without prior authentication.
+
+Affected products:
+- Windows
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124157
+
+## CVE-2026-124162
+
+The Windows HTTP Protocol Stack is vulnerable to HTTP request smuggling due to inconsistent interpretation of HTTP requests. This vulnerability allows an unauthorized remote attacker to perform request tampering over the network, potentially leading to unauthorized data access or security control bypass.
+
+Affected products:
+- Windows HTTP Protocol Stack
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124162
+
+## CVE-2026-124169
+
+CVE-2026-124169 is a race condition vulnerability in the Windows Sensor Data Service that enables an authorized local user to elevate their privileges to a higher integrity level. The vulnerability stems from improper synchronization when accessing shared resources, potentially allowing a local attacker to execute arbitrary code or perform actions with elevated permissions.
+
+Affected products:
+- Windows Sensor Data Service
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124169
+
+## CVE-2026-124186
+
+The Windows Performance Logs and Alerts Service contains a vulnerability involving improper restriction of communication channels, which can be leveraged by an authenticated user to perform local privilege escalation.
+
+Affected products:
+- Windows Performance Logs and Alerts Service
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124186
+
+## CVE-2026-124189
+
+A vulnerability in the Windows Web Account Manager exists due to missing authorization checks, which can be exploited by a locally authorized attacker to perform a privilege escalation on the host system.
+
+Affected products:
+- Windows
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124189
+
+## CVE-2026-124193
+
+A use-after-free vulnerability exists in the Windows Task Scheduler component, enabling a locally authenticated attacker to gain escalated privileges on the host system.
+
+Affected products:
+- Windows Task Scheduler
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124193
+
+## CVE-2026-124197
+
+A double free vulnerability exists in the Windows Secure Socket Tunneling Protocol (SSTP) component. This flaw can be exploited by an authorized local attacker to elevate privileges on the target Windows system.
+
+Affected products:
+- Windows
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124197
+
+## CVE-2026-124202
+
+CVE-2026-124202 describes a heap-based buffer overflow vulnerability in the Windows Fast FAT driver. An authorized local attacker can exploit this flaw to escalate privileges on the affected Windows system.
+
+Affected products:
+- Windows Fast FAT Driver
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124202
+
+## CVE-2026-124203
+
+CVE-2026-124203 describes a heap-based buffer overflow vulnerability in Windows Management Instrumentation (WMI) that can be leveraged by an authorized local attacker to achieve privilege escalation.
+
+Affected products:
+- Windows Management Instrumentation
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124203
+
+## CVE-2026-124208
+
+CVE-2026-124208 describes a heap-based buffer overflow vulnerability in Microsoft Office Excel. An unauthorized attacker can leverage this vulnerability to execute arbitrary code over a network, potentially leading to a full system compromise depending on the context of the application.
+
+Affected products:
+- Office Excel
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124208
+
+## CVE-2026-124232
+
+CVE-2026-124232 describes a code injection vulnerability in Microsoft Office SharePoint that allows an authorized attacker to achieve remote code execution over a network. The vulnerability involves improper control of code generation and carries a CVSS base score of 8.8.
+
+Affected products:
+- Office SharePoint
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124232
+
+## CVE-2026-124234
+
+CVE-2026-124234 is a heap-based buffer overflow vulnerability in Microsoft SQL Server that allows an authenticated attacker to achieve remote code execution over a network.
+
+Affected products:
+- SQL Server
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124234
+
+## CVE-2026-124237
+
+CVE-2026-124237 describes an out-of-bounds write vulnerability in Microsoft SQL Server that can be leveraged by an authorized attacker to elevate their privileges over a network. The vulnerability has a CVSS v3.1 base score of 8.8, indicating high severity.
+
+Affected products:
+- SQL Server
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124237
+
+## CVE-2026-124238
+
+CVE-2026-124238 is a SQL injection vulnerability in Microsoft SQL Server that allows an authenticated attacker to perform privilege escalation over the network.
+
+Affected products:
+- SQL Server
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124238
+
+## CVE-2026-124241
+
+CVE-2026-124241 is a SQL injection vulnerability in Microsoft SQL Server that allows an authenticated attacker to perform privilege escalation over the network.
+
+Affected products:
+- SQL Server
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124241
+
+## CVE-2026-124242
+
+CVE-2026-124242 is a vulnerability in Microsoft SQL Server where a missing authentication check for a critical function enables an authorized user to perform privilege escalation over the network.
+
+Affected products:
+- SQL Server
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124242
+
+## CVE-2026-124243
+
+CVE-2026-124243 is an SQL injection vulnerability in Microsoft SQL Server that enables an authorized attacker to escalate privileges over a network. The vulnerability arises from improper neutralization of special elements used in SQL commands.
+
+Affected products:
+- SQL Server
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124243
+
+## CVE-2026-124247
+
+CVE-2026-124247 is a SQL injection vulnerability in Microsoft SQL Server that allows an already authorized user to perform privilege escalation over the network.
+
+Affected products:
+- SQL Server
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124247
+
+## CVE-2026-125133
+
+CVE-2026-125133 describes an SQL injection vulnerability in Microsoft Office SharePoint that allows an authorized attacker to achieve remote code execution over a network.
+
+Affected products:
+- Office SharePoint
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-125133
+
+## CVE-2026-125141
+
+A time-of-check time-of-use (TOCTOU) race condition exists in the Windows Graphics Kernel, which could allow a locally authenticated attacker to elevate their privileges to a higher level of access.
+
+Affected products:
+- Windows
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-125141
