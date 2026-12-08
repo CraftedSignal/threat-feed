@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-sap-security-updates
 event_id: brief-2026-12-sap-security-updates
-revision: 2
-activity_at: "2026-12-08T04:02:16Z"
+revision: 3
+activity_at: "2026-12-08T04:05:15Z"
 revision_history:
   - revision: 2
     at: "2026-12-08T04:02:16Z"
@@ -15,6 +15,19 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-135833
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-66769
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-89109
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-89123
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-89132
+  - revision: 3
+    at: "2026-12-08T04:05:15Z"
+    checksum: sha256:a441f41e3e14787214493de8082e83f46a2aad8f22d9fc3d14c1fe232705e999
+    summary: added CVE-2026-135833 +4
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-135833
       - https://nvd.nist.gov/vuln/detail/CVE-2026-66769
@@ -139,6 +152,7 @@ cves:
     product: NetWeaver Application Server for ABAP
     kev_status: "false"
   - id: CVE-2026-89132
+    product: SNC
     cvss: 7.5
     kev_status: "false"
 references:
@@ -159,7 +173,7 @@ updates:
 
 ## Overview
 
-This roundup covers 12 SAP security vulnerabilities. CVSS base scores range from 7.4 to 10.0. None are reported as actively exploited at the time of release. The issues affect Commerce Cloud, CommonCryptoLib, Extended Passport, HANA, NetWeaver, NetWeaver Application Server ABAP, NetWeaver Application Server for ABAP, SAP Cloud SDK for JavaScript, SAP Gateway, Web Dispatcher.
+This roundup covers 13 SAP security vulnerabilities. CVSS base scores range from 7.4 to 10.0. None are reported as actively exploited at the time of release. The issues affect Commerce Cloud, CommonCryptoLib, Extended Passport, HANA, NetWeaver, NetWeaver Application Server ABAP, NetWeaver Application Server for ABAP, SAP Cloud SDK for JavaScript, SAP Gateway, SNC, Web Dispatcher.
 
 ## Summary
 
@@ -177,6 +191,7 @@ This roundup covers 12 SAP security vulnerabilities. CVSS base scores range from
 | [CVE-2026-66769](#cve-2026-66769) | CommonCryptoLib | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66769) (authoritative) |
 | [CVE-2026-89109](#cve-2026-89109) | NetWeaver Application Server ABAP | High | 8.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89109) (authoritative) |
 | [CVE-2026-89123](#cve-2026-89123) | NetWeaver Application Server for ABAP |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89123) (authoritative) |
+| [CVE-2026-89132](#cve-2026-89132) | SNC | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89132) (authoritative) |
 
 
 ## By product
@@ -296,3 +311,12 @@ Affected products:
 - NetWeaver Application Server for ABAP
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-89123
+
+## CVE-2026-89132
+
+SAP SNC fails to properly validate incoming requests, allowing an unauthenticated remote attacker to trigger a crash via a specially crafted request. This vulnerability leads to a denial-of-service condition affecting the availability of the component.
+
+Affected products:
+- SNC
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-89132
