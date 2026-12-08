@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--c884aebb-287b-5650-9954-a13dbda2c007",
+  "id": "bundle--1d7e069e-b55f-5e75-ba2d-01a113581294",
   "objects": [
     {
       "type": "attack-pattern",
@@ -7437,6 +7437,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--2eb41aad-8921-5cf0-bea1-ba68d944809e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--785e59ad-9270-5b50-8785-bdd39e81180d",
+      "target_ref": "vulnerability--d6e1df11-31b7-5744-b288-6f9d5a51e510"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--2ee54047-493c-52fb-9079-9f99ee0d35b7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -13278,6 +13289,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6080fa78-d6a4-55bb-8af5-4b440a2956b7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T14:17:24.000Z",
+      "modified": "2026-12-08T14:17:24.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--86e80d9e-af49-5cb7-b74f-0063c044d518",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--60822de6-d634-59a6-b59c-5b1cdde45cd4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -18279,6 +18301,17 @@
       "relationship_type": "uses",
       "source_ref": "report--4db3d0f4-d3c5-5575-bff6-97df745648be",
       "target_ref": "attack-pattern--ed297fb1-fb56-59cb-bbe0-dabc9e9cea06"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8ada3aeb-29a1-5f7a-8e5a-4a5135a38636",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
+      "target_ref": "vulnerability--974521a9-9e83-57fe-a74d-78032b762b68"
     },
     {
       "type": "relationship",
@@ -31560,6 +31593,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--f23c388e-8e12-5850-b8e7-58c89c40bb5d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a3a37231-7778-5e65-9e46-77e89aedb53d",
+      "target_ref": "vulnerability--1d06d628-3a9b-50b6-b649-ca699e521774"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--f24d7dbc-3f3a-51fe-bd90-cf2f9148347d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -44800,6 +44844,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--322b8ded-6e0e-5947-a410-b599e9275b00",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T14:16:39.000Z",
+      "modified": "2026-12-08T14:16:39.000Z",
+      "name": "Linux kernel: Netfilter nf_conntrack_sip integer overflow (CVE-2026-74569)",
+      "description": "## Overview\n\nA vulnerability exists in the Linux kernel's netfilter nf_conntrack_sip module due to the use of a signed 16-bit integer (s16) to calculate NAT rewrite deltas. When processing SIP traffic, specifically crafted packets with large 'Contact' lists can cause the message size to expand beyond the S16_MAX limit during NAT rewriting. This overflow leads to an incorrect calculation of the packet data length, causing the kernel to read past the linearized socket buffer (skb) tail during subsequent processing by ct_sip_get_header(). \n\n## Impact\n\nThe vulnerability is reliably triggerable via remote, unauthenticated SIP traffic, potentially leading to kernel memory disclosure, kernel heap corruption, or a denial-of-service condition (kernel panic) in the netfilter/conntrack subsystem. Successful exploitation of the heap corruption may allow an attacker to gain arbitrary write capabilities within the kernel context.\n\n## Recommendation\n\n- Update the Linux kernel to a patched version that widens the NAT rewrite delta calculation to s32.\n- Review vendor-specific advisories and package repositories for the fix corresponding to CVE-2026-74569, as the Git commit-based boundaries provided in the primary record require verification against specific distribution-managed kernels.\n- Monitor netfilter-related logs and system stability on network-facing SIP ALG or NAT gateway nodes for signs of unexpected kernel oops or panics.\n\n## Source-listed unaffected kernel releases\n\n- CVE-2026-74569: Linux 5.10.265 through 5.10.* is listed as unaffected.\n- CVE-2026-74569: Linux 5.15.216 through 5.15.* is listed as unaffected.\n- CVE-2026-74569: Linux 6.1.183 through 6.1.* is listed as unaffected.\n- CVE-2026-74569: Linux 6.12.103 through 6.12.* is listed as unaffected.\n- CVE-2026-74569: Linux 6.18.44 through 6.18.* is listed as unaffected.\n- CVE-2026-74569: Linux 6.6.151 through 6.6.* is listed as unaffected.\n- CVE-2026-74569: Linux 7.1.8 through 7.1.* is listed as unaffected.\n",
+      "published": "2026-12-08T14:16:39.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
+        "vulnerability--974521a9-9e83-57fe-a74d-78032b762b68"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-linux-kernel-sip-integer-overflow-cve-2026-74569",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-sip-integer-overflow-cve-2026-74569/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-74569"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-74569"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-linux-kernel-sip-integer-overflow-cve-2026-74569",
+      "x_craftedsignal_event_id": "brief-2026-12-08-linux-kernel-sip-integer-overflow-cve-2026-74569",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-sip-integer-overflow-cve-2026-74569/",
+      "x_craftedsignal_activity_at": "2026-12-08T14:16:39.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.00388,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -66281,6 +66370,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--86e80d9e-af49-5cb7-b74f-0063c044d518",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T14:17:24.000Z",
+      "modified": "2026-12-08T14:17:24.000Z",
+      "name": "Linux Kernel: IPv6 in6_dev_get Use-After-Free (CVE-2026-74630)",
+      "description": "## Overview\n\nThe Linux kernel is affected by a use-after-free vulnerability in the `in6_dev_get()` function. The issue arises because the function reads the `dev-\u003eip6_ptr` pointer under RCU and subsequently increments its reference count without verifying if the object has already reached a zero reference count. Device teardown can clear this pointer and drop the last reference between these two operations, potentially resurrecting an object whose RCU-scheduled free is already queued. Attackers can exploit this by inducing a race condition during IPv6 multicast operations, leading to kernel memory corruption.\n\n## Impact\n\nExploitation can result in kernel memory corruption, leading to system crashes, panics, or potential privilege escalation. The vulnerability enables attackers to trigger heap use-after-free conditions, providing opportunities for arbitrary write or control-flow hijacking. The vulnerability requires local access and can be triggered by unprivileged users in specific configurations.\n\n## Recommendation\n\n- Apply the upstream patch or distribution-specific security updates addressing CVE-2026-74630 for your kernel version.\n- Verify the status of installed Linux kernels against upstream guidance; while specific version ranges are affected, users should rely on vendor-provided security advisories to determine the presence of a fix for their specific distribution.\n\n## Source-listed unaffected kernel releases\n\n- CVE-2026-74630: Linux 5.10.265 through 5.10.* is listed as unaffected.\n- CVE-2026-74630: Linux 5.15.216 through 5.15.* is listed as unaffected.\n- CVE-2026-74630: Linux 6.1.183 through 6.1.* is listed as unaffected.\n- CVE-2026-74630: Linux 6.12.104 through 6.12.* is listed as unaffected.\n- CVE-2026-74630: Linux 6.18.45 through 6.18.* is listed as unaffected.\n- CVE-2026-74630: Linux 6.6.152 through 6.6.* is listed as unaffected.\n- CVE-2026-74630: Linux 7.1.9 through 7.1.* is listed as unaffected.\n",
+      "published": "2026-12-08T14:17:24.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--785e59ad-9270-5b50-8785-bdd39e81180d",
+        "vulnerability--d6e1df11-31b7-5744-b288-6f9d5a51e510"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-linux-kernel-ipv6-uaf-cve-2026-74630",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-ipv6-uaf-cve-2026-74630/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-74630"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-74630"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-linux-kernel-ipv6-uaf-cve-2026-74630",
+      "x_craftedsignal_event_id": "brief-2026-12-08-linux-kernel-ipv6-uaf-cve-2026-74630",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-ipv6-uaf-cve-2026-74630/",
+      "x_craftedsignal_activity_at": "2026-12-08T14:17:24.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_epss_max": 0.00128,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--870d5397-0f05-5a45-88bd-bb5a036536c5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T15:58:11.000Z",
@@ -67211,9 +67346,9 @@
       "id": "report--8b1cec0d-18d7-521d-b4e2-df72f90dc6b3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T21:42:38.000Z",
-      "modified": "2026-12-08T14:12:48.000Z",
+      "modified": "2026-12-08T14:18:05.000Z",
       "name": "Google Security Updates - December 2026",
-      "description": "## Overview\n\nThis roundup covers 20 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, TensorFlow.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-28592](#cve-2026-28592) | Android | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28592) (authoritative) |\n| [CVE-2026-49936](#cve-2026-49936) | Android (\u003c= 17 QPR2) | High | 7.5 | 0.60% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-49936) (authoritative) |\n| [CVE-2026-55296](#cve-2026-55296) | Android (17 QPR2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55296) (authoritative) |\n| [CVE-2026-59041](#cve-2026-59041) | Android (17 QPR2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59041) (authoritative) |\n| [CVE-2026-28646](#cve-2026-28646) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28646) (authoritative) |\n| [CVE-2026-45530](#cve-2026-45530) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-45530) (authoritative) |\n| [CVE-2026-58887](#cve-2026-58887) | Android (17 QPR2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58887) (authoritative) |\n| [CVE-2026-58889](#cve-2026-58889) | Android | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58889) (authoritative) |\n| [CVE-2026-58849](#cve-2026-58849) | Android (17.0.qpr2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58849) (authoritative) |\n| [CVE-2026-58999](#cve-2026-58999) | Android (17.0:qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58999) (authoritative) |\n| [CVE-2026-55267](#cve-2026-55267) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55267) (authoritative) |\n| [CVE-2026-59036](#cve-2026-59036) | Android (17.0:qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59036) (authoritative) |\n| [CVE-2026-58948](#cve-2026-58948) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58948) (authoritative) |\n| [CVE-2026-59038](#cve-2026-59038) | Android (17.0:qpr2) | High | 8.4 | 0.19% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59038) (authoritative) |\n| [CVE-2026-58950](#cve-2026-58950) | Android (17.0:qpr2) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58950) (authoritative) |\n| [CVE-2026-58952](#cve-2026-58952) | Android (17.0.qpr2) | High | 7.5 | 0.54% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58952) (authoritative) |\n| [CVE-2026-55291](#cve-2026-55291) | Android (17.0:qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55291) (authoritative) |\n| [CVE-2026-59040](#cve-2026-59040) | Android (17.0:qpr2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59040) (authoritative) |\n| [CVE-2020-26269](#cve-2020-26269) | TensorFlow (2.4.0rc0, 2.4.0rc1, 2.4.0rc2, 2.4.0rc3, 2.4.0rc4) | High | 7.5 | 0.70% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-26269) (authoritative) |\n| [CVE-2026-2648](#cve-2026-2648) | Chrome (\u003c 145.0.7632.109) | High | 8.8 | 0.46% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-2648) (authoritative) |\n\n\n## By product\n\n- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889), [CVE-2026-58849](#cve-2026-58849), [CVE-2026-58999](#cve-2026-58999), [CVE-2026-55267](#cve-2026-55267), [CVE-2026-59036](#cve-2026-59036), [CVE-2026-58948](#cve-2026-58948), [CVE-2026-59038](#cve-2026-59038), [CVE-2026-58950](#cve-2026-58950), [CVE-2026-58952](#cve-2026-58952), [CVE-2026-55291](#cve-2026-55291), [CVE-2026-59040](#cve-2026-59040)\n\n## Recommendation\n\nReview affected products and apply Google's December 2026 security updates.\n\n## CVE-2026-28592\n\nCVE-2026-28592 is a privilege escalation vulnerability in the Android Framework, specifically within the UriGrantsManagerService.java component. The vulnerability arises from a confused deputy issue in the checkGrantUriPermissionUnlocked method, which can be exploited locally without user interaction or additional execution privileges to escalate privileges on the device.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-28592\n\n## CVE-2026-49936\n\nCVE-2026-49936 is a denial of service vulnerability in the Android system component, specifically within MtcLocationObject::GetLocationFromMessage. The vulnerability arises from a logic error that can be triggered remotely without user interaction or elevated privileges, leading to a denial of service state on the affected device.\n\nAffected products:\n- Android (\u003c= 17 QPR2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-49936\n\n## CVE-2026-55296\n\nA privilege escalation vulnerability exists in the 'prepare_app_cache_dir' function of 'utils.cpp' within the Android framework. The issue arises from a confused deputy scenario, which allows a local attacker to escalate privileges without requiring additional execution permissions or user interaction.\n\nAffected products:\n- Android (17 QPR2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-55296\n\n## CVE-2026-59041\n\nA permission bypass vulnerability exists in the GrammaticalInflectionService.java component of the Android framework, specifically within the setRequestedApplicationGrammaticalGender method. The vulnerability, caused by a confused deputy issue, allows for local elevation of privilege without requiring additional execution privileges or user interaction.\n\nAffected products:\n- Android (17 QPR2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-59041\n\n## CVE-2026-28646\n\nA logic error in PackageInstallerService.java within the Android framework allows for a local privilege escalation. Specifically, the setDeveloperVerificationResult method suffers from a permission bypass vulnerability that can be exploited without user interaction or additional execution privileges, potentially allowing a local attacker to elevate privileges on the device.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-28646\n\n## CVE-2026-45530\n\nCVE-2026-45530 is a critical vulnerability in the ParseManifest function of apex_manifest.cpp within the Android system. The issue stems from improper input validation, which can allow a local attacker to achieve privilege escalation without requiring additional execution privileges or user interaction.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-45530\n\n## CVE-2026-58887\n\nCVE-2026-58887 is a vulnerability in the DataLeakPrevention component of the Android framework, specifically within DataLeakPrevention.java. A logic error in the code can lead to a local elevation of privilege (EoP). The vulnerability does not require additional execution privileges or user interaction for successful exploitation.\n\nAffected products:\n- Android (17 QPR2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58887\n\n## CVE-2026-58889\n\nCVE-2026-58889 is a security vulnerability in the sae_pk_set_password function within sae_pk.c. The vulnerability involves a missing bounds check, resulting in a potential out-of-bounds write. This flaw allows a local attacker to achieve elevation of privilege without requiring additional execution privileges or user interaction.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58889\n\n## CVE-2026-58849\n\nA privilege escalation vulnerability exists in the WifiServiceImpl.java component of the Android 17 QPR2 operating system. The vulnerability, caused by a missing permission check in the addOrUpdatePasspointConfiguration function, allows a local attacker to escalate privileges without requiring additional execution privileges or user interaction.\n\nAffected products:\n- Android (17.0.qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58849\n\n## CVE-2026-58999\n\nCVE-2026-58999 is a security vulnerability in the Android Framework categorized as an elevation of privilege (EoP). The issue stems from a 'confused deputy' problem in multiple locations, allowing a local attacker to bypass permissions and escalate privileges without requiring additional execution privileges or user interaction.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58999\n\n## CVE-2026-55267\n\nA vulnerability in the PhoneInterfaceManager.java component of the Android framework allows for local privilege escalation. The issue stems from a missing permission check in multiple functions within the manager, which can be exploited without user interaction or additional execution privileges.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-55267\n\n## CVE-2026-59036\n\nCVE-2026-59036 is a privilege escalation vulnerability in the Android Framework, specifically within the postNotification method of ServiceRecord.java. The vulnerability arises from a confused deputy issue, which could allow a local attacker to escalate privileges without requiring additional execution privileges or user interaction. The vulnerability is classified as an Elevation of Privilege (EoP) flaw.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-59036\n\n## CVE-2026-58948\n\nA privilege escalation vulnerability exists in the IccPhoneBookInterfaceManager.java component of the Android framework. The issue, identified in the getAdnRecordsInEf function, arises from improper input validation, allowing a local attacker to bypass permissions and escalate privileges without requiring user interaction or additional execution permissions.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58948\n\n## CVE-2026-59038\n\nA logic error within the 'setCompoundButtonChecked' function of 'RemoteViews.java' in the Android framework can lead to a local elevation of privilege. The vulnerability does not require additional execution privileges or user interaction for successful exploitation.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-59038\n\n## CVE-2026-58950\n\nCVE-2026-58950 is a race condition vulnerability in Android 17 QPR2 that allows a local attacker to perform an elevation of privilege (EoP). The vulnerability can be exploited without requiring additional privileges or user interaction.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58950\n\n## CVE-2026-58952\n\nA denial of service vulnerability exists in the CarrierKeyDownloadManager.java component of the Android operating system. The vulnerability is triggered by an uncaught exception in the onDownloadComplete method, allowing for a remote denial of service without requiring additional privileges or user interaction.\n\nAffected products:\n- Android (17.0.qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58952\n\n## CVE-2026-55291\n\nCVE-2026-55291 is a vulnerability in the Android System component characterized as a confused deputy issue, which can lead to a local elevation of privilege. The vulnerability does not require additional execution privileges or user interaction for successful exploitation.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-55291\n\n## CVE-2026-59040\n\nA logic error in RemoteViews.java within the Android framework allows for a local privilege escalation. An attacker can exploit this vulnerability without needing additional execution privileges or user interaction, potentially gaining higher system privileges on affected devices running Android 17 QPR2.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-59040\n\n## CVE-2020-26269\n\nTensorFlow versions 2.4.0rc* contain an out-of-bounds access vulnerability in the implementation of filesystem path globbing within the GetMatchingPaths function. The issue arises from unverified assumptions regarding filesystem path matching invariants, which can lead to memory safety issues during path operations.\n\nAffected products:\n- TensorFlow (2.4.0rc0, 2.4.0rc1, 2.4.0rc2, 2.4.0rc3, 2.4.0rc4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2020-26269\n\n## CVE-2026-2648\n\nA heap buffer overflow vulnerability in the PDFium component of Google Chrome (versions prior to 145.0.7632.109) allows a remote attacker to achieve an out-of-bounds memory write by supplying a specially crafted PDF file. This vulnerability could be leveraged to execute arbitrary code within the context of the browser.\n\nAffected products:\n- Chrome (\u003c 145.0.7632.109)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-2648",
+      "description": "## Overview\n\nThis roundup covers 21 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, TensorFlow.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-28592](#cve-2026-28592) | Android | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28592) (authoritative) |\n| [CVE-2026-49936](#cve-2026-49936) | Android (\u003c= 17 QPR2) | High | 7.5 | 0.60% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-49936) (authoritative) |\n| [CVE-2026-55296](#cve-2026-55296) | Android (17 QPR2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55296) (authoritative) |\n| [CVE-2026-59041](#cve-2026-59041) | Android (17 QPR2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59041) (authoritative) |\n| [CVE-2026-28646](#cve-2026-28646) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28646) (authoritative) |\n| [CVE-2026-45530](#cve-2026-45530) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-45530) (authoritative) |\n| [CVE-2026-58887](#cve-2026-58887) | Android (17 QPR2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58887) (authoritative) |\n| [CVE-2026-58889](#cve-2026-58889) | Android | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58889) (authoritative) |\n| [CVE-2026-58849](#cve-2026-58849) | Android (17.0.qpr2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58849) (authoritative) |\n| [CVE-2026-58999](#cve-2026-58999) | Android (17.0:qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58999) (authoritative) |\n| [CVE-2026-55267](#cve-2026-55267) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55267) (authoritative) |\n| [CVE-2026-59036](#cve-2026-59036) | Android (17.0:qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59036) (authoritative) |\n| [CVE-2026-58948](#cve-2026-58948) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58948) (authoritative) |\n| [CVE-2026-59038](#cve-2026-59038) | Android (17.0:qpr2) | High | 8.4 | 0.19% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59038) (authoritative) |\n| [CVE-2026-58950](#cve-2026-58950) | Android (17.0:qpr2) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58950) (authoritative) |\n| [CVE-2026-58952](#cve-2026-58952) | Android (17.0.qpr2) | High | 7.5 | 0.54% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58952) (authoritative) |\n| [CVE-2026-55291](#cve-2026-55291) | Android (17.0:qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55291) (authoritative) |\n| [CVE-2026-59040](#cve-2026-59040) | Android (17.0:qpr2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59040) (authoritative) |\n| [CVE-2020-26269](#cve-2020-26269) | TensorFlow (2.4.0rc0, 2.4.0rc1, 2.4.0rc2, 2.4.0rc3, 2.4.0rc4) | High | 7.5 | 0.70% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-26269) (authoritative) |\n| [CVE-2026-2648](#cve-2026-2648) | Chrome (\u003c 145.0.7632.109) | High | 8.8 | 0.46% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-2648) (authoritative) |\n| [CVE-2026-4455](#cve-2026-4455) | Chrome (\u003c 146.0.7680.153) | High | 8.8 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-4455) (authoritative) |\n\n\n## By product\n\n- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889), [CVE-2026-58849](#cve-2026-58849), [CVE-2026-58999](#cve-2026-58999), [CVE-2026-55267](#cve-2026-55267), [CVE-2026-59036](#cve-2026-59036), [CVE-2026-58948](#cve-2026-58948), [CVE-2026-59038](#cve-2026-59038), [CVE-2026-58950](#cve-2026-58950), [CVE-2026-58952](#cve-2026-58952), [CVE-2026-55291](#cve-2026-55291), [CVE-2026-59040](#cve-2026-59040)\n- **Chrome**: [CVE-2026-2648](#cve-2026-2648), [CVE-2026-4455](#cve-2026-4455)\n\n## Recommendation\n\nReview affected products and apply Google's December 2026 security updates.\n\n## CVE-2026-28592\n\nCVE-2026-28592 is a privilege escalation vulnerability in the Android Framework, specifically within the UriGrantsManagerService.java component. The vulnerability arises from a confused deputy issue in the checkGrantUriPermissionUnlocked method, which can be exploited locally without user interaction or additional execution privileges to escalate privileges on the device.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-28592\n\n## CVE-2026-49936\n\nCVE-2026-49936 is a denial of service vulnerability in the Android system component, specifically within MtcLocationObject::GetLocationFromMessage. The vulnerability arises from a logic error that can be triggered remotely without user interaction or elevated privileges, leading to a denial of service state on the affected device.\n\nAffected products:\n- Android (\u003c= 17 QPR2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-49936\n\n## CVE-2026-55296\n\nA privilege escalation vulnerability exists in the 'prepare_app_cache_dir' function of 'utils.cpp' within the Android framework. The issue arises from a confused deputy scenario, which allows a local attacker to escalate privileges without requiring additional execution permissions or user interaction.\n\nAffected products:\n- Android (17 QPR2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-55296\n\n## CVE-2026-59041\n\nA permission bypass vulnerability exists in the GrammaticalInflectionService.java component of the Android framework, specifically within the setRequestedApplicationGrammaticalGender method. The vulnerability, caused by a confused deputy issue, allows for local elevation of privilege without requiring additional execution privileges or user interaction.\n\nAffected products:\n- Android (17 QPR2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-59041\n\n## CVE-2026-28646\n\nA logic error in PackageInstallerService.java within the Android framework allows for a local privilege escalation. Specifically, the setDeveloperVerificationResult method suffers from a permission bypass vulnerability that can be exploited without user interaction or additional execution privileges, potentially allowing a local attacker to elevate privileges on the device.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-28646\n\n## CVE-2026-45530\n\nCVE-2026-45530 is a critical vulnerability in the ParseManifest function of apex_manifest.cpp within the Android system. The issue stems from improper input validation, which can allow a local attacker to achieve privilege escalation without requiring additional execution privileges or user interaction.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-45530\n\n## CVE-2026-58887\n\nCVE-2026-58887 is a vulnerability in the DataLeakPrevention component of the Android framework, specifically within DataLeakPrevention.java. A logic error in the code can lead to a local elevation of privilege (EoP). The vulnerability does not require additional execution privileges or user interaction for successful exploitation.\n\nAffected products:\n- Android (17 QPR2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58887\n\n## CVE-2026-58889\n\nCVE-2026-58889 is a security vulnerability in the sae_pk_set_password function within sae_pk.c. The vulnerability involves a missing bounds check, resulting in a potential out-of-bounds write. This flaw allows a local attacker to achieve elevation of privilege without requiring additional execution privileges or user interaction.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58889\n\n## CVE-2026-58849\n\nA privilege escalation vulnerability exists in the WifiServiceImpl.java component of the Android 17 QPR2 operating system. The vulnerability, caused by a missing permission check in the addOrUpdatePasspointConfiguration function, allows a local attacker to escalate privileges without requiring additional execution privileges or user interaction.\n\nAffected products:\n- Android (17.0.qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58849\n\n## CVE-2026-58999\n\nCVE-2026-58999 is a security vulnerability in the Android Framework categorized as an elevation of privilege (EoP). The issue stems from a 'confused deputy' problem in multiple locations, allowing a local attacker to bypass permissions and escalate privileges without requiring additional execution privileges or user interaction.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58999\n\n## CVE-2026-55267\n\nA vulnerability in the PhoneInterfaceManager.java component of the Android framework allows for local privilege escalation. The issue stems from a missing permission check in multiple functions within the manager, which can be exploited without user interaction or additional execution privileges.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-55267\n\n## CVE-2026-59036\n\nCVE-2026-59036 is a privilege escalation vulnerability in the Android Framework, specifically within the postNotification method of ServiceRecord.java. The vulnerability arises from a confused deputy issue, which could allow a local attacker to escalate privileges without requiring additional execution privileges or user interaction. The vulnerability is classified as an Elevation of Privilege (EoP) flaw.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-59036\n\n## CVE-2026-58948\n\nA privilege escalation vulnerability exists in the IccPhoneBookInterfaceManager.java component of the Android framework. The issue, identified in the getAdnRecordsInEf function, arises from improper input validation, allowing a local attacker to bypass permissions and escalate privileges without requiring user interaction or additional execution permissions.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58948\n\n## CVE-2026-59038\n\nA logic error within the 'setCompoundButtonChecked' function of 'RemoteViews.java' in the Android framework can lead to a local elevation of privilege. The vulnerability does not require additional execution privileges or user interaction for successful exploitation.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-59038\n\n## CVE-2026-58950\n\nCVE-2026-58950 is a race condition vulnerability in Android 17 QPR2 that allows a local attacker to perform an elevation of privilege (EoP). The vulnerability can be exploited without requiring additional privileges or user interaction.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58950\n\n## CVE-2026-58952\n\nA denial of service vulnerability exists in the CarrierKeyDownloadManager.java component of the Android operating system. The vulnerability is triggered by an uncaught exception in the onDownloadComplete method, allowing for a remote denial of service without requiring additional privileges or user interaction.\n\nAffected products:\n- Android (17.0.qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58952\n\n## CVE-2026-55291\n\nCVE-2026-55291 is a vulnerability in the Android System component characterized as a confused deputy issue, which can lead to a local elevation of privilege. The vulnerability does not require additional execution privileges or user interaction for successful exploitation.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-55291\n\n## CVE-2026-59040\n\nA logic error in RemoteViews.java within the Android framework allows for a local privilege escalation. An attacker can exploit this vulnerability without needing additional execution privileges or user interaction, potentially gaining higher system privileges on affected devices running Android 17 QPR2.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-59040\n\n## CVE-2020-26269\n\nTensorFlow versions 2.4.0rc* contain an out-of-bounds access vulnerability in the implementation of filesystem path globbing within the GetMatchingPaths function. The issue arises from unverified assumptions regarding filesystem path matching invariants, which can lead to memory safety issues during path operations.\n\nAffected products:\n- TensorFlow (2.4.0rc0, 2.4.0rc1, 2.4.0rc2, 2.4.0rc3, 2.4.0rc4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2020-26269\n\n## CVE-2026-2648\n\nA heap buffer overflow vulnerability in the PDFium component of Google Chrome (versions prior to 145.0.7632.109) allows a remote attacker to achieve an out-of-bounds memory write by supplying a specially crafted PDF file. This vulnerability could be leveraged to execute arbitrary code within the context of the browser.\n\nAffected products:\n- Chrome (\u003c 145.0.7632.109)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-2648\n\n## CVE-2026-4455\n\nCVE-2026-4455 is a high-severity heap buffer overflow vulnerability in the PDFium component of Google Chrome. A remote attacker could potentially trigger heap corruption by convincing a user to open a specially crafted PDF file. This vulnerability was addressed in the stable channel update released on March 18, 2026.\n\nAffected products:\n- Chrome (\u003c 146.0.7680.153)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-4455",
       "published": "2026-12-01T21:42:38.000Z",
       "labels": [
         "roundup"
@@ -67226,6 +67361,7 @@
         "vulnerability--1e588ea6-cf76-5b41-acea-093b1f1de84c",
         "vulnerability--29b7718f-4403-54bd-8463-e5687cfb3fb5",
         "vulnerability--31267ad0-a60b-56f4-a649-489a942973f8",
+        "vulnerability--3abdf925-ef1c-5efc-b269-d3177ad02147",
         "vulnerability--3ebe59ac-cd64-5547-a5ae-d61487d75c9c",
         "vulnerability--4878c712-5eed-5d3e-ac18-643c34cdd8ec",
         "vulnerability--5aa20129-0088-596d-b77d-d697a7f38a6c",
@@ -67250,15 +67386,15 @@
         },
         {
           "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-4455"
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-6306"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-google-security-updates",
       "x_craftedsignal_event_id": "brief-2026-12-google-security-updates",
-      "x_craftedsignal_revision": 30,
+      "x_craftedsignal_revision": 31,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-google-security-updates/",
-      "x_craftedsignal_activity_at": "2026-12-08T14:12:48.000Z",
+      "x_craftedsignal_activity_at": "2026-12-08T14:18:05.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
@@ -76326,6 +76462,51 @@
       },
       "x_craftedsignal_cvss_max": 9.8,
       "x_craftedsignal_epss_max": 0.00477,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ae3145ed-727f-548c-9332-756cfbbab1be",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T14:15:07.000Z",
+      "modified": "2026-12-08T14:15:07.000Z",
+      "name": "Linux Kernel: Packet subsystem race condition (CVE-2026-68338)",
+      "description": "## Overview\n\nA vulnerability exists in the Linux kernel's net/packet subsystem within the `packet_set_ring()` function (CVE-2026-68338). During ring reconfiguration, a socket is temporarily detached from packet delivery. An unlocked window between clearing the socket state and re-registering the hook allows for a race condition with a `NETDEV_UNREGISTER` event. An attacker can invalidate a device binding while the kernel is in this state, causing the fanout hook to be re-registered using stale information after the associated network device has been removed. This results in a dangling pointer in the kernel's protocol list.\n\n## Impact\n\nThe vulnerability allows an unprivileged local user to trigger a use-after-free condition. Observed consequences include kernel memory disclosure, controllable write primitives within the kernel, and a reproducible host-wide denial of service by triggering a `BUG_ON` state during network configuration.\n\n## Recommendation\n\nUsers should update the Linux kernel to a release that incorporates the fix for CVE-2026-68338. The fix involves explicitly checking for invalidated device bindings (`ifindex == -1`) after re-acquiring the bind lock and preventing hook re-registration if the device has already been detached.\n\n## Source-listed unaffected kernel releases\n\n- CVE-2026-68338: Linux 5.10.265 through 5.10.* is listed as unaffected.\n- CVE-2026-68338: Linux 5.15.216 through 5.15.* is listed as unaffected.\n- CVE-2026-68338: Linux 6.1.183 through 6.1.* is listed as unaffected.\n- CVE-2026-68338: Linux 6.12.101 through 6.12.* is listed as unaffected.\n- CVE-2026-68338: Linux 6.18.42 through 6.18.* is listed as unaffected.\n- CVE-2026-68338: Linux 6.6.148 through 6.6.* is listed as unaffected.\n- CVE-2026-68338: Linux 7.1.6 through 7.1.* is listed as unaffected.\n",
+      "published": "2026-12-08T14:15:07.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a3a37231-7778-5e65-9e46-77e89aedb53d",
+        "vulnerability--1d06d628-3a9b-50b6-b649-ca699e521774"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-linux-kernel-packet-race-cve-2026-68338",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-packet-race-cve-2026-68338/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-68338"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68338"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-linux-kernel-packet-race-cve-2026-68338",
+      "x_craftedsignal_event_id": "brief-2026-12-08-linux-kernel-packet-race-cve-2026-68338",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-packet-race-cve-2026-68338/",
+      "x_craftedsignal_activity_at": "2026-12-08T14:15:07.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_epss_max": 0.00136,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -101771,6 +101952,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--785e59ad-9270-5b50-8785-bdd39e81180d",
+      "name": "Linux kernel (\u003e= 2.6.19)",
+      "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--788e07fd-a826-56e8-89ef-1444f9d698b8",
       "name": "Branded Social Images (\u003c 1.2.3)",
       "vendor": "Acato"
@@ -103804,6 +103992,13 @@
       "id": "software--a3814e40-2c56-5375-b4d7-4928390c5033",
       "name": "Imperia CMS",
       "vendor": "Imperia"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--a3a37231-7778-5e65-9e46-77e89aedb53d",
+      "name": "Linux kernel (3.1 and later)",
+      "vendor": "Linux"
     },
     {
       "type": "software",
@@ -110500,6 +110695,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--1d06d628-3a9b-50b6-b649-ca699e521774",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-68338",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-68338",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68338"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--1d5e8bd9-db7f-50da-a977-e171b737190c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -113022,6 +113233,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-99900",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99900"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--3abdf925-ef1c-5efc-b269-d3177ad02147",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-6306",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-6306",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-6306"
         }
       ]
     },
@@ -121620,6 +121847,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--974521a9-9e83-57fe-a74d-78032b762b68",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-74569",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-74569",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-74569"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--9759dcc5-3a2e-5e47-85d7-df333ce29eaa",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -127918,6 +128161,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-144962",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144962"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--d6e1df11-31b7-5744-b288-6f9d5a51e510",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-74630",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-74630",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-74630"
         }
       ]
     },
