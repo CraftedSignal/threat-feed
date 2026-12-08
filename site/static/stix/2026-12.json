@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--f9778920-1bd5-52c5-9393-68ded70669d8",
+  "id": "bundle--b0f37f39-54a9-5c58-ad78-b4ba7295a1b3",
   "objects": [
     {
       "type": "attack-pattern",
@@ -27952,6 +27952,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--e55b4025-95d8-5dfc-a5d9-eb0ba41d4c25",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f1d9b469-461e-56b9-b987-8b9bf85f0122",
+      "target_ref": "vulnerability--cceaa31a-3540-50b6-b09c-fe552acaf6a6"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--e56e7974-5f2f-597d-8c83-be60820121a2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -30603,6 +30614,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--f91074a2-5c50-5845-beba-1ba243024f0b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f1d9b469-461e-56b9-b987-8b9bf85f0122",
+      "target_ref": "vulnerability--64a95453-f849-50d9-841e-20844016641c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--f91ca38a-2ebd-5a23-b42b-3fc2717b49b9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -32028,6 +32050,52 @@
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_epss_max": 0.01003,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--04b35eef-15d7-5ba7-992d-978c39487fcd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T23:54:15.000Z",
+      "modified": "2026-12-07T23:54:15.000Z",
+      "name": "Text::Minify::XS: Heap buffer overflow in minify function (CVE-2026-136756)",
+      "description": "## Overview\nText::Minify::XS is a Perl library used to remove indentation and trailing whitespace from multi-line text. CVE-2026-136756 is a heap buffer overflow vulnerability affecting Text::Minify::XS versions from 0.3.0 before 0.7.10. The vulnerability occurs in the `minify` function (and its alias `minify_utf8`) when processing malformed UTF-8 byte sequences in a scope where Perl utf8 warnings are disabled. In these instances, the library decodes malformed bytes into replacement characters that require more bytes to encode than were originally read, leading to an output buffer overflow.\n\n## Impact\nSuccessful exploitation can result in heap corruption and application crashes.\n\n## Recommendation\n- Upgrade to Text-Minify-XS version 0.7.10 or later.\n- For deployments that cannot upgrade, verify that input is well-formed UTF-8 before passing it to `minify` or `minify_utf8`.\n\n## Historical Context\nA previous attempt to resolve related issues, CVE-2026-7040, was introduced in version 0.7.8. This fix was incomplete as it only rejected malformed UTF-8 when Perl reported a decoding error, which only occurs when utf8 warnings are enabled.",
+      "published": "2026-12-07T23:54:15.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f1d9b469-461e-56b9-b987-8b9bf85f0122",
+        "vulnerability--64a95453-f849-50d9-841e-20844016641c",
+        "vulnerability--cceaa31a-3540-50b6-b09c-fe552acaf6a6"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-07-text-minify-xs-heap-overflow-cve-2026-136756",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-text-minify-xs-heap-overflow-cve-2026-136756/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-136756"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136756"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-07-text-minify-xs-heap-overflow-cve-2026-136756",
+      "x_craftedsignal_event_id": "brief-2026-12-07-text-minify-xs-heap-overflow-cve-2026-136756",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-text-minify-xs-heap-overflow-cve-2026-136756/",
+      "x_craftedsignal_activity_at": "2026-12-07T23:54:15.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.00362,
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -109776,6 +109844,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--64a95453-f849-50d9-841e-20844016641c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-7040",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-7040",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-7040"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--64ca54d2-cc93-59fc-9c9d-bbfe8eecae63",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -119066,6 +119150,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-141454",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141454"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--cceaa31a-3540-50b6-b09c-fe552acaf6a6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-136756",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-136756",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136756"
         }
       ]
     },
