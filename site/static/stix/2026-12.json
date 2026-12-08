@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--ee5055f1-1417-5b81-89d9-38610d9cc451",
+  "id": "bundle--f3f326d3-2e18-51d4-95c7-27245fb3cb3d",
   "objects": [
     {
       "type": "attack-pattern",
@@ -24058,6 +24058,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--bd7c66f2-1f3a-5080-b451-006d9742da03",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b21cef6e-e31e-529e-853d-c925d4c89a21",
+      "target_ref": "vulnerability--99b7ad12-8280-5784-9723-b846e415369a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--bd939df6-18d0-5b65-a45b-cb800bdfc0d9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -27167,6 +27178,17 @@
       "relationship_type": "has",
       "source_ref": "software--87842896-1df8-52c1-bde4-a3a25ce5fcaf",
       "target_ref": "vulnerability--61ad9206-d22c-5997-94cb-a88dcb80dab9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d74d64d7-0b94-5002-9068-533b259ae36d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--cbfc34f8-ac1e-5e4e-8eae-a3d7000c0fec",
+      "target_ref": "vulnerability--4ae1f593-ff0d-522f-8370-d06986739f60"
     },
     {
       "type": "relationship",
@@ -71239,6 +71261,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--a053768a-5e43-5bac-bec0-ebceaad34979",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T10:11:09.000Z",
+      "modified": "2026-12-08T10:11:09.000Z",
+      "name": "Hitachi JP1/Automatic Job Management System 3 - Manager: Out-of-bounds write (CVE-2026-115665)",
+      "description": "## Overview\nHitachi JP1/Automatic Job Management System 3 - Manager contains an out-of-bounds write vulnerability (CVE-2026-115665). This flaw is reachable via a network vector with low attack complexity and does not require authentication or user interaction. The vulnerability has a CVSS v3.1 base score of 8.6, reflecting its potential for significant integrity impact.\n\n## Impact\nSuccessful exploitation may result in arbitrary memory modification, potentially leading to system instability or further unauthorized actions on affected manager instances. The impact is categorized by CVSS as having high integrity impact with low confidentiality and availability impact.\n\n## Recommendation\nAdministrators should identify all instances of JP1/Automatic Job Management System 3 - Manager within the 11-50 version range and prioritize verifying the current version against vendor guidance. As of the current advisory, precise remediation steps for all affected branches remain under review; ensure that monitoring for unusual administrative activity or service process crashes is enabled to detect potential exploitation attempts.",
+      "published": "2026-12-08T10:11:09.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--b21cef6e-e31e-529e-853d-c925d4c89a21",
+        "vulnerability--99b7ad12-8280-5784-9723-b846e415369a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-hitachi-jp1-ajms3-oob-write-cve-2026-115665",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hitachi-jp1-ajms3-oob-write-cve-2026-115665/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-115665"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115665"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-hitachi-jp1-ajms3-oob-write-cve-2026-115665",
+      "x_craftedsignal_event_id": "brief-2026-12-08-hitachi-jp1-ajms3-oob-write-cve-2026-115665",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hitachi-jp1-ajms3-oob-write-cve-2026-115665/",
+      "x_craftedsignal_activity_at": "2026-12-08T10:11:09.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.6,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--a0c60078-52ce-57f6-9ef5-6447642b0258",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T14:19:36.000Z",
@@ -93047,6 +93113,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--fa247599-f552-56d4-97f1-e17402629e59",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T10:12:24.000Z",
+      "modified": "2026-12-08T10:12:24.000Z",
+      "name": "Castos Seriously Simple Podcasting: PHP Local File Inclusion vulnerability (CVE-2026-144158)",
+      "description": "## Overview\n\nThe Castos Seriously Simple Podcasting plugin for WordPress contains an Improper Control of Filename for Include/Require Statement in PHP Program vulnerability (CVE-2026-144158), which allows PHP Local File Inclusion. This vulnerability affects versions of the plugin before 3.18.0.\n\n## Impact\n\nThe vulnerability is assigned a CVSS v3.1 base score of 8.8 (High) and a vector of CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H. It requires low privileges to exploit.\n\n## Recommendation\n\nUpgrade the Seriously Simple Podcasting plugin for WordPress to version 3.18.0 or later to remediate the vulnerability.",
+      "published": "2026-12-08T10:12:24.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--cbfc34f8-ac1e-5e4e-8eae-a3d7000c0fec",
+        "vulnerability--4ae1f593-ff0d-522f-8370-d06986739f60"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-seriously-simple-podcasting-lfi-cve-2026-144158",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-seriously-simple-podcasting-lfi-cve-2026-144158/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144158"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144158"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-seriously-simple-podcasting-lfi-cve-2026-144158",
+      "x_craftedsignal_event_id": "brief-2026-12-08-seriously-simple-podcasting-lfi-cve-2026-144158",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-seriously-simple-podcasting-lfi-cve-2026-144158/",
+      "x_craftedsignal_activity_at": "2026-12-08T10:12:24.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--fa2ffc1c-434f-5d46-8137-d1db37104c3b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T22:41:10.000Z",
@@ -102315,6 +102425,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--b21cef6e-e31e-529e-853d-c925d4c89a21",
+      "name": "JP1/Automatic Job Management System 3 - Manager (11-50 through \u003c 13-50-32)",
+      "vendor": "Hitachi"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--b251b706-3971-538f-9d16-d2e6f9ed89e1",
       "name": "undici (7.0.0-7.30.3)",
       "vendor": "Undici"
@@ -103424,6 +103541,13 @@
       "id": "software--cab5e2a6-b422-550d-ad72-e4aba1c0490b",
       "name": "Linux kernel (\u003e= 6.2, \u003c 6.6.148)",
       "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--cbfc34f8-ac1e-5e4e-8eae-a3d7000c0fec",
+      "name": "Seriously Simple Podcasting (\u003c 3.18.0)",
+      "vendor": "Castos"
     },
     {
       "type": "software",
@@ -112230,6 +112354,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--4ae1f593-ff0d-522f-8370-d06986739f60",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-144158",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-144158",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144158"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--4ae68079-cc20-55f9-a9f2-71d63f3dabfd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -119184,6 +119324,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-134494",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134494"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--99b7ad12-8280-5784-9723-b846e415369a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-115665",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-115665",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115665"
         }
       ]
     },
