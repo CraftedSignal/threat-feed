@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 33
-activity_at: "2026-12-08T18:37:39Z"
+revision: 34
+activity_at: "2026-12-08T19:05:40Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -417,6 +417,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-70906
+  - revision: 34
+    at: "2026-12-08T19:05:40Z"
+    checksum: sha256:a0029b96837f5a08793abe5767e63ff7e0c00025abb0b36e2c1e2556fe6e889f
+    summary: added CVE-2026-70906
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-70906
 title: Oracle Security Updates - December 2026
@@ -1212,6 +1221,7 @@ cves:
     epss: 0.00415
     kev_status: "false"
   - id: CVE-2026-70906
+    product: JDK (25.0.4, 26.0.2)
     cvss: 7.5
     epss: 0.00453
     kev_status: "false"
@@ -1251,7 +1261,7 @@ updates:
 
 ## Overview
 
-This roundup covers 93 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iSupport.
+This roundup covers 94 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iSupport.
 
 ## Summary
 
@@ -1350,6 +1360,7 @@ This roundup covers 93 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-83409](#cve-2026-83409) | Access Manager (12.2.1.4.0, 14.1.2.0.0) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83409) (authoritative) |
 | [CVE-2026-101825](#cve-2026-101825) | Oracle E-Business Suite (HCM Common Architecture: 12.2.3-12.2.15) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101825) (authoritative) |
 | [CVE-2026-101672](#cve-2026-101672) | E-Business Suite (12.2.3-12.2.15) | High | 8.1 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101672) (authoritative) |
+| [CVE-2026-70906](#cve-2026-70906) | JDK (25.0.4, 26.0.2) | High | 7.5 | 0.45% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70906) (authoritative) |
 
 
 ## By product
@@ -2134,3 +2145,13 @@ Affected products:
 - E-Business Suite (12.2.3-12.2.15)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101672
+
+## CVE-2026-70906
+
+Oracle Java SE 2D component is vulnerable to a network-based denial-of-service attack. An unauthenticated attacker can trigger a repeatable crash or hang in the Java runtime environment by supplying malicious data to specific 2D APIs, such as through a web service or via untrusted applets/Web Start applications running in a sandboxed environment.
+
+Affected products:
+- JDK (25.0.4, 26.0.2)
+- JRE (25.0.4, 26.0.2)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-70906

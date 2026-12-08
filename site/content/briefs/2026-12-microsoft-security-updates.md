@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 23
-activity_at: "2026-12-08T18:37:39Z"
+revision: 24
+activity_at: "2026-12-08T19:05:40Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -283,6 +283,16 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-100214
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-102226
+  - revision: 24
+    at: "2026-12-08T19:05:40Z"
+    checksum: sha256:e69253cf5d1e5161a0c5a9a8ac53a3de1b472b9815f0c1b0a899279f92391b57
+    summary: added CVE-2026-100214, CVE-2026-102226
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-100214
       - https://nvd.nist.gov/vuln/detail/CVE-2026-102226
@@ -610,6 +620,7 @@ cves:
     epss: 0.02072
     kev_status: "false"
   - id: CVE-2026-102226
+    product: Dynamics NAV (2018)
     cvss: 8.8
     epss: 0.01039
     kev_status: "false"
@@ -637,7 +648,7 @@ updates:
 
 ## Overview
 
-This roundup covers 27 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure DevOps CLI, Azure Portal, Configuration Manager, Copilot, Dynamics NAV, Exchange Server, Hyper-V, Mono, Profile Data Roaming Service, Remote Desktop Client, Visual Studio Code, Windows, Windows Maps, Windows Subsystem for Linux.
+This roundup covers 28 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure DevOps CLI, Azure Portal, Configuration Manager, Copilot, Dynamics NAV, Exchange Server, Hyper-V, Mono, Profile Data Roaming Service, Remote Desktop Client, Visual Studio Code, Windows, Windows Maps, Windows Subsystem for Linux.
 
 ## Summary
 
@@ -670,12 +681,13 @@ This roundup covers 27 Microsoft security vulnerabilities. CVSS base scores rang
 | [CVE-2026-105730](#cve-2026-105730) | Windows Subsystem for Linux | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-105730) (authoritative) |
 | [CVE-2026-109458](#cve-2026-109458) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109458) (authoritative) |
 | [CVE-2026-100214](#cve-2026-100214) | Dynamics NAV (2017, 2018) | High | 8.8 | 2.07% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-100214) (authoritative) |
+| [CVE-2026-102226](#cve-2026-102226) | Dynamics NAV (2018) | High | 8.8 | 1.04% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-102226) (authoritative) |
 
 
 ## By product
 
 - **.NET Core**: [CVE-2021-24112](#cve-2021-24112), [CVE-2019-1301](#cve-2019-1301), [CVE-2020-1108](#cve-2020-1108)
-- **Dynamics NAV**: [CVE-2026-105727](#cve-2026-105727), [CVE-2026-100214](#cve-2026-100214)
+- **Dynamics NAV**: [CVE-2026-105727](#cve-2026-105727), [CVE-2026-100214](#cve-2026-100214), [CVE-2026-102226](#cve-2026-102226)
 - **Exchange Server**: [CVE-2020-17141](#cve-2020-17141), [CVE-2026-70571](#cve-2026-70571), [CVE-2026-77910](#cve-2026-77910)
 - **Visual Studio Code**: [CVE-2026-102232](#cve-2026-102232), [CVE-2026-69370](#cve-2026-69370)
 
@@ -954,3 +966,12 @@ Affected products:
 - Dynamics NAV (2017, 2018)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-100214
+
+## CVE-2026-102226
+
+CVE-2026-102226 is a path traversal vulnerability in Microsoft Dynamics NAV 2018 that allows an authorized attacker to escalate privileges. The vulnerability occurs due to improper limitation of pathnames to a restricted directory.
+
+Affected products:
+- Dynamics NAV (2018)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-102226

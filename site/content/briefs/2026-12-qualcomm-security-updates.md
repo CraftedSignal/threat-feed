@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-qualcomm-security-updates
 event_id: brief-2026-12-qualcomm-security-updates
-revision: 2
-activity_at: "2026-12-08T18:33:11Z"
+revision: 3
+activity_at: "2026-12-08T19:05:40Z"
 revision_history:
   - revision: 2
     at: "2026-12-08T18:33:11Z"
@@ -15,6 +15,17 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-79998
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-80002
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-80004
+  - revision: 3
+    at: "2026-12-08T19:05:40Z"
+    checksum: sha256:66ecbfab03bd668940c23b6612c590a55c3e24076a31c05baf68fe5bdc09670f
+    summary: added CVE-2026-79998, CVE-2026-80002, CVE-2026-80004
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-79998
       - https://nvd.nist.gov/vuln/detail/CVE-2026-80002
@@ -173,6 +184,7 @@ cves:
     cvss: 7.8
     kev_status: "false"
   - id: CVE-2026-80004
+    product: KGSL driver
     cvss: 7.8
     kev_status: "false"
 references:
@@ -199,7 +211,7 @@ updates:
 
 ## Overview
 
-This roundup covers 18 Qualcomm security vulnerabilities. All have a CVSS base score of 7.8. None are reported as actively exploited at the time of release. The issues affect Camera Driver, FastRPC, LTM configuration, PMIC driver, Powerline communication hardware, Qualcomm DSP Firmware, Qualcomm GPU Driver, Qualcomm Processor, Qualcomm Product, Qualcomm Snapdragon, Qualcomm Trusted Execution Environment, Qualcomm Wireless Chipsets, Qualcomm products, TrustZone, Wi-Fi chips, Wi-Fi chipsets, WiFi beacon.
+This roundup covers 19 Qualcomm security vulnerabilities. All have a CVSS base score of 7.8. None are reported as actively exploited at the time of release. The issues affect Camera Driver, FastRPC, KGSL driver, LTM configuration, PMIC driver, Powerline communication hardware, Qualcomm DSP Firmware, Qualcomm GPU Driver, Qualcomm Processor, Qualcomm Product, Qualcomm Snapdragon, Qualcomm Trusted Execution Environment, Qualcomm Wireless Chipsets, Qualcomm products, TrustZone, Wi-Fi chips, Wi-Fi chipsets, WiFi beacon.
 
 ## Summary
 
@@ -223,6 +235,7 @@ This roundup covers 18 Qualcomm security vulnerabilities. All have a CVSS base s
 | [CVE-2026-79997](#cve-2026-79997) | FastRPC |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-79997) (authoritative) |
 | [CVE-2026-79998](#cve-2026-79998) | Qualcomm Snapdragon | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-79998) (authoritative) |
 | [CVE-2026-80002](#cve-2026-80002) | Qualcomm GPU Driver | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-80002) (authoritative) |
+| [CVE-2026-80004](#cve-2026-80004) | KGSL driver | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-80004) (authoritative) |
 
 
 ## By product
@@ -394,3 +407,12 @@ Affected products:
 - Qualcomm GPU Driver
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-80002
+
+## CVE-2026-80004
+
+The Qualcomm KGSL (Kernel Graphics Support Layer) driver is susceptible to a memory corruption vulnerability while processing operations, which may allow a local attacker to achieve privilege escalation or cause a denial of service on affected devices.
+
+Affected products:
+- KGSL driver
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-80004
