@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--81a742d7-9fe6-5993-b9f2-0417e02f16b8",
+  "id": "bundle--69a9f0a2-32c9-5cbf-b39d-fa3bcded7dce",
   "objects": [
     {
       "type": "attack-pattern",
@@ -4893,6 +4893,17 @@
       "relationship_type": "has",
       "source_ref": "software--47e7240b-daba-537d-95c1-ebd8a5c119ae",
       "target_ref": "vulnerability--d8832dfb-be45-5b45-bee1-8ac2e117c326"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1928d3f0-52e2-515f-9e0d-132ce4568f34",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d4379f61-9641-55c5-81e6-0fc0fbcc55b3",
+      "target_ref": "vulnerability--5ab188d7-074e-5303-ae9f-d5eef91f89fc"
     },
     {
       "type": "relationship",
@@ -65794,6 +65805,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--74c36bb1-1365-5acd-933a-a82399107a54",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T18:41:39.000Z",
+      "modified": "2026-12-08T18:41:39.000Z",
+      "name": "GFI HelpDesk SQL injection (CVE-2026-127224)",
+      "description": "## Overview\nGFI HelpDesk prior to 4.99.13 contains an SQL injection vulnerability in the archiver export feature. The vulnerability is located in the `Controller_Manager.ExportAll()` method, which improperly sanitizes input from the `itemid[]` array. An authenticated user with administrator privileges can supply crafted `itemid[]` values to `/admin/index.php?/archiver/Manager/ExportAll`, causing `GetWhere()` to concatenate the input into an `IN()` clause without sanitization or parameterization. Subsequent execution via `DumpTables()` allows the attacker to execute arbitrary SQL queries against ticket-related tables, leading to potential data read or modification.\n\n## Impact\nSuccessful exploitation allows an authenticated administrator to execute arbitrary SQL queries against the underlying database, leading to potential unauthorized data modification or exfiltration.\n\n## Recommendation\nUpgrade GFI HelpDesk to version 4.99.13 or later to remediate this vulnerability. Restrict administrative access to the GFI HelpDesk management interface to trusted personnel only to mitigate the risk of exploitation by compromised administrator accounts.",
+      "published": "2026-12-08T18:41:39.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--d4379f61-9641-55c5-81e6-0fc0fbcc55b3",
+        "vulnerability--5ab188d7-074e-5303-ae9f-d5eef91f89fc"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-gfi-helpdesk-sql-injection-cve-2026-127224",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-gfi-helpdesk-sql-injection-cve-2026-127224/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127224"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127224"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-gfi-helpdesk-sql-injection-cve-2026-127224",
+      "x_craftedsignal_event_id": "brief-2026-12-08-gfi-helpdesk-sql-injection-cve-2026-127224",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-gfi-helpdesk-sql-injection-cve-2026-127224/",
+      "x_craftedsignal_activity_at": "2026-12-08T18:41:39.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.0059,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--74d8e5a7-acd0-597a-9bdc-c7fb3ac982c9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-08T18:30:07.000Z",
@@ -113774,6 +113830,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--d4379f61-9641-55c5-81e6-0fc0fbcc55b3",
+      "name": "HelpDesk (\u003c 4.99.13)",
+      "vendor": "GFI USA, LLC"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--d44b2a35-e861-5bc8-8dc4-0e9a15f91af9",
       "name": "Apache Camel (4.23.0 before 4.24.0)",
       "vendor": "Apache"
@@ -124778,6 +124841,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-58950",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58950"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--5ab188d7-074e-5303-ae9f-d5eef91f89fc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-127224",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-127224",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127224"
         }
       ]
     },
