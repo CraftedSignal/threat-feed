@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--ede2854d-4a6d-5db6-bffd-62ca71f06b0c",
+  "id": "bundle--159165ac-df4c-5ac2-aef0-db36b40dfd6b",
   "objects": [
     {
       "type": "attack-pattern",
@@ -98882,29 +98882,50 @@
       "id": "report--f7f7af32-3ea2-54df-95ca-9eade07b8e4c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T19:27:25.000Z",
-      "modified": "2026-12-08T16:22:36.000Z",
+      "modified": "2026-12-08T16:24:54.000Z",
       "name": "Mozilla Security Updates - December 2026",
-      "description": "## Overview\n\nThis roundup covers 13 Mozilla security vulnerabilities. CVSS base scores range from 8.1 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-135564](#cve-2026-135564) | Firefox (\u003c 161) | High | 8.8 | 0.71% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135564) (authoritative) |\n| [CVE-2026-135573](#cve-2026-135573) | Firefox (\u003c 161) | High | 8.1 | 0.67% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135573) (authoritative) |\n| [CVE-2026-135609](#cve-2026-135609) | Firefox (\u003c 161) | High | 8.2 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135609) (authoritative) |\n| [CVE-2026-135613](#cve-2026-135613) | Firefox ESR (\u003c 153.8) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135613) (authoritative) |\n| [CVE-2026-135612](#cve-2026-135612) | Firefox ESR (\u003c 153.8) | High | 8.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135612) (authoritative) |\n| [CVE-2026-135599](#cve-2026-135599) | n/a | Critical | 9.6 | 0.56% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135599) (authoritative) |\n| [CVE-2026-147027](#cve-2026-147027) | Firefox (\u003c 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147027) (authoritative) |\n| [CVE-2026-147030](#cve-2026-147030) | Firefox (\u003c 162) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147030) (authoritative) |\n| [CVE-2026-147032](#cve-2026-147032) | Firefox (\u003c 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147032) (authoritative) |\n| [CVE-2026-147033](#cve-2026-147033) | Firefox (\u003c 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147033) (authoritative) |\n| [CVE-2026-147036](#cve-2026-147036) | Firefox (\u003c 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147036) (authoritative) |\n| [CVE-2026-147038](#cve-2026-147038) | Firefox (\u003c 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147038) (authoritative) |\n| [CVE-2026-147039](#cve-2026-147039) | Firefox (\u003c 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147039) (authoritative) |\n\n\n## By product\n\n- **Firefox**: [CVE-2026-135564](#cve-2026-135564), [CVE-2026-135573](#cve-2026-135573), [CVE-2026-135609](#cve-2026-135609), [CVE-2026-147027](#cve-2026-147027), [CVE-2026-147030](#cve-2026-147030), [CVE-2026-147032](#cve-2026-147032), [CVE-2026-147033](#cve-2026-147033), [CVE-2026-147036](#cve-2026-147036), [CVE-2026-147038](#cve-2026-147038), [CVE-2026-147039](#cve-2026-147039)\n- **Firefox ESR**: [CVE-2026-135613](#cve-2026-135613), [CVE-2026-135612](#cve-2026-135612)\n\n## Recommendation\n\nReview affected products and apply Mozilla's December 2026 security updates.\n\n## CVE-2026-135564\n\nCVE-2026-135564 describes a mitigation bypass vulnerability within the Machine Learning: Frontend component of Firefox and Thunderbird, addressed in version 161.\n\nAffected products:\n- Firefox (\u003c 161)\n- Thunderbird (\u003c 161)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135564\n\n## CVE-2026-135573\n\nA mitigation bypass vulnerability exists in the DOM Security component of Mozilla Firefox and Thunderbird, potentially allowing attackers to circumvent security controls. The issue was addressed in Firefox 161, Firefox ESR 153.8, Thunderbird 161, and Thunderbird 153.8.\n\nAffected products:\n- Firefox (\u003c 161)\n- Firefox ESR (\u003c 153.8)\n- Thunderbird (\u003c 161)\n- Thunderbird (\u003c 153.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135573\n\n## CVE-2026-135609\n\nA frame poisoning vulnerability exists in the DOM implementation of Mozilla Firefox and Thunderbird, potentially allowing for cross-site scripting or other DOM-based manipulation. The issue was addressed in Firefox 161, Firefox ESR 153.8, Thunderbird 161, and Thunderbird 153.8.\n\nAffected products:\n- Firefox (\u003c 161)\n- Firefox ESR (\u003c 153.8)\n- Thunderbird (\u003c 161)\n- Thunderbird (\u003c 153.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135609\n\n## CVE-2026-135613\n\nA mitigation bypass vulnerability exists within the WebExtensions component of Mozilla Firefox ESR and Thunderbird, potentially allowing for security control circumvention. The vulnerability was addressed in versions 153.8.\n\nAffected products:\n- Firefox ESR (\u003c 153.8)\n- Thunderbird (\u003c 153.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135613\n\n## CVE-2026-135612\n\nA privilege escalation vulnerability exists in the Messaging System component of Mozilla Firefox ESR and Thunderbird, potentially allowing a local attacker to elevate privileges. The issue was addressed in versions 153.8.\n\nAffected products:\n- Firefox ESR (\u003c 153.8)\n- Thunderbird (\u003c 153.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135612\n\n## CVE-2026-135599\n\nA use-after-free vulnerability exists in the Widget: Gtk component of Mozilla Firefox and Thunderbird versions prior to 161, which could allow a remote attacker to trigger a sandbox escape.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135599\n\n## CVE-2026-147027\n\nA use-after-free vulnerability exists in the SVG component of Mozilla Firefox, which could potentially allow for arbitrary code execution or memory corruption if triggered by a malicious SVG document.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147027\n\n## CVE-2026-147030\n\nA use-after-free vulnerability in the Networking: Cache component of Mozilla Firefox allows for a sandbox escape. Successful exploitation could allow an attacker to escalate privileges or bypass security controls within the browser's sandbox environment.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147030\n\n## CVE-2026-147032\n\nA use-after-free vulnerability exists within the SVG component of Mozilla Firefox. The vulnerability could potentially allow for arbitrary code execution if successfully exploited. This has been addressed in Firefox 162, Firefox ESR 115.47, and Firefox ESR 153.9.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147032\n\n## CVE-2026-147033\n\nA use-after-free vulnerability exists within the JavaScript engine component of the Firefox web browser. Successful exploitation could allow an attacker to execute arbitrary code or cause a crash by triggering memory corruption in the browser's JavaScript execution environment.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147033\n\n## CVE-2026-147036\n\nA use-after-free vulnerability exists in the CSS Parsing and Computation component of Mozilla Firefox. An attacker could potentially leverage this vulnerability to trigger memory corruption and achieve arbitrary code execution via a specially crafted website.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147036\n\n## CVE-2026-147038\n\nCVE-2026-147038 is a use-after-free vulnerability in the Layout component of the Firefox browser. An attacker could potentially leverage this memory safety issue to trigger a crash or achieve remote code execution. The vulnerability has been addressed in Firefox version 162, Firefox ESR 115.47, and Firefox ESR 153.9.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147038\n\n## CVE-2026-147039\n\nA use-after-free vulnerability exists within the DOM: Service Workers component of the Mozilla Firefox browser. An attacker could potentially exploit this memory corruption flaw to achieve arbitrary code execution or cause a crash. The issue was addressed in Firefox version 162 and specific ESR versions.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147039",
+      "description": "## Overview\n\nThis roundup covers 34 Mozilla security vulnerabilities. CVSS base scores range from 8.1 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-135564](#cve-2026-135564) | Firefox (\u003c 161) | High | 8.8 | 0.71% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135564) (authoritative) |\n| [CVE-2026-135573](#cve-2026-135573) | Firefox (\u003c 161) | High | 8.1 | 0.67% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135573) (authoritative) |\n| [CVE-2026-135609](#cve-2026-135609) | Firefox (\u003c 161) | High | 8.2 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135609) (authoritative) |\n| [CVE-2026-135613](#cve-2026-135613) | Firefox ESR (\u003c 153.8) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135613) (authoritative) |\n| [CVE-2026-135612](#cve-2026-135612) | Firefox ESR (\u003c 153.8) | High | 8.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135612) (authoritative) |\n| [CVE-2026-135599](#cve-2026-135599) | n/a | Critical | 9.6 | 0.56% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135599) (authoritative) |\n| [CVE-2026-147027](#cve-2026-147027) | Firefox (\u003c 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147027) (authoritative) |\n| [CVE-2026-147030](#cve-2026-147030) | Firefox (\u003c 162) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147030) (authoritative) |\n| [CVE-2026-147032](#cve-2026-147032) | Firefox (\u003c 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147032) (authoritative) |\n| [CVE-2026-147033](#cve-2026-147033) | Firefox (\u003c 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147033) (authoritative) |\n| [CVE-2026-147036](#cve-2026-147036) | Firefox (\u003c 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147036) (authoritative) |\n| [CVE-2026-147038](#cve-2026-147038) | Firefox (\u003c 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147038) (authoritative) |\n| [CVE-2026-147039](#cve-2026-147039) | Firefox (\u003c 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147039) (authoritative) |\n| [CVE-2026-147040](#cve-2026-147040) | Firefox (\u003c 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147040) (authoritative) |\n| [CVE-2026-147048](#cve-2026-147048) | Firefox (\u003c 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147048) (authoritative) |\n| [CVE-2026-147051](#cve-2026-147051) | Firefox (\u003c 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147051) (authoritative) |\n| [CVE-2026-147053](#cve-2026-147053) | Firefox (\u003c 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147053) (authoritative) |\n| [CVE-2026-147054](#cve-2026-147054) | Firefox (\u003c 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147054) (authoritative) |\n| [CVE-2026-147056](#cve-2026-147056) | Firefox (\u003c 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147056) (authoritative) |\n| [CVE-2026-147060](#cve-2026-147060) | Firefox (\u003c 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147060) (authoritative) |\n| [CVE-2026-147065](#cve-2026-147065) | Firefox (\u003c 162) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147065) (authoritative) |\n| [CVE-2026-147066](#cve-2026-147066) | Firefox (\u003c 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147066) (authoritative) |\n| [CVE-2026-147067](#cve-2026-147067) | Firefox (\u003c 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147067) (authoritative) |\n| [CVE-2026-147068](#cve-2026-147068) | Firefox (\u003c 162) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147068) (authoritative) |\n| [CVE-2026-147069](#cve-2026-147069) | Firefox (\u003c 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147069) (authoritative) |\n| [CVE-2026-147070](#cve-2026-147070) | Firefox (\u003c 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147070) (authoritative) |\n| [CVE-2026-147071](#cve-2026-147071) | Firefox (\u003c 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147071) (authoritative) |\n| [CVE-2026-147072](#cve-2026-147072) | Firefox (\u003c 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147072) (authoritative) |\n| [CVE-2026-147074](#cve-2026-147074) | Firefox (\u003c 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147074) (authoritative) |\n| [CVE-2026-147076](#cve-2026-147076) | Firefox (\u003c 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147076) (authoritative) |\n| [CVE-2026-147078](#cve-2026-147078) | Firefox (\u003c 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147078) (authoritative) |\n| [CVE-2026-147079](#cve-2026-147079) | Firefox (\u003c 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147079) (authoritative) |\n| [CVE-2026-147080](#cve-2026-147080) | Firefox (\u003c 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147080) (authoritative) |\n| [CVE-2026-147083](#cve-2026-147083) | Firefox (\u003c 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147083) (authoritative) |\n\n\n## By product\n\n- **Firefox**: [CVE-2026-135564](#cve-2026-135564), [CVE-2026-135573](#cve-2026-135573), [CVE-2026-135609](#cve-2026-135609), [CVE-2026-147027](#cve-2026-147027), [CVE-2026-147030](#cve-2026-147030), [CVE-2026-147032](#cve-2026-147032), [CVE-2026-147033](#cve-2026-147033), [CVE-2026-147036](#cve-2026-147036), [CVE-2026-147038](#cve-2026-147038), [CVE-2026-147039](#cve-2026-147039), [CVE-2026-147040](#cve-2026-147040), [CVE-2026-147048](#cve-2026-147048), [CVE-2026-147051](#cve-2026-147051), [CVE-2026-147053](#cve-2026-147053), [CVE-2026-147054](#cve-2026-147054), [CVE-2026-147056](#cve-2026-147056), [CVE-2026-147060](#cve-2026-147060), [CVE-2026-147065](#cve-2026-147065), [CVE-2026-147066](#cve-2026-147066), [CVE-2026-147067](#cve-2026-147067), [CVE-2026-147068](#cve-2026-147068), [CVE-2026-147069](#cve-2026-147069), [CVE-2026-147070](#cve-2026-147070), [CVE-2026-147071](#cve-2026-147071), [CVE-2026-147072](#cve-2026-147072), [CVE-2026-147074](#cve-2026-147074), [CVE-2026-147076](#cve-2026-147076), [CVE-2026-147078](#cve-2026-147078), [CVE-2026-147079](#cve-2026-147079), [CVE-2026-147080](#cve-2026-147080), [CVE-2026-147083](#cve-2026-147083)\n- **Firefox ESR**: [CVE-2026-135613](#cve-2026-135613), [CVE-2026-135612](#cve-2026-135612)\n\n## Recommendation\n\nReview affected products and apply Mozilla's December 2026 security updates.\n\n## CVE-2026-135564\n\nCVE-2026-135564 describes a mitigation bypass vulnerability within the Machine Learning: Frontend component of Firefox and Thunderbird, addressed in version 161.\n\nAffected products:\n- Firefox (\u003c 161)\n- Thunderbird (\u003c 161)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135564\n\n## CVE-2026-135573\n\nA mitigation bypass vulnerability exists in the DOM Security component of Mozilla Firefox and Thunderbird, potentially allowing attackers to circumvent security controls. The issue was addressed in Firefox 161, Firefox ESR 153.8, Thunderbird 161, and Thunderbird 153.8.\n\nAffected products:\n- Firefox (\u003c 161)\n- Firefox ESR (\u003c 153.8)\n- Thunderbird (\u003c 161)\n- Thunderbird (\u003c 153.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135573\n\n## CVE-2026-135609\n\nA frame poisoning vulnerability exists in the DOM implementation of Mozilla Firefox and Thunderbird, potentially allowing for cross-site scripting or other DOM-based manipulation. The issue was addressed in Firefox 161, Firefox ESR 153.8, Thunderbird 161, and Thunderbird 153.8.\n\nAffected products:\n- Firefox (\u003c 161)\n- Firefox ESR (\u003c 153.8)\n- Thunderbird (\u003c 161)\n- Thunderbird (\u003c 153.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135609\n\n## CVE-2026-135613\n\nA mitigation bypass vulnerability exists within the WebExtensions component of Mozilla Firefox ESR and Thunderbird, potentially allowing for security control circumvention. The vulnerability was addressed in versions 153.8.\n\nAffected products:\n- Firefox ESR (\u003c 153.8)\n- Thunderbird (\u003c 153.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135613\n\n## CVE-2026-135612\n\nA privilege escalation vulnerability exists in the Messaging System component of Mozilla Firefox ESR and Thunderbird, potentially allowing a local attacker to elevate privileges. The issue was addressed in versions 153.8.\n\nAffected products:\n- Firefox ESR (\u003c 153.8)\n- Thunderbird (\u003c 153.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135612\n\n## CVE-2026-135599\n\nA use-after-free vulnerability exists in the Widget: Gtk component of Mozilla Firefox and Thunderbird versions prior to 161, which could allow a remote attacker to trigger a sandbox escape.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135599\n\n## CVE-2026-147027\n\nA use-after-free vulnerability exists in the SVG component of Mozilla Firefox, which could potentially allow for arbitrary code execution or memory corruption if triggered by a malicious SVG document.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147027\n\n## CVE-2026-147030\n\nA use-after-free vulnerability in the Networking: Cache component of Mozilla Firefox allows for a sandbox escape. Successful exploitation could allow an attacker to escalate privileges or bypass security controls within the browser's sandbox environment.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147030\n\n## CVE-2026-147032\n\nA use-after-free vulnerability exists within the SVG component of Mozilla Firefox. The vulnerability could potentially allow for arbitrary code execution if successfully exploited. This has been addressed in Firefox 162, Firefox ESR 115.47, and Firefox ESR 153.9.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147032\n\n## CVE-2026-147033\n\nA use-after-free vulnerability exists within the JavaScript engine component of the Firefox web browser. Successful exploitation could allow an attacker to execute arbitrary code or cause a crash by triggering memory corruption in the browser's JavaScript execution environment.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147033\n\n## CVE-2026-147036\n\nA use-after-free vulnerability exists in the CSS Parsing and Computation component of Mozilla Firefox. An attacker could potentially leverage this vulnerability to trigger memory corruption and achieve arbitrary code execution via a specially crafted website.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147036\n\n## CVE-2026-147038\n\nCVE-2026-147038 is a use-after-free vulnerability in the Layout component of the Firefox browser. An attacker could potentially leverage this memory safety issue to trigger a crash or achieve remote code execution. The vulnerability has been addressed in Firefox version 162, Firefox ESR 115.47, and Firefox ESR 153.9.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147038\n\n## CVE-2026-147039\n\nA use-after-free vulnerability exists within the DOM: Service Workers component of the Mozilla Firefox browser. An attacker could potentially exploit this memory corruption flaw to achieve arbitrary code execution or cause a crash. The issue was addressed in Firefox version 162 and specific ESR versions.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147039\n\n## CVE-2026-147040\n\nA use-after-free vulnerability exists in the CSS Parsing and Computation component of Mozilla Firefox, which could potentially allow an attacker to execute arbitrary code or crash the browser if a user is enticed to process a specially crafted CSS file or visit a malicious webpage.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147040\n\n## CVE-2026-147048\n\nA use-after-free vulnerability exists within the Layout: Grid component of Mozilla Firefox. An attacker could potentially leverage this memory safety issue to execute arbitrary code or cause a crash by enticing a user to view a specially crafted web page. The vulnerability was addressed in Firefox version 162 and specific ESR releases.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147048\n\n## CVE-2026-147051\n\nA use-after-free vulnerability exists in the DOM Navigation component of the Mozilla Firefox browser. Successful exploitation of this flaw could allow an attacker to trigger memory corruption, potentially leading to arbitrary code execution within the context of the application.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147051\n\n## CVE-2026-147053\n\nA use-after-free vulnerability exists in the XSLT component of Mozilla Firefox, which could potentially allow an attacker to execute arbitrary code or cause a crash by triggering memory corruption during XSLT processing.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147053\n\n## CVE-2026-147054\n\nA privilege escalation vulnerability exists within the Networking component of Mozilla Firefox. The flaw allows an attacker to elevate privileges within the context of the browser. The vulnerability was remediated in Firefox 162 and specific Firefox ESR versions.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147054\n\n## CVE-2026-147056\n\nA use-after-free vulnerability exists in the layout component responsible for handling images, video, and HTML frames within the Firefox browser. An attacker could potentially leverage this flaw to trigger a crash or achieve remote code execution by enticing a user to view a specially crafted web page.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147056\n\n## CVE-2026-147060\n\nA use-after-free vulnerability exists within the Graphics: WebRender component of the Mozilla Firefox browser. Successful exploitation could allow a remote attacker to trigger memory corruption, potentially leading to arbitrary code execution or a crash of the application.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147060\n\n## CVE-2026-147065\n\nA use-after-free vulnerability exists in the Places component of Mozilla Firefox, which could allow an attacker to escape the browser sandbox. Successful exploitation may lead to arbitrary code execution outside the sandbox context.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147065\n\n## CVE-2026-147066\n\nA use-after-free vulnerability exists in the DOM: Core \u0026 HTML component of Mozilla Firefox, which could potentially allow an attacker to execute arbitrary code or cause a crash by triggering a memory corruption error. The vulnerability was addressed in Firefox version 162 and Firefox ESR version 153.9.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147066\n\n## CVE-2026-147067\n\nA use-after-free vulnerability exists in the JavaScript Garbage Collection (GC) component of Mozilla Firefox, which could potentially be leveraged for code execution. The issue was addressed in Firefox version 162 and Firefox ESR version 153.9.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147067\n\n## CVE-2026-147068\n\nA use-after-free vulnerability exists in the IPC component of Mozilla Firefox, which can be leveraged by an attacker to achieve a sandbox escape. This vulnerability affects Firefox versions prior to 162 and Firefox ESR versions prior to 153.9.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147068\n\n## CVE-2026-147069\n\nA use-after-free vulnerability exists within the Layout component of Mozilla Firefox. An attacker could exploit this vulnerability to trigger memory corruption, potentially leading to remote code execution within the context of the browser.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147069\n\n## CVE-2026-147070\n\nCVE-2026-147070 is a privilege escalation vulnerability residing in the Safe Browsing component of the Mozilla Firefox browser. Successful exploitation allows an attacker to elevate their privileges within the context of the application. This issue was addressed in Firefox version 162 and Firefox ESR version 153.9.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147070\n\n## CVE-2026-147071\n\nA privilege escalation vulnerability exists within the DOM: Navigation component of Mozilla Firefox. The issue was addressed in Firefox version 162 and Firefox ESR version 153.9. An attacker could potentially leverage this flaw to gain elevated privileges within the browser context.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147071\n\n## CVE-2026-147072\n\nCVE-2026-147072 is a use-after-free vulnerability located within the JavaScript garbage collection (GC) component of the Mozilla Firefox browser. Successful exploitation could potentially lead to arbitrary code execution or browser instability. The vulnerability was addressed in Firefox version 162 and Firefox ESR version 153.9.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147072\n\n## CVE-2026-147074\n\nCVE-2026-147074 describes a use-after-free vulnerability located within the DOM: Core \u0026 HTML component of the Mozilla Firefox browser. Successful exploitation could lead to arbitrary code execution or a denial of service state. This issue was addressed in Firefox version 162 and Firefox ESR version 153.9.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147074\n\n## CVE-2026-147076\n\nA use-after-free vulnerability exists in the Layout component of Mozilla Firefox, which could potentially be leveraged for arbitrary code execution if successfully exploited. The flaw was addressed in Firefox version 162 and Firefox ESR version 153.9.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147076\n\n## CVE-2026-147078\n\nA use-after-free vulnerability exists in the Layout component of Mozilla Firefox and Firefox ESR, which may allow an attacker to execute arbitrary code or cause a crash by enticing a user to visit a malicious website.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147078\n\n## CVE-2026-147079\n\nA use-after-free vulnerability exists within the Layout: Text and Fonts component of Mozilla Firefox. The flaw can be triggered during document layout processing, potentially leading to memory corruption, crashes, or arbitrary code execution.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147079\n\n## CVE-2026-147080\n\nA use-after-free vulnerability exists in the Graphics: ImageLib component of Mozilla Firefox and Firefox ESR, which could potentially be leveraged by an attacker to execute arbitrary code or cause a crash. The vulnerability was addressed in Firefox 162 and Firefox ESR 153.9.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147080\n\n## CVE-2026-147083\n\nA use-after-free vulnerability exists in the CSS Parsing and Computation component of Mozilla Firefox. An attacker could potentially exploit this memory corruption issue to execute arbitrary code or cause a crash within the browser context.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147083",
       "published": "2026-12-01T19:27:25.000Z",
       "labels": [
         "roundup"
       ],
       "object_refs": [
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "vulnerability--01c9e458-c4de-580e-813c-6041c945a298",
         "vulnerability--071c1372-42d9-5f1e-94e9-ce49473b314b",
+        "vulnerability--0b552866-3103-59c3-84e7-671cd6aaffab",
+        "vulnerability--10ec274a-0c75-5531-be84-669b0d596ebd",
         "vulnerability--14dfbdaf-ab2f-5aff-9dee-147034265ae1",
+        "vulnerability--1a05625b-531f-50c6-b815-54c5f8a9a72b",
+        "vulnerability--1bc40c67-eb47-584c-b298-c0730c95521a",
+        "vulnerability--232f1e6a-3676-505f-84fe-208c197b76a8",
+        "vulnerability--2ca22f3d-39e5-5dad-8d47-32941fb766de",
+        "vulnerability--2da0d749-e104-5df2-9a01-cdb607356d85",
         "vulnerability--3ba8d5b0-1f26-5e83-92ee-07e01fbfca36",
         "vulnerability--43746c99-01fd-5655-809b-b634b44b316a",
         "vulnerability--4a0c8f84-8e3a-5cc5-90d7-d4015c94e3f6",
+        "vulnerability--640936e7-6732-5c88-a0b8-c6cf2c89597c",
+        "vulnerability--669f42c9-1161-5047-8bff-2930bbb94713",
+        "vulnerability--66c7addc-bdf5-5deb-9888-ab965f25ed37",
+        "vulnerability--6b01c0be-6c6c-5b46-a5fe-20e984b53e1d",
+        "vulnerability--7721aacd-8dc7-5025-9609-503f82f15666",
         "vulnerability--8ba42d1f-fa08-5187-af64-77fe7bdebafc",
         "vulnerability--8e339108-eac5-55de-aaac-81188ae00528",
         "vulnerability--92ad3b1f-5998-56af-b4f7-6b7be355f4a2",
         "vulnerability--9d6e4981-b3a7-547a-973e-9c75584625d9",
         "vulnerability--aa8d73d2-84f8-58fa-b4e6-da796be84443",
+        "vulnerability--ad52c1ed-2ddd-5f06-a66f-91b20308ab74",
         "vulnerability--b01b9b96-cb43-5a03-b778-7747adb8d833",
         "vulnerability--c82f78df-2264-592b-98b9-58c7306e9eb3",
+        "vulnerability--d93d57c4-b093-5f82-91cd-2b430d0fd82e",
         "vulnerability--df5ff11f-3d06-538e-871d-6866e74bca9d",
-        "vulnerability--e494994a-60c7-5063-8f7c-94048198f4c8"
+        "vulnerability--e494994a-60c7-5063-8f7c-94048198f4c8",
+        "vulnerability--e5d23e28-8a4a-5249-9124-698a0dca1e28",
+        "vulnerability--e63826f9-9409-57c3-ac37-a403e7036e35",
+        "vulnerability--e7b7bb58-c9a1-5a3c-bc00-b633b87d0474",
+        "vulnerability--e7d699fa-ac7f-55be-b736-9d1d633a72f7",
+        "vulnerability--f06cceea-4c03-5024-b923-d34d93e91a01",
+        "vulnerability--f7598cfd-fd83-562e-82a0-5e565159562e"
       ],
       "external_references": [
         {
@@ -98914,15 +98935,15 @@
         },
         {
           "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147040"
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147085"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-mozilla-security-updates",
       "x_craftedsignal_event_id": "brief-2026-12-mozilla-security-updates",
-      "x_craftedsignal_revision": 7,
+      "x_craftedsignal_revision": 8,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mozilla-security-updates/",
-      "x_craftedsignal_activity_at": "2026-12-08T16:22:36.000Z",
+      "x_craftedsignal_activity_at": "2026-12-08T16:24:54.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
@@ -113302,6 +113323,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--01c9e458-c4de-580e-813c-6041c945a298",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147060",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147060",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147060"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--01ca489b-fff8-5e70-9e88-3ad6ef3e432f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -114086,6 +114123,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--0b552866-3103-59c3-84e7-671cd6aaffab",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147079",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147079",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147079"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--0ba9d452-0ae2-51dd-b7e6-9e8e65b9f482",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -114544,6 +114597,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-87408",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87408"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--10ec274a-0c75-5531-be84-669b0d596ebd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147048",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147048",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147048"
         }
       ]
     },
@@ -115398,6 +115467,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--1a05625b-531f-50c6-b815-54c5f8a9a72b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147065",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147065",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147065"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--1a21854a-2d27-5f7d-89ba-f83cbd953123",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -115600,6 +115685,22 @@
           "source_name": "cve",
           "external_id": "CVE-2025-24893",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-24893"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--1bc40c67-eb47-584c-b298-c0730c95521a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147071",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147071",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147071"
         }
       ]
     },
@@ -116224,6 +116325,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-128867",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128867"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--232f1e6a-3676-505f-84fe-208c197b76a8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147072",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147072",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147072"
         }
       ]
     },
@@ -117094,6 +117211,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--2ca22f3d-39e5-5dad-8d47-32941fb766de",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147066",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147066",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147066"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--2ca5676e-b490-5d7f-b305-e75da8accb16",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -117152,6 +117285,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-138508",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138508"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--2da0d749-e104-5df2-9a01-cdb607356d85",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147070",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147070",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147070"
         }
       ]
     },
@@ -122342,6 +122491,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--640936e7-6732-5c88-a0b8-c6cf2c89597c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147053",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147053",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147053"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--645d9f91-b56a-5bba-8954-23460d279c4b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -122646,6 +122811,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--669f42c9-1161-5047-8bff-2930bbb94713",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147083",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147083",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147083"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--66ac0e2c-cfe5-5b09-beb0-43ef1d599fed",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -122672,6 +122853,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-108045",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108045"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--66c7addc-bdf5-5deb-9888-ab965f25ed37",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147056",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147056",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147056"
         }
       ]
     },
@@ -123136,6 +123333,22 @@
           "source_name": "cve",
           "external_id": "CVE-2021-26423",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-26423"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--6b01c0be-6c6c-5b46-a5fe-20e984b53e1d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147054",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147054",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147054"
         }
       ]
     },
@@ -124576,6 +124789,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-91415",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91415"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--7721aacd-8dc7-5025-9609-503f82f15666",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147068",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147068",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147068"
         }
       ]
     },
@@ -129542,6 +129771,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--ad52c1ed-2ddd-5f06-a66f-91b20308ab74",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147069",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147069",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147069"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--ad722d03-23fc-596b-aef2-792e72c7d4d4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -133926,6 +134171,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--d93d57c4-b093-5f82-91cd-2b430d0fd82e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147078",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147078",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147078"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--d958f9d3-4fbe-5075-aa9b-5446ed672f33",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -135030,6 +135291,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--e5d23e28-8a4a-5249-9124-698a0dca1e28",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147080",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147080",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147080"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--e5da7c39-f234-5437-84b2-fb9615a7ea03",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -135088,6 +135365,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-144409",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144409"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e63826f9-9409-57c3-ac37-a403e7036e35",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147085",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147085",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147085"
         }
       ]
     },
@@ -135312,6 +135605,38 @@
           "source_name": "cve",
           "external_id": "CVE-2026-59416",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59416"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e7b7bb58-c9a1-5a3c-bc00-b633b87d0474",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147051",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147051",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147051"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e7d699fa-ac7f-55be-b736-9d1d633a72f7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147067",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147067",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147067"
         }
       ]
     },
@@ -136182,6 +136507,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--f06cceea-4c03-5024-b923-d34d93e91a01",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147074",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147074",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147074"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--f0aa9441-853e-5d23-ab66-f2a2bf372792",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -136816,6 +137157,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-135990",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135990"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f7598cfd-fd83-562e-82a0-5e565159562e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147076",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147076",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147076"
         }
       ]
     },
