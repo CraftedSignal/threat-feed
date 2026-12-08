@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--4b184243-affe-5ac9-8a4c-28c503d4e0fa",
+  "id": "bundle--1edc70d2-d53e-5a7d-9467-3e8f9d710bcc",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1135,6 +1135,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1550",
           "url": "https://attack.mitre.org/techniques/T1550"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--d3a58f2c-9521-50dc-be06-a5f640e2a92c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Steal Application Access Token",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1528",
+          "url": "https://attack.mitre.org/techniques/T1528"
         }
       ]
     },
@@ -4579,6 +4595,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--17b4377a-8bf2-5e95-b1b4-89f781975bcd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:17:22.000Z",
+      "modified": "2026-12-08T16:17:22.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--fb772a21-5e28-50d2-8289-df8d5cb18279",
+      "target_ref": "attack-pattern--6321d9e8-1495-5cee-9dc7-66574584ff1b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--17c7b6c1-a24f-584b-865b-0b34dfbd6e78",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -7219,6 +7246,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--296e44c0-15e9-552f-ad1c-f0279653e6f8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2c69f2e3-0386-5f33-b4ec-b2c99b11d019",
+      "target_ref": "vulnerability--8c4edae7-b02f-5dba-bd34-9e3aef51bf6f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--2994bb9c-1a32-57e9-b768-254a4ec07100",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -7626,6 +7664,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--2c29e328-1bbf-5f3e-b071-74b297775f89",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:17:15.000Z",
+      "modified": "2026-12-08T16:17:15.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--1a4cfbe7-5cef-5a15-a499-9fa677f4158d",
+      "target_ref": "attack-pattern--7fbd6d58-7528-54d9-a63e-ba73ac098f89"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--2c355a2a-033f-5390-a4d7-0c5fb3bdd80f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -7897,6 +7946,17 @@
       "relationship_type": "has",
       "source_ref": "software--a589d4c3-e316-555c-9ecb-3ba4ab7d5236",
       "target_ref": "vulnerability--741f4a89-a68a-5a32-aa25-e87c897a4980"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2f18ddba-326d-5b63-8ef8-ff28fdba2119",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c6a874bc-1349-5c7d-98cb-98030b6d133b",
+      "target_ref": "vulnerability--b7dcfdee-4ff2-5b4c-ad5d-c5f5598a2733"
     },
     {
       "type": "relationship",
@@ -8242,6 +8302,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--32a1defe-3549-514e-b2ae-5605eb26f849",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:16:48.000Z",
+      "modified": "2026-12-08T16:16:48.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--1b542694-5232-5d67-89d8-a4c46bf8a410",
+      "target_ref": "attack-pattern--d3a58f2c-9521-50dc-be06-a5f640e2a92c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--32c08673-92fd-5f1f-b980-2f5885d59358",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T18:45:39.000Z",
@@ -8524,6 +8595,17 @@
       "relationship_type": "has",
       "source_ref": "software--f8cd1a04-023f-5455-96e0-5b9dbcec4b9e",
       "target_ref": "vulnerability--e75e375b-5505-5b62-9fc1-cf32dbff8038"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--355ec807-a0ab-5700-8885-efd0e4e23bb6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a36d3c8a-0fe3-5c86-a0cf-51490580de2f",
+      "target_ref": "vulnerability--491515dc-258c-5cc8-a233-085f8b8ca1b7"
     },
     {
       "type": "relationship",
@@ -9309,6 +9391,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3b2ad179-9617-54db-9cf3-e6b1613d23dd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--60d60b99-e484-5a65-8dee-b1d85b8db659",
+      "target_ref": "vulnerability--a75ffa7c-7643-5439-966b-11cfa1f86116"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--3b3869c5-1b86-5af8-a41e-14577ceede4c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T15:14:54.000Z",
@@ -9965,6 +10058,17 @@
       "relationship_type": "has",
       "source_ref": "software--1a6f6e34-df7c-5af5-a5f9-b4f7b4a3f35b",
       "target_ref": "vulnerability--ac525f00-fc6e-542e-bbf7-c4ee46c93d29"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3fa16d3d-ef0d-55a4-ba72-325831a6c73e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--7897d08d-1fab-52ce-b0ab-4538548982eb",
+      "target_ref": "vulnerability--ec3a1aed-9626-5eab-b44b-ff5e58b4a4e2"
     },
     {
       "type": "relationship",
@@ -11905,6 +12009,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--4f11e047-7a99-5a01-9eed-615317672395",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:16:48.000Z",
+      "modified": "2026-12-08T16:16:48.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--1b542694-5232-5d67-89d8-a4c46bf8a410",
+      "target_ref": "attack-pattern--745c9492-77e4-5572-9132-308959464536"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--4f201512-b94d-5ed6-92db-27f0878e0174",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -12807,6 +12922,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--56589084-f157-5992-a928-3b2e1dece1d5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:16:42.000Z",
+      "modified": "2026-12-08T16:16:42.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--8afa80eb-abc3-52b8-ac98-657714496977",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--56711401-9aae-5fb5-a33f-806dcabfc236",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -12990,6 +13116,17 @@
       "relationship_type": "has",
       "source_ref": "software--2dd36d89-c7b4-5722-96c6-d0a24ac8eac0",
       "target_ref": "vulnerability--a5a302ef-6768-53ca-afde-51ec593e6a55"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--57887e3b-088d-5622-8dd5-47dd760c0016",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--1c22c053-2fcf-5ca0-b916-b8763e5681ff",
+      "target_ref": "vulnerability--7049d275-b1f4-5262-adda-f6207fc9dd04"
     },
     {
       "type": "relationship",
@@ -13386,6 +13523,17 @@
       "relationship_type": "has",
       "source_ref": "software--104a2efc-da48-51fb-b268-87efb82f6481",
       "target_ref": "vulnerability--3cc415ca-99f1-5565-8e24-cf04ecf79ebe"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5a3d2600-0afb-589d-9733-2c4c31cbc3e4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--bc25be84-d47a-597a-87c4-c5e6a9802b07",
+      "target_ref": "vulnerability--6d602ddc-1b68-5706-9fe0-0b7578b155df"
     },
     {
       "type": "relationship",
@@ -14156,6 +14304,17 @@
       "relationship_type": "uses",
       "source_ref": "report--9385db1c-2fc7-5b92-b23a-3cc74b07945c",
       "target_ref": "attack-pattern--59f348cb-9ef6-5341-9b2e-325eadda7b79"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6142801c-9e00-5131-abdb-c27b1508cdcd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ec15dada-ff88-5295-9e50-dec9d1245a6a",
+      "target_ref": "vulnerability--0dcc9bfe-ba2b-529a-8ca2-32db150618b2"
     },
     {
       "type": "relationship",
@@ -18050,6 +18209,17 @@
       "relationship_type": "uses",
       "source_ref": "report--6ee4874c-2396-538a-904a-dd301e63c56c",
       "target_ref": "attack-pattern--5d4f3482-da19-5c2a-9f5c-b4aebcbb7c04"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7e2a8a10-f3a0-5a51-a947-c7ee1d5216ed",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--6ff372bf-d3a5-546e-a9c9-6e829182d2c2",
+      "target_ref": "vulnerability--bcff8256-9226-55e5-aa2f-1c60841dab3c"
     },
     {
       "type": "relationship",
@@ -24203,6 +24373,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--ae4410e7-f6a7-556b-93f4-2f7223e4f097",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ea0d6089-e6fe-594d-ba4b-39d51fe473cd",
+      "target_ref": "vulnerability--3ff9beef-5532-5aec-8f28-46f5f6b91e98"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--ae7fa417-758b-5f87-b1d5-3d8f1f922bbe",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -26058,6 +26239,17 @@
       "relationship_type": "has",
       "source_ref": "software--51fe06e9-4e9a-5ced-9ada-ccc3f8a4a313",
       "target_ref": "vulnerability--dea9fc08-b6f0-5f36-8a71-c754655a629f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--bd445abe-c070-555f-b83f-81e2a8c8c3d9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--06ef40f1-a057-59d1-b6b3-98777a572a67",
+      "target_ref": "vulnerability--bf4eb0c5-b0af-527e-b172-da5b5c4b7330"
     },
     {
       "type": "relationship",
@@ -29149,6 +29341,17 @@
       "relationship_type": "has",
       "source_ref": "software--5954a99b-987a-5357-bf98-30af86050397",
       "target_ref": "vulnerability--dc41f80d-8f5f-5f95-a639-5fda13cc2322"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d4726b5d-7ee8-5c86-8ad3-e988bab7375c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:17:52.000Z",
+      "modified": "2026-12-08T16:17:52.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--ad0f3c37-0739-5ec0-98e8-e14345350b91",
+      "target_ref": "attack-pattern--67193ec2-dec7-586e-a385-cc0f1baa8526"
     },
     {
       "type": "relationship",
@@ -32361,6 +32564,17 @@
       "relationship_type": "has",
       "source_ref": "software--f8ee903d-2bf3-5c7d-806d-92cf16ab930c",
       "target_ref": "vulnerability--3061dce2-debf-5e15-bcc4-1774d1a77277"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e961fc2a-6d89-5671-8045-2c041a9ed909",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:17:09.000Z",
+      "modified": "2026-12-08T16:17:09.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e97955c6-4445-585f-8bdf-9fe79ddb5088",
+      "target_ref": "attack-pattern--7fbd6d58-7528-54d9-a63e-ba73ac098f89"
     },
     {
       "type": "relationship",
@@ -41363,6 +41577,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--1a4cfbe7-5cef-5a15-a499-9fa677f4158d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:17:15.000Z",
+      "modified": "2026-12-08T16:17:15.000Z",
+      "name": "InternLM LMDeploy: Uncontrolled resource consumption (CVE-2026-147269)",
+      "description": "## Overview\nInternLM LMDeploy versions 0.13.0 through 0.18.0 contain an uncontrolled resource consumption vulnerability (CVE-2026-147269). Remote attackers can bypass configured image size limits by providing crafted 'min_pixels' and 'max_pixels' values within 'mm_processor_kwargs'. \n\n## Impact\nAttackers can submit chat completion requests containing malicious pixel limit values. The 'get_override_size()' function processes these values, forcing massive image upscaling. This leads to exhaustion of host or accelerator memory, resulting in a denial-of-service condition for the affected LMDeploy instance.\n\n## Recommendation\nCurrently, there is no disclosed fixed version for this vulnerability. Administrators should monitor LMDeploy deployment logs for anomalous API requests containing oversized pixel parameters and restrict access to the chat completion API endpoint to trusted network segments until vendor patches are available.",
+      "published": "2026-12-08T16:17:15.000Z",
+      "object_refs": [
+        "attack-pattern--7fbd6d58-7528-54d9-a63e-ba73ac098f89",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a36d3c8a-0fe3-5c86-a0cf-51490580de2f",
+        "vulnerability--491515dc-258c-5cc8-a233-085f8b8ca1b7"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-lmdeploy-resource-consumption-cve-2026-147269",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-lmdeploy-resource-consumption-cve-2026-147269/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147269"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147269"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-lmdeploy-resource-consumption-cve-2026-147269",
+      "x_craftedsignal_event_id": "brief-2026-12-08-lmdeploy-resource-consumption-cve-2026-147269",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-lmdeploy-resource-consumption-cve-2026-147269/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:17:15.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--1ac949e2-b622-548f-90db-b11d2d90ccf6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T06:45:22.000Z",
@@ -41647,6 +41906,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--1b542694-5232-5d67-89d8-a4c46bf8a410",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:16:48.000Z",
+      "modified": "2026-12-08T16:16:48.000Z",
+      "name": "Autodesk Fusion: Exposed dangerous method authentication token theft (CVE-2026-144222)",
+      "description": "## Overview\nAutodesk Fusion versions 2706.1.14 up to but excluding 2707.1.23 are affected by an Exposed Dangerous Method or Function vulnerability. By executing a maliciously crafted script or add-in in the desktop application, an attacker can trigger an exposed text command, leading to the interception of authentication tokens. This allows the attacker to establish an authenticated web session in the context of the victim.\n\n## Impact\nSuccessful exploitation results in unauthorized session access, potentially allowing an attacker to perform actions as the authenticated user within the Fusion ecosystem.\n\n## Recommendation\nUpgrade Autodesk Fusion to version 2707.1.23 or later to remediate the vulnerability.",
+      "published": "2026-12-08T16:16:48.000Z",
+      "object_refs": [
+        "attack-pattern--745c9492-77e4-5572-9132-308959464536",
+        "attack-pattern--d3a58f2c-9521-50dc-be06-a5f640e2a92c",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--7897d08d-1fab-52ce-b0ab-4538548982eb",
+        "vulnerability--ec3a1aed-9626-5eab-b44b-ff5e58b4a4e2"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-autodesk-fusion-auth-token-theft-cve-2026-144222",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-autodesk-fusion-auth-token-theft-cve-2026-144222/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144222"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144222"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-autodesk-fusion-auth-token-theft-cve-2026-144222",
+      "x_craftedsignal_event_id": "brief-2026-12-08-autodesk-fusion-auth-token-theft-cve-2026-144222",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-autodesk-fusion-auth-token-theft-cve-2026-144222/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:16:48.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--1b986b8b-3aa5-5d56-b2cf-d4284b66f884",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T23:54:00.000Z",
@@ -41688,6 +41993,50 @@
       },
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_epss_max": 0.00222,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1bdbbf45-a582-5e5a-8e98-fde430c43670",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:17:45.000Z",
+      "modified": "2026-12-08T16:17:45.000Z",
+      "name": "Atom: Custom Components API authorization bypass (CVE-2026-147279)",
+      "description": "## Overview\nAtom versions through 7.0 are affected by an authorization bypass vulnerability in the Custom Components API. The vulnerability allows an attacker to access another user's private components by supplying a target user ID in the user_id query parameter.\n\n## Impact\nAttackers who possess a victim's user ID can read, enumerate, overwrite, roll back, delete, or create components under the /api/components endpoint. This may lead to unauthorized data exposure or the injection of malicious content rendered within the victim's canvases.\n\n## Recommendation\n- Audit and monitor access to the /api/components endpoint for unusual patterns, specifically looking for mismatched user IDs in query parameters.\n- No specific patch or remediation version is confirmed by the vendor at this time; users should restrict access to the Custom Components API if possible while awaiting an update.",
+      "published": "2026-12-08T16:17:45.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1c22c053-2fcf-5ca0-b916-b8763e5681ff",
+        "vulnerability--7049d275-b1f4-5262-adda-f6207fc9dd04"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-atom-custom-components-auth-bypass-cve-2026-147279",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-atom-custom-components-auth-bypass-cve-2026-147279/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147279"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147279"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-atom-custom-components-auth-bypass-cve-2026-147279",
+      "x_craftedsignal_event_id": "brief-2026-12-08-atom-custom-components-auth-bypass-cve-2026-147279",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-atom-custom-components-auth-bypass-cve-2026-147279/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:17:45.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.4,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -65164,6 +65513,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--78c5e15a-c1da-5e27-9367-1a9d75a69435",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:17:37.000Z",
+      "modified": "2026-12-08T16:17:37.000Z",
+      "name": "ProcessWire: Stored cross-site scripting (CVE-2026-147277)",
+      "description": "## Overview\nProcessWire before 3.0.260 contains a stored cross-site scripting vulnerability in the AdminThemeUikit main.js file. This issue allows an authenticated page editor to inject script via page titles.\n\n## Attack Chain\nAn attacker with authenticated page-editing privileges can input a label longer than 30 characters in a page title. The application entity-decodes, truncates, and rewrites this label using jQuery html(). This process results in the execution of the injected script within the session of another administrator, leveraging that administrator's privileges.\n\n## Impact\nSuccessful exploitation allows the execution of arbitrary script in the context of another administrator's session, resulting in the unauthorized performance of actions with that administrator's privileges.\n\n## Recommendation\nUpgrade to ProcessWire 3.0.260 or later to remediate this vulnerability.",
+      "published": "2026-12-08T16:17:37.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--bc25be84-d47a-597a-87c4-c5e6a9802b07",
+        "vulnerability--6d602ddc-1b68-5706-9fe0-0b7578b155df"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-processwire-xss-cve-2026-147277",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-processwire-xss-cve-2026-147277/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147277"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147277"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-processwire-xss-cve-2026-147277",
+      "x_craftedsignal_event_id": "brief-2026-12-08-processwire-xss-cve-2026-147277",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-processwire-xss-cve-2026-147277/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:17:37.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.6,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--78e02d3a-ba0b-5872-8a40-03bacbdfdac4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T05:01:31.000Z",
@@ -69968,6 +70361,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--8afa80eb-abc3-52b8-ac98-657714496977",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:16:42.000Z",
+      "modified": "2026-12-08T16:16:42.000Z",
+      "name": "fujita tgt: Heap buffer overflow (CVE-2026-147374)",
+      "description": "## Overview\n\nThe fujita tgt software, through version 1.0.99, is vulnerable to a heap-based buffer overflow in the iscsi_rx_handler() and do_recv() functions located in usr/iscsi/iscsid.c. The vulnerability can be triggered by a logged-in iSCSI initiator sending specifically crafted PDUs.\n\n## Impact\n\nSuccessful exploitation allows an attacker to perform the following actions:\n* Crash the tgtd service.\n* Modify data stored on served disks.\n* Hijack the control flow and execute arbitrary code with root privileges.\n\n## Recommendation\n\nAs of the current advisory, there is no disclosed fix for this vulnerability. Security teams should identify all exposed instances of tgt and restrict access to the iSCSI target service to only trusted, known-good initiators until a vendor patch becomes available. Monitor the official fujita tgt repositories for updates addressing CVE-2026-147374.",
+      "published": "2026-12-08T16:16:42.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--ec15dada-ff88-5295-9e50-dec9d1245a6a",
+        "vulnerability--0dcc9bfe-ba2b-529a-8ca2-32db150618b2"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-tgt-heap-buffer-overflow-cve-2026-147374",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-tgt-heap-buffer-overflow-cve-2026-147374/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147374"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147374"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-tgt-heap-buffer-overflow-cve-2026-147374",
+      "x_craftedsignal_event_id": "brief-2026-12-08-tgt-heap-buffer-overflow-cve-2026-147374",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-tgt-heap-buffer-overflow-cve-2026-147374/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:16:42.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--8b1a2151-6d20-5851-af91-2449b1638dd2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T20:20:19.000Z",
@@ -73236,6 +73674,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--972f64e8-0f4c-5d9a-827c-ec3700cd4b93",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:16:56.000Z",
+      "modified": "2026-12-08T16:16:56.000Z",
+      "name": "Autodesk Fusion: Improper Access Control vulnerability (CVE-2026-144223)",
+      "description": "## Overview\n\nAutodesk Fusion versions 2706.1.14 prior to 2707.1.23 contain an improper access control vulnerability within the embedded WebView debugging interface. This issue allows an unauthenticated local process to interact with the WebView, leading to arbitrary JavaScript execution, unauthorized access to local files, and the potential theft of user authentication tokens. The vulnerability requires user interaction as part of the local attack execution.\n\n## Impact\n\nSuccessful exploitation allows a local attacker to execute arbitrary code within the context of the WebView, perform local file reads, and compromise user sessions through token theft. The vulnerability has a CVSS v3.1 base score of 8.6.\n\n## Recommendation\n\nUsers and administrators should upgrade Autodesk Fusion to version 2707.1.23 or later to remediate the vulnerability. As this requires local access, security teams should prioritize endpoint hardening to prevent unauthorized local process execution.",
+      "published": "2026-12-08T16:16:56.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c6a874bc-1349-5c7d-98cb-98030b6d133b",
+        "vulnerability--b7dcfdee-4ff2-5b4c-ad5d-c5f5598a2733"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-autodesk-fusion-webview-vulnerability-cve-2026-144223",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-autodesk-fusion-webview-vulnerability-cve-2026-144223/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144223"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144223"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-autodesk-fusion-webview-vulnerability-cve-2026-144223",
+      "x_craftedsignal_event_id": "brief-2026-12-08-autodesk-fusion-webview-vulnerability-cve-2026-144223",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-autodesk-fusion-webview-vulnerability-cve-2026-144223/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:16:56.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.6,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -79271,6 +79753,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ad0f3c37-0739-5ec0-98e8-e14345350b91",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:17:52.000Z",
+      "modified": "2026-12-08T16:17:52.000Z",
+      "name": "Worklenz: Missing authorization project deletion (CVE-2026-147283)",
+      "description": "## Overview\nWorklenz versions prior to 3.4.3 are affected by a missing authorization vulnerability in the imports API (CVE-2026-147283). An authenticated user can bypass authorization controls to delete arbitrary projects by supplying an unchecked project identifier.\n\n## Attack Chain\n1. Attacker authenticates as a user within the Worklenz environment.\n2. Attacker initializes an import job.\n3. Attacker targets a known project UUID via the imports API.\n4. Attacker submits a rejected or malformed ingest payload.\n5. The application triggers the deleteTargetProject function.\n6. The target project and all associated tasks are permanently removed from the system.\n\n## Impact\nSuccessful exploitation allows an authenticated user to cause permanent data loss by deleting projects and associated tasks without authorization.\n\n## Recommendation\n- Upgrade to Worklenz 3.4.3 or later to remediate CVE-2026-147283.\n- Monitor administrative and project-deletion API logs for unusual patterns of imports API usage by non-privileged accounts.",
+      "published": "2026-12-08T16:17:52.000Z",
+      "object_refs": [
+        "attack-pattern--67193ec2-dec7-586e-a385-cc0f1baa8526",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--06ef40f1-a057-59d1-b6b3-98777a572a67",
+        "vulnerability--bf4eb0c5-b0af-527e-b172-da5b5c4b7330"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-worklenz-missing-authorization-cve-2026-147283",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-worklenz-missing-authorization-cve-2026-147283/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147283"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147283"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-worklenz-missing-authorization-cve-2026-147283",
+      "x_craftedsignal_event_id": "brief-2026-12-08-worklenz-missing-authorization-cve-2026-147283",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-worklenz-missing-authorization-cve-2026-147283/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:17:52.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.1,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -87514,6 +88041,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--cefdb004-c337-5d0f-bcd8-e1ca768f10b4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:17:01.000Z",
+      "modified": "2026-12-08T16:17:01.000Z",
+      "name": "Autodesk Fusion: Local WebSocket information exposure (CVE-2026-144308)",
+      "description": "## Overview\nAutodesk Fusion versions 2706.1.14 prior to 2707.1.23 are affected by an information exposure vulnerability. When a user with the Fusion desktop application running visits a maliciously crafted webpage, a remote attacker can interact with the application's local WebSocket service. This interaction may allow the attacker to exfiltrate authentication tokens, access sensitive information, or perform unauthorized file operations with the privileges of the currently logged-in user.\n\n## Impact\nSuccessful exploitation can result in the loss of authentication tokens, access to sensitive data, and unauthorized file system manipulation, occurring within the security context of the user running the Fusion application. The vulnerability requires a user to interact with a malicious website while the application is active.\n\n## Recommendation\n- Upgrade Autodesk Fusion to version 2707.1.23 or later to remediate CVE-2026-144308.\n- Users should remain cautious when navigating to untrusted websites while sensitive desktop applications are running.",
+      "published": "2026-12-08T16:17:01.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--ea0d6089-e6fe-594d-ba4b-39d51fe473cd",
+        "vulnerability--3ff9beef-5532-5aec-8f28-46f5f6b91e98"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-autodesk-fusion-websocket-info-exposure-cve-2026-144308",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-autodesk-fusion-websocket-info-exposure-cve-2026-144308/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144308"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144308"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-autodesk-fusion-websocket-info-exposure-cve-2026-144308",
+      "x_craftedsignal_event_id": "brief-2026-12-08-autodesk-fusion-websocket-info-exposure-cve-2026-144308",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-autodesk-fusion-websocket-info-exposure-cve-2026-144308/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:17:01.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--cf12929e-b83e-54e3-b096-027c01b4df95",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-08T14:51:02.000Z",
@@ -94764,6 +95335,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e97955c6-4445-585f-8bdf-9fe79ddb5088",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:17:09.000Z",
+      "modified": "2026-12-08T16:17:09.000Z",
+      "name": "InternLM LMDeploy uncontrolled resource consumption (CVE-2026-147268)",
+      "description": "## Overview\nInternLM LMDeploy versions 0.12.3 through 0.18.0 are susceptible to an uncontrolled resource consumption vulnerability. The issue arises from the handling of the 'media_io_kwargs.video num_frames' parameter in chat completion requests, which allows remote, unauthenticated attackers to bypass frame-sampling limits. By submitting small, highly compressible media files with 'num_frames' set to -1, an attacker forces the server to decode every frame of the media. Concurrent requests of this type cause memory exhaustion, eventually leading to an OOM-kill of the service. There is currently no publicly announced fix.\n\n## Impact\nSuccessful exploitation allows unauthenticated remote attackers to cause a denial-of-service condition by exhausting server memory until the LMDeploy service is killed by the operating system.\n\n## Recommendation\n- Inventory all deployments of LMDeploy to determine if instances are running versions 0.12.3 through 0.18.0.\n- Monitor server resource utilization (specifically memory consumption) associated with the chat completions endpoint for unusual spikes corresponding to incoming media requests.\n- Implement strict input validation or rate limiting on the 'num_frames' parameter for all incoming chat completion requests if possible, to prevent arbitrary frame decoding limits.\n- Monitor official InternLM channels for a security patch addressing CVE-2026-147268.",
+      "published": "2026-12-08T16:17:09.000Z",
+      "object_refs": [
+        "attack-pattern--7fbd6d58-7528-54d9-a63e-ba73ac098f89",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--6ff372bf-d3a5-546e-a9c9-6e829182d2c2",
+        "vulnerability--bcff8256-9226-55e5-aa2f-1c60841dab3c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-lmdeploy-resource-exhaustion-cve-2026-147268",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-lmdeploy-resource-exhaustion-cve-2026-147268/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147268"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147268"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-lmdeploy-resource-exhaustion-cve-2026-147268",
+      "x_craftedsignal_event_id": "brief-2026-12-08-lmdeploy-resource-exhaustion-cve-2026-147268",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-lmdeploy-resource-exhaustion-cve-2026-147268/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:17:09.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e9b9e361-cd7a-53ee-944f-1b87e917a57f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T15:42:14.000Z",
@@ -95678,6 +96294,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--eecdd4d2-3fba-510b-81d1-957d119b8d1b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:17:28.000Z",
+      "modified": "2026-12-08T16:17:28.000Z",
+      "name": "ProcessWire: Incorrect authorization in PagePermissions (CVE-2026-147276)",
+      "description": "## Overview\nProcessWire 3.0.166 before 3.0.260 contains an incorrect authorization vulnerability. The PagePermissions::fileViewable() method fails to properly restrict access to image derivatives, such as resized variations or WebP copies, when field-level checks should deny access.\n\n## Attack Chain\nAn attacker who has access to view a page can request known or guessed filenames of existing image resize variations or WebP copies. The PagePermissions::fileViewable() method skips these files, allowing the requester to download them despite field-level restrictions.\n\n## Impact\nSuccessful exploitation allows a user who can view a page to download restricted image derivatives that should be protected by field-level access controls.\n\n## Recommendation\nUpgrade to ProcessWire 3.0.260 or later.",
+      "published": "2026-12-08T16:17:28.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--60d60b99-e484-5a65-8dee-b1d85b8db659",
+        "vulnerability--a75ffa7c-7643-5439-966b-11cfa1f86116"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-processwire-incorrect-authorization-cve-2026-147276",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-processwire-incorrect-authorization-cve-2026-147276/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147276"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147276"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-processwire-incorrect-authorization-cve-2026-147276",
+      "x_craftedsignal_event_id": "brief-2026-12-08-processwire-incorrect-authorization-cve-2026-147276",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-processwire-incorrect-authorization-cve-2026-147276/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:17:28.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -99052,6 +99712,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--fb772a21-5e28-50d2-8289-df8d5cb18279",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:17:22.000Z",
+      "modified": "2026-12-08T16:17:22.000Z",
+      "name": "InternLM LMDeploy: Uncontrolled resource consumption vulnerability (CVE-2026-147270)",
+      "description": "## Overview\nInternLM LMDeploy through 0.18.0 contains an uncontrolled resource consumption vulnerability in the _load_http_url() function. An unauthenticated remote attacker can exploit this by submitting chat completion requests containing malicious image, video, or audio URLs. These URLs, which point to a server returning an excessively large body, cause the API server to read the entire payload into memory, leading to memory exhaustion and a denial-of-service (DoS) condition.\n\n## Impact\nSuccessful exploitation results in the crash of the API server, causing a denial-of-service. The vulnerability allows for unauthenticated remote exploitation.\n\n## Recommendation\nThere is currently no disclosed fixed version. Administrators should implement perimeter network controls to restrict access to the API server or restrict the size of payloads processed by the application if possible. Monitor server memory usage and API request patterns for anomalous behavior related to the _load_http_url function.",
+      "published": "2026-12-08T16:17:22.000Z",
+      "object_refs": [
+        "attack-pattern--6321d9e8-1495-5cee-9dc7-66574584ff1b",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2c69f2e3-0386-5f33-b4ec-b2c99b11d019",
+        "vulnerability--8c4edae7-b02f-5dba-bd34-9e3aef51bf6f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-lmdeploy-resource-exhaustion-cve-2026-147270",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-lmdeploy-resource-exhaustion-cve-2026-147270/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147270"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147270"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-lmdeploy-resource-exhaustion-cve-2026-147270",
+      "x_craftedsignal_event_id": "brief-2026-12-08-lmdeploy-resource-exhaustion-cve-2026-147270",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-lmdeploy-resource-exhaustion-cve-2026-147270/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:17:22.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--fbb4f299-557f-5230-b0b0-31ba553e917f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-06T23:38:54.000Z",
@@ -100406,6 +101111,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--06ef40f1-a057-59d1-b6b3-98777a572a67",
+      "name": "worklenz (\u003c 3.4.3)",
+      "vendor": "Worklenz"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--071a51d9-9ac6-5640-b53e-748cd96f6a23",
       "name": "InvoiceShelf (\u003c= 2.4.8)",
       "vendor": "InvoiceShelf"
@@ -101372,6 +102084,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--1c22c053-2fcf-5ca0-b916-b8763e5681ff",
+      "name": "Atom (\u003c= 7.0)",
+      "vendor": "rush86999"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--1c36f89a-d856-5f08-b9b6-3d8f6e9f52f0",
       "name": "Red Hat Advanced Cluster Management for Kubernetes 2",
       "vendor": "Red Hat"
@@ -102093,6 +102812,13 @@
       "spec_version": "2.1",
       "id": "software--2c4aa974-3ab7-5a32-99be-0bcc30b28380",
       "name": "A2Reviews WordPress plugin (\u003c 1.3.0)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--2c69f2e3-0386-5f33-b4ec-b2c99b11d019",
+      "name": "LMDeploy (\u003c= 0.18.0)",
+      "vendor": "InternLM"
     },
     {
       "type": "software",
@@ -104453,6 +105179,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--60d60b99-e484-5a65-8dee-b1d85b8db659",
+      "name": "ProcessWire (\u003e= 3.0.166, \u003c 3.0.260)",
+      "vendor": "ProcessWire"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--611e05c3-ecb3-573d-b4a6-ebfa4f2f5423",
       "name": "TeamViewer Host (\u003e= 15.80, \u003c 15.84)",
       "vendor": "TeamViewer"
@@ -105107,6 +105840,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--6ff372bf-d3a5-546e-a9c9-6e829182d2c2",
+      "name": "LMDeploy (0.12.3 through 0.18.0)",
+      "vendor": "InternLM"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--7000a5b1-0263-553f-9c09-0ba33c3752c9",
       "name": "FormLayer (\u003c 1.1.4)",
       "vendor": "Softaculous"
@@ -105428,6 +106168,13 @@
       "id": "software--788e07fd-a826-56e8-89ef-1444f9d698b8",
       "name": "Branded Social Images (\u003c 1.2.3)",
       "vendor": "Acato"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--7897d08d-1fab-52ce-b0ab-4538548982eb",
+      "name": "Fusion (2706.1.14 \u003c= version \u003c 2707.1.23)",
+      "vendor": "Autodesk"
     },
     {
       "type": "software",
@@ -107460,6 +108207,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--a36d3c8a-0fe3-5c86-a0cf-51490580de2f",
+      "name": "LMDeploy (0.13.0-0.18.0)",
+      "vendor": "InternLM"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--a36d9725-77a1-5479-872d-b2778fbf5c05",
       "name": "Pidgin",
       "vendor": "Pidgin"
@@ -108676,6 +109430,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--bc25be84-d47a-597a-87c4-c5e6a9802b07",
+      "name": "ProcessWire (\u003c 3.0.260)",
+      "vendor": "ProcessWire"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--bc320a6e-7ee3-58f2-aa80-080f3fcf1a79",
       "name": "WinRAR",
       "vendor": "win.rar"
@@ -109134,6 +109895,13 @@
       "id": "software--c698db9b-0a26-5c99-84c6-4b8290f2138b",
       "name": "CS-C6c (5.3)",
       "vendor": "EZVIZ"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--c6a874bc-1349-5c7d-98cb-98030b6d133b",
+      "name": "Fusion (2706.1.14 \u003c 2707.1.23)",
+      "vendor": "Autodesk"
     },
     {
       "type": "software",
@@ -112970,6 +113738,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-91517",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91517"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--0dcc9bfe-ba2b-529a-8ca2-32db150618b2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147374",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147374",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147374"
         }
       ]
     },
@@ -117472,6 +118256,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--3ff9beef-5532-5aec-8f28-46f5f6b91e98",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-144308",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-144308",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144308"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--40226790-a470-5c3f-b559-d321dbffe6b5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -118330,6 +119130,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-142524",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142524"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--491515dc-258c-5cc8-a233-085f8b8ca1b7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147269",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147269",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147269"
         }
       ]
     },
@@ -121872,6 +122688,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--6d602ddc-1b68-5706-9fe0-0b7578b155df",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147277",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147277",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147277"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--6d70b92e-d46c-521e-901a-c1c43eea9cd7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -122234,6 +123066,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-55267",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-55267"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--7049d275-b1f4-5262-adda-f6207fc9dd04",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147279",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147279",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147279"
         }
       ]
     },
@@ -124784,6 +125632,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--8c4edae7-b02f-5dba-bd34-9e3aef51bf6f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147270",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147270",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147270"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--8c5d4cf3-7a17-575b-92b2-3964b3931d33",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -127312,6 +128176,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--a75ffa7c-7643-5439-966b-11cfa1f86116",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147276",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147276",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147276"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--a76d68ca-2ef7-5c07-b89b-e5f7e545b059",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -128928,6 +129808,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--b7dcfdee-4ff2-5b4c-ad5d-c5f5598a2733",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-144223",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-144223",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144223"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--b82927b0-de04-5e8d-b4c7-5363fbbfdfa9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -129360,6 +130256,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--bcff8256-9226-55e5-aa2f-1c60841dab3c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147268",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147268",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147268"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--bd00d160-0563-5783-95e3-8831b8e012ad",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -129594,6 +130506,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-118203",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118203"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--bf4eb0c5-b0af-527e-b172-da5b5c4b7330",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147283",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147283",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147283"
         }
       ]
     },
@@ -134074,6 +135002,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-138502",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138502"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--ec3a1aed-9626-5eab-b44b-ff5e58b4a4e2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-144222",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-144222",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144222"
         }
       ]
     },
