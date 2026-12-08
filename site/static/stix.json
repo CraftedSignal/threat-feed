@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--30816653-ad3c-5a4b-b453-3f93fcf48f55",
+  "id": "bundle--5a38b927-fd86-55dc-a9a5-7e0e48126ddd",
   "objects": [
     {
       "type": "attack-pattern",
@@ -271005,6 +271005,49 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9d11ed8b-9179-5580-b497-95d0afb62553",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T18:39:58.000Z",
+      "modified": "2026-12-08T18:39:58.000Z",
+      "name": "Fleet: Apple MDM authorization bypass (CVE-2026-130758)",
+      "description": "## Overview\nFleet versions prior to 4.92.0 contain an authorization bypass vulnerability in the deprecated endpoint POST /api/latest/fleet/mdm/apple/enqueue. This flaw allows users with team-scoped roles, specifically team admins, maintainers, or those with GitOps roles, to perform unauthorized actions by targeting hosts or enrollment IDs outside their authorized team scope. An attacker can include an own-team host UUID alongside unresolved enrollment IDs to send commands, such as InstallProfile, to deleted or user-channel enrollments without triggering activity logs.\n\n## Impact\nSuccessful exploitation allows authenticated team-scoped users to bypass authorization controls and send unauthorized Apple MDM commands to hosts and enrollments outside their assigned team. These actions can be performed without generating activity logs, potentially facilitating persistent administrative or malicious control over impacted Apple devices.\n\n## Recommendation\n- Upgrade Fleet to version 4.92.0 or later to remediate this vulnerability.\n- Audit activity within the affected endpoint, if logs are available, to identify anomalous enqueuing of Apple MDM commands by team-scoped users.",
+      "published": "2026-12-08T18:39:58.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c660f1fc-43c6-52e4-a58e-bd10c692bdf7",
+        "vulnerability--313daa98-3bfb-5660-826d-6cc6dd5733f4"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-fleet-auth-bypass-cve-2026-130758",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-fleet-auth-bypass-cve-2026-130758/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-130758"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130758"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-fleet-auth-bypass-cve-2026-130758",
+      "x_craftedsignal_event_id": "brief-2026-12-08-fleet-auth-bypass-cve-2026-130758",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-fleet-auth-bypass-cve-2026-130758/",
+      "x_craftedsignal_activity_at": "2026-12-08T18:39:58.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
