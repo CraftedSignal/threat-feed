@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--fdf6518f-ceac-59a1-a877-d828ab11ec4b",
+  "id": "bundle--ed5343df-33e8-5e7d-814c-ea4628a69d7c",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2176,6 +2176,17 @@
       "relationship_type": "has",
       "source_ref": "software--fddf1672-3450-56ca-a8d7-5e99a4ebf62b",
       "target_ref": "vulnerability--1b6b3cc9-3af1-5a6f-870b-9e63e3f1fabd"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0356fed9-24ed-5cd9-85a8-2eaa6bfd1af9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T18:35:55.000Z",
+      "modified": "2026-12-08T18:35:55.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--3ab3b586-4a9c-51c1-a9ab-1905a3d04468",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -16887,6 +16898,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--700c3c99-e237-517f-a5c4-1b7366ed89d6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0d4335e0-1c73-56d0-a820-71e194863150",
+      "target_ref": "vulnerability--15423535-c202-5902-adcc-0d3266db14a0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--70347ee7-08d6-53ab-be9b-911bf3016901",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -18060,6 +18082,17 @@
       "relationship_type": "has",
       "source_ref": "software--2efe915c-8461-5380-aba5-51e3ed913405",
       "target_ref": "vulnerability--e8ba6df4-b791-5984-aa36-97e262dcc5aa"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--78a56781-2136-5e94-bbbc-40904f04d288",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d4379f61-9641-55c5-81e6-0fc0fbcc55b3",
+      "target_ref": "vulnerability--8079935d-6b42-5d82-801c-2d9a4c974021"
     },
     {
       "type": "relationship",
@@ -51025,6 +51058,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--3ab3b586-4a9c-51c1-a9ab-1905a3d04468",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T18:35:55.000Z",
+      "modified": "2026-12-08T18:35:55.000Z",
+      "name": "Enclave: Arbitrary Code Execution (CVE-2026-85283)",
+      "description": "## Overview\nEnclave is a secure JavaScript sandbox designed for safe AI agent code execution. A vulnerability exists in the `sanitizeValue` function within `libs/core/src/value-sanitizer.ts`.\n\n## Attack Chain\nPrior to version 2.15.0, the library improperly handles arrays returned from sandboxed code by calling `.map()` using a host realm callback. A script can return a `Proxy` over an empty array that passes `Array.isArray` checks; the `map` trap receives the host callback and reads its `constructor` property to obtain the host's `Function` constructor. Because the property name can be assembled at runtime, static rules against constructor access are bypassed.\n\n## Impact\nA sandboxed script can execute arbitrary code in the host realm with the privileges of the Node.js process.\n\n## Recommendation\nUpgrade to version 2.15.0 or later.",
+      "published": "2026-12-08T18:35:55.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0d4335e0-1c73-56d0-a820-71e194863150",
+        "vulnerability--15423535-c202-5902-adcc-0d3266db14a0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-enclave-sandbox-escape-cve-2026-85283",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-enclave-sandbox-escape-cve-2026-85283/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-85283"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85283"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-enclave-sandbox-escape-cve-2026-85283",
+      "x_craftedsignal_event_id": "brief-2026-12-08-enclave-sandbox-escape-cve-2026-85283",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-enclave-sandbox-escape-cve-2026-85283/",
+      "x_craftedsignal_activity_at": "2026-12-08T18:35:55.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--3accb1ec-2bdf-5696-894e-3529de1cdecc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T15:42:30.000Z",
@@ -63783,6 +63861,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--6b67f243-bc11-5964-a8cd-d30481db4aa8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T18:41:32.000Z",
+      "modified": "2026-12-08T18:41:32.000Z",
+      "name": "GFI HelpDesk SQL Injection (CVE-2026-127223)",
+      "description": "## Overview\n\nGFI HelpDesk versions before 4.99.13 contain an SQL injection vulnerability in the staff group management feature. The vulnerability is triggered by supplying a crafted title parameter to the /admin/index.php?/Base/StaffGroup/InsertSubmit endpoint. The Controller_StaffGroup.RunChecks() method concatenates the unsanitized title value directly into a duplicate name lookup query against the staffgroup table.\n\n## Impact\n\nAuthenticated attackers with administrator privileges can execute arbitrary SQL queries, allowing them to read or modify database contents.\n\n## Recommendation\n\nUpgrade to GFI HelpDesk 4.99.13 or later.",
+      "published": "2026-12-08T18:41:32.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--d4379f61-9641-55c5-81e6-0fc0fbcc55b3",
+        "vulnerability--8079935d-6b42-5d82-801c-2d9a4c974021"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-gfi-helpdesk-sql-injection-cve-2026-127223",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-gfi-helpdesk-sql-injection-cve-2026-127223/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-127223"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127223"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-gfi-helpdesk-sql-injection-cve-2026-127223",
+      "x_craftedsignal_event_id": "brief-2026-12-08-gfi-helpdesk-sql-injection-cve-2026-127223",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-gfi-helpdesk-sql-injection-cve-2026-127223/",
+      "x_craftedsignal_activity_at": "2026-12-08T18:41:32.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.00582,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -105264,6 +105387,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0d4335e0-1c73-56d0-a820-71e194863150",
+      "name": "enclave",
+      "vendor": "agentfront"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--0d6390bf-9d17-53d8-a7c4-5fc0b2852f1d",
       "name": "HiRDB Server with Additional Function Version 9(32) (09-00 \u003c= v \u003c= 09-66-/V)",
       "vendor": "Hitachi"
@@ -118744,6 +118874,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--15423535-c202-5902-adcc-0d3266db14a0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-85283",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-85283",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85283"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--15553be0-7c52-5d71-8f1c-1f1ab45797a0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -130002,6 +130148,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-145797",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145797"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--8079935d-6b42-5d82-801c-2d9a4c974021",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-127223",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-127223",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127223"
         }
       ]
     },
