@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-sap-security-updates
 event_id: brief-2026-12-sap-security-updates
-revision: 3
-activity_at: "2026-12-08T04:05:15Z"
+revision: 4
+activity_at: "2026-12-08T08:09:03Z"
 revision_history:
   - revision: 2
     at: "2026-12-08T04:02:16Z"
@@ -34,11 +34,23 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-89109
       - https://nvd.nist.gov/vuln/detail/CVE-2026-89123
       - https://nvd.nist.gov/vuln/detail/CVE-2026-89132
+  - revision: 4
+    at: "2026-12-08T08:09:03Z"
+    checksum: sha256:9219d561b64e36a4be61be5484b4aa9e2a4a23b9f4a483d6b1c63b8008b3029a
+    summary: added CVE-2026-120164
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-120164
 title: SAP Security Updates - December 2026
 slug: 2026-12-sap-security-updates
 description: Roundup of SAP security advisories published in December 2026.
 date: "2026-12-08T03:58:13Z"
-lastmod: "2026-12-08T04:01:18Z"
+lastmod: "2026-12-08T08:08:37Z"
 type: threat
 types:
   - threat
@@ -79,6 +91,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-08T04:01:04.369743888Z
+  CVE-2026-120164:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T08:08:37.377729095Z
   CVE-2026-120166:
     status: verified
     source: nvd
@@ -155,20 +171,29 @@ cves:
     product: SNC
     cvss: 7.5
     kev_status: "false"
+  - id: CVE-2026-120164
+    cvss: 10
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-89132
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-120164
 updates:
-  - at: "2026-12-08T04:01:11Z"
+  - at: "2026-12-08T04:01:12Z"
     level: L2
-    summary: added CVE-2026-135833 +4
+    summary: added CVE-2026-66769 +3
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-135833
       - https://nvd.nist.gov/vuln/detail/CVE-2026-66769
       - https://nvd.nist.gov/vuln/detail/CVE-2026-89109
       - https://nvd.nist.gov/vuln/detail/CVE-2026-89123
       - https://nvd.nist.gov/vuln/detail/CVE-2026-89132
+  - at: "2026-12-08T08:08:37Z"
+    level: L2
+    summary: added CVE-2026-120164
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-120164
 ---
 
 ## Overview
