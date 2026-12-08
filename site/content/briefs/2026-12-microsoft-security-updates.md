@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 21
-activity_at: "2026-12-08T18:28:44Z"
+revision: 22
+activity_at: "2026-12-08T18:33:11Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -255,11 +255,27 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-109470
+  - revision: 22
+    at: "2026-12-08T18:33:11Z"
+    checksum: sha256:188c7c5701c8d89d5ef5122f38b851248bab2d04fb98234e4ad82d69c457fc97
+    summary: added CVE-2026-103566 +3
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-103566
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-105555
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-105730
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-109458
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-08T18:27:56Z"
+lastmod: "2026-12-08T18:30:48Z"
 type: threat
 types:
   - threat
@@ -400,14 +416,30 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-08T18:27:53.658006093Z
+  CVE-2026-103566:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T18:30:40.711666178Z
+  CVE-2026-105555:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T18:30:44.188235517Z
   CVE-2026-105727:
     status: verified
     source: nvd
     checked_at: 2026-12-07T21:59:33.05699772Z
+  CVE-2026-105730:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T18:30:46.933008929Z
   CVE-2026-106473:
     status: verified
     source: nvd
     checked_at: 2026-12-08T18:27:53.918435528Z
+  CVE-2026-109458:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T18:30:48.487067652Z
   CVE-2026-109470:
     status: verified
     source: nvd
@@ -529,27 +561,27 @@ cves:
     epss: 0.01039
     kev_status: "false"
   - id: CVE-2026-109470
+    product: Remote Desktop Client
     cvss: 9.6
     kev_status: "false"
+  - id: CVE-2026-103566
+    product: Hyper-V
+    cvss: 8.2
+    kev_status: "false"
+  - id: CVE-2026-105555
+    product: Windows Maps
+    cvss: 7
+    kev_status: "false"
+  - id: CVE-2026-105730
+    product: Windows Subsystem for Linux
+    cvss: 7
+    kev_status: "false"
+  - id: CVE-2026-109458
+    cvss: 7
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-109470
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-109458
 updates:
-  - at: "2026-12-07T19:48:11Z"
-    level: L2
-    summary: added CVE-2020-1108, CVE-2021-26423, CVE-2026-69877
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2020-1108
-      - https://nvd.nist.gov/vuln/detail/CVE-2021-26423
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-69877
-  - at: "2026-12-07T21:59:33Z"
-    level: L2
-    summary: added CVE-2026-105727
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-105727
   - at: "2026-12-08T18:27:56Z"
     level: L2
     summary: added CVE-2026-109470
@@ -557,11 +589,21 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-109470
+  - at: "2026-12-08T18:30:40Z"
+    level: L2
+    summary: added CVE-2026-103566 +3
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-103566
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-105555
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-105730
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-109458
 ---
 
 ## Overview
 
-This roundup covers 21 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure DevOps CLI, Azure Portal, Configuration Manager, Copilot, Dynamics NAV, Exchange Server, Mono, Profile Data Roaming Service, Visual Studio Code.
+This roundup covers 25 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, 365 Apps, 365 Copilot, Azure API Management, Azure Center for SAP Solutions, Azure Data Explorer plugin, Azure DevOps CLI, Azure Portal, Configuration Manager, Copilot, Dynamics NAV, Exchange Server, Hyper-V, Mono, Profile Data Roaming Service, Remote Desktop Client, Visual Studio Code, Windows Maps, Windows Subsystem for Linux.
 
 ## Summary
 
@@ -574,7 +616,7 @@ This roundup covers 21 Microsoft security vulnerabilities. CVSS base scores rang
 | [CVE-2026-102232](#cve-2026-102232) | Visual Studio Code | High | 7.0 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-102232) (authoritative) |
 | [CVE-2026-69370](#cve-2026-69370) | Visual Studio Code | High | 8.8 | 0.86% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69370) (authoritative) |
 | [CVE-2026-70049](#cve-2026-70049) | Configuration Manager | High | 8.0 | 2.66% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70049) (authoritative) |
-| [CVE-2026-109480](#cve-2026-109480) | Profile Data Roaming Service | Critical | 9.6 | 1.07% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109480) (authoritative) |
+| [CVE-2026-109480](#cve-2026-109480) | Profile Data Roaming Service | Critical | 9.6 | 1.11% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109480) (authoritative) |
 | [CVE-2026-69515](#cve-2026-69515) | Azure Portal | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515) (authoritative) |
 | [CVE-2026-133300](#cve-2026-133300) | Azure Center for SAP Solutions | Critical | 10.0 | 1.50% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300) (authoritative) |
 | [CVE-2026-118743](#cve-2026-118743) | Copilot | Critical | 9.6 | 1.15% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743) (authoritative) |
@@ -588,6 +630,10 @@ This roundup covers 21 Microsoft security vulnerabilities. CVSS base scores rang
 | [CVE-2021-26423](#cve-2021-26423) | .NET | High | 7.5 | 3.90% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2021-26423) (authoritative) |
 | [CVE-2026-69877](#cve-2026-69877) | Azure DevOps CLI |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69877) (authoritative) |
 | [CVE-2026-105727](#cve-2026-105727) | Dynamics NAV (2018) | High | 8.8 | 1.04% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-105727) (authoritative) |
+| [CVE-2026-109470](#cve-2026-109470) | Remote Desktop Client | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109470) (authoritative) |
+| [CVE-2026-103566](#cve-2026-103566) | Hyper-V | High | 8.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-103566) (authoritative) |
+| [CVE-2026-105555](#cve-2026-105555) | Windows Maps | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-105555) (authoritative) |
+| [CVE-2026-105730](#cve-2026-105730) | Windows Subsystem for Linux | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-105730) (authoritative) |
 
 
 ## By product
@@ -817,3 +863,39 @@ Affected products:
 - Dynamics NAV (2018)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-105727
+
+## CVE-2026-109470
+
+A trust boundary violation vulnerability in the Microsoft Remote Desktop Client allows a remote, unauthorized attacker to achieve arbitrary code execution via the network. This vulnerability carries a high CVSS base score of 9.6, indicating significant potential for impact and ease of remote exploitation.
+
+Affected products:
+- Remote Desktop Client
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-109470
+
+## CVE-2026-103566
+
+CVE-2026-103566 describes a stack-based buffer overflow vulnerability in Windows Hyper-V that allows an authorized attacker to escalate privileges locally. The vulnerability is triggered during interactions with the hypervisor, necessitating existing local access to the system.
+
+Affected products:
+- Hyper-V
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-103566
+
+## CVE-2026-105555
+
+CVE-2026-105555 is an integer underflow vulnerability in the Windows Maps application. An authorized local attacker can exploit this flaw to escalate privileges on the affected Windows system.
+
+Affected products:
+- Windows Maps
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-105555
+
+## CVE-2026-105730
+
+A use-after-free vulnerability exists in the Windows Subsystem for Linux (WSL) that allows a locally authenticated attacker to elevate their privileges. Successful exploitation requires the attacker to already have local access to the system.
+
+Affected products:
+- Windows Subsystem for Linux
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-105730

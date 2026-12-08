@@ -1,13 +1,29 @@
 ---
 brief_id: brief-2026-12-qualcomm-security-updates
 event_id: brief-2026-12-qualcomm-security-updates
-revision: 1
-activity_at: "2026-12-08T18:27:57Z"
+revision: 2
+activity_at: "2026-12-08T18:33:11Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-08T18:33:11Z"
+    checksum: sha256:eea596b0e29d2d10aa1ec47454ffa297693b37e966cdbcedee678e93c276fc8a
+    summary: added CVE-2026-79998, CVE-2026-80002, CVE-2026-80004
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-79998
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-80002
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-80004
 title: Qualcomm Security Updates - December 2026
 slug: 2026-12-qualcomm-security-updates
 description: Roundup of Qualcomm security advisories published in December 2026.
 date: "2026-12-08T18:27:57Z"
-lastmod: "2026-12-08T18:28:17Z"
+lastmod: "2026-12-08T18:29:52Z"
 type: threat
 types:
   - threat
@@ -84,6 +100,18 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-08T18:28:17.669298011Z
+  CVE-2026-79998:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T18:29:49.37076519Z
+  CVE-2026-80002:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T18:29:51.176030548Z
+  CVE-2026-80004:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T18:29:52.663310281Z
 cves:
   - id: CVE-2026-21377
     product: Qualcomm Trusted Execution Environment
@@ -134,26 +162,44 @@ cves:
     product: Qualcomm Product
     kev_status: "false"
   - id: CVE-2026-79997
+    product: FastRPC
+    kev_status: "false"
+  - id: CVE-2026-79998
+    product: Qualcomm Snapdragon
+    cvss: 7.8
+    kev_status: "false"
+  - id: CVE-2026-80002
+    product: Qualcomm GPU Driver
+    cvss: 7.8
+    kev_status: "false"
+  - id: CVE-2026-80004
+    cvss: 7.8
     kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-79997
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-80004
 updates:
-  - at: "2026-12-08T18:28:11Z"
+  - at: "2026-12-08T18:28:16Z"
     level: L2
-    summary: added CVE-2026-66130 +4
+    summary: added CVE-2026-66137, CVE-2026-79997
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-66130
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-66131
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-66136
       - https://nvd.nist.gov/vuln/detail/CVE-2026-66137
       - https://nvd.nist.gov/vuln/detail/CVE-2026-79997
+  - at: "2026-12-08T18:29:49Z"
+    level: L2
+    summary: added CVE-2026-79998, CVE-2026-80002, CVE-2026-80004
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-79998
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-80002
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-80004
 ---
 
 ## Overview
 
-This roundup covers 15 Qualcomm security vulnerabilities. All have a CVSS base score of 7.8. None are reported as actively exploited at the time of release. The issues affect Camera Driver, FastRPC, LTM configuration, PMIC driver, Powerline communication hardware, Qualcomm DSP Firmware, Qualcomm Processor, Qualcomm Product, Qualcomm Trusted Execution Environment, Qualcomm Wireless Chipsets, Qualcomm products, TrustZone, Wi-Fi chips, Wi-Fi chipsets, WiFi beacon.
+This roundup covers 18 Qualcomm security vulnerabilities. All have a CVSS base score of 7.8. None are reported as actively exploited at the time of release. The issues affect Camera Driver, FastRPC, LTM configuration, PMIC driver, Powerline communication hardware, Qualcomm DSP Firmware, Qualcomm GPU Driver, Qualcomm Processor, Qualcomm Product, Qualcomm Snapdragon, Qualcomm Trusted Execution Environment, Qualcomm Wireless Chipsets, Qualcomm products, TrustZone, Wi-Fi chips, Wi-Fi chipsets, WiFi beacon.
 
 ## Summary
 
@@ -174,7 +220,14 @@ This roundup covers 15 Qualcomm security vulnerabilities. All have a CVSS base s
 | [CVE-2026-66131](#cve-2026-66131) | Qualcomm Processor | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66131) (authoritative) |
 | [CVE-2026-66136](#cve-2026-66136) | PMIC driver |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66136) (authoritative) |
 | [CVE-2026-66137](#cve-2026-66137) | Qualcomm Product |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66137) (authoritative) |
+| [CVE-2026-79997](#cve-2026-79997) | FastRPC |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-79997) (authoritative) |
+| [CVE-2026-79998](#cve-2026-79998) | Qualcomm Snapdragon | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-79998) (authoritative) |
+| [CVE-2026-80002](#cve-2026-80002) | Qualcomm GPU Driver | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-80002) (authoritative) |
 
+
+## By product
+
+- **FastRPC**: [CVE-2026-66121](#cve-2026-66121), [CVE-2026-79997](#cve-2026-79997)
 
 ## Recommendation
 
@@ -314,3 +367,30 @@ Affected products:
 - Qualcomm Product
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-66137
+
+## CVE-2026-79997
+
+A memory corruption vulnerability exists in Qualcomm's FastRPC implementation, caused by an incorrect handle type being passed during buffer address updates. This issue could potentially allow an attacker to trigger memory corruption when processing FastRPC requests.
+
+Affected products:
+- FastRPC
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-79997
+
+## CVE-2026-79998
+
+CVE-2026-79998 describes a memory corruption vulnerability in Qualcomm hardware components related to the processing of memory mapping requests involving zero-size allocations during pool memory operations. This type of memory corruption typically permits an attacker to achieve local privilege escalation or arbitrary code execution within the context of the affected firmware or driver.
+
+Affected products:
+- Qualcomm Snapdragon
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-79998
+
+## CVE-2026-80002
+
+CVE-2026-80002 describes a memory corruption vulnerability in Qualcomm GPU drivers. The issue occurs during the processing of GPU memory entries when handling speculative page faults while failing to properly acquire the memory map lock. This flaw could potentially allow an attacker to achieve privilege escalation or system instability via local access to the GPU subsystem.
+
+Affected products:
+- Qualcomm GPU Driver
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-80002
