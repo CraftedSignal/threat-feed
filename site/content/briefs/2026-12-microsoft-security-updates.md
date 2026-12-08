@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 46
-activity_at: "2026-12-08T22:49:54Z"
+revision: 47
+activity_at: "2026-12-08T22:53:35Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -656,11 +656,25 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-130183
       - https://nvd.nist.gov/vuln/detail/CVE-2026-130185
       - https://nvd.nist.gov/vuln/detail/CVE-2026-130186
+  - revision: 47
+    at: "2026-12-08T22:53:35Z"
+    checksum: sha256:47b78f6bb5767eb31f34bc5165ed9956a5aec42c337c08ce3679bca88e4cd37a
+    summary: added CVE-2026-130219, CVE-2026-130220
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-130219
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-130220
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-08T22:49:23Z"
+lastmod: "2026-12-08T22:53:06Z"
 type: threat
 types:
   - threat
@@ -2678,10 +2692,110 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-08T22:49:23.367816384Z
+  CVE-2026-130187:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:50:55.821082439Z
+  CVE-2026-130188:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:51:01.396638027Z
+  CVE-2026-130189:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:51:06.416911085Z
+  CVE-2026-130191:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:51:11.581889Z
+  CVE-2026-130193:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:51:16.611249348Z
+  CVE-2026-130194:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:51:22.114077419Z
+  CVE-2026-130195:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:51:27.191502257Z
   CVE-2026-130196:
     status: verified
     source: nvd
     checked_at: 2026-12-08T20:32:05.613088081Z
+  CVE-2026-130197:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:51:32.767477506Z
+  CVE-2026-130198:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:51:38.186260778Z
+  CVE-2026-130199:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:51:43.457036872Z
+  CVE-2026-130201:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:51:48.55784556Z
+  CVE-2026-130202:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T22:51:53.834234524Z
+  CVE-2026-130204:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T22:51:59.070836579Z
+  CVE-2026-130205:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:52:04.996467781Z
+  CVE-2026-130207:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:52:10.261392107Z
+  CVE-2026-130209:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:52:15.662415779Z
+  CVE-2026-130210:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:52:20.910105524Z
+  CVE-2026-130213:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:52:26.182811909Z
+  CVE-2026-130214:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:52:31.540849253Z
+  CVE-2026-130215:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T22:52:36.926979356Z
+  CVE-2026-130216:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:52:42.233760361Z
+  CVE-2026-130217:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:52:48.173184224Z
+  CVE-2026-130218:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:52:53.578927656Z
+  CVE-2026-130219:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:53:00.178724326Z
+  CVE-2026-130220:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T22:53:05.757306495Z
   CVE-2026-131664:
     status: verified
     source: cve_program
@@ -4544,27 +4658,130 @@ cves:
     cvss: 7.5
     kev_status: "false"
   - id: CVE-2026-130186
+    product: Office Excel
     cvss: 7.5
     kev_status: "false"
+  - id: CVE-2026-130187
+    product: Office Excel
+    cvss: 7.5
+    kev_status: "false"
+  - id: CVE-2026-130188
+    product: Office Excel
+    cvss: 7.5
+    kev_status: "false"
+  - id: CVE-2026-130189
+    product: Office Word
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-130191
+    product: SharePoint
+    cvss: 7.3
+    kev_status: "false"
+  - id: CVE-2026-130193
+    product: Office Excel
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-130194
+    product: Office Excel
+    cvss: 7.5
+    kev_status: "false"
+  - id: CVE-2026-130195
+    product: Office SharePoint
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-130197
+    product: Office SharePoint
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-130198
+    product: Office Excel
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-130199
+    product: SharePoint
+    cvss: 7.5
+    kev_status: "false"
+  - id: CVE-2026-130201
+    product: Office SharePoint
+    cvss: 7.3
+    kev_status: "false"
+  - id: CVE-2026-130202
+    product: Office Word
+    kev_status: "false"
+  - id: CVE-2026-130204
+    product: Office Excel
+    kev_status: "false"
+  - id: CVE-2026-130205
+    product: Office Excel
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-130207
+    product: Office Word
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-130209
+    product: Office Excel
+    cvss: 7.5
+    kev_status: "false"
+  - id: CVE-2026-130210
+    product: Microsoft Office Excel
+    cvss: 7.5
+    kev_status: "false"
+  - id: CVE-2026-130213
+    product: Office Excel
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-130214
+    product: Office
+    cvss: 7.5
+    kev_status: "false"
+  - id: CVE-2026-130215
+    product: Office Excel
+    kev_status: "false"
+  - id: CVE-2026-130216
+    product: Office Excel
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-130217
+    product: Office Excel
+    cvss: 7.8
+    kev_status: "false"
+  - id: CVE-2026-130218
+    product: Office Visio
+    cvss: 7.5
+    kev_status: "false"
+  - id: CVE-2026-130219
+    product: Excel
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-130220
+    cvss: 8.8
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-130186
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-130220
 updates:
-  - at: "2026-12-08T22:49:02Z"
+  - at: "2026-12-08T22:52:43Z"
     level: L2
-    summary: added CVE-2026-130147 +4
+    summary: added CVE-2026-130216, CVE-2026-130217, CVE-2026-130218
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-130147
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-130181
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-130183
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-130185
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-130186
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-130216
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-130217
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-130218
+  - at: "2026-12-08T22:53:00Z"
+    level: L2
+    summary: added CVE-2026-130219, CVE-2026-130220
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-130219
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-130220
 ---
 
 ## Overview
 
-This roundup covers 487 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, 365 Apps, 365 Copilot, ActiveX Installer Service, Application Information Services, Application Virtualization, Azure API Management, Azure Arc-enabled SQL Server, Azure CLI, Azure Center for SAP Solutions, Azure CycleCloud, Azure Data Explorer plugin, Azure DevOps CLI, Azure Portal, Bluetooth Driver, BranchCache, CNG Key Isolation Service, Color Management, Common Log File System Driver, Configuration Manager, Console Window Host, Copilot, CoreShell, DHCP Server, Defender for Identity, Desktop Window Manager, Diagnostic Policy Service, Dynamics 365, Dynamics NAV, Encrypting File System, Excel, Exchange Online, Exchange Server, Graphics Component, Host Guardian Service, Hyper-V, Internet Explorer, Internet Information Services, Internet Messaging API, Intune, Local Security Authority, Microsoft Graphics Component, Microsoft Office Excel, Microsoft QUIC, Mono, Office, Office Access, Office Excel, Office Outlook, Office PowerPoint, Office SharePoint, Office Visio, Office Word, OneDrive, OneNote, PowerShell, Profile Data Roaming Service, Push Message Routing Service, PushToInstall Service, Remote Desktop, Remote Desktop Client, Remote Desktop Licensing Service, Remote Desktop Services, Routing and Remote Access Service, SQL Server, Servicing Stack Updates, SharePoint, SymCrypt, Teams, Trace Data Helper, User Experience Virtualization, Visual Studio, Visual Studio Code, Windows, Windows 10, Windows AppX Deployment Service, Windows Audio Service, Windows Autopilot, Windows Biometric Service, Windows CD-ROM Driver, Windows CNG Key Isolation Service, Windows COM, Windows COM+ Event System Service, Windows Camera Frame Server, Windows Cloud Files Mini Filter Driver, Windows Codecs Library, Windows Compatibility Inventory Service, Windows Connected Devices Platform Service, Windows Connected User Experiences and Telemetry, Windows CoreShell, Windows Cryptographic Services, Windows DHCP Client, Windows DHCP Server, Windows DNS, Windows DWM Core Library, Windows Defender Application Control, Windows Deployment Services, Windows Device Query Broker, Windows Diagnostic Execution Service, Windows Diagnostic Policy Service, Windows Distributed File System, Windows EAPHost Service, Windows Encrypting File System, Windows Event Logging Service, Windows Failover Cluster, Windows Fast FAT Driver, Windows Fax Service, Windows Fax and Scan Service, Windows Filtering Platform, Windows GDI, Windows GDI+, Windows Graphics Kernel, Windows Group Policy Preference Client, Windows HTTP Protocol Stack, Windows Hyper-V, Windows Imaging Component, Windows Installer, Windows Isolation Session Service, Windows Kernel, Windows Link Layer Topology Discovery Protocol, Windows MIDI Service Module, Windows Management Instrumentation, Windows Maps, Windows Media, Windows Media Foundation, Windows Mobile Broadband, Windows Mobile Device Management, Windows MultiPoint Services, Windows NFC Class Extension, Windows Narrator, Windows Network Connection Broker, Windows Network Connectivity Assistant Service, Windows Network File System, Windows Network Setup Service, Windows Overlay Filter, Windows Performance Counters, Windows Performance Logs and Alerts Service, Windows Point of Service, Windows Portable Device File System Driver, Windows Process State Manager, Windows Projected File System, Windows Push Notification Core, Windows Remote Assistance, Windows Remote Desktop, Windows Remote Procedure Call, Windows Resource Manager, Windows Routing and Remote Access Service, Windows SMB Client, Windows SNMP Service, Windows Search Component, Windows Sensor Data Service, Windows Services and Controller App, Windows Shell, Windows Storage Management Provider, Windows Storage Port Driver, Windows Storage Spaces Controller, Windows Subsystem for Linux, Windows TCP/IP, Windows Task Scheduler, Windows Telephony Service, Windows USB Driver, Windows Update Stack, Windows User Manager Service, Windows Web Platform Storage, Windows Wi-Fi Driver, Windows Workstation Service, Winlogon.
+This roundup covers 512 Microsoft security vulnerabilities. CVSS base scores range from 5.3 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, 365 Apps, 365 Copilot, ActiveX Installer Service, Application Information Services, Application Virtualization, Azure API Management, Azure Arc-enabled SQL Server, Azure CLI, Azure Center for SAP Solutions, Azure CycleCloud, Azure Data Explorer plugin, Azure DevOps CLI, Azure Portal, Bluetooth Driver, BranchCache, CNG Key Isolation Service, Color Management, Common Log File System Driver, Configuration Manager, Console Window Host, Copilot, CoreShell, DHCP Server, Defender for Identity, Desktop Window Manager, Diagnostic Policy Service, Dynamics 365, Dynamics NAV, Encrypting File System, Excel, Exchange Online, Exchange Server, Graphics Component, Host Guardian Service, Hyper-V, Internet Explorer, Internet Information Services, Internet Messaging API, Intune, Local Security Authority, Microsoft Graphics Component, Microsoft Office Excel, Microsoft QUIC, Mono, Office, Office Access, Office Excel, Office Outlook, Office PowerPoint, Office SharePoint, Office Visio, Office Word, OneDrive, OneNote, PowerShell, Profile Data Roaming Service, Push Message Routing Service, PushToInstall Service, Remote Desktop, Remote Desktop Client, Remote Desktop Licensing Service, Remote Desktop Services, Routing and Remote Access Service, SQL Server, Servicing Stack Updates, SharePoint, SymCrypt, Teams, Trace Data Helper, User Experience Virtualization, Visual Studio, Visual Studio Code, Windows, Windows 10, Windows AppX Deployment Service, Windows Audio Service, Windows Autopilot, Windows Biometric Service, Windows CD-ROM Driver, Windows CNG Key Isolation Service, Windows COM, Windows COM+ Event System Service, Windows Camera Frame Server, Windows Cloud Files Mini Filter Driver, Windows Codecs Library, Windows Compatibility Inventory Service, Windows Connected Devices Platform Service, Windows Connected User Experiences and Telemetry, Windows CoreShell, Windows Cryptographic Services, Windows DHCP Client, Windows DHCP Server, Windows DNS, Windows DWM Core Library, Windows Defender Application Control, Windows Deployment Services, Windows Device Query Broker, Windows Diagnostic Execution Service, Windows Diagnostic Policy Service, Windows Distributed File System, Windows EAPHost Service, Windows Encrypting File System, Windows Event Logging Service, Windows Failover Cluster, Windows Fast FAT Driver, Windows Fax Service, Windows Fax and Scan Service, Windows Filtering Platform, Windows GDI, Windows GDI+, Windows Graphics Kernel, Windows Group Policy Preference Client, Windows HTTP Protocol Stack, Windows Hyper-V, Windows Imaging Component, Windows Installer, Windows Isolation Session Service, Windows Kernel, Windows Link Layer Topology Discovery Protocol, Windows MIDI Service Module, Windows Management Instrumentation, Windows Maps, Windows Media, Windows Media Foundation, Windows Mobile Broadband, Windows Mobile Device Management, Windows MultiPoint Services, Windows NFC Class Extension, Windows Narrator, Windows Network Connection Broker, Windows Network Connectivity Assistant Service, Windows Network File System, Windows Network Setup Service, Windows Overlay Filter, Windows Performance Counters, Windows Performance Logs and Alerts Service, Windows Point of Service, Windows Portable Device File System Driver, Windows Process State Manager, Windows Projected File System, Windows Push Notification Core, Windows Remote Assistance, Windows Remote Desktop, Windows Remote Procedure Call, Windows Resource Manager, Windows Routing and Remote Access Service, Windows SMB Client, Windows SNMP Service, Windows Search Component, Windows Sensor Data Service, Windows Services and Controller App, Windows Shell, Windows Storage Management Provider, Windows Storage Port Driver, Windows Storage Spaces Controller, Windows Subsystem for Linux, Windows TCP/IP, Windows Task Scheduler, Windows Telephony Service, Windows USB Driver, Windows Update Stack, Windows User Manager Service, Windows Web Platform Storage, Windows Wi-Fi Driver, Windows Workstation Service, Winlogon.
 
 ## Summary
 
@@ -5057,6 +5274,31 @@ This roundup covers 487 Microsoft security vulnerabilities. CVSS base scores ran
 | [CVE-2026-130181](#cve-2026-130181) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130181) (authoritative) |
 | [CVE-2026-130183](#cve-2026-130183) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130183) (authoritative) |
 | [CVE-2026-130185](#cve-2026-130185) | Excel | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130185) (authoritative) |
+| [CVE-2026-130186](#cve-2026-130186) | Office Excel | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130186) (authoritative) |
+| [CVE-2026-130187](#cve-2026-130187) | Office Excel | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130187) (authoritative) |
+| [CVE-2026-130188](#cve-2026-130188) | Office Excel | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130188) (authoritative) |
+| [CVE-2026-130189](#cve-2026-130189) | Office Word | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130189) (authoritative) |
+| [CVE-2026-130191](#cve-2026-130191) | SharePoint | High | 7.3 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130191) (authoritative) |
+| [CVE-2026-130193](#cve-2026-130193) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130193) (authoritative) |
+| [CVE-2026-130194](#cve-2026-130194) | Office Excel | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130194) (authoritative) |
+| [CVE-2026-130195](#cve-2026-130195) | Office SharePoint | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130195) (authoritative) |
+| [CVE-2026-130197](#cve-2026-130197) | Office SharePoint | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130197) (authoritative) |
+| [CVE-2026-130198](#cve-2026-130198) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130198) (authoritative) |
+| [CVE-2026-130199](#cve-2026-130199) | SharePoint | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130199) (authoritative) |
+| [CVE-2026-130201](#cve-2026-130201) | Office SharePoint | High | 7.3 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130201) (authoritative) |
+| [CVE-2026-130202](#cve-2026-130202) | Office Word |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130202) (authoritative) |
+| [CVE-2026-130204](#cve-2026-130204) | Office Excel |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130204) (authoritative) |
+| [CVE-2026-130205](#cve-2026-130205) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130205) (authoritative) |
+| [CVE-2026-130207](#cve-2026-130207) | Office Word | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130207) (authoritative) |
+| [CVE-2026-130209](#cve-2026-130209) | Office Excel | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130209) (authoritative) |
+| [CVE-2026-130210](#cve-2026-130210) | Microsoft Office Excel | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130210) (authoritative) |
+| [CVE-2026-130213](#cve-2026-130213) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130213) (authoritative) |
+| [CVE-2026-130214](#cve-2026-130214) | Office | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130214) (authoritative) |
+| [CVE-2026-130215](#cve-2026-130215) | Office Excel |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130215) (authoritative) |
+| [CVE-2026-130216](#cve-2026-130216) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130216) (authoritative) |
+| [CVE-2026-130217](#cve-2026-130217) | Office Excel | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130217) (authoritative) |
+| [CVE-2026-130218](#cve-2026-130218) | Office Visio | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130218) (authoritative) |
+| [CVE-2026-130219](#cve-2026-130219) | Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130219) (authoritative) |
 
 
 ## By product
@@ -5071,27 +5313,28 @@ This roundup covers 487 Microsoft security vulnerabilities. CVSS base scores ran
 - **Console Window Host**: [CVE-2026-122539](#cve-2026-122539), [CVE-2026-122632](#cve-2026-122632), [CVE-2026-129193](#cve-2026-129193)
 - **Dynamics NAV**: [CVE-2026-105727](#cve-2026-105727), [CVE-2026-100214](#cve-2026-100214), [CVE-2026-102226](#cve-2026-102226)
 - **Encrypting File System**: [CVE-2026-122294](#cve-2026-122294), [CVE-2026-128163](#cve-2026-128163)
-- **Excel**: [CVE-2026-122613](#cve-2026-122613), [CVE-2026-122940](#cve-2026-122940), [CVE-2026-125153](#cve-2026-125153), [CVE-2026-129208](#cve-2026-129208), [CVE-2026-129209](#cve-2026-129209), [CVE-2026-129214](#cve-2026-129214), [CVE-2026-129216](#cve-2026-129216), [CVE-2026-130096](#cve-2026-130096), [CVE-2026-130102](#cve-2026-130102), [CVE-2026-130116](#cve-2026-130116), [CVE-2026-130122](#cve-2026-130122), [CVE-2026-130123](#cve-2026-130123), [CVE-2026-130124](#cve-2026-130124), [CVE-2026-130125](#cve-2026-130125), [CVE-2026-130129](#cve-2026-130129), [CVE-2026-130146](#cve-2026-130146), [CVE-2026-130185](#cve-2026-130185)
+- **Excel**: [CVE-2026-122613](#cve-2026-122613), [CVE-2026-122940](#cve-2026-122940), [CVE-2026-125153](#cve-2026-125153), [CVE-2026-129208](#cve-2026-129208), [CVE-2026-129209](#cve-2026-129209), [CVE-2026-129214](#cve-2026-129214), [CVE-2026-129216](#cve-2026-129216), [CVE-2026-130096](#cve-2026-130096), [CVE-2026-130102](#cve-2026-130102), [CVE-2026-130116](#cve-2026-130116), [CVE-2026-130122](#cve-2026-130122), [CVE-2026-130123](#cve-2026-130123), [CVE-2026-130124](#cve-2026-130124), [CVE-2026-130125](#cve-2026-130125), [CVE-2026-130129](#cve-2026-130129), [CVE-2026-130146](#cve-2026-130146), [CVE-2026-130185](#cve-2026-130185), [CVE-2026-130219](#cve-2026-130219)
 - **Exchange Online**: [CVE-2026-128173](#cve-2026-128173), [CVE-2026-131664](#cve-2026-131664)
 - **Exchange Server**: [CVE-2020-17141](#cve-2020-17141), [CVE-2026-70571](#cve-2026-70571), [CVE-2026-77910](#cve-2026-77910), [CVE-2026-118158](#cve-2026-118158), [CVE-2026-132573](#cve-2026-132573), [CVE-2026-132575](#cve-2026-132575), [CVE-2026-118155](#cve-2026-118155)
 - **Graphics Component**: [CVE-2026-122478](#cve-2026-122478), [CVE-2026-122492](#cve-2026-122492), [CVE-2026-122549](#cve-2026-122549), [CVE-2026-122555](#cve-2026-122555), [CVE-2026-122645](#cve-2026-122645), [CVE-2026-122722](#cve-2026-122722), [CVE-2026-122839](#cve-2026-122839), [CVE-2026-126516](#cve-2026-126516), [CVE-2026-128283](#cve-2026-128283)
 - **Hyper-V**: [CVE-2026-103566](#cve-2026-103566), [CVE-2026-116711](#cve-2026-116711), [CVE-2026-118121](#cve-2026-118121), [CVE-2026-118281](#cve-2026-118281), [CVE-2026-119973](#cve-2026-119973), [CVE-2026-122201](#cve-2026-122201), [CVE-2026-122203](#cve-2026-122203), [CVE-2026-122209](#cve-2026-122209), [CVE-2026-122212](#cve-2026-122212), [CVE-2026-122216](#cve-2026-122216), [CVE-2026-122217](#cve-2026-122217), [CVE-2026-122218](#cve-2026-122218), [CVE-2026-122278](#cve-2026-122278), [CVE-2026-122677](#cve-2026-122677), [CVE-2026-122767](#cve-2026-122767), [CVE-2026-122805](#cve-2026-122805), [CVE-2026-122978](#cve-2026-122978), [CVE-2026-125601](#cve-2026-125601), [CVE-2026-125605](#cve-2026-125605), [CVE-2026-125609](#cve-2026-125609), [CVE-2026-125610](#cve-2026-125610), [CVE-2026-126517](#cve-2026-126517), [CVE-2026-126520](#cve-2026-126520), [CVE-2026-128280](#cve-2026-128280), [CVE-2026-128282](#cve-2026-128282), [CVE-2026-128290](#cve-2026-128290), [CVE-2026-129197](#cve-2026-129197)
 - **Internet Explorer**: [CVE-2026-122597](#cve-2026-122597), [CVE-2026-122600](#cve-2026-122600), [CVE-2026-127993](#cve-2026-127993)
 - **Internet Information Services**: [CVE-2026-128008](#cve-2026-128008), [CVE-2026-128170](#cve-2026-128170), [CVE-2026-128183](#cve-2026-128183), [CVE-2026-128254](#cve-2026-128254)
+- **Microsoft Office Excel**: [CVE-2026-129212](#cve-2026-129212), [CVE-2026-130210](#cve-2026-130210)
 - **Microsoft QUIC**: [CVE-2026-122185](#cve-2026-122185), [CVE-2026-122187](#cve-2026-122187)
-- **Office**: [CVE-2026-122553](#cve-2026-122553), [CVE-2026-122599](#cve-2026-122599), [CVE-2026-129205](#cve-2026-129205), [CVE-2026-130112](#cve-2026-130112), [CVE-2026-130135](#cve-2026-130135), [CVE-2026-130140](#cve-2026-130140)
+- **Office**: [CVE-2026-122553](#cve-2026-122553), [CVE-2026-122599](#cve-2026-122599), [CVE-2026-129205](#cve-2026-129205), [CVE-2026-130112](#cve-2026-130112), [CVE-2026-130135](#cve-2026-130135), [CVE-2026-130140](#cve-2026-130140), [CVE-2026-130214](#cve-2026-130214)
 - **Office Access**: [CVE-2026-130120](#cve-2026-130120), [CVE-2026-130128](#cve-2026-130128), [CVE-2026-130130](#cve-2026-130130)
-- **Office Excel**: [CVE-2026-122618](#cve-2026-122618), [CVE-2026-124139](#cve-2026-124139), [CVE-2026-124208](#cve-2026-124208), [CVE-2026-125156](#cve-2026-125156), [CVE-2026-125555](#cve-2026-125555), [CVE-2026-129210](#cve-2026-129210), [CVE-2026-130119](#cve-2026-130119), [CVE-2026-130137](#cve-2026-130137), [CVE-2026-130181](#cve-2026-130181), [CVE-2026-130183](#cve-2026-130183)
+- **Office Excel**: [CVE-2026-122618](#cve-2026-122618), [CVE-2026-124139](#cve-2026-124139), [CVE-2026-124208](#cve-2026-124208), [CVE-2026-125156](#cve-2026-125156), [CVE-2026-125555](#cve-2026-125555), [CVE-2026-129210](#cve-2026-129210), [CVE-2026-130119](#cve-2026-130119), [CVE-2026-130137](#cve-2026-130137), [CVE-2026-130181](#cve-2026-130181), [CVE-2026-130183](#cve-2026-130183), [CVE-2026-130186](#cve-2026-130186), [CVE-2026-130187](#cve-2026-130187), [CVE-2026-130188](#cve-2026-130188), [CVE-2026-130193](#cve-2026-130193), [CVE-2026-130194](#cve-2026-130194), [CVE-2026-130198](#cve-2026-130198), [CVE-2026-130204](#cve-2026-130204), [CVE-2026-130205](#cve-2026-130205), [CVE-2026-130209](#cve-2026-130209), [CVE-2026-130213](#cve-2026-130213), [CVE-2026-130215](#cve-2026-130215), [CVE-2026-130216](#cve-2026-130216), [CVE-2026-130217](#cve-2026-130217)
 - **Office PowerPoint**: [CVE-2026-130109](#cve-2026-130109), [CVE-2026-130133](#cve-2026-130133), [CVE-2026-130143](#cve-2026-130143)
-- **Office SharePoint**: [CVE-2026-124101](#cve-2026-124101), [CVE-2026-124232](#cve-2026-124232), [CVE-2026-125133](#cve-2026-125133)
-- **Office Visio**: [CVE-2026-130095](#cve-2026-130095), [CVE-2026-130098](#cve-2026-130098), [CVE-2026-130134](#cve-2026-130134), [CVE-2026-122804](#cve-2026-122804), [CVE-2026-129213](#cve-2026-129213)
-- **Office Word**: [CVE-2026-122945](#cve-2026-122945), [CVE-2026-129191](#cve-2026-129191), [CVE-2026-129207](#cve-2026-129207), [CVE-2026-130097](#cve-2026-130097), [CVE-2026-130101](#cve-2026-130101), [CVE-2026-130103](#cve-2026-130103), [CVE-2026-130105](#cve-2026-130105), [CVE-2026-130106](#cve-2026-130106), [CVE-2026-130107](#cve-2026-130107), [CVE-2026-130108](#cve-2026-130108), [CVE-2026-130110](#cve-2026-130110), [CVE-2026-130113](#cve-2026-130113), [CVE-2026-130117](#cve-2026-130117), [CVE-2026-130127](#cve-2026-130127), [CVE-2026-130136](#cve-2026-130136), [CVE-2026-130142](#cve-2026-130142), [CVE-2026-130145](#cve-2026-130145)
+- **Office SharePoint**: [CVE-2026-124101](#cve-2026-124101), [CVE-2026-124232](#cve-2026-124232), [CVE-2026-125133](#cve-2026-125133), [CVE-2026-130195](#cve-2026-130195), [CVE-2026-130197](#cve-2026-130197), [CVE-2026-130201](#cve-2026-130201)
+- **Office Visio**: [CVE-2026-130095](#cve-2026-130095), [CVE-2026-130098](#cve-2026-130098), [CVE-2026-130134](#cve-2026-130134), [CVE-2026-122804](#cve-2026-122804), [CVE-2026-129213](#cve-2026-129213), [CVE-2026-130218](#cve-2026-130218)
+- **Office Word**: [CVE-2026-122945](#cve-2026-122945), [CVE-2026-129191](#cve-2026-129191), [CVE-2026-129207](#cve-2026-129207), [CVE-2026-130097](#cve-2026-130097), [CVE-2026-130101](#cve-2026-130101), [CVE-2026-130103](#cve-2026-130103), [CVE-2026-130105](#cve-2026-130105), [CVE-2026-130106](#cve-2026-130106), [CVE-2026-130107](#cve-2026-130107), [CVE-2026-130108](#cve-2026-130108), [CVE-2026-130110](#cve-2026-130110), [CVE-2026-130113](#cve-2026-130113), [CVE-2026-130117](#cve-2026-130117), [CVE-2026-130127](#cve-2026-130127), [CVE-2026-130136](#cve-2026-130136), [CVE-2026-130142](#cve-2026-130142), [CVE-2026-130145](#cve-2026-130145), [CVE-2026-130189](#cve-2026-130189), [CVE-2026-130202](#cve-2026-130202), [CVE-2026-130207](#cve-2026-130207)
 - **PowerShell**: [CVE-2026-122687](#cve-2026-122687), [CVE-2026-125558](#cve-2026-125558), [CVE-2026-125567](#cve-2026-125567)
 - **Remote Desktop**: [CVE-2026-122208](#cve-2026-122208), [CVE-2026-122213](#cve-2026-122213)
 - **Routing and Remote Access Service**: [CVE-2026-122929](#cve-2026-122929), [CVE-2026-125602](#cve-2026-125602), [CVE-2026-128155](#cve-2026-128155)
 - **SQL Server**: [CVE-2026-124234](#cve-2026-124234), [CVE-2026-124237](#cve-2026-124237), [CVE-2026-124238](#cve-2026-124238), [CVE-2026-124241](#cve-2026-124241), [CVE-2026-124242](#cve-2026-124242), [CVE-2026-124243](#cve-2026-124243), [CVE-2026-124247](#cve-2026-124247)
 - **Servicing Stack Updates**: [CVE-2026-122819](#cve-2026-122819), [CVE-2026-122845](#cve-2026-122845), [CVE-2026-128276](#cve-2026-128276)
-- **SharePoint**: [CVE-2026-130196](#cve-2026-130196), [CVE-2026-122905](#cve-2026-122905), [CVE-2026-122981](#cve-2026-122981), [CVE-2026-126528](#cve-2026-126528), [CVE-2026-129203](#cve-2026-129203), [CVE-2026-129204](#cve-2026-129204), [CVE-2026-130141](#cve-2026-130141), [CVE-2026-130147](#cve-2026-130147)
+- **SharePoint**: [CVE-2026-130196](#cve-2026-130196), [CVE-2026-122905](#cve-2026-122905), [CVE-2026-122981](#cve-2026-122981), [CVE-2026-126528](#cve-2026-126528), [CVE-2026-129203](#cve-2026-129203), [CVE-2026-129204](#cve-2026-129204), [CVE-2026-130141](#cve-2026-130141), [CVE-2026-130147](#cve-2026-130147), [CVE-2026-130191](#cve-2026-130191), [CVE-2026-130199](#cve-2026-130199)
 - **Visual Studio Code**: [CVE-2026-102232](#cve-2026-102232), [CVE-2026-69370](#cve-2026-69370), [CVE-2026-122789](#cve-2026-122789)
 - **Windows**: [CVE-2026-109458](#cve-2026-109458), [CVE-2026-132566](#cve-2026-132566), [CVE-2026-122499](#cve-2026-122499), [CVE-2026-122505](#cve-2026-122505), [CVE-2026-122537](#cve-2026-122537), [CVE-2026-122538](#cve-2026-122538), [CVE-2026-122566](#cve-2026-122566), [CVE-2026-122572](#cve-2026-122572), [CVE-2026-122585](#cve-2026-122585), [CVE-2026-122589](#cve-2026-122589), [CVE-2026-122591](#cve-2026-122591), [CVE-2026-122622](#cve-2026-122622), [CVE-2026-122626](#cve-2026-122626), [CVE-2026-122649](#cve-2026-122649), [CVE-2026-122683](#cve-2026-122683), [CVE-2026-122688](#cve-2026-122688), [CVE-2026-122690](#cve-2026-122690), [CVE-2026-122704](#cve-2026-122704), [CVE-2026-122705](#cve-2026-122705), [CVE-2026-122711](#cve-2026-122711), [CVE-2026-122739](#cve-2026-122739), [CVE-2026-122743](#cve-2026-122743), [CVE-2026-122762](#cve-2026-122762), [CVE-2026-122779](#cve-2026-122779), [CVE-2026-122801](#cve-2026-122801), [CVE-2026-122821](#cve-2026-122821), [CVE-2026-122840](#cve-2026-122840), [CVE-2026-122853](#cve-2026-122853), [CVE-2026-122906](#cve-2026-122906), [CVE-2026-122907](#cve-2026-122907), [CVE-2026-122908](#cve-2026-122908), [CVE-2026-122951](#cve-2026-122951), [CVE-2026-124088](#cve-2026-124088), [CVE-2026-124103](#cve-2026-124103), [CVE-2026-124109](#cve-2026-124109), [CVE-2026-124157](#cve-2026-124157), [CVE-2026-124189](#cve-2026-124189), [CVE-2026-124197](#cve-2026-124197), [CVE-2026-125141](#cve-2026-125141), [CVE-2026-125458](#cve-2026-125458), [CVE-2026-125492](#cve-2026-125492), [CVE-2026-125494](#cve-2026-125494), [CVE-2026-125527](#cve-2026-125527), [CVE-2026-125534](#cve-2026-125534), [CVE-2026-125541](#cve-2026-125541), [CVE-2026-125550](#cve-2026-125550), [CVE-2026-125553](#cve-2026-125553), [CVE-2026-125554](#cve-2026-125554), [CVE-2026-125561](#cve-2026-125561), [CVE-2026-125608](#cve-2026-125608), [CVE-2026-126530](#cve-2026-126530), [CVE-2026-127936](#cve-2026-127936), [CVE-2026-127953](#cve-2026-127953), [CVE-2026-127954](#cve-2026-127954), [CVE-2026-127956](#cve-2026-127956), [CVE-2026-128185](#cve-2026-128185), [CVE-2026-128256](#cve-2026-128256), [CVE-2026-128292](#cve-2026-128292)
 - **Windows AppX Deployment Service**: [CVE-2026-122642](#cve-2026-122642), [CVE-2026-122744](#cve-2026-122744), [CVE-2026-122973](#cve-2026-122973)
@@ -9557,3 +9800,229 @@ Affected products:
 - Excel
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130185
+
+## CVE-2026-130186
+
+A use-after-free vulnerability exists in Microsoft Office Excel that allows a remote, unauthorized attacker to achieve remote code execution via network-based vectors.
+
+Affected products:
+- Office Excel
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130186
+
+## CVE-2026-130187
+
+A double-free vulnerability in Microsoft Office Excel allows a remote, unauthorized attacker to achieve arbitrary code execution. The vulnerability is triggered when the application improperly manages memory during the processing of malicious Excel files, potentially allowing an attacker to execute code over a network if a user is induced to open a specially crafted file.
+
+Affected products:
+- Office Excel
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130187
+
+## CVE-2026-130188
+
+A use-after-free vulnerability exists in Microsoft Office Excel that enables a remote, unauthorized attacker to achieve arbitrary code execution via network-based exploitation.
+
+Affected products:
+- Office Excel
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130188
+
+## CVE-2026-130189
+
+A use-after-free vulnerability in Microsoft Office Word enables an unauthorized remote attacker to execute arbitrary code. The vulnerability carries a CVSS base score of 8.8, indicating high severity, and is triggered via network interaction.
+
+Affected products:
+- Office Word
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130189
+
+## CVE-2026-130191
+
+CVE-2026-130191 describes a cross-site scripting (XSS) vulnerability in Microsoft SharePoint that allows an authorized attacker to conduct spoofing attacks over a network by failing to properly neutralize user input during web page generation.
+
+Affected products:
+- SharePoint
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130191
+
+## CVE-2026-130193
+
+Microsoft Office Excel is vulnerable to a heap-based buffer overflow that can be triggered by an unauthorized remote attacker, potentially leading to remote code execution.
+
+Affected products:
+- Office Excel
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130193
+
+## CVE-2026-130194
+
+A use-after-free vulnerability in Microsoft Office Excel allows a remote, unauthorized attacker to achieve arbitrary code execution via network vectors, likely through the processing of a specially crafted file.
+
+Affected products:
+- Office Excel
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130194
+
+## CVE-2026-130195
+
+Microsoft Office SharePoint contains an incorrect authorization vulnerability that allows an authorized attacker to elevate privileges over the network. The vulnerability has a CVSS v3.1 base score of 8.8, indicating high severity.
+
+Affected products:
+- Office SharePoint
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130195
+
+## CVE-2026-130197
+
+CVE-2026-130197 is a privilege escalation vulnerability in Microsoft Office SharePoint caused by missing authorization checks. An authorized attacker can exploit this flaw over a network to elevate their privileges within the SharePoint environment.
+
+Affected products:
+- Office SharePoint
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130197
+
+## CVE-2026-130198
+
+CVE-2026-130198 is a vulnerability in Microsoft Office Excel involving an untrusted pointer dereference that can be leveraged by an unauthorized remote attacker to achieve arbitrary code execution. The vulnerability is classified as a high-severity flaw requiring security patches provided by the vendor.
+
+Affected products:
+- Office Excel
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130198
+
+## CVE-2026-130199
+
+CVE-2026-130199 describes an improper access control vulnerability in Microsoft SharePoint that permits an authorized user to escalate privileges over a network. This vulnerability indicates a flaw in authorization logic within the SharePoint application suite.
+
+Affected products:
+- SharePoint
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130199
+
+## CVE-2026-130201
+
+CVE-2026-130201 is a cross-site scripting (XSS) vulnerability within Microsoft Office SharePoint. The vulnerability arises from improper neutralization of input during web page generation, which can be leveraged by an authorized attacker to perform spoofing attacks over the network.
+
+Affected products:
+- Office SharePoint
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130201
+
+## CVE-2026-130202
+
+CVE-2026-130202 is a heap-based buffer overflow vulnerability in Microsoft Office Word. An unauthorized remote attacker could exploit this flaw by sending a specially crafted document or payload to trigger the overflow, potentially leading to arbitrary code execution on the target system.
+
+Affected products:
+- Office Word
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130202
+
+## CVE-2026-130204
+
+A null pointer dereference vulnerability exists in Microsoft Office Excel that can be exploited by an unauthorized remote attacker to achieve code execution. The vulnerability is triggered by an application-level error during the processing of malformed data, potentially allowing for arbitrary code execution within the context of the affected application.
+
+Affected products:
+- Office Excel
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130204
+
+## CVE-2026-130205
+
+A heap-based buffer overflow vulnerability exists in Microsoft Office Excel that allows a remote, unauthorized attacker to achieve remote code execution (RCE) by leveraging the memory corruption flaw.
+
+Affected products:
+- Office Excel
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130205
+
+## CVE-2026-130207
+
+CVE-2026-130207 is a heap-based buffer overflow vulnerability in Microsoft Office Word that can be leveraged by a remote, unauthorized attacker to achieve arbitrary code execution. The vulnerability is accessible over the network, posing a significant risk to confidentiality, integrity, and availability.
+
+Affected products:
+- Office Word
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130207
+
+## CVE-2026-130209
+
+CVE-2026-130209 is a heap-based buffer overflow vulnerability in Microsoft Office Excel that can be leveraged by an unauthorized remote attacker to execute arbitrary code. The flaw likely requires a user to open a specially crafted Excel file, leading to memory corruption that enables remote code execution.
+
+Affected products:
+- Office Excel
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130209
+
+## CVE-2026-130210
+
+A heap-based buffer overflow vulnerability in Microsoft Office Excel allows a remote, unauthorized attacker to execute arbitrary code. The vulnerability carries a CVSS base score of 7.5, indicating a high-severity flaw potentially accessible over the network.
+
+Affected products:
+- Microsoft Office Excel
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130210
+
+## CVE-2026-130213
+
+A heap-based buffer overflow vulnerability in Microsoft Office Excel allows a remote, unauthorized attacker to execute arbitrary code via a network vector, potentially leading to full system compromise if exploited successfully.
+
+Affected products:
+- Office Excel
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130213
+
+## CVE-2026-130214
+
+A double free vulnerability exists in Microsoft Excel that can be leveraged by an unauthorized attacker to achieve remote code execution over a network. The vulnerability involves improper memory management, specifically double-freeing memory, which may allow an attacker to trigger arbitrary code execution upon the processing of a maliciously crafted Excel file.
+
+Affected products:
+- Office
+- Excel
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130214
+
+## CVE-2026-130215
+
+CVE-2026-130215 is a vulnerability in Microsoft Office Excel involving the use of an uninitialized resource, which may permit a remote, unauthorized attacker to execute arbitrary code over a network. The vulnerability has a CVSS base score of 8.8, indicating a high severity level requiring remediation via vendor-supplied security updates.
+
+Affected products:
+- Office Excel
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130215
+
+## CVE-2026-130216
+
+A heap-based buffer overflow vulnerability in Microsoft Office Excel allows a remote, unauthorized attacker to achieve arbitrary code execution via a specially crafted file or network interaction. The vulnerability is triggered during the processing of data within Excel, likely through memory corruption primitives.
+
+Affected products:
+- Office Excel
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130216
+
+## CVE-2026-130217
+
+CVE-2026-130217 is a use-after-free vulnerability in Microsoft Excel that can be triggered to achieve local code execution. Detection efforts should focus on anomalous process spawning from Excel and memory corruption indicators during document parsing.
+
+Affected products:
+- Office Excel
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130217
+
+## CVE-2026-130218
+
+Microsoft Office Visio contains an out-of-bounds read vulnerability that enables an unauthorized remote attacker to disclose sensitive information over the network. The vulnerability poses a significant information disclosure risk.
+
+Affected products:
+- Office Visio
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130218
+
+## CVE-2026-130219
+
+A use-after-free vulnerability exists in Microsoft Excel that can be triggered over a network, potentially allowing an unauthorized attacker to achieve remote code execution.
+
+Affected products:
+- Excel
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130219
