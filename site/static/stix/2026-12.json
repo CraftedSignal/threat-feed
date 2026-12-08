@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--43bde242-4b31-5340-a22c-df10c8a14465",
+  "id": "bundle--84563a61-2d5b-57a6-b6f8-25210375fcab",
   "objects": [
     {
       "type": "attack-pattern",
@@ -25711,6 +25711,17 @@
       "relationship_type": "has",
       "source_ref": "software--e6e07293-3700-5413-91ea-500b7b546950",
       "target_ref": "vulnerability--0fe8b46d-4c0e-5733-a569-5a32c053a1c9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b7e1c134-19ba-5ff0-a1ca-f484726ede55",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8d3f6b39-f6f7-5184-8382-fd2b808f5f83",
+      "target_ref": "vulnerability--374bfaa8-c1ba-5e4d-8769-fc9c1853ff1f"
     },
     {
       "type": "relationship",
@@ -84614,6 +84625,55 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--bf8906ec-a1aa-5e89-b7ae-11be2959cdee",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:27:39.000Z",
+      "modified": "2026-12-08T16:27:39.000Z",
+      "name": "Psono Server Enterprise Edition SAML Token Theft Vulnerability (CVE-2026-147394)",
+      "description": "## Overview\nPsono Server Enterprise Edition versions 1.2.0 through 7.4.3 are vulnerable to a flaw in the SAML authentication flow. The server accepts arbitrary return_to_url values during login initiation and uses them as a redirect destination for the RelayState at the assertion consumer service (ACS) without a destination allowlist. After a valid SAML response, the server appends a freshly generated saml_token_id to that destination. An unauthenticated remote attacker can prepare a login link with an attacker-controlled return URL to capture a victim's token upon successful authentication at the configured identity provider.\n\n## Attack Chain\n1. An unauthenticated attacker crafts a login link with an attacker-controlled return URL.\n2. A victim completes authentication at the configured identity provider.\n3. The Psono server redirects the session to the attacker-controlled destination with the captured saml_token_id.\n4. The attacker uses the captured token to perform a token exchange, which accepts a caller-generated session public key without binding the redemption to the authenticated browser.\n\n## Impact\nFor server-managed SAML accounts, this can enable account takeover and vault access through the standard session-activation flow. Successful exploitation does not require compromise of the identity provider or its signing key. Impact may be limited by separate vault passwords or honored Psono multifactor requirements.\n\n## Recommendation\nUpgrade Psono Server Enterprise Edition to version 7.4.4 or later. This release validates SAML return destinations at login initiation and at the assertion consumer service. Additional frontend hosts and custom callback handlers must be explicitly registered through WEB_CLIENT_URL or the SAML_ALLOWED_REDIRECT_URLS setting. Until the fix is deployed, disable SAML authentication; note that restricting only the initiate-login endpoint does not protect the ACS against an untrusted RelayState.",
+      "published": "2026-12-08T16:27:39.000Z",
+      "labels": [
+        "authentication-bypass",
+        "saml",
+        "token-theft"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--8d3f6b39-f6f7-5184-8382-fd2b808f5f83",
+        "vulnerability--374bfaa8-c1ba-5e4d-8769-fc9c1853ff1f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-psono-saml-vulnerability-cve-2026-147394",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-psono-saml-vulnerability-cve-2026-147394/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147394"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147394"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-psono-saml-vulnerability-cve-2026-147394",
+      "x_craftedsignal_event_id": "brief-2026-12-08-psono-saml-vulnerability-cve-2026-147394",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-psono-saml-vulnerability-cve-2026-147394/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:27:39.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--bf9c553e-a4d6-551a-8a6d-043a36487973",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T15:47:45.000Z",
@@ -108361,6 +108421,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--8d3f6b39-f6f7-5184-8382-fd2b808f5f83",
+      "name": "Psono Server Enterprise Edition (1.2.0-7.4.3)",
+      "vendor": "esaqa GmbH"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--8d50df48-3f36-55ba-80fc-03d6b143b925",
       "name": "Google Chrome Helper"
     },
@@ -118919,6 +118986,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-133300",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--374bfaa8-c1ba-5e4d-8769-fc9c1853ff1f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147394",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147394",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147394"
         }
       ]
     },
