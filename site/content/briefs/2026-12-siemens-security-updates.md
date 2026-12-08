@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-siemens-security-updates
 event_id: brief-2026-12-siemens-security-updates
-revision: 4
-activity_at: "2026-12-08T14:58:40Z"
+revision: 5
+activity_at: "2026-12-08T15:07:30Z"
 revision_history:
   - revision: 2
     at: "2026-12-08T14:12:48Z"
@@ -37,6 +37,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-133110
+  - revision: 5
+    at: "2026-12-08T15:07:30Z"
+    checksum: sha256:073d2dc3724e764265da66508fe8ee4224a95e05778d8a02d0b1cc231724816f
+    summary: added CVE-2026-133110
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-133110
 title: Siemens Security Updates - December 2026
@@ -137,6 +146,7 @@ cves:
     epss: 0.00558
     kev_status: "false"
   - id: CVE-2026-133110
+    product: SIMATIC Drive Controller
     cvss: 8.5
     kev_status: "false"
   - id: CVE-2026-33859
@@ -181,7 +191,7 @@ updates:
 
 ## Overview
 
-This roundup covers 6 Siemens security vulnerabilities. CVSS base scores range from 5.3 to 9.8. None are reported as actively exploited at the time of release. The issues affect Polarion, SCALANCE LPE9403, SICAM FCM Configurator, SIMATIC CFU DIQ firmware, SIMATIC Drive Controller, SIMATIC Drive Controller CPU 1504D TF.
+This roundup covers 7 Siemens security vulnerabilities. CVSS base scores range from 5.3 to 9.8. None are reported as actively exploited at the time of release. The issues affect Polarion, SCALANCE LPE9403, SICAM FCM Configurator, SIMATIC CFU DIQ firmware, SIMATIC Drive Controller, SIMATIC Drive Controller CPU 1504D TF.
 
 ## Summary
 
@@ -193,7 +203,12 @@ This roundup covers 6 Siemens security vulnerabilities. CVSS base scores range f
 | [CVE-2026-136162](#cve-2026-136162) | SIMATIC Drive Controller | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136162) (authoritative) |
 | [CVE-2022-25622](#cve-2022-25622) | SIMATIC CFU DIQ firmware | Medium | 5.3 | 0.90% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2022-25622) (authoritative) |
 | [CVE-2025-40943](#cve-2025-40943) | SIMATIC Drive Controller CPU 1504D TF (< V3.1.6) | Critical | 9.6 | 0.56% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2025-40943) (authoritative) |
+| [CVE-2026-133110](#cve-2026-133110) | SIMATIC Drive Controller | High | 8.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133110) (authoritative) |
 
+
+## By product
+
+- **SIMATIC Drive Controller**: [CVE-2026-136162](#cve-2026-136162), [CVE-2026-133110](#cve-2026-133110)
 
 ## Recommendation
 
@@ -280,3 +295,14 @@ Affected products:
 - SIMATIC S7-1500 CPU 1513F-1 PN (< V2.9.9)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2025-40943
+
+## CVE-2026-133110
+
+Multiple vulnerabilities have been identified in the integrated web server of Siemens SIMATIC S7-1500 PLC devices and related controller families. These include improper filesystem access control allowing unauthorized read/write/delete operations on SIMATIC Memory Cards, persistent session access, and cross-site request forgery (CSRF) vulnerabilities that allow unauthorized PLC variable manipulation. Attackers can leverage these flaws to compromise the confidentiality, integrity, and availability of the affected industrial control systems.
+
+Affected products:
+- SIMATIC Drive Controller
+- SIMATIC ET 200SP Open Controller
+- SIMATIC S7-1500
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-133110
