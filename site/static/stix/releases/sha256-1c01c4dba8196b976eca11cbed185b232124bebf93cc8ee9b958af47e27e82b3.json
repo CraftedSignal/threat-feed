@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--8fb98d49-4f38-5ff4-95ac-db30aa04148f",
+  "id": "bundle--ad4d8478-0319-5d02-acba-bf2198695521",
   "objects": [
     {
       "type": "attack-pattern",
@@ -27409,6 +27409,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--2f8f720f-322e-54dc-8691-e2d9a1c4837f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f06774ae-5602-5831-af17-38aa9ef281c9",
+      "target_ref": "vulnerability--6fcde426-aad4-5f53-a068-8a32936d6a28"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--2f930a84-93e1-5d33-93b8-2703d5fe7ef9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-13T23:45:18.000Z",
@@ -29704,6 +29715,17 @@
       "relationship_type": "uses",
       "source_ref": "report--359047b4-3460-5e6b-87df-2169f237ac37",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3577d00f-f72f-5100-b4c0-56a4b6d87dfc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f06774ae-5602-5831-af17-38aa9ef281c9",
+      "target_ref": "vulnerability--c26bd2d9-8f0a-5f2b-9c9c-442fc1a9c975"
     },
     {
       "type": "relationship",
@@ -106297,6 +106319,17 @@
       "relationship_type": "has",
       "source_ref": "software--64b5a8bf-5cd3-5063-8882-e2174a8692e4",
       "target_ref": "vulnerability--c9ac1f3a-5efa-5ead-8fba-227f7d729652"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--da377b39-4795-5345-853e-8a9f12a5c776",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a589d4c3-e316-555c-9ecb-3ba4ab7d5236",
+      "target_ref": "vulnerability--6fcde426-aad4-5f53-a068-8a32936d6a28"
     },
     {
       "type": "relationship",
@@ -276170,6 +276203,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--a7505ff5-6ee7-5a46-859a-845c1f7522b3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T10:06:29.000Z",
+      "modified": "2026-12-08T10:06:29.000Z",
+      "name": "Hitachi Advanced Database and Hitachi Advanced Data Binder Out-of-Bounds Read (CVE-2026-114770)",
+      "description": "## Overview\nHitachi Advanced Database and Hitachi Advanced Data Binder are affected by an out-of-bounds read vulnerability, identified as CVE-2026-114770. This vulnerability is rated with a CVSS v3.1 base score of 7.5.\n\n## Affected Products\n- Hitachi Advanced Database: versions from 06-00 before 06-03-/A.\n- Hitachi Advanced Data Binder: versions from 01-01 before 05-10-/F.\n\n## Impact\nThe vulnerability allows for high availability impact. It does not affect confidentiality or integrity. The attack vector is network-based, with no required privileges or user interaction.\n\n## Recommendation\nUsers should verify their installed product versions against the affected ranges. Because the primary source provides specific product-version ranges, users are advised to confirm their installed branch and contact Hitachi support for authoritative remediation guidance, as a specific fixed release is not explicitly stated in the provided evidence.",
+      "published": "2026-12-08T10:06:29.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a589d4c3-e316-555c-9ecb-3ba4ab7d5236",
+        "software--f06774ae-5602-5831-af17-38aa9ef281c9",
+        "vulnerability--6fcde426-aad4-5f53-a068-8a32936d6a28"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-hitachi-oob-read-cve-2026-114770",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hitachi-oob-read-cve-2026-114770/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-114770"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114770"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-hitachi-oob-read-cve-2026-114770",
+      "x_craftedsignal_event_id": "brief-2026-12-08-hitachi-oob-read-cve-2026-114770",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hitachi-oob-read-cve-2026-114770/",
+      "x_craftedsignal_activity_at": "2026-12-08T10:06:29.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--a7588a12-62c2-5e86-91ce-130cf3e8f8e2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-22T09:20:48.000Z",
@@ -297061,6 +297139,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 5.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--bed43283-5441-537a-a737-5bd3edb2c951",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T10:06:21.000Z",
+      "modified": "2026-12-08T10:06:21.000Z",
+      "name": "Hitachi Advanced Database: Out-of-bounds Read Vulnerability (CVE-2026-114769)",
+      "description": "## Overview\nHitachi Advanced Database is affected by an out-of-bounds read vulnerability, tracked as CVE-2026-114769. This issue affects versions from 06-00 before 06-03-/A.\n\n## Impact\nThis vulnerability is assigned a CVSS v3.1 base score of 7.1. The vector string CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H indicates that the vulnerability can be exploited over the network with low privileges required, no user interaction, and an unchanged scope. It carries a low impact on confidentiality and a high impact on availability.\n\n## Recommendation\nVerify the currently installed version of Hitachi Advanced Database against the affected range of 06-00 before 06-03-/A. As the source does not explicitly define a fixed release, users should monitor official Hitachi security bulletins for further guidance or remediation.",
+      "published": "2026-12-08T10:06:21.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f06774ae-5602-5831-af17-38aa9ef281c9",
+        "vulnerability--c26bd2d9-8f0a-5f2b-9c9c-442fc1a9c975"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-hitachi-advanced-db-cve-2026-114769",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hitachi-advanced-db-cve-2026-114769/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-114769"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114769"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-hitachi-advanced-db-cve-2026-114769",
+      "x_craftedsignal_event_id": "brief-2026-12-08-hitachi-advanced-db-cve-2026-114769",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hitachi-advanced-db-cve-2026-114769/",
+      "x_craftedsignal_activity_at": "2026-12-08T10:06:21.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.1,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -430778,6 +430900,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--6fcde426-aad4-5f53-a068-8a32936d6a28",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-114770",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-114770",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114770"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--6fdbbee4-b787-5233-a92a-e7b23935b737",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -458356,6 +458494,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-115313",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115313"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--c26bd2d9-8f0a-5f2b-9c9c-442fc1a9c975",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-114769",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-114769",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114769"
         }
       ]
     },
