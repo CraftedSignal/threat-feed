@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--8bd5f59a-8990-5f6f-896f-acc4e38850cf",
+  "id": "bundle--5538a25b-8348-54d4-a134-fea5da9857ce",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2341,6 +2341,17 @@
       "relationship_type": "uses",
       "source_ref": "report--af7f3f65-04df-591a-8e5d-7cbc8615407b",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--04d0d68e-f727-5e6f-926f-f04d7df4a5e8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0b64c132-917a-5d92-908f-4803d1e116e2",
+      "target_ref": "vulnerability--eb0cad45-82af-5656-aa39-b8b594a2fa96"
     },
     {
       "type": "relationship",
@@ -35895,6 +35906,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--f828540e-0c97-539c-98e8-3f9a3416e53b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--73404213-009f-51b0-957b-15b1ed6436dd",
+      "target_ref": "vulnerability--eb0cad45-82af-5656-aa39-b8b594a2fa96"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--f8295670-e9d0-5708-a622-4c6c2d63881f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -45467,6 +45489,52 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--23ee271b-6391-520f-bcd7-a6515fe99a66",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T18:56:55.000Z",
+      "modified": "2026-12-08T18:56:55.000Z",
+      "name": "gensio: Integer underflow in lib/gensio_mux.c (CVE-2026-145801)",
+      "description": "## Overview\r\n\r\ngensio versions 2.1.2 through 2.8.15 and 3.0.0 before 3.0.5 contain an integer underflow vulnerability in lib/gensio_mux.c. This vulnerability is reachable by remote peers.\r\n\r\n## Attack Chain\r\n\r\nRemote attackers can exploit the vulnerability by stalling reading until a message is in flight, then sending a MUX_CLOSE_CHANNEL command. This sequence results in the reader receiving up to 64 KB of heap memory before the application terminates due to an assertion failure.\r\n\r\n## Impact\r\n\r\nThe vulnerability allows remote unauthorized disclosure of heap memory and application denial of service via assertion crash.\r\n\r\n## Recommendation\r\n\r\n- Users of the 3.0.x branch should upgrade to 3.0.5 or later.\r\n- For the 2.1.2 through 2.8.15 range, no specific fixed release is currently identified by the source; remediation is unknown.",
+      "published": "2026-12-08T18:56:55.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0b64c132-917a-5d92-908f-4803d1e116e2",
+        "software--73404213-009f-51b0-957b-15b1ed6436dd",
+        "vulnerability--eb0cad45-82af-5656-aa39-b8b594a2fa96"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-gensio-integer-underflow-cve-2026-145801",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-gensio-integer-underflow-cve-2026-145801/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145801"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145801"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-gensio-integer-underflow-cve-2026-145801",
+      "x_craftedsignal_event_id": "brief-2026-12-08-gensio-integer-underflow-cve-2026-145801",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-gensio-integer-underflow-cve-2026-145801/",
+      "x_craftedsignal_activity_at": "2026-12-08T18:56:55.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.2,
+      "x_craftedsignal_epss_max": 0.00959,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -104752,6 +104820,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0b64c132-917a-5d92-908f-4803d1e116e2",
+      "name": "gensio (\u003e= 2.1.2, \u003c= 2.8.15)",
+      "vendor": "cminyard"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--0b9c3015-aaf9-5288-b204-c2cdd0b4f415",
       "name": "tududi",
       "vendor": "chrisvel"
@@ -109514,6 +109589,13 @@
       "id": "software--73010fff-8549-5f8f-b538-cb6befd6d3a6",
       "name": "EWIO2-BM (\u003c 3.0.0)",
       "vendor": "Metz"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--73404213-009f-51b0-957b-15b1ed6436dd",
+      "name": "gensio (\u003e= 3.0.0, \u003c 3.0.5)",
+      "vendor": "cminyard"
     },
     {
       "type": "software",
@@ -140525,6 +140607,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-85281",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85281"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--eb0cad45-82af-5656-aa39-b8b594a2fa96",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-145801",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-145801",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145801"
         }
       ]
     },
