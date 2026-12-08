@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--769afc73-1d2e-5626-a17d-270e52e8c61a",
+  "id": "bundle--8e4e9c6a-8948-5091-adb2-750149ecf86c",
   "objects": [
     {
       "type": "attack-pattern",
@@ -7696,17 +7696,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--1eaf8909-08b8-55a9-80ad-ee2b8a183dd9",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--785530ef-1f36-5eb5-b086-d941d6e7c059",
-      "target_ref": "vulnerability--0cdc9cda-3ddf-5207-8004-9130ccbc0375"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--1eb03823-3c32-5b26-92cb-7ca563f475ef",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-23T15:56:04.000Z",
@@ -9892,17 +9881,6 @@
       "relationship_type": "uses",
       "source_ref": "report--92e0aeb3-cc1c-5571-894c-0c24dbadcd85",
       "target_ref": "attack-pattern--745c9492-77e4-5572-9132-308959464536"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--2e3d1ba7-8644-50ab-9e46-b298a06998da",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-09T21:02:07.000Z",
-      "modified": "2026-09-09T21:02:07.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--0b105442-de40-52b9-91fc-4943157d2652",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -16782,17 +16760,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--68f1f6f9-4ddf-50f0-8571-343135d7de31",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-09T21:02:07.000Z",
-      "modified": "2026-09-09T21:02:07.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--0b105442-de40-52b9-91fc-4943157d2652",
-      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--691773a5-070e-5230-a9ec-612c081dceef",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -17295,17 +17262,6 @@
       "relationship_type": "uses",
       "source_ref": "report--c4950538-870a-51e5-8d5f-98d516b86697",
       "target_ref": "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--6df24e06-393b-5933-8730-ce2bf7d6ee15",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--5a14dbfe-985b-5fd2-96e5-e6f73d8ec824",
-      "target_ref": "vulnerability--0cdc9cda-3ddf-5207-8004-9130ccbc0375"
     },
     {
       "type": "relationship",
@@ -37501,50 +37457,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--0b105442-de40-52b9-91fc-4943157d2652",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-09T21:02:07.000Z",
-      "modified": "2026-09-09T21:02:07.000Z",
-      "name": "Command Injection Vulnerability in Dell Secure Connect Gateway",
-      "description": "## Overview\n\nDell Secure Connect Gateway (SCG) versions 5.0 are affected by a critical command injection vulnerability identified as CVE-2026-79941. The flaw stems from improper neutralization of special elements used in system commands, enabling an unauthenticated remote attacker to inject malicious scripts. This vulnerability impacts both the SCG Appliance (fixed in version 5.36.00.16) and the SCG Application (fixed in version 5.36.00.00). Successful exploitation could allow an attacker to execute arbitrary commands within the context of the appliance or application, leading to a full compromise of the affected gateway. Given the administrative nature of SCG, which typically manages connectivity for hardware infrastructure, this represents a significant risk to the integrity of the network management environment.\n\n## Impact\n\nSuccessful exploitation of this vulnerability grants an unauthenticated attacker remote command execution capabilities on the affected Dell SCG appliance or application. This can lead to unauthorized access to management functions, potential exfiltration of sensitive configuration data, or lateral movement within the network from the compromised appliance. The vulnerability carries a CVSS v3.1 base score of 9.8, reflecting its high impact and ease of exploitability via remote, unauthenticated channels.\n\n## Recommendation\n\n- Upgrade all Dell Secure Connect Gateway (SCG) Appliance instances to version 5.36.00.16 or later.\n- Upgrade all Dell Secure Connect Gateway (SCG) Application instances to version 5.36.00.00 or later.\n- Restrict network access to the SCG web management interface to trusted administrative subnets only.\n- Audit network logs for anomalous HTTP requests targeting the SCG management interface that utilize shell metacharacters or encoded payloads.\n",
-      "published": "2026-09-09T21:02:07.000Z",
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--5a14dbfe-985b-5fd2-96e5-e6f73d8ec824",
-        "software--785530ef-1f36-5eb5-b086-d941d6e7c059",
-        "vulnerability--0cdc9cda-3ddf-5207-8004-9130ccbc0375"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-dell-scg-command-injection",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-dell-scg-command-injection/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79941"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-09-dell-scg-command-injection",
-      "x_craftedsignal_event_id": "brief-2026-09-dell-scg-command-injection",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-dell-scg-command-injection/",
-      "x_craftedsignal_activity_at": "2026-09-09T21:02:07.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 5.3,
-      "x_craftedsignal_epss_max": 0.0191,
-      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -87510,13 +87422,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--5a14dbfe-985b-5fd2-96e5-e6f73d8ec824",
-      "name": "Secure Connect Gateway (Appliance \u003c 5.36.00.16)",
-      "vendor": "Dell"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--5a1a7cfd-34e7-55b3-ab30-188f79e52152",
       "name": "Online Food Ordering System (1.0)",
       "vendor": "SourceCodester"
@@ -88518,13 +88423,6 @@
       "id": "software--7825edd1-0c4b-50b8-84e7-979d1f42a035",
       "name": "utcp-http (\u003c 1.1.4)",
       "vendor": "utcp"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--785530ef-1f36-5eb5-b086-d941d6e7c059",
-      "name": "Secure Connect Gateway (Application \u003c 5.36.00.00)",
-      "vendor": "Dell"
     },
     {
       "type": "software",
@@ -94083,22 +93981,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-100753",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100753"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--0cdc9cda-3ddf-5207-8004-9130ccbc0375",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-79941",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-79941",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79941"
         }
       ]
     },
