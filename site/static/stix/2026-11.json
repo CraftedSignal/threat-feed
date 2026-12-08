@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--a1bd50e7-f88d-5126-a431-4cb354de40e5",
+  "id": "bundle--d239036b-b967-5334-83c6-ec944a99ab9e",
   "objects": [
     {
       "type": "attack-pattern",
@@ -107921,7 +107921,7 @@
       "id": "relationship--ed0d1dc6-5db7-564d-8c9c-228f927de66a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T05:05:05.000Z",
-      "modified": "2026-11-27T05:05:05.000Z",
+      "modified": "2026-12-08T12:51:44.000Z",
       "relationship_type": "uses",
       "source_ref": "report--b7f595bf-1e1f-59fe-9d59-a36e11ae94eb",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
@@ -263470,7 +263470,7 @@
       "id": "report--b7f595bf-1e1f-59fe-9d59-a36e11ae94eb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T05:05:05.000Z",
-      "modified": "2026-11-27T05:05:05.000Z",
+      "modified": "2026-12-08T12:51:44.000Z",
       "name": "Simple Membership: Privilege escalation (CVE-2026-135626)",
       "description": "## Overview\n\nSimple Membership for WordPress is vulnerable to privilege escalation (CVE-2026-135626) in all versions up to and including 4.9.0. The vulnerability exists within the `SwpmLevelForm::role()` function, which fails to use an allowlist when processing the user-supplied `role` parameter. This allows an attacker to inject the `administrator` role into the `swpm_membership_tbl`, which is subsequently assigned to the user's WordPress account via the `update_wp_user_role()` function.\n\n## Attack Chain\n\n1. The site administrator lowers the \"Admin Dashboard Access Permission\" setting from the default `manage_options` to a lower capability like `edit_posts`.\n2. An authenticated user with at least Contributor-level access gains access to the Simple Membership administrative dashboard.\n3. The attacker creates a new membership level and injects the `administrator` WordPress role into the role parameter of the creation form.\n4. The attacker assigns their own user account to this new, malicious membership level.\n5. The `swpm_membership_level_changed` action fires, triggering the `update_wp_user_role()` function.\n6. The plugin updates the attacker's WordPress account to the `administrator` role, granting full site control.\n\n## Impact\n\nSuccessful exploitation grants the attacker full administrative control over the WordPress site, including the ability to manage users, install plugins, and modify site themes.\n\n## Recommendation\n\n- Audit the Simple Membership \"Admin Dashboard Access Permission\" configuration to ensure it is set to the default `manage_options` capability.\n- Limit access to the administrative dashboard to trusted users only.\n- Monitor for updates to the Simple Membership plugin; no fixed version was identified in the provided evidence.",
       "published": "2026-11-27T05:05:05.000Z",
@@ -263489,19 +263489,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135626"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=06DD755D-7AC6-5475-A010-BA64249CEB34\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-27-simple-membership-privilege-escalation-cve-2026-135626",
       "x_craftedsignal_event_id": "brief-2026-11-27-simple-membership-privilege-escalation-cve-2026-135626",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-simple-membership-privilege-escalation-cve-2026-135626/",
-      "x_craftedsignal_activity_at": "2026-11-27T05:05:05.000Z",
+      "x_craftedsignal_activity_at": "2026-12-08T12:51:44.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00496,
       "x_craftedsignal_kev_status": "false"
     },
     {

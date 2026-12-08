@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--235537bc-abee-55eb-9b89-e84e7a8c911d",
+  "id": "bundle--f7e94f7a-972a-56b5-95b1-679c5ac04067",
   "objects": [
     {
       "type": "attack-pattern",
@@ -30958,6 +30958,17 @@
       "relationship_type": "has",
       "source_ref": "software--54f4aac2-b414-582e-b247-9d8a5ce0e965",
       "target_ref": "vulnerability--7cec0a85-1172-5a4c-b601-c00445a3e1e6"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--37a15942-258e-55b8-a371-7bb340d5fd97",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T12:51:02.000Z",
+      "modified": "2026-12-08T12:51:02.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--53ce1ef1-3404-54c9-897b-c326254428b9",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -115412,7 +115423,7 @@
       "id": "relationship--ed0d1dc6-5db7-564d-8c9c-228f927de66a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T05:05:05.000Z",
-      "modified": "2026-11-27T05:05:05.000Z",
+      "modified": "2026-12-08T12:51:44.000Z",
       "relationship_type": "uses",
       "source_ref": "report--b7f595bf-1e1f-59fe-9d59-a36e11ae94eb",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
@@ -119310,6 +119321,17 @@
       "relationship_type": "has",
       "source_ref": "software--f395c41c-c73d-5cca-9092-d19378e618dc",
       "target_ref": "vulnerability--055d723f-8225-5951-835a-0492d78e20b8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f4da0b23-feb7-536d-ae06-359a450a4336",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--6cc88e49-bb68-5e4b-864c-725595256fc3",
+      "target_ref": "vulnerability--cf34983a-2a6e-5de9-9e38-7466ea496665"
     },
     {
       "type": "relationship",
@@ -200503,6 +200525,60 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--53ce1ef1-3404-54c9-897b-c326254428b9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T12:51:02.000Z",
+      "modified": "2026-12-08T12:51:02.000Z",
+      "name": "MISP: Integrity bypass in threat intelligence feed processing (CVE-2026-147017)",
+      "description": "## Overview\nMISP prior to 2.5.54 is vulnerable to an integrity bypass flaw (CVE-2026-147017) when processing incoming threat intelligence feeds. The application incorrectly trusts the 'protected' flag provided by the incoming feed copy instead of the state of the locally stored event. If an attacker supplies a feed event with the protected flag cleared, MISP skips the required cryptographic signature check, enabling the attacker to overwrite local protected events and disable their protection status.\n\n## Attack Chain\n1. Attacker crafts a malicious JSON payload using the same UUID as a target local event.\n2. Attacker sets the 'protected' field to 'false' within the malicious feed payload.\n3. Attacker hosts or compromises a feed source to serve the malicious event data.\n4. Victim MISP instance fetches the crafted event via the configured feed.\n5. MISP inspects the incoming feed copy and identifies it as unprotected.\n6. MISP skips the signature validation check based on the untrusted feed flag.\n7. MISP overwrites the existing local protected event and clears its protection status.\n\n## Impact\nThe vulnerability allows unauthenticated feed sources to manipulate local data. This compromises the integrity of locally protected events and allows attackers to silently remove protection, weakening security assurances that events are modified only by authorized, signed sources.\n\n## Recommendation\nUpgrade all MISP instances to version 2.5.54 or later. This version enforces signature requirements whenever either the incoming feed copy or the locally stored event is marked as protected, and rejects feed copies lacking a valid UUID.",
+      "published": "2026-12-08T12:51:02.000Z",
+      "labels": [
+        "cve-2026-147017",
+        "feed-processing",
+        "integrity-bypass",
+        "misp"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--6cc88e49-bb68-5e4b-864c-725595256fc3",
+        "vulnerability--cf34983a-2a6e-5de9-9e38-7466ea496665"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-misp-integrity-bypass-cve-2026-147017",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-misp-integrity-bypass-cve-2026-147017/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147017"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=D2C66D86-8CC5-585B-B298-11DF37B0DCF4"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=D2C66D86-8CC5-585B-B298-11DF37B0DCF4\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-misp-integrity-bypass-cve-2026-147017",
+      "x_craftedsignal_event_id": "brief-2026-12-08-misp-integrity-bypass-cve-2026-147017",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-misp-integrity-bypass-cve-2026-147017/",
+      "x_craftedsignal_activity_at": "2026-12-08T12:51:02.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -291314,7 +291390,7 @@
       "id": "report--b7f595bf-1e1f-59fe-9d59-a36e11ae94eb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T05:05:05.000Z",
-      "modified": "2026-11-27T05:05:05.000Z",
+      "modified": "2026-12-08T12:51:44.000Z",
       "name": "Simple Membership: Privilege escalation (CVE-2026-135626)",
       "description": "## Overview\n\nSimple Membership for WordPress is vulnerable to privilege escalation (CVE-2026-135626) in all versions up to and including 4.9.0. The vulnerability exists within the `SwpmLevelForm::role()` function, which fails to use an allowlist when processing the user-supplied `role` parameter. This allows an attacker to inject the `administrator` role into the `swpm_membership_tbl`, which is subsequently assigned to the user's WordPress account via the `update_wp_user_role()` function.\n\n## Attack Chain\n\n1. The site administrator lowers the \"Admin Dashboard Access Permission\" setting from the default `manage_options` to a lower capability like `edit_posts`.\n2. An authenticated user with at least Contributor-level access gains access to the Simple Membership administrative dashboard.\n3. The attacker creates a new membership level and injects the `administrator` WordPress role into the role parameter of the creation form.\n4. The attacker assigns their own user account to this new, malicious membership level.\n5. The `swpm_membership_level_changed` action fires, triggering the `update_wp_user_role()` function.\n6. The plugin updates the attacker's WordPress account to the `administrator` role, granting full site control.\n\n## Impact\n\nSuccessful exploitation grants the attacker full administrative control over the WordPress site, including the ability to manage users, install plugins, and modify site themes.\n\n## Recommendation\n\n- Audit the Simple Membership \"Admin Dashboard Access Permission\" configuration to ensure it is set to the default `manage_options` capability.\n- Limit access to the administrative dashboard to trusted users only.\n- Monitor for updates to the Simple Membership plugin; no fixed version was identified in the provided evidence.",
       "published": "2026-11-27T05:05:05.000Z",
@@ -291333,19 +291409,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135626"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=06DD755D-7AC6-5475-A010-BA64249CEB34\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-27-simple-membership-privilege-escalation-cve-2026-135626",
       "x_craftedsignal_event_id": "brief-2026-11-27-simple-membership-privilege-escalation-cve-2026-135626",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-simple-membership-privilege-escalation-cve-2026-135626/",
-      "x_craftedsignal_activity_at": "2026-11-27T05:05:05.000Z",
+      "x_craftedsignal_activity_at": "2026-12-08T12:51:44.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00496,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -342951,53 +343033,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--eed93f50-15e1-5357-960b-3bbe1fdb5eff",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-08T12:40:00.000Z",
-      "modified": "2026-11-08T12:40:00.000Z",
-      "name": "FlowCI flow-core-x: Remote code injection in ConditionManagerImpl (CVE-2026-124328)",
-      "description": "A remote code injection vulnerability has been identified in the FlowCI flow-core-x component, specifically in the `ConditionManagerImpl.run` function used for Groovy script evaluation. The vulnerability allows for remote manipulation of the condition argument. Public exploit code for this vulnerability has been disclosed.\n",
-      "published": "2026-11-08T12:40:00.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "vulnerability--80231361-2e22-5020-b6b1-6fd3e7c6ac5f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-08-flowci-rce",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-flowci-rce/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=CVE-2026-124328"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://sploitus.com/exploit?id=CVE-2026-124328\u0026utm_source=rss\u0026utm_medium=rss"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://vuldb.com/vuln/432648"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-08-flowci-rce",
-      "x_craftedsignal_event_id": "brief-2026-11-08-flowci-rce",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-flowci-rce/",
-      "x_craftedsignal_activity_at": "2026-11-08T12:40:00.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.4,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--eeeca8ce-8707-5e5d-84fd-3f3e414bab27",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-13T12:33:24.000Z",
@@ -374916,6 +374951,13 @@
       "id": "software--6cbb029b-6b8a-55ed-acbe-c13e3e9dac68",
       "name": "Storage TS4500 Library (1.1.1.6 through 1.12.0.3)",
       "vendor": "IBM"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--6cc88e49-bb68-5e4b-864c-725595256fc3",
+      "name": "MISP (\u003c 2.5.54)",
+      "vendor": "MISP"
     },
     {
       "type": "software",
@@ -437401,22 +437443,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--80231361-2e22-5020-b6b1-6fd3e7c6ac5f",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-124328",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-124328",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124328"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--8037c26b-6f5e-5270-9c24-4baeaf195db8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -464339,6 +464365,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-114884",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114884"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--cf34983a-2a6e-5de9-9e38-7466ea496665",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147017",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147017",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147017"
         }
       ]
     },

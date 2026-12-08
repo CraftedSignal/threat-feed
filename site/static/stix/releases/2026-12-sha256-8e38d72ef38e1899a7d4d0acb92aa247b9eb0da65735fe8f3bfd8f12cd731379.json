@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--94218ac7-6c70-55b3-b08b-cc022e9725ad",
+  "id": "bundle--89df9955-5f65-52ec-b63d-2e90999ebc7d",
   "objects": [
     {
       "type": "attack-pattern",
@@ -8335,6 +8335,17 @@
       "relationship_type": "has",
       "source_ref": "software--76cd199e-59ca-5177-a008-3b899e6fc5eb",
       "target_ref": "vulnerability--e1ef892e-124b-5369-9aca-5b6f165b31cb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--37a15942-258e-55b8-a371-7bb340d5fd97",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T12:51:02.000Z",
+      "modified": "2026-12-08T12:51:02.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--53ce1ef1-3404-54c9-897b-c326254428b9",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -31802,6 +31813,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--f4da0b23-feb7-536d-ae06-359a450a4336",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--6cc88e49-bb68-5e4b-864c-725595256fc3",
+      "target_ref": "vulnerability--cf34983a-2a6e-5de9-9e38-7466ea496665"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--f4eb9f30-d6ee-5f0f-9ed1-f5f405324040",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -52522,6 +52544,60 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--53ce1ef1-3404-54c9-897b-c326254428b9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T12:51:02.000Z",
+      "modified": "2026-12-08T12:51:02.000Z",
+      "name": "MISP: Integrity bypass in threat intelligence feed processing (CVE-2026-147017)",
+      "description": "## Overview\nMISP prior to 2.5.54 is vulnerable to an integrity bypass flaw (CVE-2026-147017) when processing incoming threat intelligence feeds. The application incorrectly trusts the 'protected' flag provided by the incoming feed copy instead of the state of the locally stored event. If an attacker supplies a feed event with the protected flag cleared, MISP skips the required cryptographic signature check, enabling the attacker to overwrite local protected events and disable their protection status.\n\n## Attack Chain\n1. Attacker crafts a malicious JSON payload using the same UUID as a target local event.\n2. Attacker sets the 'protected' field to 'false' within the malicious feed payload.\n3. Attacker hosts or compromises a feed source to serve the malicious event data.\n4. Victim MISP instance fetches the crafted event via the configured feed.\n5. MISP inspects the incoming feed copy and identifies it as unprotected.\n6. MISP skips the signature validation check based on the untrusted feed flag.\n7. MISP overwrites the existing local protected event and clears its protection status.\n\n## Impact\nThe vulnerability allows unauthenticated feed sources to manipulate local data. This compromises the integrity of locally protected events and allows attackers to silently remove protection, weakening security assurances that events are modified only by authorized, signed sources.\n\n## Recommendation\nUpgrade all MISP instances to version 2.5.54 or later. This version enforces signature requirements whenever either the incoming feed copy or the locally stored event is marked as protected, and rejects feed copies lacking a valid UUID.",
+      "published": "2026-12-08T12:51:02.000Z",
+      "labels": [
+        "cve-2026-147017",
+        "feed-processing",
+        "integrity-bypass",
+        "misp"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--6cc88e49-bb68-5e4b-864c-725595256fc3",
+        "vulnerability--cf34983a-2a6e-5de9-9e38-7466ea496665"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-misp-integrity-bypass-cve-2026-147017",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-misp-integrity-bypass-cve-2026-147017/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147017"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=D2C66D86-8CC5-585B-B298-11DF37B0DCF4"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=D2C66D86-8CC5-585B-B298-11DF37B0DCF4\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-misp-integrity-bypass-cve-2026-147017",
+      "x_craftedsignal_event_id": "brief-2026-12-08-misp-integrity-bypass-cve-2026-147017",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-misp-integrity-bypass-cve-2026-147017/",
+      "x_craftedsignal_activity_at": "2026-12-08T12:51:02.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -100749,6 +100825,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--6cc88e49-bb68-5e4b-864c-725595256fc3",
+      "name": "MISP (\u003c 2.5.54)",
+      "vendor": "MISP"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--6cc9aaf7-d2e0-5785-a058-fcfde2f002e1",
       "name": "COLUMBIA-L29D Firmware (\u003c 9.1.0.325(c432e4r1p12t8))"
     },
@@ -126284,6 +126367,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-91608",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91608"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--cf34983a-2a6e-5de9-9e38-7466ea496665",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147017",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147017",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147017"
         }
       ]
     },
