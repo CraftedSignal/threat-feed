@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--9e1cdc19-0fe1-5d97-988a-d13d9dba8516",
+  "id": "bundle--c09efb54-2041-5d6b-9b81-e24e1b4258c8",
   "objects": [
     {
       "type": "attack-pattern",
@@ -59085,6 +59085,17 @@
       "relationship_type": "has",
       "source_ref": "software--6666dff5-9cd7-5470-ae33-0a613e4d8496",
       "target_ref": "vulnerability--c15b5603-94d0-5629-aa37-ab60b9042687"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--78869884-78fe-5bed-8ddc-4d20a1f612de",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a9c48a9e-6bca-5e21-927c-0ba15aae8013",
+      "target_ref": "vulnerability--99f8b9a6-09f6-55bc-9310-dc6f5cf0f97e"
     },
     {
       "type": "relationship",
@@ -190300,7 +190311,7 @@
       "id": "report--5b03fda0-6f8a-5e35-acf5-e1dab1be22ff",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T17:16:37.000Z",
-      "modified": "2026-11-26T17:16:37.000Z",
+      "modified": "2026-12-08T17:52:24.000Z",
       "name": "Hitachi Energy RTU500 Series: Stack-based buffer overflow (CVE-2026-13137)",
       "description": "## Overview\nA stack-based buffer overflow vulnerability exists in the User management, REST resolver, and SPA-Bus components of the Hitachi Energy RTU500 series CMU firmware. The vulnerability occurs when processing attacker-controlled input without proper bounds checking, potentially resulting in memory corruption and a denial of service condition.\n\n## Impact\nThe vulnerability can be exploited by an unauthenticated attacker over the network. The CVSS v3.1 base score is 7.5 (AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H).\n\n## Recommendation\nRemediation status for affected versions is currently unknown. Affected organizations should consult the official Hitachi Energy advisory for updates regarding available fixes or specific configuration-based mitigations.",
       "published": "2026-11-26T17:16:37.000Z",
@@ -190309,6 +190320,7 @@
         "software--348c13a8-3b06-5fd1-a0ee-ab2cfe7cc230",
         "software--34ab25a9-0b12-5a3e-bb56-3b0bb99ca8fc",
         "software--9ff8b469-de54-5cc1-81f3-443fc0fd0b67",
+        "software--a9c48a9e-6bca-5e21-927c-0ba15aae8013",
         "software--b5be8604-d389-5601-b8d6-57020686086c",
         "software--be0559e4-e390-5029-a0a1-2a9ea43d7b8c",
         "software--da4ee930-6849-581d-b15f-bc1e481d1cc2",
@@ -190331,14 +190343,18 @@
         {
           "source_name": "reference",
           "url": "https://publisher.hitachienergy.com/preview?DocumentID=8DBD000263\u0026LanguageCode=en\u0026DocumentPartId=\u0026Action=Launch"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03"
         }
       ],
       "confidence": 40,
       "x_craftedsignal_brief_id": "brief-2026-11-26-rtu500-buffer-overflow-cve-2026-13137",
       "x_craftedsignal_event_id": "brief-2026-11-26-rtu500-buffer-overflow-cve-2026-13137",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-rtu500-buffer-overflow-cve-2026-13137/",
-      "x_craftedsignal_activity_at": "2026-11-26T17:16:37.000Z",
+      "x_craftedsignal_activity_at": "2026-12-08T17:52:24.000Z",
       "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -341622,6 +341638,13 @@
       "id": "software--a9bca996-a88e-5881-9751-d1b7bc96f135",
       "name": "@contentlayer/source-files (\u003c= 0.3.4)",
       "vendor": "contentlayerdev"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--a9c48a9e-6bca-5e21-927c-0ba15aae8013",
+      "name": "RTU500 series CMU",
+      "vendor": "Hitachi Energy"
     },
     {
       "type": "software",
