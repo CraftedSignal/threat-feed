@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--1744a87e-91cb-5ca0-820d-bd79de199500",
+  "id": "bundle--aa95a4a9-53bc-576f-980d-3da95576d580",
   "objects": [
     {
       "type": "attack-pattern",
@@ -11437,6 +11437,17 @@
       "relationship_type": "has",
       "source_ref": "software--7f40da85-46ed-5b2b-9051-7a6702ae5d07",
       "target_ref": "vulnerability--6ad66d18-b1d2-5bd4-a6c9-8455c3c7b748"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--54f6e33b-f4de-551c-85be-2963e2077a00",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--82595ae8-7328-5e5f-892f-9f53ed0e6a53",
+      "target_ref": "vulnerability--f7b72ab4-c71f-518d-9b63-1281e1d9c5dc"
     },
     {
       "type": "relationship",
@@ -34736,6 +34747,45 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0fe5244e-679c-5730-96bf-54f4ad675113",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T03:47:04.000Z",
+      "modified": "2026-12-08T03:47:04.000Z",
+      "name": "Morgan: Path traversal via attacker-controlled filenames and URLs",
+      "description": "## Overview\nMorgan's `mirror` command trusts `filename` and `url` fields from package indexes without validation. An attacker controlling or tampering with an index can supply crafted filenames containing path separators or `..`, or non-HTTP download URLs.\n\n## Attack Chain\nExploitation requires control of, or the ability to tamper with, the package index that the victim mirrors from. When the `mirror` command is executed, it builds a destination path by joining the index path, the package name, and the index-supplied filename. If the filename contains traversal sequences, the resulting write occurs outside the intended directory.\n\n## Impact\nThis vulnerability allows writing content to arbitrary locations on the host system, such as user shell profiles, cron directories, or Python `site-packages`, which may escalate to arbitrary code execution with the privileges of the user running the mirror. Additionally, the use of `file://` URLs in the index can lead to the disclosure of local files.\n\n## Recommendation\nUsers should upgrade to Morgan 0.15.0 or later. This release rejects invalid filenames, performs containment checks on target paths, and restricts download URLs to `http` and `https` schemes. For users unable to upgrade, the recommendation is to mirror only from trusted indexes accessed over HTTPS and to audit the index directory for unexpected files written outside of package subdirectories.",
+      "published": "2026-12-08T03:47:04.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--82595ae8-7328-5e5f-892f-9f53ed0e6a53",
+        "vulnerability--f7b72ab4-c71f-518d-9b63-1281e1d9c5dc"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-morgan-path-traversal-ghsa-c57w-9q2x-54pc",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-morgan-path-traversal-ghsa-c57w-9q2x-54pc/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-c57w-9q2x-54pc"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-morgan-path-traversal-ghsa-c57w-9q2x-54pc",
+      "x_craftedsignal_event_id": "brief-2026-12-08-morgan-path-traversal-ghsa-c57w-9q2x-54pc",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-morgan-path-traversal-ghsa-c57w-9q2x-54pc/",
+      "x_craftedsignal_activity_at": "2026-12-08T03:47:04.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -97147,6 +97197,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--82595ae8-7328-5e5f-892f-9f53ed0e6a53",
+      "name": "morgan (\u003c= 0.14.4)",
+      "vendor": "pip"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--826ecb6b-42f5-5dd4-a801-c73276bfa020",
       "name": "UZ801 4G LTE USB Dongle (\u003c= UFI003S_V03_ZX_DD_250226)",
       "vendor": "Elinktek"
@@ -124492,6 +124549,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-106474",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106474"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f7b72ab4-c71f-518d-9b63-1281e1d9c5dc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-77284",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-77284",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77284"
         }
       ]
     },
