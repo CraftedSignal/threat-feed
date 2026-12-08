@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--62a7ebf9-7fb1-5950-81cb-c4edabc6ce3d",
+  "id": "bundle--96539f25-939f-5c7d-adb1-3d6cfd3bbb52",
   "objects": [
     {
       "type": "attack-pattern",
@@ -7195,6 +7195,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--2f4da20b-bf8a-57b6-86b0-095d41572512",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T03:46:57.000Z",
+      "modified": "2026-12-08T03:46:57.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--fa3dfe87-1cb1-5011-af43-dfd27296d884",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--2f9493ec-2aec-5642-8707-7f0658be77e0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T02:30:39.000Z",
@@ -10883,7 +10894,7 @@
       "id": "relationship--504c439e-1ca0-50ea-8a83-9e3a50fb137d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T21:58:25.000Z",
-      "modified": "2026-12-07T21:58:25.000Z",
+      "modified": "2026-12-08T03:47:40.000Z",
       "relationship_type": "uses",
       "source_ref": "report--43095273-e20c-5b8e-9705-0d066d0ef5f5",
       "target_ref": "attack-pattern--119922bc-1709-5c39-a91d-5cfccacef48a"
@@ -23962,7 +23973,7 @@
       "id": "relationship--c2ff134d-a3e7-5451-9904-b0438c01a917",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T19:45:44.000Z",
-      "modified": "2026-12-07T19:45:44.000Z",
+      "modified": "2026-12-08T03:47:40.000Z",
       "relationship_type": "uses",
       "source_ref": "report--a9079820-5385-5420-99d2-fde66bddf8c1",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
@@ -24747,6 +24758,17 @@
       "relationship_type": "has",
       "source_ref": "software--be754b48-7199-5490-95cc-8416f78b755d",
       "target_ref": "vulnerability--2185fa56-3f2e-5faa-9e7c-d2edffb6323e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c9368584-3b9d-56a1-a709-08c7ed4a22d8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e747d913-5a25-5b7b-9bec-fe26dca4a3f9",
+      "target_ref": "vulnerability--64696529-37f0-5941-9495-6238bfff81b7"
     },
     {
       "type": "relationship",
@@ -26962,6 +26984,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--dcf1fe8e-0536-566a-91c7-7fdfb997c000",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e98b6875-cc72-536c-8877-a274e9426fee",
+      "target_ref": "vulnerability--c759e2b7-82a5-5569-86f2-fcf83b12acaf"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--dd0ef196-a352-59c3-a8e7-b6517b14258b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -29059,6 +29092,17 @@
       "relationship_type": "has",
       "source_ref": "software--a8598795-6686-543a-b2c3-c4bf1eef1206",
       "target_ref": "vulnerability--32cfa1cc-c953-5849-9628-e3865e53207e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ec090eaf-926c-5fcf-ba7b-e546dc7a424f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b49ca177-d552-5a90-9f75-6561a9974eb5",
+      "target_ref": "vulnerability--64696529-37f0-5941-9495-6238bfff81b7"
     },
     {
       "type": "relationship",
@@ -32292,7 +32336,7 @@
       "id": "report--0579e8d0-924d-5e2d-ab0e-13d985bbb99c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T19:48:04.000Z",
-      "modified": "2026-12-07T19:48:04.000Z",
+      "modified": "2026-12-08T03:47:40.000Z",
       "name": "node-unzipper: Arbitrary file write via path traversal (CVE-2026-59972)",
       "description": "## Overview\nThe Node.js library node-unzipper (prior to 0.12.4) contains a vulnerability in `lib/extract.js` and `lib/Open/directory.js` where extraction paths are validated using string prefixes rather than directory boundaries. An attacker can supply a crafted ZIP file containing entries that escape the target extraction root by targeting sibling directories that share a common name prefix. This allows for arbitrary file write, which can lead to the overwriting of application source code or configuration files, potentially facilitating remote code execution in subsequent operations.\n\n## Impact\nSuccessful exploitation allows an attacker to write files to arbitrary locations on the filesystem where the application has write permissions, potentially resulting in code execution or system configuration compromise.\n\n## Recommendation\nUpgrade the node-unzipper library to version 0.12.4 or later.",
       "published": "2026-12-07T19:48:04.000Z",
@@ -32313,15 +32357,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-2756-j7rr-9464"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59972"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-07-node-unzipper-path-traversal-CVE-2026-59972",
       "x_craftedsignal_event_id": "brief-2026-12-07-node-unzipper-path-traversal-CVE-2026-59972",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-node-unzipper-path-traversal-cve-2026-59972/",
-      "x_craftedsignal_activity_at": "2026-12-07T19:48:04.000Z",
+      "x_craftedsignal_activity_at": "2026-12-08T03:47:40.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -39460,7 +39508,7 @@
       "id": "report--2520c686-e24e-5aee-a11f-a1e2b9cf1c7b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T21:55:55.000Z",
-      "modified": "2026-12-07T21:55:55.000Z",
+      "modified": "2026-12-08T03:47:40.000Z",
       "name": "Versity Gateway path traversal in CopyObject and UploadPartCopy (CVE-2026-64853)",
       "description": "## Overview\nVersity Gateway is an S3 object storage server for filesystems. It has been identified that prior to version 1.7.0, the CopyObject and UploadPartCopy operations process the X-Amz-Copy-Source header inconsistently between validation and backend operations. Specifically, utils.ValidateCopySource decodes the header before removing the ?versionId= suffix, whereas backend.ParseCopySource performs these actions in the reverse order. This discrepancy allows an attacker to use encoded separators to bypass object name validation, enabling the retrieval of files that the gateway process has permissions to read, even if they reside outside the intended gateway root. The vulnerability is limited to POSIX and ScoutFS backends; S3-proxy and Azure backends are not affected. This issue is resolved in version 1.7.0.\n\n## Impact\nAn authenticated user with read permissions for a source bucket and write permissions for a destination bucket can exfiltrate files readable by the gateway process from outside the defined root path. The impact is restricted by the CopyObjectThreshold configuration.\n\n## Recommendation\n- Upgrade all instances of Versity Gateway running POSIX or ScoutFS backends to version 1.7.0 or later immediately.\n- Audit existing storage bucket permission assignments to ensure the principle of least privilege is applied to users with bucket read/write access.",
       "published": "2026-12-07T21:55:55.000Z",
@@ -39481,15 +39529,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-4j3m-92w4-89g3"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64853"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-07-versity-gateway-path-traversal-cve-2026-64853",
       "x_craftedsignal_event_id": "brief-2026-12-07-versity-gateway-path-traversal-cve-2026-64853",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-versity-gateway-path-traversal-cve-2026-64853/",
-      "x_craftedsignal_activity_at": "2026-12-07T21:55:55.000Z",
+      "x_craftedsignal_activity_at": "2026-12-08T03:47:40.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -46118,7 +46170,7 @@
       "id": "report--43095273-e20c-5b8e-9705-0d066d0ef5f5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T21:58:25.000Z",
-      "modified": "2026-12-07T21:58:25.000Z",
+      "modified": "2026-12-08T03:47:40.000Z",
       "name": "Nextcloud MCP Server authentication bypass (CVE-2026-62970)",
       "description": "## Overview\nNextcloud MCP Server, a tool for connecting AI assistants to Nextcloud instances, contains an authentication bypass vulnerability in its management API. The endpoints PATCH /api/v1/users/{user_id}/scopes and GET /api/v1/users/{user_id}/access incorrectly handle Basic authentication by verifying only the username while neglecting password validation. An unauthenticated attacker who knows a target username can read user metadata (such as login names) or modify stored application-password scopes, potentially causing denial-of-service for the victim by revoking their access.\n\n## Impact\nSuccessful exploitation allows an unauthenticated, remote attacker to read sensitive user metadata and manipulate application-password scopes. This can result in unauthorized changes to a user's permissions and potential denial of service.\n\n## Recommendation\nUpgrade the Nextcloud MCP Server to version 0.126.4 or later immediately. Ensure that the management API is not reachable from untrusted network segments.",
       "published": "2026-12-07T21:58:25.000Z",
@@ -46126,6 +46178,7 @@
         "attack-pattern--119922bc-1709-5c39-a91d-5cfccacef48a",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--9dff4759-25ca-5425-933c-5cbe836e7e5f",
+        "software--e98b6875-cc72-536c-8877-a274e9426fee",
         "vulnerability--c759e2b7-82a5-5569-86f2-fcf83b12acaf"
       ],
       "external_references": [
@@ -46140,15 +46193,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-x88r-fhx7-52h6"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62970"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-07-nextcloud-mcp-server-auth-bypass-cve-2026-62970",
       "x_craftedsignal_event_id": "brief-2026-12-07-nextcloud-mcp-server-auth-bypass-cve-2026-62970",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-nextcloud-mcp-server-auth-bypass-cve-2026-62970/",
-      "x_craftedsignal_activity_at": "2026-12-07T21:58:25.000Z",
+      "x_craftedsignal_activity_at": "2026-12-08T03:47:40.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -70987,7 +71044,7 @@
       "id": "report--a9079820-5385-5420-99d2-fde66bddf8c1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T19:45:44.000Z",
-      "modified": "2026-12-07T19:45:44.000Z",
+      "modified": "2026-12-08T03:47:40.000Z",
       "name": "express-restify-mongoose: Server-side JavaScript injection via query parameters (CVE-2026-85281)",
       "description": "## Overview\nexpress-restify-mongoose is a library for exposing Mongoose databases through REST APIs. Versions prior to 9.0.13 contain a vulnerability in `src/middleware/prepareQuery.ts` where HTTP query parameters are not properly filtered. Because `src/getQuerySchema.ts` only validates `$regex` and ignores other operators, an attacker can supply operators such as `$where`, `$function`, and `$accumulator` to the `Mongoose .where()` method.\n\n## Impact\nAn attacker who can reach an API endpoint may execute server-side JavaScript within aggregation contexts. This may allow for the exhaustion of database resources or the inference of data through boolean predicates. The library's baseline security depends on any authentication implemented by the application.\n\n## Recommendation\nUpgrade to version 9.0.13 or later to address this vulnerability.",
       "published": "2026-12-07T19:45:44.000Z",
@@ -71009,15 +71066,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-5r4m-2pw8-7gvw"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85281"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-07-express-restify-mongoose-injection-cve-2026-85281",
       "x_craftedsignal_event_id": "brief-2026-12-07-express-restify-mongoose-injection-cve-2026-85281",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-express-restify-mongoose-injection-cve-2026-85281/",
-      "x_craftedsignal_activity_at": "2026-12-07T19:45:44.000Z",
+      "x_craftedsignal_activity_at": "2026-12-08T03:47:40.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -89878,6 +89939,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--fa3dfe87-1cb1-5011-af43-dfd27296d884",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T03:46:57.000Z",
+      "modified": "2026-12-08T03:46:57.000Z",
+      "name": "phonenumbers: Denial of service via crafted RFC3966 input (CVE-2026-81193)",
+      "description": "## Overview\n\nThe phonenumbers Go library contains a denial-of-service vulnerability (CVE-2026-81193) in the `buildNationalNumberForParsing` function. The vulnerability arises from an out-of-bounds slice operation when processing specially crafted RFC3966-compliant input strings. Specifically, if an input string contains the literal `tel:` marker after the `;phone-context=` parameter, the library fails to validate the relative order of these markers. The function incorrectly attempts to slice the input string using an invalid range (start index greater than end index), triggering a runtime panic that terminates the processing goroutine.\n\n## Impact\n\nA remote, unauthenticated attacker can crash the handling goroutine or the entire process by sending a single, short (approximately 25-byte) crafted string. This vulnerability impacts any application using the library for input parsing (e.g., via `Parse`, `ParseAndKeepRawInput`, `ParseToNumber`, or `IsNumberMatchWithOneRawInput`) if the calling code lacks a `recover()` mechanism. No confidentiality or integrity impact occurs; the issue is strictly a denial of service.\n\n## Recommendation\n\n- Update `github.com/nyaruka/phonenumbers` to a version containing the fix for CVE-2026-81193 once available, as the current primary advisory does not state a fixed version.\n- Audit all code paths that utilize `phonenumbers.Parse()` or its related API functions with untrusted input.\n- Ensure that all high-level handlers or concurrent goroutines calling the library are wrapped with a `recover()` statement to prevent service-wide process termination during a panic.",
+      "published": "2026-12-08T03:46:57.000Z",
+      "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--b49ca177-d552-5a90-9f75-6561a9974eb5",
+        "software--e747d913-5a25-5b7b-9bec-fe26dca4a3f9",
+        "vulnerability--64696529-37f0-5941-9495-6238bfff81b7"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-phonenumbers-panic-ghsa-374v-j3m9-frpm",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-phonenumbers-panic-ghsa-374v-j3m9-frpm/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81193"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-374v-j3m9-frpm"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-phonenumbers-panic-ghsa-374v-j3m9-frpm",
+      "x_craftedsignal_event_id": "brief-2026-12-08-phonenumbers-panic-ghsa-374v-j3m9-frpm",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-phonenumbers-panic-ghsa-374v-j3m9-frpm/",
+      "x_craftedsignal_activity_at": "2026-12-08T03:46:57.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--fa9e1ddc-e6cd-522d-874c-7e1490e4ded2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T09:50:14.000Z",
@@ -98821,6 +98928,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--b49ca177-d552-5a90-9f75-6561a9974eb5",
+      "name": "phonenumbers/v2 (\u003e= 2.0.0, \u003c 2.0.4)",
+      "vendor": "nyaruka"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--b4b1a463-e113-541a-a7cd-1401ef64c81f",
       "name": "Linux kernel (6.0 and later versions affected)",
       "vendor": "Linux"
@@ -100975,6 +101089,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--e747d913-5a25-5b7b-9bec-fe26dca4a3f9",
+      "name": "phonenumbers (\u003c= 1.8.0)",
+      "vendor": "nyaruka"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--e758653b-7c63-5e25-b66c-9ae10a22588b",
       "name": "Online Clothing Store (1.0)",
       "vendor": "SourceCodester"
@@ -101062,6 +101183,13 @@
       "id": "software--e9770f5a-3b13-5df6-b36e-46ea244d79b2",
       "name": "Extra Product Options \u0026 Add-Ons for WooCommerce (\u003c= 7.6.2)",
       "vendor": "ThemeComplete"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--e98b6875-cc72-536c-8877-a274e9426fee",
+      "name": "nextcloud-mcp-server (\u003c= 0.126.3)",
+      "vendor": "cbcoutinho"
     },
     {
       "type": "software",
@@ -110413,6 +110541,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-105102",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105102"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--64696529-37f0-5941-9495-6238bfff81b7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-81193",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-81193",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81193"
         }
       ]
     },
