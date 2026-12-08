@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-siemens-security-updates
 event_id: brief-2026-12-siemens-security-updates
-revision: 3
-activity_at: "2026-12-08T14:37:06Z"
+revision: 4
+activity_at: "2026-12-08T14:58:40Z"
 revision_history:
   - revision: 2
     at: "2026-12-08T14:12:48Z"
@@ -27,11 +27,23 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2025-40943
+  - revision: 4
+    at: "2026-12-08T14:58:40Z"
+    checksum: sha256:952e96f09e55bd7f1cfca779a2d7ebe9ef98babb201de4d0a1f3db82fe03503c
+    summary: added CVE-2026-133110
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-133110
 title: Siemens Security Updates - December 2026
 slug: 2026-12-siemens-security-updates
 description: Roundup of Siemens security advisories published in December 2026.
 date: "2026-12-08T14:05:23Z"
-lastmod: "2026-12-08T14:12:12Z"
+lastmod: "2026-12-08T14:58:00Z"
 type: threat
 types:
   - threat
@@ -89,6 +101,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-08T14:05:29.19490247Z
+  CVE-2026-133110:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T14:58:00.424434386Z
   CVE-2026-136162:
     status: verified
     source: nvd
@@ -120,6 +136,9 @@ cves:
     cvss: 9.6
     epss: 0.00558
     kev_status: "false"
+  - id: CVE-2026-133110
+    cvss: 8.5
+    kev_status: "false"
   - id: CVE-2026-33859
     kev_status: unknown
   - id: CVE-2026-33860
@@ -127,15 +146,14 @@ cves:
   - id: CVE-2026-101198
     kev_status: unknown
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2025-40943
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-133110
 updates:
-  - at: "2026-12-08T14:05:29Z"
+  - at: "2026-12-08T14:05:32Z"
     level: L2
-    summary: added CVE-2026-101197, CVE-2026-103862, CVE-2026-136162
+    summary: added CVE-2026-103862, CVE-2026-136162
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-101197
       - https://nvd.nist.gov/vuln/detail/CVE-2026-103862
       - https://nvd.nist.gov/vuln/detail/CVE-2026-136162
   - at: "2026-12-08T14:08:15Z"
@@ -152,6 +170,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2025-40943
+  - at: "2026-12-08T14:58:00Z"
+    level: L2
+    summary: added CVE-2026-133110
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-133110
 ---
 
 ## Overview

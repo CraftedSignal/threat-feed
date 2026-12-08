@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--aecfe606-3adc-5e08-9309-bffde3a497f4",
+  "id": "bundle--31ca48f5-76f6-530d-a803-6cb7cedd229f",
   "objects": [
     {
       "type": "attack-pattern",
@@ -70068,7 +70068,7 @@
       "id": "report--936609c7-a022-545e-a99f-71057188e0a1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-08T14:05:23.000Z",
-      "modified": "2026-12-08T14:37:06.000Z",
+      "modified": "2026-12-08T14:58:40.000Z",
       "name": "Siemens Security Updates - December 2026",
       "description": "## Overview\n\nThis roundup covers 6 Siemens security vulnerabilities. CVSS base scores range from 5.3 to 9.8. None are reported as actively exploited at the time of release. The issues affect Polarion, SCALANCE LPE9403, SICAM FCM Configurator, SIMATIC CFU DIQ firmware, SIMATIC Drive Controller, SIMATIC Drive Controller CPU 1504D TF.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-121879](#cve-2026-121879) | SICAM FCM Configurator (All versions) | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121879) (authoritative) |\n| [CVE-2026-101197](#cve-2026-101197) | SCALANCE LPE9403 (All versions) | High | 7.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101197) (authoritative) |\n| [CVE-2026-103862](#cve-2026-103862) | Polarion (\u003c V2506.2610) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-103862) (authoritative) |\n| [CVE-2026-136162](#cve-2026-136162) | SIMATIC Drive Controller | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136162) (authoritative) |\n| [CVE-2022-25622](#cve-2022-25622) | SIMATIC CFU DIQ firmware | Medium | 5.3 | 0.90% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2022-25622) (authoritative) |\n| [CVE-2025-40943](#cve-2025-40943) | SIMATIC Drive Controller CPU 1504D TF (\u003c V3.1.6) | Critical | 9.6 | 0.56% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2025-40943) (authoritative) |\n\n\n## Recommendation\n\nReview affected products and apply Siemens's December 2026 security updates.\n\n## CVE-2026-121879\n\nSICAM FCM Configurator is vulnerable to a directory path traversal issue (CWE-23) that allows an unauthenticated remote attacker to overwrite arbitrary local files. Successful exploitation can lead to arbitrary code execution on the host running the configurator. No patch is currently available; users are advised to implement network-level protections such as firewalls and segmentation.\n\nAffected products:\n- SICAM FCM Configurator (All versions)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-121879\n\n## CVE-2026-101197\n\nSiemens SCALANCE LPE9403 and LPE9423 edge computing devices contain memory corruption vulnerabilities, including an out-of-bounds write (CVE-2026-101197) and an integer underflow (CVE-2026-101198). These vulnerabilities allow an unauthenticated attacker with adjacent network access to trigger a denial-of-service condition. Siemens recommends configuring DCP to read-only mode to mitigate potential exploitation of the affected DCP functionality.\n\nAffected products:\n- SCALANCE LPE9403 (All versions)\n- SCALANCE LPE9423 (All versions)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-101197\n\n## CVE-2026-103862\n\nSiemens Polarion is affected by multiple vulnerabilities, including path traversal, SSRF, and resource exhaustion. Notably, CVE-2026-103862 allows an authenticated low-privileged user to achieve RCE by uploading arbitrary content to a web-accessible directory. Other issues include SSRF (CVE-2026-33860), which also permits code execution, and a DoS vulnerability (CVE-2026-33859) affecting ZooKeeper components. Users should update to the patched versions as specified in the Siemens security advisory.\n\nAffected products:\n- Polarion (\u003c V2506.2610)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-103862\n\n## CVE-2026-136162\n\nMultiple SIMATIC S7 series PLCs and controllers are vulnerable to denial-of-service and unauthorized memory disclosure due to improper validation of input in the PUT/GET and BRCV SFB communication blocks. These vulnerabilities allow an unauthenticated remote attacker to disrupt device operations or potentially leak sensitive information. Successful exploitation requires specific knowledge of S7 connection parameters and configurations.\n\nAffected products:\n- SIMATIC Drive Controller\n- SIMATIC ET 200SP Open Controller\n- SIMATIC S7-1500\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-136162\n\n## CVE-2022-25622\n\nThe PROFINET (PNIO) stack, when integrated with the Interniche IP stack, improperly handles internal resources for TCP segments with invalid TCP-Header lengths. An attacker can exploit this to trigger a denial of service (DoS) condition on affected Siemens industrial control devices by sending specially crafted TCP segments.\n\nAffected products:\n- SIMATIC CFU DIQ firmware\n- SIMATIC CFU PA firmware\n- SIMATIC S7-300 CPU firmware\n- SIMATIC S7-400H V6 firmware\n- SIMATIC S7-400 PN/DP V7 firmware\n- SIMATIC S7-410 V8 firmware\n- SIMATIC S7-410 V10 firmware\n- SIMATIC S7-1500 CPU firmware\n- SIMATIC TDC CP51M1 firmware\n- SIMATIC TDC CPU555 firmware\n- SIMATIC WinAC RTX firmware\n- SIMIT Simulation Platform\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2022-25622\n\n## CVE-2025-40943\n\nCVE-2025-40943 is a high-severity (CVSS 9.6) vulnerability in Siemens SIMATIC S7-1500 and related PLC/Controller products. The flaw stems from insufficient sanitization of trace files imported into the web interface. An attacker can leverage social engineering to trick an authorized user into importing a malicious trace file, leading to arbitrary code execution within the user's browser session. This can subsequently allow the attacker to perform authorized PLC operations via the webserver.\n\nAffected products:\n- SIMATIC Drive Controller CPU 1504D TF (\u003c V3.1.6)\n- SIMATIC Drive Controller CPU 1507D TF (\u003c V3.1.6)\n- SIMATIC ET 200SP Open Controller CPU 1515SP PC2 (All versions)\n- SIMATIC ET 200SP Open Controller CPU 1515SP PC3 V4 CPUs (\u003c V40.1.1)\n- SIMATIC ET 200SP Open Controller CPU 1515SP PC (All versions)\n- SIMATIC ET 200SP CPU 1510SP F-1 PN (\u003c V2.9.9, \u003c V4.1.2)\n- SIMATIC ET 200SP CPU 1512SP F-1 PN (\u003c V2.9.9, \u003c V4.1.2)\n- SIMATIC S7-1500 CPU 1511-1 PN (\u003c V2.9.9, \u003c V4.1.2)\n- SIMATIC S7-1500 CPU 1511C-1 PN (\u003c V2.9.9, \u003c V4.1.2)\n- SIMATIC S7-1500 CPU 1511F-1 PN (\u003c V2.9.9, \u003c V4.1.2)\n- SIMATIC S7-1500 CPU 1511T-1 PN (\u003c V2.9.9, \u003c V4.1.2)\n- SIMATIC S7-1500 CPU 1511TF-1 PN (\u003c V2.9.9, \u003c V4.1.2)\n- SIMATIC S7-1500 CPU 1512C-1 PN (\u003c V2.9.9, \u003c V4.1.2)\n- SIMATIC S7-1500 CPU 1513-1 PN (\u003c V2.9.9, \u003c V4.1.2)\n- SIMATIC S7-1500 CPU 1513F-1 PN (\u003c V2.9.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2025-40943",
       "published": "2026-12-08T14:05:23.000Z",
@@ -70082,6 +70082,7 @@
         "vulnerability--554281a8-3fa5-5f71-9517-a50d26ed4470",
         "vulnerability--6cc9f252-142d-59f9-be7d-99911e79d766",
         "vulnerability--b0095120-dd79-52ac-9724-f768baaf0b17",
+        "vulnerability--b733362e-0aa4-5466-809e-b19c234234ad",
         "vulnerability--edf6efdc-3a5d-5d3d-8811-ef19f43514dd"
       ],
       "external_references": [
@@ -70092,15 +70093,15 @@
         },
         {
           "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-40943"
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133110"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-siemens-security-updates",
       "x_craftedsignal_event_id": "brief-2026-12-siemens-security-updates",
-      "x_craftedsignal_revision": 3,
+      "x_craftedsignal_revision": 4,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-siemens-security-updates/",
-      "x_craftedsignal_activity_at": "2026-12-08T14:37:06.000Z",
+      "x_craftedsignal_activity_at": "2026-12-08T14:58:40.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
@@ -125896,6 +125897,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-133953",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133953"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--b733362e-0aa4-5466-809e-b19c234234ad",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-133110",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-133110",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133110"
         }
       ]
     },
