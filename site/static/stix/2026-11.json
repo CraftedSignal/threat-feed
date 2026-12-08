@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--532917c7-ba7f-5ab8-8ea4-6b21c541290a",
+  "id": "bundle--9e1cdc19-0fe1-5d97-988a-d13d9dba8516",
   "objects": [
     {
       "type": "attack-pattern",
@@ -31306,7 +31306,7 @@
       "id": "relationship--3556257b-db51-59e7-b506-d4d8cdd4af7e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-30T18:32:39.000Z",
-      "modified": "2026-12-02T11:19:02.000Z",
+      "modified": "2026-12-08T15:59:37.000Z",
       "relationship_type": "uses",
       "source_ref": "report--ceb53f1f-6b71-50b3-b099-34887415363d",
       "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
@@ -105285,6 +105285,17 @@
       "relationship_type": "has",
       "source_ref": "software--ef56530f-76ef-5480-b5e6-6e3f308da850",
       "target_ref": "vulnerability--64aad48b-3a2e-5030-8243-05538962dca8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e6a0b239-ba42-5dc0-9e17-11c6516a2c1f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-30T18:32:39.000Z",
+      "modified": "2026-12-08T15:59:37.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--ceb53f1f-6b71-50b3-b099-34887415363d",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -281025,11 +281036,12 @@
       "id": "report--ceb53f1f-6b71-50b3-b099-34887415363d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-30T18:32:39.000Z",
-      "modified": "2026-12-02T11:19:02.000Z",
+      "modified": "2026-12-08T15:59:37.000Z",
       "name": "OpenCTI: Information disclosure vulnerability",
       "description": "## Overview\n\nThe German Federal Office for Information Security (BSI) reports an information disclosure vulnerability in OpenCTI. A remote, authenticated attacker can exploit this flaw to access sensitive information. No CVE identifier is provided in the source documentation.\n\n## Recommendation\n\n- Review OpenCTI security documentation and BSI advisory WID-SEC-2026-4869 for official patch release information.\n- Monitor the OpenCTI vendor security notifications for updates to address this information disclosure flaw.",
       "published": "2026-11-30T18:32:39.000Z",
       "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
         "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--1027964c-80b6-5c94-8dcf-d807f3fe61d0"
@@ -281047,14 +281059,18 @@
         {
           "source_name": "reference",
           "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4931"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5064"
         }
       ],
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-11-30-opencti-info-disclosure",
       "x_craftedsignal_event_id": "brief-2026-11-30-opencti-info-disclosure",
-      "x_craftedsignal_revision": 2,
+      "x_craftedsignal_revision": 3,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-opencti-info-disclosure/",
-      "x_craftedsignal_activity_at": "2026-12-02T11:19:02.000Z",
+      "x_craftedsignal_activity_at": "2026-12-08T15:59:37.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {

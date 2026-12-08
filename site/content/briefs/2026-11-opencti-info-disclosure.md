@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-11-30-opencti-info-disclosure
 event_id: brief-2026-11-30-opencti-info-disclosure
-revision: 2
-activity_at: "2026-12-02T11:19:02Z"
+revision: 3
+activity_at: "2026-12-08T15:59:37Z"
 revision_history:
   - revision: 2
     at: "2026-12-02T11:19:02Z"
@@ -17,11 +17,23 @@ revision_history:
       - updates
     source_urls:
       - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4931
+  - revision: 3
+    at: "2026-12-08T15:59:37Z"
+    checksum: sha256:3c1acafd255bed7e136f931e400fb216fbab595cc8c0c70c45e583cb3f687735
+    summary: added coverage for OpenCTI
+    changed_fields:
+      - action_plan
+      - lastmod
+      - references
+      - ttps
+      - updates
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5064
 title: 'OpenCTI: Information disclosure vulnerability'
 slug: 2026-11-opencti-info-disclosure
 description: An information disclosure vulnerability in OpenCTI can be exploited by a remote, authenticated attacker.
 date: "2026-11-30T18:32:39Z"
-lastmod: "2026-12-02T11:16:53Z"
+lastmod: "2026-12-08T15:58:43Z"
 type: advisory
 types:
   - advisory
@@ -48,9 +60,15 @@ mitre_ttps:
     technique_name: Network Denial of Service
     evidence: Ein entfernter, authentisierter Angreifer kann eine Schwachstelle in OpenCTI ausnutzen, um einen Denial of Service Angriff durchzuführen.
     confidence_band: high
+  - tactic_id: TA0004
+    tactic_name: Privilege Escalation
+    technique_id: T1068
+    technique_name: Exploitation for Privilege Escalation
+    evidence: Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in OpenCTI ausnutzen, um einen Cross-Site Scripting Angriff durchzuführen oder Benutzerrechte bis hin zu Adminrechten zu erhalten.
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4869
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4931
+  - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5064
 action_plan:
   priority: elevated
   owners:
@@ -89,12 +107,23 @@ action_plan:
       confidence: medium
       disposition: hunt_now
       evidence: Remote, authenticated users can trigger a denial-of-service condition.
+    - lead: Monitor application access logs for unusual privilege escalation patterns, such as multiple failed permission attempts followed by successful administrative function access.
+      data_needed:
+        - application access logs
+        - audit logs
+      priority: medium
+      confidence: medium
+      disposition: hunt_now
+      evidence: Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in OpenCTI ausnutzen, um einen Cross-Site Scripting Angriff durchzuführen oder Benutzerrechte bis hin zu Adminrechten zu erhalten.
   mitigation_plan:
     - priority: short_term
       action: Audit authenticated user access to OpenCTI and restrict unnecessary administrative or write permissions.
       owner: IT Operations
       addresses: Denial of Service exploitation
       evidence: The vulnerability requires an authenticated attacker.
+    - priority: medium_term
+      action: Inventory all OpenCTI instances and monitor official vendor communication for upcoming patch releases to address these vulnerabilities.
+      evidence: The advisory indicates vulnerabilities exist, but does not provide remediation details.
 updates:
   - at: "2026-12-02T11:16:53Z"
     level: L2
@@ -103,6 +132,13 @@ updates:
       - bsi
     source_urls:
       - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4931
+  - at: "2026-12-08T15:58:43Z"
+    level: L1
+    summary: added coverage for OpenCTI
+    sources:
+      - bsi
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5064
 ---
 
 ## Overview

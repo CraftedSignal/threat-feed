@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--e73f2814-5140-5c98-b403-9b65f388cc6a",
+  "id": "bundle--414041ce-6391-54ad-abc7-2ea7a6982434",
   "objects": [
     {
       "type": "attack-pattern",
@@ -15091,6 +15091,17 @@
       "relationship_type": "uses",
       "source_ref": "report--a95a4519-830e-5aa9-af8a-3822fd126f38",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--67875f2c-85ac-5da1-ba5e-6b23b9623f57",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T15:57:10.000Z",
+      "modified": "2026-12-08T15:57:10.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--1f6889b0-122e-570a-8ffa-262374c53bd9",
+      "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
     },
     {
       "type": "relationship",
@@ -42628,6 +42639,46 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--1f6889b0-122e-570a-8ffa-262374c53bd9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T15:57:10.000Z",
+      "modified": "2026-12-08T15:57:10.000Z",
+      "name": "Siemens SCALANCE LPE9403 and LPE9423: Multiple vulnerabilities allow denial of service",
+      "description": "## Overview\n\nSiemens has disclosed multiple vulnerabilities affecting SCALANCE LPE9403 and LPE9423 industrial communication products. An attacker located in an adjacent network can exploit these vulnerabilities to cause a denial of service condition.\n\n## Impact\n\nSuccessful exploitation of these vulnerabilities leads to a denial of service, potentially resulting in the loss of communication and control for affected industrial devices.\n\n## Recommendation\n\nAt this time, Siemens has not provided specific patch details or remediation steps for these vulnerabilities. Detection engineers should monitor the vendor's security portal for upcoming advisories and recommended software updates. Until a fix is available, maintain network segmentation to restrict access to these devices from untrusted or unauthorized adjacent networks.",
+      "published": "2026-12-08T15:57:10.000Z",
+      "object_refs": [
+        "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0066888b-a8c0-5b62-bbf4-e400d67ad109",
+        "software--9aa8a3bc-4d31-591e-a0d8-a6810a590aab"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-siemens-scalance-dos",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-siemens-scalance-dos/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5079"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-siemens-scalance-dos",
+      "x_craftedsignal_event_id": "brief-2026-12-08-siemens-scalance-dos",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-siemens-scalance-dos/",
+      "x_craftedsignal_activity_at": "2026-12-08T15:57:10.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--1f83f23e-9424-561f-8707-67f31755e31e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T07:31:46.000Z",
@@ -64976,6 +65027,45 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--78c00044-a943-591e-8b17-ae5869845a16",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T15:57:42.000Z",
+      "modified": "2026-12-08T15:57:42.000Z",
+      "name": "Google Chrome and Microsoft Edge: Multiple vulnerabilities",
+      "description": "## Overview\n\nThe BSI has reported multiple vulnerabilities affecting Google Chrome and Microsoft Edge. These flaws may enable an attacker to conduct various attacks, including arbitrary code execution, security feature bypass, denial-of-service, or unauthorized data access and manipulation. Specific CVE identifiers and technical exploitation details remain undisclosed in the current advisory. Users are strongly advised to update to the latest versions of these browsers to mitigate potential risks.\n\n## Recommendation\n\n- Update Google Chrome and Microsoft Edge to the latest available versions released by the vendors.\n- Monitor browser update deployment status across all managed endpoints to ensure coverage.",
+      "published": "2026-12-08T15:57:42.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1d639e24-bd69-53ee-93de-ea831d5879da",
+        "software--dca4de2c-c0d9-53c5-8c6d-0e13fde3cc4a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-chrome-edge-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-chrome-edge-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1130"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-chrome-edge-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-08-chrome-edge-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-chrome-edge-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-08T15:57:42.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--78e02d3a-ba0b-5872-8a40-03bacbdfdac4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T05:01:31.000Z",
@@ -69339,6 +69429,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--89c546b7-c689-548a-8464-4625e211e600",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T15:58:03.000Z",
+      "modified": "2026-12-08T15:58:03.000Z",
+      "name": "PJSIP: Multiple vulnerabilities allow denial of service",
+      "description": "## Overview\n\nThe German Federal Office for Information Security (BSI) has reported that multiple vulnerabilities exist in the PJSIP library. These flaws can be leveraged by a remote, unauthenticated attacker to trigger a denial of service (DoS) state.\n\n## Impact\n\nSuccessful exploitation of these vulnerabilities results in a denial of service condition, disrupting the availability of the affected PJSIP-based services.\n\n## Recommendation\n\n- Monitor the PJSIP project for security updates or patched versions.\n- Inventory all applications and services that utilize the PJSIP library.\n- Implement network-level filtering or rate-limiting for SIP traffic to mitigate potential exploitation attempts until patches are applied.",
+      "published": "2026-12-08T15:58:03.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--bfd788db-17bb-5c9a-b9f7-24aefc378f21"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-pjsip-dos",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-pjsip-dos/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5074"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-pjsip-dos",
+      "x_craftedsignal_event_id": "brief-2026-12-08-pjsip-dos",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-pjsip-dos/",
+      "x_craftedsignal_activity_at": "2026-12-08T15:58:03.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--89d2d760-1881-531d-bf73-5bd110faeaac",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-05T14:47:22.000Z",
@@ -69424,6 +69552,44 @@
       },
       "x_craftedsignal_cvss_max": 7.8,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8a19ab68-180c-5147-9c6f-08e343fc39e8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T15:56:54.000Z",
+      "modified": "2026-12-08T15:56:54.000Z",
+      "name": "Siemens Polarion: Multiple vulnerabilities",
+      "description": "## Overview\n\nSiemens has announced multiple vulnerabilities in the Polarion product. A remote attacker can exploit these issues to access sensitive information, cause a denial-of-service, or execute arbitrary code on the affected system.\n\n## Recommendation\n\n- Monitor official Siemens security advisories for the specific CVE identifiers and patch releases associated with this announcement at the CERT-Bund portal. \n- Inventory all instances of Siemens Polarion within the environment to facilitate immediate patching once the vendor releases updates.",
+      "published": "2026-12-08T15:56:54.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--e58c8af3-8d98-572f-847a-dc0d686f2029"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-siemens-polarion-vulns",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-siemens-polarion-vulns/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5082"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-siemens-polarion-vulns",
+      "x_craftedsignal_event_id": "brief-2026-12-08-siemens-polarion-vulns",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-siemens-polarion-vulns/",
+      "x_craftedsignal_activity_at": "2026-12-08T15:56:54.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -87283,7 +87449,7 @@
       "id": "report--cfa89906-6474-51ec-bcf3-208ffa251c38",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T22:37:31.000Z",
-      "modified": "2026-12-03T22:37:31.000Z",
+      "modified": "2026-12-08T15:59:37.000Z",
       "name": "FreeRDP: Client smartcard channel out-of-bounds read (CVE-2026-137454)",
       "description": "## Overview\nFreeRDP before 3.33.0 contains an out-of-bounds read in the client smartcard channel. The issue occurs because the SCARD_IOCTL_LISTREADERSW decoding accepts an odd cBytes value, leaving the mszGroups wide-string buffer without an aligned NUL terminator. \n\n## Attack Chain\n1. A remote peer that has completed the RDP handshake is connected to a client started with /smartcard.\n2. The peer announces an SCARD device.\n3. The peer sends a crafted IRP_MJ_DEVICE_CONTROL request with the IoControlCode SCARD_IOCTL_LISTREADERSW (0x0009002C) where the cBytes value is odd.\n4. The client processes the request, resulting in an out-of-bounds read beyond a heap allocation.\n\n## Impact\nThe client process reads beyond a heap allocation, which can crash the client. The bytes that are read are used locally as a substring filter for reader names and are not returned to the peer; there is no documented information-disclosure gain.\n\n## Recommendation\nUpgrade FreeRDP to 3.33.0 or later.",
       "published": "2026-12-03T22:37:31.000Z",
@@ -87305,21 +87471,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137454"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5071"
         }
       ],
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-12-03-freerdp-smartcard-oob-read-cve-2026-137454",
       "x_craftedsignal_event_id": "brief-2026-12-03-freerdp-smartcard-oob-read-cve-2026-137454",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-freerdp-smartcard-oob-read-cve-2026-137454/",
-      "x_craftedsignal_activity_at": "2026-12-03T22:37:31.000Z",
+      "x_craftedsignal_activity_at": "2026-12-08T15:59:37.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "not_observed"
       },
       "x_craftedsignal_cvss_max": 5.3,
-      "x_craftedsignal_epss_max": 0.0056,
+      "x_craftedsignal_epss_max": 0.00641,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -88994,6 +89164,44 @@
       },
       "x_craftedsignal_cvss_max": 7.4,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d75de9cc-cd41-55f5-b414-33c7bd2890cd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T15:57:36.000Z",
+      "modified": "2026-12-08T15:57:36.000Z",
+      "name": "Siemens SIMATIC S7: Multiple vulnerabilities",
+      "description": "## Overview\n\nMultiple vulnerabilities have been identified in Siemens SIMATIC S7 industrial controllers. These flaws allow a remote, anonymous attacker to bypass existing security controls, access sensitive information, or disrupt service through a denial-of-service (DoS) condition. The BSI advisory (WID-SEC-2026-5075) indicates these vulnerabilities are exploitable by unauthenticated remote actors.\n\n## Recommendation\n\n- Inventory all deployed SIMATIC S7 devices within the operational technology (OT) environment to assess exposure.\n- Monitor the official Siemens product security advisories for specific patch releases and mitigation guidance associated with WID-SEC-2026-5075.\n- Restrict network access to SIMATIC S7 controllers to trusted management workstations only, utilizing industrial firewalls and network segmentation.",
+      "published": "2026-12-08T15:57:36.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--e0f71e9d-27c7-5c33-8edb-a13a174824f0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-siemens-simatic-s7-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-siemens-simatic-s7-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5075"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-siemens-simatic-s7-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-08-siemens-simatic-s7-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-siemens-simatic-s7-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-08T15:57:36.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -99667,6 +99875,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0066888b-a8c0-5b62-bbf4-e400d67ad109",
+      "name": "SCALANCE LPE9403",
+      "vendor": "Siemens"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--0082955e-68aa-5039-8a51-e497cf7909f0",
       "name": "rabbitmq-server (\u003e= 4.4.0, \u003c 4.4.1)",
       "vendor": "RabbitMQ"
@@ -101031,6 +101246,12 @@
       "id": "software--1d37769f-24a4-5409-80cc-af6362944a65",
       "name": "Bold pagos en linea (\u003c 3.5.1)",
       "vendor": "Bold"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--1d639e24-bd69-53ee-93de-ea831d5879da",
+      "name": "Chrome"
     },
     {
       "type": "software",
@@ -106537,6 +106758,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--9aa8a3bc-4d31-591e-a0d8-a6810a590aab",
+      "name": "SCALANCE LPE9423",
+      "vendor": "Siemens"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--9ac3d287-e9a3-5462-b13f-92cab31edc0e",
       "name": "PairDrop (\u003c= 1.11.3)",
       "vendor": "schlagmichdoch"
@@ -108374,6 +108602,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--bfd788db-17bb-5c9a-b9f7-24aefc378f21",
+      "name": "PJSIP",
+      "vendor": "PJSIP"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--c01ad663-cd2c-5dee-82c6-b836474f6fca",
       "name": "Spring LDAP (\u003e= 3.3.0, \u003c 3.3.10)",
       "vendor": "Spring"
@@ -109639,6 +109874,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--dca4de2c-c0d9-53c5-8c6d-0e13fde3cc4a",
+      "name": "Edge"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--dd0a20a2-6fd6-5963-b8ee-ccff69872753",
       "name": "symfony/security-http (\u003e= 6.0.0, \u003c 6.4.50)",
       "vendor": "Symfony"
@@ -109812,6 +110053,13 @@
       "spec_version": "2.1",
       "id": "software--e0ba2560-f227-5ac1-b85f-00fa288c8ecf",
       "name": "P20 Lite Firmware (\u003c 9.1.0.200; \u003c 9.1.0.200; \u003c 9.1.0.246; \u003c 9.1.0.200; \u003c 9.1.0.201; \u003c 9.1.0.201)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--e0f71e9d-27c7-5c33-8edb-a13a174824f0",
+      "name": "SIMATIC S7",
+      "vendor": "Siemens"
     },
     {
       "type": "software",
@@ -110068,6 +110316,13 @@
       "id": "software--e572f5be-ac7a-5eb7-ab06-d95be0b36527",
       "name": "u-link VPN-Client (\u003e= 2.0.0, \u003c 3.0.0)",
       "vendor": "Weidmueller"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--e58c8af3-8d98-572f-847a-dc0d686f2029",
+      "name": "Polarion",
+      "vendor": "Siemens"
     },
     {
       "type": "software",
