@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 35
-activity_at: "2026-12-08T14:45:18Z"
+revision: 36
+activity_at: "2026-12-08T15:19:01Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -381,11 +381,24 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58860
+  - revision: 36
+    at: "2026-12-08T15:19:01Z"
+    checksum: sha256:34dd93cb6e3739e42d0508e9ca6273e04eee8c9f619c24f32ad701953a1af623
+    summary: added CVE-2026-58820
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58820
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-08T14:41:35Z"
+lastmod: "2026-12-08T15:18:31Z"
 type: threat
 types:
   - threat
@@ -400,6 +413,9 @@ cpes:
   - cpe:2.3:a:google:tensorflow:2.4.0:rc2:*:*:*:*:*:*
   - cpe:2.3:a:google:tensorflow:2.4.0:rc3:*:*:*:*:*:*
   - cpe:2.3:a:google:tensorflow:2.4.0:rc4:*:*:*:*:*:*
+  - cpe:2.3:o:google:android:16.0:-:*:*:*:*:*:*
+  - cpe:2.3:o:google:android:16.0:qpr2:*:*:*:*:*:*
+  - cpe:2.3:o:google:android:17.0:-:*:*:*:*:*:*
   - cpe:2.3:o:google:android:17.0:qpr2:*:*:*:*:*:*
 tags:
   - roundup
@@ -454,6 +470,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-07T15:48:17.955811088Z
+  CVE-2026-58820:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T15:18:31.17122896Z
   CVE-2026-58849:
     status: verified
     source: cve_program
@@ -617,16 +637,19 @@ cves:
   - id: CVE-2026-58860
     cvss: 8.4
     kev_status: "false"
+  - id: CVE-2026-58820
+    cvss: 7.8
+    epss: 0.00079
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-58860
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-58820
 updates:
-  - at: "2026-12-08T14:12:10Z"
+  - at: "2026-12-08T14:12:14Z"
     level: L2
-    summary: added CVE-2026-2648, CVE-2026-4455
+    summary: added CVE-2026-4455
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-2648
       - https://nvd.nist.gov/vuln/detail/CVE-2026-4455
   - at: "2026-12-08T14:13:50Z"
     level: L2
@@ -649,6 +672,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58860
+  - at: "2026-12-08T15:18:31Z"
+    level: L2
+    summary: added CVE-2026-58820
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58820
 ---
 
 ## Overview
