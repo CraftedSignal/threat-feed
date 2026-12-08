@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b22919de-4d63-5d05-bacc-08ba91317fda",
+  "id": "bundle--5fd6d75e-0f77-557b-8513-d1089e602366",
   "objects": [
     {
       "type": "attack-pattern",
@@ -13520,17 +13520,6 @@
       "relationship_type": "has",
       "source_ref": "software--fa4f62db-2caa-5654-acac-bc17ab123175",
       "target_ref": "vulnerability--5031a0b1-c8d8-56ad-bf74-16aa57167d53"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--4b3e2219-bc5a-561e-b1fe-8dce20bca5f8",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--9fc0c2bb-c2f3-554f-b517-31bc12ddb76c",
-      "target_ref": "vulnerability--64bd4e0b-3f13-578a-9380-ce4900c730b1"
     },
     {
       "type": "relationship",
@@ -27116,17 +27105,6 @@
       "relationship_type": "has",
       "source_ref": "software--fec4be8b-7500-5b15-8898-cfda758bd3b5",
       "target_ref": "vulnerability--aad710cf-68cf-595f-aa46-3ea1efd2df92"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--b8af3f3d-9ed5-5436-97d1-88fd803a8fc1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-09T08:48:24.000Z",
-      "modified": "2026-09-09T08:48:24.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--b1715dd7-3f6b-5192-a930-761218f4a1c5",
-      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -69781,52 +69759,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--b1715dd7-3f6b-5192-a930-761218f4a1c5",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-09T08:48:24.000Z",
-      "modified": "2026-09-09T08:48:24.000Z",
-      "name": "Privilege Escalation in PublishPress Capabilities Plugin",
-      "description": "## Overview\n\nThe PublishPress Capabilities plugin for WordPress, specifically in versions 2.50.0 and earlier, is vulnerable to an unauthorized privilege escalation flaw. The issue resides within the 'addPluginCapabilities()' function, which executes automatically during the 'admin_init' hook upon plugin activation. This function unilaterally grants the WordPress 'Editor' role fifteen distinct 'manage_capabilities_*' capabilities, such as 'manage_capabilities', 'manage_capabilities_roles', and 'manage_capabilities_settings', without requiring administrator verification or opt-in.\n\nBecause these capability assignments are persisted directly into the site's database, an authenticated user already holding the 'Editor' role can gain control over role management and plugin configuration settings. While this does not bypass WordPress's internal 'map_meta_cap' logic to provide full administrative control, it empowers the escalated Editor to manipulate non-system roles, restore role backups, and write arbitrary plugin options prefixed with 'cme_', 'capsman', 'pp_capabilities', or 'presspermit'. This vulnerability is significant for organizations relying on the plugin to restrict user administrative tasks, as it effectively nullifies the separation of duties between Administrators and Editors regarding site capability management.\n\n## Impact\n\nSuccessful exploitation allows authenticated users with the Editor role to gain unauthorized control over role-based access control (RBAC) configurations and plugin settings. This can lead to the unauthorized creation or deletion of roles, manipulation of non-administrator capabilities, and the modification of sensitive plugin options. This impacts the integrity and availability of access control within the WordPress environment, potentially facilitating further malicious activities by enabling an attacker to maintain elevated, unauthorized permissions within the administrative interface.\n\n## Recommendation\n\n- Upgrade the PublishPress Capabilities plugin to a version beyond 2.50.0 immediately.\n- Review WordPress audit logs for any role or capability changes initiated by user accounts assigned the 'Editor' role.\n- Audit the 'wp_options' table for modifications to keys prefixed with 'cme_', 'capsman', 'pp_capabilities', or 'presspermit' to identify potential post-exploitation configuration changes.\n- Temporarily revoke the 'Editor' role from suspicious accounts until the plugin is patched.\n",
-      "published": "2026-09-09T08:48:24.000Z",
-      "labels": [
-        "privilege-escalation",
-        "web-application",
-        "wordpress"
-      ],
-      "object_refs": [
-        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--9fc0c2bb-c2f3-554f-b517-31bc12ddb76c",
-        "vulnerability--64bd4e0b-3f13-578a-9380-ce4900c730b1"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-09-publishpress-privilege-escalation",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-publishpress-privilege-escalation/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75927"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-09-publishpress-privilege-escalation",
-      "x_craftedsignal_event_id": "brief-2026-09-09-publishpress-privilege-escalation",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-publishpress-privilege-escalation/",
-      "x_craftedsignal_activity_at": "2026-09-09T08:48:24.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.2,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--b1cbcf6e-8cbe-54dc-8990-37dfaa0b70ff",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-19T01:06:12.000Z",
@@ -92284,13 +92216,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--9fc0c2bb-c2f3-554f-b517-31bc12ddb76c",
-      "name": "PublishPress Capabilities – User Role Editor, Access Permissions, User Capabilities, Admin Menus (\u003c= 2.50.0)",
-      "vendor": "PublishPress"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--a009cbec-f233-5b70-93e3-2942a15b6a71",
       "name": "TYPO3 Extensions",
       "vendor": "TYPO3"
@@ -101772,22 +101697,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-85410",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85410"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--64bd4e0b-3f13-578a-9380-ce4900c730b1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-75927",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-75927",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75927"
         }
       ]
     },
