@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--5e0cd9b1-82db-5348-8285-06d2464f1daf",
+  "id": "bundle--99db8e5e-6100-5bdf-8c43-5e07925d666a",
   "objects": [
     {
       "type": "attack-pattern",
@@ -18138,6 +18138,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--1bd34129-2906-5def-ae87-b31539035bd7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2cea6645-d8a7-573f-83f1-70ed046d1c89",
+      "target_ref": "vulnerability--2cc15855-e8a1-5ccc-a51a-e3f39f9bbf4c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--1bd7a186-a10e-53ba-a0db-307f8279be8d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -27367,6 +27378,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--2e42138f-4402-56b9-9b6a-87aa9a7fa8c6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5f7c4c17-bc2e-5eaa-bb39-135a00a7a3d5",
+      "target_ref": "vulnerability--74874dbe-4d29-5fee-b5ed-74864bd1d46e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--2e47c7e4-38c7-5e0c-b147-9af2f7ff73f2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -30025,6 +30047,17 @@
       "relationship_type": "has",
       "source_ref": "software--e0c3a37c-0d9c-5fd6-8adb-2f3b79493dd2",
       "target_ref": "vulnerability--ac5f09a7-e02c-54ad-8672-1e495b12e410"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--34ef2ef4-14a1-57fe-a0c5-e1936a5f9c4a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c2f9dc69-220b-5ed5-9c19-e4ab49b9c5a9",
+      "target_ref": "vulnerability--f6ea39a9-9eed-5a1f-9d56-ee4d4617e7d0"
     },
     {
       "type": "relationship",
@@ -57551,6 +57584,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6f262a06-0dd2-5902-9a6c-1ae04e2dd20a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--635c7059-5941-50fa-b6cb-fa849174fbc3",
+      "target_ref": "vulnerability--f5491c83-8a15-50a6-af30-0344ccd007fb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--6f2daa4c-2b57-5b01-8d65-ce7494b7a258",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -64096,6 +64140,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--7cd01227-d626-5b02-a514-ba844dc026af",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:21:28.000Z",
+      "modified": "2026-12-08T16:21:28.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--02fb2246-eb7e-595e-b389-3f344c194f36",
+      "target_ref": "attack-pattern--517e3cf6-0668-587e-8d91-d211f6b8fe6b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--7cd923fd-a6b4-531e-9678-fea4ddadae04",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -68558,6 +68613,17 @@
       "relationship_type": "has",
       "source_ref": "software--b6f436c2-b9f7-5fce-9818-6b0f97d0d315",
       "target_ref": "vulnerability--8dda46e5-79bf-55b2-97f9-39e761b779e8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--86c2c3c1-f781-5569-bf11-6edbb7351bc5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c2f9dc69-220b-5ed5-9c19-e4ab49b9c5a9",
+      "target_ref": "vulnerability--94fc1f27-106e-5c49-9657-b18c2b94d01a"
     },
     {
       "type": "relationship",
@@ -75844,6 +75910,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--97199dbc-d0ef-511e-8c59-c6c1df673584",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:20:13.000Z",
+      "modified": "2026-12-08T16:20:13.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--9c9d5350-0516-5f00-ace4-4a34f00883a9",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--971b0758-2370-5e05-8b07-abe129392f57",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -76005,6 +76082,17 @@
       "relationship_type": "uses",
       "source_ref": "report--392f82d3-147f-5e1f-9a73-b73010e3eef5",
       "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--975c4abb-469e-51c1-b3a2-6ad192174419",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:21:03.000Z",
+      "modified": "2026-12-08T16:21:03.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--4764a4e8-df17-59fb-9a2d-e8628bed8368",
+      "target_ref": "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653"
     },
     {
       "type": "relationship",
@@ -77435,6 +77523,17 @@
       "relationship_type": "has",
       "source_ref": "software--78530c66-8764-55e6-8ee6-ffc1c6e1ff58",
       "target_ref": "vulnerability--f64575be-815b-5744-8f59-2866990043e5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9a2ed797-c2eb-5f1f-a5cf-303bedf5e75e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--635c7059-5941-50fa-b6cb-fa849174fbc3",
+      "target_ref": "vulnerability--8f32b836-8799-512d-bba5-61937c3adc03"
     },
     {
       "type": "relationship",
@@ -83445,6 +83544,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a5f0695a-52fe-5162-980d-ccd3f673f38f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2cea6645-d8a7-573f-83f1-70ed046d1c89",
+      "target_ref": "vulnerability--da04be86-ee7e-5011-af81-a7ddba6fd706"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a5f7f23c-1d42-5a2a-af04-ccee8314764c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -88765,6 +88875,17 @@
       "relationship_type": "has",
       "source_ref": "software--1234c355-0f16-5660-8d20-5c6ab0ec2bf5",
       "target_ref": "vulnerability--411b68fa-793e-55e7-b562-ceaabd8ccf2a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b1297565-7b42-579b-ac12-2d85e3542c74",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--18ef22f1-ba56-595a-83a2-9d4dc2c42022",
+      "target_ref": "vulnerability--4920b1e7-23ff-593b-94be-5e70e29755c0"
     },
     {
       "type": "relationship",
@@ -107810,6 +107931,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--d9afeb5f-d066-59f7-ab49-2df18f555634",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c2f9dc69-220b-5ed5-9c19-e4ab49b9c5a9",
+      "target_ref": "vulnerability--e31e9d05-3633-5fa1-926e-d9d2b4f39131"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--d9b4bccb-5ad6-5f1a-a70c-e0b727bd54fd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-30T18:13:42.000Z",
@@ -117068,6 +117200,17 @@
       "relationship_type": "has",
       "source_ref": "software--f8a84db0-4f98-59e9-9def-e14de7ea6b57",
       "target_ref": "vulnerability--856bcc21-26c2-5112-841a-450ff5c35b35"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ecd995e2-9ace-5ddc-b31c-40bb8577a6c6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:19:48.000Z",
+      "modified": "2026-12-08T16:19:48.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--cb6a09d6-bd01-5608-806f-ecaf285f9c4a",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -128915,6 +129058,51 @@
       },
       "x_craftedsignal_cvss_max": 8.4,
       "x_craftedsignal_epss_max": 0.00196,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--02fb2246-eb7e-595e-b389-3f344c194f36",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:21:28.000Z",
+      "modified": "2026-12-08T16:21:28.000Z",
+      "name": "NVIDIA NemoClaw: Improper code integrity check (CVE-2026-110348)",
+      "description": "## Overview\nNVIDIA NemoClaw for Linux contains a vulnerability where an attacker can trigger the download of code without verifying its integrity. Successful exploitation of this flaw could lead to code execution, escalation of privileges, data tampering, information disclosure, or denial of service.\n\n## Impact\nSuccessful exploitation of CVE-2026-110348 may allow an attacker to execute arbitrary code, escalate privileges, tamper with data, disclose sensitive information, and cause a denial of service (DoS) on the target host. The vulnerability is rated with a CVSS v3.1 base score of 7.5.\n\n## Recommendation\n- Identify all instances of NemoClaw deployed within the environment.\n- Monitor for official guidance from NVIDIA regarding patches or remediation for the affected versions (Experimental manifest through v0.0.20).\n- As the specific fixed version is currently unknown, prioritize restricting network access to systems running NemoClaw to minimize the risk of unauthorized code downloads until a security update is released.",
+      "published": "2026-12-08T16:21:28.000Z",
+      "object_refs": [
+        "attack-pattern--517e3cf6-0668-587e-8d91-d211f6b8fe6b",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c2f9dc69-220b-5ed5-9c19-e4ab49b9c5a9",
+        "vulnerability--e31e9d05-3633-5fa1-926e-d9d2b4f39131"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-nvidia-nemoclaw-code-integrity-cve-2026-110348",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-nvidia-nemoclaw-code-integrity-cve-2026-110348/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-110348"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110348"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-nvidia-nemoclaw-code-integrity-cve-2026-110348",
+      "x_craftedsignal_event_id": "brief-2026-12-08-nvidia-nemoclaw-code-integrity-cve-2026-110348",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-nvidia-nemoclaw-code-integrity-cve-2026-110348/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:21:28.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -190689,6 +190877,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--4764a4e8-df17-59fb-9a2d-e8628bed8368",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:21:03.000Z",
+      "modified": "2026-12-08T16:21:03.000Z",
+      "name": "NVIDIA NemoClaw: Hardcoded credentials vulnerability (CVE-2026-110345)",
+      "description": "## Overview\nNVIDIA NemoClaw for Linux contains a vulnerability involving the use of hardcoded credentials. An attacker with low-level privileges may exploit this via a network attack vector without user interaction.\n\n## Impact\nSuccessful exploitation may lead to information disclosure, data tampering, and code execution.\n\n## Recommendation\nRemediation information is currently unknown as the source provides no fixed version or update.",
+      "published": "2026-12-08T16:21:03.000Z",
+      "object_refs": [
+        "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--18ef22f1-ba56-595a-83a2-9d4dc2c42022",
+        "vulnerability--4920b1e7-23ff-593b-94be-5e70e29755c0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-nvidia-nemoclaw-hardcoded-credentials-cve-2026-110345",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-nvidia-nemoclaw-hardcoded-credentials-cve-2026-110345/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-110345"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110345"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-nvidia-nemoclaw-hardcoded-credentials-cve-2026-110345",
+      "x_craftedsignal_event_id": "brief-2026-12-08-nvidia-nemoclaw-hardcoded-credentials-cve-2026-110345",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-nvidia-nemoclaw-hardcoded-credentials-cve-2026-110345/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:21:03.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--4785ede4-5a65-5623-a9c4-972b0f9128b5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-09T15:50:34.000Z",
@@ -193980,6 +194213,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.6,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4ab9fdd8-b7a6-5b11-8ffe-71c33603988e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:21:44.000Z",
+      "modified": "2026-12-08T16:21:44.000Z",
+      "name": "NVIDIA NemoClaw: Missing authentication vulnerability (CVE-2026-110350)",
+      "description": "## Overview\nNVIDIA NemoClaw for Linux is affected by a missing authentication for critical functionality vulnerability, identified as CVE-2026-110350. This vulnerability can be exploited by an attacker via the adjacent network to cause information disclosure or a denial of service (DoS) condition. \n\n## Impact\nSuccessful exploitation may result in unauthorized information disclosure and service disruption. The vulnerability is rated with a CVSS v3.1 base score of 7.1.\n\n## Recommendation\n- Audit environments for the presence of NVIDIA NemoClaw on Linux systems.\n- Monitor official NVIDIA security bulletins for the release of patches addressing CVE-2026-110350, as no remediation is currently confirmed in the primary advisory.\n- Restrict network access to NemoClaw services to trusted internal segments to mitigate the risk from adjacent network attackers.",
+      "published": "2026-12-08T16:21:44.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--5f7c4c17-bc2e-5eaa-bb39-135a00a7a3d5",
+        "vulnerability--74874dbe-4d29-5fee-b5ed-74864bd1d46e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-nvidia-nemoclaw-authentication-cve-2026-110350",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-nvidia-nemoclaw-authentication-cve-2026-110350/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-110350"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110350"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-nvidia-nemoclaw-authentication-cve-2026-110350",
+      "x_craftedsignal_event_id": "brief-2026-12-08-nvidia-nemoclaw-authentication-cve-2026-110350",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-nvidia-nemoclaw-authentication-cve-2026-110350/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:21:44.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.1,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -262053,6 +262330,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--955d051c-9cfd-50ad-b6d1-4ae06dc9e098",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:20:19.000Z",
+      "modified": "2026-12-08T16:20:19.000Z",
+      "name": "NVIDIA NemoClaw: Improper isolation vulnerability (CVE-2026-100966)",
+      "description": "## Overview\nNVIDIA NemoClaw for Linux contains an improper isolation or compartmentalization vulnerability. An attacker with local access and low privileges may exploit this vulnerability to achieve code execution, escalate privileges, disclose sensitive information, or tamper with data.\n\n## Impact\nA successful exploit results in high impact across confidentiality, integrity, and availability, as indicated by a CVSS v3.1 base score of 8.8. Exploitation requires local access to the system.\n\n## Recommendation\n- Inventory all instances of NVIDIA NemoClaw for Linux within the environment.\n- Monitor official NVIDIA security bulletins for the release of a patch to address CVE-2026-100966.\n- Until a patch is available, limit local access to systems running the affected software to trusted users only.",
+      "published": "2026-12-08T16:20:19.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c2f9dc69-220b-5ed5-9c19-e4ab49b9c5a9",
+        "vulnerability--94fc1f27-106e-5c49-9657-b18c2b94d01a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-nvidia-nemoclaw-isolation-cve-2026-100966",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-nvidia-nemoclaw-isolation-cve-2026-100966/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-100966"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100966"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-nvidia-nemoclaw-isolation-cve-2026-100966",
+      "x_craftedsignal_event_id": "brief-2026-12-08-nvidia-nemoclaw-isolation-cve-2026-100966",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-nvidia-nemoclaw-isolation-cve-2026-100966/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:20:19.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--956096f4-3930-5603-bb2f-7da8a986b245",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-09T16:09:42.000Z",
@@ -268755,6 +269076,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--9c4e8298-08d8-51a6-af93-a696381f8163",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:19:54.000Z",
+      "modified": "2026-12-08T16:19:54.000Z",
+      "name": "RT-Thread: Serial V2 driver use-after-free (CVE-2026-147291)",
+      "description": "## Overview\nRT-Thread versions through 5.3.0 contain a use-after-free vulnerability in the Serial V2 driver. The issue occurs in `rt_serial_rx_disable()` and `rt_serial_tx_disable()` when these functions wake blocked threads before freeing the associated RX or TX FIFO buffers.\n\n## Attack Chain\nA local RT-Smart user process can exploit this by blocking a thread in a `read()` operation on a serial device while simultaneously closing the device from another thread. \n\n## Impact\nSuccessful exploitation can result in a kernel crash or corruption of kernel memory.\n\n## Recommendation\nNo fixed release is currently identified. Monitor vendor advisories for updates addressing this vulnerability.",
+      "published": "2026-12-08T16:19:54.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2cea6645-d8a7-573f-83f1-70ed046d1c89",
+        "vulnerability--2cc15855-e8a1-5ccc-a51a-e3f39f9bbf4c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-rt-thread-use-after-free-cve-2026-147291",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-rt-thread-use-after-free-cve-2026-147291/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147291"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147291"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-rt-thread-use-after-free-cve-2026-147291",
+      "x_craftedsignal_event_id": "brief-2026-12-08-rt-thread-use-after-free-cve-2026-147291",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-rt-thread-use-after-free-cve-2026-147291/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:19:54.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--9c54ffc1-0a01-5a0a-a34c-6436211dea25",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-30T19:29:38.000Z",
@@ -269172,6 +269537,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9c9d5350-0516-5f00-ace4-4a34f00883a9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:20:13.000Z",
+      "modified": "2026-12-08T16:20:13.000Z",
+      "name": "NVIDIA NemoClaw: Privilege escalation and code execution (CVE-2026-100964)",
+      "description": "## Overview\n\nNVIDIA NemoClaw for Linux contains a vulnerability (CVE-2026-100964) that allows an attacker to cause execution with unnecessary privileges. A successful exploit may lead to code execution, privilege escalation, information disclosure, and data tampering. The vulnerability affects NemoClaw versions through the experimental manifest v0.0.20.\n\n## Impact\n\nSuccessful exploitation allows an attacker with local, low-privileged access to achieve privilege escalation, arbitrary code execution, information disclosure, and data tampering on the affected system.\n\n## Recommendation\n\n- Identify all deployments of NVIDIA NemoClaw on Linux systems.\n- Monitor vendor channels for security patches regarding CVE-2026-100964, as no fixed version is identified in the current primary source.\n- Restrict access to systems running NemoClaw to authorized, highly-trusted users until a remediation path is released.",
+      "published": "2026-12-08T16:20:13.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c2f9dc69-220b-5ed5-9c19-e4ab49b9c5a9",
+        "vulnerability--f6ea39a9-9eed-5a1f-9d56-ee4d4617e7d0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-nv-nemoclaw-privilege-escalation-cve-2026-100964",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-nv-nemoclaw-privilege-escalation-cve-2026-100964/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-100964"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100964"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-nv-nemoclaw-privilege-escalation-cve-2026-100964",
+      "x_craftedsignal_event_id": "brief-2026-12-08-nv-nemoclaw-privilege-escalation-cve-2026-100964",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-nv-nemoclaw-privilege-escalation-cve-2026-100964/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:20:13.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -311625,6 +312035,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--cb6a09d6-bd01-5608-806f-ecaf285f9c4a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:19:48.000Z",
+      "modified": "2026-12-08T16:19:48.000Z",
+      "name": "RT-Thread: Type confusion vulnerability in mqueue.c (CVE-2026-147288)",
+      "description": "## Overview\nRT-Thread versions through 5.3.0 contain a type confusion vulnerability in mqueue.c that permits local RT-Smart user processes to perform unauthorized read and write operations on kernel memory. The vulnerability arises when non-mqueue descriptors are passed to mq_*() functions. Successful exploitation allows an attacker to overwrite kernel function pointers and hijack system control flow. The availability of a fixed release is currently unknown.\n\n## Attack Chain\n1. The attacker creates a signalfd with a user-controlled sigmask to plant a fake rt_mq_t pointer.\n2. The attacker passes the non-mqueue descriptor to mq_*() functions.\n3. The attacker utilizes mq_getattr() and mq_send() to manipulate the kernel.\n4. The attacker overwrites kernel function pointers.\n5. The attacker hijacks kernel control flow, potentially leading to arbitrary code execution and kernel memory corruption.\n\n## Impact\nLocal users can achieve arbitrary memory read and write access, potentially resulting in full kernel compromise or arbitrary code execution with kernel-level privileges. The vulnerability carries a CVSS v3.1 base score of 7.8.\n\n## Recommendation\n- Audit all processes running on RT-Smart for interactions with mq_*() functions.\n- Restrict access to system calls and file descriptors that could be leveraged to interact with the message queue interface.\n- Monitor vendor security advisories for the publication of a patch or mitigation, as no fix is currently documented for versions up to 5.3.0.",
+      "published": "2026-12-08T16:19:48.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2cea6645-d8a7-573f-83f1-70ed046d1c89",
+        "vulnerability--da04be86-ee7e-5011-af81-a7ddba6fd706"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-rt-thread-mqueue-type-confusion-cve-2026-147288",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-rt-thread-mqueue-type-confusion-cve-2026-147288/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147288"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147288"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-rt-thread-mqueue-type-confusion-cve-2026-147288",
+      "x_craftedsignal_event_id": "brief-2026-12-08-rt-thread-mqueue-type-confusion-cve-2026-147288",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-rt-thread-mqueue-type-confusion-cve-2026-147288/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:19:48.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--cb744325-9595-5d17-ae1c-6d71d1463364",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-15T16:35:46.000Z",
@@ -342333,6 +342788,46 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--eb5228f3-f700-554a-8ef5-ad38684c31ef",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:21:22.000Z",
+      "modified": "2026-12-08T16:21:22.000Z",
+      "name": "NVIDIA NemoClaw: Uncontrolled resource consumption denial of service (CVE-2026-110347)",
+      "description": "## Overview\n\nNVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause an allocation of resources without limits or throttling. This uncontrolled resource consumption can lead to a denial of service (DoS) condition. The vulnerability is exploitable via a network vector with no required privileges or user interaction.\n\n## Impact\n\nA successful exploit of this vulnerability could lead to a denial of service, impacting the availability of the affected system.\n\n## Recommendation\n\nAt this time, there is no public information regarding a fixed release for CVE-2026-110347. Defenders should inventory all systems running NVIDIA NemoClaw and monitor for abnormal resource utilization or service instability until the vendor releases a patch.",
+      "published": "2026-12-08T16:21:22.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--635c7059-5941-50fa-b6cb-fa849174fbc3",
+        "vulnerability--f5491c83-8a15-50a6-af30-0344ccd007fb"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-nvidia-nemoclaw-dos-cve-2026-110347",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-nvidia-nemoclaw-dos-cve-2026-110347/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110347"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-nvidia-nemoclaw-dos-cve-2026-110347",
+      "x_craftedsignal_event_id": "brief-2026-12-08-nvidia-nemoclaw-dos-cve-2026-110347",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-nvidia-nemoclaw-dos-cve-2026-110347/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:21:22.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--eb688693-e8be-5d48-a28e-f45e00e3d701",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-14T13:01:49.000Z",
@@ -349318,6 +349813,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--f34caad0-b668-50cd-9ad9-442168b58f8d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:20:37.000Z",
+      "modified": "2026-12-08T16:20:37.000Z",
+      "name": "NVIDIA NemoClaw: Insecure failure handling vulnerability (CVE-2026-110341)",
+      "description": "## Overview\nNVIDIA NemoClaw for Linux is affected by a vulnerability (CVE-2026-110341) involving insecure failure handling. A local, low-privileged user can exploit this condition to gain the potential for unauthorized information disclosure, data tampering, and code execution. The vulnerability is rated with a CVSS v3.1 base score of 8.4.\n\n## Impact\nExploitation of this vulnerability may result in information disclosure, data integrity loss via tampering, and arbitrary code execution within the context of the affected system.\n\n## Recommendation\nInformation regarding a fixed version is currently unavailable. Organizations should monitor NVIDIA security bulletins for forthcoming patches related to CVE-2026-110341 and restrict local access to systems running NemoClaw to authorized personnel.",
+      "published": "2026-12-08T16:20:37.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--635c7059-5941-50fa-b6cb-fa849174fbc3",
+        "vulnerability--8f32b836-8799-512d-bba5-61937c3adc03"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-nvidia-nemoclaw-vulnerability-cve-2026-110341",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-nvidia-nemoclaw-vulnerability-cve-2026-110341/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-110341"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110341"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-nvidia-nemoclaw-vulnerability-cve-2026-110341",
+      "x_craftedsignal_event_id": "brief-2026-12-08-nvidia-nemoclaw-vulnerability-cve-2026-110341",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-nvidia-nemoclaw-vulnerability-cve-2026-110341/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:20:37.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.4,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--f364d2c3-10ec-5ffa-8706-e4c99fcf53f5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-11T14:00:20.000Z",
@@ -353471,21 +354010,29 @@
       "id": "report--f7f7af32-3ea2-54df-95ca-9eade07b8e4c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T19:27:25.000Z",
-      "modified": "2026-12-01T22:32:53.000Z",
+      "modified": "2026-12-08T16:22:36.000Z",
       "name": "Mozilla Security Updates - December 2026",
-      "description": "## Overview\n\nThis roundup covers 6 Mozilla security vulnerabilities. CVSS base scores range from 8.1 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-135564](#cve-2026-135564) | Firefox (\u003c 161) | High | 8.8 | 0.20% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135564) (authoritative) |\n| [CVE-2026-135573](#cve-2026-135573) | Firefox (\u003c 161) | High | 8.1 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135573) (authoritative) |\n| [CVE-2026-135609](#cve-2026-135609) | Firefox (\u003c 161) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135609) (authoritative) |\n| [CVE-2026-135613](#cve-2026-135613) | Firefox ESR (\u003c 153.8) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135613) (authoritative) |\n| [CVE-2026-135612](#cve-2026-135612) | Firefox ESR (\u003c 153.8) | High | 8.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135612) (authoritative) |\n| [CVE-2026-135599](#cve-2026-135599) | n/a | Critical | 9.6 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135599) (authoritative) |\n\n\n## By product\n\n- **Firefox**: [CVE-2026-135564](#cve-2026-135564), [CVE-2026-135573](#cve-2026-135573), [CVE-2026-135609](#cve-2026-135609)\n- **Firefox ESR**: [CVE-2026-135613](#cve-2026-135613), [CVE-2026-135612](#cve-2026-135612)\n\n## Recommendation\n\nReview affected products and apply Mozilla's December 2026 security updates.\n\n## CVE-2026-135564\n\nCVE-2026-135564 describes a mitigation bypass vulnerability within the Machine Learning: Frontend component of Firefox and Thunderbird, addressed in version 161.\n\nAffected products:\n- Firefox (\u003c 161)\n- Thunderbird (\u003c 161)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135564\n\n## CVE-2026-135573\n\nA mitigation bypass vulnerability exists in the DOM Security component of Mozilla Firefox and Thunderbird, potentially allowing attackers to circumvent security controls. The issue was addressed in Firefox 161, Firefox ESR 153.8, Thunderbird 161, and Thunderbird 153.8.\n\nAffected products:\n- Firefox (\u003c 161)\n- Firefox ESR (\u003c 153.8)\n- Thunderbird (\u003c 161)\n- Thunderbird (\u003c 153.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135573\n\n## CVE-2026-135609\n\nA frame poisoning vulnerability exists in the DOM implementation of Mozilla Firefox and Thunderbird, potentially allowing for cross-site scripting or other DOM-based manipulation. The issue was addressed in Firefox 161, Firefox ESR 153.8, Thunderbird 161, and Thunderbird 153.8.\n\nAffected products:\n- Firefox (\u003c 161)\n- Firefox ESR (\u003c 153.8)\n- Thunderbird (\u003c 161)\n- Thunderbird (\u003c 153.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135609\n\n## CVE-2026-135613\n\nA mitigation bypass vulnerability exists within the WebExtensions component of Mozilla Firefox ESR and Thunderbird, potentially allowing for security control circumvention. The vulnerability was addressed in versions 153.8.\n\nAffected products:\n- Firefox ESR (\u003c 153.8)\n- Thunderbird (\u003c 153.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135613\n\n## CVE-2026-135612\n\nA privilege escalation vulnerability exists in the Messaging System component of Mozilla Firefox ESR and Thunderbird, potentially allowing a local attacker to elevate privileges. The issue was addressed in versions 153.8.\n\nAffected products:\n- Firefox ESR (\u003c 153.8)\n- Thunderbird (\u003c 153.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135612\n\n## CVE-2026-135599\n\nA use-after-free vulnerability exists in the Widget: Gtk component of Mozilla Firefox and Thunderbird versions prior to 161, which could allow a remote attacker to trigger a sandbox escape.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135599",
+      "description": "## Overview\n\nThis roundup covers 13 Mozilla security vulnerabilities. CVSS base scores range from 8.1 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-135564](#cve-2026-135564) | Firefox (\u003c 161) | High | 8.8 | 0.71% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135564) (authoritative) |\n| [CVE-2026-135573](#cve-2026-135573) | Firefox (\u003c 161) | High | 8.1 | 0.67% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135573) (authoritative) |\n| [CVE-2026-135609](#cve-2026-135609) | Firefox (\u003c 161) | High | 8.2 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135609) (authoritative) |\n| [CVE-2026-135613](#cve-2026-135613) | Firefox ESR (\u003c 153.8) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135613) (authoritative) |\n| [CVE-2026-135612](#cve-2026-135612) | Firefox ESR (\u003c 153.8) | High | 8.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135612) (authoritative) |\n| [CVE-2026-135599](#cve-2026-135599) | n/a | Critical | 9.6 | 0.56% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135599) (authoritative) |\n| [CVE-2026-147027](#cve-2026-147027) | Firefox (\u003c 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147027) (authoritative) |\n| [CVE-2026-147030](#cve-2026-147030) | Firefox (\u003c 162) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147030) (authoritative) |\n| [CVE-2026-147032](#cve-2026-147032) | Firefox (\u003c 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147032) (authoritative) |\n| [CVE-2026-147033](#cve-2026-147033) | Firefox (\u003c 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147033) (authoritative) |\n| [CVE-2026-147036](#cve-2026-147036) | Firefox (\u003c 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147036) (authoritative) |\n| [CVE-2026-147038](#cve-2026-147038) | Firefox (\u003c 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147038) (authoritative) |\n| [CVE-2026-147039](#cve-2026-147039) | Firefox (\u003c 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147039) (authoritative) |\n\n\n## By product\n\n- **Firefox**: [CVE-2026-135564](#cve-2026-135564), [CVE-2026-135573](#cve-2026-135573), [CVE-2026-135609](#cve-2026-135609), [CVE-2026-147027](#cve-2026-147027), [CVE-2026-147030](#cve-2026-147030), [CVE-2026-147032](#cve-2026-147032), [CVE-2026-147033](#cve-2026-147033), [CVE-2026-147036](#cve-2026-147036), [CVE-2026-147038](#cve-2026-147038), [CVE-2026-147039](#cve-2026-147039)\n- **Firefox ESR**: [CVE-2026-135613](#cve-2026-135613), [CVE-2026-135612](#cve-2026-135612)\n\n## Recommendation\n\nReview affected products and apply Mozilla's December 2026 security updates.\n\n## CVE-2026-135564\n\nCVE-2026-135564 describes a mitigation bypass vulnerability within the Machine Learning: Frontend component of Firefox and Thunderbird, addressed in version 161.\n\nAffected products:\n- Firefox (\u003c 161)\n- Thunderbird (\u003c 161)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135564\n\n## CVE-2026-135573\n\nA mitigation bypass vulnerability exists in the DOM Security component of Mozilla Firefox and Thunderbird, potentially allowing attackers to circumvent security controls. The issue was addressed in Firefox 161, Firefox ESR 153.8, Thunderbird 161, and Thunderbird 153.8.\n\nAffected products:\n- Firefox (\u003c 161)\n- Firefox ESR (\u003c 153.8)\n- Thunderbird (\u003c 161)\n- Thunderbird (\u003c 153.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135573\n\n## CVE-2026-135609\n\nA frame poisoning vulnerability exists in the DOM implementation of Mozilla Firefox and Thunderbird, potentially allowing for cross-site scripting or other DOM-based manipulation. The issue was addressed in Firefox 161, Firefox ESR 153.8, Thunderbird 161, and Thunderbird 153.8.\n\nAffected products:\n- Firefox (\u003c 161)\n- Firefox ESR (\u003c 153.8)\n- Thunderbird (\u003c 161)\n- Thunderbird (\u003c 153.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135609\n\n## CVE-2026-135613\n\nA mitigation bypass vulnerability exists within the WebExtensions component of Mozilla Firefox ESR and Thunderbird, potentially allowing for security control circumvention. The vulnerability was addressed in versions 153.8.\n\nAffected products:\n- Firefox ESR (\u003c 153.8)\n- Thunderbird (\u003c 153.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135613\n\n## CVE-2026-135612\n\nA privilege escalation vulnerability exists in the Messaging System component of Mozilla Firefox ESR and Thunderbird, potentially allowing a local attacker to elevate privileges. The issue was addressed in versions 153.8.\n\nAffected products:\n- Firefox ESR (\u003c 153.8)\n- Thunderbird (\u003c 153.8)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135612\n\n## CVE-2026-135599\n\nA use-after-free vulnerability exists in the Widget: Gtk component of Mozilla Firefox and Thunderbird versions prior to 161, which could allow a remote attacker to trigger a sandbox escape.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-135599\n\n## CVE-2026-147027\n\nA use-after-free vulnerability exists in the SVG component of Mozilla Firefox, which could potentially allow for arbitrary code execution or memory corruption if triggered by a malicious SVG document.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147027\n\n## CVE-2026-147030\n\nA use-after-free vulnerability in the Networking: Cache component of Mozilla Firefox allows for a sandbox escape. Successful exploitation could allow an attacker to escalate privileges or bypass security controls within the browser's sandbox environment.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147030\n\n## CVE-2026-147032\n\nA use-after-free vulnerability exists within the SVG component of Mozilla Firefox. The vulnerability could potentially allow for arbitrary code execution if successfully exploited. This has been addressed in Firefox 162, Firefox ESR 115.47, and Firefox ESR 153.9.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147032\n\n## CVE-2026-147033\n\nA use-after-free vulnerability exists within the JavaScript engine component of the Firefox web browser. Successful exploitation could allow an attacker to execute arbitrary code or cause a crash by triggering memory corruption in the browser's JavaScript execution environment.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147033\n\n## CVE-2026-147036\n\nA use-after-free vulnerability exists in the CSS Parsing and Computation component of Mozilla Firefox. An attacker could potentially leverage this vulnerability to trigger memory corruption and achieve arbitrary code execution via a specially crafted website.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147036\n\n## CVE-2026-147038\n\nCVE-2026-147038 is a use-after-free vulnerability in the Layout component of the Firefox browser. An attacker could potentially leverage this memory safety issue to trigger a crash or achieve remote code execution. The vulnerability has been addressed in Firefox version 162, Firefox ESR 115.47, and Firefox ESR 153.9.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147038\n\n## CVE-2026-147039\n\nA use-after-free vulnerability exists within the DOM: Service Workers component of the Mozilla Firefox browser. An attacker could potentially exploit this memory corruption flaw to achieve arbitrary code execution or cause a crash. The issue was addressed in Firefox version 162 and specific ESR versions.\n\nAffected products:\n- Firefox (\u003c 162)\n- Firefox ESR (\u003c 115.47)\n- Firefox ESR (\u003c 153.9)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147039",
       "published": "2026-12-01T19:27:25.000Z",
       "labels": [
         "roundup"
       ],
       "object_refs": [
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "vulnerability--071c1372-42d9-5f1e-94e9-ce49473b314b",
+        "vulnerability--14dfbdaf-ab2f-5aff-9dee-147034265ae1",
+        "vulnerability--3ba8d5b0-1f26-5e83-92ee-07e01fbfca36",
         "vulnerability--43746c99-01fd-5655-809b-b634b44b316a",
         "vulnerability--4a0c8f84-8e3a-5cc5-90d7-d4015c94e3f6",
+        "vulnerability--8ba42d1f-fa08-5187-af64-77fe7bdebafc",
         "vulnerability--8e339108-eac5-55de-aaac-81188ae00528",
         "vulnerability--92ad3b1f-5998-56af-b4f7-6b7be355f4a2",
+        "vulnerability--9d6e4981-b3a7-547a-973e-9c75584625d9",
+        "vulnerability--aa8d73d2-84f8-58fa-b4e6-da796be84443",
+        "vulnerability--b01b9b96-cb43-5a03-b778-7747adb8d833",
         "vulnerability--c82f78df-2264-592b-98b9-58c7306e9eb3",
-        "vulnerability--df5ff11f-3d06-538e-871d-6866e74bca9d"
+        "vulnerability--df5ff11f-3d06-538e-871d-6866e74bca9d",
+        "vulnerability--e494994a-60c7-5063-8f7c-94048198f4c8"
       ],
       "external_references": [
         {
@@ -353495,22 +354042,22 @@
         },
         {
           "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135599"
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147040"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-mozilla-security-updates",
       "x_craftedsignal_event_id": "brief-2026-12-mozilla-security-updates",
-      "x_craftedsignal_revision": 6,
+      "x_craftedsignal_revision": 7,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mozilla-security-updates/",
-      "x_craftedsignal_activity_at": "2026-12-01T22:32:53.000Z",
+      "x_craftedsignal_activity_at": "2026-12-08T16:22:36.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.6,
-      "x_craftedsignal_epss_max": 0.00335,
+      "x_craftedsignal_epss_max": 0.00706,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -365194,6 +365741,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--18ef22f1-ba56-595a-83a2-9d4dc2c42022",
+      "name": "NemoClaw (= 0-v0.0.24)",
+      "vendor": "NVIDIA"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--18f0c57a-12ac-5059-be84-32a2d7a97f49",
       "name": "H410s Firmware"
     },
@@ -367937,6 +368491,13 @@
       "id": "software--2ce394fe-855d-5a7e-b102-8ca1ec39d659",
       "name": "Red Hat Hardened Images",
       "vendor": "Red Hat"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--2cea6645-d8a7-573f-83f1-70ed046d1c89",
+      "name": "rt-thread (\u003c= 5.3.0)",
+      "vendor": "RT-Thread"
     },
     {
       "type": "software",
@@ -375584,6 +376145,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--5f7c4c17-bc2e-5eaa-bb39-135a00a7a3d5",
+      "name": "NemoClaw (Through v0.0.17; regressed in v0.0.21–v0.0.34)",
+      "vendor": "NVIDIA"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--5f860d27-38cd-5afd-abf9-14928f0072a8",
       "name": "CS-C2C (5.3)",
       "vendor": "EZVIZ"
@@ -376188,6 +376756,13 @@
       "id": "software--6355f9c5-9b58-54bb-b3a2-7abcf9a5512d",
       "name": "IBM i",
       "vendor": "IBM"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--635c7059-5941-50fa-b6cb-fa849174fbc3",
+      "name": "NemoClaw (0-pre-0.0.1)",
+      "vendor": "NVIDIA"
     },
     {
       "type": "software",
@@ -390613,6 +391188,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--c2f9dc69-220b-5ed5-9c19-e4ab49b9c5a9",
+      "name": "NemoClaw (Experimental manifest through v0.0.20)",
+      "vendor": "NVIDIA"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--c2fbe24b-3a7e-5719-844f-c42296c2ce6f",
       "name": "Linux Kernel (\u003e= 5.16, \u003c 6.1.189)",
       "vendor": "Linux"
@@ -402485,6 +403067,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--071c1372-42d9-5f1e-94e9-ce49473b314b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147038",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147038",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147038"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--0721a6c3-7139-5f17-a669-932883607330",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -406575,6 +407173,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-128908",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128908"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--14dfbdaf-ab2f-5aff-9dee-147034265ae1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147040",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147040",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147040"
         }
       ]
     },
@@ -413877,6 +414491,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--2cc15855-e8a1-5ccc-a51a-e3f39f9bbf4c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147291",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147291",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147291"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--2cd931c0-bca5-56a5-b92e-28cb7a0df28c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -418645,6 +419275,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--3ba8d5b0-1f26-5e83-92ee-07e01fbfca36",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147039",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147039",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147039"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--3ba92225-ba67-5a37-9fe0-60eb5cc9801c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -423055,6 +423701,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-119618",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119618"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--4920b1e7-23ff-593b-94be-5e70e29755c0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-110345",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-110345",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110345"
         }
       ]
     },
@@ -436741,6 +437403,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--74874dbe-4d29-5fee-b5ed-74864bd1d46e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-110350",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-110350",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110350"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--7494a2bc-820a-53f4-b2ee-c13bd7984864",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -444565,6 +445243,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--8ba42d1f-fa08-5187-af64-77fe7bdebafc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147032",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147032",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147032"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--8bb71fa4-b8d5-5aef-bba1-0af3bbcf6065",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -445743,6 +446437,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-142502",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142502"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--8f32b836-8799-512d-bba5-61937c3adc03",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-110341",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-110341",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110341"
         }
       ]
     },
@@ -447775,6 +448485,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-131767",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131767"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--94fc1f27-106e-5c49-9657-b18c2b94d01a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-100966",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-100966",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100966"
         }
       ]
     },
@@ -450495,6 +451221,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-92988",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92988"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--9d6e4981-b3a7-547a-973e-9c75584625d9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147036",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147036",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147036"
         }
       ]
     },
@@ -455301,6 +456043,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--aa8d73d2-84f8-58fa-b4e6-da796be84443",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147033",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147033",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147033"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--aa971226-261f-507b-9b2a-2111299272ab",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -457231,6 +457989,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-144474",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144474"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--b01b9b96-cb43-5a03-b778-7747adb8d833",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147027",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147027",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147027"
         }
       ]
     },
@@ -470949,6 +471723,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--da04be86-ee7e-5011-af81-a7ddba6fd706",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147288",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147288",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147288"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--da153e71-7f35-5341-ba67-3be5e68cb27f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -473989,6 +474779,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--e31e9d05-3633-5fa1-926e-d9d2b4f39131",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-110348",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-110348",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110348"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--e3248d39-7297-5d0c-8ef8-f60edf574c3b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -474479,6 +475285,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-131803",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131803"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e494994a-60c7-5063-8f7c-94048198f4c8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147030",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147030",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147030"
         }
       ]
     },
@@ -480469,6 +481291,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--f5491c83-8a15-50a6-af30-0344ccd007fb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-110347",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-110347",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110347"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--f54fa43f-26b4-5ecf-b992-6dd33715bddd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -480895,6 +481733,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-129254",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129254"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f6ea39a9-9eed-5a1f-9d56-ee4d4617e7d0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-100964",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-100964",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100964"
         }
       ]
     },
