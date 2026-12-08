@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--f89f93f7-456e-5e3c-b6b9-4b11bed25b88",
+  "id": "bundle--a73b7c9d-905b-531a-96a8-04d7f724642a",
   "objects": [
     {
       "type": "attack-pattern",
@@ -33176,6 +33176,17 @@
       "relationship_type": "has",
       "source_ref": "software--8ec00ecc-5db8-5c02-ae2a-a9faea041c3b",
       "target_ref": "vulnerability--db6fdc2c-c3fe-547f-9909-f63dde9973fe"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3b3658a1-306c-58e2-9e04-0eb381a09195",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0006ebae-fdc5-50a5-9957-d3d8450e673f",
+      "target_ref": "vulnerability--ce0e2b3f-8814-5454-8dfe-2da0ff846323"
     },
     {
       "type": "relationship",
@@ -296346,6 +296357,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--b7fdd99f-8292-5af7-abb2-aea02f3114fb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T19:12:23.000Z",
+      "modified": "2026-12-08T19:12:23.000Z",
+      "name": "Fortra: Cobalt Strike license key revocation due to security event",
+      "description": "## Overview\nFortra has revoked all current Cobalt Strike license keys as a precautionary measure following an AI-driven cybersecurity event. While the company stated that they believe no customer information or software download packages were compromised, the event triggered a suspension of external-facing services and a mandatory license migration.\n\n## Remediation\n- Upgrade to Cobalt Strike 4.13.1 immediately, as this version rejects all legacy 4.13 license keys.\n- Coordinate with Fortra Customer Operations to receive and implement new license files. The vendor expects all customers to be provisioned by the end of the week.\n- Ensure monitoring of Cobalt Strike infrastructure is heightened during this transition period to detect potential unauthorized attempts to utilize invalidated or leaked keys.",
+      "published": "2026-12-08T19:12:23.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--27342474-ff47-533c-af46-d0e8be667c5d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-cobalt-strike-license-revocation",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-cobalt-strike-license-revocation/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-cobalt-strike-license-revocation",
+      "x_craftedsignal_event_id": "brief-2026-12-08-cobalt-strike-license-revocation",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-cobalt-strike-license-revocation/",
+      "x_craftedsignal_activity_at": "2026-12-08T19:12:23.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--b7fe3a35-b4aa-5229-9c40-26174963a310",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-19T22:01:28.000Z",
@@ -348541,6 +348590,53 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--ef16e309-4944-5bed-abf5-83e9ee450f68",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T19:11:56.000Z",
+      "modified": "2026-12-08T19:11:56.000Z",
+      "name": "WatchGuard Fireware OS Management Server Use-After-Free Vulnerability",
+      "description": "## Overview\nWatchGuard Fireware OS contains a use-after-free vulnerability in the Management Server connection. An unauthenticated attacker with an on-path network position between a managed Firebox and its Management Server can trigger this vulnerability by sending a specially crafted response.\n\n## Attack Chain\nAn attacker must be positioned on-path between a managed Firebox and its Management Server. By sending a specially crafted network response, the attacker can cause the management connection process to crash or potentially execute arbitrary code.\n\n## Impact\nSuccessful exploitation allows an attacker to execute arbitrary code with root privileges on the affected device.\n\n## Recommendation\nUpgrade to the following fixed versions as specified by the vendor:\n- Fireware OS 2026.5 or later (for systems using 2025.1 or later).\n- Fireware OS 12.12.5 or later (for systems using 12.0 or later).\n- Fireware OS 12.5.23 or later (for T15/T35 models using 12.0 or later).",
+      "published": "2026-12-08T19:11:56.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0006ebae-fdc5-50a5-9957-d3d8450e673f",
+        "vulnerability--ce0e2b3f-8814-5454-8dfe-2da0ff846323"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-watchguard-cve-2026-129189",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-watchguard-cve-2026-129189/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-129189"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://psirt.watchguard.com/CVE-2026-129189"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=CVE-2026-129189\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-watchguard-cve-2026-129189",
+      "x_craftedsignal_event_id": "brief-2026-12-08-watchguard-cve-2026-129189",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-watchguard-cve-2026-129189/",
+      "x_craftedsignal_activity_at": "2026-12-08T19:11:56.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--ef20c8f8-64da-50cf-a503-375c72d7f32b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T19:44:51.000Z",
@@ -364386,6 +364482,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0006ebae-fdc5-50a5-9957-d3d8450e673f",
+      "name": "Fireware OS",
+      "vendor": "WatchGuard"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--001452c0-bbd7-550f-bc26-e932820509fe",
       "name": "CodeMeter Runtime (\u003c 8.41a, \u003c 9.10)",
       "vendor": "Wibu-Systems"
@@ -370299,6 +370402,13 @@
       "id": "software--272967d0-96b9-59b5-8631-d2510d704e40",
       "name": "Linux Kernel (\u003e= 6.9, \u003c 6.12.93)",
       "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--27342474-ff47-533c-af46-d0e8be667c5d",
+      "name": "Cobalt Strike (4.13 and earlier)",
+      "vendor": "Fortra"
     },
     {
       "type": "software",
@@ -471887,6 +471997,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-131260",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131260"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--ce0e2b3f-8814-5454-8dfe-2da0ff846323",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-129189",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-129189",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129189"
         }
       ]
     },
