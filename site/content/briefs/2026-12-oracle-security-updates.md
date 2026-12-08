@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 29
-activity_at: "2026-12-08T16:46:14Z"
+revision: 30
+activity_at: "2026-12-08T16:50:30Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -374,6 +374,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101825
+  - revision: 30
+    at: "2026-12-08T16:50:30Z"
+    checksum: sha256:022b0c38d27fff75a035d495ece2efded32dfd7e9e063bd74a4411388b307b0d
+    summary: added CVE-2026-101825
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101825
 title: Oracle Security Updates - December 2026
@@ -1149,6 +1158,7 @@ cves:
     product: Access Manager (12.2.1.4.0, 14.1.2.0.0)
     kev_status: "false"
   - id: CVE-2026-101825
+    product: 'Oracle E-Business Suite (HCM Common Architecture: 12.2.3-12.2.15)'
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-101825
@@ -1180,7 +1190,7 @@ updates:
 
 ## Overview
 
-This roundup covers 91 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iSupport.
+This roundup covers 92 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iSupport.
 
 ## Summary
 
@@ -1230,7 +1240,7 @@ This roundup covers 91 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-101826](#cve-2026-101826) | HCM Common Architecture (12.2.3-12.2.15) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101826) (authoritative) |
 | [CVE-2026-101827](#cve-2026-101827) | Oracle E-Business Suite (12.2.3-12.2.15) | High | 7.1 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101827) (authoritative) |
 | [CVE-2026-91465](#cve-2026-91465) | PeopleSoft Enterprise FIN Common Objects Argentina (9.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91465) (authoritative) |
-| [CVE-2026-101769](#cve-2026-101769) | MySQL Cluster (26.7.0-26.7.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101769) (authoritative) |
+| [CVE-2026-101769](#cve-2026-101769) | MySQL Cluster (26.7.0-26.7.1) | High | 7.0 | 0.29% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101769) (authoritative) |
 | [CVE-2026-87322](#cve-2026-87322) | VM VirtualBox (7.2.20) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87322) (authoritative) |
 | [CVE-2026-83417](#cve-2026-83417) | Oracle Communications Cloud Native Core Security Edge Protection Proxy (25.2.201, 26.1.200) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83417) (authoritative) |
 | [CVE-2026-83418](#cve-2026-83418) | n/a | High | 8.2 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83418) (authoritative) |
@@ -1277,6 +1287,7 @@ This roundup covers 91 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-101783](#cve-2026-101783) | MySQL Router (26.7.0) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101783) (authoritative) |
 | [CVE-2026-83407](#cve-2026-83407) | Oracle Access Manager (12.2.1.4.0, 14.1.2.0.0) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83407) (authoritative) |
 | [CVE-2026-83409](#cve-2026-83409) | Access Manager (12.2.1.4.0, 14.1.2.0.0) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83409) (authoritative) |
+| [CVE-2026-101825](#cve-2026-101825) | Oracle E-Business Suite (HCM Common Architecture: 12.2.3-12.2.15) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101825) (authoritative) |
 
 
 ## By product
@@ -1289,7 +1300,7 @@ This roundup covers 91 Oracle security vulnerabilities. CVSS base scores range f
 - **GraalVM for JDK**: [CVE-2026-83357](#cve-2026-83357), [CVE-2026-83368](#cve-2026-83368)
 - **Java SE**: [CVE-2026-91415](#cve-2026-91415), [CVE-2026-91484](#cve-2026-91484)
 - **MySQL Router**: [CVE-2026-101810](#cve-2026-101810), [CVE-2026-101783](#cve-2026-101783)
-- **Oracle E-Business Suite**: [CVE-2026-101757](#cve-2026-101757), [CVE-2026-101827](#cve-2026-101827), [CVE-2026-101847](#cve-2026-101847), [CVE-2026-87356](#cve-2026-87356)
+- **Oracle E-Business Suite**: [CVE-2026-101757](#cve-2026-101757), [CVE-2026-101827](#cve-2026-101827), [CVE-2026-101847](#cve-2026-101847), [CVE-2026-87356](#cve-2026-87356), [CVE-2026-101825](#cve-2026-101825)
 - **VM VirtualBox**: [CVE-2026-87322](#cve-2026-87322), [CVE-2026-87301](#cve-2026-87301)
 
 ## Recommendation
@@ -2043,3 +2054,12 @@ Affected products:
 - Access Manager (12.2.1.4.0, 14.1.2.0.0)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-83409
+
+## CVE-2026-101825
+
+CVE-2026-101825 is a vulnerability in the Oracle HCM Common Architecture component of Oracle E-Business Suite versions 12.2.3 through 12.2.15. The vulnerability is network-exploitable over HTTP by a low-privileged attacker, potentially leading to a full system takeover of the affected component.
+
+Affected products:
+- Oracle E-Business Suite (HCM Common Architecture: 12.2.3-12.2.15)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101825
