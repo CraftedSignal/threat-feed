@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--55f46d71-cfff-5d27-8bd2-7e75009b0996",
+  "id": "bundle--cbacf4ba-71c8-505c-a559-93253f565ed6",
   "objects": [
     {
       "type": "attack-pattern",
@@ -15025,6 +15025,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--157ed315-4bd4-5637-9c75-e6c104421a65",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:01:14.000Z",
+      "modified": "2026-12-08T16:01:14.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--91c609ec-fdf0-535a-bbec-09690bf0b2b0",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--15888417-addf-55d8-bca5-74666b5635ba",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -19531,6 +19542,17 @@
       "relationship_type": "has",
       "source_ref": "software--d9b22890-702c-5d7a-9a02-9c6d33da58f9",
       "target_ref": "vulnerability--8dda46e5-79bf-55b2-97f9-39e761b779e8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1e805159-d0f4-56c2-b180-a8eaff565fb0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:02:01.000Z",
+      "modified": "2026-12-08T16:02:08.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--a02ecc5d-9511-5cba-bdc6-813cd696fa12",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
     },
     {
       "type": "relationship",
@@ -186643,6 +186665,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--43355561-630d-52ab-8cc8-6acd7aae2462",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:02:18.000Z",
+      "modified": "2026-12-08T16:02:18.000Z",
+      "name": "Google Android: Multiple security vulnerabilities (December 2026)",
+      "description": "## Overview\n\nThe BSI has published a security advisory for the Google Android December 2026 patchday. The update addresses multiple vulnerabilities that may allow an attacker to escalate privileges, access sensitive information, or cause a denial-of-service state. The specific technical details, CVE identifiers, and individual vulnerability impacts remain undisclosed in the primary advisory.\n\n## Recommendation\n\n- Audit all mobile devices in the environment to confirm the installation of the December 2026 Android security patch.\n- Prioritize patching for devices deployed in high-risk scenarios where local or remote access could facilitate privilege escalation.",
+      "published": "2026-12-08T16:02:18.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a0c400cf-8e63-5f5a-882a-80331a674f97"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-android-patchday",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-android-patchday/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5049"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-android-patchday",
+      "x_craftedsignal_event_id": "brief-2026-12-08-android-patchday",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-android-patchday/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:02:18.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--433856fc-7507-5d4f-9a94-3c9cc69ec35c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-22T13:52:51.000Z",
@@ -198563,6 +198623,44 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--50595c85-2ecc-5dae-9039-ec91e574c322",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:02:36.000Z",
+      "modified": "2026-12-08T16:02:36.000Z",
+      "name": "Linux Kernel: Multiple unspecified vulnerabilities",
+      "description": "## Overview\n\nThe BSI has reported the presence of multiple unspecified vulnerabilities within the Linux kernel. Successful exploitation of these flaws may enable an attacker to trigger a denial-of-service condition, circumvent existing security measures, or access sensitive information. The specific technical details, affected versions, and potential exploit vectors remain undisclosed at this time.\n\n## Impact\n\nPotential impacts include system instability or denial-of-service, unauthorized access to sensitive information, and security control bypass. The severity is currently classified as medium.\n\n## Recommendation\n\n1. Inventory all systems running the Linux kernel to prepare for upcoming security updates.\n2. Monitor official distribution-specific security advisories (e.g., Debian, RHEL, Ubuntu) for patch availability and specific kernel versions addressing these vulnerabilities.\n3. Implement regular kernel patching cycles to ensure timely application of updates once they are released by distribution maintainers.",
+      "published": "2026-12-08T16:02:36.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--9e21660a-6943-5194-9a72-eb5347e5c2b4"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-linux-kernel-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5040"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-linux-kernel-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-08-linux-kernel-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-kernel-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:02:36.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -250997,6 +251095,45 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--89f6dc88-3e43-5751-a6ec-f42ae30373b4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:01:39.000Z",
+      "modified": "2026-12-08T16:01:39.000Z",
+      "name": "X.Org libXpm multiple vulnerabilities",
+      "description": "## Overview\nMultiple vulnerabilities have been identified in the X.Org X11 libXpm library. An unauthenticated remote or local attacker can leverage these flaws to conduct a Denial of Service (DoS) attack or potentially escalate privileges on the affected system.\n\n## Impact\nSuccessful exploitation can result in a denial-of-service condition or unauthorized privilege escalation on the host system.\n\n## Recommendation\n- Identify systems using the libXpm library within the environment.\n- Review vendor or distribution security advisories for specific patch availability for libXpm.\n- Monitor system logs for unusual crashes or unauthorized administrative activity following potential exploit attempts.",
+      "published": "2026-12-08T16:01:39.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--442691e8-57d8-5126-ab6e-496cbfa43871",
+        "software--f8eb9e15-fb85-5b6e-8bd0-fd6f204058a2"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-xorg-libxpm",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-xorg-libxpm/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-0113"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-xorg-libxpm",
+      "x_craftedsignal_event_id": "brief-2026-12-08-xorg-libxpm",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-xorg-libxpm/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:01:39.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--8a028394-c7f3-554d-a2b1-1e703cc667bd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:25:11.000Z",
@@ -257824,6 +257961,45 @@
       "x_craftedsignal_cvss_max": 7.2,
       "x_craftedsignal_epss_max": 0.01255,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--91c609ec-fdf0-535a-bbec-09690bf0b2b0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:01:14.000Z",
+      "modified": "2026-12-08T16:01:14.000Z",
+      "name": "HP HPLIP: Privilege escalation and denial-of-service vulnerabilities",
+      "description": "## Overview\nMultiple vulnerabilities have been identified in HP HPLIP. An attacker can exploit these flaws to elevate privileges or cause a denial-of-service condition.\n\n## Impact\nSuccessful exploitation may result in unauthorized privilege escalation or service disruption.\n\n## Recommendation\nNo remediation is currently available; users should monitor official security advisories for updates.",
+      "published": "2026-12-08T16:01:14.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--6decce81-a039-5347-87f5-e8f08e83c534"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-hp-hplip-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hp-hplip-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5058"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-hp-hplip-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-08-hp-hplip-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hp-hplip-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:01:14.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -271623,6 +271799,49 @@
       },
       "x_craftedsignal_cvss_max": 7.2,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a02ecc5d-9511-5cba-bdc6-813cd696fa12",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T16:02:01.000Z",
+      "modified": "2026-12-08T16:02:08.000Z",
+      "name": "GraphicsMagick: Denial of service vulnerability",
+      "description": "## Overview\nA vulnerability exists in GraphicsMagick that allows a remote, anonymous attacker to cause a denial-of-service condition. The BSI advisory notes that successful exploitation impacts service availability.\n\n## Impact\nSuccessful exploitation results in a denial of service, rendering the affected GraphicsMagick application unavailable.\n\n## Recommendation\n- Monitor vendor security channels for official patch releases and advisory updates.\n- Inventory all systems utilizing GraphicsMagick to assess exposure if the service is internet-facing.\n- Apply vendor-provided updates as soon as they become available to remediate the vulnerability.",
+      "published": "2026-12-08T16:02:01.000Z",
+      "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--385ea6ae-aff8-511e-91f9-b0309e9162c9"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-graphicsmagick-dos",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-graphicsmagick-dos/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5051"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5052"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-graphicsmagick-dos",
+      "x_craftedsignal_event_id": "brief-2026-12-08-graphicsmagick-dos",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-graphicsmagick-dos/",
+      "x_craftedsignal_activity_at": "2026-12-08T16:02:08.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -368683,6 +368902,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--385ea6ae-aff8-511e-91f9-b0309e9162c9",
+      "name": "GraphicsMagick",
+      "vendor": "GraphicsMagick"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--38690bf0-c231-5d8b-9a14-2cb46fc887da",
       "name": "EWWW Image Optimizer (\u003c= 8.9.1)",
       "vendor": "Exactly WWW LLC"
@@ -370421,6 +370647,13 @@
       "id": "software--441089e8-99fb-57d9-b4dd-85c4337acd54",
       "name": "PingIDM (7.0.0 through 7.0.4)",
       "vendor": "Ping Identity"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--442691e8-57d8-5126-ab6e-496cbfa43871",
+      "name": "libXpm",
+      "vendor": "X.Org"
     },
     {
       "type": "software",
@@ -376864,6 +377097,13 @@
       "id": "software--6de4d36f-2fb7-54be-b867-4c2eb7219a40",
       "name": "praisonai-sandbox",
       "vendor": "MervinPraison"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--6decce81-a039-5347-87f5-e8f08e83c534",
+      "name": "HPLIP",
+      "vendor": "HP"
     },
     {
       "type": "software",
@@ -397691,6 +397931,13 @@
       "id": "software--f8cd1a04-023f-5455-96e0-5b9dbcec4b9e",
       "name": "echo \u003e= 5.0.0, \u003c 5.4.0",
       "vendor": "labstack"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--f8eb9e15-fb85-5b6e-8bd0-fd6f204058a2",
+      "name": "X11",
+      "vendor": "X.Org"
     },
     {
       "type": "software",
