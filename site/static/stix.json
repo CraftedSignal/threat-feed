@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--fe8f934b-29e6-5169-934e-3c49e914a5f8",
+  "id": "bundle--9bdcd9ea-35a0-5af8-b129-90bb36e327f6",
   "objects": [
     {
       "type": "attack-pattern",
@@ -87808,6 +87808,17 @@
       "relationship_type": "has",
       "source_ref": "software--73a772bb-581d-58b6-b08c-8e0690e4b1df",
       "target_ref": "vulnerability--9eea9c8a-767d-578d-8eae-23db3afb967a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ae593967-a3d0-5e6a-9127-ecd575700358",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--29a20c50-7f5a-5dbe-9c2d-b805eb454831",
+      "target_ref": "vulnerability--1cbfcf07-891a-589d-92c7-ee8958974095"
     },
     {
       "type": "relationship",
@@ -287361,6 +287372,49 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--aeb0f582-b9f3-5ce9-94cd-020957b311f3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-08T18:15:39.000Z",
+      "modified": "2026-12-08T18:15:39.000Z",
+      "name": "EV-ClickHouse: Denial of service via timezone manipulation (CVE-2026-123771)",
+      "description": "## Overview\nEV-ClickHouse, an asynchronous ClickHouse client library for Perl, contains a vulnerability in how it processes DateTime and DateTime64 column types sent by a server. When the client receives a timezone value from the server, it copies the value into the TZ environment variable without validation and calls tzset. Because glibc interprets a TZ value starting with a forward slash or colon as a file path, a malicious server can point this value to a device or FIFO that does not return data, causing the process to hang indefinitely inside tzset. This blocks the EV event loop, effectively stalling all connections and timers managed by the application.\n\n## Impact\nA malicious ClickHouse server, or a man-in-the-middle attacker on an unencrypted connection, can cause a denial-of-service condition by hanging any application that uses the affected library to query the server. From version 0.07, this impact can occur during both SELECT and INSERT operations.\n\n## Recommendation\nUpgrade the EV-ClickHouse library to version 0.09 or later. This release addresses the vulnerability by ensuring that timezone values are validated before use.",
+      "published": "2026-12-08T18:15:39.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--29a20c50-7f5a-5dbe-9c2d-b805eb454831",
+        "vulnerability--1cbfcf07-891a-589d-92c7-ee8958974095"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-08-ev-clickhouse-dos-cve-2026-123771",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-ev-clickhouse-dos-cve-2026-123771/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123771"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/1034"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-08-ev-clickhouse-dos-cve-2026-123771",
+      "x_craftedsignal_event_id": "brief-2026-12-08-ev-clickhouse-dos-cve-2026-123771",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ev-clickhouse-dos-cve-2026-123771/",
+      "x_craftedsignal_activity_at": "2026-12-08T18:15:39.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--aecfd425-b4c6-5517-b9ce-ede81b76c19a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-21T18:47:04.000Z",
@@ -368660,6 +368714,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--29a20c50-7f5a-5dbe-9c2d-b805eb454831",
+      "name": "EV-ClickHouse (\u003c 0.09)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--29d13df4-9a1c-5818-a6d1-6ab999a54197",
       "name": "NukeViet CMS (\u003e= 4.6.00, \u003c 4.6.02)",
       "vendor": "NukeViet"
@@ -410359,6 +410419,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-134619",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134619"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--1cbfcf07-891a-589d-92c7-ee8958974095",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-123771",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-123771",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123771"
         }
       ]
     },
