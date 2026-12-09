@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--1fff0809-9aba-5aa7-ad78-a668d6bf8ca6",
+  "id": "bundle--e1591cfe-4703-5d28-be60-b2a469d45b65",
   "objects": [
     {
       "type": "attack-pattern",
@@ -25060,6 +25060,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--aaa75366-8282-559f-8f9d-3964fce6cad7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T02:57:53.000Z",
+      "modified": "2026-12-09T02:57:53.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--1c90af8d-abd7-502b-81a9-a8d0a95398d2",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--aab393c2-6f6f-5245-8e17-7f292d806355",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -44707,6 +44718,46 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--1c90af8d-abd7-502b-81a9-a8d0a95398d2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T02:57:53.000Z",
+      "modified": "2026-12-09T02:57:53.000Z",
+      "name": "django-cms: Delegated administrator privilege escalation",
+      "description": "## Overview\n\nWhen the CMS permission system is enabled (`CMS_PERMISSION = True`), django-cms fails to exclude superusers from the set of subordinate users manageable by delegated administrators. A staff user with `cms.change_pageuser` permissions and `GlobalPagePermission(can_change_permissions=True)` can access the password change endpoint for superuser accounts that are registered as `PageUser` records, effectively escalating their privileges to full site administration. Note that superusers created via standard Django `createsuperuser` commands are not registered as `PageUser` records and are therefore not vulnerable to this escalation path.\n\n## Impact\n\nSuccessful exploitation results in full account takeover of the target superuser. This grants the attacker complete administrative control over the Django environment, including access to all models, CMS content, and user/permission management settings. This impact is limited to environments where `CMS_PERMISSION` is enabled and superusers are explicitly registered as `PageUser` objects.\n\n## Recommendation\n\n1. Upgrade `django-cms` to version 5.0.10 or 5.1.1 or later to apply the necessary permission restrictions.\n2. If immediate patching is not possible, audit the `PageUser` table to identify and remove any superuser records:\n - `from cms.models import PageUser; PageUser.objects.filter(is_superuser=True)`\n3. Restrict `cms.change_pageuser` and `GlobalPagePermission(can_change_permissions=True)` from non-superuser staff accounts.\n4. Deploy the fixes in `cms/utils/permissions.py` and `cms/admin/useradmin.py` provided by the upstream maintainers.",
+      "published": "2026-12-09T02:57:53.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--64330021-53b2-551a-8e1c-1109592f3793",
+        "software--94f33c80-e962-53c7-9bd1-fd7e6070254d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-django-cms-admin-takeover-ghsa-vwcw-r26r-22cc",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-django-cms-admin-takeover-ghsa-vwcw-r26r-22cc/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-vwcw-r26r-22cc"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-django-cms-admin-takeover-ghsa-vwcw-r26r-22cc",
+      "x_craftedsignal_event_id": "brief-2026-12-09-django-cms-admin-takeover-ghsa-vwcw-r26r-22cc",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-django-cms-admin-takeover-ghsa-vwcw-r26r-22cc/",
+      "x_craftedsignal_activity_at": "2026-12-09T02:57:53.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--1caef480-868a-5237-8417-860b433070c8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T04:24:35.000Z",
@@ -52491,6 +52542,48 @@
       },
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3c307506-28d1-5ea0-b7cb-ff385deedfde",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T02:58:17.000Z",
+      "modified": "2026-12-09T02:58:17.000Z",
+      "name": "Apereo CAS: Multiple vulnerabilities",
+      "description": "## Overview\n\nThe French national agency for information systems security (ANSSI) has published an advisory regarding multiple vulnerabilities in Apereo CAS. The vendor, Apereo, has not specified the nature of these security issues or the resulting impact. Users are advised to review the vendor's security bulletin for patching instructions.\n\n## Recommendation\n\n* Inventory all instances of Apereo CAS within the organization.\n* Upgrade Apereo CAS instances to the latest available versions, ensuring versions 7.3.9 or 8.0.5 are applied as the minimum fix level.\n* Monitor the Apereo security advisory page for additional disclosure details as they become available.",
+      "published": "2026-12-09T02:58:17.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--19fc7d54-bdb0-5f2c-90b2-2f5bb010c68d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-apereo-cas-vulns",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apereo-cas-vulns/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://apereo.github.io/2026/12/04/vuln/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-apereo-cas-vulns",
+      "x_craftedsignal_event_id": "brief-2026-12-09-apereo-cas-vulns",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apereo-cas-vulns/",
+      "x_craftedsignal_activity_at": "2026-12-09T02:58:17.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -81593,8 +81686,8 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.00543,
-      "x_craftedsignal_kev_status": "unknown"
+      "x_craftedsignal_epss_max": 0.0108,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -108944,6 +109037,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--19fc7d54-bdb0-5f2c-90b2-2f5bb010c68d",
+      "name": "CAS (7.3.x prior to 7.3.9, 8.x prior to 8.0.5)",
+      "vendor": "Apereo"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--1a308e7e-419d-56e2-800a-f98381e32d8c",
       "name": "DB-GPT (0.8.0-0.8.3)",
       "vendor": "eosphoros-ai"
@@ -112434,6 +112534,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--64330021-53b2-551a-8e1c-1109592f3793",
+      "name": "django-cms (\u003e= 5.1.0, \u003c 5.1.1)",
+      "vendor": "Django CMS"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--6460e714-9aa3-5601-8c5b-9488c08be972",
       "name": "Fast DDS (\u003e= 3.0.0, \u003c 3.2.5)",
       "vendor": "eProsima"
@@ -114704,6 +114811,13 @@
       "id": "software--94f08576-48f3-5802-9439-d4e9011ed814",
       "name": "Dgraph (25.4.0 through 25.5.1)",
       "vendor": "dgraph-io"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--94f33c80-e962-53c7-9bd1-fd7e6070254d",
+      "name": "django-cms (\u003e= 3.0, \u003c 5.0.10)",
+      "vendor": "Django CMS"
     },
     {
       "type": "software",
