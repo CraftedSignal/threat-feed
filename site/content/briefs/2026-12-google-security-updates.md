@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 38
-activity_at: "2026-12-09T19:08:03Z"
+revision: 39
+activity_at: "2026-12-09T19:10:54Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -417,6 +417,15 @@ revision_history:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141718
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141722
+  - revision: 39
+    at: "2026-12-09T19:10:54Z"
+    checksum: sha256:dc7a73064bef106ff14b14f0f3d5a84a9f4277964aba61e8de60915adcfedc30
+    summary: added CVE-2026-141718, CVE-2026-141722
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141718
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141722
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
@@ -713,7 +722,7 @@ updates:
 
 ## Overview
 
-This roundup covers 26 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, TensorFlow.
+This roundup covers 27 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, TensorFlow.
 
 ## Summary
 
@@ -745,6 +754,7 @@ This roundup covers 26 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-58860](#cve-2026-58860) | n/a | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58860) (authoritative) |
 | [CVE-2026-58820](#cve-2026-58820) | Android (16.0) | High | 7.8 | 0.08% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58820) (authoritative) |
 | [CVE-2026-141718](#cve-2026-141718) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141718) (authoritative) |
+| [CVE-2026-141722](#cve-2026-141722) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141722) (authoritative) |
 
 
 ## By product
@@ -982,3 +992,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58820
 CVE-2026-141718 is a use-after-free vulnerability in the ServiceWorker component of Google Chrome. A remote attacker who has already compromised the renderer process can leverage this flaw via a crafted HTML page to execute arbitrary code outside of the browser sandbox.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141718
+
+## CVE-2026-141722
+
+CVE-2026-141722 is a critical use-after-free vulnerability in the Preload component of Google Chrome. A remote attacker can exploit this via a specially crafted HTML page to execute arbitrary code outside the browser sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141722
