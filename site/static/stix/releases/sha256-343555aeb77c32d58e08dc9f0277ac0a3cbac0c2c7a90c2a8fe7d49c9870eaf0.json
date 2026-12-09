@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--756b2804-59ae-5ede-8c45-912de4b4ce28",
+  "id": "bundle--1cae8308-018a-55b5-a699-9634750ad54e",
   "objects": [
     {
       "type": "attack-pattern",
@@ -87655,6 +87655,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a744e56a-b9cc-5ea5-8e1f-3e15f3e72c5e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d491eabc-e9fb-5043-bb50-e22680989d29",
+      "target_ref": "vulnerability--1ca5aa1b-d91b-5793-ae2f-8700d30c89c0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a748df82-d403-5326-ac10-dd6b0b6312d7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -119665,6 +119676,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--e7049526-6fac-5322-95d6-a2f6eeee2c73",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T15:35:20.000Z",
+      "modified": "2026-12-09T15:35:20.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d9825678-c174-5dc2-a232-0cafc0041733",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--e70cb476-5715-5685-a672-b37cac166709",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T03:58:19.000Z",
@@ -124358,6 +124380,17 @@
       "relationship_type": "uses",
       "source_ref": "report--1df8498e-cf23-54bd-b3e3-2605a5944326",
       "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--efe106ff-7b04-5e26-90d7-cc0135d504cf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T15:35:20.000Z",
+      "modified": "2026-12-09T15:35:20.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d9825678-c174-5dc2-a232-0cafc0041733",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -188654,7 +188687,7 @@
       "id": "report--3db3e088-b808-5dd7-98f6-f271f01a8030",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T14:01:11.000Z",
-      "modified": "2026-12-03T14:23:45.000Z",
+      "modified": "2026-12-09T15:36:03.000Z",
       "name": "Apache Camel: Multiple vulnerabilities",
       "description": "## Overview\n\nApache Camel is vulnerable to multiple security flaws. An attacker can exploit these vulnerabilities to bypass security controls, manipulate or disclose sensitive data, hijack sessions, and perform spoofing. These issues may also enable the execution of arbitrary code or unauthorized privilege escalation.\n\n## Recommendation\n\nInventory all deployments of Apache Camel and await official security updates from the Apache Software Foundation. Review existing integration configurations for adherence to the principle of least privilege, specifically around endpoint access and data handling.",
       "published": "2026-12-03T14:01:11.000Z",
@@ -188675,21 +188708,26 @@
         },
         {
           "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=9691DFDF-1969-545C-8AD7-F864E96C2733\u0026utm_source=rss\u0026utm_medium=rss"
+        },
+        {
+          "source_name": "reference",
           "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4966"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-03-apache-camel-vulnerabilities",
       "x_craftedsignal_event_id": "brief-2026-12-03-apache-camel-vulnerabilities",
-      "x_craftedsignal_revision": 2,
+      "x_craftedsignal_revision": 3,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-camel-vulnerabilities/",
-      "x_craftedsignal_activity_at": "2026-12-03T14:23:45.000Z",
+      "x_craftedsignal_activity_at": "2026-12-09T15:36:03.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.6,
+      "x_craftedsignal_epss_max": 0.00618,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -295378,7 +295416,7 @@
       "id": "report--a97ce776-1455-5570-a45e-38811607af5a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T14:26:19.000Z",
-      "modified": "2026-12-03T14:26:19.000Z",
+      "modified": "2026-12-09T15:36:03.000Z",
       "name": "Apache Camel: Deserialization of untrusted data in Redis component (CVE-2026-133005)",
       "description": "## Overview\nA deserialization of untrusted data vulnerability exists in the Apache Camel `camel-redis` component, specifically within the `RedisAggregationRepository.doStart()` method. The component failed to properly configure the Redisson client, defaulting to a configuration that utilized `Kryo5Codec` without registration and an unfiltered `ObjectInputStream`. This allows an attacker able to write data to the Redis store used by the aggregation repository to inject malicious serialized objects. \n\n## Impact\nIf a suitable gadget chain is present on the application's classpath, successful injection of a crafted serialized value can lead to remote code execution. The vulnerability is rated with a CVSS v3.1 base score of 8.8.\n\n## Recommendation\nUpgrade to the following fixed versions, which implement a class allow-list and object input filtering:\n- For the 4.18.x LTS release stream: Upgrade to 4.18.6 or later.\n- For the 4.22.x LTS release stream: Upgrade to 4.22.3 or later.\n- For other supported releases: Upgrade to 4.24.0 or later.",
       "published": "2026-12-03T14:26:19.000Z",
@@ -295398,14 +295436,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133005"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=A5485538-88C4-5B5F-A0CE-90F3AD8C9469\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-03-apache-camel-redis-rce-cve-2026-133005",
       "x_craftedsignal_event_id": "brief-2026-12-03-apache-camel-redis-rce-cve-2026-133005",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-camel-redis-rce-cve-2026-133005/",
-      "x_craftedsignal_activity_at": "2026-12-03T14:26:19.000Z",
+      "x_craftedsignal_activity_at": "2026-12-09T15:36:03.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -339742,6 +339784,67 @@
       },
       "x_craftedsignal_cvss_max": 7.2,
       "x_craftedsignal_epss_max": 0.01021,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d9825678-c174-5dc2-a232-0cafc0041733",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T15:35:20.000Z",
+      "modified": "2026-12-09T15:35:20.000Z",
+      "name": "WooCommerce Wholesale Lead Capture: Unauthenticated Privilege Escalation (CVE-2026-27542)",
+      "description": "## Overview\n\nCVE-2026-27542 is an incorrect privilege assignment vulnerability in the WooCommerce Wholesale Lead Capture plugin (by Rymera Web Co Pty Ltd.) for WordPress. The plugin fails to restrict access to the wwlc_create_user handler, allowing unauthenticated attackers to register new user accounts with arbitrary privileges, including administrative roles. This vulnerability is being actively targeted by public exploit code. The plugin has been removed from the WordPress.org repository.\n\n## Attack Chain\n\n1. Attacker identifies a WordPress site running a vulnerable version of the WooCommerce Wholesale Lead Capture plugin.\n2. Attacker scrapes the wwlc_register_user_nonce_field nonce from the public-facing wholesale registration form.\n3. Attacker constructs a POST request to admin-ajax.php using the action=wwlc_create_user parameter.\n4. Attacker injects metadata fields into the request, specifically targeting user_data[wp_capabilities][administrator]=1 and user_data[wwlc_custom_set_role]=administrator.\n5. The plugin registration handler processes the unauthenticated request and writes the attacker-supplied role metadata to the new user account.\n6. Attacker authenticates via wp-login.php with the newly created administrative credentials.\n7. Attacker gains full administrative access to the WordPress dashboard.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated attackers to achieve full administrative control over the target WordPress site, leading to potential site takeover, data theft, and site defacement.\n\n## Recommendation\n\n- Immediately audit site installations to identify if the WooCommerce Wholesale Lead Capture plugin is active.\n- Upgrade to plugin version 2.0.3.2 or later if a patched version is available from the vendor.\n- If an update is not available or the plugin remains compromised, disable and remove the plugin from the environment to prevent exploitation.\n- Review WordPress user logs for suspicious account creations or privilege changes, particularly any registrations associated with the administrator role created shortly after the plugin's usage became known.",
+      "published": "2026-12-09T15:35:20.000Z",
+      "labels": [
+        "cve-2026-27542",
+        "privilege-escalation",
+        "web-application",
+        "wordpress"
+      ],
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--d491eabc-e9fb-5043-bb50-e22680989d29",
+        "vulnerability--1ca5aa1b-d91b-5793-ae2f-8700d30c89c0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-woocommerce-wholesale-lead-capture-privilege-escalation-cve-2026-27542",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-woocommerce-wholesale-lead-capture-privilege-escalation-cve-2026-27542/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-27542"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://patchstack.com/database/Wordpress/Plugin/woocommerce-wholesale-lead-capture/vulnerability/wordpress-woocommerce-wholesale-lead-capture-plugin-1-17-8-privilege-escalation-vulnerability"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=BBBB5F66-B5A6-58D8-B9A5-C48FFD607179"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=BBBB5F66-B5A6-58D8-B9A5-C48FFD607179\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-woocommerce-wholesale-lead-capture-privilege-escalation-cve-2026-27542",
+      "x_craftedsignal_event_id": "brief-2026-12-09-woocommerce-wholesale-lead-capture-privilege-escalation-cve-2026-27542",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-woocommerce-wholesale-lead-capture-privilege-escalation-cve-2026-27542/",
+      "x_craftedsignal_activity_at": "2026-12-09T15:35:20.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.02122,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -410643,6 +410746,13 @@
       "id": "software--d44b2a35-e861-5bc8-8dc4-0e9a15f91af9",
       "name": "Apache Camel (4.23.0 before 4.24.0)",
       "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--d491eabc-e9fb-5043-bb50-e22680989d29",
+      "name": "WooCommerce Wholesale Lead Capture (\u003c= 2.0.3.1)",
+      "vendor": "Rymera Web Co Pty Ltd."
     },
     {
       "type": "software",

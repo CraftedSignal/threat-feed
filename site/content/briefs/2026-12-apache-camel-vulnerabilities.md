@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-03-apache-camel-vulnerabilities
 event_id: brief-2026-12-03-apache-camel-vulnerabilities
-revision: 2
-activity_at: "2026-12-03T14:23:45Z"
+revision: 3
+activity_at: "2026-12-09T15:36:03Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T14:23:45Z"
@@ -17,11 +17,25 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-107485
+  - revision: 3
+    at: "2026-12-09T15:36:03Z"
+    checksum: sha256:46a9a6d768127d3e81e954d253f24e0b7490bea3328f45f4e3b5f67115ef8c26
+    summary: poc_available
+    changed_fields:
+      - cve_verification
+      - cves
+      - has_poc
+      - lastmod
+      - poc_references
+      - references
+      - updates
+    source_urls:
+      - https://sploitus.com/exploit?id=9691DFDF-1969-545C-8AD7-F864E96C2733&utm_source=rss&utm_medium=rss
 title: 'Apache Camel: Multiple vulnerabilities'
 slug: 2026-12-apache-camel-vulnerabilities
 description: Apache Camel is affected by multiple vulnerabilities that may allow unauthorized access, data manipulation, session hijacking, or potential remote code execution and privilege escalation.
 date: "2026-12-03T14:01:11Z"
-lastmod: "2026-12-03T14:19:32Z"
+lastmod: "2026-12-09T15:35:13Z"
 type: advisory
 types:
   - advisory
@@ -39,6 +53,9 @@ qa_status:
   validation_status: Awaiting vendor patch disclosure for version-specific assessment.
 cpes:
   - cpe:2.3:a:apache:camel:*:*:*:*:*:*:*:*
+has_poc: true
+poc_references:
+  - https://sploitus.com/exploit?id=9691DFDF-1969-545C-8AD7-F864E96C2733&utm_source=rss&utm_medium=rss
 vendors:
   - Apache
 products:
@@ -47,14 +64,16 @@ cve_verification:
   CVE-2026-107485:
     status: verified
     source: nvd
-    checked_at: 2026-12-03T14:19:32.141445197Z
+    checked_at: 2026-12-09T15:35:12.961872418Z
 cves:
   - id: CVE-2026-107485
     cvss: 8.6
+    epss: 0.00618
     kev_status: "false"
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4966
   - https://nvd.nist.gov/vuln/detail/CVE-2026-107485
+  - https://sploitus.com/exploit?id=9691DFDF-1969-545C-8AD7-F864E96C2733&utm_source=rss&utm_medium=rss
 action_plan:
   priority: elevated
   owners:
@@ -90,6 +109,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-107485
+  - at: "2026-12-09T15:35:13Z"
+    level: L2
+    summary: poc_available
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=9691DFDF-1969-545C-8AD7-F864E96C2733&utm_source=rss&utm_medium=rss
 ---
 
 ## Overview
