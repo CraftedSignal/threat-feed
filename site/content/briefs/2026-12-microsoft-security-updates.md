@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 105
-activity_at: "2026-12-09T07:32:08Z"
+revision: 106
+activity_at: "2026-12-09T07:40:17Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -1493,11 +1493,24 @@ revision_history:
       - updates
     source_urls:
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134099
+  - revision: 106
+    at: "2026-12-09T07:40:17Z"
+    checksum: sha256:a4d937eb6a69053a321bc29c4060b6afe791066448cbd67ef69c24c1546011d4
+    summary: added CVE-2026-134139
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134139
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-09T07:31:10Z"
+lastmod: "2026-12-09T07:39:09Z"
 type: threat
 types:
   - threat
@@ -4887,6 +4900,14 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-09T07:31:09.198087519Z
+  CVE-2026-134100:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T07:34:32.827964972Z
+  CVE-2026-134101:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T07:34:54.975266177Z
   CVE-2026-134102:
     status: verified
     source: cve_program
@@ -4895,6 +4916,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-09T03:05:09.012029526Z
+  CVE-2026-134104:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T07:35:20.168257485Z
   CVE-2026-134105:
     status: verified
     source: cve_program
@@ -4915,6 +4940,14 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-09T03:05:09.968238388Z
+  CVE-2026-134111:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T07:36:00.335722783Z
+  CVE-2026-134112:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T07:36:24.489572466Z
   CVE-2026-134113:
     status: verified
     source: cve_program
@@ -4927,6 +4960,26 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-09T03:05:10.543582437Z
+  CVE-2026-134116:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T07:37:06.160479195Z
+  CVE-2026-134117:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T07:37:29.990894692Z
+  CVE-2026-134118:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T07:37:54.649199189Z
+  CVE-2026-134119:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T07:38:09.52134033Z
+  CVE-2026-134120:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T07:38:22.811767501Z
   CVE-2026-134121:
     status: verified
     source: cve_program
@@ -4935,6 +4988,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-09T03:05:10.92680493Z
+  CVE-2026-134139:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T07:39:07.298059169Z
   CVE-2026-134140:
     status: verified
     source: cve_program
@@ -10796,39 +10853,83 @@ cves:
     cvss: 5.9
     kev_status: "false"
   - id: CVE-2026-134099
+    product: SQL Server
     cvss: 4.9
     kev_status: "false"
+  - id: CVE-2026-134100
+    product: SQL Server
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-134101
+    product: SQL Server
+    cvss: 6.5
+    kev_status: "false"
+  - id: CVE-2026-134104
+    product: SQL Server
+    cvss: 6.5
+    kev_status: "false"
+  - id: CVE-2026-134111
+    product: Azure SQL Database
+    cvss: 6.5
+    kev_status: "false"
+  - id: CVE-2026-134112
+    product: SQL Server
+    cvss: 5.7
+    kev_status: "false"
+  - id: CVE-2026-134116
+    product: SQL Server
+    cvss: 6.4
+    kev_status: "false"
+  - id: CVE-2026-134117
+    product: SQL Server
+    cvss: 6.5
+    kev_status: "false"
+  - id: CVE-2026-134118
+    product: SQL Server
+    cvss: 5.9
+    kev_status: "false"
+  - id: CVE-2026-134119
+    product: Azure SQL Database
+    cvss: 6.5
+    kev_status: "false"
+  - id: CVE-2026-134120
+    product: Azure SQL Database
+    cvss: 5.3
+    kev_status: "false"
+  - id: CVE-2026-134139
+    cvss: 7.8
+    kev_status: "false"
 references:
-  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134099
+  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134139
 updates:
-  - at: "2026-12-09T07:29:20Z"
+  - at: "2026-12-09T07:37:31Z"
     level: L2
-    summary: added CVE-2026-134089, CVE-2026-134090
+    summary: added CVE-2026-134117, CVE-2026-134118
     sources:
       - msrc
     source_urls:
-      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134089
-      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134090
-  - at: "2026-12-09T07:30:08Z"
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134117
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134118
+  - at: "2026-12-09T07:38:11Z"
     level: L2
-    summary: added CVE-2026-134092, CVE-2026-134097
+    summary: added CVE-2026-134119, CVE-2026-134120
     sources:
       - msrc
     source_urls:
-      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134092
-      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134097
-  - at: "2026-12-09T07:31:10Z"
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134119
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134120
+  - at: "2026-12-09T07:39:09Z"
     level: L2
-    summary: added CVE-2026-134099
+    summary: added CVE-2026-134139
     sources:
       - msrc
     source_urls:
-      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134099
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134139
 ---
 
 ## Overview
 
-This roundup covers 1165 Microsoft security vulnerabilities. CVSS base scores range from 2.1 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, .NET Framework, 365 Apps, 365 Copilot, ASP.NET Core, Active Directory, Active Directory Lightweight Directory Services, ActiveX Installer Service, Application Information Services, Application Virtualization, Authenticator, Azure API Management, Azure Arc-enabled SQL Server, Azure CLI, Azure Center for SAP Solutions, Azure CycleCloud, Azure Data Explorer plugin, Azure DevOps CLI, Azure DevOps Server, Azure Functions, Azure Kubernetes Service, Azure Portal, Azure SQL Managed Instance, Azure Storage Library, Background Intelligent Transfer Service, Bluetooth Driver, BranchCache, CNG Key Isolation Service, Color Management, Common Log File System Driver, Configuration Manager, Console Window Host, Content Delivery Manager, Copilot, CoreShell, DHCP Server, DWM Core Library, Defender for Identity, Desktop Window Manager, Diagnostic Policy Service, DirectX, Dynamics 365, Dynamics NAV, EAPHost Service, Encrypting File System, Entra Connect Sync, Excel, Exchange Online, Exchange Server, GitHub Copilot, Graphics Component, HTTP.sys, Host Guardian Service, Hyper-V, Identity Manager, Internet Explorer, Internet Information Services, Internet Messaging API, Intune, Local Security Authority, Local Security Authority Server, M365 Copilot, Microsoft Authentication Library, Microsoft Defender, Microsoft Graphics Component, Microsoft Management Infrastructure, Microsoft Office Excel, Microsoft QUIC, Mono, NuGet Client, Office, Office Access, Office Click-To-Run, Office Excel, Office Outlook, Office PowerPoint, Office Project, Office Publisher, Office SharePoint, Office Visio, Office Word, OneDrive, OneNote, Outlook, PowerPoint, PowerShell, PowerShellGet, Profile Data Roaming Service, Push Message Routing Service, PushToInstall Service, Quality Windows Audio/Video Experience, Remote Desktop, Remote Desktop Client, Remote Desktop Licensing Service, Remote Desktop Services, Routing and Remote Access Service, SQL Server, SQL Server ODBC Driver, Servicing Stack Updates, SharePoint, Skype for Business, SymCrypt, Teams, Teams SDK, Trace Data Helper, User Experience Virtualization, UxTheme Library, Visual Studio, Visual Studio Code, Windows, Windows 10, Windows App Store, Windows AppX Deployment Service, Windows Assigned Access, Windows Audio Service, Windows Autopilot, Windows Bind Filter Driver, Windows Biometric Service, Windows Broadcast DVR User Service, Windows CD-ROM Driver, Windows CNG Key Isolation Service, Windows COM, Windows COM+ Event System Service, Windows Camera Frame Server, Windows Client for NFS, Windows Client/Server Runtime Subsystem, Windows Cloud Files Mini Filter Driver, Windows CloudStore, Windows Codecs Library, Windows Compatibility Inventory Service, Windows Connected Devices Platform Service, Windows Connected User Experiences and Telemetry, Windows Console Driver, Windows CoreShell, Windows Credential Manager, Windows Cryptographic Services, Windows DHCP Client, Windows DHCP Server, Windows DIAL Client, Windows DNS, Windows DWM Core Library, Windows Defender Application Control, Windows Defender Firewall, Windows Defender Firewall Service, Windows Deployment Services, Windows Device Association Service, Windows Device Query Broker, Windows Diagnostic Execution Service, Windows Diagnostic Policy Service, Windows Distributed File System, Windows Distributed Transaction Coordinator, Windows EAPHost Service, Windows Encrypting File System, Windows Error Reporting, Windows Event Collector Service, Windows Event Logging Service, Windows Failover Cluster, Windows Fast FAT Driver, Windows Fax Compose Form, Windows Fax Service, Windows Fax and Scan Service, Windows File Server Resource Management Service, Windows Filtering Platform, Windows GDI, Windows GDI+, Windows Graphics Kernel, Windows Group Policy Preference Client, Windows HID Telephony Driver, Windows HTTP Protocol Stack, Windows HTTP.sys, Windows Hello, Windows Host Guardian Service, Windows Hyper-V, Windows IP Routing Management Snapin, Windows Image Acquisition, Windows Imaging Component, Windows Input System, Windows Installer, Windows Isolation Session Service, Windows Kernel, Windows Kernel-Mode Drivers, Windows Link Layer Topology Discovery Protocol, Windows MIDI Service Module, Windows Management Instrumentation, Windows Maps, Windows Media, Windows Media Foundation, Windows Message Queuing, Windows Mobile Broadband, Windows Mobile Device Management, Windows Modern Device Management, Windows MultiPoint Services, Windows NFC Class Extension, Windows Narrator, Windows Network Connection Broker, Windows Network Connectivity Assistant Service, Windows Network File System, Windows Network Setup Service, Windows OLE, Windows Overlay Filter, Windows Performance Counters, Windows Performance Logs and Alerts Service, Windows Point of Service, Windows Portable Device File System Driver, Windows Portable Device MTP Driver, Windows Print Spooler, Windows Print Spooler Components, Windows Private Character Editor, Windows Process State Manager, Windows Projected File System, Windows Push Notification Core, Windows Push Notifications, Windows Remote Access API, Windows Remote Access Connection Manager, Windows Remote Assistance, Windows Remote Desktop, Windows Remote Desktop Services, Windows Remote POS Driver, Windows Remote Procedure Call, Windows Resource Manager, Windows Routing and Remote Access Service, Windows SMB, Windows SMB Client, Windows SMB Server, Windows SNMP Service, Windows Search Component, Windows Secure Kernel Mode, Windows Sensor Data Service, Windows Server, Windows Services and Controller App, Windows Shell, Windows Smart Card, Windows Standards-Based Storage Management Service, Windows Storage, Windows Storage Management Provider, Windows Storage Port Driver, Windows Storage Spaces Controller, Windows Storport Miniport Driver, Windows Subsystem for Linux, Windows TCP/IP, Windows Task Scheduler, Windows Telephony Service, Windows USB Driver, Windows USB Serial Driver, Windows Universal Disk Format File System Driver, Windows Universal Plug and Play, Windows Universal Plug and Play Device Host, Windows Update Stack, Windows User Manager Service, Windows Virtual Filtering Platform, Windows WLAN AutoConfig Service, Windows Web Platform Storage, Windows Web Threat Defense User Service, Windows Wi-Fi Driver, Windows Work Folder Service, Windows Work Folders, Windows Workstation Service, Windows iSCSI, Winlogon.
+This roundup covers 1176 Microsoft security vulnerabilities. CVSS base scores range from 2.1 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, .NET Framework, 365 Apps, 365 Copilot, ASP.NET Core, Active Directory, Active Directory Lightweight Directory Services, ActiveX Installer Service, Application Information Services, Application Virtualization, Authenticator, Azure API Management, Azure Arc-enabled SQL Server, Azure CLI, Azure Center for SAP Solutions, Azure CycleCloud, Azure Data Explorer plugin, Azure DevOps CLI, Azure DevOps Server, Azure Functions, Azure Kubernetes Service, Azure Portal, Azure SQL Database, Azure SQL Managed Instance, Azure Storage Library, Background Intelligent Transfer Service, Bluetooth Driver, BranchCache, CNG Key Isolation Service, Color Management, Common Log File System Driver, Configuration Manager, Console Window Host, Content Delivery Manager, Copilot, CoreShell, DHCP Server, DWM Core Library, Defender for Identity, Desktop Window Manager, Diagnostic Policy Service, DirectX, Dynamics 365, Dynamics NAV, EAPHost Service, Encrypting File System, Entra Connect Sync, Excel, Exchange Online, Exchange Server, GitHub Copilot, Graphics Component, HTTP.sys, Host Guardian Service, Hyper-V, Identity Manager, Internet Explorer, Internet Information Services, Internet Messaging API, Intune, Local Security Authority, Local Security Authority Server, M365 Copilot, Microsoft Authentication Library, Microsoft Defender, Microsoft Graphics Component, Microsoft Management Infrastructure, Microsoft Office Excel, Microsoft QUIC, Mono, NuGet Client, Office, Office Access, Office Click-To-Run, Office Excel, Office Outlook, Office PowerPoint, Office Project, Office Publisher, Office SharePoint, Office Visio, Office Word, OneDrive, OneNote, Outlook, PowerPoint, PowerShell, PowerShellGet, Profile Data Roaming Service, Push Message Routing Service, PushToInstall Service, Quality Windows Audio/Video Experience, Remote Desktop, Remote Desktop Client, Remote Desktop Licensing Service, Remote Desktop Services, Routing and Remote Access Service, SQL Server, SQL Server ODBC Driver, Servicing Stack Updates, SharePoint, Skype for Business, SymCrypt, Teams, Teams SDK, Trace Data Helper, User Experience Virtualization, UxTheme Library, Visual Studio, Visual Studio Code, Windows, Windows 10, Windows App Store, Windows AppX Deployment Service, Windows Assigned Access, Windows Audio Service, Windows Autopilot, Windows Bind Filter Driver, Windows Biometric Service, Windows Broadcast DVR User Service, Windows CD-ROM Driver, Windows CNG Key Isolation Service, Windows COM, Windows COM+ Event System Service, Windows Camera Frame Server, Windows Client for NFS, Windows Client/Server Runtime Subsystem, Windows Cloud Files Mini Filter Driver, Windows CloudStore, Windows Codecs Library, Windows Compatibility Inventory Service, Windows Connected Devices Platform Service, Windows Connected User Experiences and Telemetry, Windows Console Driver, Windows CoreShell, Windows Credential Manager, Windows Cryptographic Services, Windows DHCP Client, Windows DHCP Server, Windows DIAL Client, Windows DNS, Windows DWM Core Library, Windows Defender Application Control, Windows Defender Firewall, Windows Defender Firewall Service, Windows Deployment Services, Windows Device Association Service, Windows Device Query Broker, Windows Diagnostic Execution Service, Windows Diagnostic Policy Service, Windows Distributed File System, Windows Distributed Transaction Coordinator, Windows EAPHost Service, Windows Encrypting File System, Windows Error Reporting, Windows Event Collector Service, Windows Event Logging Service, Windows Failover Cluster, Windows Fast FAT Driver, Windows Fax Compose Form, Windows Fax Service, Windows Fax and Scan Service, Windows File Server Resource Management Service, Windows Filtering Platform, Windows GDI, Windows GDI+, Windows Graphics Kernel, Windows Group Policy Preference Client, Windows HID Telephony Driver, Windows HTTP Protocol Stack, Windows HTTP.sys, Windows Hello, Windows Host Guardian Service, Windows Hyper-V, Windows IP Routing Management Snapin, Windows Image Acquisition, Windows Imaging Component, Windows Input System, Windows Installer, Windows Isolation Session Service, Windows Kernel, Windows Kernel-Mode Drivers, Windows Link Layer Topology Discovery Protocol, Windows MIDI Service Module, Windows Management Instrumentation, Windows Maps, Windows Media, Windows Media Foundation, Windows Message Queuing, Windows Mobile Broadband, Windows Mobile Device Management, Windows Modern Device Management, Windows MultiPoint Services, Windows NFC Class Extension, Windows Narrator, Windows Network Connection Broker, Windows Network Connectivity Assistant Service, Windows Network File System, Windows Network Setup Service, Windows OLE, Windows Overlay Filter, Windows Performance Counters, Windows Performance Logs and Alerts Service, Windows Point of Service, Windows Portable Device File System Driver, Windows Portable Device MTP Driver, Windows Print Spooler, Windows Print Spooler Components, Windows Private Character Editor, Windows Process State Manager, Windows Projected File System, Windows Push Notification Core, Windows Push Notifications, Windows Remote Access API, Windows Remote Access Connection Manager, Windows Remote Assistance, Windows Remote Desktop, Windows Remote Desktop Services, Windows Remote POS Driver, Windows Remote Procedure Call, Windows Resource Manager, Windows Routing and Remote Access Service, Windows SMB, Windows SMB Client, Windows SMB Server, Windows SNMP Service, Windows Search Component, Windows Secure Kernel Mode, Windows Sensor Data Service, Windows Server, Windows Services and Controller App, Windows Shell, Windows Smart Card, Windows Standards-Based Storage Management Service, Windows Storage, Windows Storage Management Provider, Windows Storage Port Driver, Windows Storage Spaces Controller, Windows Storport Miniport Driver, Windows Subsystem for Linux, Windows TCP/IP, Windows Task Scheduler, Windows Telephony Service, Windows USB Driver, Windows USB Serial Driver, Windows Universal Disk Format File System Driver, Windows Universal Plug and Play, Windows Universal Plug and Play Device Host, Windows Update Stack, Windows User Manager Service, Windows Virtual Filtering Platform, Windows WLAN AutoConfig Service, Windows Web Platform Storage, Windows Web Threat Defense User Service, Windows Wi-Fi Driver, Windows Work Folder Service, Windows Work Folders, Windows Workstation Service, Windows iSCSI, Winlogon.
 
 ## Summary
 
@@ -11999,6 +12100,17 @@ This roundup covers 1165 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-134090](#cve-2026-134090) | SQL Server | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134090) (authoritative) |
 | [CVE-2026-134092](#cve-2026-134092) | SQL Server | Medium | 4.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134092) (authoritative) |
 | [CVE-2026-134097](#cve-2026-134097) | SQL Server | Medium | 5.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134097) (authoritative) |
+| [CVE-2026-134099](#cve-2026-134099) | SQL Server | Medium | 4.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134099) (authoritative) |
+| [CVE-2026-134100](#cve-2026-134100) | SQL Server | High | 8.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134100) (authoritative) |
+| [CVE-2026-134101](#cve-2026-134101) | SQL Server | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134101) (authoritative) |
+| [CVE-2026-134104](#cve-2026-134104) | SQL Server | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134104) (authoritative) |
+| [CVE-2026-134111](#cve-2026-134111) | Azure SQL Database | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134111) (authoritative) |
+| [CVE-2026-134112](#cve-2026-134112) | SQL Server | Medium | 5.7 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134112) (authoritative) |
+| [CVE-2026-134116](#cve-2026-134116) | SQL Server | Medium | 6.4 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134116) (authoritative) |
+| [CVE-2026-134117](#cve-2026-134117) | SQL Server | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134117) (authoritative) |
+| [CVE-2026-134118](#cve-2026-134118) | SQL Server | Medium | 5.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134118) (authoritative) |
+| [CVE-2026-134119](#cve-2026-134119) | Azure SQL Database | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134119) (authoritative) |
+| [CVE-2026-134120](#cve-2026-134120) | Azure SQL Database | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134120) (authoritative) |
 
 
 ## By product
@@ -12012,6 +12124,7 @@ This roundup covers 1165 Microsoft security vulnerabilities. CVSS base scores ra
 - **Application Virtualization**: [CVE-2026-122894](#cve-2026-122894), [CVE-2026-142674](#cve-2026-142674)
 - **Azure CLI**: [CVE-2026-125590](#cve-2026-125590), [CVE-2026-126522](#cve-2026-126522)
 - **Azure CycleCloud**: [CVE-2026-121666](#cve-2026-121666), [CVE-2026-120781](#cve-2026-120781)
+- **Azure SQL Database**: [CVE-2026-134111](#cve-2026-134111), [CVE-2026-134119](#cve-2026-134119), [CVE-2026-134120](#cve-2026-134120)
 - **Bluetooth Driver**: [CVE-2026-122497](#cve-2026-122497), [CVE-2026-122855](#cve-2026-122855)
 - **Configuration Manager**: [CVE-2026-70049](#cve-2026-70049), [CVE-2026-128168](#cve-2026-128168)
 - **Console Window Host**: [CVE-2026-122539](#cve-2026-122539), [CVE-2026-122632](#cve-2026-122632), [CVE-2026-129193](#cve-2026-129193)
@@ -12046,7 +12159,7 @@ This roundup covers 1165 Microsoft security vulnerabilities. CVSS base scores ra
 - **Remote Desktop Client**: [CVE-2026-109470](#cve-2026-109470), [CVE-2026-145335](#cve-2026-145335), [CVE-2026-135317](#cve-2026-135317), [CVE-2026-145336](#cve-2026-145336), [CVE-2026-145337](#cve-2026-145337), [CVE-2026-129196](#cve-2026-129196)
 - **Remote Desktop Services**: [CVE-2026-127984](#cve-2026-127984), [CVE-2026-131676](#cve-2026-131676)
 - **Routing and Remote Access Service**: [CVE-2026-122929](#cve-2026-122929), [CVE-2026-125602](#cve-2026-125602), [CVE-2026-128155](#cve-2026-128155), [CVE-2026-135322](#cve-2026-135322), [CVE-2026-137220](#cve-2026-137220)
-- **SQL Server**: [CVE-2026-124234](#cve-2026-124234), [CVE-2026-124237](#cve-2026-124237), [CVE-2026-124238](#cve-2026-124238), [CVE-2026-124241](#cve-2026-124241), [CVE-2026-124242](#cve-2026-124242), [CVE-2026-124243](#cve-2026-124243), [CVE-2026-124247](#cve-2026-124247), [CVE-2026-133377](#cve-2026-133377), [CVE-2026-133379](#cve-2026-133379), [CVE-2026-133380](#cve-2026-133380), [CVE-2026-133381](#cve-2026-133381), [CVE-2026-133382](#cve-2026-133382), [CVE-2026-133383](#cve-2026-133383), [CVE-2026-133384](#cve-2026-133384), [CVE-2026-133386](#cve-2026-133386), [CVE-2026-133387](#cve-2026-133387), [CVE-2026-133392](#cve-2026-133392), [CVE-2026-133394](#cve-2026-133394), [CVE-2026-134071](#cve-2026-134071), [CVE-2026-134076](#cve-2026-134076), [CVE-2026-134077](#cve-2026-134077), [CVE-2026-134078](#cve-2026-134078), [CVE-2026-134079](#cve-2026-134079), [CVE-2026-134081](#cve-2026-134081), [CVE-2026-134083](#cve-2026-134083), [CVE-2026-134091](#cve-2026-134091), [CVE-2026-134093](#cve-2026-134093), [CVE-2026-134095](#cve-2026-134095), [CVE-2026-134096](#cve-2026-134096), [CVE-2026-134102](#cve-2026-134102), [CVE-2026-134103](#cve-2026-134103), [CVE-2026-134105](#cve-2026-134105), [CVE-2026-134107](#cve-2026-134107), [CVE-2026-134108](#cve-2026-134108), [CVE-2026-134109](#cve-2026-134109), [CVE-2026-134110](#cve-2026-134110), [CVE-2026-134113](#cve-2026-134113), [CVE-2026-134114](#cve-2026-134114), [CVE-2026-134115](#cve-2026-134115), [CVE-2026-134121](#cve-2026-134121), [CVE-2026-134137](#cve-2026-134137), [CVE-2026-134140](#cve-2026-134140), [CVE-2026-142732](#cve-2026-142732), [CVE-2026-142755](#cve-2026-142755), [CVE-2026-142756](#cve-2026-142756), [CVE-2026-142758](#cve-2026-142758), [CVE-2026-142759](#cve-2026-142759), [CVE-2026-142761](#cve-2026-142761), [CVE-2026-142762](#cve-2026-142762), [CVE-2026-142763](#cve-2026-142763), [CVE-2026-142764](#cve-2026-142764), [CVE-2026-144357](#cve-2026-144357), [CVE-2026-67634](#cve-2026-67634), [CVE-2026-67640](#cve-2026-67640), [CVE-2026-67647](#cve-2026-67647), [CVE-2026-58648](#cve-2026-58648), [CVE-2026-142733](#cve-2026-142733), [CVE-2026-142757](#cve-2026-142757), [CVE-2026-144354](#cve-2026-144354), [CVE-2026-144355](#cve-2026-144355), [CVE-2026-144356](#cve-2026-144356), [CVE-2026-144358](#cve-2026-144358), [CVE-2026-124235](#cve-2026-124235), [CVE-2026-124236](#cve-2026-124236), [CVE-2026-124239](#cve-2026-124239), [CVE-2026-124244](#cve-2026-124244), [CVE-2026-124245](#cve-2026-124245), [CVE-2026-124246](#cve-2026-124246), [CVE-2026-133378](#cve-2026-133378), [CVE-2026-133385](#cve-2026-133385), [CVE-2026-133389](#cve-2026-133389), [CVE-2026-133390](#cve-2026-133390), [CVE-2026-133391](#cve-2026-133391), [CVE-2026-133393](#cve-2026-133393), [CVE-2026-133395](#cve-2026-133395), [CVE-2026-134072](#cve-2026-134072), [CVE-2026-134073](#cve-2026-134073), [CVE-2026-134074](#cve-2026-134074), [CVE-2026-134075](#cve-2026-134075), [CVE-2026-134080](#cve-2026-134080), [CVE-2026-134084](#cve-2026-134084), [CVE-2026-134085](#cve-2026-134085), [CVE-2026-134087](#cve-2026-134087), [CVE-2026-134088](#cve-2026-134088), [CVE-2026-134089](#cve-2026-134089), [CVE-2026-134090](#cve-2026-134090), [CVE-2026-134092](#cve-2026-134092), [CVE-2026-134097](#cve-2026-134097)
+- **SQL Server**: [CVE-2026-124234](#cve-2026-124234), [CVE-2026-124237](#cve-2026-124237), [CVE-2026-124238](#cve-2026-124238), [CVE-2026-124241](#cve-2026-124241), [CVE-2026-124242](#cve-2026-124242), [CVE-2026-124243](#cve-2026-124243), [CVE-2026-124247](#cve-2026-124247), [CVE-2026-133377](#cve-2026-133377), [CVE-2026-133379](#cve-2026-133379), [CVE-2026-133380](#cve-2026-133380), [CVE-2026-133381](#cve-2026-133381), [CVE-2026-133382](#cve-2026-133382), [CVE-2026-133383](#cve-2026-133383), [CVE-2026-133384](#cve-2026-133384), [CVE-2026-133386](#cve-2026-133386), [CVE-2026-133387](#cve-2026-133387), [CVE-2026-133392](#cve-2026-133392), [CVE-2026-133394](#cve-2026-133394), [CVE-2026-134071](#cve-2026-134071), [CVE-2026-134076](#cve-2026-134076), [CVE-2026-134077](#cve-2026-134077), [CVE-2026-134078](#cve-2026-134078), [CVE-2026-134079](#cve-2026-134079), [CVE-2026-134081](#cve-2026-134081), [CVE-2026-134083](#cve-2026-134083), [CVE-2026-134091](#cve-2026-134091), [CVE-2026-134093](#cve-2026-134093), [CVE-2026-134095](#cve-2026-134095), [CVE-2026-134096](#cve-2026-134096), [CVE-2026-134102](#cve-2026-134102), [CVE-2026-134103](#cve-2026-134103), [CVE-2026-134105](#cve-2026-134105), [CVE-2026-134107](#cve-2026-134107), [CVE-2026-134108](#cve-2026-134108), [CVE-2026-134109](#cve-2026-134109), [CVE-2026-134110](#cve-2026-134110), [CVE-2026-134113](#cve-2026-134113), [CVE-2026-134114](#cve-2026-134114), [CVE-2026-134115](#cve-2026-134115), [CVE-2026-134121](#cve-2026-134121), [CVE-2026-134137](#cve-2026-134137), [CVE-2026-134140](#cve-2026-134140), [CVE-2026-142732](#cve-2026-142732), [CVE-2026-142755](#cve-2026-142755), [CVE-2026-142756](#cve-2026-142756), [CVE-2026-142758](#cve-2026-142758), [CVE-2026-142759](#cve-2026-142759), [CVE-2026-142761](#cve-2026-142761), [CVE-2026-142762](#cve-2026-142762), [CVE-2026-142763](#cve-2026-142763), [CVE-2026-142764](#cve-2026-142764), [CVE-2026-144357](#cve-2026-144357), [CVE-2026-67634](#cve-2026-67634), [CVE-2026-67640](#cve-2026-67640), [CVE-2026-67647](#cve-2026-67647), [CVE-2026-58648](#cve-2026-58648), [CVE-2026-142733](#cve-2026-142733), [CVE-2026-142757](#cve-2026-142757), [CVE-2026-144354](#cve-2026-144354), [CVE-2026-144355](#cve-2026-144355), [CVE-2026-144356](#cve-2026-144356), [CVE-2026-144358](#cve-2026-144358), [CVE-2026-124235](#cve-2026-124235), [CVE-2026-124236](#cve-2026-124236), [CVE-2026-124239](#cve-2026-124239), [CVE-2026-124244](#cve-2026-124244), [CVE-2026-124245](#cve-2026-124245), [CVE-2026-124246](#cve-2026-124246), [CVE-2026-133378](#cve-2026-133378), [CVE-2026-133385](#cve-2026-133385), [CVE-2026-133389](#cve-2026-133389), [CVE-2026-133390](#cve-2026-133390), [CVE-2026-133391](#cve-2026-133391), [CVE-2026-133393](#cve-2026-133393), [CVE-2026-133395](#cve-2026-133395), [CVE-2026-134072](#cve-2026-134072), [CVE-2026-134073](#cve-2026-134073), [CVE-2026-134074](#cve-2026-134074), [CVE-2026-134075](#cve-2026-134075), [CVE-2026-134080](#cve-2026-134080), [CVE-2026-134084](#cve-2026-134084), [CVE-2026-134085](#cve-2026-134085), [CVE-2026-134087](#cve-2026-134087), [CVE-2026-134088](#cve-2026-134088), [CVE-2026-134089](#cve-2026-134089), [CVE-2026-134090](#cve-2026-134090), [CVE-2026-134092](#cve-2026-134092), [CVE-2026-134097](#cve-2026-134097), [CVE-2026-134099](#cve-2026-134099), [CVE-2026-134100](#cve-2026-134100), [CVE-2026-134101](#cve-2026-134101), [CVE-2026-134104](#cve-2026-134104), [CVE-2026-134112](#cve-2026-134112), [CVE-2026-134116](#cve-2026-134116), [CVE-2026-134117](#cve-2026-134117), [CVE-2026-134118](#cve-2026-134118)
 - **Servicing Stack Updates**: [CVE-2026-122819](#cve-2026-122819), [CVE-2026-122845](#cve-2026-122845), [CVE-2026-128276](#cve-2026-128276), [CVE-2026-137217](#cve-2026-137217)
 - **SharePoint**: [CVE-2026-130196](#cve-2026-130196), [CVE-2026-122905](#cve-2026-122905), [CVE-2026-122981](#cve-2026-122981), [CVE-2026-126528](#cve-2026-126528), [CVE-2026-129203](#cve-2026-129203), [CVE-2026-129204](#cve-2026-129204), [CVE-2026-130141](#cve-2026-130141), [CVE-2026-130147](#cve-2026-130147), [CVE-2026-130191](#cve-2026-130191), [CVE-2026-130199](#cve-2026-130199), [CVE-2026-136561](#cve-2026-136561), [CVE-2026-136562](#cve-2026-136562), [CVE-2026-141571](#cve-2026-141571), [CVE-2026-141572](#cve-2026-141572), [CVE-2026-135333](#cve-2026-135333), [CVE-2026-135337](#cve-2026-135337), [CVE-2026-126524](#cve-2026-126524), [CVE-2026-129201](#cve-2026-129201), [CVE-2026-129202](#cve-2026-129202), [CVE-2026-129206](#cve-2026-129206), [CVE-2026-130132](#cve-2026-130132), [CVE-2026-130139](#cve-2026-130139), [CVE-2026-130184](#cve-2026-130184), [CVE-2026-130192](#cve-2026-130192), [CVE-2026-130200](#cve-2026-130200), [CVE-2026-130203](#cve-2026-130203), [CVE-2026-130221](#cve-2026-130221), [CVE-2026-130294](#cve-2026-130294), [CVE-2026-130295](#cve-2026-130295)
 - **Skype for Business**: [CVE-2026-132584](#cve-2026-132584), [CVE-2026-132585](#cve-2026-132585), [CVE-2026-132586](#cve-2026-132586), [CVE-2026-132587](#cve-2026-132587), [CVE-2026-133277](#cve-2026-133277), [CVE-2026-133279](#cve-2026-133279), [CVE-2026-133280](#cve-2026-133280)
@@ -22655,3 +22768,102 @@ Affected products:
 - SQL Server
 
 Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134097
+
+## CVE-2026-134099
+
+CVE-2026-134099 describes a buffer over-read vulnerability in Microsoft SQL Server that can be exploited by an authorized attacker to achieve unauthorized information disclosure over a network.
+
+Affected products:
+- SQL Server
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134099
+
+## CVE-2026-134100
+
+CVE-2026-134100 is a heap-based buffer overflow vulnerability in Microsoft SQL Server that allows an authenticated attacker to achieve remote code execution over a network.
+
+Affected products:
+- SQL Server
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134100
+
+## CVE-2026-134101
+
+Microsoft SQL Server is susceptible to an information disclosure vulnerability due to improper authorization, allowing an authenticated attacker to access sensitive data over the network.
+
+Affected products:
+- SQL Server
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134101
+
+## CVE-2026-134104
+
+CVE-2026-134104 is an information disclosure vulnerability in Microsoft SQL Server caused by the use of an uninitialized resource. An authorized attacker on the network could exploit this flaw to read sensitive information.
+
+Affected products:
+- SQL Server
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134104
+
+## CVE-2026-134111
+
+CVE-2026-134111 is an information disclosure vulnerability in Azure SQL Database that allows an unauthorized actor to access sensitive information over a network. The vulnerability impacts cloud-based database instances managed by Microsoft.
+
+Affected products:
+- Azure SQL Database
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134111
+
+## CVE-2026-134112
+
+CVE-2026-134112 describes an information disclosure vulnerability in Microsoft SQL Server where sensitive data is inadvertently written to log files. An authorized attacker with sufficient permissions could potentially leverage these log files to gain access to sensitive information over the network.
+
+Affected products:
+- SQL Server
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134112
+
+## CVE-2026-134116
+
+Microsoft SQL Server contains an elevation of privilege vulnerability due to improper access control. An attacker who has already achieved authorization on the network can leverage this flaw to elevate their privileges within the database environment.
+
+Affected products:
+- SQL Server
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134116
+
+## CVE-2026-134117
+
+Microsoft SQL Server is susceptible to an information disclosure vulnerability where generated error messages may contain sensitive information. An authorized attacker on the network can leverage these error messages to gain unauthorized access to sensitive data.
+
+Affected products:
+- SQL Server
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134117
+
+## CVE-2026-134118
+
+Microsoft SQL Server is vulnerable to a path traversal flaw that allows an unauthorized network-based attacker to perform tampering operations on the system.
+
+Affected products:
+- SQL Server
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134118
+
+## CVE-2026-134119
+
+CVE-2026-134119 is an information disclosure vulnerability in Azure SQL Database resulting from the use of an uninitialized resource. An authorized attacker could potentially leverage this flaw to access sensitive information over the network.
+
+Affected products:
+- Azure SQL Database
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134119
+
+## CVE-2026-134120
+
+A denial of service vulnerability exists in Microsoft Azure SQL Database due to an operation on a resource after its expiration or release. An authorized attacker could exploit this vulnerability over a network to disrupt service availability.
+
+Affected products:
+- Azure SQL Database
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134120
