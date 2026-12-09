@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 42
-activity_at: "2026-12-09T21:48:32Z"
+revision: 43
+activity_at: "2026-12-09T22:32:51Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -460,6 +460,15 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-0021
+  - revision: 43
+    at: "2026-12-09T22:32:51Z"
+    checksum: sha256:6e5d625a085d11bfbcf3dfb95b2741d4d4375398a05af9d6300246653b3fb2aa
+    summary: added CVE-2026-0021
+    changed_fields:
+      - content
+      - cves
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-0021
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
@@ -736,6 +745,7 @@ cves:
     epss: 0.00168
     kev_status: "false"
   - id: CVE-2026-0021
+    product: Android
     cvss: 8.4
     epss: 0.00097
     kev_status: "false"
@@ -775,7 +785,7 @@ updates:
 
 ## Overview
 
-This roundup covers 28 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, TensorFlow.
+This roundup covers 29 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, TensorFlow.
 
 ## Summary
 
@@ -809,11 +819,12 @@ This roundup covers 28 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-141718](#cve-2026-141718) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141718) (authoritative) |
 | [CVE-2026-141722](#cve-2026-141722) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141722) (authoritative) |
 | [CVE-2026-58858](#cve-2026-58858) | Android (17.0.qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58858) (authoritative) |
+| [CVE-2026-0021](#cve-2026-0021) | Android | High | 8.4 | 0.10% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-0021) (authoritative) |
 
 
 ## By product
 
-- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889), [CVE-2026-58849](#cve-2026-58849), [CVE-2026-58999](#cve-2026-58999), [CVE-2026-55267](#cve-2026-55267), [CVE-2026-59036](#cve-2026-59036), [CVE-2026-58948](#cve-2026-58948), [CVE-2026-59038](#cve-2026-59038), [CVE-2026-58950](#cve-2026-58950), [CVE-2026-58952](#cve-2026-58952), [CVE-2026-55291](#cve-2026-55291), [CVE-2026-59040](#cve-2026-59040), [CVE-2026-58820](#cve-2026-58820), [CVE-2026-58858](#cve-2026-58858)
+- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889), [CVE-2026-58849](#cve-2026-58849), [CVE-2026-58999](#cve-2026-58999), [CVE-2026-55267](#cve-2026-55267), [CVE-2026-59036](#cve-2026-59036), [CVE-2026-58948](#cve-2026-58948), [CVE-2026-59038](#cve-2026-59038), [CVE-2026-58950](#cve-2026-58950), [CVE-2026-58952](#cve-2026-58952), [CVE-2026-55291](#cve-2026-55291), [CVE-2026-59040](#cve-2026-59040), [CVE-2026-58820](#cve-2026-58820), [CVE-2026-58858](#cve-2026-58858), [CVE-2026-0021](#cve-2026-0021)
 - **Chrome**: [CVE-2026-2648](#cve-2026-2648), [CVE-2026-4455](#cve-2026-4455), [CVE-2026-6306](#cve-2026-6306)
 
 ## Recommendation
@@ -1061,3 +1072,12 @@ Affected products:
 - Android (17.0.qpr2)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58858
+
+## CVE-2026-0021
+
+CVE-2026-0021 describes a vulnerability in the AppInfoBase.java component of the Android operating system. A confused deputy issue within the hasInteractAcrossUsersFullPermission function allows for a cross-user permission bypass, which can be leveraged by a local attacker to achieve privilege escalation without requiring user interaction or specific execution privileges.
+
+Affected products:
+- Android
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-0021
