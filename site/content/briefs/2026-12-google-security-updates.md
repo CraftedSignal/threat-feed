@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 39
-activity_at: "2026-12-09T19:10:54Z"
+revision: 40
+activity_at: "2026-12-09T19:17:55Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -426,11 +426,23 @@ revision_history:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141718
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141722
+  - revision: 40
+    at: "2026-12-09T19:17:55Z"
+    checksum: sha256:6e0f28c5f208628c6e7a418b3ee5af882f84b34d4216698fd56371b6e9368c98
+    summary: added CVE-2026-58858
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58858
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-09T19:07:35Z"
+lastmod: "2026-12-09T19:17:27Z"
 type: threat
 types:
   - threat
@@ -510,6 +522,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-09T19:07:27.774982572Z
+  CVE-2026-58858:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T19:17:27.071521741Z
   CVE-2026-58860:
     status: verified
     source: cve_program
@@ -686,16 +702,13 @@ cves:
     kev_status: "false"
   - id: CVE-2026-141722
     kev_status: "false"
+  - id: CVE-2026-58858
+    cvss: 8.4
+    epss: 0.00168
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-141722
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-58858
 updates:
-  - at: "2026-12-08T14:33:09Z"
-    level: L2
-    summary: added CVE-2026-55268
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-55268
   - at: "2026-12-08T14:41:35Z"
     level: L2
     summary: added CVE-2026-58860
@@ -718,6 +731,13 @@ updates:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141718
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141722
+  - at: "2026-12-09T19:17:27Z"
+    level: L2
+    summary: added CVE-2026-58858
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58858
 ---
 
 ## Overview
