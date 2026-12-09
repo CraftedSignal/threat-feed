@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-adobe-security-updates
 event_id: brief-2026-12-adobe-security-updates
-revision: 15
-activity_at: "2026-12-09T14:40:37Z"
+revision: 16
+activity_at: "2026-12-09T15:00:08Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:29:15Z"
@@ -175,6 +175,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-121315
+  - revision: 16
+    at: "2026-12-09T15:00:08Z"
+    checksum: sha256:7b83fff5cddbb767c2a8816c026503c1e5ca0af4c1e8ad5dc4912e3f03befb74
+    summary: added CVE-2026-121315
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-121315
 title: Adobe Security Updates - December 2026
@@ -390,6 +399,7 @@ cves:
     cvss: 8.6
     kev_status: "false"
   - id: CVE-2026-121315
+    product: Illustrator (<= 31.0)
     cvss: 7.8
     kev_status: "false"
   - id: CVE-2026-125726
@@ -442,7 +452,7 @@ updates:
 
 ## Overview
 
-This roundup covers 17 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 10.0. None are reported as actively exploited at the time of release. The issues affect Adobe Acrobat, Adobe Experience Manager Forms, After Effects, Campaign Classic, ColdFusion, Connect, Dreamweaver, Experience Manager, InCopy, InDesign.
+This roundup covers 18 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 10.0. None are reported as actively exploited at the time of release. The issues affect Adobe Acrobat, Adobe Experience Manager Forms, After Effects, Campaign Classic, ColdFusion, Connect, Dreamweaver, Experience Manager, Illustrator, InCopy, InDesign.
 
 ## Summary
 
@@ -465,6 +475,7 @@ This roundup covers 17 Adobe security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-141165](#cve-2026-141165) | Dreamweaver (<= 21.8.2) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141165) (authoritative) |
 | [CVE-2026-121274](#cve-2026-121274) | Adobe Experience Manager Forms (6.5) | High | 7.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121274) (authoritative) |
 | [CVE-2026-138017](#cve-2026-138017) | Adobe Acrobat (<= 26.003.22182) | High | 8.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138017) (authoritative) |
+| [CVE-2026-121315](#cve-2026-121315) | Illustrator (<= 31.0) | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121315) (authoritative) |
 
 
 ## By product
@@ -638,3 +649,13 @@ Affected products:
 - Acrobat 2024 (<= 24.001.30429)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-138017
+
+## CVE-2026-121315
+
+Adobe released security updates (APSB26-207) to address multiple vulnerabilities in Adobe Illustrator, including heap-based buffer overflows, out-of-bounds writes, double frees, null pointer dereferences, and out-of-bounds reads. These vulnerabilities could lead to arbitrary code execution, denial-of-service, or memory exposure. Successful exploitation typically requires user interaction where a victim opens a malicious file. There is no evidence of active exploitation in the wild.
+
+Affected products:
+- Illustrator (<= 31.0)
+- Illustrator (<= 29.8.11)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-121315
