@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 146
-activity_at: "2026-12-09T18:17:55Z"
+revision: 147
+activity_at: "2026-12-09T21:20:35Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -2033,11 +2033,23 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 147
+    at: "2026-12-09T21:20:35Z"
+    checksum: sha256:541cba28a507acc01aae6c0d5cff39369cec22d47e9dc997d7e03144b119c742
+    summary: added CVE-2026-122184
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-122184
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-09T18:16:56Z"
+lastmod: "2026-12-09T21:17:39Z"
 type: threat
 types:
   - threat
@@ -2474,6 +2486,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-09T12:34:30.073242851Z
+  CVE-2026-122184:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T21:17:37.786332782Z
   CVE-2026-122185:
     status: verified
     source: cve_program
@@ -12861,16 +12877,12 @@ cves:
   - id: CVE-2026-122480
     product: Windows
     kev_status: "false"
+  - id: CVE-2026-122184
+    cvss: 7.8
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-124117
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-122184
 updates:
-  - at: "2026-12-09T16:45:34Z"
-    level: L2
-    summary: added CVE-2026-125604
-    sources:
-      - msrc
-    source_urls:
-      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125604
   - at: "2026-12-09T16:48:16Z"
     level: L2
     summary: added CVE-2026-122548, CVE-2026-124108
@@ -12893,6 +12905,13 @@ updates:
       - cisa-kev
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - at: "2026-12-09T21:17:39Z"
+    level: L2
+    summary: added CVE-2026-122184
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-122184
 ---
 
 ## Overview
