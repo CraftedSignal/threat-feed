@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--be0510f7-ef09-5181-8eb4-ea8b6f93ebf5",
+  "id": "bundle--760cc2a7-09c4-5702-8abb-26a988fdfac4",
   "objects": [
     {
       "type": "attack-pattern",
@@ -21050,17 +21050,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--206d09ea-d01c-564e-8955-880f7ef5b591",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-09T16:05:49.000Z",
-      "modified": "2026-11-11T15:55:21.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--af9cb951-9038-53c8-a4ce-c02da0a4729c",
-      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--207abe7c-086f-5f9d-b382-d306bf3258eb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T10:26:27.000Z",
@@ -22014,17 +22003,6 @@
       "relationship_type": "has",
       "source_ref": "software--de95af25-15ed-599d-9545-6af156dff7a3",
       "target_ref": "vulnerability--3c16bb5a-d311-5023-8012-7bebec55afda"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--2266d9ae-ff64-541c-8f63-1aa96b0471f8",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--8436401f-af0d-5034-a437-0698c070cb41",
-      "target_ref": "vulnerability--7cddf1eb-cf10-5965-8b2c-7bbf56f15f18"
     },
     {
       "type": "relationship",
@@ -37392,17 +37370,6 @@
       "relationship_type": "has",
       "source_ref": "software--2a63de21-3743-5006-8e3a-b37105716718",
       "target_ref": "vulnerability--ce5e13c6-99c9-5ca0-a759-66aeab0bb262"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--41b7c3af-6bf4-5991-a7fe-697d75ac2e63",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-09T16:06:29.000Z",
-      "modified": "2026-11-11T15:55:21.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--4e8b3bcf-1e2a-52f7-a40b-1ce9ea1a768e",
-      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -60650,6 +60617,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--70f097fd-b9b5-50de-a3da-194ccbc80f94",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--cf5e8bda-10af-5140-b15c-e06897eee487",
+      "target_ref": "vulnerability--2ad8e03a-9bf1-52ea-9af4-6bdf1346a04c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--70f5f042-5e54-5435-905e-69ea7b7ea388",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -80490,6 +80468,17 @@
       "relationship_type": "has",
       "source_ref": "software--535012c6-9729-5a41-ae17-8857cabc6e36",
       "target_ref": "vulnerability--5e21256f-2048-52a7-8ca2-1dd487017558"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--99bda413-07ba-5dcc-85a9-a42dc7cc005d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T16:05:53.000Z",
+      "modified": "2026-12-09T16:05:53.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--b4933a57-3701-50f6-bc5d-14be278ff934",
+      "target_ref": "attack-pattern--de70c912-f2cd-5897-a69b-bd02a5e9fb39"
     },
     {
       "type": "relationship",
@@ -206945,54 +206934,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--4e8b3bcf-1e2a-52f7-a40b-1ce9ea1a768e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-09T16:06:29.000Z",
-      "modified": "2026-11-11T15:55:21.000Z",
-      "name": "Red Hat Enterprise Linux: yggdrasil-worker-package-manager privilege escalation",
-      "description": "## Overview\n\nA vulnerability has been identified in the yggdrasil-worker-package-manager component within Red Hat Enterprise Linux. This flaw permits a remote attacker to perform unauthorized file operations, including creation, overwriting, or deletion, while operating with root-level privileges. \n\n## Impact\n\nThe vulnerability results in unauthorized modification or deletion of files on the filesystem with the privileges of the root user, potentially leading to full system compromise or service disruption.\n\n## Recommendation\n\n* Identify all RHEL systems running the yggdrasil-worker-package-manager component.\n* Monitor for security advisories from Red Hat regarding this component and apply the provided patches or configuration mitigations as soon as they become available.\n* Implement file integrity monitoring (FIM) on critical system paths to detect unauthorized file creation or modification events by the yggdrasil worker process.\n",
-      "published": "2026-11-09T16:06:29.000Z",
-      "labels": [
-        "linux",
-        "privilege-escalation"
-      ],
-      "object_refs": [
-        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--d95391fb-3958-500c-b429-98125a9e7f8b",
-        "software--ff969cac-e979-55c1-8362-dbb91ba4cd7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-09-rhel-yggdrasil-privesc",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-rhel-yggdrasil-privesc/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4402"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4494"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-09-rhel-yggdrasil-privesc",
-      "x_craftedsignal_event_id": "brief-2026-11-09-rhel-yggdrasil-privesc",
-      "x_craftedsignal_revision": 2,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-rhel-yggdrasil-privesc/",
-      "x_craftedsignal_activity_at": "2026-11-11T15:55:21.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--4e8d1430-e0e7-5e78-8ba3-d3811a96dd76",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T23:15:14.000Z",
@@ -300595,55 +300536,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--af9cb951-9038-53c8-a4ce-c02da0a4729c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-09T16:05:49.000Z",
-      "modified": "2026-11-11T15:55:21.000Z",
-      "name": "IBM Tape Library: Unauthorized privilege escalation vulnerability",
-      "description": "## Overview\n\nA security vulnerability has been identified in IBM Tape Library products that permits a remote, authenticated attacker to circumvent existing security controls. Successful exploitation allows the attacker to gain unauthorized user privileges, potentially leading to unauthorized access to sensitive library management functions. \n\n## Impact\n\nSuccessful exploitation allows for the escalation of privileges, enabling an attacker to perform administrative or unauthorized actions within the affected IBM Tape Library environment.\n\n## Recommendation\n\n- Inventory all IBM Tape Library instances in the environment.\n- Review vendor support channels for available firmware updates or configuration patches addressing unauthorized privilege escalation.\n- Audit existing user accounts and access logs on IBM Tape Library management interfaces for abnormal privilege usage or unauthorized modification of access control lists.\n",
-      "published": "2026-11-09T16:05:49.000Z",
-      "labels": [
-        "ibm",
-        "privilege-escalation",
-        "security-advisory",
-        "tape-library"
-      ],
-      "object_refs": [
-        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--e6236339-c55e-56fd-b689-48ef8ecbf282"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-09-ibm-tape-library-privilege-escalation",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-ibm-tape-library-privilege-escalation/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4407"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4508"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-09-ibm-tape-library-privilege-escalation",
-      "x_craftedsignal_event_id": "brief-2026-11-09-ibm-tape-library-privilege-escalation",
-      "x_craftedsignal_revision": 2,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-ibm-tape-library-privilege-escalation/",
-      "x_craftedsignal_activity_at": "2026-11-11T15:55:21.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--afb63ca2-6d54-59de-a443-e4f5a8981193",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T00:40:32.000Z",
@@ -304494,6 +304386,60 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b4933a57-3701-50f6-bc5d-14be278ff934",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T16:05:53.000Z",
+      "modified": "2026-12-09T16:05:53.000Z",
+      "name": "Hirsch Enterphone MESH: Default credential remote administrative access (CVE-2025-26793)",
+      "description": "## Overview\nHirsch (formerly Identiv and Viscount) Enterphone MESH systems through 2024 utilize default administrative credentials (username 'freedom', password 'viscount') for the FREEDOM Administration panel. The system does not enforce a credential change upon initial configuration, and the interface is reachable via the Internet through `mesh.webadmin.MESHAdminServlet`. Exploitation allows an unauthorized actor to gain full administrative control, which includes the ability to manage building physical security (door release and elevator access) and access sensitive resident PII.\n\n## Impact\nObserved impacts include unauthorized control over physical security systems in apartment buildings and the exposure of resident PII. The manufacturer maintains that systems are vulnerable because operators have not followed security recommendations to change factory credentials, and no firmware patch is currently available to resolve the default credential condition.\n\n## Recommendation\n- Immediately change the default administrative credentials (`freedom`/`viscount`) to strong, unique passwords.\n- Ensure all administration panels for Enterphone MESH are isolated from the public Internet.\n- Review the manufacturer's security guidelines for further hardening recommendations.",
+      "published": "2026-12-09T16:05:53.000Z",
+      "labels": [
+        "access-control",
+        "cve-2025-26793",
+        "default-credentials",
+        "physical-security"
+      ],
+      "object_refs": [
+        "attack-pattern--de70c912-f2cd-5897-a69b-bd02a5e9fb39",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--cf5e8bda-10af-5140-b15c-e06897eee487",
+        "vulnerability--2ad8e03a-9bf1-52ea-9af4-6bdf1346a04c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-hirsch-enterphone-mesh-default-creds-cve-2025-26793",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hirsch-enterphone-mesh-default-creds-cve-2025-26793/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-26793"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=109FE2F2-407A-56EF-B773-8D49E26C1AE5\u0026utm_source=rss\u0026utm_medium=rss"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.ericdaigle.ca/posts/breaking-into-dozens-of-apartments-in-five-minutes/"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-hirsch-enterphone-mesh-default-creds-cve-2025-26793",
+      "x_craftedsignal_event_id": "brief-2026-12-09-hirsch-enterphone-mesh-default-creds-cve-2025-26793",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hirsch-enterphone-mesh-default-creds-cve-2025-26793/",
+      "x_craftedsignal_activity_at": "2026-12-09T16:05:53.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -358322,55 +358268,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--ebf80955-ce65-5374-b625-2d438f64147b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-09T16:06:10.000Z",
-      "modified": "2026-11-09T19:53:44.000Z",
-      "name": "Red Hat OpenShift Container Platform: Multiple Vulnerabilities",
-      "description": "## Overview\n\nRed Hat has identified multiple vulnerabilities within the OpenShift Container Platform, specifically affecting the Ansible integration and the AWS EFS CSI driver components. These flaws may enable unauthorized actors to conduct denial-of-service (DoS) attacks, execute arbitrary code, or manipulate system data. Details regarding specific CVE identifiers or exploit chains remain undisclosed in the current security advisory.\n\n## Recommendation\n\n- Inventory all instances of Red Hat OpenShift Container Platform across your container orchestration environment.\n- Monitor the official Red Hat Security Errata for the release of patches addressing these vulnerabilities in the Ansible integration and AWS EFS CSI driver.\n- Review OpenShift audit logs for unexpected configuration changes or unauthorized execution requests targeting the impacted components.\n",
-      "published": "2026-11-09T16:06:10.000Z",
-      "labels": [
-        "cloud-native",
-        "redhat",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--8436401f-af0d-5034-a437-0698c070cb41",
-        "vulnerability--7cddf1eb-cf10-5965-8b2c-7bbf56f15f18"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-09-redhat-openshift-vulns",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-redhat-openshift-vulns/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19706"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4405"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-11-09-redhat-openshift-vulns",
-      "x_craftedsignal_event_id": "brief-2026-11-09-redhat-openshift-vulns",
-      "x_craftedsignal_revision": 2,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-redhat-openshift-vulns/",
-      "x_craftedsignal_activity_at": "2026-11-09T19:53:44.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 8.3,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--ebf88e5e-b6e4-5602-859b-e54b67dd4545",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T01:03:20.000Z",
@@ -398348,13 +398245,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--8436401f-af0d-5034-a437-0698c070cb41",
-      "name": "OpenShift Container Platform",
-      "vendor": "Red Hat"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--84398542-73cd-5672-9bca-32c810410247",
       "name": "Mongoose (\u003c 7.24)",
       "vendor": "Cesanta"
@@ -409968,6 +409858,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--cf5e8bda-10af-5140-b15c-e06897eee487",
+      "name": "Enterphone MESH (through 2024)",
+      "vendor": "Hirsch"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--cf61c14b-aa3c-512c-b191-d884198c70b5",
       "name": "Search \u0026 Replace (\u003c 3.2.4)"
     },
@@ -411409,13 +411306,6 @@
       "id": "software--d94411dd-7627-5d44-be50-aceaefc5a691",
       "name": "Optima Express (\u003c= 9.0.2)",
       "vendor": "iHomefinder, Inc."
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--d95391fb-3958-500c-b429-98125a9e7f8b",
-      "name": "microcode_ctl",
-      "vendor": "Red Hat"
     },
     {
       "type": "software",
@@ -413349,13 +413239,6 @@
       "spec_version": "2.1",
       "id": "software--e620f167-a116-5647-97b5-615525baa5dc",
       "name": "WordPress Team Plugin (\u003c 5.0.11)"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--e6236339-c55e-56fd-b689-48ef8ecbf282",
-      "name": "Tape Library",
-      "vendor": "IBM"
     },
     {
       "type": "software",
@@ -435249,6 +435132,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-127968",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127968"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--2ad8e03a-9bf1-52ea-9af4-6bdf1346a04c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2025-26793",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2025-26793",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-26793"
         }
       ]
     },
@@ -470161,22 +470060,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-129989",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129989"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--7cddf1eb-cf10-5965-8b2c-7bbf56f15f18",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-19706",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-19706",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19706"
         }
       ]
     },

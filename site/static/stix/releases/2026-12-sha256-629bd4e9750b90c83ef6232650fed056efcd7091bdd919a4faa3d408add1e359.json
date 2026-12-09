@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--01a07c7c-d8d2-58a5-99cb-c7d01e8f50c4",
+  "id": "bundle--eaedc915-70a7-5d34-9cf9-f7fc07d47cc0",
   "objects": [
     {
       "type": "attack-pattern",
@@ -19805,6 +19805,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--70f097fd-b9b5-50de-a3da-194ccbc80f94",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--cf5e8bda-10af-5140-b15c-e06897eee487",
+      "target_ref": "vulnerability--2ad8e03a-9bf1-52ea-9af4-6bdf1346a04c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--710c9873-5130-5001-81df-da76f1c1df6c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -26104,6 +26115,17 @@
       "relationship_type": "has",
       "source_ref": "software--182f95da-8933-521f-a133-35fa2b726b24",
       "target_ref": "vulnerability--2dbc0243-833e-5d57-ac4f-1ddbe66d350b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--99bda413-07ba-5dcc-85a9-a42dc7cc005d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T16:05:53.000Z",
+      "modified": "2026-12-09T16:05:53.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--b4933a57-3701-50f6-bc5d-14be278ff934",
+      "target_ref": "attack-pattern--de70c912-f2cd-5897-a69b-bd02a5e9fb39"
     },
     {
       "type": "relationship",
@@ -99652,6 +99674,60 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--b4933a57-3701-50f6-bc5d-14be278ff934",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T16:05:53.000Z",
+      "modified": "2026-12-09T16:05:53.000Z",
+      "name": "Hirsch Enterphone MESH: Default credential remote administrative access (CVE-2025-26793)",
+      "description": "## Overview\nHirsch (formerly Identiv and Viscount) Enterphone MESH systems through 2024 utilize default administrative credentials (username 'freedom', password 'viscount') for the FREEDOM Administration panel. The system does not enforce a credential change upon initial configuration, and the interface is reachable via the Internet through `mesh.webadmin.MESHAdminServlet`. Exploitation allows an unauthorized actor to gain full administrative control, which includes the ability to manage building physical security (door release and elevator access) and access sensitive resident PII.\n\n## Impact\nObserved impacts include unauthorized control over physical security systems in apartment buildings and the exposure of resident PII. The manufacturer maintains that systems are vulnerable because operators have not followed security recommendations to change factory credentials, and no firmware patch is currently available to resolve the default credential condition.\n\n## Recommendation\n- Immediately change the default administrative credentials (`freedom`/`viscount`) to strong, unique passwords.\n- Ensure all administration panels for Enterphone MESH are isolated from the public Internet.\n- Review the manufacturer's security guidelines for further hardening recommendations.",
+      "published": "2026-12-09T16:05:53.000Z",
+      "labels": [
+        "access-control",
+        "cve-2025-26793",
+        "default-credentials",
+        "physical-security"
+      ],
+      "object_refs": [
+        "attack-pattern--de70c912-f2cd-5897-a69b-bd02a5e9fb39",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--cf5e8bda-10af-5140-b15c-e06897eee487",
+        "vulnerability--2ad8e03a-9bf1-52ea-9af4-6bdf1346a04c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-hirsch-enterphone-mesh-default-creds-cve-2025-26793",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hirsch-enterphone-mesh-default-creds-cve-2025-26793/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-26793"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=109FE2F2-407A-56EF-B773-8D49E26C1AE5\u0026utm_source=rss\u0026utm_medium=rss"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.ericdaigle.ca/posts/breaking-into-dozens-of-apartments-in-five-minutes/"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-hirsch-enterphone-mesh-default-creds-cve-2025-26793",
+      "x_craftedsignal_event_id": "brief-2026-12-09-hirsch-enterphone-mesh-default-creds-cve-2025-26793",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hirsch-enterphone-mesh-default-creds-cve-2025-26793/",
+      "x_craftedsignal_activity_at": "2026-12-09T16:05:53.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--b4b93411-badb-5497-a5e6-f187482e5f11",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-05T15:01:56.000Z",
@@ -134570,6 +134646,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--cf5e8bda-10af-5140-b15c-e06897eee487",
+      "name": "Enterphone MESH (through 2024)",
+      "vendor": "Hirsch"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--cf9e9009-60e9-5bc6-b474-74bc70bf9159",
       "name": "mapdl-archive (\u003e= 0.2.5, \u003c 0.5.0)",
       "vendor": "akaszynski"
@@ -145473,6 +145556,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-127968",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127968"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--2ad8e03a-9bf1-52ea-9af4-6bdf1346a04c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2025-26793",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2025-26793",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-26793"
         }
       ]
     },
