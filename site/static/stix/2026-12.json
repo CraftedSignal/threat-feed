@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--39c3103a-0db9-5f48-8f86-fd53648253a7",
+  "id": "bundle--172246d5-3566-5ff5-b925-61150ac244c5",
   "objects": [
     {
       "type": "attack-pattern",
@@ -399,6 +399,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1567",
           "url": "https://attack.mitre.org/techniques/T1567"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--47044959-e903-5b1e-a6ac-e8d0892312a0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Cloud Accounts",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1078.004",
+          "url": "https://attack.mitre.org/techniques/T1078/004"
         }
       ]
     },
@@ -4755,6 +4771,17 @@
       "relationship_type": "uses",
       "source_ref": "report--5ff73429-d739-5023-b741-b4f4b3054613",
       "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--151fd3b1-27ae-52c9-a2f9-9ea67bf623c6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--7655b2e1-9627-5ed6-a1c5-8c1eccf4f9f7",
+      "target_ref": "vulnerability--716ce479-a779-5681-8358-443495639269"
     },
     {
       "type": "relationship",
@@ -11806,6 +11833,17 @@
       "relationship_type": "has",
       "source_ref": "software--99a129cc-b253-5e0d-bb31-24839aad5587",
       "target_ref": "vulnerability--b0420424-62fd-5de1-9b71-1c3fd8d20264"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--406983ee-3ea8-582a-9db9-a8ba3216c573",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--7655b2e1-9627-5ed6-a1c5-8c1eccf4f9f7",
+      "target_ref": "vulnerability--66ec8369-f763-58d4-9329-f7c36a9c1592"
     },
     {
       "type": "relationship",
@@ -31423,6 +31461,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c0a47cb1-9a47-5aea-be88-c358a95681e3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T13:40:47.000Z",
+      "modified": "2026-12-09T13:40:47.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--1f3b22df-bf4c-5866-af11-a4532ae0d991",
+      "target_ref": "attack-pattern--47044959-e903-5b1e-a6ac-e8d0892312a0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c0a4dbaf-d8a8-56b9-bf17-e3c674cf9243",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -35269,6 +35318,17 @@
       "relationship_type": "has",
       "source_ref": "software--5cb3e9b0-cbae-52e7-9cff-8635cf733bc7",
       "target_ref": "vulnerability--cc06c8e4-6f41-5653-9205-eec151ba27af"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d8936f7d-dc79-51cb-a291-decac84e4b17",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T13:40:47.000Z",
+      "modified": "2026-12-09T13:40:47.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--1f3b22df-bf4c-5866-af11-a4532ae0d991",
+      "target_ref": "attack-pattern--f0d59d2a-1a46-508a-afde-4e90b0f822b3"
     },
     {
       "type": "relationship",
@@ -50674,6 +50734,57 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1f3b22df-bf4c-5866-af11-a4532ae0d991",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T13:40:47.000Z",
+      "modified": "2026-12-09T13:40:47.000Z",
+      "name": "Adtran SmartOS hardcoded credentials and Netdata information disclosure (CVE-2026-146816, CVE-2026-146817)",
+      "description": "## Overview\nAdtran SmartOS is affected by two vulnerabilities: a hardcoded SSH key for the root account, allowing network-adjacent attackers to log in as root if they possess the corresponding private key (CVE-2026-146816); and a missing authorization vulnerability in the Netdata monitoring service that permits unauthenticated attackers to read performance metadata (CVE-2026-146817). Both issues were fixed in SmartOS version 26.11.4.1.\n\n## Impact\nSuccessful exploitation of CVE-2026-146816 allows for full administrative access to the affected device. Exploitation of CVE-2026-146817 exposes potentially sensitive device performance metadata.\n\n## Recommendation\nUpgrade Adtran SmartOS to version 26.11.4.1 or later to remediate both vulnerabilities. Organizations should restrict network-adjacent access to SmartOS devices to mitigate the risk of exploitation for both issues.",
+      "published": "2026-12-09T13:40:47.000Z",
+      "object_refs": [
+        "attack-pattern--47044959-e903-5b1e-a6ac-e8d0892312a0",
+        "attack-pattern--f0d59d2a-1a46-508a-afde-4e90b0f822b3",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--7655b2e1-9627-5ed6-a1c5-8c1eccf4f9f7",
+        "vulnerability--66ec8369-f763-58d4-9329-f7c36a9c1592",
+        "vulnerability--716ce479-a779-5681-8358-443495639269"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-adtran-smartos",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-adtran-smartos/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-146816"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-146817"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/IT/white/2026/va-26-342-01.json"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-adtran-smartos",
+      "x_craftedsignal_event_id": "brief-2026-12-09-adtran-smartos",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-adtran-smartos/",
+      "x_craftedsignal_activity_at": "2026-12-09T13:40:47.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -125964,6 +126075,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--7655b2e1-9627-5ed6-a1c5-8c1eccf4f9f7",
+      "name": "SmartOS (\u003c 26.11.4.1)",
+      "vendor": "Adtran"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--7672ae97-7a85-5bfe-8b4e-2c73593d34e0",
       "name": "Secured E-Voting System (1.0)",
       "vendor": "SourceCodester"
@@ -153270,6 +153388,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--66ec8369-f763-58d4-9329-f7c36a9c1592",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-146816",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-146816",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146816"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--66ed7df1-e724-567b-a2fa-7dd774d2b42f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -155552,6 +155686,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-138320",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138320"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--716ce479-a779-5681-8358-443495639269",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-146817",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-146817",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146817"
         }
       ]
     },
