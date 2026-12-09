@@ -1,12 +1,34 @@
 ---
 brief_id: brief-2026-12-03-mongodb-vulnerabilities
 event_id: brief-2026-12-03-mongodb-vulnerabilities
-revision: 1
-activity_at: "2026-12-03T13:56:04Z"
-title: 'MongoDB Drivers and Libraries: Multiple security vulnerabilities'
+revision: 2
+activity_at: "2026-12-09T21:48:32Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-09T21:48:32Z"
+    checksum: sha256:1379502d4fc18abda3f975d1a252044de0429c8905eff43ddd9d188ad7a5c81c
+    summary: added coverage for Python Driver (>= 1.9.0, < 4.18.2)
+    changed_fields:
+      - action_plan
+      - affected_products
+      - content
+      - cpes
+      - cves
+      - lastmod
+      - priority
+      - priority_score
+      - priority_signals
+      - references
+      - summary
+      - title
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-96749
+title: 'MongoDB Python Driver: BSON document encoding integer overflow (CVE-2026-96749)'
 slug: 2026-12-mongodb-vulnerabilities
-description: Multiple vulnerabilities in MongoDB drivers, libraries, and integration components may allow an attacker to bypass security controls, perform information disclosure, modify data, or trigger a denial-of-service condition.
+description: An integer overflow in the MongoDB Python Driver's native extension allows an attacker to cause an out-of-bounds write within the application process by supplying specially crafted, large BSON documents.
 date: "2026-12-03T13:56:04Z"
+lastmod: "2026-12-09T21:47:13Z"
 type: advisory
 types:
   - advisory
@@ -22,14 +44,27 @@ source_assessment:
 qa_status:
   verdict: pass
   validation_status: Awaiting vendor patch documentation.
+cpes:
+  - cpe:2.3:a:mongodb:python_driver:*:*:*:*:*:mongodb:*:*
 vendors:
   - MongoDB
 products:
   - MongoDB Drivers
   - MongoDB Integrations
   - MongoDB Libraries
+  - Python Driver
+product_versions:
+  - product: Python Driver
+    range: '>= 1.9.0, < 4.18.2'
+cves:
+  - id: CVE-2026-96749
+    cvss: 8.4
+    epss: 0.00188
+    kev_status: "false"
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4819
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-96749
+  - https://cveawg.mitre.org/api/cve/CVE-2026-96749
 action_plan:
   priority: enrich_before_decision
   owners:
@@ -46,16 +81,24 @@ action_plan:
       owner: IT Operations
       addresses: General MongoDB components
       evidence: BSI security advisory regarding multiple vulnerabilities.
+    - priority: immediate
+      action: Upgrade the MongoDB Python Driver (pymongo) to version 4.18.2 or later.
+      evidence: Fixed release 4.18.2 (affected >= 1.9.0, < 4.18.2)
+updates:
+  - at: "2026-12-09T21:47:13Z"
+    level: L2
+    summary: added coverage for Python Driver (>= 1.9.0, < 4.18.2)
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-96749
 ---
 
 ## Overview
+An integer overflow vulnerability exists in the BSON document encoding component of the MongoDB Python Driver's bundled native extension (CVE-2026-96749). The vulnerability occurs when an application encodes a document containing an unusually large amount of user-supplied data. Because size arithmetic is performed using signed 32-bit types, and the overflow protection is undefined by the C language standard, an attacker who influences this data can trigger a buffer overflow. This may result in an out-of-bounds write inside the application's memory space.
 
-The BSI has reported the existence of multiple vulnerabilities affecting various MongoDB drivers, libraries, and integration components. Exploitation of these flaws may enable a remote or local attacker to bypass security measures, manipulate or disclose sensitive information, or cause the application to crash, resulting in a denial-of-service condition.
-
-Specific CVE identifiers and product versions were not disclosed in the initial advisory. Users and administrators are advised to monitor official MongoDB security channels for patch availability and specific component guidance.
+## Impact
+Successful exploitation could lead to memory corruption, potentially allowing an attacker with no privileges to influence the process's execution or stability. The impact depends on the specific way the native extension was compiled and how the application handles input data.
 
 ## Recommendation
-
-- Inventory all applications and services utilizing MongoDB drivers or integration libraries.
-- Monitor the official MongoDB security advisory page (https://www.mongodb.com/security) for updates related to these components.
-- Apply patches as soon as they are released by MongoDB for the identified affected libraries.
+Upgrade the MongoDB Python Driver to version 4.18.2 or later to mitigate CVE-2026-96749. Organizations should identify applications using affected versions of the driver (1.9.0 through 4.18.1) and prioritize deployment of the patched release.
