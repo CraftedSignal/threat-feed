@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 35
-activity_at: "2026-12-08T21:47:04Z"
+revision: 36
+activity_at: "2026-12-09T02:39:51Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -440,6 +440,19 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-87402
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-87403
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91260
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91316
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91321
+  - revision: 36
+    at: "2026-12-09T02:39:51Z"
+    checksum: sha256:fb8b410ff77d7962f7a38e71672c90e7df74fcecd98be35c518959285d191484
+    summary: added CVE-2026-87402 +4
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-87402
       - https://nvd.nist.gov/vuln/detail/CVE-2026-87403
@@ -1278,6 +1291,7 @@ cves:
   - id: CVE-2026-91316
     kev_status: "false"
   - id: CVE-2026-91321
+    product: iProcurement (12.2.3-12.2.15)
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-91321
@@ -1297,7 +1311,7 @@ updates:
 
 ## Overview
 
-This roundup covers 98 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iSupport.
+This roundup covers 99 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
 
 ## Summary
 
@@ -1401,6 +1415,7 @@ This roundup covers 98 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-87403](#cve-2026-87403) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87403) (authoritative) |
 | [CVE-2026-91260](#cve-2026-91260) | n/a | High | 7.2 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91260) (authoritative) |
 | [CVE-2026-91316](#cve-2026-91316) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91316) (authoritative) |
+| [CVE-2026-91321](#cve-2026-91321) | iProcurement (12.2.3-12.2.15) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91321) (authoritative) |
 
 
 ## By product
@@ -2219,3 +2234,12 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91260
 Oracle E-Business Suite iProcurement contains a vulnerability within the E-Content Manager Catalog component affecting versions 12.2.3 through 12.2.15. The vulnerability allows a high-privileged attacker with network access via HTTPS to fully compromise the iProcurement module. The vulnerability carries a CVSS 3.1 base score of 7.2.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91316
+
+## CVE-2026-91321
+
+CVE-2026-91321 is a vulnerability in the Requisition Management component of Oracle iProcurement (versions 12.2.3 through 12.2.15). The flaw allows a low-privileged attacker with network access via HTTP to potentially take over the iProcurement application. The vulnerability is rated with a CVSS base score of 7.5, reflecting significant impact on confidentiality, integrity, and availability.
+
+Affected products:
+- iProcurement (12.2.3-12.2.15)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91321

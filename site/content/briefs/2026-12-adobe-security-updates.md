@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-adobe-security-updates
 event_id: brief-2026-12-adobe-security-updates
-revision: 10
-activity_at: "2026-12-09T02:08:39Z"
+revision: 11
+activity_at: "2026-12-09T02:39:51Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:29:15Z"
@@ -116,6 +116,16 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-121303
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-130526
+  - revision: 11
+    at: "2026-12-09T02:39:51Z"
+    checksum: sha256:456dbb7de5f924f62f9ddedfa4435d78b8dc16836f6182b904e833517b2c84ae
+    summary: added CVE-2026-121303, CVE-2026-130526
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-121303
       - https://nvd.nist.gov/vuln/detail/CVE-2026-130526
@@ -301,6 +311,7 @@ cves:
     cvss: 7.8
     kev_status: "false"
   - id: CVE-2026-130526
+    product: ColdFusion (2025 <= 2025.14)
     cvss: 10
     kev_status: "false"
   - id: CVE-2026-125726
@@ -353,7 +364,7 @@ updates:
 
 ## Overview
 
-This roundup covers 13 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 9.9. None are reported as actively exploited at the time of release. The issues affect After Effects, Campaign Classic, Connect, Experience Manager, InCopy, InDesign.
+This roundup covers 14 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 10.0. None are reported as actively exploited at the time of release. The issues affect After Effects, Campaign Classic, ColdFusion, Connect, Experience Manager, InCopy, InDesign.
 
 ## Summary
 
@@ -372,6 +383,7 @@ This roundup covers 13 Adobe security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-141500](#cve-2026-141500) | Experience Manager (<= 2026.10.29023) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141500) (authoritative) |
 | [CVE-2026-130532](#cve-2026-130532) | InCopy (<= 22.0) | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130532) (authoritative) |
 | [CVE-2026-121303](#cve-2026-121303) | InDesign (<= 22.0) | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121303) (authoritative) |
+| [CVE-2026-130526](#cve-2026-130526) | ColdFusion (2025 <= 2025.14) | Critical | 10.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130526) (authoritative) |
 
 
 ## By product
@@ -505,3 +517,13 @@ Affected products:
 - InDesign (LTS) (<= 20.5.5)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-121303
+
+## CVE-2026-130526
+
+Adobe released a priority 2 security update for ColdFusion addressing multiple critical vulnerabilities, including XXE (CVE-2026-130526), code injection, and reflected XSS. These vulnerabilities allow for arbitrary code execution, privilege escalation, and security feature bypasses. Adobe states there is no evidence of active exploitation in the wild at the time of publication. Organizations are advised to update to ColdFusion 2025.15 or 2023.27 and follow the provided lockdown guides.
+
+Affected products:
+- ColdFusion (2025 <= 2025.14)
+- ColdFusion (2023 <= 2023.26)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130526
