@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b9a5d84f-e1b2-5b74-af02-988d366328f8",
+  "id": "bundle--a972de58-dd82-5b58-9a1e-7387229bf2a5",
   "objects": [
     {
       "type": "attack-pattern",
@@ -61347,7 +61347,7 @@
       "id": "relationship--7d1ab46b-7ff9-5bd9-b4b9-77ede08f3c4d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T19:06:57.000Z",
-      "modified": "2026-12-09T16:02:12.000Z",
+      "modified": "2026-12-09T18:34:18.000Z",
       "relationship_type": "uses",
       "source_ref": "report--dd28559e-34d6-5e2b-83de-481e68f4e401",
       "target_ref": "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653"
@@ -75460,7 +75460,7 @@
       "id": "relationship--9fefcba2-672b-5f34-bee3-1ad22e5f613f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T19:06:57.000Z",
-      "modified": "2026-12-09T16:02:12.000Z",
+      "modified": "2026-12-09T18:34:18.000Z",
       "relationship_type": "uses",
       "source_ref": "report--dd28559e-34d6-5e2b-83de-481e68f4e401",
       "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
@@ -293208,7 +293208,7 @@
       "id": "report--dd28559e-34d6-5e2b-83de-481e68f4e401",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T19:06:57.000Z",
-      "modified": "2026-12-09T16:02:12.000Z",
+      "modified": "2026-12-09T18:34:18.000Z",
       "name": "m2crypto: TLS RSA key exchange decryption flaw (CVE-2023-50781)",
       "description": "## Overview\n\nA flaw in the m2crypto library (CVE-2023-50781) impacts TLS servers that utilize RSA key exchanges. An attacker can perform cryptanalytic attacks on intercepted TLS traffic to decrypt the data, potentially leading to the exposure of confidential or sensitive information. The issue carries a CVSS base score of 7.5.\n\n## Impact\n\nSuccessful exploitation allows a remote attacker to decrypt captured messages in TLS servers that use RSA key exchanges. This exposes encrypted traffic, which may include sensitive data, credentials, or session tokens.\n\n## Recommendation\n\n- Inventory all applications and services utilizing the m2crypto library.\n- Review vendor-specific advisories for Red Hat Enterprise Linux 6, 7, and Red Hat Update Infrastructure 4 to identify if patches or configuration mitigations are available.\n- Transition from RSA key exchange mechanisms to modern Forward Secrecy (FS) ciphers (e.g., ECDHE) in your TLS server configurations to mitigate the risk of retrospective decryption if an RSA private key is compromised or the exchange is vulnerable to specific cryptanalytic flaws.\n- Monitor network traffic for suspicious TLS negotiation patterns or unexpected increases in volume from untrusted sources targeting critical TLS-enabled services.",
       "published": "2026-11-26T19:06:57.000Z",
@@ -293244,15 +293244,19 @@
         {
           "source_name": "reference",
           "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5061"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5159"
         }
       ],
-      "confidence": 60,
+      "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-26-m2crypto-tls-decryption-cve-2023-50781",
       "x_craftedsignal_event_id": "brief-2026-11-26-m2crypto-tls-decryption-cve-2023-50781",
-      "x_craftedsignal_revision": 3,
+      "x_craftedsignal_revision": 4,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-m2crypto-tls-decryption-cve-2023-50781/",
-      "x_craftedsignal_activity_at": "2026-12-09T16:02:12.000Z",
-      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_activity_at": "2026-12-09T18:34:18.000Z",
+      "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"

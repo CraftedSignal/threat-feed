@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--f1a9245e-a243-5e50-9ad3-fbea6badaada",
+  "id": "bundle--755350bc-d843-5ccc-bf50-14366699d33d",
   "objects": [
     {
       "type": "attack-pattern",
@@ -16380,6 +16380,17 @@
       "relationship_type": "has",
       "source_ref": "software--2dd36d89-c7b4-5722-96c6-d0a24ac8eac0",
       "target_ref": "vulnerability--ce24e4bc-6015-5384-bf75-2769d89adae6"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5b993232-e254-5dc3-a841-7f279ed39412",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--82d1490f-5c91-56a8-a0f2-d16b8219690e",
+      "target_ref": "vulnerability--1b280936-0de1-5398-a75e-e7843d7438f6"
     },
     {
       "type": "relationship",
@@ -114016,6 +114027,54 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e1801324-fff9-5568-94c4-b30ebf51afee",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T18:33:01.000Z",
+      "modified": "2026-12-09T18:33:01.000Z",
+      "name": "OpenStack Ironic: Unauthenticated agent token disclosure (CVE-2026-122991)",
+      "description": "## Overview\nOpenStack Ironic is susceptible to an information disclosure vulnerability (CVE-2026-122991) that allows unauthenticated clients to obtain agent tokens via the /v1/lookup API endpoint. Unlike previously identified issues, this vulnerability is reliably exploitable without timing-based race conditions and affects deployments utilizing virtual media-based boot interfaces.\n\n## Impact\nSuccessful exploitation allows an unauthenticated attacker to obtain sensitive agent tokens. These tokens can lead to unauthorized access or session hijacking within the bare metal provisioning environment.\n\n## Recommendation\n- Inventory all OpenStack Ironic deployments to identify affected versions.\n- Upgrade Ironic immediately to one of the following fixed releases based on your current version branch: \n - For branches \u003e= 14.0.0 and \u003c 32.2.1, upgrade to 32.2.1 or later.\n - For branches \u003e= 33.0.0 and \u003c 35.2.1, upgrade to 35.2.1 or later.\n - For branches \u003e= 36.0.0 and \u003c 39.0.1, upgrade to 39.0.1 or later.",
+      "published": "2026-12-09T18:33:01.000Z",
+      "labels": [
+        "cve",
+        "openstack",
+        "vulnerability"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--82d1490f-5c91-56a8-a0f2-d16b8219690e",
+        "vulnerability--1b280936-0de1-5398-a75e-e7843d7438f6"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-ironic-lookup-token-cve-2026-122991",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-ironic-lookup-token-cve-2026-122991/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-122991"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/1054"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-ironic-lookup-token-cve-2026-122991",
+      "x_craftedsignal_event_id": "brief-2026-12-09-ironic-lookup-token-cve-2026-122991",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ironic-lookup-token-cve-2026-122991/",
+      "x_craftedsignal_activity_at": "2026-12-09T18:33:01.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e1972a68-137b-5d7c-b1c9-2a8cf8a8d6f9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-08T08:12:04.000Z",
@@ -131028,6 +131087,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--82d1490f-5c91-56a8-a0f2-d16b8219690e",
+      "name": "Ironic (\u003e=14.0.0 \u003c32.2.1, \u003e=33.0.0 \u003c35.2.1, \u003e=36.0.0 \u003c39.0.1)",
+      "vendor": "OpenStack"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--8322fa8b-23b1-50f2-8b59-5ed5598acc1b",
       "name": "Apache Camel (\u003e= 4.19.0, \u003c 4.22.3)",
       "vendor": "Apache Software Foundation"
@@ -142804,6 +142870,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-134145",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134145"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--1b280936-0de1-5398-a75e-e7843d7438f6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-122991",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-122991",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122991"
         }
       ]
     },

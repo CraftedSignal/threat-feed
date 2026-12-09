@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--91bce8a7-4755-5f45-a978-33d305f52e1a",
+  "id": "bundle--0c7c4cac-7ed2-5994-892c-d0540cf66f4a",
   "objects": [
     {
       "type": "attack-pattern",
@@ -49959,6 +49959,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--5b993232-e254-5dc3-a841-7f279ed39412",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--82d1490f-5c91-56a8-a0f2-d16b8219690e",
+      "target_ref": "vulnerability--1b280936-0de1-5398-a75e-e7843d7438f6"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5b9b0f11-f1e2-58c5-b28b-30e05998b440",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -66638,7 +66649,7 @@
       "id": "relationship--7d1ab46b-7ff9-5bd9-b4b9-77ede08f3c4d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T19:06:57.000Z",
-      "modified": "2026-12-09T16:02:12.000Z",
+      "modified": "2026-12-09T18:34:18.000Z",
       "relationship_type": "uses",
       "source_ref": "report--dd28559e-34d6-5e2b-83de-481e68f4e401",
       "target_ref": "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653"
@@ -83413,7 +83424,7 @@
       "id": "relationship--9fefcba2-672b-5f34-bee3-1ad22e5f613f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T19:06:57.000Z",
-      "modified": "2026-12-09T16:02:12.000Z",
+      "modified": "2026-12-09T18:34:18.000Z",
       "relationship_type": "uses",
       "source_ref": "report--dd28559e-34d6-5e2b-83de-481e68f4e401",
       "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
@@ -342971,7 +342982,7 @@
       "id": "report--dd28559e-34d6-5e2b-83de-481e68f4e401",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T19:06:57.000Z",
-      "modified": "2026-12-09T16:02:12.000Z",
+      "modified": "2026-12-09T18:34:18.000Z",
       "name": "m2crypto: TLS RSA key exchange decryption flaw (CVE-2023-50781)",
       "description": "## Overview\n\nA flaw in the m2crypto library (CVE-2023-50781) impacts TLS servers that utilize RSA key exchanges. An attacker can perform cryptanalytic attacks on intercepted TLS traffic to decrypt the data, potentially leading to the exposure of confidential or sensitive information. The issue carries a CVSS base score of 7.5.\n\n## Impact\n\nSuccessful exploitation allows a remote attacker to decrypt captured messages in TLS servers that use RSA key exchanges. This exposes encrypted traffic, which may include sensitive data, credentials, or session tokens.\n\n## Recommendation\n\n- Inventory all applications and services utilizing the m2crypto library.\n- Review vendor-specific advisories for Red Hat Enterprise Linux 6, 7, and Red Hat Update Infrastructure 4 to identify if patches or configuration mitigations are available.\n- Transition from RSA key exchange mechanisms to modern Forward Secrecy (FS) ciphers (e.g., ECDHE) in your TLS server configurations to mitigate the risk of retrospective decryption if an RSA private key is compromised or the exchange is vulnerable to specific cryptanalytic flaws.\n- Monitor network traffic for suspicious TLS negotiation patterns or unexpected increases in volume from untrusted sources targeting critical TLS-enabled services.",
       "published": "2026-11-26T19:06:57.000Z",
@@ -343007,15 +343018,19 @@
         {
           "source_name": "reference",
           "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5061"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5159"
         }
       ],
-      "confidence": 60,
+      "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-26-m2crypto-tls-decryption-cve-2023-50781",
       "x_craftedsignal_event_id": "brief-2026-11-26-m2crypto-tls-decryption-cve-2023-50781",
-      "x_craftedsignal_revision": 3,
+      "x_craftedsignal_revision": 4,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-m2crypto-tls-decryption-cve-2023-50781/",
-      "x_craftedsignal_activity_at": "2026-12-09T16:02:12.000Z",
-      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_activity_at": "2026-12-09T18:34:18.000Z",
+      "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -347243,6 +347258,54 @@
       "x_craftedsignal_revision": 1,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-hpe-airwave-disclosure-cve-2026-133977/",
       "x_craftedsignal_activity_at": "2026-11-26T20:15:07.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e1801324-fff9-5568-94c4-b30ebf51afee",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T18:33:01.000Z",
+      "modified": "2026-12-09T18:33:01.000Z",
+      "name": "OpenStack Ironic: Unauthenticated agent token disclosure (CVE-2026-122991)",
+      "description": "## Overview\nOpenStack Ironic is susceptible to an information disclosure vulnerability (CVE-2026-122991) that allows unauthenticated clients to obtain agent tokens via the /v1/lookup API endpoint. Unlike previously identified issues, this vulnerability is reliably exploitable without timing-based race conditions and affects deployments utilizing virtual media-based boot interfaces.\n\n## Impact\nSuccessful exploitation allows an unauthenticated attacker to obtain sensitive agent tokens. These tokens can lead to unauthorized access or session hijacking within the bare metal provisioning environment.\n\n## Recommendation\n- Inventory all OpenStack Ironic deployments to identify affected versions.\n- Upgrade Ironic immediately to one of the following fixed releases based on your current version branch: \n - For branches \u003e= 14.0.0 and \u003c 32.2.1, upgrade to 32.2.1 or later.\n - For branches \u003e= 33.0.0 and \u003c 35.2.1, upgrade to 35.2.1 or later.\n - For branches \u003e= 36.0.0 and \u003c 39.0.1, upgrade to 39.0.1 or later.",
+      "published": "2026-12-09T18:33:01.000Z",
+      "labels": [
+        "cve",
+        "openstack",
+        "vulnerability"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--82d1490f-5c91-56a8-a0f2-d16b8219690e",
+        "vulnerability--1b280936-0de1-5398-a75e-e7843d7438f6"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-ironic-lookup-token-cve-2026-122991",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-ironic-lookup-token-cve-2026-122991/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-122991"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/1054"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-ironic-lookup-token-cve-2026-122991",
+      "x_craftedsignal_event_id": "brief-2026-12-09-ironic-lookup-token-cve-2026-122991",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ironic-lookup-token-cve-2026-122991/",
+      "x_craftedsignal_activity_at": "2026-12-09T18:33:01.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -397187,6 +397250,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--82d1490f-5c91-56a8-a0f2-d16b8219690e",
+      "name": "Ironic (\u003e=14.0.0 \u003c32.2.1, \u003e=33.0.0 \u003c35.2.1, \u003e=36.0.0 \u003c39.0.1)",
+      "vendor": "OpenStack"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--82d89b1e-6342-55fe-9e5a-d8bfeca0262f",
       "name": "ag-psd (\u003c 31.0.0)"
     },
@@ -427771,6 +427841,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-110278",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110278"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--1b280936-0de1-5398-a75e-e7843d7438f6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-122991",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-122991",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122991"
         }
       ]
     },
