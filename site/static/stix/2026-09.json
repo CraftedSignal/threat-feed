@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--ec2d6401-01ae-555f-b5ad-7bdedef98b53",
+  "id": "bundle--99b8e491-41b3-5766-8363-cbd2f09b25e1",
   "objects": [
     {
       "type": "attack-pattern",
@@ -8125,17 +8125,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--22148178-8dc8-54d9-917d-19d2432a3608",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-10T09:05:31.000Z",
-      "modified": "2026-09-10T11:05:58.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--eedb01da-d9b2-592e-94c4-87cd7680f0a2",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--223e8a35-4d4a-5bca-9452-5ce958defa89",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -10046,17 +10035,6 @@
       "relationship_type": "uses",
       "source_ref": "report--ee2dbdcb-1ef8-5626-8293-d72c240ebc66",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--30848820-bc97-5fcc-b2e0-07b274a807b8",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-10T09:05:31.000Z",
-      "modified": "2026-09-10T11:05:58.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--eedb01da-d9b2-592e-94c4-87cd7680f0a2",
-      "target_ref": "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c"
     },
     {
       "type": "relationship",
@@ -14336,17 +14314,6 @@
       "relationship_type": "uses",
       "source_ref": "report--6d234877-5f29-5f2b-9c6c-6ec9a694fcc6",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--563083a3-df2d-59e8-b9cf-8483b6a802ad",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--b4eaf77c-667e-5a21-a2a8-0dd3405cd2aa",
-      "target_ref": "vulnerability--f5f3f57e-afe0-5d0e-bb10-afabeb1adafb"
     },
     {
       "type": "relationship",
@@ -79585,57 +79552,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--eedb01da-d9b2-592e-94c4-87cd7680f0a2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-10T09:05:31.000Z",
-      "modified": "2026-09-10T11:05:58.000Z",
-      "name": "SQL Injection in Armiya Information Technologies Access Control System",
-      "description": "## Overview\n\nCVE-2026-7188 describes a critical SQL injection vulnerability identified in the Armiya Information Technologies Ltd. Co. Access Control System. The flaw exists due to improper neutralization of special elements used in SQL commands within the application, allowing an unauthenticated remote attacker to inject and execute arbitrary SQL queries against the underlying database. This vulnerability affects all versions of the Access Control System prior to version 2. Given the nature of the application, successful exploitation could lead to full unauthorized access to sensitive security logs, user credentials, and database contents, potentially resulting in a total compromise of the affected security infrastructure.\n\n## Impact\n\nSuccessful exploitation of this vulnerability allows unauthenticated attackers to manipulate the backend database. This can result in unauthorized data exfiltration, modification of access logs, bypass of authentication mechanisms, or full system compromise. Organizations relying on this access control platform are at high risk of data breach and loss of physical security oversight.\n\n## Recommendation\n\nPrioritize the immediate upgrade of all Armiya Information Technologies Access Control System instances to version 2 or later to remediate CVE-2026-7188. Ensure web application logs are monitored for unusual HTTP requests containing SQL syntax, particularly those directed at common entry points for the Access Control System, to detect potential exploitation attempts.\n",
-      "published": "2026-09-10T09:05:31.000Z",
-      "labels": [
-        "cve",
-        "sql-injection",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--b4eaf77c-667e-5a21-a2a8-0dd3405cd2aa",
-        "vulnerability--f5f3f57e-afe0-5d0e-bb10-afabeb1adafb"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-10-cve-2026-7188",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-7188/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-7188"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-8323"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-09-10-cve-2026-7188",
-      "x_craftedsignal_event_id": "brief-2026-09-10-cve-2026-7188",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-7188/",
-      "x_craftedsignal_activity_at": "2026-09-10T11:05:58.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--eee79d3b-f0a9-5371-8bdb-ddc0081b7e48",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-16T19:51:47.000Z",
@@ -88983,12 +88899,6 @@
       "id": "software--b4b3f930-2a90-51fb-b155-7679252c382a",
       "name": "Site Import (\u003c= 1.12.1)",
       "vendor": "WebPros"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--b4eaf77c-667e-5a21-a2a8-0dd3405cd2aa",
-      "name": "Access Control System (\u003c 2)"
     },
     {
       "type": "software",
@@ -106047,22 +105957,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-57440",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-57440"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--f5f3f57e-afe0-5d0e-bb10-afabeb1adafb",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-7188",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-7188",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-7188"
         }
       ]
     },
