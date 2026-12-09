@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-adobe-security-updates
 event_id: brief-2026-12-adobe-security-updates
-revision: 13
-activity_at: "2026-12-09T14:20:35Z"
+revision: 14
+activity_at: "2026-12-09T14:31:59Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:29:15Z"
@@ -150,11 +150,25 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141165
+  - revision: 14
+    at: "2026-12-09T14:31:59Z"
+    checksum: sha256:f28064127165e398ee3b009529d3ca1ca20a4e42bcfa1f49ab6df96bfceb6903
+    summary: added CVE-2026-121274, CVE-2026-138017
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-121274
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-138017
 title: Adobe Security Updates - December 2026
 slug: 2026-12-adobe-security-updates
 description: Roundup of Adobe security advisories published in December 2026.
 date: "2026-12-01T19:27:09Z"
-lastmod: "2026-12-09T14:16:58Z"
+lastmod: "2026-12-09T14:31:31Z"
 type: threat
 types:
   - threat
@@ -189,6 +203,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-09T14:16:56.103571616Z
+  CVE-2026-121274:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T12:31:51.830831254Z
   CVE-2026-121303:
     status: verified
     source: nvd
@@ -261,6 +279,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-09T12:31:57.917636885Z
+  CVE-2026-138017:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T14:31:31.550017235Z
   CVE-2026-141165:
     status: verified
     source: cve_program
@@ -342,6 +364,13 @@ cves:
   - id: CVE-2026-141165
     product: Dreamweaver (<= 21.8.2)
     kev_status: "false"
+  - id: CVE-2026-121274
+    product: Adobe Experience Manager Forms (6.5)
+    cvss: 7.4
+    kev_status: "false"
+  - id: CVE-2026-138017
+    cvss: 8.6
+    kev_status: "false"
   - id: CVE-2026-125726
     kev_status: unknown
   - id: CVE-2026-130530
@@ -357,22 +386,8 @@ cves:
   - id: CVE-2026-141501
     kev_status: unknown
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-141165
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-138017
 updates:
-  - at: "2026-12-08T20:32:24Z"
-    level: L2
-    summary: added CVE-2026-141500
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-141500
-  - at: "2026-12-08T23:11:58Z"
-    level: L2
-    summary: added CVE-2026-130532
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-130532
   - at: "2026-12-09T02:06:12Z"
     level: L2
     summary: added CVE-2026-121303, CVE-2026-130526
@@ -388,11 +403,19 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141165
+  - at: "2026-12-09T14:31:28Z"
+    level: L2
+    summary: added CVE-2026-121274, CVE-2026-138017
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-121274
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-138017
 ---
 
 ## Overview
 
-This roundup covers 15 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 10.0. None are reported as actively exploited at the time of release. The issues affect After Effects, Campaign Classic, ColdFusion, Connect, Dreamweaver, Experience Manager, InCopy, InDesign.
+This roundup covers 16 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 10.0. None are reported as actively exploited at the time of release. The issues affect Adobe Experience Manager Forms, After Effects, Campaign Classic, ColdFusion, Connect, Dreamweaver, Experience Manager, InCopy, InDesign.
 
 ## Summary
 
@@ -413,6 +436,7 @@ This roundup covers 15 Adobe security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-121303](#cve-2026-121303) | InDesign (<= 22.0) | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121303) (authoritative) |
 | [CVE-2026-130526](#cve-2026-130526) | ColdFusion (2025 <= 2025.14) | Critical | 10.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130526) (authoritative) |
 | [CVE-2026-141165](#cve-2026-141165) | Dreamweaver (<= 21.8.2) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141165) (authoritative) |
+| [CVE-2026-121274](#cve-2026-121274) | Adobe Experience Manager Forms (6.5) | High | 7.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121274) (authoritative) |
 
 
 ## By product
@@ -565,3 +589,13 @@ Affected products:
 - Dreamweaver (<= 21.8.2)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141165
+
+## CVE-2026-121274
+
+Adobe released security bulletin APSB26-106 addressing multiple critical and high-severity vulnerabilities in Adobe Experience Manager Forms 6.5 and 6.5 LTS JEE versions. The vulnerabilities include SSRF, deserialization of untrusted data, XXE, CSRF, stored XSS, and broken authentication, which could lead to arbitrary code execution, privilege escalation, and security feature bypasses. Adobe states they are not aware of any exploitation in the wild at the time of the release.
+
+Affected products:
+- Adobe Experience Manager Forms (6.5)
+- Adobe Experience Manager Forms 6.5 LTS (JEE)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-121274
