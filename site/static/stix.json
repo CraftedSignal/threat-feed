@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--06b4e326-fc3d-5ae6-9128-e28d4847ce5e",
+  "id": "bundle--f1c6adc1-970a-512c-ac4b-114e91c19c0c",
   "objects": [
     {
       "type": "attack-pattern",
@@ -37007,6 +37007,17 @@
       "relationship_type": "uses",
       "source_ref": "report--29aa8042-1619-5dcc-a983-b74bb1d5b32d",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--40d7e0c1-c6d3-57f2-833d-812cb28e8879",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f50fb3f1-d826-53f9-8674-2477b584daeb",
+      "target_ref": "vulnerability--41c8b3a8-64df-5c07-90ba-71d54788da97"
     },
     {
       "type": "relationship",
@@ -253082,6 +253093,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--7ffa8ee8-5bfd-5de9-9150-f3a6dd0d4af5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T15:07:26.000Z",
+      "modified": "2026-12-09T15:07:26.000Z",
+      "name": "Dell Secure Connect Gateway: Download of code without integrity check (CVE-2026-81233)",
+      "description": "## Overview\n\nDell Secure Connect Gateway - Virtual Edition, in versions prior to 5.36.00.16, contains a 'Download of Code Without Integrity Check' vulnerability.\n\n## Impact\n\nAn unauthenticated local attacker could potentially exploit this vulnerability, leading to session theft and unauthorized access. The CVSS v3.1 base score is 7.7 (AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N).\n\n## Recommendation\n\nIdentify and inventory all instances of Dell Secure Connect Gateway - Virtual Edition within the environment. Consult official vendor security guidance for remediation steps, as the available source does not explicitly specify a fixed release.",
+      "published": "2026-12-09T15:07:26.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f50fb3f1-d826-53f9-8674-2477b584daeb",
+        "vulnerability--41c8b3a8-64df-5c07-90ba-71d54788da97"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-dell-secure-connect-gateway-cve-2026-81233",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-dell-secure-connect-gateway-cve-2026-81233/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81233"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81233"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-dell-secure-connect-gateway-cve-2026-81233",
+      "x_craftedsignal_event_id": "brief-2026-12-09-dell-secure-connect-gateway-cve-2026-81233",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-dell-secure-connect-gateway-cve-2026-81233/",
+      "x_craftedsignal_activity_at": "2026-12-09T15:07:26.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.7,
+      "x_craftedsignal_epss_max": 0.00142,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--80133e23-a4b1-5d0d-a132-6d882f101035",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T15:20:30.000Z",
@@ -444934,6 +444990,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-124536",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124536"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--41c8b3a8-64df-5c07-90ba-71d54788da97",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-81233",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-81233",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81233"
         }
       ]
     },
