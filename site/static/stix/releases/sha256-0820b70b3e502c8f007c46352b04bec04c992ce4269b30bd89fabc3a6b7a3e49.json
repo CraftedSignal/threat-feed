@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b7641f30-a8f4-5e59-9f4e-dca406c78711",
+  "id": "bundle--2c51c5c2-06f2-5bcb-8a8a-dd99dd7cda88",
   "objects": [
     {
       "type": "attack-pattern",
@@ -14239,6 +14239,17 @@
       "relationship_type": "has",
       "source_ref": "software--5d4ad528-a7fe-5c66-b205-3e7f7dc237f1",
       "target_ref": "vulnerability--6555cda0-32d9-5cc1-9fde-a8d62fdf7fb1"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1236ed0f-fe6e-5158-a321-9b8ac3942915",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5ce99948-d10f-52e3-854f-0d2e262e15ed",
+      "target_ref": "vulnerability--b6a7d32f-434a-5d6e-8355-d2336a66a5c1"
     },
     {
       "type": "relationship",
@@ -34879,6 +34890,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3b7ed9a4-df30-5885-82ab-b8b0cf1b411a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T22:27:04.000Z",
+      "modified": "2026-12-09T22:27:04.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--51f1b5c2-e20e-51bc-9f38-35678cee50ae",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--3b8e06a3-46da-57e1-b0ab-af9223721295",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -38582,6 +38604,17 @@
       "relationship_type": "has",
       "source_ref": "software--1acc7c60-624b-514b-a71b-90e1f0cc542f",
       "target_ref": "vulnerability--04a10b1f-cadc-5e3e-b820-7589c651caaa"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--42beb9af-aea6-55db-b36f-9bc2c8b49016",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--1ef63010-d085-5d7c-8ed6-302f5d7e3e23",
+      "target_ref": "vulnerability--3a472bc0-f339-5d5b-b006-137ee8e10d9e"
     },
     {
       "type": "relationship",
@@ -45417,6 +45450,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--50fa9856-8ecf-56ec-8eb5-4ff5b4b59ca7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5ce99948-d10f-52e3-854f-0d2e262e15ed",
+      "target_ref": "vulnerability--8054d232-b5e5-50ee-a3e4-1972325ecd60"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--51003ace-d7ed-57f6-9d9f-25ef49d48f1d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -49604,6 +49648,17 @@
       "relationship_type": "has",
       "source_ref": "software--7ed98eff-ae54-5d02-af15-21815eb5423e",
       "target_ref": "vulnerability--a2f094a2-e9d0-5d27-aa19-688dbd167a43"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--592e800a-29df-5aca-a68e-188d73e81626",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T22:27:33.000Z",
+      "modified": "2026-12-09T22:27:33.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--3fb4db9f-1900-53b4-9d9d-a06c597cf9a9",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -104164,6 +104219,17 @@
       "relationship_type": "has",
       "source_ref": "software--17c5c5d1-81e6-520e-9454-3b119c02910f",
       "target_ref": "vulnerability--7f06cde6-b7a8-5175-9c84-da6da51e38d4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c4a041f7-e859-529a-9c61-bbb1329d4c52",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2fbd28bb-3f80-5962-ac36-52f9e24d7545",
+      "target_ref": "vulnerability--f6e6b7f0-e39e-5eef-8622-1d8384aa8a3c"
     },
     {
       "type": "relationship",
@@ -194405,6 +194471,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--3fb4db9f-1900-53b4-9d9d-a06c597cf9a9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T22:27:33.000Z",
+      "modified": "2026-12-09T22:27:33.000Z",
+      "name": "NGINX Gateway Fabric Control Plane Namespace Boundary Bypass (CVE-2026-144316)",
+      "description": "## Overview\nNGINX Gateway Fabric applies tenant-supplied deployment patches using the control plane's permissions without enforcing the Gateway namespace boundary. An authenticated attacker who has permission to create Gateway and NginxProxy resources in their own namespace can create or modify workloads in arbitrary namespaces.\n\n## Impact\nAn authenticated attacker may run a workload under the control plane's ServiceAccount. In a default installation, this may allow the attacker to read Secrets across the cluster, modify workloads, or disrupt services. Workloads created by an attacker may persist after the original Gateway and NginxProxy configuration is deleted.\n\n## Recommendation\n- Restrict access to Gateway and NginxProxy resources.\n- Set nginxGateway.watchNamespaces to implement strict namespace isolation for the ClusterRole object.\n- Block patches with an admission policy.",
+      "published": "2026-12-09T22:27:33.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--5ce99948-d10f-52e3-854f-0d2e262e15ed",
+        "vulnerability--8054d232-b5e5-50ee-a3e4-1972325ecd60"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-nginx-gateway-fabric-cve-2026-144316",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-nginx-gateway-fabric-cve-2026-144316/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144316"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144316"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-nginx-gateway-fabric-cve-2026-144316",
+      "x_craftedsignal_event_id": "brief-2026-12-09-nginx-gateway-fabric-cve-2026-144316",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-nginx-gateway-fabric-cve-2026-144316/",
+      "x_craftedsignal_activity_at": "2026-12-09T22:27:33.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--3fd672fb-e5d4-51f8-b1c5-97d884135160",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:37:08.000Z",
@@ -214187,6 +214297,55 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--51f1b5c2-e20e-51bc-9f38-35678cee50ae",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T22:27:04.000Z",
+      "modified": "2026-12-09T22:27:04.000Z",
+      "name": "NGINX Gateway Fabric: Configuration injection and remote code execution (CVE-2026-133570)",
+      "description": "## Overview\nA vulnerability in NGINX Gateway Fabric allows an authenticated attacker with permissions to create HTTPRoute resources in a namespace accepted by a shared Gateway to inject arbitrary NGINX directives into the data-plane configuration. This issue arises because the system fails to perform path validation on internal route names derived from request-mirror backend references. The vulnerability can manifest even if the HTTPRoute is rejected or if the mirror backend fails to resolve.\n\n## Impact\nSuccessful exploitation allows an attacker to execute code with the privileges of the NGINX proxy process on the data plane. This enables the attacker to modify proxy configurations, read sensitive information including TLS private keys accessible to the proxy, or disrupt traffic.\n\n## Recommendation\n- Upgrade NGINX Gateway Fabric to version 2.9.2 or later.\n- Implement Kubernetes Role-based Access Control (RBAC) to strictly limit which users or workloads can create or modify HTTPRoute resources.\n- Restrict the namespaces allowed by allowedRoutes and allowedListeners configurations; avoid using 'All'.\n- Utilize a validating admission policy or webhook to reject HTTPRoute creation and update requests where the RequestMirror filter backend name is not a valid DNS-1123 label. Ensure the check validates the parsed field value, not the raw YAML.\n- Audit existing HTTPRoute objects in the environment to check for malicious or unexpected request-mirror backend names.\n- Monitor the NGINX data plane for unexpected files, unauthorized changes in the configuration tree, or modifications to the NGINX Agent state directory.\n- Correlate configuration-update failures with recent HTTPRoute changes or unexpected listeners to identify potential exploitation attempts.",
+      "published": "2026-12-09T22:27:04.000Z",
+      "labels": [
+        "attack.execution",
+        "attack.t1190"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1ef63010-d085-5d7c-8ed6-302f5d7e3e23",
+        "vulnerability--3a472bc0-f339-5d5b-b006-137ee8e10d9e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-nginx-gateway-fabric-rce-cve-2026-133570",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-nginx-gateway-fabric-rce-cve-2026-133570/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-133570"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133570"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-nginx-gateway-fabric-rce-cve-2026-133570",
+      "x_craftedsignal_event_id": "brief-2026-12-09-nginx-gateway-fabric-rce-cve-2026-133570",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-nginx-gateway-fabric-rce-cve-2026-133570/",
+      "x_craftedsignal_activity_at": "2026-12-09T22:27:04.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--51f5a113-620f-5484-b331-f390ddb113c7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-08T10:05:54.000Z",
@@ -227228,6 +227387,53 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5f671948-bbe3-5d6f-84e1-550858fb679c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T22:26:51.000Z",
+      "modified": "2026-12-09T22:26:51.000Z",
+      "name": "F5 NGINX Gateway Fabric: Control plane impersonation vulnerability (CVE-2026-129557)",
+      "description": "## Overview\nA vulnerability in NGINX Gateway Fabric allows an authenticated attacker with administrative permissions in their own namespace and permission to create a Gateway there to impersonate the NGINX Agent for a Gateway in another namespace. This control plane issue allows unauthorized access to the affected Gateway’s generated NGINX configuration, including listener TLS private keys, via the gRPC API. Attackers may also modify or clear the NGINX configuration.\n\n## Attack Chain\nAn authenticated attacker with administrative permissions in their own namespace and permission to create a Gateway there uses the control plane's gRPC API to impersonate the NGINX Agent for a Gateway located in another namespace.\n\n## Impact\nThe attacker can retrieve sensitive information, including TLS private keys, and modify or clear the affected Gateway’s NGINX configuration, which disrupts traffic through that Gateway. The impact is limited to the managed NGINX data plane; the NGF controller itself is not impacted.\n\n## Recommendation\n- Use Kubernetes NetworkPolicy or equivalent controls to allow only namespaces that host Gateways to reach the control plane’s agent gRPC port.\n- Restrict access to the data-plane metrics port (default 9113) to authorized monitoring workloads.\n- Limit read access to Secrets in Gateway namespaces to trusted users and workloads that need it.\n- Regarding affected versions, the source lists NGINX Gateway Fabric 2.0.0 through less than 2.9.2 as affected, while 1.5.1 is unaffected; applicability of this version data requires verification against current vendor guidance.",
+      "published": "2026-12-09T22:26:51.000Z",
+      "labels": [
+        "cve-2026-129557"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--5ce99948-d10f-52e3-854f-0d2e262e15ed",
+        "vulnerability--b6a7d32f-434a-5d6e-8355-d2336a66a5c1"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-nginx-gateway-fabric-cve-2026-129557",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-nginx-gateway-fabric-cve-2026-129557/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-129557"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129557"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-nginx-gateway-fabric-cve-2026-129557",
+      "x_craftedsignal_event_id": "brief-2026-12-09-nginx-gateway-fabric-cve-2026-129557",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-nginx-gateway-fabric-cve-2026-129557/",
+      "x_craftedsignal_activity_at": "2026-12-09T22:26:51.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -296372,6 +296578,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a5844ca5-3262-53b4-b45f-52b85c8d8228",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T22:27:50.000Z",
+      "modified": "2026-12-09T22:27:50.000Z",
+      "name": "l3montree-dev DevGuard: Path traversal and Zip Slip in in-toto link upload (CVE-2026-63480)",
+      "description": "## Overview\n\nDevGuard versions prior to 1.8.0 contain a path traversal vulnerability in the in-toto link upload endpoint. The application accepts an attacker-controlled filename without sanitization and subsequently uses it during directory creation to write signed payloads to the filesystem. This flaw allows an authenticated project member to submit traversal components via POST /api/v1/organizations/{org}/projects/{project}/assets/{asset}/in-toto/. Exploitation occurs when supply-chain verification processes the link, either synchronously upon creation or via the GET /api/v1/verify-supply-chain/ endpoint. The vulnerability additionally creates a Zip Slip risk by incorporating the unsanitized filename into downloaded ZIP entries, potentially affecting consumers of the link data.\n\n## Impact\n\nAn authenticated project member can write bytes to arbitrary paths where the DevGuard process has write permissions. This could lead to unauthorized file overwriting or the placement of malicious files within the environment.\n\n## Recommendation\n\nUpgrade DevGuard to version 1.8.0 or later to remediate the vulnerability.",
+      "published": "2026-12-09T22:27:50.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2fbd28bb-3f80-5962-ac36-52f9e24d7545",
+        "vulnerability--f6e6b7f0-e39e-5eef-8622-1d8384aa8a3c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-devguard-path-traversal-cve-2026-63480",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-devguard-path-traversal-cve-2026-63480/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-63480"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63480"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-devguard-path-traversal-cve-2026-63480",
+      "x_craftedsignal_event_id": "brief-2026-12-09-devguard-path-traversal-cve-2026-63480",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-devguard-path-traversal-cve-2026-63480/",
+      "x_craftedsignal_activity_at": "2026-12-09T22:27:50.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -389269,6 +389519,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--1ef63010-d085-5d7c-8ed6-302f5d7e3e23",
+      "name": "NGINX Gateway Fabric (2.0.0 - \u003c 2.9.2)",
+      "vendor": "F5"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--1efac9d0-baf3-5cdc-8b90-435a658da69a",
       "name": "ZanProxy (5.0.0, 5.1.0)",
       "vendor": "Youzan"
@@ -391717,6 +391974,13 @@
       "id": "software--2fb3c71f-c3cb-5a64-9c7e-b8641046d917",
       "name": "mall-swarm (\u003c= 1.0.3)",
       "vendor": "macrozheng"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--2fbd28bb-3f80-5962-ac36-52f9e24d7545",
+      "name": "DevGuard (\u003c 1.8.0)",
+      "vendor": "l3montree-dev"
     },
     {
       "type": "software",
@@ -398651,6 +398915,13 @@
       "id": "software--5cd6182a-52a0-5957-b327-0d586e6635b8",
       "name": "TeamCity (\u003c 2026.1.4)",
       "vendor": "JetBrains"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--5ce99948-d10f-52e3-854f-0d2e262e15ed",
+      "name": "NGINX Gateway Fabric",
+      "vendor": "F5"
     },
     {
       "type": "software",
@@ -449044,6 +449315,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--3a472bc0-f339-5d5b-b006-137ee8e10d9e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-133570",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-133570",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133570"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--3a4a3bd3-81dd-50bf-8bdf-48e5165f6398",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -479188,6 +479475,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--8054d232-b5e5-50ee-a3e4-1972325ecd60",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-144316",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-144316",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144316"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--805dc00d-cc0e-5d8f-a9fc-ddd3bba43d76",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -503710,6 +504013,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-97037",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97037"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--b6a7d32f-434a-5d6e-8355-d2336a66a5c1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-129557",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-129557",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129557"
         }
       ]
     },
@@ -532366,6 +532685,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-129254",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129254"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f6e6b7f0-e39e-5eef-8622-1d8384aa8a3c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-63480",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-63480",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63480"
         }
       ]
     },
