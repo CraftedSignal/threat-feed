@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--ab35702f-e494-549a-af8b-5eae093a2140",
+  "id": "bundle--39c3103a-0db9-5f48-8f86-fd53648253a7",
   "objects": [
     {
       "type": "attack-pattern",
@@ -90939,7 +90939,7 @@
       "id": "report--a0c60078-52ce-57f6-9ef5-6447642b0258",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T14:19:36.000Z",
-      "modified": "2026-12-03T14:19:36.000Z",
+      "modified": "2026-12-09T13:39:42.000Z",
       "name": "Apache Camel: LRA component authentication bypass (CVE-2026-109128)",
       "description": "## Overview\n\nA missing authentication vulnerability exists in the Apache Camel LRA (Long-Running Action) component. In affected versions, participant callback endpoints - used by the LRA coordinator to compensate or complete actions - do not verify the identity of the caller. Consequently, an unauthenticated attacker with network access to these endpoints can directly trigger registered compensation or completion business logic without involving the LRA coordinator.\n\n## Impact\n\nSuccessful exploitation allows an unauthenticated, remote attacker to manipulate the state of long-running business processes. This can drive the participant's business logic independently of the LRA coordinator, potentially causing unauthorized state transitions or financial discrepancies in workflows relying on LRA.\n\n## Recommendation\n\n- Upgrade to the following versions to apply the fix:\n - For the 4.0.x branch: Upgrade to 4.18.6 or later.\n - For the 4.19.x branch: Upgrade to 4.22.2 or later.\n - For the 4.23.x branch: Upgrade to 4.24.0 or later.\n- After upgrading, enable cryptographic verification by setting the 'camel.lra.callbackSecret' option. This option is not enabled by default. If the secret is not configured, the application will log a startup warning, and callback endpoints must remain isolated from public access and reachable only by the authorized LRA coordinator.",
       "published": "2026-12-03T14:19:36.000Z",
@@ -90963,20 +90963,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109128"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=7B7013EC-5230-5387-A489-DF6FF916D055\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-03-apache-camel-lra-auth-bypass-cve-2026-109128",
       "x_craftedsignal_event_id": "brief-2026-12-03-apache-camel-lra-auth-bypass-cve-2026-109128",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-camel-lra-auth-bypass-cve-2026-109128/",
-      "x_craftedsignal_activity_at": "2026-12-03T14:19:36.000Z",
+      "x_craftedsignal_activity_at": "2026-12-09T13:39:42.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00744,
       "x_craftedsignal_kev_status": "false"
     },
     {
