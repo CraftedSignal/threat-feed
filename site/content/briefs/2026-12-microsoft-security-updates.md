@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 119
-activity_at: "2026-12-09T10:50:44Z"
+revision: 120
+activity_at: "2026-12-09T11:12:24Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -1680,11 +1680,24 @@ revision_history:
       - updates
     source_urls:
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124204
+  - revision: 120
+    at: "2026-12-09T11:12:24Z"
+    checksum: sha256:41525078fa4b965554be5de84d4af93072894f0aa284ebfa30191d6b7b442666
+    summary: added CVE-2026-132583
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132583
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-09T10:47:46Z"
+lastmod: "2026-12-09T11:10:21Z"
 type: threat
 types:
   - threat
@@ -3862,6 +3875,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-09T05:33:15.498661172Z
+  CVE-2026-126527:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T11:03:00.619188218Z
   CVE-2026-126528:
     status: verified
     source: cve_program
@@ -5138,6 +5155,14 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-09T03:04:59.727132808Z
+  CVE-2026-132570:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T11:05:01.164706989Z
+  CVE-2026-132571:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T11:06:04.390522866Z
   CVE-2026-132572:
     status: verified
     source: cve_program
@@ -5150,6 +5175,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-09T03:05:00.294674478Z
+  CVE-2026-132576:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T11:08:23.720200566Z
   CVE-2026-132577:
     status: verified
     source: cve_program
@@ -5158,6 +5187,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-09T03:05:00.672017931Z
+  CVE-2026-132583:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T11:10:13.767290214Z
   CVE-2026-132584:
     status: verified
     source: cve_program
@@ -5254,6 +5287,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-09T05:32:08.372120196Z
+  CVE-2026-133372:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T10:59:40.157297104Z
   CVE-2026-133373:
     status: verified
     source: cve_program
@@ -11810,51 +11847,75 @@ cves:
     cvss: 5.5
     kev_status: "false"
   - id: CVE-2026-124204
+    product: Windows Hello
     cvss: 5.5
     kev_status: "false"
+  - id: CVE-2026-133372
+    product: SharePoint
+    cvss: 6.6
+    kev_status: "false"
+  - id: CVE-2026-126527
+    product: SharePoint
+    cvss: 6.5
+    kev_status: "false"
+  - id: CVE-2026-132570
+    product: Exchange Server
+    cvss: 6.5
+    kev_status: "false"
+  - id: CVE-2026-132571
+    product: Exchange Server
+    cvss: 5.9
+    kev_status: "false"
+  - id: CVE-2026-132576
+    product: Exchange Server
+    cvss: 6.5
+    kev_status: "false"
+  - id: CVE-2026-132583
+    cvss: 6.5
+    kev_status: "false"
 references:
-  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124204
+  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132583
 updates:
-  - at: "2026-12-09T10:41:18Z"
+  - at: "2026-12-09T11:03:08Z"
     level: L2
-    summary: added CVE-2026-124167
+    summary: added CVE-2026-126527
     sources:
       - msrc
     source_urls:
-      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124167
-  - at: "2026-12-09T10:42:41Z"
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126527
+  - at: "2026-12-09T11:05:09Z"
     level: L2
-    summary: added CVE-2026-124180
+    summary: added CVE-2026-132570
     sources:
       - msrc
     source_urls:
-      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124180
-  - at: "2026-12-09T10:44:59Z"
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132570
+  - at: "2026-12-09T11:06:12Z"
     level: L2
-    summary: added CVE-2026-124199
+    summary: added CVE-2026-132571
     sources:
       - msrc
     source_urls:
-      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124199
-  - at: "2026-12-09T10:45:59Z"
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132571
+  - at: "2026-12-09T11:08:32Z"
     level: L2
-    summary: added CVE-2026-124201
+    summary: added CVE-2026-132576
     sources:
       - msrc
     source_urls:
-      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124201
-  - at: "2026-12-09T10:47:46Z"
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132576
+  - at: "2026-12-09T11:10:21Z"
     level: L2
-    summary: added CVE-2026-124204
+    summary: added CVE-2026-132583
     sources:
       - msrc
     source_urls:
-      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124204
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132583
 ---
 
 ## Overview
 
-This roundup covers 1269 Microsoft security vulnerabilities. CVSS base scores range from 2.1 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, .NET Framework, 365 Apps, 365 Copilot, ASP.NET Core, Active Directory, Active Directory Lightweight Directory Services, ActiveX Installer Service, Application Information Services, Application Virtualization, Authenticator, Azure API Management, Azure Arc-enabled SQL Server, Azure CLI, Azure Center for SAP Solutions, Azure CycleCloud, Azure Data Explorer plugin, Azure DevOps CLI, Azure DevOps Server, Azure Functions, Azure Kubernetes Service, Azure Portal, Azure SQL Database, Azure SQL Managed Instance, Azure Storage Library, Background Intelligent Transfer Service, Bluetooth Driver, BranchCache, CNG Key Isolation Service, Client Server Run-Time Subsystem, Color Management, Common Log File System Driver, Configuration Manager, Console Window Host, Content Delivery Manager, Copilot, CoreShell, DHCP Server, DWM Core Library, Defender for Identity, Desktop Window Manager, Diagnostic Policy Service, DirectX, Dynamics 365, Dynamics NAV, EAPHost Service, Encrypting File System, Entra Connect Sync, Excel, Exchange Online, Exchange Server, GitHub Copilot, Graphics Component, HTTP.sys, Host Guardian Service, Hyper-V, Identity Manager, Internet Explorer, Internet Information Services, Internet Messaging API, Intune, Local Security Authority, Local Security Authority Server, M365 Copilot, Microsoft Authentication Library, Microsoft Defender, Microsoft Graphics Component, Microsoft Management Infrastructure, Microsoft Office Excel, Microsoft QUIC, Mono, NuGet Client, Office, Office Access, Office Click-To-Run, Office Excel, Office Outlook, Office PowerPoint, Office Project, Office Publisher, Office SharePoint, Office Visio, Office Word, OneDrive, OneNote, Outlook, PowerPoint, PowerShell, PowerShellGet, Profile Data Roaming Service, Push Message Routing Service, PushToInstall Service, Quality Windows Audio/Video Experience, Remote Desktop, Remote Desktop Client, Remote Desktop Licensing Service, Remote Desktop Services, Routing and Remote Access Service, SQL Server, SQL Server ODBC Driver, Servicing Stack Updates, SharePoint, Skype for Business, SymCrypt, Teams, Teams SDK, Telnet Client, Trace Data Helper, User Experience Virtualization, UxTheme Library, Visual Studio, Visual Studio Code, Windows, Windows 10, Windows App Store, Windows AppX Deployment Service, Windows Assigned Access, Windows Audio Service, Windows Autopilot, Windows Bind Filter Driver, Windows Biometric Service, Windows Broadcast DVR User Service, Windows CD-ROM Driver, Windows CNG Key Isolation Service, Windows COM, Windows COM+ Event System Service, Windows Camera Frame Server, Windows Camera Frame Server Monitor, Windows Client for NFS, Windows Client/Server Runtime Subsystem, Windows Cloud Files Mini Filter Driver, Windows CloudStore, Windows Codecs Library, Windows Compatibility Inventory Service, Windows Compressed Folder, Windows Connect Now Service, Windows Connected Devices Platform Service, Windows Connected User Experiences and Telemetry, Windows Console Driver, Windows CoreShell, Windows Credential Manager, Windows Cryptographic Services, Windows DHCP Client, Windows DHCP Server, Windows DIAL Client, Windows DNS, Windows DNS Server, Windows DWM Core Library, Windows Defender Application Control, Windows Defender Firewall, Windows Defender Firewall Service, Windows Deployment Services, Windows Device Association Service, Windows Device Query Broker, Windows Diagnostic Execution Service, Windows Diagnostic Policy Service, Windows Distributed File System, Windows Distributed Transaction Coordinator, Windows EAPHost Service, Windows Encrypting File System, Windows Error Reporting, Windows Event Collector Service, Windows Event Logging Service, Windows Failover Cluster, Windows Fast FAT Driver, Windows Fax Compose Form, Windows Fax Service, Windows Fax and Scan Service, Windows File Server Resource Management Service, Windows Filtering Platform, Windows Frame Server Network Camera Source, Windows GDI, Windows GDI+, Windows Graphics Kernel, Windows Group Policy, Windows Group Policy Preference Client, Windows HID Telephony Driver, Windows HTTP Protocol Stack, Windows HTTP.sys, Windows Hello, Windows Host Guardian Service, Windows Hyper-V, Windows IP Routing Management Snapin, Windows Image Acquisition, Windows Imaging Component, Windows Input System, Windows Installer, Windows Isolation Session Service, Windows Kernel, Windows Kernel-Mode Drivers, Windows Link Layer Topology Discovery Protocol, Windows Local Security Authority Subsystem Service, Windows MIDI Service Module, Windows Management Instrumentation, Windows Maps, Windows Media, Windows Media Foundation, Windows Message Queuing, Windows Mobile Broadband, Windows Mobile Device Management, Windows Modern Device Management, Windows MultiPoint Services, Windows NFC Class Extension, Windows Narrator, Windows Network Connection Broker, Windows Network Connectivity Assistant Service, Windows Network File System, Windows Network Setup Service, Windows OLE, Windows Overlay Filter, Windows PCI Bus Driver, Windows Performance Counters, Windows Performance Logs and Alerts Service, Windows Point of Service, Windows Portable Device File System Driver, Windows Portable Device MTP Driver, Windows Print Spooler, Windows Print Spooler Components, Windows Private Character Editor, Windows Process State Manager, Windows Program Compatibility Assistant Service, Windows Projected File System, Windows Push Notification Core, Windows Push Notifications, Windows Remote Access API, Windows Remote Access Connection Manager, Windows Remote Assistance, Windows Remote Desktop, Windows Remote Desktop Services, Windows Remote POS Driver, Windows Remote Procedure Call, Windows Resource Manager, Windows Routing and Remote Access Service, Windows SMB, Windows SMB Client, Windows SMB Server, Windows SNMP Service, Windows Search Component, Windows Secure Kernel Mode, Windows Security Center, Windows Sensor Data Service, Windows Server, Windows Services and Controller App, Windows Shell, Windows Smart Card, Windows Standards-Based Storage Management Service, Windows Storage, Windows Storage Management Provider, Windows Storage Port Driver, Windows Storage Spaces Controller, Windows Storport Miniport Driver, Windows Subsystem for Linux, Windows TCP/IP, Windows Task Scheduler, Windows Telephony Service, Windows USB Driver, Windows USB Hub Driver, Windows USB Serial Driver, Windows Universal Disk Format File System Driver, Windows Universal Plug and Play, Windows Universal Plug and Play Device Host, Windows Update Stack, Windows User Manager Service, Windows User Profile Service, Windows Virtual Filtering Platform, Windows WLAN AutoConfig Service, Windows Web Platform Storage, Windows Web Threat Defense User Service, Windows Wi-Fi Driver, Windows WinHTTP, Windows Work Folder Service, Windows Work Folders, Windows Workstation Service, Windows iSCSI, Winlogon.
+This roundup covers 1275 Microsoft security vulnerabilities. CVSS base scores range from 2.1 to 10.0. 1 is listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, .NET Framework, 365 Apps, 365 Copilot, ASP.NET Core, Active Directory, Active Directory Lightweight Directory Services, ActiveX Installer Service, Application Information Services, Application Virtualization, Authenticator, Azure API Management, Azure Arc-enabled SQL Server, Azure CLI, Azure Center for SAP Solutions, Azure CycleCloud, Azure Data Explorer plugin, Azure DevOps CLI, Azure DevOps Server, Azure Functions, Azure Kubernetes Service, Azure Portal, Azure SQL Database, Azure SQL Managed Instance, Azure Storage Library, Background Intelligent Transfer Service, Bluetooth Driver, BranchCache, CNG Key Isolation Service, Client Server Run-Time Subsystem, Color Management, Common Log File System Driver, Configuration Manager, Console Window Host, Content Delivery Manager, Copilot, CoreShell, DHCP Server, DWM Core Library, Defender for Identity, Desktop Window Manager, Diagnostic Policy Service, DirectX, Dynamics 365, Dynamics NAV, EAPHost Service, Encrypting File System, Entra Connect Sync, Excel, Exchange Online, Exchange Server, GitHub Copilot, Graphics Component, HTTP.sys, Host Guardian Service, Hyper-V, Identity Manager, Internet Explorer, Internet Information Services, Internet Messaging API, Intune, Local Security Authority, Local Security Authority Server, M365 Copilot, Microsoft Authentication Library, Microsoft Defender, Microsoft Graphics Component, Microsoft Management Infrastructure, Microsoft Office Excel, Microsoft QUIC, Mono, NuGet Client, Office, Office Access, Office Click-To-Run, Office Excel, Office Outlook, Office PowerPoint, Office Project, Office Publisher, Office SharePoint, Office Visio, Office Word, OneDrive, OneNote, Outlook, PowerPoint, PowerShell, PowerShellGet, Profile Data Roaming Service, Push Message Routing Service, PushToInstall Service, Quality Windows Audio/Video Experience, Remote Desktop, Remote Desktop Client, Remote Desktop Licensing Service, Remote Desktop Services, Routing and Remote Access Service, SQL Server, SQL Server ODBC Driver, Servicing Stack Updates, SharePoint, Skype for Business, SymCrypt, Teams, Teams SDK, Telnet Client, Trace Data Helper, User Experience Virtualization, UxTheme Library, Visual Studio, Visual Studio Code, Windows, Windows 10, Windows App Store, Windows AppX Deployment Service, Windows Assigned Access, Windows Audio Service, Windows Autopilot, Windows Bind Filter Driver, Windows Biometric Service, Windows Broadcast DVR User Service, Windows CD-ROM Driver, Windows CNG Key Isolation Service, Windows COM, Windows COM+ Event System Service, Windows Camera Frame Server, Windows Camera Frame Server Monitor, Windows Client for NFS, Windows Client/Server Runtime Subsystem, Windows Cloud Files Mini Filter Driver, Windows CloudStore, Windows Codecs Library, Windows Compatibility Inventory Service, Windows Compressed Folder, Windows Connect Now Service, Windows Connected Devices Platform Service, Windows Connected User Experiences and Telemetry, Windows Console Driver, Windows CoreShell, Windows Credential Manager, Windows Cryptographic Services, Windows DHCP Client, Windows DHCP Server, Windows DIAL Client, Windows DNS, Windows DNS Server, Windows DWM Core Library, Windows Defender Application Control, Windows Defender Firewall, Windows Defender Firewall Service, Windows Deployment Services, Windows Device Association Service, Windows Device Query Broker, Windows Diagnostic Execution Service, Windows Diagnostic Policy Service, Windows Distributed File System, Windows Distributed Transaction Coordinator, Windows EAPHost Service, Windows Encrypting File System, Windows Error Reporting, Windows Event Collector Service, Windows Event Logging Service, Windows Failover Cluster, Windows Fast FAT Driver, Windows Fax Compose Form, Windows Fax Service, Windows Fax and Scan Service, Windows File Server Resource Management Service, Windows Filtering Platform, Windows Frame Server Network Camera Source, Windows GDI, Windows GDI+, Windows Graphics Kernel, Windows Group Policy, Windows Group Policy Preference Client, Windows HID Telephony Driver, Windows HTTP Protocol Stack, Windows HTTP.sys, Windows Hello, Windows Host Guardian Service, Windows Hyper-V, Windows IP Routing Management Snapin, Windows Image Acquisition, Windows Imaging Component, Windows Input System, Windows Installer, Windows Isolation Session Service, Windows Kernel, Windows Kernel-Mode Drivers, Windows Link Layer Topology Discovery Protocol, Windows Local Security Authority Subsystem Service, Windows MIDI Service Module, Windows Management Instrumentation, Windows Maps, Windows Media, Windows Media Foundation, Windows Message Queuing, Windows Mobile Broadband, Windows Mobile Device Management, Windows Modern Device Management, Windows MultiPoint Services, Windows NFC Class Extension, Windows Narrator, Windows Network Connection Broker, Windows Network Connectivity Assistant Service, Windows Network File System, Windows Network Setup Service, Windows OLE, Windows Overlay Filter, Windows PCI Bus Driver, Windows Performance Counters, Windows Performance Logs and Alerts Service, Windows Point of Service, Windows Portable Device File System Driver, Windows Portable Device MTP Driver, Windows Print Spooler, Windows Print Spooler Components, Windows Private Character Editor, Windows Process State Manager, Windows Program Compatibility Assistant Service, Windows Projected File System, Windows Push Notification Core, Windows Push Notifications, Windows Remote Access API, Windows Remote Access Connection Manager, Windows Remote Assistance, Windows Remote Desktop, Windows Remote Desktop Services, Windows Remote POS Driver, Windows Remote Procedure Call, Windows Resource Manager, Windows Routing and Remote Access Service, Windows SMB, Windows SMB Client, Windows SMB Server, Windows SNMP Service, Windows Search Component, Windows Secure Kernel Mode, Windows Security Center, Windows Sensor Data Service, Windows Server, Windows Services and Controller App, Windows Shell, Windows Smart Card, Windows Standards-Based Storage Management Service, Windows Storage, Windows Storage Management Provider, Windows Storage Port Driver, Windows Storage Spaces Controller, Windows Storport Miniport Driver, Windows Subsystem for Linux, Windows TCP/IP, Windows Task Scheduler, Windows Telephony Service, Windows USB Driver, Windows USB Hub Driver, Windows USB Serial Driver, Windows Universal Disk Format File System Driver, Windows Universal Plug and Play, Windows Universal Plug and Play Device Host, Windows Update Stack, Windows User Manager Service, Windows User Profile Service, Windows Virtual Filtering Platform, Windows WLAN AutoConfig Service, Windows Web Platform Storage, Windows Web Threat Defense User Service, Windows Wi-Fi Driver, Windows WinHTTP, Windows Work Folder Service, Windows Work Folders, Windows Workstation Service, Windows iSCSI, Winlogon.
 
 ## Summary
 
@@ -13129,6 +13190,12 @@ This roundup covers 1269 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-124180](#cve-2026-124180) | Windows | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124180) (authoritative) |
 | [CVE-2026-124199](#cve-2026-124199) | Windows Portable Device MTP Driver | Medium | 6.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124199) (authoritative) |
 | [CVE-2026-124201](#cve-2026-124201) | Windows | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124201) (authoritative) |
+| [CVE-2026-124204](#cve-2026-124204) | Windows Hello | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124204) (authoritative) |
+| [CVE-2026-133372](#cve-2026-133372) | SharePoint | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133372) (authoritative) |
+| [CVE-2026-126527](#cve-2026-126527) | SharePoint | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126527) (authoritative) |
+| [CVE-2026-132570](#cve-2026-132570) | Exchange Server | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132570) (authoritative) |
+| [CVE-2026-132571](#cve-2026-132571) | Exchange Server | Medium | 5.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132571) (authoritative) |
+| [CVE-2026-132576](#cve-2026-132576) | Exchange Server | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132576) (authoritative) |
 
 
 ## By product
@@ -13152,7 +13219,7 @@ This roundup covers 1269 Microsoft security vulnerabilities. CVSS base scores ra
 - **Encrypting File System**: [CVE-2026-122294](#cve-2026-122294), [CVE-2026-128163](#cve-2026-128163)
 - **Excel**: [CVE-2026-122613](#cve-2026-122613), [CVE-2026-122940](#cve-2026-122940), [CVE-2026-125153](#cve-2026-125153), [CVE-2026-129208](#cve-2026-129208), [CVE-2026-129209](#cve-2026-129209), [CVE-2026-129214](#cve-2026-129214), [CVE-2026-129216](#cve-2026-129216), [CVE-2026-130096](#cve-2026-130096), [CVE-2026-130102](#cve-2026-130102), [CVE-2026-130116](#cve-2026-130116), [CVE-2026-130122](#cve-2026-130122), [CVE-2026-130123](#cve-2026-130123), [CVE-2026-130124](#cve-2026-130124), [CVE-2026-130125](#cve-2026-130125), [CVE-2026-130129](#cve-2026-130129), [CVE-2026-130146](#cve-2026-130146), [CVE-2026-130185](#cve-2026-130185), [CVE-2026-130219](#cve-2026-130219), [CVE-2026-130220](#cve-2026-130220), [CVE-2026-130224](#cve-2026-130224), [CVE-2026-130229](#cve-2026-130229), [CVE-2026-130241](#cve-2026-130241), [CVE-2026-130249](#cve-2026-130249), [CVE-2026-130254](#cve-2026-130254), [CVE-2026-130256](#cve-2026-130256), [CVE-2026-130259](#cve-2026-130259), [CVE-2026-130261](#cve-2026-130261), [CVE-2026-130262](#cve-2026-130262), [CVE-2026-130266](#cve-2026-130266), [CVE-2026-130270](#cve-2026-130270), [CVE-2026-130280](#cve-2026-130280), [CVE-2026-130281](#cve-2026-130281), [CVE-2026-130289](#cve-2026-130289), [CVE-2026-130291](#cve-2026-130291), [CVE-2026-131661](#cve-2026-131661), [CVE-2026-133375](#cve-2026-133375), [CVE-2026-141660](#cve-2026-141660), [CVE-2026-126513](#cve-2026-126513), [CVE-2026-135335](#cve-2026-135335), [CVE-2026-130118](#cve-2026-130118), [CVE-2026-130264](#cve-2026-130264)
 - **Exchange Online**: [CVE-2026-128173](#cve-2026-128173), [CVE-2026-131664](#cve-2026-131664)
-- **Exchange Server**: [CVE-2020-17141](#cve-2020-17141), [CVE-2026-70571](#cve-2026-70571), [CVE-2026-77910](#cve-2026-77910), [CVE-2026-118158](#cve-2026-118158), [CVE-2026-132573](#cve-2026-132573), [CVE-2026-132575](#cve-2026-132575), [CVE-2026-118155](#cve-2026-118155), [CVE-2026-132569](#cve-2026-132569), [CVE-2026-132572](#cve-2026-132572), [CVE-2026-132577](#cve-2026-132577), [CVE-2026-132578](#cve-2026-132578), [CVE-2026-139917](#cve-2026-139917)
+- **Exchange Server**: [CVE-2020-17141](#cve-2020-17141), [CVE-2026-70571](#cve-2026-70571), [CVE-2026-77910](#cve-2026-77910), [CVE-2026-118158](#cve-2026-118158), [CVE-2026-132573](#cve-2026-132573), [CVE-2026-132575](#cve-2026-132575), [CVE-2026-118155](#cve-2026-118155), [CVE-2026-132569](#cve-2026-132569), [CVE-2026-132572](#cve-2026-132572), [CVE-2026-132577](#cve-2026-132577), [CVE-2026-132578](#cve-2026-132578), [CVE-2026-139917](#cve-2026-139917), [CVE-2026-132570](#cve-2026-132570), [CVE-2026-132571](#cve-2026-132571), [CVE-2026-132576](#cve-2026-132576)
 - **Graphics Component**: [CVE-2026-122478](#cve-2026-122478), [CVE-2026-122492](#cve-2026-122492), [CVE-2026-122549](#cve-2026-122549), [CVE-2026-122555](#cve-2026-122555), [CVE-2026-122645](#cve-2026-122645), [CVE-2026-122722](#cve-2026-122722), [CVE-2026-122839](#cve-2026-122839), [CVE-2026-126516](#cve-2026-126516), [CVE-2026-128283](#cve-2026-128283), [CVE-2026-141575](#cve-2026-141575), [CVE-2026-141576](#cve-2026-141576), [CVE-2026-141577](#cve-2026-141577), [CVE-2026-141578](#cve-2026-141578), [CVE-2026-141579](#cve-2026-141579), [CVE-2026-141584](#cve-2026-141584), [CVE-2026-96170](#cve-2026-96170)
 - **HTTP.sys**: [CVE-2026-145705](#cve-2026-145705), [CVE-2026-122507](#cve-2026-122507)
 - **Hyper-V**: [CVE-2026-103566](#cve-2026-103566), [CVE-2026-116711](#cve-2026-116711), [CVE-2026-118121](#cve-2026-118121), [CVE-2026-118281](#cve-2026-118281), [CVE-2026-119973](#cve-2026-119973), [CVE-2026-122201](#cve-2026-122201), [CVE-2026-122203](#cve-2026-122203), [CVE-2026-122209](#cve-2026-122209), [CVE-2026-122212](#cve-2026-122212), [CVE-2026-122216](#cve-2026-122216), [CVE-2026-122217](#cve-2026-122217), [CVE-2026-122218](#cve-2026-122218), [CVE-2026-122278](#cve-2026-122278), [CVE-2026-122677](#cve-2026-122677), [CVE-2026-122767](#cve-2026-122767), [CVE-2026-122805](#cve-2026-122805), [CVE-2026-122978](#cve-2026-122978), [CVE-2026-125601](#cve-2026-125601), [CVE-2026-125605](#cve-2026-125605), [CVE-2026-125609](#cve-2026-125609), [CVE-2026-125610](#cve-2026-125610), [CVE-2026-126517](#cve-2026-126517), [CVE-2026-126520](#cve-2026-126520), [CVE-2026-128280](#cve-2026-128280), [CVE-2026-128282](#cve-2026-128282), [CVE-2026-128290](#cve-2026-128290), [CVE-2026-129197](#cve-2026-129197), [CVE-2026-135327](#cve-2026-135327), [CVE-2026-144367](#cve-2026-144367), [CVE-2026-144368](#cve-2026-144368), [CVE-2026-144369](#cve-2026-144369), [CVE-2026-144370](#cve-2026-144370), [CVE-2026-144372](#cve-2026-144372), [CVE-2026-134161](#cve-2026-134161), [CVE-2026-144365](#cve-2026-144365)
@@ -13180,7 +13247,7 @@ This roundup covers 1269 Microsoft security vulnerabilities. CVSS base scores ra
 - **Routing and Remote Access Service**: [CVE-2026-122929](#cve-2026-122929), [CVE-2026-125602](#cve-2026-125602), [CVE-2026-128155](#cve-2026-128155), [CVE-2026-135322](#cve-2026-135322), [CVE-2026-137220](#cve-2026-137220)
 - **SQL Server**: [CVE-2026-124234](#cve-2026-124234), [CVE-2026-124237](#cve-2026-124237), [CVE-2026-124238](#cve-2026-124238), [CVE-2026-124241](#cve-2026-124241), [CVE-2026-124242](#cve-2026-124242), [CVE-2026-124243](#cve-2026-124243), [CVE-2026-124247](#cve-2026-124247), [CVE-2026-133377](#cve-2026-133377), [CVE-2026-133379](#cve-2026-133379), [CVE-2026-133380](#cve-2026-133380), [CVE-2026-133381](#cve-2026-133381), [CVE-2026-133382](#cve-2026-133382), [CVE-2026-133383](#cve-2026-133383), [CVE-2026-133384](#cve-2026-133384), [CVE-2026-133386](#cve-2026-133386), [CVE-2026-133387](#cve-2026-133387), [CVE-2026-133392](#cve-2026-133392), [CVE-2026-133394](#cve-2026-133394), [CVE-2026-134071](#cve-2026-134071), [CVE-2026-134076](#cve-2026-134076), [CVE-2026-134077](#cve-2026-134077), [CVE-2026-134078](#cve-2026-134078), [CVE-2026-134079](#cve-2026-134079), [CVE-2026-134081](#cve-2026-134081), [CVE-2026-134083](#cve-2026-134083), [CVE-2026-134091](#cve-2026-134091), [CVE-2026-134093](#cve-2026-134093), [CVE-2026-134095](#cve-2026-134095), [CVE-2026-134096](#cve-2026-134096), [CVE-2026-134102](#cve-2026-134102), [CVE-2026-134103](#cve-2026-134103), [CVE-2026-134105](#cve-2026-134105), [CVE-2026-134107](#cve-2026-134107), [CVE-2026-134108](#cve-2026-134108), [CVE-2026-134109](#cve-2026-134109), [CVE-2026-134110](#cve-2026-134110), [CVE-2026-134113](#cve-2026-134113), [CVE-2026-134114](#cve-2026-134114), [CVE-2026-134115](#cve-2026-134115), [CVE-2026-134121](#cve-2026-134121), [CVE-2026-134137](#cve-2026-134137), [CVE-2026-134140](#cve-2026-134140), [CVE-2026-142732](#cve-2026-142732), [CVE-2026-142755](#cve-2026-142755), [CVE-2026-142756](#cve-2026-142756), [CVE-2026-142758](#cve-2026-142758), [CVE-2026-142759](#cve-2026-142759), [CVE-2026-142761](#cve-2026-142761), [CVE-2026-142762](#cve-2026-142762), [CVE-2026-142763](#cve-2026-142763), [CVE-2026-142764](#cve-2026-142764), [CVE-2026-144357](#cve-2026-144357), [CVE-2026-67634](#cve-2026-67634), [CVE-2026-67640](#cve-2026-67640), [CVE-2026-67647](#cve-2026-67647), [CVE-2026-58648](#cve-2026-58648), [CVE-2026-142733](#cve-2026-142733), [CVE-2026-142757](#cve-2026-142757), [CVE-2026-144354](#cve-2026-144354), [CVE-2026-144355](#cve-2026-144355), [CVE-2026-144356](#cve-2026-144356), [CVE-2026-144358](#cve-2026-144358), [CVE-2026-124235](#cve-2026-124235), [CVE-2026-124236](#cve-2026-124236), [CVE-2026-124239](#cve-2026-124239), [CVE-2026-124244](#cve-2026-124244), [CVE-2026-124245](#cve-2026-124245), [CVE-2026-124246](#cve-2026-124246), [CVE-2026-133378](#cve-2026-133378), [CVE-2026-133385](#cve-2026-133385), [CVE-2026-133389](#cve-2026-133389), [CVE-2026-133390](#cve-2026-133390), [CVE-2026-133391](#cve-2026-133391), [CVE-2026-133393](#cve-2026-133393), [CVE-2026-133395](#cve-2026-133395), [CVE-2026-134072](#cve-2026-134072), [CVE-2026-134073](#cve-2026-134073), [CVE-2026-134074](#cve-2026-134074), [CVE-2026-134075](#cve-2026-134075), [CVE-2026-134080](#cve-2026-134080), [CVE-2026-134084](#cve-2026-134084), [CVE-2026-134085](#cve-2026-134085), [CVE-2026-134087](#cve-2026-134087), [CVE-2026-134088](#cve-2026-134088), [CVE-2026-134089](#cve-2026-134089), [CVE-2026-134090](#cve-2026-134090), [CVE-2026-134092](#cve-2026-134092), [CVE-2026-134097](#cve-2026-134097), [CVE-2026-134099](#cve-2026-134099), [CVE-2026-134100](#cve-2026-134100), [CVE-2026-134101](#cve-2026-134101), [CVE-2026-134104](#cve-2026-134104), [CVE-2026-134112](#cve-2026-134112), [CVE-2026-134116](#cve-2026-134116), [CVE-2026-134117](#cve-2026-134117), [CVE-2026-134118](#cve-2026-134118), [CVE-2026-134139](#cve-2026-134139), [CVE-2026-66823](#cve-2026-66823), [CVE-2026-67649](#cve-2026-67649)
 - **Servicing Stack Updates**: [CVE-2026-122819](#cve-2026-122819), [CVE-2026-122845](#cve-2026-122845), [CVE-2026-128276](#cve-2026-128276), [CVE-2026-137217](#cve-2026-137217)
-- **SharePoint**: [CVE-2026-130196](#cve-2026-130196), [CVE-2026-122905](#cve-2026-122905), [CVE-2026-122981](#cve-2026-122981), [CVE-2026-126528](#cve-2026-126528), [CVE-2026-129203](#cve-2026-129203), [CVE-2026-129204](#cve-2026-129204), [CVE-2026-130141](#cve-2026-130141), [CVE-2026-130147](#cve-2026-130147), [CVE-2026-130191](#cve-2026-130191), [CVE-2026-130199](#cve-2026-130199), [CVE-2026-136561](#cve-2026-136561), [CVE-2026-136562](#cve-2026-136562), [CVE-2026-141571](#cve-2026-141571), [CVE-2026-141572](#cve-2026-141572), [CVE-2026-135333](#cve-2026-135333), [CVE-2026-135337](#cve-2026-135337), [CVE-2026-126524](#cve-2026-126524), [CVE-2026-129201](#cve-2026-129201), [CVE-2026-129202](#cve-2026-129202), [CVE-2026-129206](#cve-2026-129206), [CVE-2026-130132](#cve-2026-130132), [CVE-2026-130139](#cve-2026-130139), [CVE-2026-130184](#cve-2026-130184), [CVE-2026-130192](#cve-2026-130192), [CVE-2026-130200](#cve-2026-130200), [CVE-2026-130203](#cve-2026-130203), [CVE-2026-130221](#cve-2026-130221), [CVE-2026-130294](#cve-2026-130294), [CVE-2026-130295](#cve-2026-130295)
+- **SharePoint**: [CVE-2026-130196](#cve-2026-130196), [CVE-2026-122905](#cve-2026-122905), [CVE-2026-122981](#cve-2026-122981), [CVE-2026-126528](#cve-2026-126528), [CVE-2026-129203](#cve-2026-129203), [CVE-2026-129204](#cve-2026-129204), [CVE-2026-130141](#cve-2026-130141), [CVE-2026-130147](#cve-2026-130147), [CVE-2026-130191](#cve-2026-130191), [CVE-2026-130199](#cve-2026-130199), [CVE-2026-136561](#cve-2026-136561), [CVE-2026-136562](#cve-2026-136562), [CVE-2026-141571](#cve-2026-141571), [CVE-2026-141572](#cve-2026-141572), [CVE-2026-135333](#cve-2026-135333), [CVE-2026-135337](#cve-2026-135337), [CVE-2026-126524](#cve-2026-126524), [CVE-2026-129201](#cve-2026-129201), [CVE-2026-129202](#cve-2026-129202), [CVE-2026-129206](#cve-2026-129206), [CVE-2026-130132](#cve-2026-130132), [CVE-2026-130139](#cve-2026-130139), [CVE-2026-130184](#cve-2026-130184), [CVE-2026-130192](#cve-2026-130192), [CVE-2026-130200](#cve-2026-130200), [CVE-2026-130203](#cve-2026-130203), [CVE-2026-130221](#cve-2026-130221), [CVE-2026-130294](#cve-2026-130294), [CVE-2026-130295](#cve-2026-130295), [CVE-2026-133372](#cve-2026-133372), [CVE-2026-126527](#cve-2026-126527)
 - **Skype for Business**: [CVE-2026-132584](#cve-2026-132584), [CVE-2026-132585](#cve-2026-132585), [CVE-2026-132586](#cve-2026-132586), [CVE-2026-132587](#cve-2026-132587), [CVE-2026-133277](#cve-2026-133277), [CVE-2026-133279](#cve-2026-133279), [CVE-2026-133280](#cve-2026-133280)
 - **User Experience Virtualization**: [CVE-2026-125546](#cve-2026-125546), [CVE-2026-124087](#cve-2026-124087)
 - **Visual Studio**: [CVE-2026-122732](#cve-2026-122732), [CVE-2026-136563](#cve-2026-136563), [CVE-2026-136564](#cve-2026-136564), [CVE-2026-136565](#cve-2026-136565), [CVE-2026-136569](#cve-2026-136569), [CVE-2026-136571](#cve-2026-136571), [CVE-2026-136573](#cve-2026-136573), [CVE-2026-136574](#cve-2026-136574), [CVE-2026-136575](#cve-2026-136575), [CVE-2026-136576](#cve-2026-136576), [CVE-2026-136577](#cve-2026-136577), [CVE-2026-136578](#cve-2026-136578), [CVE-2026-136579](#cve-2026-136579), [CVE-2026-139924](#cve-2026-139924), [CVE-2026-139925](#cve-2026-139925), [CVE-2026-139926](#cve-2026-139926), [CVE-2026-139927](#cve-2026-139927), [CVE-2026-141565](#cve-2026-141565), [CVE-2026-141566](#cve-2026-141566), [CVE-2026-141567](#cve-2026-141567), [CVE-2026-141568](#cve-2026-141568), [CVE-2026-141569](#cve-2026-141569), [CVE-2026-142749](#cve-2026-142749), [CVE-2026-142750](#cve-2026-142750), [CVE-2026-142751](#cve-2026-142751), [CVE-2026-142752](#cve-2026-142752), [CVE-2026-142753](#cve-2026-142753), [CVE-2026-142754](#cve-2026-142754), [CVE-2026-144359](#cve-2026-144359), [CVE-2026-144360](#cve-2026-144360), [CVE-2026-144361](#cve-2026-144361), [CVE-2026-144362](#cve-2026-144362), [CVE-2026-136566](#cve-2026-136566)
@@ -13214,7 +13281,7 @@ This roundup covers 1269 Microsoft security vulnerabilities. CVSS base scores ra
 - **Windows Graphics Kernel**: [CVE-2026-122510](#cve-2026-122510), [CVE-2026-122714](#cve-2026-122714), [CVE-2026-131670](#cve-2026-131670), [CVE-2026-145298](#cve-2026-145298)
 - **Windows HID Telephony Driver**: [CVE-2026-145267](#cve-2026-145267), [CVE-2026-145293](#cve-2026-145293), [CVE-2026-145300](#cve-2026-145300)
 - **Windows HTTP Protocol Stack**: [CVE-2026-122825](#cve-2026-122825), [CVE-2026-124162](#cve-2026-124162), [CVE-2026-142716](#cve-2026-142716)
-- **Windows Hello**: [CVE-2026-144373](#cve-2026-144373), [CVE-2026-122554](#cve-2026-122554)
+- **Windows Hello**: [CVE-2026-144373](#cve-2026-144373), [CVE-2026-122554](#cve-2026-122554), [CVE-2026-124204](#cve-2026-124204)
 - **Windows Hyper-V**: [CVE-2026-116709](#cve-2026-116709), [CVE-2026-116713](#cve-2026-116713), [CVE-2026-118284](#cve-2026-118284), [CVE-2026-122214](#cve-2026-122214), [CVE-2026-122275](#cve-2026-122275), [CVE-2026-122277](#cve-2026-122277), [CVE-2026-125611](#cve-2026-125611), [CVE-2026-126507](#cve-2026-126507), [CVE-2026-128272](#cve-2026-128272), [CVE-2026-129199](#cve-2026-129199), [CVE-2026-144371](#cve-2026-144371), [CVE-2026-145330](#cve-2026-145330), [CVE-2026-144366](#cve-2026-144366), [CVE-2026-127945](#cve-2026-127945), [CVE-2026-127969](#cve-2026-127969), [CVE-2026-122689](#cve-2026-122689), [CVE-2026-124150](#cve-2026-124150)
 - **Windows Imaging Component**: [CVE-2026-122573](#cve-2026-122573), [CVE-2026-125499](#cve-2026-125499), [CVE-2026-126515](#cve-2026-126515), [CVE-2026-141666](#cve-2026-141666), [CVE-2026-141667](#cve-2026-141667), [CVE-2026-141668](#cve-2026-141668), [CVE-2026-141669](#cve-2026-141669), [CVE-2026-141670](#cve-2026-141670)
 - **Windows Installer**: [CVE-2026-122725](#cve-2026-122725), [CVE-2026-125557](#cve-2026-125557), [CVE-2026-136582](#cve-2026-136582), [CVE-2026-95967](#cve-2026-95967), [CVE-2026-122691](#cve-2026-122691)
@@ -24732,3 +24799,57 @@ Affected products:
 - Windows
 
 Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124201
+
+## CVE-2026-124204
+
+CVE-2026-124204 is an information disclosure vulnerability in Windows Hello caused by improper access control. An authorized attacker with local access to the system can exploit this flaw to access sensitive information that should otherwise be protected by the authentication mechanism.
+
+Affected products:
+- Windows Hello
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124204
+
+## CVE-2026-133372
+
+CVE-2026-133372 is a remote code execution vulnerability in Microsoft SharePoint caused by the insecure deserialization of untrusted data. An attacker with authorization could leverage this flaw to execute arbitrary code over the network.
+
+Affected products:
+- SharePoint
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133372
+
+## CVE-2026-126527
+
+Microsoft Office SharePoint contains an information disclosure vulnerability stemming from incorrect authorization. This flaw allows an already authorized attacker to access sensitive information over the network.
+
+Affected products:
+- SharePoint
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126527
+
+## CVE-2026-132570
+
+Microsoft Exchange Server contains a vulnerability resulting from incorrect authorization that permits an already authorized attacker to elevate their privileges over the network.
+
+Affected products:
+- Exchange Server
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132570
+
+## CVE-2026-132571
+
+CVE-2026-132571 describes an information disclosure vulnerability in Microsoft Exchange Server resulting from improper verification of cryptographic signatures. An unauthorized attacker can leverage this flaw to access sensitive information over the network.
+
+Affected products:
+- Exchange Server
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132571
+
+## CVE-2026-132576
+
+Microsoft Exchange Server contains an elevation of privilege vulnerability due to incorrect authorization mechanisms, allowing an already authorized attacker to escalate their privilege level over the network.
+
+Affected products:
+- Exchange Server
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132576
