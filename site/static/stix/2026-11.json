@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--c09efb54-2041-5d6b-9b81-e24e1b4258c8",
+  "id": "bundle--d51211cd-750a-52df-aff7-6e2296a1c574",
   "objects": [
     {
       "type": "attack-pattern",
@@ -23896,6 +23896,17 @@
       "relationship_type": "uses",
       "source_ref": "report--eafa28ea-3e7d-5871-ba93-01bc4e50d748",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--236b85b7-01d1-5c4f-b738-4412b1073ca2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--69b0ab4d-6acf-5948-8211-1400e6098c2b",
+      "target_ref": "vulnerability--640c30f3-45a4-574e-be8f-ea94cd6b6a24"
     },
     {
       "type": "relationship",
@@ -67768,6 +67779,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--8d25c3aa-9fbd-5331-8608-5b7a6f3d403a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ed013037-9123-540f-ad6c-2d4d9e1ddfce",
+      "target_ref": "vulnerability--640c30f3-45a4-574e-be8f-ea94cd6b6a24"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--8d3ae619-0cf5-5894-8ea2-82ad3f07cef0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -100060,6 +100082,17 @@
       "relationship_type": "has",
       "source_ref": "software--9bddf641-e085-55b4-9e9a-153a23d4b4d4",
       "target_ref": "vulnerability--be6c2146-16b4-5ca5-9c12-8ddaaef7eb69"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d9988b48-167c-5822-a576-6800ad4dcaf2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--00786c21-c415-5702-9734-76a9463efe5b",
+      "target_ref": "vulnerability--640c30f3-45a4-574e-be8f-ea94cd6b6a24"
     },
     {
       "type": "relationship",
@@ -235568,6 +235601,47 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--95952466-3354-575d-b4b7-0a7077a11892",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-11-27T15:06:54.000Z",
+      "modified": "2026-11-27T15:06:54.000Z",
+      "name": "Multiple high-risk vulnerabilities in GeoServer",
+      "description": "## Overview\nMultiple vulnerabilities have been identified in GeoServer, a software suite for sharing and managing geographic data. One of these, CVE-2026-129245, is classified as critical. The NCSC assesses the likelihood of exploitation as medium and the potential impact as high.\n\n## Attack Chain\nThe critical vulnerability (CVE-2026-129245) allows an attacker to spoof a valid administrator session to gain full control over GeoServer. Additionally, multiple vulnerabilities can be chained to enable unauthenticated remote code execution. Other vulnerabilities permit unauthorized viewing or modification of files, security bypass, or the injection of malicious code into web pages.\n\n## Impact\nExploitation can result in system takeover, unauthorized access to administrative functions, data theft, data manipulation, and service disruption.\n\n## Recommendation\nInstall available security updates for the affected versions as soon as possible. If the use of the software or the version status is uncertain, consult an IT service provider to assist with system verification and the update process.",
+      "published": "2026-11-27T15:06:54.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--00786c21-c415-5702-9734-76a9463efe5b",
+        "software--69b0ab4d-6acf-5948-8211-1400e6098c2b",
+        "software--ed013037-9123-540f-ad6c-2d4d9e1ddfce",
+        "vulnerability--640c30f3-45a4-574e-be8f-ea94cd6b6a24"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-11-27-geoserver-vulnerabilities-cve-2026-129245",
+          "url": "https://feed.craftedsignal.io/briefs/2026-11-geoserver-vulnerabilities-cve-2026-129245/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-geoserver-met-hoog-risico-installeer-de-updates"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-11-27-geoserver-vulnerabilities-cve-2026-129245",
+      "x_craftedsignal_event_id": "brief-2026-11-27-geoserver-vulnerabilities-cve-2026-129245",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-geoserver-vulnerabilities-cve-2026-129245/",
+      "x_craftedsignal_activity_at": "2026-11-27T15:06:54.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "not_observed"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--95b491ab-7d60-5288-bcf1-c61f92fa2a43",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-05T01:18:30.000Z",
@@ -320598,6 +320672,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--00786c21-c415-5702-9734-76a9463efe5b",
+      "name": "GeoServer 2.27.6",
+      "vendor": "GeoServer"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--0085c3a7-9bac-5dcd-8c0f-989582874df2",
       "name": "QNX OS for Safety",
       "vendor": "BlackBerry Ltd"
@@ -333750,6 +333831,13 @@
       "id": "software--69a00ace-f027-54a4-9037-297a1116cff7",
       "name": "Chrome",
       "vendor": "Google"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--69b0ab4d-6acf-5948-8211-1400e6098c2b",
+      "name": "GeoServer 3.0.0",
+      "vendor": "GeoServer"
     },
     {
       "type": "software",
@@ -350015,6 +350103,13 @@
       "id": "software--ecf3cf86-e50f-5198-8685-744558352426",
       "name": "Secure E-Mail Gateway",
       "vendor": "SEPPmail"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--ed013037-9123-540f-ad6c-2d4d9e1ddfce",
+      "name": "GeoServer 2.28.5",
+      "vendor": "GeoServer"
     },
     {
       "type": "software",
@@ -386301,6 +386396,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-126182",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126182"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--640c30f3-45a4-574e-be8f-ea94cd6b6a24",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-129245",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-129245",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129245"
         }
       ]
     },
