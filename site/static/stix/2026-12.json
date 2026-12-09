@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--6c29caa1-e2b8-53ec-b508-451296d88bbd",
+  "id": "bundle--51c6d275-3ce6-5902-8242-398e9b6fc002",
   "objects": [
     {
       "type": "attack-pattern",
@@ -463,6 +463,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1574.006",
           "url": "https://attack.mitre.org/techniques/T1574/006"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--52831579-b429-5ae3-9159-6d06d9383198",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Non-Application Layer Protocol",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1095",
+          "url": "https://attack.mitre.org/techniques/T1095"
         }
       ]
     },
@@ -4167,6 +4183,17 @@
       "relationship_type": "has",
       "source_ref": "software--5e1c245c-85c9-56c2-ba88-9e0c266313d7",
       "target_ref": "vulnerability--dec1c7c7-e09f-53dd-8434-defeed52fa61"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--117d8eb5-7730-5231-b222-521ad91de112",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T12:17:19.000Z",
+      "modified": "2026-12-09T12:17:19.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--554635d7-5356-583f-a2d3-ad9361eb3b0a",
+      "target_ref": "attack-pattern--5c7b2996-04b0-587c-b2de-8b20afcc2de6"
     },
     {
       "type": "relationship",
@@ -11134,6 +11161,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3eb04aaf-7939-5fde-999f-4a641faf9134",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e1c323d7-bd86-527c-a819-bfa1c671f2c4",
+      "target_ref": "vulnerability--50127d1f-9bc8-5763-ac00-d3c7bdf69c0e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--3eb91a74-b8c5-52eb-8771-2dc1f02d52d3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -15768,7 +15806,7 @@
       "id": "relationship--5f03dd51-aa6e-5d51-a403-89002cceaa92",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T12:51:31.000Z",
-      "modified": "2026-12-07T22:26:04.000Z",
+      "modified": "2026-12-09T12:17:49.000Z",
       "relationship_type": "uses",
       "source_ref": "report--0e09c4f9-3e3d-5550-af95-995b1594f6fd",
       "target_ref": "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c"
@@ -19259,6 +19297,17 @@
       "relationship_type": "has",
       "source_ref": "software--96783b9f-7aa7-5874-9800-c60010318010",
       "target_ref": "vulnerability--d3f9b9d9-6aaf-58fe-bdf7-f3a1cf4197f2"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--75c448ec-ee8b-530e-9d97-5aedaaf7f714",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T12:17:19.000Z",
+      "modified": "2026-12-09T12:17:19.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--554635d7-5356-583f-a2d3-ad9361eb3b0a",
+      "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
     },
     {
       "type": "relationship",
@@ -24319,6 +24368,17 @@
       "relationship_type": "uses",
       "source_ref": "report--dd7710f5-eb5b-5048-8aff-d7781c78e9eb",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9839ef85-3576-5d8b-ac75-f2e0bfd502a6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T12:17:19.000Z",
+      "modified": "2026-12-09T12:17:19.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--554635d7-5356-583f-a2d3-ad9361eb3b0a",
+      "target_ref": "attack-pattern--52831579-b429-5ae3-9159-6d06d9383198"
     },
     {
       "type": "relationship",
@@ -33343,6 +33403,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--d317f58d-e015-5ba8-a35a-741ee65d2058",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e1c323d7-bd86-527c-a819-bfa1c671f2c4",
+      "target_ref": "vulnerability--90f83d69-5ed8-5655-9160-7de609c2d02d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--d3203ff4-574d-5ff7-9000-7bcea56c324c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -36723,7 +36794,7 @@
       "id": "relationship--e66f1573-e8f3-573a-925d-791c5a298c80",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T12:51:31.000Z",
-      "modified": "2026-12-07T22:26:04.000Z",
+      "modified": "2026-12-09T12:17:49.000Z",
       "relationship_type": "uses",
       "source_ref": "report--0e09c4f9-3e3d-5550-af95-995b1594f6fd",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
@@ -44517,7 +44588,7 @@
       "id": "report--0e09c4f9-3e3d-5550-af95-995b1594f6fd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T12:51:31.000Z",
-      "modified": "2026-12-07T22:26:04.000Z",
+      "modified": "2026-12-09T12:17:49.000Z",
       "name": "Microsoft Exchange Server: Spoofing Vulnerability (CVE-2026-145693)",
       "description": "## Overview\nMicrosoft has identified a spoofing vulnerability in Exchange Server, tracked as CVE-2026-145693, with a CVSS score of 9.3. An attacker can exploit this issue without authentication by sending a specially crafted email to a user. If the user opens the email in Outlook Web Access (OWA) and specific interaction conditions are met, arbitrary JavaScript is executed in the browser context. All on-premises Exchange Server Subscription Edition (SE) deployments are affected, as are Exchange Server 2016 and 2019, which are no longer supported and will remain vulnerable. Exchange Online is not affected. Microsoft warns that the vulnerability has been exploited in the wild and that no patch is available yet.\n\n## Attack Chain\nThe vulnerability is triggered when a user opens a specially crafted email within Outlook Web Access. Successful execution requires specific user interaction conditions to be met, allowing for arbitrary JavaScript execution in the browser context.\n\n## Impact\nThe flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf.\n\n## Recommendation\nMicrosoft has not released a patch. Apply the Microsoft mitigation now. On Exchange Server SE servers running the June 2026 or later updates, use the Exchange Emergency Mitigation (EM) Service to check that the mitigation is in place; otherwise apply it manually with the Exchange on-premises Mitigation Tool (EOMT), following Microsoft's instructions. The mitigation for CVE-2026-145693 is the same one Microsoft released for CVE-2026-42897; servers that still have the CVE-2026-42897 mitigation in place are already protected. The mitigation causes several operational issues and does not protect sessions in Internet Explorer or Edge in IE mode. Microsoft says it will release a security update for Exchange Server SE; Exchange Server 2016 and 2019 are unsupported and should be considered permanently vulnerable.",
       "published": "2026-12-07T12:51:31.000Z",
@@ -44534,6 +44605,7 @@
         "software--0f06f766-e363-50d9-ac36-7b640089380c",
         "software--12a1e331-4532-5f9d-b6fc-7cc1070ef3ba",
         "software--9cd5155c-84ff-5ad5-bfe7-891780ada8fd",
+        "software--e1c323d7-bd86-527c-a819-bfa1c671f2c4",
         "vulnerability--50127d1f-9bc8-5763-ac00-d3c7bdf69c0e",
         "vulnerability--90f83d69-5ed8-5655-9160-7de609c2d02d"
       ],
@@ -44545,23 +44617,40 @@
         },
         {
           "source_name": "reference",
+          "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5039"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks"
+        },
+        {
+          "source_name": "reference",
           "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-07-exchange-spoofing-cve-2026-145693",
       "x_craftedsignal_event_id": "brief-2026-12-07-exchange-spoofing-cve-2026-145693",
-      "x_craftedsignal_revision": 3,
+      "x_craftedsignal_revision": 4,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-exchange-spoofing-cve-2026-145693/",
-      "x_craftedsignal_activity_at": "2026-12-07T22:26:04.000Z",
+      "x_craftedsignal_activity_at": "2026-12-09T12:17:49.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
         "status": "confirmed_active",
-        "source_url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
-        "observed_at": "2026-12-07T02:48:00.000Z",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "observed_at": "2026-12-07T12:51:31.000Z",
         "confidence": "high"
       },
+      "x_craftedsignal_cvss_max": 9.3,
       "x_craftedsignal_epss_max": 0.57963,
       "x_craftedsignal_kev_status": "true"
     },
@@ -66021,6 +66110,56 @@
       },
       "x_craftedsignal_cvss_max": 7.4,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--554635d7-5356-583f-a2d3-ad9361eb3b0a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T12:17:19.000Z",
+      "modified": "2026-12-09T12:17:19.000Z",
+      "name": "Linux: Reverse shell activity via TCP utilities",
+      "description": "## Overview\n\nThis brief provides detection logic for identifying potential TCP reverse shell activity on Linux systems. Adversaries often utilize reverse shells to establish unauthorized remote access, initiating connections from a target system back to their infrastructure. The logic monitors for a sequence where a non-loopback network event is followed by the creation of an interactive shell process or a shell spawned by a utility such as socat.\n\n## Recommendation\n\n- Deploy the provided EQL-based detection rule to monitor sequences of network activity and shell process creation.\n- Establish baselines for administrative tasks involving interactive shells to reduce false positives.\n- Investigate network connection events, particularly those involving external IP addresses that fall outside of your organization's defined internal network ranges.\n- Monitor for the use of tools like socat in network troubleshooting and testing to define legitimate usage patterns.\n- Isolate hosts where unauthorized shell processes are identified and perform forensic analysis.",
+      "published": "2026-12-09T12:17:19.000Z",
+      "labels": [
+        "c2",
+        "execution",
+        "linux",
+        "reverse-shell"
+      ],
+      "object_refs": [
+        "attack-pattern--52831579-b429-5ae3-9159-6d06d9383198",
+        "attack-pattern--5c7b2996-04b0-587c-b2de-8b20afcc2de6",
+        "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-linux-reverse-shell",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-reverse-shell/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/linux/execution_shell_via_tcp_cli_utility_linux.toml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Reverse%20Shell%20Cheatsheet.md"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-linux-reverse-shell",
+      "x_craftedsignal_event_id": "brief-2026-12-09-linux-reverse-shell",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-reverse-shell/",
+      "x_craftedsignal_activity_at": "2026-12-09T12:17:19.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -129296,6 +129435,13 @@
       "id": "software--e1b76e18-0088-594c-8e62-dbea702b8eea",
       "name": "Salt (3006.0 to \u003c3006.31)",
       "vendor": "VMware"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--e1c323d7-bd86-527c-a819-bfa1c671f2c4",
+      "name": "Exchange Server",
+      "vendor": "Microsoft"
     },
     {
       "type": "software",
