@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--92a416d4-af4f-54c9-8284-72a0f9d4c75c",
+  "id": "bundle--e91aa024-fb92-5166-8c91-b865a0908c3a",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2828,6 +2828,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--075400ce-844c-538a-b07d-22b9f31a5f5a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--db66f860-5c25-5432-8eaf-3ab6ed242f5a",
+      "target_ref": "vulnerability--46827e7b-9fe1-517d-b7d9-45d91216babc"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--07840f72-d331-55f8-b4b3-b19fba328f6c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T18:36:27.000Z",
@@ -3400,6 +3411,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--0c377a7d-9bd5-5006-9dc9-9788c5b0fcfd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ef5b3849-349f-52b5-aafb-bb3669c5ce6a",
+      "target_ref": "vulnerability--6dd771af-7cd6-5f0d-922d-9448a67bd7d0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--0c50a082-ca06-53ea-873e-85a2189e8fd1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -3517,6 +3539,17 @@
       "relationship_type": "has",
       "source_ref": "software--1cf82753-d558-5922-8588-5997341c648d",
       "target_ref": "vulnerability--442141d1-070c-5cb7-a0ea-7dd62d41339c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0cd8041c-c326-506a-be4e-ec1faaf3e29e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T14:37:43.000Z",
+      "modified": "2026-12-09T14:37:43.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--f3328ef3-cdd2-5c63-970b-d3e93175c49a",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -4188,6 +4221,17 @@
       "relationship_type": "has",
       "source_ref": "software--4140b9c5-a2ef-5e9e-8819-7ad54ed20114",
       "target_ref": "vulnerability--e26b659d-b91a-5a3c-ac1b-a40ae43615d7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--11289e44-82bd-5622-aba8-d0400ebc306b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--173f3a3e-dfe2-52b0-8599-afd961f798d6",
+      "target_ref": "vulnerability--c40c7cc8-90cc-54c4-8042-8017bd309eef"
     },
     {
       "type": "relationship",
@@ -5204,6 +5248,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--1781770c-4d71-5d18-8d3f-5eabd8d4a209",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--7e394302-85a8-54cd-8cee-aad51b26af1c",
+      "target_ref": "vulnerability--d99c5cd8-dfcf-58d7-ab5a-13559d4c2e96"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--17875dd5-b5fc-53b9-8dee-cc87c7d45590",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -6069,6 +6124,17 @@
       "relationship_type": "has",
       "source_ref": "software--9fb98227-d10e-5d59-bd98-64e66555c697",
       "target_ref": "vulnerability--416d07f4-c608-57d6-ba8e-d87eff71e8c4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1cfb059c-2698-5588-9057-1b08e8cdecb0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b0cf2cd2-eff4-5cab-bbcc-74e2ab18d34f",
+      "target_ref": "vulnerability--6dd771af-7cd6-5f0d-922d-9448a67bd7d0"
     },
     {
       "type": "relationship",
@@ -7118,6 +7184,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--22de7424-2bd1-5009-be85-4ad7f75d5c5e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--293fc910-c685-510e-a868-b496496401f3",
+      "target_ref": "vulnerability--6dd771af-7cd6-5f0d-922d-9448a67bd7d0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--22e51ac9-47b9-524d-8038-4f05f333bf6d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -7169,6 +7246,17 @@
       "relationship_type": "has",
       "source_ref": "software--182f95da-8933-521f-a133-35fa2b726b24",
       "target_ref": "vulnerability--1ea50b64-71ab-5a9c-b49f-0f935a778eef"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--232bfaa4-27e1-5a0a-b2e6-80b30e513611",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5d2a77d7-052c-504c-98e2-1041c418cf99",
+      "target_ref": "vulnerability--46827e7b-9fe1-517d-b7d9-45d91216babc"
     },
     {
       "type": "relationship",
@@ -7620,6 +7708,17 @@
       "relationship_type": "has",
       "source_ref": "software--5d8f43a0-d979-58c1-84e6-d938b99e998c",
       "target_ref": "vulnerability--f4fe85a2-033d-5508-8bf2-c26f85dda718"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--25a63afa-5920-5149-aa69-8a9382bf5c81",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--db66f860-5c25-5432-8eaf-3ab6ed242f5a",
+      "target_ref": "vulnerability--2ff76324-21f1-5673-8ac4-8d296dcc637f"
     },
     {
       "type": "relationship",
@@ -15082,6 +15181,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--568b4a22-0b52-55b8-9017-96049b24f2b0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--1a14bda9-28c5-5fef-9b9e-bf0846cc8903",
+      "target_ref": "vulnerability--2ff76324-21f1-5673-8ac4-8d296dcc637f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--568d0f1e-6dda-5a0a-b51b-09a0aacf0604",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -15870,6 +15980,17 @@
       "relationship_type": "has",
       "source_ref": "software--182f95da-8933-521f-a133-35fa2b726b24",
       "target_ref": "vulnerability--75bdce7a-26ca-5d38-9449-e0ca7e9a9add"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5ad31bed-7391-50ae-ab79-cc3972744a75",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--30bd1b29-016e-5b98-8525-03c2ab5fe5f8",
+      "target_ref": "vulnerability--6dd771af-7cd6-5f0d-922d-9448a67bd7d0"
     },
     {
       "type": "relationship",
@@ -18107,6 +18228,28 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--69265c43-73a0-5142-980b-32ea9a866c06",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--402efa35-7d8c-5b74-a2d0-5960fc34e9b5",
+      "target_ref": "vulnerability--2ff76324-21f1-5673-8ac4-8d296dcc637f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--692f4244-f127-5f8b-9d7b-759cf8e921f4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ec369832-0ea9-5112-8ed3-9cfade815306",
+      "target_ref": "vulnerability--9515f625-1036-5c8a-b5bc-7d7c2fb4b00a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--692f42fe-b0c0-5008-a544-af3e6e8a0280",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -18785,6 +18928,17 @@
       "relationship_type": "has",
       "source_ref": "software--b8d9c156-1aff-5513-83cb-13ed6ec4804b",
       "target_ref": "vulnerability--e929e685-048e-5d9c-8b0d-e44900a6dd2c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6cbfc5d0-a8d8-5140-98f3-eb56f602df4e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0fda4f4c-526c-5cc7-b4aa-bad171193004",
+      "target_ref": "vulnerability--c40c7cc8-90cc-54c4-8042-8017bd309eef"
     },
     {
       "type": "relationship",
@@ -19592,6 +19746,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--71fc3c51-4f2d-5200-832a-96055507ae61",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--1a14bda9-28c5-5fef-9b9e-bf0846cc8903",
+      "target_ref": "vulnerability--46827e7b-9fe1-517d-b7d9-45d91216babc"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--7207056c-ebe2-5232-a226-b9263706b897",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -20237,6 +20402,17 @@
       "relationship_type": "has",
       "source_ref": "software--7bbaec73-0a2d-5cf5-ab72-4e688b9b149c",
       "target_ref": "vulnerability--68ac0d55-0ad2-5ec3-93d4-3b7ea6a60eda"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--76e01ac3-0827-5752-947d-b8c945841270",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8dded582-a7cc-5d54-87d6-7b0282a0e6a6",
+      "target_ref": "vulnerability--3484da1f-72c9-5bd7-b044-3aa26a188ed2"
     },
     {
       "type": "relationship",
@@ -21293,6 +21469,17 @@
       "relationship_type": "has",
       "source_ref": "software--9806a56e-984f-5104-be1b-108db1768d59",
       "target_ref": "vulnerability--cd548b9f-4894-5749-ac3a-2f29ea2777fd"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7d41b127-aea8-5ec2-b1be-17007d72a8d9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--4ea12c02-e40b-50f5-9cc9-853cf28671fc",
+      "target_ref": "vulnerability--c50dd37f-7899-5e86-ba89-5efa27daab92"
     },
     {
       "type": "relationship",
@@ -23002,6 +23189,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--89372805-0aa1-5a65-9fbd-12fa8f62fb18",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T14:39:36.000Z",
+      "modified": "2026-12-09T14:39:36.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--f97da438-8823-53bf-8dc2-2088aeee4b4b",
+      "target_ref": "attack-pattern--7fbd6d58-7528-54d9-a63e-ba73ac098f89"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--893d54f5-753e-555b-83ca-e13ff399af05",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -23321,6 +23519,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--8b4cbea1-3c75-5fff-a3f3-5e492c467c52",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--924f7199-e550-5fc8-852b-58ee2c3b3f24",
+      "target_ref": "vulnerability--328a8103-0197-5717-8e80-9fe719e91d80"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--8b5d8d61-31ea-51e5-bd2c-4b00694d431d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -23581,6 +23790,17 @@
       "relationship_type": "has",
       "source_ref": "software--ad76c520-4f93-5043-b193-b017e2715ba0",
       "target_ref": "vulnerability--6efe878d-8078-5826-a971-556e22482345"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8d25ce73-873c-5f01-aaf8-6683d237f196",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--402efa35-7d8c-5b74-a2d0-5960fc34e9b5",
+      "target_ref": "vulnerability--2d8bede2-3b25-5341-9830-0da7e3066d99"
     },
     {
       "type": "relationship",
@@ -27006,6 +27226,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a2c692db-891d-5f2c-a008-b1d20e507e25",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--402efa35-7d8c-5b74-a2d0-5960fc34e9b5",
+      "target_ref": "vulnerability--46827e7b-9fe1-517d-b7d9-45d91216babc"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a3007c59-d070-54e1-b953-c494346db386",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -27552,6 +27783,17 @@
       "relationship_type": "has",
       "source_ref": "software--f50fb3f1-d826-53f9-8674-2477b584daeb",
       "target_ref": "vulnerability--75c45ae4-fc93-51aa-ba2d-2fa429918bca"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a5ecad14-0a85-58fc-ba6d-8f7c130cd8a3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--7e394302-85a8-54cd-8cee-aad51b26af1c",
+      "target_ref": "vulnerability--8e1ea043-307e-5d8e-86f8-69b929cbd5f8"
     },
     {
       "type": "relationship",
@@ -28190,6 +28432,17 @@
       "relationship_type": "uses",
       "source_ref": "report--110a36a8-1d86-5c8e-b2c2-2f6ad656060f",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--aae1c509-5b89-5b8d-bb7a-66caa43b38d0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--9feef687-2a9b-5df2-aa20-6f2c456e51c7",
+      "target_ref": "vulnerability--8e1ea043-307e-5d8e-86f8-69b929cbd5f8"
     },
     {
       "type": "relationship",
@@ -31703,6 +31956,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c0b61d5f-cd58-5085-b906-a472f3211d04",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T14:37:28.000Z",
+      "modified": "2026-12-09T14:37:28.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--187944ae-f588-5671-be87-2c899b5b4780",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c0b6975a-fb29-555f-b90a-b0feacd95ede",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:51:47.000Z",
@@ -31930,6 +32194,17 @@
       "relationship_type": "has",
       "source_ref": "software--9dd86995-ece8-52ce-99be-084cf24ff46c",
       "target_ref": "vulnerability--28927b20-9740-5b73-a46f-065c9b908146"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c186bf02-840f-53a3-aef8-ec5c94614591",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ec369832-0ea9-5112-8ed3-9cfade815306",
+      "target_ref": "vulnerability--d60f0469-71bb-5840-b437-d6c55400bf4c"
     },
     {
       "type": "relationship",
@@ -33727,6 +34002,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--cbe85714-6ae6-526d-850e-26c5b867c27e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5d2a77d7-052c-504c-98e2-1041c418cf99",
+      "target_ref": "vulnerability--2ff76324-21f1-5673-8ac4-8d296dcc637f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--cc0fdc9c-649d-514e-83f2-ea5680f51a77",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -33833,6 +34119,17 @@
       "relationship_type": "has",
       "source_ref": "software--d2d8b526-bfb0-509e-aeb6-a382d2f508ad",
       "target_ref": "vulnerability--c262472b-3471-53f6-aaf9-dda164f14161"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--cd5b6849-362b-5822-ac4e-86805b5b40dc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--1dd9b735-5301-581a-8ddb-08b7097e6a35",
+      "target_ref": "vulnerability--3484da1f-72c9-5bd7-b044-3aa26a188ed2"
     },
     {
       "type": "relationship",
@@ -34086,6 +34383,17 @@
       "relationship_type": "has",
       "source_ref": "software--c94774f2-ab6b-50db-a330-2f45ad318a9d",
       "target_ref": "vulnerability--19b7744c-5c93-5028-b8a1-99e74dccd9e6"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--cf27467f-6fad-5c07-a5bd-d3d558d077d4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--786a6302-d187-5668-989c-5c00abef38c1",
+      "target_ref": "vulnerability--c50dd37f-7899-5e86-ba89-5efa27daab92"
     },
     {
       "type": "relationship",
@@ -36928,6 +37236,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--df282c7c-2734-5f08-8cb5-a46f6c54daea",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ab8f0351-c743-5037-890d-8816e3f99c79",
+      "target_ref": "vulnerability--3484da1f-72c9-5bd7-b044-3aa26a188ed2"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--df45922b-fe18-53f9-aeea-efb7d7c312c2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -37485,6 +37804,17 @@
       "relationship_type": "has",
       "source_ref": "software--13187d46-22b2-569d-8924-4da430ae793f",
       "target_ref": "vulnerability--bda34db8-801b-5e33-b2f3-36e68a42d7e5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e2dd7f1d-5c99-55fe-b313-539affb0f51d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T14:38:44.000Z",
+      "modified": "2026-12-09T14:38:44.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--071b55cb-0f4f-558b-a378-fbd07427143b",
+      "target_ref": "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653"
     },
     {
       "type": "relationship",
@@ -39267,6 +39597,17 @@
       "relationship_type": "has",
       "source_ref": "software--1762c7e4-86cf-5be4-b1c1-66ed9cbe0af7",
       "target_ref": "vulnerability--78e857f7-2afb-5f2e-9d7f-5989c91be569"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--eb74a7fa-b043-5e23-b331-8189e649fe84",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--defa6ddb-d919-519e-8d6d-c77b174055e1",
+      "target_ref": "vulnerability--3484da1f-72c9-5bd7-b044-3aa26a188ed2"
     },
     {
       "type": "relationship",
@@ -42538,6 +42879,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--ff3e263d-8caa-5aff-bbf4-a9b904caf164",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--db66f860-5c25-5432-8eaf-3ab6ed242f5a",
+      "target_ref": "vulnerability--2d8bede2-3b25-5341-9830-0da7e3066d99"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--ff5c1959-816a-545c-801e-e426aca38d76",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -43976,6 +44328,54 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--071b55cb-0f4f-558b-a378-fbd07427143b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T14:38:44.000Z",
+      "modified": "2026-12-09T14:38:44.000Z",
+      "name": "MongoDB Server: Cleartext exposure of authentication material (CVE-2026-141622)",
+      "description": "## Overview\nMongoDB Server does not mark authentication material carried inside the initial connection handshake as sensitive. Consequently, this material can be returned in clear text through diagnostic command output.\n\n## Attack Chain\nA user holding a cluster monitoring privilege may obtain another user's authentication credential and reuse it.\n\n## Impact\nThis may result in unintended access to information and in the other user's privileges being obtained.\n\n## Recommendation\n- For affected versions of MongoDB Server 9.0 (earlier than 9.0.9), upgrade to 9.0.9 or later.\n- For affected versions of MongoDB Server 8.3.0 (earlier than 8.3.18), upgrade to 8.3.18 or later.\n- For affected versions of MongoDB Server 8.0 (earlier than 8.0.40), upgrade to 8.0.40 or later.\n- For affected versions of MongoDB Server 7.0 (earlier than 7.0.50), upgrade to 7.0.50 or later.",
+      "published": "2026-12-09T14:38:44.000Z",
+      "object_refs": [
+        "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1a14bda9-28c5-5fef-9b9e-bf0846cc8903",
+        "software--402efa35-7d8c-5b74-a2d0-5960fc34e9b5",
+        "software--5d2a77d7-052c-504c-98e2-1041c418cf99",
+        "software--db66f860-5c25-5432-8eaf-3ab6ed242f5a",
+        "vulnerability--46827e7b-9fe1-517d-b7d9-45d91216babc"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-mongodb-cve-2026-141622",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mongodb-cve-2026-141622/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141622"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141622"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-mongodb-cve-2026-141622",
+      "x_craftedsignal_event_id": "brief-2026-12-09-mongodb-cve-2026-141622",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mongodb-cve-2026-141622/",
+      "x_craftedsignal_activity_at": "2026-12-09T14:38:44.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -48965,6 +49365,58 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--187944ae-f588-5671-be87-2c899b5b4780",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T14:37:28.000Z",
+      "modified": "2026-12-09T14:37:28.000Z",
+      "name": "Arista Edge Threat Management NG Firewall: RPC interface access control bypass (CVE-2026-136812)",
+      "description": "## Overview\n\nArista Edge Threat Management (formerly Untangle) NG Firewall contains a vulnerability in the Reports RPC interface. An authenticated, low-privileged user with access to the Reports module can exploit a missing access-control check to escalate their privileges. Successful exploitation may allow the user to expose or alter report data, or cause a denial-of-service condition for the reporting services.\n\n## Impact\n\nSuccessful exploitation could lead to unauthorized access to sensitive report data, modification of existing reports, or disruption of the NGFW reporting functionality. The vulnerability is rated with a CVSS v3.1 base score of 8.8.\n\n## Recommendation\n\n- Upgrade Arista Edge Threat Management - Arista NG Firewall to version 17.5.1 or later to remediate CVE-2026-136812.\n- As a temporary measure, restrict access to the NGFW administrative and Reports interfaces to trusted management networks and authorized users only.\n- Ensure users are granted the minimum privileges required for their assigned roles.",
+      "published": "2026-12-09T14:37:28.000Z",
+      "labels": [
+        "attack.privilege-escalation"
+      ],
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--ec369832-0ea9-5112-8ed3-9cfade815306",
+        "vulnerability--9515f625-1036-5c8a-b5bc-7d7c2fb4b00a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-arista-ngfw-rpc-access-control-cve-2026-136812",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-arista-ngfw-rpc-access-control-cve-2026-136812/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-136812"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136812"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/25284-security-advisory-0237"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-arista-ngfw-rpc-access-control-cve-2026-136812",
+      "x_craftedsignal_event_id": "brief-2026-12-09-arista-ngfw-rpc-access-control-cve-2026-136812",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-arista-ngfw-rpc-access-control-cve-2026-136812/",
+      "x_craftedsignal_activity_at": "2026-12-09T14:37:28.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--1885b178-4a69-583e-a4e1-6946f2ca9803",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T19:45:54.000Z",
@@ -52570,6 +53022,51 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--23c272fb-3a33-5689-bc63-73a5165b2694",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T14:36:55.000Z",
+      "modified": "2026-12-09T14:36:55.000Z",
+      "name": "Arista DANZ Monitoring Fabric: Packet deletion vulnerability (CVE-2026-136807)",
+      "description": "## Overview\nA vulnerability exists in the Floodlight (FL) RPCs for querying recorded packets on Arista DANZ Monitoring Fabric (DMF) Recorder Nodes and Service Nodes. The issue arises from improper handling of filter string input before submission to the query server. An attacker can craft specific filter strings that are misinterpreted by the query server as a packet deletion request, leading to unauthorized deletion of recorded traffic.\n\n## Impact\nSuccessful exploitation can result in the unauthorized deletion of recorded network packets. This impacts the integrity and availability of historical network telemetry data.\n\n## Recommendation\nUpgrade the DANZ Monitoring Fabric software to a remediated version. Arista recommends moving to the latest release in your current train:\n\n- Recorder Node (RN): Upgrade to 8.11.0, 8.10.1 (or later in the 8.10.x train), 8.9.1 (or later in the 8.9.x train), 8.8.1 (or later in the 8.8.x train), or 8.7.3 (or later in the 8.7.x train).\n- Service Node (SN): Upgrade to 8.11.0, 8.10.1 (or later in the 8.10.x train), or 8.9.1 (or later in the 8.9.x train).\n\nThere is no on-appliance mitigation available for this issue.",
+      "published": "2026-12-09T14:36:55.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--4ea12c02-e40b-50f5-9cc9-853cf28671fc",
+        "software--786a6302-d187-5668-989c-5c00abef38c1",
+        "vulnerability--c50dd37f-7899-5e86-ba89-5efa27daab92"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-arista-dmf-packet-deletion-cve-2026-136807",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-arista-dmf-packet-deletion-cve-2026-136807/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136807"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/25282-security-advisory-0235"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-arista-dmf-packet-deletion-cve-2026-136807",
+      "x_craftedsignal_event_id": "brief-2026-12-09-arista-dmf-packet-deletion-cve-2026-136807",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-arista-dmf-packet-deletion-cve-2026-136807/",
+      "x_craftedsignal_activity_at": "2026-12-09T14:36:55.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.9,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -58137,6 +58634,53 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--39008414-319d-5009-8488-ccf02909519b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T14:38:37.000Z",
+      "modified": "2026-12-09T14:38:37.000Z",
+      "name": "MongoDB Server: Denial of service via duplicate field name document injection (CVE-2026-141621)",
+      "description": "## Overview\n\nA vulnerability exists in MongoDB Server where an authenticated user holding ordinary write privileges can store documents containing repeated top-level field names. When such a document is replicated, the change record identifies the field by name only, causing replica set members to apply the update inconsistently. This inconsistency may lead to state divergence among cluster members, triggering node shutdowns and causing the replica set to stop accepting write operations until manual operator intervention occurs.\n\n## Impact\n\nThis vulnerability allows for a denial-of-service condition on the MongoDB replica set. The impact is limited to the unavailability of the service and potential data inconsistency between cluster nodes. The vulnerability does not allow for unauthorized code execution or privilege escalation.\n\n## Recommendation\n\n- Update MongoDB Server to the following fixed versions to address this vulnerability: \n - For the 9.0 branch, upgrade to 9.0.9 or later.\n - For the 8.3.x branch, upgrade to 8.3.18 or later.\n - For the 8.0.x branch, upgrade to 8.0.40 or later.\n - For the 7.0.x branch, upgrade to 7.0.50 or later.\n- Monitor MongoDB logs for unusual error patterns related to document replication or sudden node shutdowns that might indicate an attempt to exploit this vulnerability.",
+      "published": "2026-12-09T14:38:37.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1dd9b735-5301-581a-8ddb-08b7097e6a35",
+        "software--8dded582-a7cc-5d54-87d6-7b0282a0e6a6",
+        "software--ab8f0351-c743-5037-890d-8816e3f99c79",
+        "software--defa6ddb-d919-519e-8d6d-c77b174055e1",
+        "vulnerability--3484da1f-72c9-5bd7-b044-3aa26a188ed2"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-mongodb-cve-2026-141621",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mongodb-cve-2026-141621/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141621"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141621"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-mongodb-cve-2026-141621",
+      "x_craftedsignal_event_id": "brief-2026-12-09-mongodb-cve-2026-141621",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mongodb-cve-2026-141621/",
+      "x_craftedsignal_activity_at": "2026-12-09T14:38:37.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--390efb6f-3b78-5c60-a6fe-7117dfc19c59",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T10:32:00.000Z",
@@ -62248,6 +62792,49 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--45938a3f-7873-58f1-82d1-bdfd180730e9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T14:40:03.000Z",
+      "modified": "2026-12-09T14:40:03.000Z",
+      "name": "MongoDB Server: NULL pointer dereference (CVE-2026-147583)",
+      "description": "## Overview\n\nA NULL pointer dereference vulnerability in the MongoDB Server command reply handling can be triggered by an unauthenticated network client on a mongod node where sharding is not initialized, such as a standalone instance or a replica-set member. This vulnerability allows an attacker to cause the server process to terminate, leading to service unavailability until the process is restarted.\n\n## Impact\n\nSuccessful exploitation results in a denial-of-service condition due to the termination of the mongod process. The impact is limited to availability; no confidentiality or integrity impact is reported.\n\n## Recommendation\n\nUpgrade MongoDB Server to version 8.0.39 or later to address the vulnerability in the 8.0 release branch.",
+      "published": "2026-12-09T14:40:03.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--7e394302-85a8-54cd-8cee-aad51b26af1c",
+        "vulnerability--d99c5cd8-dfcf-58d7-ab5a-13559d4c2e96"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-mongodb-cve-2026-147583",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mongodb-cve-2026-147583/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147583"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147583"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-mongodb-cve-2026-147583",
+      "x_craftedsignal_event_id": "brief-2026-12-09-mongodb-cve-2026-147583",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mongodb-cve-2026-147583/",
+      "x_craftedsignal_activity_at": "2026-12-09T14:40:03.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--459457e4-6556-5c32-87e4-4ee4ce263895",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T17:26:13.000Z",
@@ -65963,6 +66550,51 @@
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-knex-sql-injection-cve-2026-142191/",
       "x_craftedsignal_activity_at": "2026-12-02T18:10:31.000Z",
       "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4d1d78f0-bb75-5706-91cc-989692854743",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T14:39:47.000Z",
+      "modified": "2026-12-09T14:39:47.000Z",
+      "name": "MongoDB Server: Sharding component authentication bypass (CVE-2026-147582)",
+      "description": "## Overview\nA missing authentication check in the sharding component of MongoDB Server allows an unauthenticated client to set internal logical time values that are restricted to cluster members. An attacker with network access to a shard or config server can inject these values, causing routed reads, writes, and administrative operations to become unavailable. Service restoration requires a coordinated stop and restart of all cluster nodes, with potential requirements for manual repair in some instances. This vulnerability affects sharded clusters; standalone mongod instances and non-sharded replica sets are not affected.\n\n## Impact\nSuccessful exploitation leads to a denial-of-service condition affecting routed cluster operations. Impact is limited to availability; confidentiality and integrity are not compromised by this flaw. Service recovery is complex, requiring a full cluster restart.\n\n## Recommendation\n- Upgrade MongoDB Server 8.0 to version 8.0.39 or later.\n- Upgrade MongoDB Server 7.0 to version 7.0.49 or later.\n- Limit network access to shard and config server ports to trusted clients only to mitigate the risk of unauthorized logical time injection.",
+      "published": "2026-12-09T14:39:47.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--7e394302-85a8-54cd-8cee-aad51b26af1c",
+        "software--9feef687-2a9b-5df2-aa20-6f2c456e51c7",
+        "vulnerability--8e1ea043-307e-5d8e-86f8-69b929cbd5f8"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-mongodb-sharding-auth-cve-2026-147582",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mongodb-sharding-auth-cve-2026-147582/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147582"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147582"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-mongodb-sharding-auth-cve-2026-147582",
+      "x_craftedsignal_event_id": "brief-2026-12-09-mongodb-sharding-auth-cve-2026-147582",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mongodb-sharding-auth-cve-2026-147582/",
+      "x_craftedsignal_activity_at": "2026-12-09T14:39:47.000Z",
+      "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -71468,6 +72100,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.7,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5fb6af91-ff14-5da6-aad3-2485dcc7f08f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T14:39:26.000Z",
+      "modified": "2026-12-09T14:39:26.000Z",
+      "name": "MongoDB Server: Heap buffer overflow in time-series data decompression (CVE-2026-141645)",
+      "description": "## Overview\nA heap buffer overflow vulnerability exists in MongoDB Server due to an integer wraparound during the decompression of compressed time-series column data. This flaw can be triggered by an authenticated user with basic read-write database privileges.\n\n## Attack Chain\nThe vulnerability is triggered by an authenticated user with basic read-write privileges, resulting in an overwrite of server heap memory. Following the memory overwrite, the server process terminates.\n\n## Impact\nSuccessful exploitation causes the MongoDB server process to terminate, resulting in a denial-of-service condition where the server is unavailable to all clients until it is manually restarted. The advisory does not indicate that this process enables remote code execution.\n\n## Recommendation\nTo remediate the vulnerability, upgrade to the following fixed versions:\n- For the 9.0 branch: upgrade to 9.0.9 or later.\n- For the 8.3.0 branch: upgrade to 8.3.18 or later.",
+      "published": "2026-12-09T14:39:26.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--402efa35-7d8c-5b74-a2d0-5960fc34e9b5",
+        "software--db66f860-5c25-5432-8eaf-3ab6ed242f5a",
+        "vulnerability--2d8bede2-3b25-5341-9830-0da7e3066d99"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-mongodb-cve-2026-141645",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mongodb-cve-2026-141645/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141645"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141645"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-mongodb-cve-2026-141645",
+      "x_craftedsignal_event_id": "brief-2026-12-09-mongodb-cve-2026-141645",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mongodb-cve-2026-141645/",
+      "x_craftedsignal_activity_at": "2026-12-09T14:39:26.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.1,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -80814,9 +81491,9 @@
       "id": "report--7e7c62fe-9de6-5c83-ad5d-1cc99b557ec5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T19:27:09.000Z",
-      "modified": "2026-12-09T14:31:59.000Z",
+      "modified": "2026-12-09T14:40:37.000Z",
       "name": "Adobe Security Updates - December 2026",
-      "description": "## Overview\n\nThis roundup covers 16 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 10.0. None are reported as actively exploited at the time of release. The issues affect Adobe Experience Manager Forms, After Effects, Campaign Classic, ColdFusion, Connect, Dreamweaver, Experience Manager, InCopy, InDesign.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-121900](#cve-2026-121900) | Connect | High | 8.3 | 0.96% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121900) (authoritative) |\n| [CVE-2026-121913](#cve-2026-121913) | Connect | High | 8.8 | 0.87% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121913) (authoritative) |\n| [CVE-2026-123256](#cve-2026-123256) | Experience Manager | High | 7.1 | 0.58% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123256) (authoritative) |\n| [CVE-2026-113516](#cve-2026-113516) | After Effects (\u003c= 26.5) | High | 7.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113516) (authoritative) |\n| [CVE-2026-123722](#cve-2026-123722) | Campaign Classic (\u003c= 7.4.5:9420) | Critical | 9.9 | 1.08% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123722) (authoritative) |\n| [CVE-2026-123723](#cve-2026-123723) | Campaign Classic (\u003c= 7.4.5:9420) | Critical | 9.9 | 1.08% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123723) (authoritative) |\n| [CVE-2026-123986](#cve-2026-123986) | Campaign Classic | Critical | 9.9 | 0.91% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123986) (authoritative) |\n| [CVE-2026-125675](#cve-2026-125675) | Campaign Classic (\u003c= 7.4.5:9420) | Critical | 9.9 | 1.08% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125675) (authoritative) |\n| [CVE-2026-125676](#cve-2026-125676) | Campaign Classic (* \u003c 7.4.5:9420) | Critical | 9.9 | 1.06% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125676) (authoritative) |\n| [CVE-2026-125716](#cve-2026-125716) | Campaign Classic (\u003c= 7.4.5:9420) | Critical | 9.3 | 1.15% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125716) (authoritative) |\n| [CVE-2026-141500](#cve-2026-141500) | Experience Manager (\u003c= 2026.10.29023) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141500) (authoritative) |\n| [CVE-2026-130532](#cve-2026-130532) | InCopy (\u003c= 22.0) | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130532) (authoritative) |\n| [CVE-2026-121303](#cve-2026-121303) | InDesign (\u003c= 22.0) | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121303) (authoritative) |\n| [CVE-2026-130526](#cve-2026-130526) | ColdFusion (2025 \u003c= 2025.14) | Critical | 10.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130526) (authoritative) |\n| [CVE-2026-141165](#cve-2026-141165) | Dreamweaver (\u003c= 21.8.2) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141165) (authoritative) |\n| [CVE-2026-121274](#cve-2026-121274) | Adobe Experience Manager Forms (6.5) | High | 7.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121274) (authoritative) |\n\n\n## By product\n\n- **Campaign Classic**: [CVE-2026-123722](#cve-2026-123722), [CVE-2026-123723](#cve-2026-123723), [CVE-2026-123986](#cve-2026-123986), [CVE-2026-125675](#cve-2026-125675), [CVE-2026-125676](#cve-2026-125676), [CVE-2026-125716](#cve-2026-125716)\n- **Connect**: [CVE-2026-121900](#cve-2026-121900), [CVE-2026-121913](#cve-2026-121913)\n- **Experience Manager**: [CVE-2026-123256](#cve-2026-123256), [CVE-2026-141500](#cve-2026-141500)\n\n## Recommendation\n\nReview affected products and apply Adobe's December 2026 security updates.\n\n## CVE-2026-121900\n\nAdobe Connect is vulnerable to SQL injection, which could allow a low-privileged attacker to execute arbitrary SQL commands and potentially lead to arbitrary code execution in the context of the application user. This vulnerability does not require user interaction for exploitation.\n\nAffected products:\n- Connect\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-121900\n\n## CVE-2026-121913\n\nAdobe Connect is vulnerable to an incorrect authorization flaw that allows a low-privileged attacker to escalate their privileges to access sensitive information or restricted functionality without requiring user interaction.\n\nAffected products:\n- Connect\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-121913\n\n## CVE-2026-123256\n\nAdobe Experience Manager contains an incorrect authorization vulnerability that allows a low-privileged attacker to bypass security controls and obtain unauthorized write access to the system. The vulnerability does not require user interaction for exploitation.\n\nAffected products:\n- Experience Manager\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-123256\n\n## CVE-2026-113516\n\nAdobe released a security update addressing multiple vulnerabilities in After Effects, including out-of-bounds writes, buffer overflows, path traversal, and input validation issues. These vulnerabilities could lead to arbitrary code execution, denial-of-service, or memory exposure if a user is tricked into opening a malicious file. There are no reports of active exploitation in the wild.\n\nAffected products:\n- After Effects (\u003c= 26.5)\n- After Effects (\u003c= 25.6.6)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-113516\n\n## CVE-2026-123722\n\nAdobe Campaign Classic is vulnerable to improper control of code generation, allowing a low-privileged attacker to execute arbitrary code without user interaction. The vulnerability involves a changed scope and carries a high CVSS severity, suggesting that successful exploitation could facilitate remote code execution in the context of the running application user.\n\nAffected products:\n- Campaign Classic (\u003c= 7.4.5:9420)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-123722\n\n## CVE-2026-123723\n\nAdobe Campaign Classic (ACC) is vulnerable to code injection, allowing a low-privileged attacker to execute arbitrary code without user interaction. The vulnerability is characterized by improper control of code generation and carries a CVSS base score of 9.9, indicating critical severity due to the potential for unauthenticated or low-privilege remote execution.\n\nAffected products:\n- Campaign Classic (\u003c= 7.4.5:9420)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-123723\n\n## CVE-2026-123986\n\nAdobe Campaign Classic (ACC) is vulnerable to a code injection vulnerability that allows low-privileged, unauthenticated attackers to execute arbitrary code with the privileges of the current user. The vulnerability does not require user interaction and involves a scope change, presenting a high risk for remote code execution within affected environments.\n\nAffected products:\n- Campaign Classic\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-123986\n\n## CVE-2026-125675\n\nAdobe Campaign Classic (ACC) is vulnerable to a code injection flaw that allows a low-privileged attacker to execute arbitrary code without user interaction. The vulnerability results in a change of scope, indicating a significant impact on system integrity and confidentiality.\n\nAffected products:\n- Campaign Classic (\u003c= 7.4.5:9420)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-125675\n\n## CVE-2026-125676\n\nAdobe Campaign Classic is vulnerable to an improper control of generation of code (code injection) flaw, allowing low-privileged authenticated attackers to execute arbitrary code within the context of the current user. The vulnerability does not require user interaction for exploitation and results in a change of scope.\n\nAffected products:\n- Campaign Classic (* \u003c 7.4.5:9420)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-125676\n\n## CVE-2026-125716\n\nAdobe Campaign Classic (ACC) contains a reflected cross-site scripting (XSS) vulnerability. An attacker can exploit this via a crafted URL or compromised webpage to execute arbitrary scripts in the context of the user's session, potentially leading to session hijacking or unauthorized actions.\n\nAffected products:\n- Campaign Classic (\u003c= 7.4.5:9420)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-125716\n\n## CVE-2026-141500\n\nAdobe Experience Manager is vulnerable to XXE (CVE-2026-141500) and code injection (CVE-2026-141501), both of which can lead to remote arbitrary code execution. These vulnerabilities have been addressed in security bulletin APSB26-236. Exploitation of the XXE vulnerability involves complex conditions but does not require user interaction.\n\nAffected products:\n- Experience Manager (\u003c= 2026.10.29023)\n- Experience Manager 6.5 (\u003c= Service Pack 26)\n- Experience Manager 6.5 LTS (\u003c= Service Pack 3)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-141500\n\n## CVE-2026-130532\n\nAdobe InCopy is vulnerable to multiple memory corruption issues, including out-of-bounds writes (CVE-2026-130532, CVE-2026-130533) and a NULL pointer dereference (CVE-2026-130530). Successful exploitation of the out-of-bounds write vulnerabilities requires a user to open a specially crafted malicious file, which could result in arbitrary code execution in the context of the current user. The NULL pointer dereference may result in an application denial-of-service condition.\n\nAffected products:\n- InCopy (\u003c= 22.0)\n- InCopy (LTS) (\u003c= 20.5.5)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-130532\n\n## CVE-2026-121303\n\nAdobe released security updates for InDesign Desktop and InDesign (LTS) addressing multiple high-severity vulnerabilities. Specifically, four out-of-bounds write vulnerabilities (CVE-2026-130538, CVE-2026-130535, CVE-2026-130534, and CVE-2026-121303) could lead to arbitrary code execution if a user is tricked into opening a specially crafted malicious file. Additionally, a NULL pointer dereference (CVE-2026-125726) may cause a denial-of-service condition. Users are advised to update to the latest versions.\n\nAffected products:\n- InDesign (\u003c= 22.0)\n- InDesign (LTS) (\u003c= 20.5.5)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-121303\n\n## CVE-2026-130526\n\nAdobe released a priority 2 security update for ColdFusion addressing multiple critical vulnerabilities, including XXE (CVE-2026-130526), code injection, and reflected XSS. These vulnerabilities allow for arbitrary code execution, privilege escalation, and security feature bypasses. Adobe states there is no evidence of active exploitation in the wild at the time of publication. Organizations are advised to update to ColdFusion 2025.15 or 2023.27 and follow the provided lockdown guides.\n\nAffected products:\n- ColdFusion (2025 \u003c= 2025.14)\n- ColdFusion (2023 \u003c= 2023.26)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-130526\n\n## CVE-2026-141165\n\nAdobe Dreamweaver versions 21.8.2 and earlier are susceptible to multiple vulnerabilities, including OS Command Injection (CWE-78), arbitrary code execution, path traversal, and buffer overflows. These vulnerabilities allow attackers to execute arbitrary code or perform unauthorized file system operations. Adobe has released security update 21.8.3 to address these issues. Exploitation of the primary OS Command Injection flaw (CVE-2026-141165) requires user interaction.\n\nAffected products:\n- Dreamweaver (\u003c= 21.8.2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-141165\n\n## CVE-2026-121274\n\nAdobe released security bulletin APSB26-106 addressing multiple critical and high-severity vulnerabilities in Adobe Experience Manager Forms 6.5 and 6.5 LTS JEE versions. The vulnerabilities include SSRF, deserialization of untrusted data, XXE, CSRF, stored XSS, and broken authentication, which could lead to arbitrary code execution, privilege escalation, and security feature bypasses. Adobe states they are not aware of any exploitation in the wild at the time of the release.\n\nAffected products:\n- Adobe Experience Manager Forms (6.5)\n- Adobe Experience Manager Forms 6.5 LTS (JEE)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-121274",
+      "description": "## Overview\n\nThis roundup covers 17 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 10.0. None are reported as actively exploited at the time of release. The issues affect Adobe Acrobat, Adobe Experience Manager Forms, After Effects, Campaign Classic, ColdFusion, Connect, Dreamweaver, Experience Manager, InCopy, InDesign.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-121900](#cve-2026-121900) | Connect | High | 8.3 | 0.96% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121900) (authoritative) |\n| [CVE-2026-121913](#cve-2026-121913) | Connect | High | 8.8 | 0.87% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121913) (authoritative) |\n| [CVE-2026-123256](#cve-2026-123256) | Experience Manager | High | 7.1 | 0.58% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123256) (authoritative) |\n| [CVE-2026-113516](#cve-2026-113516) | After Effects (\u003c= 26.5) | High | 7.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113516) (authoritative) |\n| [CVE-2026-123722](#cve-2026-123722) | Campaign Classic (\u003c= 7.4.5:9420) | Critical | 9.9 | 1.08% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123722) (authoritative) |\n| [CVE-2026-123723](#cve-2026-123723) | Campaign Classic (\u003c= 7.4.5:9420) | Critical | 9.9 | 1.08% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123723) (authoritative) |\n| [CVE-2026-123986](#cve-2026-123986) | Campaign Classic | Critical | 9.9 | 0.91% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123986) (authoritative) |\n| [CVE-2026-125675](#cve-2026-125675) | Campaign Classic (\u003c= 7.4.5:9420) | Critical | 9.9 | 1.08% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125675) (authoritative) |\n| [CVE-2026-125676](#cve-2026-125676) | Campaign Classic (* \u003c 7.4.5:9420) | Critical | 9.9 | 1.06% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125676) (authoritative) |\n| [CVE-2026-125716](#cve-2026-125716) | Campaign Classic (\u003c= 7.4.5:9420) | Critical | 9.3 | 1.15% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125716) (authoritative) |\n| [CVE-2026-141500](#cve-2026-141500) | Experience Manager (\u003c= 2026.10.29023) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141500) (authoritative) |\n| [CVE-2026-130532](#cve-2026-130532) | InCopy (\u003c= 22.0) | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130532) (authoritative) |\n| [CVE-2026-121303](#cve-2026-121303) | InDesign (\u003c= 22.0) | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121303) (authoritative) |\n| [CVE-2026-130526](#cve-2026-130526) | ColdFusion (2025 \u003c= 2025.14) | Critical | 10.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130526) (authoritative) |\n| [CVE-2026-141165](#cve-2026-141165) | Dreamweaver (\u003c= 21.8.2) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141165) (authoritative) |\n| [CVE-2026-121274](#cve-2026-121274) | Adobe Experience Manager Forms (6.5) | High | 7.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121274) (authoritative) |\n| [CVE-2026-138017](#cve-2026-138017) | Adobe Acrobat (\u003c= 26.003.22182) | High | 8.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138017) (authoritative) |\n\n\n## By product\n\n- **Campaign Classic**: [CVE-2026-123722](#cve-2026-123722), [CVE-2026-123723](#cve-2026-123723), [CVE-2026-123986](#cve-2026-123986), [CVE-2026-125675](#cve-2026-125675), [CVE-2026-125676](#cve-2026-125676), [CVE-2026-125716](#cve-2026-125716)\n- **Connect**: [CVE-2026-121900](#cve-2026-121900), [CVE-2026-121913](#cve-2026-121913)\n- **Experience Manager**: [CVE-2026-123256](#cve-2026-123256), [CVE-2026-141500](#cve-2026-141500)\n\n## Recommendation\n\nReview affected products and apply Adobe's December 2026 security updates.\n\n## CVE-2026-121900\n\nAdobe Connect is vulnerable to SQL injection, which could allow a low-privileged attacker to execute arbitrary SQL commands and potentially lead to arbitrary code execution in the context of the application user. This vulnerability does not require user interaction for exploitation.\n\nAffected products:\n- Connect\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-121900\n\n## CVE-2026-121913\n\nAdobe Connect is vulnerable to an incorrect authorization flaw that allows a low-privileged attacker to escalate their privileges to access sensitive information or restricted functionality without requiring user interaction.\n\nAffected products:\n- Connect\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-121913\n\n## CVE-2026-123256\n\nAdobe Experience Manager contains an incorrect authorization vulnerability that allows a low-privileged attacker to bypass security controls and obtain unauthorized write access to the system. The vulnerability does not require user interaction for exploitation.\n\nAffected products:\n- Experience Manager\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-123256\n\n## CVE-2026-113516\n\nAdobe released a security update addressing multiple vulnerabilities in After Effects, including out-of-bounds writes, buffer overflows, path traversal, and input validation issues. These vulnerabilities could lead to arbitrary code execution, denial-of-service, or memory exposure if a user is tricked into opening a malicious file. There are no reports of active exploitation in the wild.\n\nAffected products:\n- After Effects (\u003c= 26.5)\n- After Effects (\u003c= 25.6.6)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-113516\n\n## CVE-2026-123722\n\nAdobe Campaign Classic is vulnerable to improper control of code generation, allowing a low-privileged attacker to execute arbitrary code without user interaction. The vulnerability involves a changed scope and carries a high CVSS severity, suggesting that successful exploitation could facilitate remote code execution in the context of the running application user.\n\nAffected products:\n- Campaign Classic (\u003c= 7.4.5:9420)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-123722\n\n## CVE-2026-123723\n\nAdobe Campaign Classic (ACC) is vulnerable to code injection, allowing a low-privileged attacker to execute arbitrary code without user interaction. The vulnerability is characterized by improper control of code generation and carries a CVSS base score of 9.9, indicating critical severity due to the potential for unauthenticated or low-privilege remote execution.\n\nAffected products:\n- Campaign Classic (\u003c= 7.4.5:9420)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-123723\n\n## CVE-2026-123986\n\nAdobe Campaign Classic (ACC) is vulnerable to a code injection vulnerability that allows low-privileged, unauthenticated attackers to execute arbitrary code with the privileges of the current user. The vulnerability does not require user interaction and involves a scope change, presenting a high risk for remote code execution within affected environments.\n\nAffected products:\n- Campaign Classic\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-123986\n\n## CVE-2026-125675\n\nAdobe Campaign Classic (ACC) is vulnerable to a code injection flaw that allows a low-privileged attacker to execute arbitrary code without user interaction. The vulnerability results in a change of scope, indicating a significant impact on system integrity and confidentiality.\n\nAffected products:\n- Campaign Classic (\u003c= 7.4.5:9420)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-125675\n\n## CVE-2026-125676\n\nAdobe Campaign Classic is vulnerable to an improper control of generation of code (code injection) flaw, allowing low-privileged authenticated attackers to execute arbitrary code within the context of the current user. The vulnerability does not require user interaction for exploitation and results in a change of scope.\n\nAffected products:\n- Campaign Classic (* \u003c 7.4.5:9420)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-125676\n\n## CVE-2026-125716\n\nAdobe Campaign Classic (ACC) contains a reflected cross-site scripting (XSS) vulnerability. An attacker can exploit this via a crafted URL or compromised webpage to execute arbitrary scripts in the context of the user's session, potentially leading to session hijacking or unauthorized actions.\n\nAffected products:\n- Campaign Classic (\u003c= 7.4.5:9420)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-125716\n\n## CVE-2026-141500\n\nAdobe Experience Manager is vulnerable to XXE (CVE-2026-141500) and code injection (CVE-2026-141501), both of which can lead to remote arbitrary code execution. These vulnerabilities have been addressed in security bulletin APSB26-236. Exploitation of the XXE vulnerability involves complex conditions but does not require user interaction.\n\nAffected products:\n- Experience Manager (\u003c= 2026.10.29023)\n- Experience Manager 6.5 (\u003c= Service Pack 26)\n- Experience Manager 6.5 LTS (\u003c= Service Pack 3)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-141500\n\n## CVE-2026-130532\n\nAdobe InCopy is vulnerable to multiple memory corruption issues, including out-of-bounds writes (CVE-2026-130532, CVE-2026-130533) and a NULL pointer dereference (CVE-2026-130530). Successful exploitation of the out-of-bounds write vulnerabilities requires a user to open a specially crafted malicious file, which could result in arbitrary code execution in the context of the current user. The NULL pointer dereference may result in an application denial-of-service condition.\n\nAffected products:\n- InCopy (\u003c= 22.0)\n- InCopy (LTS) (\u003c= 20.5.5)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-130532\n\n## CVE-2026-121303\n\nAdobe released security updates for InDesign Desktop and InDesign (LTS) addressing multiple high-severity vulnerabilities. Specifically, four out-of-bounds write vulnerabilities (CVE-2026-130538, CVE-2026-130535, CVE-2026-130534, and CVE-2026-121303) could lead to arbitrary code execution if a user is tricked into opening a specially crafted malicious file. Additionally, a NULL pointer dereference (CVE-2026-125726) may cause a denial-of-service condition. Users are advised to update to the latest versions.\n\nAffected products:\n- InDesign (\u003c= 22.0)\n- InDesign (LTS) (\u003c= 20.5.5)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-121303\n\n## CVE-2026-130526\n\nAdobe released a priority 2 security update for ColdFusion addressing multiple critical vulnerabilities, including XXE (CVE-2026-130526), code injection, and reflected XSS. These vulnerabilities allow for arbitrary code execution, privilege escalation, and security feature bypasses. Adobe states there is no evidence of active exploitation in the wild at the time of publication. Organizations are advised to update to ColdFusion 2025.15 or 2023.27 and follow the provided lockdown guides.\n\nAffected products:\n- ColdFusion (2025 \u003c= 2025.14)\n- ColdFusion (2023 \u003c= 2023.26)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-130526\n\n## CVE-2026-141165\n\nAdobe Dreamweaver versions 21.8.2 and earlier are susceptible to multiple vulnerabilities, including OS Command Injection (CWE-78), arbitrary code execution, path traversal, and buffer overflows. These vulnerabilities allow attackers to execute arbitrary code or perform unauthorized file system operations. Adobe has released security update 21.8.3 to address these issues. Exploitation of the primary OS Command Injection flaw (CVE-2026-141165) requires user interaction.\n\nAffected products:\n- Dreamweaver (\u003c= 21.8.2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-141165\n\n## CVE-2026-121274\n\nAdobe released security bulletin APSB26-106 addressing multiple critical and high-severity vulnerabilities in Adobe Experience Manager Forms 6.5 and 6.5 LTS JEE versions. The vulnerabilities include SSRF, deserialization of untrusted data, XXE, CSRF, stored XSS, and broken authentication, which could lead to arbitrary code execution, privilege escalation, and security feature bypasses. Adobe states they are not aware of any exploitation in the wild at the time of the release.\n\nAffected products:\n- Adobe Experience Manager Forms (6.5)\n- Adobe Experience Manager Forms 6.5 LTS (JEE)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-121274\n\n## CVE-2026-138017\n\nAdobe has released a priority 3 security update addressing multiple vulnerabilities in Adobe Acrobat and Reader, including code injection, out-of-bounds write, use-after-free, and prototype pollution. These flaws allow for arbitrary code execution, privilege escalation, memory exposure, or denial-of-service, typically requiring user interaction by opening a malicious file. There is no evidence of active exploitation in the wild.\n\nAffected products:\n- Adobe Acrobat (\u003c= 26.003.22182)\n- Acrobat Reader (\u003c= 26.003.22182)\n- Acrobat 2024 (\u003c= 24.001.30429)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-138017",
       "published": "2026-12-01T19:27:09.000Z",
       "labels": [
         "roundup"
@@ -80838,6 +81515,7 @@
         "vulnerability--a1bf0774-bbe9-51d7-bcd5-92ea06dcce05",
         "vulnerability--a1c067b0-6dd5-5d6a-b8a3-b6ea578e36ae",
         "vulnerability--a2aa9b6d-8a3d-5df7-897c-28f8f69669f0",
+        "vulnerability--c16be430-afe8-5d2b-8e53-ab7c07b991b5",
         "vulnerability--cd8829ec-af06-5f62-8756-a2f38a9e4bef",
         "vulnerability--d4a2091d-88ac-5037-839a-76f2c9739d6f"
       ],
@@ -80849,15 +81527,15 @@
         },
         {
           "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138017"
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121315"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-adobe-security-updates",
       "x_craftedsignal_event_id": "brief-2026-12-adobe-security-updates",
-      "x_craftedsignal_revision": 14,
+      "x_craftedsignal_revision": 15,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-adobe-security-updates/",
-      "x_craftedsignal_activity_at": "2026-12-09T14:31:59.000Z",
+      "x_craftedsignal_activity_at": "2026-12-09T14:40:37.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
@@ -85320,6 +85998,53 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--8c77110f-b332-58b5-8829-3dd2aa2e0f83",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T14:39:04.000Z",
+      "modified": "2026-12-09T14:39:04.000Z",
+      "name": "MongoDB Server: Race condition denial of service (CVE-2026-141633)",
+      "description": "## Overview\nA race condition exists in the MongoDB Server document validation and aggregation expression handling. This vulnerability may allow a user with basic database write privileges to cause memory to be released more than once during concurrent write operations.\n\n## Impact\nSuccessful exploitation can result in corruption of server process memory and may cause the server to become unavailable. The vulnerability has a CVSS v3.1 base score of 7.1.\n\n## Recommendation\nUpgrade to the following versions to address CVE-2026-141633:\n- MongoDB Server 9.0: Upgrade to 9.0.9 or later.\n- MongoDB Server 8.3: Upgrade to 8.3.18 or later.\n- MongoDB Server 8.0: Upgrade to 8.0.40 or later.\n- MongoDB Server 7.0: Upgrade to 7.0.50 or later.",
+      "published": "2026-12-09T14:39:04.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1a14bda9-28c5-5fef-9b9e-bf0846cc8903",
+        "software--402efa35-7d8c-5b74-a2d0-5960fc34e9b5",
+        "software--5d2a77d7-052c-504c-98e2-1041c418cf99",
+        "software--db66f860-5c25-5432-8eaf-3ab6ed242f5a",
+        "vulnerability--2ff76324-21f1-5673-8ac4-8d296dcc637f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-mongodb-race-condition-cve-2026-141633",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mongodb-race-condition-cve-2026-141633/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141633"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141633"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-mongodb-race-condition-cve-2026-141633",
+      "x_craftedsignal_event_id": "brief-2026-12-09-mongodb-race-condition-cve-2026-141633",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mongodb-race-condition-cve-2026-141633/",
+      "x_craftedsignal_activity_at": "2026-12-09T14:39:04.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--8cb4a24b-d6b3-5397-88ac-7a8a49a4310e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T16:32:12.000Z",
@@ -85801,6 +86526,50 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--8e606a59-de76-57b3-8f02-47a13236adb7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T14:37:55.000Z",
+      "modified": "2026-12-09T14:37:55.000Z",
+      "name": "Arista Edge Threat Management: Captive Portal custom-handler unauthorized access (CVE-2026-136815)",
+      "description": "## Overview\nA vulnerability (CVE-2026-136815) exists in the Captive Portal custom-handler of Arista Edge Threat Management (formerly Untangle) NG Firewall. An unauthenticated remote attacker may leverage this flaw to access or alter information, or disrupt the service. Arista has provided a patch via software updates and an immediate manual mitigation script for the Apache configuration.\n\n## Impact\nSuccessful exploitation allows an unauthenticated remote attacker to access or modify information or cause a denial of service on the impacted Arista NG Firewall appliance.\n\n## Recommendation\n- Upgrade Arista NG Firewall to version 17.5.1 or later to fully remediate the vulnerability.\n- If patching is not immediately possible, execute the vendor-provided mitigation script in the appliance root shell to apply Apache deny rules and reload the service, as documented in Security Advisory 0237.",
+      "published": "2026-12-09T14:37:55.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--ec369832-0ea9-5112-8ed3-9cfade815306",
+        "vulnerability--d60f0469-71bb-5840-b437-d6c55400bf4c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-arista-ngfw-captive-portal-cve-2026-136815",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-arista-ngfw-captive-portal-cve-2026-136815/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136815"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/25284-security-advisory-0237"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-arista-ngfw-captive-portal-cve-2026-136815",
+      "x_craftedsignal_event_id": "brief-2026-12-09-arista-ngfw-captive-portal-cve-2026-136815",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-arista-ngfw-captive-portal-cve-2026-136815/",
+      "x_craftedsignal_activity_at": "2026-12-09T14:37:55.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -116897,6 +117666,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--f3328ef3-cdd2-5c63-970b-d3e93175c49a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T14:37:43.000Z",
+      "modified": "2026-12-09T14:37:43.000Z",
+      "name": "Arista Edge Threat Management NG Firewall: DaemonManager command execution (CVE-2026-136813)",
+      "description": "## Overview\nArista Edge Threat Management NG Firewall contains an improper input validation vulnerability in the DaemonManager interface. An authenticated user with high privileges can leverage this flaw to execute unauthorized operating system commands, potentially leading to unauthorized data modification, sensitive information exposure, or disruption of system operations.\n\n## Impact\nSuccessful exploitation allows an authenticated, high-privilege attacker to execute arbitrary OS commands on the appliance. This could lead to full system compromise or service disruption.\n\n## Recommendation\nUpgrade Arista Edge Threat Management NG Firewall to version 17.5.1 or later to remediate CVE-2026-136813. As an immediate interim measure, restrict access to the NGFW administrative and Reports interfaces to trusted management networks and authorized users, and follow the principle of least privilege for administrative accounts.",
+      "published": "2026-12-09T14:37:43.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--924f7199-e550-5fc8-852b-58ee2c3b3f24",
+        "vulnerability--328a8103-0197-5717-8e80-9fe719e91d80"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-arista-ngfw-cve-2026-136813",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-arista-ngfw-cve-2026-136813/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136813"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/25284-security-advisory-0237"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-arista-ngfw-cve-2026-136813",
+      "x_craftedsignal_event_id": "brief-2026-12-09-arista-ngfw-cve-2026-136813",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-arista-ngfw-cve-2026-136813/",
+      "x_craftedsignal_activity_at": "2026-12-09T14:37:43.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--f332ccbc-8fd2-5e8a-87c5-fa78f29f115c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T11:25:53.000Z",
@@ -117074,6 +117888,53 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f4277c03-afb1-5b5e-adae-b5c1e936c28b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T14:38:30.000Z",
+      "modified": "2026-12-09T14:38:30.000Z",
+      "name": "MongoDB Server: Authorization bypass in connection-source restrictions (CVE-2026-141618)",
+      "description": "## Overview\n\nA logic flaw in the MongoDB Server authorization component results in connection-source restrictions attached to a database role failing to apply when the role is provided via a client certificate instead of being retrieved from a stored account. An attacker possessing a client certificate and key issued by a trusted certificate authority, which identifies a specific role, can bypass network-based access restrictions and assume the privileges associated with that role (and any inherited roles) from unauthorized network locations.\n\n## Impact\n\nThis vulnerability may result in unintended data access or modification by allowing authenticated users to bypass configured network-source restrictions, thereby escalating their access rights relative to the intended network security policy. The vulnerability is rated with a CVSS v3.1 base score of 8.1.\n\n## Recommendation\n\nUpgrade MongoDB Server to the following fixed versions based on the affected branch:\n- For version 9.0, upgrade to 9.0.9 or later.\n- For version 8.3.0, upgrade to 8.3.18 or later.\n- For version 8.0, upgrade to 8.0.40 or later.\n- For version 7.0, upgrade to 7.0.50 or later.",
+      "published": "2026-12-09T14:38:30.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--293fc910-c685-510e-a868-b496496401f3",
+        "software--30bd1b29-016e-5b98-8525-03c2ab5fe5f8",
+        "software--b0cf2cd2-eff4-5cab-bbcc-74e2ab18d34f",
+        "software--ef5b3849-349f-52b5-aafb-bb3669c5ce6a",
+        "vulnerability--6dd771af-7cd6-5f0d-922d-9448a67bd7d0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-mongodb-authorization-flaw-cve-2026-141618",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mongodb-authorization-flaw-cve-2026-141618/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141618"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141618"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-mongodb-authorization-flaw-cve-2026-141618",
+      "x_craftedsignal_event_id": "brief-2026-12-09-mongodb-authorization-flaw-cve-2026-141618",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mongodb-authorization-flaw-cve-2026-141618/",
+      "x_craftedsignal_activity_at": "2026-12-09T14:38:30.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.1,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -118838,6 +119699,52 @@
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-teamviewer-path-traversal-cve-2026-111586/",
       "x_craftedsignal_activity_at": "2026-12-03T10:03:27.000Z",
       "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f97da438-8823-53bf-8dc2-2088aeee4b4b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T14:39:36.000Z",
+      "modified": "2026-12-09T14:39:36.000Z",
+      "name": "MongoDB Server: Unauthenticated diagnostic command denial of service (CVE-2026-147581)",
+      "description": "## Overview\n\nMongoDB Server contains a vulnerability where an unauthenticated party with network access can execute a specific diagnostic command. This command causes the server to tie up threads and connection slots for an attacker-determined duration. These resources are not released even after the attacker disconnects, which can lead to server exhaustion and prevent new connections until the service is restarted or an operator intervenes.\n\n## Impact\n\nSuccessful exploitation results in a denial-of-service (DoS) condition. The server becomes unable to process new incoming connections, including administrative traffic, requiring manual intervention or a service restart to restore normal operations.\n\n## Recommendation\n\nUpgrade to the following fixed versions:\n- For MongoDB Server 8.0: upgrade to 8.0.39 or later.\n- For MongoDB Server 7.0: upgrade to 7.0.49 or later.",
+      "published": "2026-12-09T14:39:36.000Z",
+      "object_refs": [
+        "attack-pattern--7fbd6d58-7528-54d9-a63e-ba73ac098f89",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0fda4f4c-526c-5cc7-b4aa-bad171193004",
+        "software--173f3a3e-dfe2-52b0-8599-afd961f798d6",
+        "vulnerability--c40c7cc8-90cc-54c4-8042-8017bd309eef"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-mongodb-server-denial-of-service-cve-2026-147581",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mongodb-server-denial-of-service-cve-2026-147581/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147581"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147581"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-mongodb-server-denial-of-service-cve-2026-147581",
+      "x_craftedsignal_event_id": "brief-2026-12-09-mongodb-server-denial-of-service-cve-2026-147581",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mongodb-server-denial-of-service-cve-2026-147581/",
+      "x_craftedsignal_activity_at": "2026-12-09T14:39:36.000Z",
+      "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -122004,6 +122911,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0fda4f4c-526c-5cc7-b4aa-bad171193004",
+      "name": "MongoDB Server (\u003e= 8.0, \u003c 8.0.39)",
+      "vendor": "MongoDB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--100b6e3b-3795-5456-83fc-2bac7f1fc2d4",
       "name": "Spring Cloud Config (3.1.0 - 3.1.16)",
       "vendor": "Spring"
@@ -122341,6 +123255,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--173f3a3e-dfe2-52b0-8599-afd961f798d6",
+      "name": "MongoDB Server (\u003e= 7.0, \u003c 7.0.49)",
+      "vendor": "MongoDB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--174e3352-87eb-5e41-b45a-cca5c6fbe7ad",
       "name": "Gammu (\u003c 1.45.2)",
       "vendor": "Gammu"
@@ -122529,6 +123450,13 @@
       "id": "software--19fc7d54-bdb0-5f2c-90b2-2f5bb010c68d",
       "name": "CAS (7.3.x prior to 7.3.9, 8.x prior to 8.0.5)",
       "vendor": "Apereo"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--1a14bda9-28c5-5fef-9b9e-bf0846cc8903",
+      "name": "MongoDB Server (\u003e= 7.0, \u003c 7.0.50)",
+      "vendor": "MongoDB"
     },
     {
       "type": "software",
@@ -122723,6 +123651,13 @@
       "id": "software--1d7a9e10-e313-5622-a2d0-e2a81a5bd054",
       "name": "AIX (7.2)",
       "vendor": "IBM"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--1dd9b735-5301-581a-8ddb-08b7097e6a35",
+      "name": "MongoDB Server (9.0 \u003c 9.0.9)",
+      "vendor": "MongoDB"
     },
     {
       "type": "software",
@@ -123273,6 +124208,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--293fc910-c685-510e-a868-b496496401f3",
+      "name": "MongoDB Server (8.3.0 before 8.3.18)",
+      "vendor": "MongoDB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--2972d266-8c38-5ada-9ac8-f4ea7e9a46c6",
       "name": "ZITADEL (\u003e= 3.0.0, \u003c 3.4.14)",
       "vendor": "ZITADEL"
@@ -123637,6 +124579,13 @@
       "id": "software--300151fb-13e1-51fd-93b5-19b5f0bd36ea",
       "name": "Spring Boot (\u003c 2.7.36)",
       "vendor": "Spring"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--30bd1b29-016e-5b98-8525-03c2ab5fe5f8",
+      "name": "MongoDB Server (9.0 before 9.0.9)",
+      "vendor": "MongoDB"
     },
     {
       "type": "software",
@@ -124333,6 +125282,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--402efa35-7d8c-5b74-a2d0-5960fc34e9b5",
+      "name": "MongoDB Server (\u003e= 9.0, \u003c 9.0.9)",
+      "vendor": "MongoDB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--40d5d023-dad7-53cc-bfd2-18d55a5550a9",
       "name": "Thim Core (\u003c 2.5.2)",
       "vendor": "ThimPress"
@@ -125008,6 +125964,13 @@
       "spec_version": "2.1",
       "id": "software--4e954190-10c0-5675-942a-3c5500c70c38",
       "name": "mbNET.mini (\u003e= 3.0.0, \u003c 3.0.4)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--4ea12c02-e40b-50f5-9cc9-853cf28671fc",
+      "name": "DANZ Monitoring Fabric (Service Node: 8.10.0, 8.9.0)",
+      "vendor": "Arista"
     },
     {
       "type": "software",
@@ -125714,6 +126677,13 @@
       "id": "software--5cb606de-c87a-561d-b697-9661cd36c64c",
       "name": "Ability™ Edgenius Server (\u003c= 3.2.4.1)",
       "vendor": "ABB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--5d2a77d7-052c-504c-98e2-1041c418cf99",
+      "name": "MongoDB Server (\u003e= 8.0, \u003c 8.0.40)",
+      "vendor": "MongoDB"
     },
     {
       "type": "software",
@@ -127096,6 +128066,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--786a6302-d187-5668-989c-5c00abef38c1",
+      "name": "DANZ Monitoring Fabric (Recorder Node: 8.10.0, 8.9.0, 8.8.0, 8.7.0 through 8.7.2)",
+      "vendor": "Arista"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--788e07fd-a826-56e8-89ef-1444f9d698b8",
       "name": "Branded Social Images (\u003c 1.2.3)",
       "vendor": "Acato"
@@ -127365,6 +128342,13 @@
       "spec_version": "2.1",
       "id": "software--7e197d2a-b02d-552e-8999-af8bb997ed0f",
       "name": "Kubernetes"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--7e394302-85a8-54cd-8cee-aad51b26af1c",
+      "name": "MongoDB Server (8.0 \u003c 8.0.39)",
+      "vendor": "MongoDB"
     },
     {
       "type": "software",
@@ -128145,6 +129129,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--8dded582-a7cc-5d54-87d6-7b0282a0e6a6",
+      "name": "MongoDB Server (7.0 \u003c 7.0.50)",
+      "vendor": "MongoDB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--8df17af2-8749-5512-8bfd-ffe33300a13b",
       "name": "webhookd (\u003e= 1.21.0, \u003c 1.22.1)",
       "vendor": "ncarlier"
@@ -128368,6 +129359,13 @@
       "id": "software--9235f708-a584-5781-93ec-6cc165d25499",
       "name": "Bosa (\u003c 1.7.1)",
       "vendor": "Bosa Themes"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--924f7199-e550-5fc8-852b-58ee2c3b3f24",
+      "name": "Arista Edge Threat Management - Arista NG Firewall (1.0.0 through 17.5.0)",
+      "vendor": "Arista"
     },
     {
       "type": "software",
@@ -129129,6 +130127,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--9feef687-2a9b-5df2-aa20-6f2c456e51c7",
+      "name": "MongoDB Server (7.0 \u003c 7.0.49)",
+      "vendor": "MongoDB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--a009cbec-f233-5b70-93e3-2942a15b6a71",
       "name": "TYPO3 Extensions",
       "vendor": "TYPO3"
@@ -129787,6 +130792,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--ab8f0351-c743-5037-890d-8816e3f99c79",
+      "name": "MongoDB Server (8.3.0 \u003c 8.3.18)",
+      "vendor": "MongoDB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--abb899f6-8222-5d9b-9e5e-860f12009989",
       "name": "Apollo Router Core (\u003e= 2.11.0, \u003c 2.16.1)",
       "vendor": "Apollo"
@@ -130045,6 +131057,13 @@
       "id": "software--b0c18b0e-e203-52d5-84bc-3a4a3b5edce1",
       "name": "Contrast (\u003c= 1.28.1)",
       "vendor": "Edgeless Systems"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--b0cf2cd2-eff4-5cab-bbcc-74e2ab18d34f",
+      "name": "MongoDB Server (8.0 before 8.0.40)",
+      "vendor": "MongoDB"
     },
     {
       "type": "software",
@@ -132205,6 +133224,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--db66f860-5c25-5432-8eaf-3ab6ed242f5a",
+      "name": "MongoDB Server (\u003e= 8.3.0, \u003c 8.3.18)",
+      "vendor": "MongoDB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--db8c38b1-c970-5809-ba8c-eb3476cbbd20",
       "name": "Nova 3 Firmware (\u003c 9.1.0.351(c00e351r1p1t8))"
     },
@@ -132310,6 +133336,13 @@
       "id": "software--deec2775-70b8-5d59-a16d-2834cc6ffb41",
       "name": "praisonai (pip)",
       "vendor": "MervinPraison"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--defa6ddb-d919-519e-8d6d-c77b174055e1",
+      "name": "MongoDB Server (8.0 \u003c 8.0.40)",
+      "vendor": "MongoDB"
     },
     {
       "type": "software",
@@ -133101,6 +134134,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--ec369832-0ea9-5112-8ed3-9cfade815306",
+      "name": "Arista Edge Threat Management - Arista NG Firewall (\u003c 17.5.1)",
+      "vendor": "Arista"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--ec495ae9-530b-56cd-87bf-c6b6c0a9f4cd",
       "name": "BR-6288ACL (\u003c= 1.12)",
       "vendor": "Edimax"
@@ -133188,6 +134228,13 @@
       "id": "software--ef0c36fb-907c-5623-b075-3c7ad194dd4d",
       "name": "Rancher Fleet",
       "vendor": "SUSE"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--ef5b3849-349f-52b5-aafb-bb3669c5ce6a",
+      "name": "MongoDB Server (7.0 before 7.0.50)",
+      "vendor": "MongoDB"
     },
     {
       "type": "software",
@@ -143022,6 +144069,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--2d8bede2-3b25-5341-9830-0da7e3066d99",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-141645",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-141645",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141645"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--2da0d749-e104-5df2-9a01-cdb607356d85",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -143486,6 +144549,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--2ff76324-21f1-5673-8ac4-8d296dcc637f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-141633",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-141633",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141633"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--30025388-dbb6-5b49-8ac7-e2dd6e71e37f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -143934,6 +145013,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--328a8103-0197-5717-8e80-9fe719e91d80",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-136813",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-136813",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136813"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--32ae9916-aa35-55a8-8bc5-d70eef605b00",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -144280,6 +145375,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-122214",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122214"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--3484da1f-72c9-5bd7-b044-3aa26a188ed2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-141621",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-141621",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141621"
         }
       ]
     },
@@ -147976,6 +149087,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-128317",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128317"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--46827e7b-9fe1-517d-b7d9-45d91216babc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-141622",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-141622",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141622"
         }
       ]
     },
@@ -156014,6 +157141,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--6dd771af-7cd6-5f0d-922d-9448a67bd7d0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-141618",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-141618",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141618"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--6dd78e28-28de-53e3-86d5-a7550c44f9dc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -162494,6 +163637,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--8e1ea043-307e-5d8e-86f8-69b929cbd5f8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147582",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147582",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147582"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--8e2b68f0-518a-5511-801e-1e572a4a74e2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -164024,6 +165183,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-140180",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140180"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--9515f625-1036-5c8a-b5bc-7d7c2fb4b00a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-136812",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-136812",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136812"
         }
       ]
     },
@@ -173086,6 +174261,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--c16be430-afe8-5d2b-8e53-ab7c07b991b5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-121315",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-121315",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121315"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--c16e79b1-8ecd-5adc-b3b3-0fc0d45f4050",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -173582,6 +174773,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--c40c7cc8-90cc-54c4-8042-8017bd309eef",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147581",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147581",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147581"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--c41452f7-e82b-51be-a117-13b357fdafc9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -173896,6 +175103,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-141900",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141900"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--c50dd37f-7899-5e86-ba89-5efa27daab92",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-136807",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-136807",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136807"
         }
       ]
     },
@@ -177550,6 +178773,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--d60f0469-71bb-5840-b437-d6c55400bf4c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-136815",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-136815",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136815"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--d638367c-ed37-5ff6-9a1c-3093f691ab36",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -178088,6 +179327,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-130130",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130130"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--d99c5cd8-dfcf-58d7-ab5a-13559d4c2e96",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147583",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147583",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147583"
         }
       ]
     },
