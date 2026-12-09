@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-adobe-security-updates
 event_id: brief-2026-12-adobe-security-updates
-revision: 12
-activity_at: "2026-12-09T14:17:37Z"
+revision: 13
+activity_at: "2026-12-09T14:20:35Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:29:15Z"
@@ -139,6 +139,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141165
+  - revision: 13
+    at: "2026-12-09T14:20:35Z"
+    checksum: sha256:c690f448944c1ac7478acce3f218f28b88254e96daa0123827f9efb78870e04e
+    summary: added CVE-2026-141165
+    changed_fields:
+      - content
+      - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141165
 title: Adobe Security Updates - December 2026
@@ -331,6 +340,7 @@ cves:
     cvss: 10
     kev_status: "false"
   - id: CVE-2026-141165
+    product: Dreamweaver (<= 21.8.2)
     kev_status: "false"
   - id: CVE-2026-125726
     kev_status: unknown
@@ -382,7 +392,7 @@ updates:
 
 ## Overview
 
-This roundup covers 14 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 10.0. None are reported as actively exploited at the time of release. The issues affect After Effects, Campaign Classic, ColdFusion, Connect, Experience Manager, InCopy, InDesign.
+This roundup covers 15 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 10.0. None are reported as actively exploited at the time of release. The issues affect After Effects, Campaign Classic, ColdFusion, Connect, Dreamweaver, Experience Manager, InCopy, InDesign.
 
 ## Summary
 
@@ -392,16 +402,17 @@ This roundup covers 14 Adobe security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-121913](#cve-2026-121913) | Connect | High | 8.8 | 0.87% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121913) (authoritative) |
 | [CVE-2026-123256](#cve-2026-123256) | Experience Manager | High | 7.1 | 0.58% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123256) (authoritative) |
 | [CVE-2026-113516](#cve-2026-113516) | After Effects (<= 26.5) | High | 7.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113516) (authoritative) |
-| [CVE-2026-123722](#cve-2026-123722) | Campaign Classic (<= 7.4.5:9420) | Critical | 9.9 | 1.06% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123722) (authoritative) |
-| [CVE-2026-123723](#cve-2026-123723) | Campaign Classic (<= 7.4.5:9420) | Critical | 9.9 | 1.06% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123723) (authoritative) |
-| [CVE-2026-123986](#cve-2026-123986) | Campaign Classic | Critical | 9.9 | 0.89% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123986) (authoritative) |
-| [CVE-2026-125675](#cve-2026-125675) | Campaign Classic (<= 7.4.5:9420) | Critical | 9.9 | 1.06% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125675) (authoritative) |
+| [CVE-2026-123722](#cve-2026-123722) | Campaign Classic (<= 7.4.5:9420) | Critical | 9.9 | 1.08% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123722) (authoritative) |
+| [CVE-2026-123723](#cve-2026-123723) | Campaign Classic (<= 7.4.5:9420) | Critical | 9.9 | 1.08% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123723) (authoritative) |
+| [CVE-2026-123986](#cve-2026-123986) | Campaign Classic | Critical | 9.9 | 0.91% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123986) (authoritative) |
+| [CVE-2026-125675](#cve-2026-125675) | Campaign Classic (<= 7.4.5:9420) | Critical | 9.9 | 1.08% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125675) (authoritative) |
 | [CVE-2026-125676](#cve-2026-125676) | Campaign Classic (* < 7.4.5:9420) | Critical | 9.9 | 1.06% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125676) (authoritative) |
 | [CVE-2026-125716](#cve-2026-125716) | Campaign Classic (<= 7.4.5:9420) | Critical | 9.3 | 1.15% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125716) (authoritative) |
 | [CVE-2026-141500](#cve-2026-141500) | Experience Manager (<= 2026.10.29023) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141500) (authoritative) |
 | [CVE-2026-130532](#cve-2026-130532) | InCopy (<= 22.0) | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130532) (authoritative) |
 | [CVE-2026-121303](#cve-2026-121303) | InDesign (<= 22.0) | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121303) (authoritative) |
 | [CVE-2026-130526](#cve-2026-130526) | ColdFusion (2025 <= 2025.14) | Critical | 10.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130526) (authoritative) |
+| [CVE-2026-141165](#cve-2026-141165) | Dreamweaver (<= 21.8.2) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141165) (authoritative) |
 
 
 ## By product
@@ -545,3 +556,12 @@ Affected products:
 - ColdFusion (2023 <= 2023.26)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130526
+
+## CVE-2026-141165
+
+Adobe Dreamweaver versions 21.8.2 and earlier are susceptible to multiple vulnerabilities, including OS Command Injection (CWE-78), arbitrary code execution, path traversal, and buffer overflows. These vulnerabilities allow attackers to execute arbitrary code or perform unauthorized file system operations. Adobe has released security update 21.8.3 to address these issues. Exploitation of the primary OS Command Injection flaw (CVE-2026-141165) requires user interaction.
+
+Affected products:
+- Dreamweaver (<= 21.8.2)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141165
