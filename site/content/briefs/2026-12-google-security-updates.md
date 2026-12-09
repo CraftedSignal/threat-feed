@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 40
-activity_at: "2026-12-09T19:17:55Z"
+revision: 41
+activity_at: "2026-12-09T19:21:16Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -438,6 +438,15 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58858
+  - revision: 41
+    at: "2026-12-09T19:21:16Z"
+    checksum: sha256:4b1569db3b4cad0a6587f2df18406d79312ea8053452c31790b15711075a9ff0
+    summary: added CVE-2026-58858
+    changed_fields:
+      - content
+      - cves
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58858
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
@@ -703,6 +712,7 @@ cves:
   - id: CVE-2026-141722
     kev_status: "false"
   - id: CVE-2026-58858
+    product: Android (17.0.qpr2)
     cvss: 8.4
     epss: 0.00168
     kev_status: "false"
@@ -742,7 +752,7 @@ updates:
 
 ## Overview
 
-This roundup covers 27 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, TensorFlow.
+This roundup covers 28 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, TensorFlow.
 
 ## Summary
 
@@ -775,11 +785,12 @@ This roundup covers 27 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-58820](#cve-2026-58820) | Android (16.0) | High | 7.8 | 0.08% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58820) (authoritative) |
 | [CVE-2026-141718](#cve-2026-141718) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141718) (authoritative) |
 | [CVE-2026-141722](#cve-2026-141722) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141722) (authoritative) |
+| [CVE-2026-58858](#cve-2026-58858) | Android (17.0.qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58858) (authoritative) |
 
 
 ## By product
 
-- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889), [CVE-2026-58849](#cve-2026-58849), [CVE-2026-58999](#cve-2026-58999), [CVE-2026-55267](#cve-2026-55267), [CVE-2026-59036](#cve-2026-59036), [CVE-2026-58948](#cve-2026-58948), [CVE-2026-59038](#cve-2026-59038), [CVE-2026-58950](#cve-2026-58950), [CVE-2026-58952](#cve-2026-58952), [CVE-2026-55291](#cve-2026-55291), [CVE-2026-59040](#cve-2026-59040), [CVE-2026-58820](#cve-2026-58820)
+- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889), [CVE-2026-58849](#cve-2026-58849), [CVE-2026-58999](#cve-2026-58999), [CVE-2026-55267](#cve-2026-55267), [CVE-2026-59036](#cve-2026-59036), [CVE-2026-58948](#cve-2026-58948), [CVE-2026-59038](#cve-2026-59038), [CVE-2026-58950](#cve-2026-58950), [CVE-2026-58952](#cve-2026-58952), [CVE-2026-55291](#cve-2026-55291), [CVE-2026-59040](#cve-2026-59040), [CVE-2026-58820](#cve-2026-58820), [CVE-2026-58858](#cve-2026-58858)
 - **Chrome**: [CVE-2026-2648](#cve-2026-2648), [CVE-2026-4455](#cve-2026-4455), [CVE-2026-6306](#cve-2026-6306)
 
 ## Recommendation
@@ -1018,3 +1029,12 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141718
 CVE-2026-141722 is a critical use-after-free vulnerability in the Preload component of Google Chrome. A remote attacker can exploit this via a specially crafted HTML page to execute arbitrary code outside the browser sandbox.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141722
+
+## CVE-2026-58858
+
+A privilege escalation vulnerability exists in the Android framework's PendingIntentRecord.java due to a confused deputy flaw within the sendInner method. An attacker can exploit this locally without requiring additional execution privileges or user interaction to achieve elevation of privilege.
+
+Affected products:
+- Android (17.0.qpr2)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58858
