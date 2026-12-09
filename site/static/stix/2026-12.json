@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--069a684b-1bba-58b6-9f0a-e3f3967560cd",
+  "id": "bundle--51a992ee-b5c2-5eed-b7b4-7ba46778e474",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2966,6 +2966,17 @@
       "relationship_type": "uses",
       "source_ref": "report--d230e429-c74d-5ddb-b2ee-30ad024f8cbd",
       "target_ref": "attack-pattern--5c7b2996-04b0-587c-b2de-8b20afcc2de6"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--076b1da2-f709-5e2e-85ec-959d05eaeeaa",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--925ccd10-c0ee-5961-afd2-895495380c01",
+      "target_ref": "vulnerability--8afe63f1-ce91-5d58-a4aa-180c9ebb8da7"
     },
     {
       "type": "relationship",
@@ -10611,6 +10622,17 @@
       "relationship_type": "has",
       "source_ref": "software--80486eae-d5c8-5645-a046-73de85296f6d",
       "target_ref": "vulnerability--93a9f27a-7fe1-5276-8f93-8ef7c55d0456"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3665ee8a-0118-59fb-a2a7-2a8670b9efb2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--cfc5ff01-585e-5e43-bcf2-9cf6559dc9d1",
+      "target_ref": "vulnerability--d0e80f9c-ea3a-5529-bab6-30fcbb00aabe"
     },
     {
       "type": "relationship",
@@ -25619,6 +25641,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--94ecba64-2a2d-5cb1-8eb1-6e7b6ceaad37",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--69ce841b-3082-5604-9566-1495a31b68ee",
+      "target_ref": "vulnerability--37178a68-fd2a-589f-aa3f-236d4a9669ec"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--950f93ba-49e7-525b-8fb1-7af7bb6722bd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -29817,6 +29850,17 @@
       "relationship_type": "has",
       "source_ref": "software--e5a6191d-0630-5f24-a361-79fb55e1234f",
       "target_ref": "vulnerability--c47b8ea5-66e0-566d-941c-f8cea64193e3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--af77bffe-f3e7-584b-a906-d8700711319a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a7a7777c-263a-5115-9bf7-bbc630706bdb",
+      "target_ref": "vulnerability--c217ea0c-299d-549b-bb24-a811e733b4bf"
     },
     {
       "type": "relationship",
@@ -86395,6 +86439,45 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--89d0779e-aa5d-5f57-8f7d-d0a82aa93f34",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T20:37:31.000Z",
+      "modified": "2026-12-09T20:37:31.000Z",
+      "name": "Apache Airflow FAB provider: Failure to revoke JWTs and sessions upon password change (CVE-2026-140280)",
+      "description": "## Overview\n\nCVE-2026-140280 identifies a security vulnerability in the Apache Airflow FAB auth manager (apache-airflow-providers-fab). When a user's password is changed or reset, previously issued API JWTs remain valid. Furthermore, existing UI sessions are not invalidated when the session table exceeds its size capacity. \n\n## Impact\n\nExisting API JWTs and UI sessions retain access to the platform following a user's password change, allowing continued access by the possessor of the credentials until the sessions or tokens expire.\n\n## Recommendation\n\nUpgrade to Apache Airflow FAB provider version 3.12.0 or later.",
+      "published": "2026-12-09T20:37:31.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--cfc5ff01-585e-5e43-bcf2-9cf6559dc9d1",
+        "vulnerability--d0e80f9c-ea3a-5529-bab6-30fcbb00aabe"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-airflow-fab-jwt-invalidation-cve-2026-140280",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-airflow-fab-jwt-invalidation-cve-2026-140280/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/1067"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-airflow-fab-jwt-invalidation-cve-2026-140280",
+      "x_craftedsignal_event_id": "brief-2026-12-09-airflow-fab-jwt-invalidation-cve-2026-140280",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-airflow-fab-jwt-invalidation-cve-2026-140280/",
+      "x_craftedsignal_activity_at": "2026-12-09T20:37:31.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--89d2d760-1881-531d-bf73-5bd110faeaac",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-05T14:47:22.000Z",
@@ -97184,6 +97267,45 @@
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-grav-api-auth-bypass-cve-2026-145025/",
       "x_craftedsignal_activity_at": "2026-12-04T18:36:09.000Z",
       "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a8842f78-0f5b-5823-a273-05e6eac663f5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T20:37:02.000Z",
+      "modified": "2026-12-09T20:37:02.000Z",
+      "name": "Apache Airflow FAB provider: Improper session invalidation in /pluginsv2",
+      "description": "## Overview\nApache Airflow FAB provider versions before 3.12.0 are vulnerable to session persistence issues within the /pluginsv2 application endpoint. Sessions at this endpoint are implemented as signed-cookie sessions that are not stored in the session table. As a result, standard security events such as password resets or logouts do not invalidate these sessions, nor does the session's maximum lifetime.\n\n## Impact\nA user in possession of a signed-cookie session for the /pluginsv2 endpoint can maintain access to the application and continue to generate API tokens even after the legitimate account owner has performed a password reset or logged out.\n\n## Recommendation\nUpgrade the Apache Airflow FAB provider to version 3.12.0 or later to ensure proper session invalidation.",
+      "published": "2026-12-09T20:37:02.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a7a7777c-263a-5115-9bf7-bbc630706bdb",
+        "vulnerability--c217ea0c-299d-549b-bb24-a811e733b4bf"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-apache-airflow-fab-session-persistence-cve-2026-141357",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apache-airflow-fab-session-persistence-cve-2026-141357/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/1071"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-apache-airflow-fab-session-persistence-cve-2026-141357",
+      "x_craftedsignal_event_id": "brief-2026-12-09-apache-airflow-fab-session-persistence-cve-2026-141357",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-airflow-fab-session-persistence-cve-2026-141357/",
+      "x_craftedsignal_activity_at": "2026-12-09T20:37:02.000Z",
+      "x_craftedsignal_severity": "low",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -112682,6 +112804,45 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--dc2a2c26-0c59-5995-8003-066c458b93eb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T20:36:34.000Z",
+      "modified": "2026-12-09T20:36:34.000Z",
+      "name": "Apache Airflow Huggingface provider: StreamDatasetOperator File Disclosure (CVE-2026-141125)",
+      "description": "## Overview\nIn the Apache Airflow Huggingface provider (apache-airflow-providers-huggingface), the StreamDatasetOperator is used to copy datasets from the Hugging Face Hub. A vulnerability exists where an entity with the ability to commit to a source dataset can name local files or URLs in a media column, such as an Image or Audio column. When processed, the operator may publish these worker files.\n\n## Impact\nThe operator may inadvertently expose worker files or local resources based on content provided within a manipulated dataset.\n\n## Recommendation\nUpgrade the apache-airflow-providers-huggingface package to version 0.1.1 or later.",
+      "published": "2026-12-09T20:36:34.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--69ce841b-3082-5604-9566-1495a31b68ee",
+        "vulnerability--37178a68-fd2a-589f-aa3f-236d4a9669ec"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-airflow-huggingface-vuln-cve-2026-141125",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-airflow-huggingface-vuln-cve-2026-141125/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/1074"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-airflow-huggingface-vuln-cve-2026-141125",
+      "x_craftedsignal_event_id": "brief-2026-12-09-airflow-huggingface-vuln-cve-2026-141125",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-airflow-huggingface-vuln-cve-2026-141125/",
+      "x_craftedsignal_activity_at": "2026-12-09T20:36:34.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--dc536ecb-5978-5b25-8034-f563b378cd24",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T20:35:46.000Z",
@@ -112772,6 +112933,45 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--dc7065e0-ea5a-5f29-89a8-3bcc1cf04ad5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T20:36:55.000Z",
+      "modified": "2026-12-09T20:36:55.000Z",
+      "name": "Apache Airflow FAB provider: Unauthorized asset information disclosure (CVE-2026-141403)",
+      "description": "## Overview\n\nA vulnerability exists in the `apache-airflow-providers-fab` package where the `get_authorized_assets` function incorrectly returns all assets to any authenticated user. This flaw occurs because the auth manager fails to verify whether a user possesses the \"Assets read\" permission. Consequently, users with roles limited to viewing DAGs can gain unauthorized visibility into the names and URIs of assets associated with those DAGs.\n\n## Impact\n\nAuthenticated users with restricted access roles can perform unauthorized information disclosure by viewing metadata (names and URIs) of assets to which they were not granted explicit access.\n\n## Recommendation\n\nUpgrade the Apache Airflow FAB provider to version 3.12.0 or later to apply the fix for CVE-2026-141403.",
+      "published": "2026-12-09T20:36:55.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--925ccd10-c0ee-5961-afd2-895495380c01",
+        "vulnerability--8afe63f1-ce91-5d58-a4aa-180c9ebb8da7"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-apache-airflow-fab-vulnerability-cve-2026-141403",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apache-airflow-fab-vulnerability-cve-2026-141403/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/1072"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-apache-airflow-fab-vulnerability-cve-2026-141403",
+      "x_craftedsignal_event_id": "brief-2026-12-09-apache-airflow-fab-vulnerability-cve-2026-141403",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-airflow-fab-vulnerability-cve-2026-141403/",
+      "x_craftedsignal_activity_at": "2026-12-09T20:36:55.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -130325,6 +130525,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--69ce841b-3082-5604-9566-1495a31b68ee",
+      "name": "apache-airflow-providers-huggingface",
+      "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--69e22910-8fdc-5808-9ed1-80fad1ec547f",
       "name": "Ability™ Edgenius Gateway (\u003c= 3.2.4.1)",
       "vendor": "ABB"
@@ -132391,6 +132598,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--925ccd10-c0ee-5961-afd2-895495380c01",
+      "name": "Apache Airflow FAB provider (\u003e= 3.9.0, \u003c 3.12.0)",
+      "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--929fda09-abfd-551c-baeb-0285d9ad773b",
       "name": "Linux Kernel (7.2:rc4)",
       "vendor": "Linux"
@@ -133617,6 +133831,13 @@
       "spec_version": "2.1",
       "id": "software--a7964c4a-e629-5fd0-95d5-da38e8e0d43c",
       "name": "SAP IQ"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--a7a7777c-263a-5115-9bf7-bbc630706bdb",
+      "name": "Apache Airflow FAB provider (\u003c 3.12.0)",
+      "vendor": "Apache"
     },
     {
       "type": "software",
@@ -135710,6 +135931,13 @@
       "id": "software--cfa96390-c466-58c4-96fb-6f8d061c2fee",
       "name": "Linux Kernel (6.4+)",
       "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--cfc5ff01-585e-5e43-bcf2-9cf6559dc9d1",
+      "name": "apache-airflow-providers-fab",
+      "vendor": "Apache"
     },
     {
       "type": "software",
@@ -149309,6 +149537,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-133300",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--37178a68-fd2a-589f-aa3f-236d4a9669ec",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-141125",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-141125",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141125"
         }
       ]
     },
@@ -166723,6 +166967,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--8afe63f1-ce91-5d58-a4aa-180c9ebb8da7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-141403",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-141403",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141403"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--8b1c64fa-5aeb-5bf7-bcb6-98dc107802c2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -178147,6 +178407,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--c217ea0c-299d-549b-bb24-a811e733b4bf",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-141357",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-141357",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141357"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--c230d414-d042-533f-b626-168d7f61f003",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -181485,6 +181761,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-133401",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133401"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--d0e80f9c-ea3a-5529-bab6-30fcbb00aabe",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-140280",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-140280",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140280"
         }
       ]
     },
