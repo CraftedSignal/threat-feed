@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--171500d6-94c2-5a90-80cf-b03fc15f7d55",
+  "id": "bundle--e2b2dc78-0401-5c17-91fb-39727c14893e",
   "objects": [
     {
       "type": "attack-pattern",
@@ -30345,6 +30345,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--33e5d0f8-e4d8-5f17-8757-962671013af9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c16ecd77-4e15-500d-b056-393b746dbf80",
+      "target_ref": "vulnerability--9d044c3d-720e-5c36-bec8-c6346513983b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--33eff16e-577e-57db-b4f8-4c2e8ddb2e18",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -40021,6 +40032,17 @@
       "relationship_type": "has",
       "source_ref": "software--fbcc1561-d563-5fcd-a4f0-89756afbc6f4",
       "target_ref": "vulnerability--f147f366-721d-5a68-9514-1983d3ef2180"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--48a45a9b-c128-52af-bc7a-07dd1902548c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--dca4de2c-c0d9-53c5-8c6d-0e13fde3cc4a",
+      "target_ref": "vulnerability--9d044c3d-720e-5c36-bec8-c6346513983b"
     },
     {
       "type": "relationship",
@@ -138501,6 +138523,54 @@
       },
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_epss_max": 0.00129,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0a241599-3e9f-5a27-992f-7b3111f209ff",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T04:30:55.000Z",
+      "modified": "2026-12-09T04:30:55.000Z",
+      "name": "Chromium: Skia information leak (CVE-2026-141706)",
+      "description": "## Overview\nA vulnerability exists in the Skia graphics library in Google Chrome. An attacker could exploit this to leak cross-origin data through a specially crafted HTML page.\n\n## Impact\nSuccessful exploitation allows a remote attacker to leak cross-origin data.\n\n## Recommendation\nFor Google Chrome, upgrade to version 158.0.8127.107 or later. For Microsoft Edge, users should refer to Google Chrome Releases for patch information as Microsoft Edge ingests Chromium.",
+      "published": "2026-12-09T04:30:55.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c16ecd77-4e15-500d-b056-393b746dbf80",
+        "software--dca4de2c-c0d9-53c5-8c6d-0e13fde3cc4a",
+        "vulnerability--9d044c3d-720e-5c36-bec8-c6346513983b"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-chromium-skia-leak-cve-2026-141706",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-chromium-skia-leak-cve-2026-141706/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://chromereleases.googleblog.com/2026"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141706"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141706"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-chromium-skia-leak-cve-2026-141706",
+      "x_craftedsignal_event_id": "brief-2026-12-09-chromium-skia-leak-cve-2026-141706",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-chromium-skia-leak-cve-2026-141706/",
+      "x_craftedsignal_activity_at": "2026-12-09T04:30:55.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -478823,6 +478893,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-128272",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128272"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--9d044c3d-720e-5c36-bec8-c6346513983b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-141706",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-141706",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141706"
         }
       ]
     },
