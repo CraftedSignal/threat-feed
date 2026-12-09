@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--d51211cd-750a-52df-aff7-6e2296a1c574",
+  "id": "bundle--16c6ed45-1dc9-592d-a114-3cd7e80c0abe",
   "objects": [
     {
       "type": "attack-pattern",
@@ -104713,6 +104713,17 @@
       "relationship_type": "has",
       "source_ref": "software--95377f18-2d6b-5c5f-93bc-b3f414971374",
       "target_ref": "vulnerability--41c40dd7-4b5a-5bbd-a08f-f74aab4e9cc5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e548342b-c199-5c88-8d97-039f35cddfd8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--27adfc94-50b6-5ecb-88bc-f7e26b1ee1c7",
+      "target_ref": "vulnerability--ebd5f447-6b01-5bad-a672-375d2ae023b2"
     },
     {
       "type": "relationship",
@@ -289794,12 +289805,13 @@
       "id": "report--d990f0d4-cf83-5d7a-b3a4-1a210838f994",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-03T16:00:48.000Z",
-      "modified": "2026-11-03T16:15:50.000Z",
-      "name": "MongoDB Node.js Driver: Connection Management Data Disclosure (CVE-2026-119179)",
-      "description": "A flaw in the connection management layer of the MongoDB Node.js driver can leave a pooled network connection in the pool for reuse while data from an earlier operation is still outstanding. In applications that enable an optional client-side operation timeout, an unauthenticated party can cause database replies to be paired with the wrong requests. This may result in the unintended disclosure of other users' records, incorrect operation results, or failures of legitimate requests.\n",
+      "modified": "2026-12-09T13:55:22.000Z",
+      "name": "MongoDB Node.js Driver data exposure in client-side timeout feature (CVE-2026-119179)",
+      "description": "## Overview\n\nThe MongoDB Node.js driver (npm package 'mongodb') contains a vulnerability in its connection management layer that can expose one user's database records to another. The issue occurs only in applications that have enabled the experimental client-side operation timeout feature by setting the 'timeoutMS' option. If a write operation is sent but exceeds the allocated 'timeoutMS' budget before a response is received, the driver throws a 'MongoOperationTimeoutError' but fails to properly close or flush the underlying network connection. This tainted connection is returned to the pool, and subsequent operations on that same connection may receive the buffered response from the previous, timed-out operation.\n\n## Impact\n\nWhen this flaw is triggered in multi-user applications, it results in the unintended disclosure of database records, as operations may receive incorrect results intended for different requests or users. Applications that do not enable 'timeoutMS' are not affected by this vulnerability.\n\n## Recommendation\n\n1. For users on the 6.x release branch: Upgrade to version 6.22.0 or later.\n2. For users on the 7.x release branch: Upgrade to version 7.8.0 or later.\n3. If an immediate upgrade is not possible, disable the 'timeoutMS' feature across the application, including in client options, connection strings, Db settings, and Collection configurations, as this feature has been deprecated in the fixed releases.\n4. Audit application configurations to confirm whether 'timeoutMS' is currently in use.",
       "published": "2026-11-03T16:00:48.000Z",
       "object_refs": [
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--27adfc94-50b6-5ecb-88bc-f7e26b1ee1c7",
         "software--45f94eba-282d-5afb-b8af-824b8de0b61e",
         "vulnerability--ebd5f447-6b01-5bad-a672-375d2ae023b2"
       ],
@@ -289808,6 +289820,14 @@
           "source_name": "craftedsignal",
           "external_id": "brief-2026-11-03-mongodb-nodejs-driver-vulnerability",
           "url": "https://feed.craftedsignal.io/briefs/2026-11-mongodb-nodejs-driver-vulnerability/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-119179"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-77w5-j825-v4qm"
         },
         {
           "source_name": "reference",
@@ -289821,9 +289841,9 @@
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-03-mongodb-nodejs-driver-vulnerability",
       "x_craftedsignal_event_id": "brief-2026-11-03-mongodb-nodejs-driver-vulnerability",
-      "x_craftedsignal_revision": 2,
+      "x_craftedsignal_revision": 3,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-mongodb-nodejs-driver-vulnerability/",
-      "x_craftedsignal_activity_at": "2026-11-03T16:15:50.000Z",
+      "x_craftedsignal_activity_at": "2026-12-09T13:55:22.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -325474,6 +325494,13 @@
       "id": "software--27a4173f-e379-5d55-87cc-18d53460a263",
       "name": "Event Tickets with Ticket Scanner (\u003c= 3.3.1)",
       "vendor": "sasonikolov"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--27adfc94-50b6-5ecb-88bc-f7e26b1ee1c7",
+      "name": "mongodb (npm package)",
+      "vendor": "MongoDB"
     },
     {
       "type": "software",

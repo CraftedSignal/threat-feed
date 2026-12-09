@@ -1,12 +1,27 @@
 ---
 brief_id: brief-2026-12-09-django-cms-admin-takeover-ghsa-vwcw-r26r-22cc
 event_id: brief-2026-12-09-django-cms-admin-takeover-ghsa-vwcw-r26r-22cc
-revision: 1
-activity_at: "2026-12-09T02:57:53Z"
+revision: 2
+activity_at: "2026-12-09T13:55:22Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-09T13:55:22Z"
+    checksum: sha256:4c9737ef8c749dc95827b70a3876d7f339fedb9b66417e94aab0fef0c92e001a
+    summary: new product
+    changed_fields:
+      - affected_products
+      - cpes
+      - lastmod
+      - references
+      - ttps
+      - updates
+    source_urls:
+      - https://github.com/advisories/GHSA-79vf-xh44-8cpm
 title: 'django-cms: Delegated administrator privilege escalation'
 slug: 2026-12-django-cms-admin-takeover-ghsa-vwcw-r26r-22cc
 description: A privilege escalation vulnerability in django-cms allows delegated administrators to take over superuser accounts if those accounts are registered as PageUser records.
 date: "2026-12-09T02:57:53Z"
+lastmod: "2026-12-09T13:53:53Z"
 type: advisory
 types:
   - advisory
@@ -21,10 +36,13 @@ source_assessment:
   likelihood: likely
 qa_status:
   verdict: pass
+cpes:
+  - cpe:2.3:a:django-cms:django_cms:*:*:*:*:*:*:*:*
 has_poc: true
 vendors:
   - Django CMS
 products:
+  - django CMS
   - django-cms
 product_versions:
   - product: django-cms
@@ -37,8 +55,14 @@ mitre_ttps:
     technique_id: T1068
     technique_name: Exploitation for Privilege Escalation
     evidence: Delegated django CMS administrators can take over superuser accounts
+  - tactic_id: TA0005
+    tactic_name: Defense Evasion
+    technique_id: T1190
+    technique_name: Exploit Public-Facing Application
+    evidence: The move-plugin admin endpoint accepts a client-supplied plugin_parent, which was resolved against the target placeholder only on the move path; the paste and cut paths fell through to an unscoped lookup.
 references:
   - https://github.com/advisories/GHSA-vwcw-r26r-22cc
+  - https://github.com/advisories/GHSA-79vf-xh44-8cpm
 action_plan:
   priority: elevated
   immediate_actions:
@@ -58,6 +82,14 @@ action_plan:
       confidence: high
       disposition: hunt_now
       evidence: The proof of concept shows the attacker accessing /admin/cms/pageuser/<victim_pk>/password/
+updates:
+  - at: "2026-12-09T13:53:53Z"
+    level: L1
+    summary: new product
+    sources:
+      - ghsa
+    source_urls:
+      - https://github.com/advisories/GHSA-79vf-xh44-8cpm
 ---
 
 ## Overview
