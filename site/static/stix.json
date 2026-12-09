@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--44e5fd29-d076-569d-b9f3-90e716446691",
+  "id": "bundle--a5547e84-b131-58fa-8b99-c9dc28dccdf3",
   "objects": [
     {
       "type": "attack-pattern",
@@ -92876,6 +92876,17 @@
       "relationship_type": "has",
       "source_ref": "software--b8457974-730c-5fe4-99c2-ec92ecce388f",
       "target_ref": "vulnerability--9d67dea5-a535-54d0-834d-f43c94aa12c0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b239f6d0-a4c8-57c7-840d-60e6302b3fcd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0ce16616-0593-5ec5-9616-217c8880e69c",
+      "target_ref": "vulnerability--db89d531-f819-5d53-91d9-107ec5411fc9"
     },
     {
       "type": "relationship",
@@ -210550,6 +210561,51 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--51fee317-4e11-5cb1-8375-6f2d0d616588",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T14:56:14.000Z",
+      "modified": "2026-12-09T14:56:14.000Z",
+      "name": "Apache OFBiz: Authorization bypass in timesheet and time entry services (CVE-2026-129819)",
+      "description": "## Overview\n\nApache OFBiz versions 24.09 before 24.09.09 are affected by an authorization bypass vulnerability (CVE-2026-129819). The vulnerability resides in the timesheet and time entry services and can be exploited by an authenticated user with low-privilege access to the WorkEffort application, or to the Project Manager or Scrum plugins. Successful exploitation allows unauthorized modification or deletion of other parties' timesheets and time entries, which are used to generate invoices.\n\n## Impact\n\nAn authenticated attacker can unauthorizedly modify or delete time entries and timesheets belonging to other parties. As these entries feed invoicing processes, this could result in financial data integrity issues or billing errors.\n\n## Recommendation\n\n- Upgrade to Apache OFBiz version 24.09.09 or later to remediate CVE-2026-129819.\n- Audit logs for the WorkEffort application, Project Manager, and Scrum plugins for unusual update or deletion activity, particularly involving the updateTimesheet, createTimeEntry, updateTimeEntry, and deleteTimeEntry service requests.",
+      "published": "2026-12-09T14:56:14.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0ce16616-0593-5ec5-9616-217c8880e69c",
+        "vulnerability--db89d531-f819-5d53-91d9-107ec5411fc9"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-apache-ofbiz-auth-bypass-cve-2026-129819",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apache-ofbiz-auth-bypass-cve-2026-129819/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-129819"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129819"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-apache-ofbiz-auth-bypass-cve-2026-129819",
+      "x_craftedsignal_event_id": "brief-2026-12-09-apache-ofbiz-auth-bypass-cve-2026-129819",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-ofbiz-auth-bypass-cve-2026-129819/",
+      "x_craftedsignal_activity_at": "2026-12-09T14:56:14.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_epss_max": 0.00292,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -379945,6 +380001,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0ce16616-0593-5ec5-9616-217c8880e69c",
+      "name": "Apache OFBiz (\u003e= 24.09.03, \u003c 24.09.09)",
+      "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--0ce1d86d-3ffc-59e2-bb29-feb70ca3d8a4",
       "name": "jal (\u003c= 2026.11.3)",
       "vendor": "titov-vv"
@@ -511447,6 +511510,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-129797",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129797"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--db89d531-f819-5d53-91d9-107ec5411fc9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-129819",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-129819",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129819"
         }
       ]
     },
