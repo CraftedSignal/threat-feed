@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 150
-activity_at: "2026-12-09T22:32:51Z"
+revision: 151
+activity_at: "2026-12-09T23:58:15Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -2083,11 +2083,23 @@ revision_history:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-109453
       - https://nvd.nist.gov/vuln/detail/CVE-2026-70106
+  - revision: 151
+    at: "2026-12-09T23:58:15Z"
+    checksum: sha256:35068c40af5cc9fac86e0cba867f14978d0c59bcdfe8add839f683311bee717e
+    summary: added CVE-2026-139918
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139918
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-09T21:47:31Z"
+lastmod: "2026-12-09T23:57:34Z"
 type: threat
 types:
   - threat
@@ -6702,6 +6714,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-09T12:41:39.396217083Z
+  CVE-2026-139918:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T23:57:32.909412289Z
   CVE-2026-139920:
     status: verified
     source: cve_program
@@ -13053,16 +13069,18 @@ cves:
     cvss: 7.8
     epss: 0.00499
     kev_status: "false"
+  - id: CVE-2026-139918
+    cvss: 4.7
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-70106
+  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139918
 updates:
-  - at: "2026-12-09T21:46:26Z"
+  - at: "2026-12-09T21:46:40Z"
     level: L2
-    summary: added CVE-2021-24092, CVE-2023-38175, CVE-2026-69689
+    summary: added CVE-2023-38175, CVE-2026-69689
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2021-24092
       - https://nvd.nist.gov/vuln/detail/CVE-2023-38175
       - https://nvd.nist.gov/vuln/detail/CVE-2026-69689
   - at: "2026-12-09T21:47:17Z"
@@ -13073,6 +13091,13 @@ updates:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-109453
       - https://nvd.nist.gov/vuln/detail/CVE-2026-70106
+  - at: "2026-12-09T23:57:34Z"
+    level: L2
+    summary: added CVE-2026-139918
+    sources:
+      - msrc
+    source_urls:
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139918
 ---
 
 ## Overview
