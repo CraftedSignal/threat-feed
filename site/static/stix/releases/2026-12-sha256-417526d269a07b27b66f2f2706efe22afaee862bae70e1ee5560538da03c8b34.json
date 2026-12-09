@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--12f4625c-4280-568c-8df6-cc4a356afe31",
+  "id": "bundle--75838737-32fc-5af2-ab84-085f53aab750",
   "objects": [
     {
       "type": "attack-pattern",
@@ -13135,6 +13135,17 @@
       "relationship_type": "has",
       "source_ref": "software--b169917c-44b6-5407-99b9-2bbb3a49ecfe",
       "target_ref": "vulnerability--00eb5952-ebe9-5dd9-8358-5c14671a8baa"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--47a9e0e9-abdf-58d7-8795-9ab3d6ee0a7d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T17:10:59.000Z",
+      "modified": "2026-12-09T17:10:59.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--0451e9a8-ada5-5153-b593-8eac79a0481b",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -37430,7 +37441,7 @@
       "id": "relationship--dd9b93f8-88a8-5989-b8b1-728f2cb6e465",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-08T23:51:19.000Z",
-      "modified": "2026-12-08T23:51:19.000Z",
+      "modified": "2026-12-09T17:11:39.000Z",
       "relationship_type": "uses",
       "source_ref": "report--79712fc9-8fa6-5661-a1b5-d02d4e3ab5ef",
       "target_ref": "attack-pattern--80d9a00f-f83e-56c4-ba06-1abdbfa337ae"
@@ -38666,6 +38677,17 @@
       "relationship_type": "has",
       "source_ref": "software--ca4fc22d-afaf-5542-969f-4c39acf45fe8",
       "target_ref": "vulnerability--b18ce693-8867-5f8b-9121-5eec64fbc207"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e4c36a7a-f37f-5c8c-accf-6dbd2133bc05",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5c6818eb-1676-54d1-8be5-acaad84ed07e",
+      "target_ref": "vulnerability--72d2963f-1626-5134-968d-c5c0e2df1068"
     },
     {
       "type": "relationship",
@@ -44569,6 +44591,54 @@
       },
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_epss_max": 0.01003,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0451e9a8-ada5-5153-b593-8eac79a0481b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T17:10:59.000Z",
+      "modified": "2026-12-09T17:10:59.000Z",
+      "name": "F5 BIG-IP APM Remote Code Execution (CVE-2026-145717)",
+      "description": "## Overview\nA remote code execution (RCE) vulnerability exists in the F5 BIG-IP Traffic Management Microkernel (TMM) when the Access Policy Manager (APM) is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. This is a data plane issue with no control plane exposure.\n\n## Impact\nAn unauthenticated remote attacker can execute attacker-supplied code within the TMM. \n\n## Recommendation\n- Contact F5 support to request an iRule mitigation.",
+      "published": "2026-12-09T17:10:59.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--5c6818eb-1676-54d1-8be5-acaad84ed07e",
+        "vulnerability--72d2963f-1626-5134-968d-c5c0e2df1068"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-bigip-apm-rce-cve-2026-145717",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-bigip-apm-rce-cve-2026-145717/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145717"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=CVE-2026-145717"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=CVE-2026-145717\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-bigip-apm-rce-cve-2026-145717",
+      "x_craftedsignal_event_id": "brief-2026-12-09-bigip-apm-rce-cve-2026-145717",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-bigip-apm-rce-cve-2026-145717/",
+      "x_craftedsignal_activity_at": "2026-12-09T17:10:59.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -81194,7 +81264,7 @@
       "id": "report--79712fc9-8fa6-5661-a1b5-d02d4e3ab5ef",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-08T23:51:19.000Z",
-      "modified": "2026-12-08T23:51:19.000Z",
+      "modified": "2026-12-09T17:11:39.000Z",
       "name": "GNU C Library: OUTPUT_CHARSET environment variable privilege escalation (CVE-2026-136270)",
       "description": "## Overview\n\nThe GNU C Library (glibc) versions 2.2 through 2.44 contain a vulnerability where the OUTPUT_CHARSET environment variable is not properly sanitized before being passed to programs running with AT_SECURE flags. This flaw allows a local attacker to provide a malicious value for the environment variable, leading to potential privilege escalation.\n\n## Impact\n\nSuccessful exploitation results in privilege escalation on the target system. This requires the attacker to have local access, the ability to influence the environment, and the ability to execute setuid programs.\n\n## Recommendation\n\nAs of the current advisory, a specific fixed version is not documented. Administrators should monitor for official updates from their Linux distribution vendors and apply patches as soon as they become available. Until a patch is released, prioritize restricting access to setuid programs and minimizing the potential for local users to manipulate environment variables for privileged processes.",
       "published": "2026-12-08T23:51:19.000Z",
@@ -81217,14 +81287,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136270"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-08-glibc-output-charset-priv-esc-cve-2026-136270",
       "x_craftedsignal_event_id": "brief-2026-12-08-glibc-output-charset-priv-esc-cve-2026-136270",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-glibc-output-charset-priv-esc-cve-2026-136270/",
-      "x_craftedsignal_activity_at": "2026-12-08T23:51:19.000Z",
+      "x_craftedsignal_activity_at": "2026-12-09T17:11:39.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -128930,6 +129004,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--5c6818eb-1676-54d1-8be5-acaad84ed07e",
+      "name": "BIG-IP",
+      "vendor": "F5"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--5c743849-e00b-5d21-9701-3339b0a9caa0",
       "name": "Apache Camel (4.0.0 \u003c= version \u003c 4.18.6)",
       "vendor": "Apache"
@@ -161016,6 +161097,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-141806",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141806"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--72d2963f-1626-5134-968d-c5c0e2df1068",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-145717",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-145717",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
         }
       ]
     },
