@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--6d5e2477-adc4-56ee-b259-3a40e8bce9f4",
+  "id": "bundle--94348c25-1c6c-5931-a3ae-8762a14657c6",
   "objects": [
     {
       "type": "attack-pattern",
@@ -82134,6 +82134,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--9d35d1ac-9a17-59da-9d95-c4fe70db12f6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c762d35c-266c-51a1-8fea-187121a932c8",
+      "target_ref": "vulnerability--9c41dcaf-7159-5959-aa83-b98f25630067"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--9d39fc0a-f21f-5ea0-8676-d8ac888d2f4e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-10T22:28:00.000Z",
@@ -139636,6 +139647,58 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--08d813a7-1e6b-51c8-930f-478ee7eae721",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T16:25:19.000Z",
+      "modified": "2026-12-09T16:25:19.000Z",
+      "name": "Unbound: DNS-over-QUIC arbitrary code execution (CVE-2026-133557)",
+      "description": "## Overview\nNLnet Labs has released Unbound version 1.26.3 to address a critical vulnerability, CVE-2026-133557. This issue affects Unbound versions 1.22.0 through 1.26.2 when compiled with DoQ support (--with-libngtcp2) and configured with a quic-port.\n\n## Impact\nThe vulnerability arises from an incorrect handling of a 2-byte length prefix in the DNS-over-QUIC client answer buffer. This leads to the buffer being freed while still referenced by the DoQ library. An attacker can leverage retransmissions of the freed/reused heap memory to disclose heap contents or process/library addresses, which can facilitate arbitrary code execution on the server.\n\n## Recommendation\n- Upgrade Unbound immediately to version 1.26.3 or later across all instances.\n- For environments where immediate patching is not possible, disable DoQ support by removing the quic-port configuration if the service is not strictly required.",
+      "published": "2026-12-09T16:25:19.000Z",
+      "labels": [
+        "cve",
+        "dns",
+        "rce"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c762d35c-266c-51a1-8fea-187121a932c8",
+        "vulnerability--9c41dcaf-7159-5959-aa83-b98f25630067"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-unbound-vulnerabilities-cve-2026-133557",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-unbound-vulnerabilities-cve-2026-133557/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://community.nlnetlabs.nl/t/unbound-1-26-3-released/3531"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-133557"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/1050"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-unbound-vulnerabilities-cve-2026-133557",
+      "x_craftedsignal_event_id": "brief-2026-12-09-unbound-vulnerabilities-cve-2026-133557",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-unbound-vulnerabilities-cve-2026-133557/",
+      "x_craftedsignal_activity_at": "2026-12-09T16:25:19.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -408156,6 +408219,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--c762d35c-266c-51a1-8fea-187121a932c8",
+      "name": "Unbound (1.22.0 up to and including 1.26.2)",
+      "vendor": "NLnet Labs"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--c76fd3f6-158b-53af-83a9-8ebd01161873",
       "name": "PowerProtect Data Domain",
       "vendor": "Dell"
@@ -483432,6 +483502,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-114918",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114918"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--9c41dcaf-7159-5959-aa83-b98f25630067",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-133557",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-133557",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133557"
         }
       ]
     },
