@@ -1,17 +1,31 @@
 ---
 brief_id: brief-2026-12-03-android-components
 event_id: brief-2026-12-03-android-components
-revision: 1
-activity_at: "2026-12-03T15:10:17Z"
+revision: 2
+activity_at: "2026-12-09T12:37:18Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-09T12:37:18Z"
+    checksum: sha256:d9cedcef06573f52d2971000af0115b342a3b160e8d28fc77e65dc8a55932433
+    summary: added coverage for Android
+    changed_fields:
+      - action_plan
+      - lastmod
+      - references
+      - severity
+      - updates
+    source_urls:
+      - https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-google-android-componenten
 title: 'Google Android: Multiple Component Vulnerabilities'
 slug: 2026-12-android-components
 description: Google has identified multiple vulnerabilities in Android components, including UriGrantsManagerService and WifiServiceImpl, that could allow for unauthorized privilege escalation or device compromise.
 date: "2026-12-03T15:10:17Z"
-type: advisory
+lastmod: "2026-12-09T12:31:38Z"
+type: threat
 types:
-  - advisory
+  - threat
 severities:
-  - medium
+  - high
 exploitation_evidence:
   status: unknown
 source_assessment:
@@ -27,6 +41,7 @@ products:
   - Android
 references:
   - https://www.ncsc.nl/alerts/kwetsbaarheden-in-android-componenten-update-zo-snel-mogelijk
+  - https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-google-android-componenten
 action_plan:
   priority: elevated
   owners:
@@ -37,6 +52,15 @@ action_plan:
       owner: IT Operations
       due: 48h
       evidence: NCSC advises to install available security updates as soon as possible.
+    - action: Deploy the latest available Android security updates to all managed mobile devices.
+      owner: IT Operations
+      due: 48h
+      evidence: NCSC-NL advisory recommends performing recommended measures as soon as possible.
+  enrichment_needed:
+    - item: CVE identifiers and affected version ranges
+      owner: CTI
+      reason: The advisory does not list specific vulnerability identifiers, preventing targeted risk assessment.
+      evidence: Advisory text mentions multiple vulnerabilities but lacks specific CVE mappings.
   hunt_leads:
     - lead: Hunt for unusual system service behavior or crashes involving UriGrantsManagerService or WifiServiceImpl.
       data_needed:
@@ -46,12 +70,27 @@ action_plan:
       confidence: low
       disposition: defer
       evidence: The source identifies these specific components as containing vulnerabilities.
+    - lead: Monitor mobile device management (MDM) telemetry for devices reporting out-of-date security patch levels.
+      data_needed:
+        - MDM patch compliance reports
+      priority: medium
+      confidence: medium
+      disposition: hunt_now
+      evidence: Advisory notes that updates are required to prevent exploitation.
   mitigation_plan:
     - priority: immediate
       action: Patch Android devices to the latest security release.
       owner: IT Operations
       addresses: Vulnerabilities in Android components
       evidence: Google has released security updates to resolve these vulnerabilities.
+updates:
+  - at: "2026-12-09T12:31:38Z"
+    level: L2
+    summary: added coverage for Android
+    sources:
+      - ncsc-nl
+    source_urls:
+      - https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-google-android-componenten
 ---
 
 ## Overview
