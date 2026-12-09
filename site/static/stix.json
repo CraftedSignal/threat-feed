@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--6845f9ad-e091-59fa-87bc-af1b6d27d14b",
+  "id": "bundle--945ddabe-acdb-56ad-8627-2db880b89832",
   "objects": [
     {
       "type": "attack-pattern",
@@ -24632,6 +24632,17 @@
       "relationship_type": "uses",
       "source_ref": "report--da4982ba-efa6-5144-aee0-5ecd410d4a4b",
       "target_ref": "attack-pattern--dba05e09-3e54-51b6-af3e-58644b62ad7d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--274aba46-80bc-5f9a-a39e-692ac37dc683",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c8a52660-16d5-5e67-8190-07167612d7d6",
+      "target_ref": "vulnerability--2e232f43-45a7-531e-9537-38ad736f0aec"
     },
     {
       "type": "relationship",
@@ -55003,6 +55014,17 @@
       "relationship_type": "uses",
       "source_ref": "report--5f0a5868-342e-5154-8ade-b6311fe4760e",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6678a3e0-8e57-56e8-a28e-608ab80a7267",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c8a52660-16d5-5e67-8190-07167612d7d6",
+      "target_ref": "vulnerability--b582391f-bd98-56a3-a89a-8b7a3a184d68"
     },
     {
       "type": "relationship",
@@ -121982,6 +122004,17 @@
       "relationship_type": "has",
       "source_ref": "software--129cfcbe-babe-55cd-b648-d45951e2ab7e",
       "target_ref": "vulnerability--f6d8b0ea-d6b3-5b91-9c42-fb365b5b6ef3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ed3c78af-91ec-58ad-9ec9-ade94608e772",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c8a52660-16d5-5e67-8190-07167612d7d6",
+      "target_ref": "vulnerability--acf9c669-2cda-5586-a59c-745a82b1b92b"
     },
     {
       "type": "relationship",
@@ -208934,6 +208967,61 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--51a03c6b-9c39-5fec-84cb-60519d4cdd72",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T02:58:25.000Z",
+      "modified": "2026-12-09T02:58:25.000Z",
+      "name": "Multiple Vulnerabilities in Elastic Cloud on Kubernetes",
+      "description": "### Overview\nMultiple vulnerabilities have been discovered in Elastic Cloud on Kubernetes (ECK) affecting different version ranges.\n\n### Vulnerability Details\n* **CVE-2026-138810:** Affecting versions 2.6.0 through 3.5.0, a user with namespace-scoped permissions can bypass source-integrity validation for policy configurations. By submitting a specially crafted payload, an attacker can remove a per-key restriction, causing the product to copy unselected, active credentials from a central cross-namespace source into a tenant-readable resource, leading to unauthorized access to protected data.\n* **CVE-2026-72635:** Affecting versions 2.6.0 through 3.5.0, Logstash API basic authentication credentials resolved during operator reconciliation may be written to Kubernetes objects that lack proper access controls, allowing a principal with read permissions on the object to recover the credential.\n* **CVE-2026-82297:** Affecting versions 2.0.0 through 3.5.0, an authorization flaw exists that can lead to information disclosure.\n\n### Impact\nSuccessful exploitation may lead to unauthorized information disclosure and security policy bypass.\n\n### Recommendation\nUpgrade Elastic Cloud on Kubernetes to version 3.6.0 to remediate these vulnerabilities. There are no workarounds available for CVE-2026-72635 or CVE-2026-82297.",
+      "published": "2026-12-09T02:58:25.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c8a52660-16d5-5e67-8190-07167612d7d6",
+        "vulnerability--2e232f43-45a7-531e-9537-38ad736f0aec",
+        "vulnerability--acf9c669-2cda-5586-a59c-745a82b1b92b",
+        "vulnerability--b582391f-bd98-56a3-a89a-8b7a3a184d68"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-elastic-cloud-kubernetes",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-elastic-cloud-kubernetes/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-138810"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-72635"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-82297"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-elastic-cloud-kubernetes",
+      "x_craftedsignal_event_id": "brief-2026-12-09-elastic-cloud-kubernetes",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-elastic-cloud-kubernetes/",
+      "x_craftedsignal_activity_at": "2026-12-09T02:58:25.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 6.5,
+      "x_craftedsignal_epss_max": 0.0065,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -406329,6 +406417,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--c8a52660-16d5-5e67-8190-07167612d7d6",
+      "name": "Elastic Cloud on Kubernetes",
+      "vendor": "Elastic"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--c8a8ffd0-49f7-57d2-9602-3996e1f81b2c",
       "name": "Linux kernel (\u003e= 4.6)",
       "vendor": "Linux"
@@ -433958,6 +434053,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-31448",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-31448"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--2e232f43-45a7-531e-9537-38ad736f0aec",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138810",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138810",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138810"
         }
       ]
     },
@@ -488140,6 +488251,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--acf9c669-2cda-5586-a59c-745a82b1b92b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-82297",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-82297",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82297"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--ad3eac9b-b83d-5323-8276-528f9a6e74ef",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -491814,6 +491941,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-112465",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112465"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--b582391f-bd98-56a3-a89a-8b7a3a184d68",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-72635",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-72635",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72635"
         }
       ]
     },
