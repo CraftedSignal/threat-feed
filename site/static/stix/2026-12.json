@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--4cf7ca0f-89bd-516b-aaaf-346425764652",
+  "id": "bundle--871fba51-a4d9-5ba1-9e80-0ebec82b28c2",
   "objects": [
     {
       "type": "attack-pattern",
@@ -3421,6 +3421,17 @@
       "relationship_type": "has",
       "source_ref": "software--dd0a20a2-6fd6-5963-b8ee-ccff69872753",
       "target_ref": "vulnerability--0721a6c3-7139-5f17-a669-932883607330"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--09024ef7-3bc9-57e4-8273-f990739b19f6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T21:23:12.000Z",
+      "modified": "2026-12-09T21:23:12.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--4598792c-363d-56d0-80fa-b456f5aa91c7",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
     },
     {
       "type": "relationship",
@@ -9185,6 +9196,17 @@
       "relationship_type": "has",
       "source_ref": "software--dca4de2c-c0d9-53c5-8c6d-0e13fde3cc4a",
       "target_ref": "vulnerability--2f5974eb-1c81-540f-8461-b6f7de616b0d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--29208512-2120-5775-9444-7c29d4a9fcd8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--bfe755c3-8184-58bd-b437-6e2a9533284a",
+      "target_ref": "vulnerability--8327cbff-7467-5809-9e15-59dd3c402913"
     },
     {
       "type": "relationship",
@@ -22099,6 +22121,17 @@
       "relationship_type": "has",
       "source_ref": "software--22b249a5-df96-5d8f-99ae-356516afe669",
       "target_ref": "vulnerability--3cfdbf79-9410-5d50-aaf6-22539b5c3472"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--743de3a6-77e1-5997-b214-d5194b7ef2c3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--bfe755c3-8184-58bd-b437-6e2a9533284a",
+      "target_ref": "vulnerability--8a15d204-9d18-5976-b469-50852d48da85"
     },
     {
       "type": "relationship",
@@ -38720,6 +38753,17 @@
       "relationship_type": "has",
       "source_ref": "software--e934842a-b531-52e6-bdc7-b56d7fa2b91b",
       "target_ref": "vulnerability--decb72df-97ef-534f-b21c-266466001aa0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d48e0f63-badf-5c5b-bf40-05f85351fb56",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--725db0c0-f580-5104-a481-da2cf7fde830",
+      "target_ref": "vulnerability--5ceb1e15-259b-54f2-9440-7de1c44be4e7"
     },
     {
       "type": "relationship",
@@ -63135,6 +63179,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--3328da4c-58a6-55e0-b4f6-811fdd0df51a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T21:29:03.000Z",
+      "modified": "2026-12-09T21:29:03.000Z",
+      "name": "HTTP::Message::Signature: Denial-of-Service via Memory Exhaustion (CVE-2026-147787)",
+      "description": "## Overview\nHTTP::Message::Signature, a Perl library that verifies HTTP Message Signatures (RFC 9421), is affected by a memory exhaustion vulnerability in versions 0.1.1 up to before 0.2.0. When the non-default 'verify_public_keys' option is enabled, the library fetches a directory of public keys from a host specified in the 'Signature-Agent' header. The library decodes the response body based on its Content-Encoding and performs a signature check before applying the 'max_public_keys_json_size' limit.\n\n## Attack Chain\nA remote client can specify a malicious host that returns a small, highly compressed response. Because the library performs decompression and signature verification before the size limit is enforced, the payload expands in memory, potentially exhausting available resources.\n\n## Impact\nA remote client can cause a denial-of-service (DoS) by forcing the host application to allocate excessive memory, potentially leading to application crashes.\n\n## Recommendation\nUpgrade to HTTP-Message-Signature v0.2.0 or later.",
+      "published": "2026-12-09T21:29:03.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--bfe755c3-8184-58bd-b437-6e2a9533284a",
+        "vulnerability--8327cbff-7467-5809-9e15-59dd3c402913",
+        "vulnerability--8a15d204-9d18-5976-b469-50852d48da85"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-http-message-signature-dos-cve-2026-147787",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-http-message-signature-dos-cve-2026-147787/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147787"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147787"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-http-message-signature-dos-cve-2026-147787",
+      "x_craftedsignal_event_id": "brief-2026-12-09-http-message-signature-dos-cve-2026-147787",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-http-message-signature-dos-cve-2026-147787/",
+      "x_craftedsignal_activity_at": "2026-12-09T21:29:03.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--3348e6b6-cec3-56b8-92a6-cbb9edbded8a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T13:57:42.000Z",
@@ -69265,6 +69354,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4598792c-363d-56d0-80fa-b456f5aa91c7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T21:23:12.000Z",
+      "modified": "2026-12-09T21:23:12.000Z",
+      "name": "Valkey: Algorithmic complexity denial of service in valkey-search (CVE-2026-148946)",
+      "description": "## Overview\nvalkey-search versions 1.1.0 through 1.3.0 contain an algorithmic complexity vulnerability in the Scanner::PopDouble() function. The flaw is triggered by copying remaining input before every strtod call, resulting in quadratic parsing time.\n\n## Attack Chain\nAttackers capable of issuing FT.AGGREGATE commands can submit long APPLY expressions with a high volume of numeric literals. This process blocks the main thread of the application, resulting in a denial of service to other clients.\n\n## Impact\nSuccessful exploitation results in a denial-of-service condition where the main thread is blocked. The vulnerability is reachable over the network without authentication (privileges required: none).\n\n## Recommendation\nNo specific fixed release is provided in the current vendor documentation. Users should monitor official vendor channels for updates.",
+      "published": "2026-12-09T21:23:12.000Z",
+      "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--725db0c0-f580-5104-a481-da2cf7fde830",
+        "vulnerability--5ceb1e15-259b-54f2-9440-7de1c44be4e7"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-valkey-search-dos-cve-2026-148946",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-valkey-search-dos-cve-2026-148946/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-148946"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148946"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-valkey-search-dos-cve-2026-148946",
+      "x_craftedsignal_event_id": "brief-2026-12-09-valkey-search-dos-cve-2026-148946",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-valkey-search-dos-cve-2026-148946/",
+      "x_craftedsignal_activity_at": "2026-12-09T21:23:12.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -140982,6 +141116,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--725db0c0-f580-5104-a481-da2cf7fde830",
+      "name": "valkey-search (\u003e= 1.1.0, \u003c= 1.3.0)",
+      "vendor": "valkey-io"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--7268d704-8221-5279-bd82-81a28672cf8f",
       "name": "zserio-runtime (\u003c 2.18.2)",
       "vendor": "ndsev"
@@ -145373,6 +145514,12 @@
       "id": "software--bfd788db-17bb-5c9a-b9f7-24aefc378f21",
       "name": "PJSIP",
       "vendor": "PJSIP"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--bfe755c3-8184-58bd-b437-6e2a9533284a",
+      "name": "HTTP-Message-Signature (\u003c 0.2.0)"
     },
     {
       "type": "software",
@@ -168455,6 +168602,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--5ceb1e15-259b-54f2-9440-7de1c44be4e7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-148946",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-148946",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148946"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--5cfc1821-cd7e-5607-92e1-b59cfb8e041c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -177111,6 +177274,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--8327cbff-7467-5809-9e15-59dd3c402913",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147787",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147787",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147787"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--8334477b-462c-5ecf-a8e6-f54405313954",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -178513,6 +178692,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-83408",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83408"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--8a15d204-9d18-5976-b469-50852d48da85",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-138259",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-138259",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138259"
         }
       ]
     },
