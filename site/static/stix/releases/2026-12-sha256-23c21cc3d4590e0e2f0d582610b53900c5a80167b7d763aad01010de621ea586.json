@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--c9238678-f1dc-56a7-82a4-eb6d0d9e4ed5",
+  "id": "bundle--01a07c7c-d8d2-58a5-99cb-c7d01e8f50c4",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2421,6 +2421,17 @@
       "relationship_type": "has",
       "source_ref": "software--5cb3e9b0-cbae-52e7-9cff-8635cf733bc7",
       "target_ref": "vulnerability--2dbc0243-833e-5d57-ac4f-1ddbe66d350b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--042c259c-f475-5349-aed0-b805139e8260",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T16:00:03.000Z",
+      "modified": "2026-12-09T16:00:03.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d35c06c4-c7ec-5104-a8fa-0d5f0143a3fc",
+      "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
     },
     {
       "type": "relationship",
@@ -5666,6 +5677,17 @@
       "relationship_type": "has",
       "source_ref": "software--437f8357-1c3e-58d5-a2bd-a38fc6336eed",
       "target_ref": "vulnerability--a066acac-bb22-5d96-895a-06a3b5c7f096"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--199e3cf0-7c7e-5710-921c-1fffcbe4f517",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T16:01:06.000Z",
+      "modified": "2026-12-09T16:01:06.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--345504b7-cab7-588d-914a-d0bf37447641",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -11929,6 +11951,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3f8b7a65-230b-5da9-a476-227b8dc635cb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T16:00:03.000Z",
+      "modified": "2026-12-09T16:00:03.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d35c06c4-c7ec-5104-a8fa-0d5f0143a3fc",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--3f8ee2d0-ad2b-55fe-ad8f-1182bb10319b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -12684,6 +12717,17 @@
       "relationship_type": "uses",
       "source_ref": "report--edea9ea0-58eb-5fa4-82d9-8ed10ee4c55e",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--447fc1fb-c0f8-549c-87a0-6f921ee35b4c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T15:59:16.000Z",
+      "modified": "2026-12-09T15:59:16.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--ea0c6d6a-2fa1-52b0-ae17-a0c6b86fe431",
+      "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
     },
     {
       "type": "relationship",
@@ -23904,6 +23948,17 @@
       "relationship_type": "has",
       "source_ref": "software--af68e920-f58a-5c4b-b056-28321b1c7e3c",
       "target_ref": "vulnerability--6dd78e28-28de-53e3-86d5-a7550c44f9dc"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8c17c377-20c7-5e6e-88b5-256ad4fb5720",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T16:00:10.000Z",
+      "modified": "2026-12-09T16:00:10.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--64c0f157-9f4d-5f0b-a82c-48f7ca11cb94",
+      "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
     },
     {
       "type": "relationship",
@@ -52486,6 +52541,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--2099df8e-1ff3-5360-8e9a-70f6228ab4ef",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T15:59:34.000Z",
+      "modified": "2026-12-09T15:59:34.000Z",
+      "name": "Redmine: Multiple vulnerabilities",
+      "description": "## Overview\nRedmine is affected by multiple vulnerabilities that allow a remote attacker to conduct cross-site scripting (XSS) attacks, access sensitive data, and perform additional unspecified malicious actions.\n\n## Recommendation\nAdministrators should monitor the Redmine project security advisories at the official Redmine website to identify patched versions as they are released and apply the updates to their instances.",
+      "published": "2026-12-09T15:59:34.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--4bf62473-2e43-5d11-8b47-e823dfc99424"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-redmine-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-redmine-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5097"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-redmine-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-09-redmine-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-redmine-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-09T15:59:34.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--20a01dbd-c1db-55ef-a7aa-b245e1fddc19",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:19:05.000Z",
@@ -56525,6 +56618,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--2e4a3104-967e-59c8-9fd4-c530db7f53a3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T16:01:33.000Z",
+      "modified": "2026-12-09T16:01:33.000Z",
+      "name": "GNU C Library: Denial of Service vulnerabilities",
+      "description": "## Overview\n\nMultiple vulnerabilities have been identified in the GNU C Library (glibc) that may allow an attacker to cause a denial of service (DoS) condition on affected systems. The BSI advisory notes that the vulnerabilities affect glibc and can be exploited to impact service availability. Specific details regarding the vulnerability classes or technical exploit vectors remain undisclosed in the BSI notification.\n\n## Recommendation\n\nAs the BSI notice identifies these as security vulnerabilities in a core system library, organizations should:\n\n* Inventory systems utilizing the GNU C Library (glibc).\n* Monitor vendor security repositories and package manager updates for patched versions of glibc for your specific Linux distribution.\n* Prioritize patching on critical, internet-facing, or public-access servers where service availability is a high priority.",
+      "published": "2026-12-09T16:01:33.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2feab852-bd1d-5e9f-ac3a-a7fc28999a2d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-gnu-libc-dos",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-gnu-libc-dos/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4653"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-gnu-libc-dos",
+      "x_craftedsignal_event_id": "brief-2026-12-09-gnu-libc-dos",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-gnu-libc-dos/",
+      "x_craftedsignal_activity_at": "2026-12-09T16:01:33.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--2ea394b7-18c2-5c7f-97d5-c9c1201e5004",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T05:46:33.000Z",
@@ -58028,6 +58159,45 @@
       },
       "x_craftedsignal_cvss_max": 7.7,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--345504b7-cab7-588d-914a-d0bf37447641",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T16:01:06.000Z",
+      "modified": "2026-12-09T16:01:06.000Z",
+      "name": "Libvirt: Local privilege escalation",
+      "description": "## Overview\nA vulnerability exists in libvirt that can be exploited by a local attacker to execute arbitrary code with administrative privileges.\n\n## Impact\nSuccessful exploitation allows a local attacker to elevate their privileges to the administrative level.\n\n## Recommendation\nRefer to official security advisories for updates regarding this vulnerability.",
+      "published": "2026-12-09T16:01:06.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--74ffd5c0-ae30-51ae-9b5b-74d3ed8d6100"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-libvirt-privilege-escalation",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-libvirt-privilege-escalation/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4935"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-libvirt-privilege-escalation",
+      "x_craftedsignal_event_id": "brief-2026-12-09-libvirt-privilege-escalation",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-libvirt-privilege-escalation/",
+      "x_craftedsignal_activity_at": "2026-12-09T16:01:06.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -67656,6 +67826,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--4ea1cb91-600b-5037-b683-1fb705be5a74",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T16:01:26.000Z",
+      "modified": "2026-12-09T16:01:26.000Z",
+      "name": "LiteLLM: Multiple vulnerabilities",
+      "description": "## Overview\n\nMultiple vulnerabilities have been identified in LiteLLM that could be exploited by a remote attacker. Successful exploitation allows for the bypass of security measures, data manipulation, and the unauthorized disclosure of sensitive information. The specific CVE identifiers and affected versions remain undisclosed by the primary advisory.\n\n## Recommendation\n\n- Monitor official LiteLLM repository releases and documentation for security patches addressing these vulnerabilities.\n- Audit current deployments of LiteLLM for unnecessary internet exposure.\n- Restrict access to LiteLLM administrative interfaces to trusted networks.",
+      "published": "2026-12-09T16:01:26.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c978cde6-6300-599f-b414-66610d34bbcc"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-litellm-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-litellm-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4763"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-litellm-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-09-litellm-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-litellm-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-09T16:01:26.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--4f11f8a1-7b81-5c01-a2d4-f0a85b39dc40",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-05T14:46:09.000Z",
@@ -74022,6 +74230,46 @@
       "x_craftedsignal_revision": 1,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-phpmailer-vulnerabilities/",
       "x_craftedsignal_activity_at": "2026-12-04T13:59:53.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--64c0f157-9f4d-5f0b-a82c-48f7ca11cb94",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T16:00:10.000Z",
+      "modified": "2026-12-09T16:00:10.000Z",
+      "name": "Red Hat Enterprise Linux BlueZ Denial of Service",
+      "description": "## Overview\nA vulnerability has been identified in the BlueZ component within Red Hat Enterprise Linux. This flaw allows a remote, anonymous attacker to perform a denial of service attack.\n\n## Impact\nSuccessful exploitation results in a denial of service.\n\n## Recommendation\nRefer to the official security advisory for Red Hat Enterprise Linux for available remediation.",
+      "published": "2026-12-09T16:00:10.000Z",
+      "object_refs": [
+        "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--245d69da-c797-5538-bc19-ead144b8633e",
+        "software--ff969cac-e979-55c1-8362-dbb91ba4cd7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-rhel-bluez-dos",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-rhel-bluez-dos/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-1836"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-rhel-bluez-dos",
+      "x_craftedsignal_event_id": "brief-2026-12-09-rhel-bluez-dos",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-rhel-bluez-dos/",
+      "x_craftedsignal_activity_at": "2026-12-09T16:00:10.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -82821,6 +83069,44 @@
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_epss_max": 0.00571,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--80ad94cd-fa74-50e3-ba47-6bd0ed245ba4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T15:59:52.000Z",
+      "modified": "2026-12-09T15:59:52.000Z",
+      "name": "GStreamer: Multiple arbitrary code execution and denial of service vulnerabilities",
+      "description": "## Overview\n\nThe BSI has reported multiple vulnerabilities within the GStreamer multimedia framework. These flaws can be exploited by a remote, anonymous attacker to gain arbitrary code execution capabilities or to induce a denial of service condition on the affected system.\n\n## Recommendation\n\nOrganizations utilizing the GStreamer framework should monitor the official project site for security updates and patches addressing these reported vulnerabilities. There are no specific CVEs or fixed version details provided by the primary advisory at this time.",
+      "published": "2026-12-09T15:59:52.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--970d366c-66d6-5bc8-99bd-aea961efedfa"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-gstreamer-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-gstreamer-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5095"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-gstreamer-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-09-gstreamer-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-gstreamer-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-09T15:59:52.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -108727,6 +109013,46 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--d35c06c4-c7ec-5104-a8fa-0d5f0143a3fc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T16:00:03.000Z",
+      "modified": "2026-12-09T16:00:03.000Z",
+      "name": "BlueZ: Multiple vulnerabilities leading to code execution",
+      "description": "## Overview\n\nMultiple vulnerabilities have been identified in the BlueZ Bluetooth stack. These vulnerabilities can be exploited by an attacker within radio range, potentially allowing for arbitrary code execution with administrative privileges.\n\n## Impact\n\nSuccessful exploitation may result in unauthorized code execution on the affected system with administrative privileges.\n\n## Recommendation\n\n- Monitor vendor security bulletins and distributions for patches related to BlueZ.\n- Restrict Bluetooth access on systems where it is not strictly required for operation.\n- Ensure all system software is kept up to date according to the distribution maintainer's security guidance.",
+      "published": "2026-12-09T16:00:03.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--61d48484-f0ed-5e86-827d-3c804670aa9c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-bluez-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-bluez-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-3197"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-bluez-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-09-bluez-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-bluez-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-09T16:00:03.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--d36a24a3-3487-5f56-9ae3-f62122412fd9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:25:38.000Z",
@@ -109222,6 +109548,46 @@
       },
       "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d51dbb86-f9c0-564d-bc78-5d0b6d2ff760",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T15:59:57.000Z",
+      "modified": "2026-12-09T15:59:57.000Z",
+      "name": "Mozilla Firefox, Firefox ESR, and Thunderbird: Multiple Vulnerabilities",
+      "description": "## Overview\n\nMozilla has reported multiple vulnerabilities across its core product line, including Mozilla Firefox, Mozilla Firefox ESR, and Mozilla Thunderbird. These flaws may allow an unauthenticated attacker to bypass security controls, escalate privileges, cause a denial-of-service condition, disclose sensitive information, or perform unauthorized file manipulation. The advisory indicates that these vulnerabilities support a variety of potential attack vectors, although specific exploitation steps remain undisclosed by the vendor.\n\n## Impact\n\nSuccessful exploitation of these vulnerabilities may lead to full compromise of the affected application, allowing for unauthorized access to data, elevation of local privileges, or disruption of service. \n\n## Recommendation\n\nReview the latest security advisories from Mozilla to identify the specific fixed versions for each product. Update all instances of Mozilla Firefox, Mozilla Firefox ESR, and Mozilla Thunderbird to the latest patched versions immediately to remediate these risks.",
+      "published": "2026-12-09T15:59:57.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--09b036b0-9576-5b5d-84f4-324e5cc6772c",
+        "software--23eb9e4a-93f3-5206-b023-cdad16a4933f",
+        "software--c7af3a68-5491-55f9-9904-5f5144b9069e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-mozilla-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mozilla-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5094"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-mozilla-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-09-mozilla-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mozilla-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-09T15:59:57.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -116492,6 +116858,45 @@
       },
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ea0c6d6a-2fa1-52b0-ae17-a0c6b86fe431",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T15:59:16.000Z",
+      "modified": "2026-12-09T15:59:16.000Z",
+      "name": "Red Hat Directory Server denial of service vulnerability",
+      "description": "## Overview\nA vulnerability has been identified in Red Hat Directory Server that allows a remote, unauthenticated attacker to cause a denial of service condition.\n\n## Impact\nSuccessful exploitation allows a remote attacker to trigger a denial of service on the affected service.\n\n## Recommendation\nMonitor official Red Hat security advisories for remediation information, as specific fixed versions or patch details are not currently provided by the source.",
+      "published": "2026-12-09T15:59:16.000Z",
+      "object_refs": [
+        "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a7de8c0a-3a59-53e5-a00d-ff24845f5d60"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-redhat-directory-server-dos",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-redhat-directory-server-dos/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5099"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-redhat-directory-server-dos",
+      "x_craftedsignal_event_id": "brief-2026-12-09-redhat-directory-server-dos",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-redhat-directory-server-dos/",
+      "x_craftedsignal_activity_at": "2026-12-09T15:59:16.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -124013,6 +124418,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--09b036b0-9576-5b5d-84f4-324e5cc6772c",
+      "name": "Firefox",
+      "vendor": "Mozilla"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--09cb538b-a56d-5db0-b695-c15e609541fa",
       "name": "Spring Cloud Gateway (\u003e= 4.3.0, \u003c 4.3.7)",
       "vendor": "Spring"
@@ -125400,6 +125812,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--23eb9e4a-93f3-5206-b023-cdad16a4933f",
+      "name": "Thunderbird",
+      "vendor": "Mozilla"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--241a69ac-46de-5fab-b073-a1c612074872",
       "name": "Simply Schedule Appointments (\u003c 1.6.13.11)",
       "vendor": "NSquared"
@@ -125417,6 +125836,13 @@
       "id": "software--242fc066-c987-55bd-9fb5-36ce893b5f03",
       "name": "Anthropic",
       "vendor": "Anthropic"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--245d69da-c797-5538-bc19-ead144b8633e",
+      "name": "BlueZ",
+      "vendor": "Red Hat"
     },
     {
       "type": "software",
@@ -125992,6 +126418,13 @@
       "id": "software--2fea5f79-6138-52c4-bee5-812ee0401284",
       "name": "PraisonAI (\u003c= 0.3.154)",
       "vendor": "MervinPraison"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--2feab852-bd1d-5e9f-ac3a-a7fc28999a2d",
+      "name": "GNU C Library",
+      "vendor": "GNU"
     },
     {
       "type": "software",
@@ -127246,6 +127679,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--4bf62473-2e43-5d11-8b47-e823dfc99424",
+      "name": "Redmine",
+      "vendor": "Redmine"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--4bfd3c04-8616-5500-8196-01e49df34f71",
       "name": "Zimbra Collaboration Suite (ZCS) 10.1.0 (through 10.1.21)",
       "vendor": "Zimbra"
@@ -128453,6 +128893,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--61d48484-f0ed-5e86-827d-3c804670aa9c",
+      "name": "BlueZ",
+      "vendor": "BlueZ"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--621eba21-66f2-59a2-aa14-590b92d41e3a",
       "name": "Red Hat OpenShift Container Platform 5.0",
       "vendor": "Red Hat"
@@ -129346,6 +129793,13 @@
       "id": "software--74f84116-cc11-53fc-ba09-0fca99c5c986",
       "name": "@libp2p/kad-dht (\u003c= 16.4.11)",
       "vendor": "libp2p"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--74ffd5c0-ae30-51ae-9b5b-74d3ed8d6100",
+      "name": "libvirt",
+      "vendor": "Libvirt"
     },
     {
       "type": "software",
@@ -131115,6 +131569,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--970d366c-66d6-5bc8-99bd-aea961efedfa",
+      "name": "GStreamer",
+      "vendor": "GStreamer"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--9723091a-83ff-59af-a77e-fb52f24ff314",
       "name": "Palmr (\u003c= 3.3.2-beta)",
       "vendor": "kyantech"
@@ -132079,6 +132540,13 @@
       "id": "software--a7d97f11-e241-5f87-890f-7e22628f9348",
       "name": "LiteLLM (1.92.0 - 1.92.1)",
       "vendor": "BerriAI"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--a7de8c0a-3a59-53e5-a00d-ff24845f5d60",
+      "name": "Red Hat Directory Server",
+      "vendor": "Red Hat"
     },
     {
       "type": "software",
@@ -133711,6 +134179,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--c7af3a68-5491-55f9-9904-5f5144b9069e",
+      "name": "Firefox ESR",
+      "vendor": "Mozilla"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--c7c5dbd6-f298-5955-9873-072afa9e818a",
       "name": "EverOS (\u003e= 1.2.0rc1, \u003c 1.2.1)",
       "vendor": "EverMind-AI"
@@ -133830,6 +134305,13 @@
       "spec_version": "2.1",
       "id": "software--c96b7b56-6be0-5cdf-80d2-6331fa6af94b",
       "name": "Y9 2019 Firmware (\u003c 9.1.0.297(c605e4r1p1t8))"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--c978cde6-6300-599f-b414-66610d34bbcc",
+      "name": "LiteLLM",
+      "vendor": "LiteLLM"
     },
     {
       "type": "software",
