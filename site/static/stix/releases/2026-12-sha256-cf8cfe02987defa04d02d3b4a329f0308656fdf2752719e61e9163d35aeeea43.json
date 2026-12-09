@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--16009448-4e6f-5353-99b1-347b21f18518",
+  "id": "bundle--3b1e034b-a4d0-5c0c-ac18-94ef26d92eab",
   "objects": [
     {
       "type": "attack-pattern",
@@ -99681,6 +99681,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--b72cb502-8b82-5d67-82cd-06f93d80d326",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T15:50:48.000Z",
+      "modified": "2026-12-09T15:50:48.000Z",
+      "name": "Netty: Multiple vulnerabilities",
+      "description": "## Overview\n\nThe BSI has published a security advisory regarding multiple vulnerabilities in the Netty framework. According to the advisory, these flaws can be leveraged by remote attackers to manipulate or disclose files, bypass security controls, or cause a denial-of-service condition within the affected application.\n\n## Recommendation\n\n- Audit applications within the environment to identify components that utilize the Netty library.\n- Monitor vendor and project release channels for specific patch information, as the current BSI notice lists the framework as vulnerable without specifying fixed version numbers.\n- Apply security patches to all identified applications immediately upon release by the maintainers.",
+      "published": "2026-12-09T15:50:48.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--70722b49-d8bb-54d5-b3ea-fa08820da90d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-netty-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-netty-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5126"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-netty-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-09-netty-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-netty-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-09T15:50:48.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--b733f20a-8ac3-5e92-86a8-5c399b642da8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:23:22.000Z",
@@ -128914,6 +128952,13 @@
       "id": "software--704f1c60-346c-5bb2-aacb-6e2a4641f2c9",
       "name": "Xen (4.17.x before xsa543.patch)",
       "vendor": "Xen"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--70722b49-d8bb-54d5-b3ea-fa08820da90d",
+      "name": "Netty",
+      "vendor": "Netty"
     },
     {
       "type": "software",
