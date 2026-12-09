@@ -1,12 +1,25 @@
 ---
 brief_id: brief-2026-12-04-opnsense-vulnerabilities
 event_id: brief-2026-12-04-opnsense-vulnerabilities
-revision: 1
-activity_at: "2026-12-04T14:00:45Z"
+revision: 2
+activity_at: "2026-12-09T15:55:31Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-09T15:55:31Z"
+    checksum: sha256:09972e60929509cfb24f33b2e02d8e4aeed2c6f955d94acb5a770d5a6b48ebf4
+    summary: added coverage for OPNsense
+    changed_fields:
+      - action_plan
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5124
 title: 'OPNsense: Multiple vulnerabilities'
 slug: 2026-12-opnsense-vulnerabilities
 description: OPNsense is affected by multiple vulnerabilities that can be exploited for denial-of-service or cross-site scripting (XSS) attacks.
 date: "2026-12-04T14:00:45Z"
+lastmod: "2026-12-09T15:53:44Z"
 type: advisory
 types:
   - advisory
@@ -34,6 +47,7 @@ mitre_ttps:
     evidence: Ein Angreifer kann mehrere Schwachstellen in OPNsense ausnutzen, um einen Denial of Service oder Cross Site Scripting Angriff durchzuführen.
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5001
+  - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5124
 action_plan:
   priority: elevated
   owners:
@@ -54,8 +68,20 @@ action_plan:
       confidence: medium
       disposition: hunt_now
       evidence: Ein Angreifer kann mehrere Schwachstellen in OPNsense ausnutzen, um einen Denial of Service oder Cross Site Scripting Angriff durchzuführen.
+  mitigation_plan:
+    - priority: immediate
+      action: Monitor the OPNsense release notes and official security advisories for patch availability.
+      evidence: Source identifies multiple vulnerabilities without providing specific version details.
   gaps:
     - Affected version range and fixed release versions are not specified in the current advisory.
+updates:
+  - at: "2026-12-09T15:53:44Z"
+    level: L1
+    summary: added coverage for OPNsense
+    sources:
+      - bsi
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5124
 ---
 
 ## Overview

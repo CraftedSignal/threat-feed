@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--3b1e034b-a4d0-5c0c-ac18-94ef26d92eab",
+  "id": "bundle--c9238678-f1dc-56a7-82a4-eb6d0d9e4ed5",
   "objects": [
     {
       "type": "attack-pattern",
@@ -18070,7 +18070,7 @@
       "id": "relationship--6734d0e2-12dd-58ea-806c-03344a2de807",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T14:00:45.000Z",
-      "modified": "2026-12-04T14:00:45.000Z",
+      "modified": "2026-12-09T15:55:31.000Z",
       "relationship_type": "uses",
       "source_ref": "report--8373ecbe-0d38-5044-9a97-2283038c8b1a",
       "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
@@ -43004,6 +43004,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--fd313841-2bc5-5dea-a9df-ab9b0b5bc161",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T15:53:03.000Z",
+      "modified": "2026-12-09T15:53:03.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--c5cf7793-85e0-518e-b1d2-9372a07ddd46",
+      "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--fd5c9f1f-c47b-5f3e-b9d5-2f1002dc98a2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -49895,6 +49906,44 @@
       "x_craftedsignal_cvss_max": 9.8,
       "x_craftedsignal_epss_max": 0.01026,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--18ff988d-3720-57c5-b536-76bdbe160301",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T15:53:53.000Z",
+      "modified": "2026-12-09T15:53:53.000Z",
+      "name": "Insyde UEFI Firmware: Remote code execution",
+      "description": "## Overview\n\nAn unauthenticated remote attacker can exploit a vulnerability in Insyde UEFI firmware to achieve arbitrary code execution. No specific CVE identifier or further technical details regarding the exploit vector were disclosed in the provided BSI advisory. \n\n## Recommendation\n\n- Identify all systems using Insyde UEFI firmware within the environment.\n- Monitor vendor support pages for security updates related to UEFI firmware vulnerabilities.\n- Apply available firmware patches provided by the hardware manufacturer for the affected systems immediately upon release.",
+      "published": "2026-12-09T15:53:53.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--dcf72d39-c53f-54ae-a26e-8b1fc3d87923"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-insyde-uefi-firmware-code-execution",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-insyde-uefi-firmware-code-execution/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5122"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-insyde-uefi-firmware-code-execution",
+      "x_craftedsignal_event_id": "brief-2026-12-09-insyde-uefi-firmware-code-execution",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-insyde-uefi-firmware-code-execution/",
+      "x_craftedsignal_activity_at": "2026-12-09T15:53:53.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -59633,6 +59682,44 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3a6d8253-cea2-56e5-861a-c9298956d789",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T15:54:36.000Z",
+      "modified": "2026-12-09T15:54:36.000Z",
+      "name": "Gruntwork Terragrunt: Multiple vulnerabilities",
+      "description": "## Overview\n\nGruntwork Terragrunt is affected by multiple vulnerabilities. Successful exploitation may allow an attacker to bypass security controls, disclose sensitive information, or execute arbitrary code with user-level privileges.\n\n## Recommendation\n\nIdentify all instances of Gruntwork Terragrunt within the environment. Monitor official vendor channels for patched versions and apply updates as soon as they become available. Given the potential for arbitrary code execution, audit system execution logs for suspicious child processes initiated by Terragrunt.",
+      "published": "2026-12-09T15:54:36.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--deefe256-e146-5b4e-8995-74257dddd557"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-terragrunt-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-terragrunt-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5112"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-terragrunt-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-09-terragrunt-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-terragrunt-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-09T15:54:36.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -83591,7 +83678,7 @@
       "id": "report--8373ecbe-0d38-5044-9a97-2283038c8b1a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T14:00:45.000Z",
-      "modified": "2026-12-04T14:00:45.000Z",
+      "modified": "2026-12-09T15:55:31.000Z",
       "name": "OPNsense: Multiple vulnerabilities",
       "description": "## Overview\n\nOPNsense contains multiple security vulnerabilities. An attacker can exploit these flaws to perform a denial-of-service (DoS) attack or execute cross-site scripting (XSS) in the context of the affected product.\n\n## Impact\n\nSuccessful exploitation can lead to a denial-of-service condition or the execution of unauthorized client-side scripts via XSS.",
       "published": "2026-12-04T14:00:45.000Z",
@@ -83609,14 +83696,18 @@
         {
           "source_name": "reference",
           "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5001"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5124"
         }
       ],
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-12-04-opnsense-vulnerabilities",
       "x_craftedsignal_event_id": "brief-2026-12-04-opnsense-vulnerabilities",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-opnsense-vulnerabilities/",
-      "x_craftedsignal_activity_at": "2026-12-04T14:00:45.000Z",
+      "x_craftedsignal_activity_at": "2026-12-09T15:55:31.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -104560,6 +104651,45 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--c5cf7793-85e0-518e-b1d2-9372a07ddd46",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T15:53:03.000Z",
+      "modified": "2026-12-09T15:53:03.000Z",
+      "name": "OpenSearch: Denial of Service vulnerability",
+      "description": "## Overview\n\nA vulnerability exists in OpenSearch that can be exploited by a remote, authenticated attacker to cause a Denial of Service (DoS) condition. The vulnerability requires authentication to successfully execute the attack.\n\n## Recommendation\n\n- Identify and audit all users with access to your OpenSearch clusters to limit the scope of potential exploitation.\n- Monitor OpenSearch for unusual spikes in resource consumption or service restarts that may indicate a DoS attempt.\n- Review the BSI portal for upcoming patch announcements or further mitigation guidance as they become available.",
+      "published": "2026-12-09T15:53:03.000Z",
+      "object_refs": [
+        "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--96813745-0611-5a8a-a50d-e5cf8a6ce76f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-opensearch-dos",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-opensearch-dos/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5131"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-opensearch-dos",
+      "x_craftedsignal_event_id": "brief-2026-12-09-opensearch-dos",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-opensearch-dos/",
+      "x_craftedsignal_activity_at": "2026-12-09T15:53:03.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--c5eda908-361e-5be1-8567-feb9fbc1ad06",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T18:36:17.000Z",
@@ -104733,6 +104863,44 @@
       },
       "x_craftedsignal_cvss_max": 7.2,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c6cfc42d-6bec-5f7b-9193-2e47a9162371",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T15:53:19.000Z",
+      "modified": "2026-12-09T15:53:19.000Z",
+      "name": "Valkey: Multiple vulnerabilities",
+      "description": "## Overview\n\nThe BSI has issued an advisory regarding multiple vulnerabilities in Valkey. These security flaws can be exploited by a remote, authenticated attacker to perform unauthorized data disclosure, data manipulation, security feature bypass, or to trigger a denial-of-service (DoS) condition. No CVE identifiers were provided in the source documentation.\n\n## Recommendation\n\n- Audit instances of Valkey currently deployed in the environment.\n- Monitor vendor announcements for the release of security patches addressing these vulnerabilities.\n- Apply the latest available version updates from the official Valkey project immediately upon release to remediate the identified vulnerabilities.",
+      "published": "2026-12-09T15:53:19.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--5137573d-2d2d-578c-80a6-28ed5b8341e4"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-valkey-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-valkey-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5128"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-valkey-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-09-valkey-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-valkey-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-09T15:53:19.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -108071,6 +108239,44 @@
       },
       "x_craftedsignal_cvss_max": 7.9,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d19e7f35-bb24-53e1-8d98-ebdf4ddecadc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T15:54:49.000Z",
+      "modified": "2026-12-09T15:54:49.000Z",
+      "name": "Red Hat Enterprise Linux: OpenvSwitch vulnerabilities",
+      "description": "## Overview\nMultiple vulnerabilities have been identified in the OpenvSwitch package distributed with Red Hat Enterprise Linux. An unauthenticated remote attacker can exploit these flaws to trigger a denial of service or potentially achieve other unspecified outcomes.\n\n## Recommendation\nIdentify all systems running Red Hat Enterprise Linux with the OpenvSwitch package installed. Monitor official Red Hat security advisories for specific patch information and upgrade to the remediated versions as soon as they are made available.",
+      "published": "2026-12-09T15:54:49.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--02d989b6-925e-556a-8688-bc2660e6a2bf"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-rhel-openvswitch-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-rhel-openvswitch-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-0315"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-rhel-openvswitch-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-09-rhel-openvswitch-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-rhel-openvswitch-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-09T15:54:49.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -123432,6 +123638,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--02d989b6-925e-556a-8688-bc2660e6a2bf",
+      "name": "Enterprise Linux (OpenvSwitch)",
+      "vendor": "Red Hat"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--02ec8081-2323-5fc0-8536-321abc514839",
       "name": "Spring Cloud Netflix (\u003e= 5.0.0, \u003c 5.0.3.1)",
       "vendor": "Spring"
@@ -127325,6 +127538,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--5137573d-2d2d-578c-80a6-28ed5b8341e4",
+      "name": "Valkey",
+      "vendor": "Valkey"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--515787c3-16d9-50b2-a742-83ed76350598",
       "name": "Lumen (\u003c= 1.4.0)",
       "vendor": "HoloViz"
@@ -130822,6 +131042,13 @@
       "id": "software--967e5b6b-fcf3-5af9-905c-63ee8d305159",
       "name": "Zimbra Collaboration Suite (ZCS) (10.1.16 through 10.1.21)",
       "vendor": "Zimbra"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--96813745-0611-5a8a-a50d-e5cf8a6ce76f",
+      "name": "OpenSearch",
+      "vendor": "OpenSearch"
     },
     {
       "type": "software",
@@ -134534,6 +134761,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--dcf72d39-c53f-54ae-a26e-8b1fc3d87923",
+      "name": "UEFI Firmware",
+      "vendor": "Insyde"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--dd0a20a2-6fd6-5963-b8ee-ccff69872753",
       "name": "symfony/security-http (\u003e= 6.0.0, \u003c 6.4.50)",
       "vendor": "Symfony"
@@ -134592,6 +134826,13 @@
       "id": "software--deec2775-70b8-5d59-a16d-2834cc6ffb41",
       "name": "praisonai (pip)",
       "vendor": "MervinPraison"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--deefe256-e146-5b4e-8995-74257dddd557",
+      "name": "Terragrunt",
+      "vendor": "Gruntwork"
     },
     {
       "type": "software",
