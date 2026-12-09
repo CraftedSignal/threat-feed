@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--ce14513d-ff4f-55d9-a819-5c7e4de6bd51",
+  "id": "bundle--ae369744-5700-5144-92b7-b8b31f89604f",
   "objects": [
     {
       "type": "attack-pattern",
@@ -13142,7 +13142,7 @@
       "id": "relationship--47a9e0e9-abdf-58d7-8795-9ab3d6ee0a7d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T17:10:59.000Z",
-      "modified": "2026-12-09T17:10:59.000Z",
+      "modified": "2026-12-09T18:15:45.000Z",
       "relationship_type": "uses",
       "source_ref": "report--0451e9a8-ada5-5153-b593-8eac79a0481b",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -30211,6 +30211,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--b3582b45-64a4-59d5-8039-04876de90c43",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--eb2d45ad-59d3-5c21-adc3-753c41ec4616",
+      "target_ref": "vulnerability--72d2963f-1626-5134-968d-c5c0e2df1068"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--b37712cd-b1cd-5122-b6f0-8700f950791e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -44599,7 +44610,7 @@
       "id": "report--0451e9a8-ada5-5153-b593-8eac79a0481b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T17:10:59.000Z",
-      "modified": "2026-12-09T17:10:59.000Z",
+      "modified": "2026-12-09T18:15:45.000Z",
       "name": "F5 BIG-IP APM Remote Code Execution (CVE-2026-145717)",
       "description": "## Overview\nA remote code execution (RCE) vulnerability exists in the F5 BIG-IP Traffic Management Microkernel (TMM) when the Access Policy Manager (APM) is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. This is a data plane issue with no control plane exposure.\n\n## Impact\nAn unauthenticated remote attacker can execute attacker-supplied code within the TMM. \n\n## Recommendation\n- Contact F5 support to request an iRule mitigation.",
       "published": "2026-12-09T17:10:59.000Z",
@@ -44607,6 +44618,7 @@
         "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--5c6818eb-1676-54d1-8be5-acaad84ed07e",
+        "software--eb2d45ad-59d3-5c21-adc3-753c41ec4616",
         "vulnerability--72d2963f-1626-5134-968d-c5c0e2df1068"
       ],
       "external_references": [
@@ -44626,20 +44638,27 @@
         {
           "source_name": "reference",
           "url": "https://sploitus.com/exploit?id=CVE-2026-145717\u0026utm_source=rss\u0026utm_medium=rss"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-145717"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-09-bigip-apm-rce-cve-2026-145717",
       "x_craftedsignal_event_id": "brief-2026-12-09-bigip-apm-rce-cve-2026-145717",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-bigip-apm-rce-cve-2026-145717/",
-      "x_craftedsignal_activity_at": "2026-12-09T17:10:59.000Z",
+      "x_craftedsignal_activity_at": "2026-12-09T18:15:45.000Z",
       "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
+        "status": "confirmed_active",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "observed_at": "2026-12-09T17:10:59.000Z",
+        "confidence": "high"
       },
-      "x_craftedsignal_kev_status": "false"
+      "x_craftedsignal_kev_status": "true"
     },
     {
       "type": "report",
@@ -136561,6 +136580,13 @@
       "id": "software--eb26e0c0-6f36-5dd2-9362-a9238c67886c",
       "name": "openSUSE Leap 15.4",
       "vendor": "SUSE"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--eb2d45ad-59d3-5c21-adc3-753c41ec4616",
+      "name": "BIG-IP APM",
+      "vendor": "F5"
     },
     {
       "type": "software",
