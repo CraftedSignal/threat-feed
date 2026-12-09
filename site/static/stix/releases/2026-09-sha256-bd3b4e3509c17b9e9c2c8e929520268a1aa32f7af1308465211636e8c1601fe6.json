@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--47af5e99-7493-5d4e-a909-993ec0e341c9",
+  "id": "bundle--ec2d6401-01ae-555f-b5ad-7bdedef98b53",
   "objects": [
     {
       "type": "attack-pattern",
@@ -23257,17 +23257,6 @@
       "relationship_type": "uses",
       "source_ref": "report--ac3d9d7e-c759-51b1-8955-0507d5e2c6ef",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--a060b57c-8bb1-5f41-92a6-954dbdfaeb9c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-10T07:10:32.000Z",
-      "modified": "2026-09-10T07:10:32.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--4b2a3c40-7d45-5404-a56a-252d0588ad94",
-      "target_ref": "attack-pattern--d8100894-0062-563c-a81b-7f4820e4cb88"
     },
     {
       "type": "relationship",
@@ -48390,51 +48379,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--4b2a3c40-7d45-5404-a56a-252d0588ad94",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-10T07:10:32.000Z",
-      "modified": "2026-09-10T07:10:32.000Z",
-      "name": "Critical Remote Code Execution Vulnerabilities in Adobe Illustrator",
-      "description": "## Overview\n\nOn September 10, 2026, the NCSC-NL published an alert regarding three high-severity vulnerabilities found in Adobe Illustrator. These vulnerabilities, carrying CVSS scores between 7.8 and 8.6, enable an attacker to achieve arbitrary code execution on a target system. The primary vector for exploitation is the delivery of a specially crafted file to a victim. When the victim opens the malicious file within Adobe Illustrator, the application processes the malformed data in a way that triggers code execution under the context of the user running the application.\n\nIf successfully exploited, an attacker could gain complete control over the affected workstation. This includes the ability to view, modify, or delete files, as well as the capacity to install further malicious software, such as infostealers, backdoors, or ransomware. There is no evidence at this time of active, in-the-wild exploitation. Adobe has released security updates to patch these flaws, and immediate deployment is recommended to mitigate the risk of compromise.\n\n## Impact\n\nSuccessful exploitation allows an attacker to gain unauthorized access to the victim's machine. The impact includes full compromise of the user's data, potential exfiltration of sensitive information, and the persistence of further malware on the target system. These vulnerabilities pose a significant risk to organizations where users frequently handle external graphics files, as the attack requires minimal interaction beyond opening a file.\n\n## Recommendation\n\n* Immediately apply the security updates provided by Adobe for the affected Illustrator versions.\n* Coordinate with internal IT departments to verify software versions and ensure patch deployment is completed across all endpoints.\n* Monitor endpoint telemetry for unusual child processes spawned by Illustrator (e.g., cmd.exe, powershell.exe, wscript.exe) following the opening of document files.\n",
-      "published": "2026-09-10T07:10:32.000Z",
-      "labels": [
-        "adobe",
-        "code-execution",
-        "graphical-editing",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--d8100894-0062-563c-a81b-7f4820e4cb88",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--9ebee52e-64af-5258-a7e6-ca54961fd38f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-adobe-illustrator-vulnerabilities",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-adobe-illustrator-vulnerabilities/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-adobe-illustrator-met-risico-op-code-uitvoering-update-onmiddellijk"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-adobe-illustrator-vulnerabilities",
-      "x_craftedsignal_event_id": "brief-2026-09-adobe-illustrator-vulnerabilities",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-adobe-illustrator-vulnerabilities/",
-      "x_craftedsignal_activity_at": "2026-09-10T07:10:32.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "threat",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -88207,13 +88151,6 @@
       "spec_version": "2.1",
       "id": "software--9e22b7ea-91ba-51d7-b292-fcf1b785ae7d",
       "name": "fast-uri (\u003c 2.4.6)"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--9ebee52e-64af-5258-a7e6-ca54961fd38f",
-      "name": "Illustrator",
-      "vendor": "Adobe"
     },
     {
       "type": "software",
