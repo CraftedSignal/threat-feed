@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--06d3d493-832c-5585-b31f-c2057672a37b",
+  "id": "bundle--fbb28728-27dd-5742-a580-0c97a23e54c6",
   "objects": [
     {
       "type": "attack-pattern",
@@ -17483,6 +17483,17 @@
       "modified": "2026-12-03T16:20:10.000Z",
       "relationship_type": "uses",
       "source_ref": "report--c2ba2aa1-12ca-5596-8cea-0910a387402c",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--18c9e4cb-133d-5fa9-ac11-fb31e78fbd61",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T22:44:22.000Z",
+      "modified": "2026-12-09T22:44:22.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--ea2048ce-dd57-57d9-a625-edb277013a6f",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
@@ -57652,7 +57663,7 @@
       "id": "relationship--692df53b-b748-5f91-9ea1-9587a118ec08",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T21:24:18.000Z",
-      "modified": "2026-12-09T21:24:18.000Z",
+      "modified": "2026-12-09T22:45:41.000Z",
       "relationship_type": "uses",
       "source_ref": "report--9868d7a5-79b1-5e9b-934d-566c980c972e",
       "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
@@ -133875,6 +133886,17 @@
       "relationship_type": "has",
       "source_ref": "software--709d4524-ae03-5c1b-907d-52d3407c824d",
       "target_ref": "vulnerability--2d69a901-eb96-57de-ad74-277c661fc4bf"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--fe7271d7-861f-56ff-82b0-998abfbe9f02",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c812b64b-a931-5811-ab92-e016e11f7aa5",
+      "target_ref": "vulnerability--ddabe66a-0417-53a3-a88f-a0875d5b0204"
     },
     {
       "type": "relationship",
@@ -282551,7 +282573,7 @@
       "id": "report--9868d7a5-79b1-5e9b-934d-566c980c972e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T21:24:18.000Z",
-      "modified": "2026-12-09T21:24:18.000Z",
+      "modified": "2026-12-09T22:45:41.000Z",
       "name": "Shairport Sync: Use-after-free vulnerability (CVE-2026-149073)",
       "description": "## Overview\nShairport Sync before 5.8 with AirPlay 2 support contains a use-after-free vulnerability in handle_setup_2() in rtsp.c. This flaw allows unauthenticated attackers to orphan receiver threads.\n\n## Attack Chain\n1. The attacker sends the streams SETUP twice.\n2. The attacker closes the connection.\n3. The attacker sends a datagram to the first data port, causing reads from freed memory and CPU exhaustion.\n\n## Impact\nSuccessful exploitation causes reads from freed memory and CPU exhaustion.\n\n## Recommendation\nUpgrade to version 5.8 or later.",
       "published": "2026-12-09T21:24:18.000Z",
@@ -282574,14 +282596,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149073"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=CVE-2026-149073\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-09-shairport-sync-uaf-cve-2026-149073",
       "x_craftedsignal_event_id": "brief-2026-12-09-shairport-sync-uaf-cve-2026-149073",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-shairport-sync-uaf-cve-2026-149073/",
-      "x_craftedsignal_activity_at": "2026-12-09T21:24:18.000Z",
+      "x_craftedsignal_activity_at": "2026-12-09T22:45:41.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -363363,6 +363389,56 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--ea2048ce-dd57-57d9-a625-edb277013a6f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T22:44:22.000Z",
+      "modified": "2026-12-09T22:44:22.000Z",
+      "name": "Unauthenticated Remote Code Execution in Broken Link Checker",
+      "description": "## Overview\nThe Broken Link Checker WordPress plugin before version 2.4.12 is vulnerable to unauthenticated remote code execution. The plugin does not limit query variables accepted from user input on sites using plain permalinks, enabling attackers to overwrite arbitrary PHP global variables. When a classic (non-block) theme is active, this overwriting can be leveraged to execute arbitrary code with web server privileges.\n\n## Attack Chain\nOn sites configured with plain permalinks, the plugin merges $_GET input into $wp-\u003equery_vars. WordPress core subsequently exports these variables into the global namespace via WP::register_globals(). An attacker can overwrite specific widget-related globals to trigger the execution of unintended functions (such as system()) during sidebar rendering.\n\n## Impact\nSuccessful exploitation allows unauthenticated attackers to achieve remote code execution on the server with the privileges of the web server process.\n\n## Recommendation\nUpgrade the Broken Link Checker plugin to version 2.4.12 or later.",
+      "published": "2026-12-09T22:44:22.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c812b64b-a931-5811-ab92-e016e11f7aa5",
+        "vulnerability--ddabe66a-0417-53a3-a88f-a0875d5b0204"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-broken-link-checker-rce-cve-2026-18937",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-broken-link-checker-rce-cve-2026-18937/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-18937"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=FB741CFD-2E3D-5BFF-B4BD-C14E98A305DC"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=FB741CFD-2E3D-5BFF-B4BD-C14E98A305DC\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-broken-link-checker-rce-cve-2026-18937",
+      "x_craftedsignal_event_id": "brief-2026-12-09-broken-link-checker-rce-cve-2026-18937",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-broken-link-checker-rce-cve-2026-18937/",
+      "x_craftedsignal_activity_at": "2026-12-09T22:44:22.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9,
+      "x_craftedsignal_epss_max": 0.02278,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--ea30172d-4df4-589d-a706-c280a0c56230",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T14:20:42.000Z",
@@ -415826,6 +415902,12 @@
       "spec_version": "2.1",
       "id": "software--c801c893-d359-5232-ab77-3d5eb7ab6c0e",
       "name": "node-tar (\u003e= 7.5.22, \u003c 8.0.0)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--c812b64b-a931-5811-ab92-e016e11f7aa5",
+      "name": "Broken Link Checker (\u003c 2.4.12)"
     },
     {
       "type": "software",
@@ -521245,6 +521327,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-125601",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125601"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--ddabe66a-0417-53a3-a88f-a0875d5b0204",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-18937",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-18937",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18937"
         }
       ]
     },
