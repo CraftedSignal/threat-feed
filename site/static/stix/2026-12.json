@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--286f4c3f-e4cf-5ef5-b8ea-edb87f45402b",
+  "id": "bundle--6eb5d3fe-f5ac-5ef0-b995-4f7c0317c26f",
   "objects": [
     {
       "type": "attack-pattern",
@@ -207,6 +207,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1557.002",
           "url": "https://attack.mitre.org/techniques/T1557/002"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--2738ae9d-0b9b-504f-83cc-489247954b8f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "System Binary Proxy Execution",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1218",
+          "url": "https://attack.mitre.org/techniques/T1218"
         }
       ]
     },
@@ -2878,6 +2894,17 @@
       "relationship_type": "has",
       "source_ref": "software--db66f860-5c25-5432-8eaf-3ab6ed242f5a",
       "target_ref": "vulnerability--46827e7b-9fe1-517d-b7d9-45d91216babc"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--076215e2-8f1c-5cfd-9367-bff809738059",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T12:16:30.000Z",
+      "modified": "2026-12-09T12:16:30.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d230e429-c74d-5ddb-b2ee-30ad024f8cbd",
+      "target_ref": "attack-pattern--5c7b2996-04b0-587c-b2de-8b20afcc2de6"
     },
     {
       "type": "relationship",
@@ -8734,6 +8761,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--2ae2ece6-5009-5eb4-87c0-606fe5e49262",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T12:16:30.000Z",
+      "modified": "2026-12-09T12:16:30.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d230e429-c74d-5ddb-b2ee-30ad024f8cbd",
+      "target_ref": "attack-pattern--2738ae9d-0b9b-504f-83cc-489247954b8f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--2ae5b801-7b10-5016-9718-161ce389f083",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T15:43:28.000Z",
@@ -12261,6 +12299,17 @@
       "relationship_type": "has",
       "source_ref": "software--2a63de21-3743-5006-8e3a-b37105716718",
       "target_ref": "vulnerability--ce5e13c6-99c9-5ca0-a759-66aeab0bb262"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--41bccd98-24c0-53c4-a5ed-238c4bfbaf73",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T12:16:30.000Z",
+      "modified": "2026-12-09T12:16:30.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d230e429-c74d-5ddb-b2ee-30ad024f8cbd",
+      "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
     },
     {
       "type": "relationship",
@@ -19345,6 +19394,17 @@
       "relationship_type": "uses",
       "source_ref": "report--2db1ac58-91ac-55c0-9af5-f91114046f3d",
       "target_ref": "attack-pattern--de70c912-f2cd-5897-a69b-bd02a5e9fb39"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6ea1039c-ba25-5db8-b2c7-2c292a712802",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--7deaf0e4-030e-56d9-9437-47bab45d28eb",
+      "target_ref": "vulnerability--ed2caaaa-8588-5f9a-b60b-3d3423a85208"
     },
     {
       "type": "relationship",
@@ -29564,6 +29624,17 @@
       "relationship_type": "has",
       "source_ref": "software--952321a7-3a33-51b3-99e4-d1dbb405d004",
       "target_ref": "vulnerability--8d736ea2-71b7-5a00-85df-35055f5b998c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b1502094-3756-58b2-8498-4280ff073861",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--7deaf0e4-030e-56d9-9437-47bab45d28eb",
+      "target_ref": "vulnerability--29f72bb2-594f-5809-9f7d-76874b15b7dd"
     },
     {
       "type": "relationship",
@@ -103938,6 +104009,54 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--c4386564-6844-5c25-97aa-437bb5721319",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T12:35:12.000Z",
+      "modified": "2026-12-09T12:35:12.000Z",
+      "name": "Multiple Vulnerabilities in Google Chrome",
+      "description": "## Overview\nGoogle Chrome has addressed multiple vulnerabilities. Affected versions include those prior to 159.0.8154.58 on Linux and Windows, and versions prior to 159.0.8154.59 on macOS.\n\n## Attack Chain\n- **CVE-2026-147852**: Improper input validation in FileSystem allows a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page, leveraging social engineering.\n- **CVE-2026-147974**: UI misrepresentation in the Browser component allows a remote attacker to spoof UI elements via a crafted Chrome extension, leveraging social engineering.\n\n## Impact\nSuccessful exploitation of these vulnerabilities may allow for arbitrary code execution or UI spoofing.\n\n## Recommendation\n- Upgrade to 159.0.8154.58 or later for Linux and Windows platforms.\n- Upgrade to 159.0.8154.59 or later for macOS.",
+      "published": "2026-12-09T12:35:12.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--7deaf0e4-030e-56d9-9437-47bab45d28eb",
+        "vulnerability--29f72bb2-594f-5809-9f7d-76874b15b7dd",
+        "vulnerability--ed2caaaa-8588-5f9a-b60b-3d3423a85208"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-google-chrome-vulns",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-google-chrome-vulns/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147852"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147974"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1696/"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-google-chrome-vulns",
+      "x_craftedsignal_event_id": "brief-2026-12-09-google-chrome-vulns",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-google-chrome-vulns/",
+      "x_craftedsignal_activity_at": "2026-12-09T12:35:12.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--c47467ef-b62d-54d5-930b-93fe683aa62a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T09:57:24.000Z",
@@ -107965,6 +108084,46 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--d230e429-c74d-5ddb-b2ee-30ad024f8cbd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T12:16:30.000Z",
+      "modified": "2026-12-09T12:16:30.000Z",
+      "name": "Suspicious Command Execution via Busybox Proxy",
+      "description": "## Overview\nThis rule detects the use of Busybox as a proxy to launch shells or make outbound connections on Linux. An intruder can drop a script or binary in a directory such as /tmp or /dev/shm, then use Busybox to execute commands or establish reverse shells to evade detection.\n\n## Attack Chain\n1. An intruder drops a script or binary in a writable or ephemeral location such as /tmp or /dev/shm.\n2. The script or binary executes, invoking the Busybox multi-call binary.\n3. Busybox is used as a proxy to launch shells or establish network connections via tools such as nc, openssl, or /dev/tcp.\n\n## Impact\nThis technique allows for the execution of arbitrary commands, the establishment of reverse shells, and potential command and control activity, which may lead to unauthorized system access.\n\n## Recommendation\n- Reconstruct the execution chain around the Busybox invocation to identify the initiating script or binary, the user or service account involved, and whether the parent came from a writable or ephemeral location.\n- Retrieve and analyze any files or command artifacts referenced in the invocation.\n- Review adjacent host activity for follow-on behavior consistent with staging or hands-on-keyboard access.\n- Pivot to network telemetry from the same host and time window to determine whether Busybox or its descendants established outbound sessions.\n- Confirm whether the behavior is expected for the asset type, container image, or embedded tooling in use. Isolate the host and collect volatile evidence if the activity is not explained.\n- Harden the environment by restricting Busybox execution to approved administrative use, mounting temporary directories with noexec where feasible, and limiting unnecessary outbound egress.",
+      "published": "2026-12-09T12:16:30.000Z",
+      "object_refs": [
+        "attack-pattern--2738ae9d-0b9b-504f-83cc-489247954b8f",
+        "attack-pattern--5c7b2996-04b0-587c-b2de-8b20afcc2de6",
+        "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-busybox-proxy-execution",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-busybox-proxy-execution/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/linux/execution_busybox_unusual_execution.toml"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-busybox-proxy-execution",
+      "x_craftedsignal_event_id": "brief-2026-12-09-busybox-proxy-execution",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-busybox-proxy-execution/",
+      "x_craftedsignal_activity_at": "2026-12-09T12:16:30.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -129271,6 +129430,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--7deaf0e4-030e-56d9-9437-47bab45d28eb",
+      "name": "Chrome (\u003e= 159.0.8154.58, \u003c 159.0.8154.58)",
+      "vendor": "Google"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--7e197d2a-b02d-552e-8999-af8bb997ed0f",
       "name": "Kubernetes"
     },
@@ -144217,6 +144383,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-126520",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126520"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--29f72bb2-594f-5809-9f7d-76874b15b7dd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147974",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147974",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147974"
         }
       ]
     },
@@ -184569,6 +184751,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-126527",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126527"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--ed2caaaa-8588-5f9a-b60b-3d3423a85208",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147852",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147852",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147852"
         }
       ]
     },
