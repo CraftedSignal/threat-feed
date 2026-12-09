@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--fc26dbba-0dfd-5210-b862-f25820c87e31",
+  "id": "bundle--cd36d547-e6f8-55be-a806-4c3743a57598",
   "objects": [
     {
       "type": "attack-pattern",
@@ -3567,6 +3567,17 @@
       "relationship_type": "has",
       "source_ref": "software--6bf2e40c-584f-5436-a54c-fa4fea6bef24",
       "target_ref": "vulnerability--6774372a-9714-5dc6-b605-55a28222786e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0d221312-1bae-5e06-86b8-1a2d29fa187c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--dca4de2c-c0d9-53c5-8c6d-0e13fde3cc4a",
+      "target_ref": "vulnerability--6e3b65b7-ac5c-5cd0-a60a-1d3273109d31"
     },
     {
       "type": "relationship",
@@ -10028,6 +10039,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--35f5622b-59a6-56f5-a5b5-b2e8d0890147",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c16ecd77-4e15-500d-b056-393b746dbf80",
+      "target_ref": "vulnerability--6e3b65b7-ac5c-5cd0-a60a-1d3273109d31"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--361e914c-9f24-52d9-ad43-5aae3282f170",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -12092,6 +12114,17 @@
       "relationship_type": "has",
       "source_ref": "software--a55c1edc-a7f2-5645-a275-839a2b8e40af",
       "target_ref": "vulnerability--58313226-72fe-545b-abc7-826fca47abbc"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--431a47e3-4f0e-569d-9a72-54176cac1fce",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--7bf75e39-368a-5669-bcf2-e427099cb515",
+      "target_ref": "vulnerability--e7e14fb4-169e-516d-8b4f-567dfa17a26a"
     },
     {
       "type": "relationship",
@@ -16811,6 +16844,17 @@
       "relationship_type": "has",
       "source_ref": "software--23b76731-0b16-5988-83aa-f333da43cf3e",
       "target_ref": "vulnerability--5e6f1094-7b2d-598c-8d02-74fbd75e0ee2"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--63998261-900a-5139-a2dd-954278195ee1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--dab0cd94-65a8-5676-bf0c-f05063b4c107",
+      "target_ref": "vulnerability--e7e14fb4-169e-516d-8b4f-567dfa17a26a"
     },
     {
       "type": "relationship",
@@ -87107,6 +87151,46 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--9549fdc5-a635-5c8c-b345-b9131fdf83e9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T05:08:46.000Z",
+      "modified": "2026-12-09T05:08:46.000Z",
+      "name": "Uninitialized resource in Skia in Google Chrome and Microsoft Edge (CVE-2026-141871)",
+      "description": "## Overview\nAn uninitialized resource vulnerability exists in the Skia graphics library used by Google Chrome and Microsoft Edge. An attacker who has compromised the renderer process can leverage this vulnerability via a crafted HTML page to read memory outside the browser sandbox.\n\n## Impact\nSuccessful exploitation allows a remote attacker to read memory outside the sandbox.\n\n## Recommendation\nGoogle Chrome users should update to version 158.0.8127.107 or later. For Microsoft Edge, users should refer to Google Chrome release documentation, as Edge ingests Chromium components to address the vulnerability.",
+      "published": "2026-12-09T05:08:46.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c16ecd77-4e15-500d-b056-393b746dbf80",
+        "software--dca4de2c-c0d9-53c5-8c6d-0e13fde3cc4a",
+        "vulnerability--6e3b65b7-ac5c-5cd0-a60a-1d3273109d31"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-chromium-skia-rce-cve-2026-141871",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-08-chromium-skia-rce-cve-2026-141871/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141871"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-chromium-skia-rce-cve-2026-141871",
+      "x_craftedsignal_event_id": "brief-2026-12-09-chromium-skia-rce-cve-2026-141871",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-08-chromium-skia-rce-cve-2026-141871/",
+      "x_craftedsignal_activity_at": "2026-12-09T05:08:46.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--9550273c-908a-5278-afb5-d731466414ca",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T04:54:52.000Z",
@@ -103633,6 +103717,54 @@
       "x_craftedsignal_revision": 1,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-chrome-edge-uaf-cve-2026-141685/",
       "x_craftedsignal_activity_at": "2026-12-09T04:26:52.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--cca51a00-e2fa-50b5-8317-8fce2d3c25df",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T05:00:25.000Z",
+      "modified": "2026-12-09T05:00:25.000Z",
+      "name": "Google Chrome: Use after free in Paint (CVE-2026-141817)",
+      "description": "## Overview\nA use-after-free vulnerability exists in the Paint component of Google Chrome. This vulnerability allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.\n\n## Impact\nSuccessful exploitation allows a remote attacker to execute arbitrary code inside the Google Chrome sandbox.\n\n## Recommendation\nFor Google Chrome, upgrade to version 158.0.8127.107 or later. Regarding Microsoft Edge, the source notes that it is Chromium-based and ingests the fix, but provides no specific version-based remediation guidance; users should monitor Google Chrome Releases for information.",
+      "published": "2026-12-09T05:00:25.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--7bf75e39-368a-5669-bcf2-e427099cb515",
+        "software--dab0cd94-65a8-5676-bf0c-f05063b4c107",
+        "vulnerability--e7e14fb4-169e-516d-8b4f-567dfa17a26a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-chromium-cve-2026-141817",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-chromium-cve-2026-141817/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://chromereleases.googleblog.com/2026"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141817"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141817"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-chromium-cve-2026-141817",
+      "x_craftedsignal_event_id": "brief-2026-12-09-chromium-cve-2026-141817",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-chromium-cve-2026-141817/",
+      "x_craftedsignal_activity_at": "2026-12-09T05:00:25.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -125781,6 +125913,12 @@
       "id": "software--7bbaec73-0a2d-5cf5-ab72-4e688b9b149c",
       "name": "Transformers (\u003c 5.25.0)",
       "vendor": "Hugging Face"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--7bf75e39-368a-5669-bcf2-e427099cb515",
+      "name": "Chrome prior to 158.0.8127.107"
     },
     {
       "type": "software",
@@ -154182,6 +154320,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--6e3b65b7-ac5c-5cd0-a60a-1d3273109d31",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-141871",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-141871",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141871"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--6e5dd5f8-00c7-53a0-84ae-0219ecf8ec43",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -178448,6 +178602,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-147067",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147067"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e7e14fb4-169e-516d-8b4f-567dfa17a26a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-141817",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-141817",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141817"
         }
       ]
     },

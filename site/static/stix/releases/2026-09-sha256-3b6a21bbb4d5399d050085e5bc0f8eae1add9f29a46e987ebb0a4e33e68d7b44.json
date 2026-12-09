@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--5317fd4e-b6a3-5b26-a9a8-d8a35c936682",
+  "id": "bundle--4bca4f1c-cdcd-56ed-b6ba-44a0f62d8515",
   "objects": [
     {
       "type": "attack-pattern",
@@ -8730,17 +8730,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--264cd2bc-0def-5663-b922-8ba5de1f4227",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-10T12:52:34.000Z",
-      "modified": "2026-09-10T12:52:34.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--e3830098-6da8-52a8-b5fd-37c8c20ea36c",
-      "target_ref": "attack-pattern--fe1e140b-0e35-5f0d-a990-f0c9146cacb3"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--267beceb-4413-5b78-a674-516b70c7badd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-21T00:24:13.000Z",
@@ -11557,17 +11546,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--3e85b111-8fca-56b9-b309-8983da2d19f2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-10T12:52:47.000Z",
-      "modified": "2026-09-10T12:52:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--79c1c41f-1a08-5124-a8ab-cd959ab443cb",
-      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--3e8e0a73-9d7a-5c3d-8e63-63aab578d5a9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -12191,17 +12169,6 @@
       "relationship_type": "has",
       "source_ref": "software--aab64a77-1d5e-5c4e-862b-797eb5f9c562",
       "target_ref": "vulnerability--09302906-7c71-5ab7-9dbf-7e4b720af6e5"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--44962ed8-6805-52c3-9f86-deb348e44386",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-10T12:52:47.000Z",
-      "modified": "2026-09-10T12:52:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--79c1c41f-1a08-5124-a8ab-cd959ab443cb",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -19022,17 +18989,6 @@
       "relationship_type": "has",
       "source_ref": "software--7263a97e-6f59-5cba-9c8e-7674d784f05a",
       "target_ref": "vulnerability--cc1d7238-cdad-5781-87eb-71f21398e71f"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--7ee040ab-147f-5ddd-808f-95350644d738",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--2d3cb404-5634-5350-bec5-dc05ae27a982",
-      "target_ref": "vulnerability--b31aa4f3-8798-59ab-a921-3aaf14b2decd"
     },
     {
       "type": "relationship",
@@ -56428,52 +56384,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--79c1c41f-1a08-5124-a8ab-cd959ab443cb",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-10T12:52:47.000Z",
-      "modified": "2026-09-10T12:52:47.000Z",
-      "name": "Multiple Vulnerabilities in Joplin",
-      "description": "## Overview\n\nThe BSI has reported that the Joplin note-taking application is affected by a collection of vulnerabilities. These security flaws allow a remote, unauthenticated, or authenticated attacker to perform a range of malicious actions, including arbitrary code execution (ACE), privilege escalation, and security control bypass. Additionally, the flaws enable cross-site scripting (XSS) attacks and the unauthorized disclosure or manipulation of sensitive user data. Exploitation of these vulnerabilities could result in a complete takeover of user accounts. The vulnerabilities affect all Joplin deployments across Windows, Linux, and macOS platforms. Users are advised to review the application's update status and ensure all components are current to mitigate these risks.\n\n## Impact\n\nSuccessful exploitation could lead to total compromise of a user's Joplin environment. This includes the potential for full account takeover, unauthorized access to sensitive notes and credentials stored within the application, and the execution of malicious payloads on the host system. The impact extends to all sectors where Joplin is utilized for information management, as the scope of potential damage ranges from local data theft to broader system-level compromise depending on the user's privileges.\n\n## Recommendation\n\n- Regularly monitor the official Joplin project channels and application update notifications to identify and install the latest security patches.\n- Audit Joplin configurations to limit potential attack surfaces, such as disabling unnecessary plugins or synchronization features until updates are applied.\n- Implement endpoint monitoring for anomalous child processes originating from the Joplin application process.\n",
-      "published": "2026-09-10T12:52:47.000Z",
-      "labels": [
-        "code-execution",
-        "privilege-escalation",
-        "vulnerability",
-        "xss"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--ceee0e11-a48f-57af-b1d8-a1b8d19a7f58"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-10-joplin-vulnerabilities",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-joplin-vulnerabilities/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3298"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-10-joplin-vulnerabilities",
-      "x_craftedsignal_event_id": "brief-2026-09-10-joplin-vulnerabilities",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-joplin-vulnerabilities/",
-      "x_craftedsignal_activity_at": "2026-09-10T12:52:47.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--79d3c870-a38a-59b0-addf-ebe0f4fa827b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-15T18:58:16.000Z",
@@ -76944,55 +76854,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--e3830098-6da8-52a8-b5fd-37c8c20ea36c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-10T12:52:34.000Z",
-      "modified": "2026-09-10T12:52:34.000Z",
-      "name": "Information Disclosure Vulnerability in Fortra GoAnywhere MFT",
-      "description": "## Overview\n\nFortra has released a security advisory regarding a vulnerability in GoAnywhere MFT, a managed file transfer solution. The flaw allows a remote, authenticated attacker to bypass existing security controls and perform unauthorized information disclosure. This issue highlights a weakness in access control mechanisms within the application that could lead to the exposure of sensitive data stored or processed by the system. While the advisory specifies that the attacker must be authenticated, this poses a significant risk to organizations where internal credentials may be compromised or where excessive privileges are granted to service accounts. Defenders should identify instances of Fortra GoAnywhere MFT and ensure they are patched to the vendor-recommended version to mitigate unauthorized data access risks associated with CVE-2024-8674.\n\n## Impact\n\nThe vulnerability results in unauthorized disclosure of sensitive information handled by the GoAnywhere MFT platform. If exploited, an attacker could gain access to potentially confidential files, system configurations, or user metadata, compromising the integrity of data transfers within the affected environment.\n\n## Recommendation\n\n- Identify all internet-facing or internal deployments of Fortra GoAnywhere MFT within the asset inventory.\n- Review the official vendor security bulletin for CVE-2024-8674 to identify the specific patched version required for your environment.\n- Audit user access logs and permission configurations within the GoAnywhere MFT application to ensure the principle of least privilege is enforced for all authenticated accounts.\n- Monitor application access logs for anomalous, high-volume data retrieval requests from authenticated service accounts or standard users.\n",
-      "published": "2026-09-10T12:52:34.000Z",
-      "labels": [
-        "information-disclosure",
-        "managed-file-transfer",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--fe1e140b-0e35-5f0d-a990-f0c9146cacb3",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--2d3cb404-5634-5350-bec5-dc05ae27a982",
-        "vulnerability--b31aa4f3-8798-59ab-a921-3aaf14b2decd"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-10-fortra-goanywhere-mft-vulnerability",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-fortra-goanywhere-mft-vulnerability/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-8674"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3300"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-10-fortra-goanywhere-mft-vulnerability",
-      "x_craftedsignal_event_id": "brief-2026-09-10-fortra-goanywhere-mft-vulnerability",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-fortra-goanywhere-mft-vulnerability/",
-      "x_craftedsignal_activity_at": "2026-09-10T12:52:34.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--e3894c2f-936e-5f20-a63b-aff4bb5d2836",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-24T20:47:57.000Z",
@@ -84242,13 +84103,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--2d3cb404-5634-5350-bec5-dc05ae27a982",
-      "name": "GoAnywhere MFT",
-      "vendor": "Fortra"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--2d45b398-b82d-5299-bd84-7b5c388b69be",
       "name": "CRM",
       "vendor": "Chanjet"
@@ -89709,13 +89563,6 @@
       "id": "software--cee2b452-b7d7-558d-9bbc-76b5bfad70b2",
       "name": "Grav CMS (2.0.14 - 2.0.24)",
       "vendor": "Grav"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--ceee0e11-a48f-57af-b1d8-a1b8d19a7f58",
-      "name": "Joplin",
-      "vendor": "Joplin"
     },
     {
       "type": "software",
@@ -101627,22 +101474,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-75584",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75584"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--b31aa4f3-8798-59ab-a921-3aaf14b2decd",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2024-8674",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2024-8674",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-8674"
         }
       ]
     },
