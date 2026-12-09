@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--48b84053-ed37-5990-b95a-c3648690aa91",
+  "id": "bundle--09d95eb3-c580-529a-b2db-2da2519393a8",
   "objects": [
     {
       "type": "attack-pattern",
@@ -36760,6 +36760,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3ef54b09-f30f-53b5-820b-071c5fa93690",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5281d42a-62d0-5ed3-bc88-3f1fcfcda284",
+      "target_ref": "vulnerability--8024fa42-a387-57b2-93cc-e1f5127469f8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--3ef871dd-946b-52e3-bd45-59d5ca342f64",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -40661,6 +40672,17 @@
       "relationship_type": "has",
       "source_ref": "software--d6d40a03-71bf-5170-a7c6-7c75bedba8d3",
       "target_ref": "vulnerability--05b1e5c5-633a-552b-a541-63278a8cc68f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--470d802e-b694-5d50-a6b7-867f88bb6d04",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T22:21:35.000Z",
+      "modified": "2026-12-09T22:21:35.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--5ba03f20-3c4f-5f8c-b4ea-b874b4694655",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -90462,6 +90484,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a9c7a744-3542-52d2-8570-a63a06016456",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--11d228f6-e8b6-5a0e-984c-3bb3e5bc77e1",
+      "target_ref": "vulnerability--8024fa42-a387-57b2-93cc-e1f5127469f8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a9cd875d-cb4a-5047-95a2-2bc3d99a8bd9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T22:38:29.000Z",
@@ -121852,6 +121885,17 @@
       "relationship_type": "has",
       "source_ref": "software--b383805a-4ab7-5ba9-90a2-69f469ea53a8",
       "target_ref": "vulnerability--2eb2d1ae-7370-59f2-8293-0a22efa39017"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e6ea5c07-73f9-578e-a16d-e45ea4aa4a8b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--72ae4c61-554a-52b5-9ce5-ef3d863feee2",
+      "target_ref": "vulnerability--aea1935b-989d-5ece-904e-64820cb81005"
     },
     {
       "type": "relationship",
@@ -223734,6 +223778,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--5ba03f20-3c4f-5f8c-b4ea-b874b4694655",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T22:21:35.000Z",
+      "modified": "2026-12-09T22:21:35.000Z",
+      "name": "ACF Frontend Admin: Stored cross-site scripting (CVE-2026-130054)",
+      "description": "## Overview\nThe ACF Frontend Admin by DynamiApps plugin for WordPress is vulnerable to Stored Cross-Site Scripting (XSS). The vulnerability, identified as CVE-2026-130054, stems from insufficient input sanitization and output escaping in the 'acff[post][field_XXXX][0][url]' parameter.\n\n## Impact\nUnauthenticated attackers can inject arbitrary web scripts into pages that execute when a user accesses an injected page.\n\n## Attack Chain\nExploitation is possible when an administrator has configured a front-end form containing a gallery or upload_files field with public submission permissions. For the plugin's default 'Edit Posts / Add Posts' workflow, exploitation is possible by contributors and above. In default installations without such specific form configurations, the vulnerability requires attackers with custom-level access and above.\n\n## Recommendation\nRemediation information is currently unknown; no fixed release is identified by the provided sources.",
+      "published": "2026-12-09T22:21:35.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--72ae4c61-554a-52b5-9ce5-ef3d863feee2",
+        "vulnerability--aea1935b-989d-5ece-904e-64820cb81005"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-acf-frontend-admin-xss-cve-2026-130054",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-acf-frontend-admin-xss-cve-2026-130054/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-130054"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130054"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-acf-frontend-admin-xss-cve-2026-130054",
+      "x_craftedsignal_event_id": "brief-2026-12-09-acf-frontend-admin-xss-cve-2026-130054",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-acf-frontend-admin-xss-cve-2026-130054/",
+      "x_craftedsignal_activity_at": "2026-12-09T22:21:35.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--5bb9d163-cb10-5e70-b47b-4296df8699dc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T04:56:26.000Z",
@@ -316806,6 +316895,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--bb15efa5-54b9-58a4-8f97-2429b19dd260",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-09T22:03:19.000Z",
+      "modified": "2026-12-09T22:03:19.000Z",
+      "name": "Duplicator and Duplicator Pro: PHP Object Injection and Remote Code Execution (CVE-2026-118429)",
+      "description": "## Overview\nThe Duplicator and duplicator-pro WordPress plugins before 5.1.1 do not honour the declared length of serialized strings when their installer repairs them during a migration. This allows a value stored by a low-privileged user in a WordPress user-meta field to be promoted to a live PHP object when an administrator migrates the site to a new URL.\n\n## Attack Chain\nA low-privileged user stores a malicious serialized object in a user-meta field. When an administrator migrates the site, the plugin's installer processes this data during string repair, leading to PHP Object Injection and remote code execution via a bundled gadget class.\n\n## Impact\nSuccessful exploitation allows authenticated low-privileged users to achieve remote code execution when triggered by an administrative migration.\n\n## Recommendation\nUpgrade Duplicator to version 5.1.1 or later. Upgrade duplicator-pro to version 5.1.1 or later.",
+      "published": "2026-12-09T22:03:19.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--11d228f6-e8b6-5a0e-984c-3bb3e5bc77e1",
+        "software--5281d42a-62d0-5ed3-bc88-3f1fcfcda284",
+        "vulnerability--8024fa42-a387-57b2-93cc-e1f5127469f8"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-09-duplicator-wordpress-rce-cve-2026-118429",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-duplicator-wordpress-rce-cve-2026-118429/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-118429"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118429"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-09-duplicator-wordpress-rce-cve-2026-118429",
+      "x_craftedsignal_event_id": "brief-2026-12-09-duplicator-wordpress-rce-cve-2026-118429",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-duplicator-wordpress-rce-cve-2026-118429/",
+      "x_craftedsignal_activity_at": "2026-12-09T22:03:19.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--bb1af355-ae4f-5da1-9c7d-7be63e9f3eeb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-11T13:55:28.000Z",
@@ -387695,6 +387829,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--11d228f6-e8b6-5a0e-984c-3bb3e5bc77e1",
+      "name": "Duplicator (versions 5.0.0 and later, before 5.1.1)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--11ddb70a-e1c4-5547-a624-64ec750c57c5",
       "name": "BR6478ACV2",
       "vendor": "Edimax"
@@ -397611,6 +397751,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--5281d42a-62d0-5ed3-bc88-3f1fcfcda284",
+      "name": "duplicator-pro (versions 5.0.0 and later, before 5.1.1)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--5283673c-853e-5fb5-a6d8-74c086f713f6",
       "name": "RHEL-9-CNV-4.19 (container-native-virtualization/hyperconverged-cluster-operator-rhel9 \u003c v4.19.17-7)"
     },
@@ -402561,6 +402707,13 @@
       "id": "software--72a0d548-67ee-586c-9dc3-38c257e4adf6",
       "name": "Visual Studio Code (1.0.0 through 1.145.2)",
       "vendor": "Microsoft"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--72ae4c61-554a-52b5-9ce5-ef3d863feee2",
+      "name": "ACF Frontend Admin by DynamiApps (\u003c= 3.30.4)",
+      "vendor": "shabti"
     },
     {
       "type": "software",
@@ -479688,6 +479841,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--8024fa42-a387-57b2-93cc-e1f5127469f8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-118429",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-118429",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118429"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--8043e3ba-fe38-5de4-8623-a3ed0db85d07",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -500802,6 +500971,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-141772",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141772"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--aea1935b-989d-5ece-904e-64820cb81005",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-130054",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-130054",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130054"
         }
       ]
     },
