@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-adobe-security-updates
 event_id: brief-2026-12-adobe-security-updates
-revision: 9
-activity_at: "2026-12-08T23:12:25Z"
+revision: 10
+activity_at: "2026-12-09T02:08:39Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:29:15Z"
@@ -105,11 +105,25 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-130532
+  - revision: 10
+    at: "2026-12-09T02:08:39Z"
+    checksum: sha256:e6f1f5ef92adbc4dbe06e78204be101cc7fde494e461d8693c6f73a8444fae64
+    summary: added CVE-2026-121303, CVE-2026-130526
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-121303
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-130526
 title: Adobe Security Updates - December 2026
 slug: 2026-12-adobe-security-updates
 description: Roundup of Adobe security advisories published in December 2026.
 date: "2026-12-01T19:27:09Z"
-lastmod: "2026-12-08T23:11:58Z"
+lastmod: "2026-12-09T02:06:17Z"
 type: threat
 types:
   - threat
@@ -144,6 +158,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-08T20:32:22.585298792Z
+  CVE-2026-121303:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T02:06:11.591238173Z
   CVE-2026-121900:
     status: verified
     source: cve_program
@@ -180,10 +198,38 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-08T20:32:24.582818597Z
+  CVE-2026-125726:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T02:06:14.745462676Z
+  CVE-2026-130526:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T02:06:15.71030373Z
+  CVE-2026-130530:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T02:06:11.883250897Z
   CVE-2026-130532:
     status: verified
     source: nvd
     checked_at: 2026-12-08T23:11:58.026199292Z
+  CVE-2026-130533:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T02:06:12.29625425Z
+  CVE-2026-130534:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T02:06:15.973141364Z
+  CVE-2026-130535:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T02:06:17.047339905Z
+  CVE-2026-130538:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T02:06:17.34891581Z
   CVE-2026-141500:
     status: verified
     source: cve_program
@@ -247,21 +293,39 @@ cves:
     product: Experience Manager (<= 2026.10.29023)
     kev_status: "false"
   - id: CVE-2026-130532
+    product: InCopy (<= 22.0)
     cvss: 7.8
     kev_status: "false"
+  - id: CVE-2026-121303
+    product: InDesign (<= 22.0)
+    cvss: 7.8
+    kev_status: "false"
+  - id: CVE-2026-130526
+    cvss: 10
+    kev_status: "false"
+  - id: CVE-2026-125726
+    kev_status: unknown
+  - id: CVE-2026-130530
+    kev_status: unknown
+  - id: CVE-2026-130533
+    kev_status: unknown
+  - id: CVE-2026-130534
+    kev_status: unknown
+  - id: CVE-2026-130535
+    kev_status: unknown
+  - id: CVE-2026-130538
+    kev_status: unknown
   - id: CVE-2026-141501
     kev_status: unknown
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-130532
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-130526
 updates:
-  - at: "2026-12-03T16:29:14Z"
+  - at: "2026-12-03T16:29:17Z"
     level: L2
-    summary: added CVE-2026-125675, CVE-2026-125676, CVE-2026-125716
+    summary: added CVE-2026-125716
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-125675
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-125676
       - https://nvd.nist.gov/vuln/detail/CVE-2026-125716
   - at: "2026-12-08T20:32:24Z"
     level: L2
@@ -277,11 +341,19 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-130532
+  - at: "2026-12-09T02:06:12Z"
+    level: L2
+    summary: added CVE-2026-121303, CVE-2026-130526
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-121303
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-130526
 ---
 
 ## Overview
 
-This roundup covers 11 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 9.9. None are reported as actively exploited at the time of release. The issues affect After Effects, Campaign Classic, Connect, Experience Manager.
+This roundup covers 13 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 9.9. None are reported as actively exploited at the time of release. The issues affect After Effects, Campaign Classic, Connect, Experience Manager, InCopy, InDesign.
 
 ## Summary
 
@@ -298,6 +370,8 @@ This roundup covers 11 Adobe security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-125676](#cve-2026-125676) | Campaign Classic (* < 7.4.5:9420) | Critical | 9.9 | 1.06% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125676) (authoritative) |
 | [CVE-2026-125716](#cve-2026-125716) | Campaign Classic (<= 7.4.5:9420) | Critical | 9.3 | 1.15% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125716) (authoritative) |
 | [CVE-2026-141500](#cve-2026-141500) | Experience Manager (<= 2026.10.29023) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141500) (authoritative) |
+| [CVE-2026-130532](#cve-2026-130532) | InCopy (<= 22.0) | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130532) (authoritative) |
+| [CVE-2026-121303](#cve-2026-121303) | InDesign (<= 22.0) | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121303) (authoritative) |
 
 
 ## By product
@@ -411,3 +485,23 @@ Affected products:
 - Experience Manager 6.5 LTS (<= Service Pack 3)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141500
+
+## CVE-2026-130532
+
+Adobe InCopy is vulnerable to multiple memory corruption issues, including out-of-bounds writes (CVE-2026-130532, CVE-2026-130533) and a NULL pointer dereference (CVE-2026-130530). Successful exploitation of the out-of-bounds write vulnerabilities requires a user to open a specially crafted malicious file, which could result in arbitrary code execution in the context of the current user. The NULL pointer dereference may result in an application denial-of-service condition.
+
+Affected products:
+- InCopy (<= 22.0)
+- InCopy (LTS) (<= 20.5.5)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130532
+
+## CVE-2026-121303
+
+Adobe released security updates for InDesign Desktop and InDesign (LTS) addressing multiple high-severity vulnerabilities. Specifically, four out-of-bounds write vulnerabilities (CVE-2026-130538, CVE-2026-130535, CVE-2026-130534, and CVE-2026-121303) could lead to arbitrary code execution if a user is tricked into opening a specially crafted malicious file. Additionally, a NULL pointer dereference (CVE-2026-125726) may cause a denial-of-service condition. Users are advised to update to the latest versions.
+
+Affected products:
+- InDesign (<= 22.0)
+- InDesign (LTS) (<= 20.5.5)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-121303
