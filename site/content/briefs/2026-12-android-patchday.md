@@ -1,12 +1,29 @@
 ---
 brief_id: brief-2026-12-08-android-patchday
 event_id: brief-2026-12-08-android-patchday
-revision: 1
-activity_at: "2026-12-08T16:02:18Z"
-title: 'Google Android: Multiple security vulnerabilities (December 2026)'
+revision: 2
+activity_at: "2026-12-09T03:06:52Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-09T03:06:52Z"
+    checksum: sha256:6e68e322d86d3ca9320335786c3c24e3f58314b753d720842b27808cf0466be0
+    summary: added coverage for Android
+    changed_fields:
+      - action_plan
+      - content
+      - lastmod
+      - references
+      - summary
+      - tags
+      - title
+      - updates
+    source_urls:
+      - https://cyber.gc.ca/en/alerts-advisories/android-security-advisory-december-2026-monthly-rollup-av26-1240
+title: 'Google Android: December 2026 security updates'
 slug: 2026-12-android-patchday
-description: Google has released the December 2026 Android security update addressing multiple vulnerabilities that could allow privilege escalation, information disclosure, or denial-of-service conditions.
+description: The Canadian Centre for Cyber Security (CCCS) advises users and administrators to review and apply the December 2026 security updates for Android devices.
 date: "2026-12-08T16:02:18Z"
+lastmod: "2026-12-09T03:02:50Z"
 type: advisory
 types:
   - advisory
@@ -20,26 +37,46 @@ source_assessment:
   rating: A1
 qa_status:
   verdict: pass
+tags:
+  - informational
+  - product-news
 vendors:
   - Google
 products:
   - Android
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5049
+  - https://cyber.gc.ca/en/alerts-advisories/android-security-advisory-december-2026-monthly-rollup-av26-1240
+  - https://source.android.com/docs/security/bulletin/2026/2026-12-01
 action_plan:
   priority: elevated
+  owners:
+    - IT Operations
+  immediate_actions:
+    - action: Review the December 2026 Android Security Bulletin and apply available updates to managed Android devices
+      owner: IT Operations
+      due: 48h
+      evidence: The Cyber Centre encourages users and administrators to review the provided web link and apply any necessary updates as they become available.
   mitigation_plan:
     - priority: immediate
       action: Deploy the December 2026 Android security update to all managed devices.
       owner: Mobile Device Management Team
       evidence: The advisory indicates the release of the December 2026 Android patchday to address security vulnerabilities.
+updates:
+  - at: "2026-12-09T03:02:50Z"
+    level: L1
+    summary: added coverage for Android
+    sources:
+      - cccs
+    source_urls:
+      - https://cyber.gc.ca/en/alerts-advisories/android-security-advisory-december-2026-monthly-rollup-av26-1240
 ---
 
 ## Overview
 
-The BSI has published a security advisory for the Google Android December 2026 patchday. The update addresses multiple vulnerabilities that may allow an attacker to escalate privileges, access sensitive information, or cause a denial-of-service state. The specific technical details, CVE identifiers, and individual vulnerability impacts remain undisclosed in the primary advisory.
+The Canadian Centre for Cyber Security (CCCS) has issued an advisory regarding the December 2026 Android security bulletin. Android has released patches to address multiple vulnerabilities affecting Android devices. The Cyber Centre advises users and administrators to review the Android Security Bulletin for December 2026 and apply updates as they become available to ensure devices are protected against reported security risks.
 
 ## Recommendation
 
-- Audit all mobile devices in the environment to confirm the installation of the December 2026 Android security patch.
-- Prioritize patching for devices deployed in high-risk scenarios where local or remote access could facilitate privilege escalation.
+- Review the official Android Security Bulletin for December 2026 for details on addressed vulnerabilities and impacted versions.
+- Apply available security updates to all Android devices as soon as possible.
