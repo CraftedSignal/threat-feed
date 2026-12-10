@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--677b0f11-da96-5acf-955c-fbad85b3f8e3",
+  "id": "bundle--19fabb97-889e-5182-9dd2-c0f08cb525f4",
   "objects": [
     {
       "type": "attack-pattern",
@@ -14308,6 +14308,17 @@
       "relationship_type": "uses",
       "source_ref": "report--f1b06fe6-0f9e-5714-b945-c530d3538081",
       "target_ref": "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3cd359f2-bf0a-59f3-9967-1a1a0a8bb4d1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--bfcfdb91-ae8b-575b-bdc3-396eaf8026d3",
+      "target_ref": "vulnerability--f1e0c865-42f5-501e-9e82-7ca25006b394"
     },
     {
       "type": "relationship",
@@ -147060,6 +147071,55 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--eac09d78-606a-5152-a52c-9dc8b23f0a96",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T19:55:19.000Z",
+      "modified": "2026-12-10T19:55:19.000Z",
+      "name": "JetBrains YouTrack improper session invalidation (CVE-2026-146679)",
+      "description": "## Overview\nIn JetBrains YouTrack before 2026.3.21046, an improper session invalidation vulnerability allows a deleted user to act as the replacement user. According to the CVE Program, this issue is assigned a CVSS v3.1 base score of 6.4 (Severity: MEDIUM), characterized by the vector string CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:N.\n\n## Impact\nSuccessful exploitation may allow an unauthorized party to impersonate a replacement user, potentially leading to unauthorized access to information or system capabilities associated with that identity.\n\n## Recommendation\nUpgrade JetBrains YouTrack to version 2026.3.21046 or later to address the vulnerability.",
+      "published": "2026-12-10T19:55:19.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--bfcfdb91-ae8b-575b-bdc3-396eaf8026d3",
+        "vulnerability--f1e0c865-42f5-501e-9e82-7ca25006b394"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-jetbrains-youtrack-session-invalidation-cve-2026-146679",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-jetbrains-youtrack-session-invalidation-cve-2026-146679/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-146679"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146679"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.jetbrains.com/privacy-security/issues-fixed/"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-jetbrains-youtrack-session-invalidation-cve-2026-146679",
+      "x_craftedsignal_event_id": "brief-2026-12-10-jetbrains-youtrack-session-invalidation-cve-2026-146679",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-jetbrains-youtrack-session-invalidation-cve-2026-146679/",
+      "x_craftedsignal_activity_at": "2026-12-10T19:55:19.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 6.4,
+      "x_craftedsignal_epss_max": 0.00387,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--eae76645-ddd1-5d36-af6d-565082479d05",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T22:07:44.000Z",
@@ -229688,6 +229748,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-137286",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137286"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f1e0c865-42f5-501e-9e82-7ca25006b394",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-146679",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-146679",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146679"
         }
       ]
     },
