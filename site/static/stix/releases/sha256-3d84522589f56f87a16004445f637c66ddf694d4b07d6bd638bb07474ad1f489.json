@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--6ee77f27-d946-533f-92be-4caa17a4ff56",
+  "id": "bundle--53edd26f-40b6-552d-a3d5-bb6faa0cbe62",
   "objects": [
     {
       "type": "attack-pattern",
@@ -77812,7 +77812,7 @@
       "id": "relationship--8fba689f-a675-5fde-8fb6-afc75fd4ca38",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T14:00:52.000Z",
-      "modified": "2026-12-04T14:00:52.000Z",
+      "modified": "2026-12-10T18:48:53.000Z",
       "relationship_type": "uses",
       "source_ref": "report--00871a69-b5e6-5a89-8aa8-652d3790a304",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
@@ -136608,7 +136608,7 @@
       "id": "report--00871a69-b5e6-5a89-8aa8-652d3790a304",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T14:00:52.000Z",
-      "modified": "2026-12-04T14:00:52.000Z",
+      "modified": "2026-12-10T18:48:53.000Z",
       "name": "XWiki: Remote code execution vulnerability",
       "description": "## Overview\n\nThe German Federal Office for Information Security (BSI) has reported a vulnerability in XWiki that enables remote code execution. A remote, authenticated attacker can exploit this flaw to execute arbitrary code on the affected XWiki instance. No further technical details, specific CVEs, or affected versions are disclosed in the current advisory.\n\n## Recommendation\n\n- Monitor official XWiki security announcements for patch availability and version guidance.\n- Review current XWiki installations and ensure administrative access controls are strictly enforced to prevent exploitation by unauthorized or low-privileged authenticated users.\n- Audit existing XWiki instances for signs of suspicious or unauthorized code execution activity.",
       "published": "2026-12-04T14:00:52.000Z",
@@ -136626,14 +136626,18 @@
         {
           "source_name": "reference",
           "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4999"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5184"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-04-xwiki-rce",
       "x_craftedsignal_event_id": "brief-2026-12-04-xwiki-rce",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-xwiki-rce/",
-      "x_craftedsignal_activity_at": "2026-12-04T14:00:52.000Z",
+      "x_craftedsignal_activity_at": "2026-12-10T18:48:53.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -161345,6 +161349,44 @@
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_epss_max": 0.00222,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1bcf0f43-3c4a-5c63-85c0-187dae58746d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T18:47:52.000Z",
+      "modified": "2026-12-10T18:47:52.000Z",
+      "name": "ProFTPD: Security constraint bypass",
+      "description": "## Overview\n\nThe BSI has reported a security vulnerability in ProFTPD that allows a remote, authenticated attacker to bypass established security controls and gain unauthorized access to information. The vulnerability requires the attacker to be successfully authenticated to the target ProFTPD instance prior to exploitation.\n\n## Impact\n\nSuccessful exploitation allows for the bypass of security measures and unauthorized disclosure of sensitive information within the ProFTPD environment.\n\n## Recommendation\n\n- Monitor the BSI security portal and official ProFTPD Project release notes for a patched version.\n- Audit ProFTPD user access and ensure that minimal privileges are applied to authenticated accounts to restrict potential information exposure.\n- Restrict network access to ProFTPD instances to trusted source IP addresses to minimize the attack surface for remote authentication attempts.",
+      "published": "2026-12-10T18:47:52.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--9160d01c-c363-5c39-b73f-c0a5a51aebfa"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-proftpd-security-bypass",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-proftpd-security-bypass/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5189"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-proftpd-security-bypass",
+      "x_craftedsignal_event_id": "brief-2026-12-10-proftpd-security-bypass",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-proftpd-security-bypass/",
+      "x_craftedsignal_activity_at": "2026-12-10T18:47:52.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -413341,6 +413383,13 @@
       "id": "software--915e90fe-8c76-5a23-bbbd-4200f139d74a",
       "name": "Full Client (13.2 \u003c 13.2.154021)",
       "vendor": "TeamViewer"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--9160d01c-c363-5c39-b73f-c0a5a51aebfa",
+      "name": "ProFTPD",
+      "vendor": "ProFTPD Project"
     },
     {
       "type": "software",
