@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--8047244e-8766-5727-90d3-22d96e3c5318",
+  "id": "bundle--29964349-6b9e-5ba1-a219-72d109f9aa20",
   "objects": [
     {
       "type": "attack-pattern",
@@ -12602,17 +12602,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--4abbac01-57a9-515d-81f6-e636f973acef",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--b05d97df-3afc-534c-a7aa-9151c3560b60",
-      "target_ref": "vulnerability--0f917c9c-0d2e-561d-94ae-a5a77b478831"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--4aefff19-6a5c-59dd-8d20-e32e983b5de9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-15T16:31:21.000Z",
@@ -20353,17 +20342,6 @@
       "relationship_type": "uses",
       "source_ref": "report--4ab0c910-c8ff-52a4-a556-7ad6847e6683",
       "target_ref": "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--8ff9e68d-bc3e-5be4-8331-62c1a227b1f6",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T09:29:56.000Z",
-      "modified": "2026-09-11T09:29:56.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--8fcb8c3b-2d4f-50de-98da-e6d0b5f14ec4",
-      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -58456,62 +58434,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--8fcb8c3b-2d4f-50de-98da-e6d0b5f14ec4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T09:29:56.000Z",
-      "modified": "2026-09-11T09:29:56.000Z",
-      "name": "Confused Deputy Vulnerability in MediaTek MiracastService (CVE-2026-20516)",
-      "description": "## Overview\n\nCVE-2026-20516 describes a confused deputy vulnerability found in the MiracastService component (`com.mediatek.androidbox`) within certain Android TV implementations. The service is incorrectly exported without access controls and possesses `android.uid.system` privileges. A local attacker can supply a malicious intent extra, `screen_share`, to the `MiracastService` via `onStartCommand()`. This forces the service to perform privileged actions, specifically the management of Wi-Fi Direct groups using `WifiP2pManager.createGroup()`, despite the caller lacking the necessary permissions. MediaTek acknowledged the flaw in its September 2026 security bulletin (MSV-7882). The vulnerability poses a risk of local denial of service and unauthorized state manipulation on impacted Android TV firmware.\n\n## Attack Chain\n\n1. Attacker gains local code execution on an Android TV device.\n2. Attacker identifies the `com.mediatek.androidbox` package and the `MiracastService` component.\n3. Attacker constructs an Android intent targeting `MiracastService`.\n4. Attacker attaches the intent extra `--ez screen_share false` to the intent.\n5. Attacker executes `am startservice` to invoke the exported, unprotected service.\n6. The service, running as `android.uid.system`, receives the intent and fails to validate the caller's authorization.\n7. The service executes the `createGroup()` method via `WifiP2pManager`, bypassing intended system constraints.\n8. Final objective: Successful manipulation of Wi-Fi Direct state, leading to denial of service of Miracast functionality.\n\n## Impact\n\nThe vulnerability allows local attackers to disrupt legitimate Miracast service usage and manipulate system-level Wi-Fi Direct states. While the PoC demonstrates state manipulation and denial of service, it does not confirm arbitrary code execution or privilege escalation to root. The flaw affects Android TV devices using MediaTek chipsets, though the specific impact depends on OEM-provided firmware updates.\n\n## Recommendation\n\nPrioritize patching based on the following:\n- Verify firmware versions against the MediaTek patch identifiers `ALPS11060069` or `DTV04881615`.\n- Disable `android:exported` for components handling sensitive lifecycle operations in custom Android applications.\n- Enforce signature-level permissions for any component that must be externally accessible.\n- Ensure all service entry points perform explicit caller authorization checks.\n",
-      "published": "2026-09-11T09:29:56.000Z",
-      "labels": [
-        "android",
-        "android-tv",
-        "media-tek",
-        "privilege-escalation"
-      ],
-      "object_refs": [
-        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--b05d97df-3afc-534c-a7aa-9151c3560b60",
-        "vulnerability--0f917c9c-0d2e-561d-94ae-a5a77b478831"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-cve-2026-20516",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-20516/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-20516"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://dingo97.github.io/research/CVE-2026-20516/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.mediatek.com/product-security-bulletin/September-2026"
-        }
-      ],
-      "confidence": 40,
-      "x_craftedsignal_brief_id": "brief-2026-09-cve-2026-20516",
-      "x_craftedsignal_event_id": "brief-2026-09-cve-2026-20516",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-20516/",
-      "x_craftedsignal_activity_at": "2026-09-11T09:29:56.000Z",
-      "x_craftedsignal_severity": "low",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 5.5,
-      "x_craftedsignal_epss_max": 0.00094,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--8fdff818-aa6b-5843-a961-6f7d353b7de0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-23T18:44:32.000Z",
@@ -85248,12 +85170,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--b05d97df-3afc-534c-a7aa-9151c3560b60",
-      "name": "MiracastService (included in V03.06037 and potentially other versions)"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--b0784fc5-b76e-596a-a002-11af511cbc27",
       "name": "BIND (9.18.11-S1 - 9.18.50-S1)",
       "vendor": "Internet Systems Consortium"
@@ -88725,22 +88641,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-13639",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13639"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--0f917c9c-0d2e-561d-94ae-a5a77b478831",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-20516",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-20516",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20516"
         }
       ]
     },
