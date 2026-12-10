@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--dc3898df-f73b-542d-b8ff-b289228ab451",
+  "id": "bundle--1d5bf78e-9577-55a2-a1da-01159dc00041",
   "objects": [
     {
       "type": "attack-pattern",
@@ -26393,6 +26393,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--89dc652e-51f4-5209-8c12-bb7e4f61a8d4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3364ff85-286f-5b61-87e2-4ef77c3b02da",
+      "target_ref": "vulnerability--0a444bf3-1235-5dfd-afe6-431c3e29425f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--89e19618-6c57-5cd3-afa4-02928012ed94",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -37085,6 +37096,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c5111bb7-13dc-5de5-88c7-bad2203f29b8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--450a7519-2552-5c15-92b4-1dd30a811581",
+      "target_ref": "vulnerability--0a444bf3-1235-5dfd-afe6-431c3e29425f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c518931a-f361-50d0-a73d-11c266337dc7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -43439,6 +43461,17 @@
       "relationship_type": "has",
       "source_ref": "software--2a63de21-3743-5006-8e3a-b37105716718",
       "target_ref": "vulnerability--39a92a73-64e1-55b3-997a-77bd53eaf776"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e633b6b6-61c6-590e-9d5f-7afb5a5883ed",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T00:39:40.000Z",
+      "modified": "2026-12-10T00:39:40.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d3046005-78fa-567e-8e9c-123facb33052",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -121554,6 +121587,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--d3046005-78fa-567e-8e9c-123facb33052",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T00:39:40.000Z",
+      "modified": "2026-12-10T00:39:40.000Z",
+      "name": "GeoServer Stored XSS in Style Editor",
+      "description": "## Overview\nGeoServer is affected by a stored cross-site scripting (XSS) vulnerability in the web administration style editor. The Layer Preview tab builds OpenLayers JavaScript from a FreeMarker template with auto-escaping disabled and inserts the style name into a JavaScript string without escaping, allowing for potential execution of malicious scripts.\n\n## Attack Chain\nA user with privileges to create or edit styles, such as a workspace administrator, can plant a style name containing JavaScript. When an administrator views this style in the Layer Preview tab, the script executes in their browser session. In environments where OGC API Styles management allows unauthenticated style creation, this requirement may be bypassed.\n\n## Impact\nSuccessful exploitation allows for session hijacking or the execution of administrative actions within the context of an administrator's session.\n\n## Recommendation\nUpgrade to GeoServer versions 2.27.7, 2.28.6, 3.0.2 or later to apply the necessary script escaping.",
+      "published": "2026-12-10T00:39:40.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--3364ff85-286f-5b61-87e2-4ef77c3b02da",
+        "software--450a7519-2552-5c15-92b4-1dd30a811581",
+        "vulnerability--0a444bf3-1235-5dfd-afe6-431c3e29425f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-geoserver-xss-ghsa-3xvw-cfcr-v3h7",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-geoserver-xss-ghsa-3xvw-cfcr-v3h7/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-129293"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-3xvw-cfcr-v3h7"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-geoserver-xss-ghsa-3xvw-cfcr-v3h7",
+      "x_craftedsignal_event_id": "brief-2026-12-10-geoserver-xss-ghsa-3xvw-cfcr-v3h7",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-geoserver-xss-ghsa-3xvw-cfcr-v3h7/",
+      "x_craftedsignal_activity_at": "2026-12-10T00:39:40.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--d34520b8-b6bc-5009-8dee-e7807e0500b8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-08T14:08:35.000Z",
@@ -140866,6 +140944,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--3364ff85-286f-5b61-87e2-4ef77c3b02da",
+      "name": "gs-web-wms",
+      "vendor": "GeoServer"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--336613e6-bb92-5d66-a201-04230135a110",
       "name": "BLAC450M_AE4 (V4.0.0)",
       "vendor": "LB-LINK"
@@ -141758,6 +141843,13 @@
       "id": "software--44db5503-69de-5925-b64b-04cfe3474ddf",
       "name": "Nik Voice Ticketing AI (\u003c 1.2.5)",
       "vendor": "Nik Neural AI Inc."
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--450a7519-2552-5c15-92b4-1dd30a811581",
+      "name": "GeoServer",
+      "vendor": "GeoServer"
     },
     {
       "type": "software",
@@ -154490,6 +154582,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-134140",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134140"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--0a444bf3-1235-5dfd-afe6-431c3e29425f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-129293",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-129293",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129293"
         }
       ]
     },
