@@ -1,13 +1,42 @@
 ---
+brief_id: brief-2026-09-omniroute-rce
+event_id: brief-2026-09-omniroute-rce
+revision: 2
+activity_at: "2026-12-10T02:00:39Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-10T02:00:39Z"
+    checksum: sha256:3cc47746a179cacc0fae37b5621a99cef47f5462c3995aa7150d465bae03a1bd
+    summary: new product
+    changed_fields:
+      - affected_products
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - rules
+      - updates
+    source_urls:
+      - https://pwn.watch/i/omniroute-acp-version-probe-rce-cve-2026-149132
 title: Unauthenticated Remote Code Execution in OmniRoute ACP
 slug: 2026-09-omniroute-rce
 description: OmniRoute contains a critical remote code execution vulnerability (CVE-2026-88062) in the /api/acp/agents endpoint, allowing anonymous attackers to execute arbitrary code when requireLogin is disabled.
 date: "2026-09-11T18:56:20Z"
+lastmod: "2026-12-10T02:00:13Z"
 type: advisory
 types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: A
+  credibility: "1"
+  rating: A1
+  likelihood: very likely
+qa_status:
+  verdict: pass
 cpes:
   - cpe:2.3:a:omniroute:omniroute:*:*:*:*:*:*:*:*
 tags:
@@ -17,7 +46,12 @@ tags:
 vendors:
   - OmniRoute
 products:
-  - OmniRoute (<= 3.8.50)
+  - OmniRoute
+product_versions:
+  - product: OmniRoute
+    range: < 3.8.52
+  - product: OmniRoute
+    range: <= 3.8.50
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -28,26 +62,32 @@ mitre_ttps:
   - tactic_id: TA0002
     tactic_name: Execution
     technique_id: T1059.003
-    technique_name: 'Command and Scripting Interpreter: Windows Command Shell'
+    technique_name: Windows Command Shell
     evidence: This executes arbitrary Node.js code inside the server container, and that code can execute OS commands via child_process.execSync().
     confidence_band: high
+cve_verification:
+  CVE-2026-88062:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-10T02:00:13.726445029Z
+  CVE-2026-149132:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-09T23:21:48.440408348Z
 cves:
   - id: CVE-2026-88062
+    epss: 0.01382
+    kev_status: "false"
+  - id: CVE-2026-149132
+    kev_status: unknown
 references:
   - https://github.com/advisories/GHSA-hf57-cqmx-p4gr
-rules:
-  - title: Detect CVE-2026-88062 Exploitation - Unauthenticated ACP Agent Registration
-    description: Detects exploitation of CVE-2026-88062 via suspicious POST requests to the ACP agent registration endpoint
-    platform: sigma
-    severity: critical
-    tactics:
-      - execution
-      - initial_access
-    techniques:
-      - T1059.003
-    data_sources:
-      - webserver
-rules_count: 1
+  - https://pwn.watch/i/omniroute-acp-version-probe-rce-cve-2026-149132
+  - https://www.vulncheck.com/advisories/omniroute-before-3.8.52-command-injection-via-tokenizer-backslash-folding
+  - https://www.cve.org/CVERecord?id=CVE-2026-149132
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-149132
+  - https://github.com/cheaper-inference/OmniRoute/commit/ad6f33f66bda34eba98645d3bfdabbde294bc843
+  - https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.52
 action_plan:
   priority: immediate_escalation
   owners:
@@ -71,7 +111,17 @@ action_plan:
       confidence: high
       disposition: hunt_now
       evidence: Advisory confirms the vulnerability is reachable by anonymous users in specific configurations.
+updates:
+  - at: "2026-12-10T02:00:13Z"
+    level: L1
+    summary: new product
+    sources:
+      - pwn-watch
+    source_urls:
+      - https://pwn.watch/i/omniroute-acp-version-probe-rce-cve-2026-149132
 ---
+
+## Overview
 
 OmniRoute version 3.8.50 and earlier are affected by a critical remote code execution (RCE) vulnerability (CVE-2026-88062) within the `/api/acp/agents` endpoint. The vulnerability exists because the application accepts user-controlled `binary` and `versionCommand` parameters to register custom ACP agents. The application fails to properly validate the `versionCommand` argument, allowing an attacker to inject arbitrary JavaScript code that is executed by the server via `child_process.execFileSync` during a version probe. 
 

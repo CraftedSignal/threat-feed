@@ -1,12 +1,27 @@
 ---
 brief_id: brief-2026-12-10-circleci-mcp-rce-ghsa-m9x7-h9px-p447
 event_id: brief-2026-12-10-circleci-mcp-rce-ghsa-m9x7-h9px-p447
-revision: 1
-activity_at: "2026-12-10T00:38:40Z"
+revision: 2
+activity_at: "2026-12-10T02:00:39Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-10T02:00:39Z"
+    checksum: sha256:ba3862eeec1c81dc27b04e56e5e5c711cdb996b36635a3a41a0afdc1d16751b4
+    summary: poc_available
+    changed_fields:
+      - cve_verification
+      - has_poc
+      - lastmod
+      - poc_references
+      - references
+      - updates
+    source_urls:
+      - https://sploitus.com/exploit?id=DF363916-113A-5768-806C-70C68C33B4CD&utm_source=rss&utm_medium=rss
 title: 'CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests (CVE-2026-95856)'
 slug: 2026-12-circleci-mcp-rce-ghsa-m9x7-h9px-p447
 description: The CircleCI MCP Server contains an unauthenticated command injection vulnerability in the run_evaluation_tests tool, allowing remote code execution within the CircleCI runner environment.
 date: "2026-12-10T00:38:40Z"
+lastmod: "2026-12-10T01:59:47Z"
 type: advisory
 types:
   - advisory
@@ -23,6 +38,9 @@ qa_status:
   verdict: pass
 cpes:
   - cpe:2.3:a:circleci:mcp_server_circleci:*:*:*:*:*:*:*:*
+has_poc: true
+poc_references:
+  - https://sploitus.com/exploit?id=DF363916-113A-5768-806C-70C68C33B4CD&utm_source=rss&utm_medium=rss
 vendors:
   - CircleCI
 products:
@@ -45,6 +63,11 @@ mitre_ttps:
     subtechnique_name: Unix Shell
     evidence: The promptFiles[].fileName parameter is declared as an unconstrained string and is interpolated, unquoted, into shell commands inside that configuration.
     confidence_band: high
+cve_verification:
+  CVE-2026-95856:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-10T00:38:36.699875775Z
 cves:
   - id: CVE-2026-95856
     kev_status: "false"
@@ -53,6 +76,7 @@ references:
   - https://cveawg.mitre.org/api/cve/CVE-2026-95856
   - https://github.com/CircleCI-Public/mcp-server-circleci/pull/169
   - https://github.com/CircleCI-Public/mcp-server-circleci/commit/a06e26c09f1c77a72f38f3a97aeaa20fa26ef8c3
+  - https://sploitus.com/exploit?id=DF363916-113A-5768-806C-70C68C33B4CD&utm_source=rss&utm_medium=rss
 action_plan:
   priority: immediate_escalation
   immediate_actions:
@@ -70,6 +94,14 @@ action_plan:
       confidence: high
       disposition: hunt_now
       evidence: In the documented shared-token remote deployments, affected versions require no authentication when REQUIRE_REQUEST_TOKEN is unset.
+updates:
+  - at: "2026-12-10T01:59:47Z"
+    level: L2
+    summary: poc_available
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=DF363916-113A-5768-806C-70C68C33B4CD&utm_source=rss&utm_medium=rss
 ---
 
 ## Overview

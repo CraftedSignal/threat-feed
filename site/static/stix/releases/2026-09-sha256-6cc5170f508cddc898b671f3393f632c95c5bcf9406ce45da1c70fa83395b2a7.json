@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--8dd6a3d6-382b-52c1-be25-6aa57cec35da",
+  "id": "bundle--c82a09b0-18bc-599e-b331-21f8128a2768",
   "objects": [
     {
       "type": "attack-pattern",
@@ -6176,7 +6176,7 @@
       "id": "relationship--134d911a-dfb6-5ef8-9e76-24b1c9ed1cb2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-11T18:56:20.000Z",
-      "modified": "2026-09-11T18:56:20.000Z",
+      "modified": "2026-12-10T02:00:39.000Z",
       "relationship_type": "uses",
       "source_ref": "report--6fe2fd5d-445a-5751-9311-58d35eea1804",
       "target_ref": "attack-pattern--745c9492-77e4-5572-9132-308959464536"
@@ -24609,6 +24609,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--b19e27db-8f27-5bfe-be0f-75e32e9e9111",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a567db4d-6e56-52ad-9256-ce59b24ab5da",
+      "target_ref": "vulnerability--99f708c6-0c04-5b7a-a400-038fb1817bc7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--b1c82638-b323-5eb2-bf3f-0e1ba8c0a640",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-16T01:04:47.000Z",
@@ -32389,7 +32400,7 @@
       "id": "relationship--f042b8d1-0383-54cf-ad96-040e0897fc3c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-11T18:56:20.000Z",
-      "modified": "2026-09-11T18:56:20.000Z",
+      "modified": "2026-12-10T02:00:39.000Z",
       "relationship_type": "uses",
       "source_ref": "report--6fe2fd5d-445a-5751-9311-58d35eea1804",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -53522,7 +53533,7 @@
       "id": "report--6fe2fd5d-445a-5751-9311-58d35eea1804",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-11T18:56:20.000Z",
-      "modified": "2026-09-11T18:56:20.000Z",
+      "modified": "2026-12-10T02:00:39.000Z",
       "name": "Unauthenticated Remote Code Execution in OmniRoute ACP",
       "description": "## Overview\n\nOmniRoute version 3.8.50 and earlier are affected by a critical remote code execution (RCE) vulnerability (CVE-2026-88062) within the `/api/acp/agents` endpoint. The vulnerability exists because the application accepts user-controlled `binary` and `versionCommand` parameters to register custom ACP agents. The application fails to properly validate the `versionCommand` argument, allowing an attacker to inject arbitrary JavaScript code that is executed by the server via `child_process.execFileSync` during a version probe. \n\nThis endpoint is reachable by anonymous users if the instance has `requireLogin=false` or during the initial bootstrap phase before a management password is set. Because the endpoint lacks necessary restrictions defined in the `LOCAL_ONLY_API_PREFIXES` or `SPAWN_CAPABLE_PREFIXES` policies, the request bypasses authorization checks. An attacker can use this vulnerability to achieve full command execution within the context of the OmniRoute server container.\n\n## Attack Chain\n\n1. Attacker identifies a target OmniRoute instance where `requireLogin` is set to `false`, or targets a new instance during its initial setup window.\n2. Attacker sends an unauthenticated `POST` request to the `/api/acp/agents` endpoint.\n3. The request body contains malicious `binary` (e.g., \"node\") and `versionCommand` fields, where the latter includes an `-e` argument followed by arbitrary JavaScript code.\n4. The OmniRoute application saves the agent definition without verifying the safety of the `versionCommand` content beyond a simple token consistency check.\n5. The application automatically triggers `refreshAgentCache()`, which invokes `detectInstalledAgents()` to probe the new agent.\n6. The `detectAgent()` function calls `execFileSync` to execute the attacker-provided `versionCommand` string.\n7. The Node.js process executes the injected JavaScript, allowing the attacker to interact with the underlying OS via `child_process.execSync()`.\n\n## Impact\n\nSuccessful exploitation allows for unauthenticated remote code execution within the OmniRoute server container. This grants an attacker the ability to execute system commands, access environment variables, manipulate local data files (such as database backups or configuration files), and potentially move laterally within the containerized environment. This vulnerability affects all OmniRoute instances running versions 3.8.50 and earlier.\n\n## Recommendation\n\nPrioritized actions for detection and remediation:\n\n- Immediately upgrade all OmniRoute instances to a version later than 3.8.50.\n- Enable `requireLogin=true` and enforce strong management authentication to prevent unauthenticated access to administrative API endpoints.\n- Deploy the Sigma rules below to monitor for unauthorized requests to the ACP agent registration endpoint.\n- Monitor webserver logs for `POST` requests to `/api/acp/agents` originating from external or untrusted network segments.\n",
       "published": "2026-09-11T18:56:20.000Z",
@@ -53536,6 +53547,7 @@
         "attack-pattern--745c9492-77e4-5572-9132-308959464536",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--096cc817-cd2f-5c8e-8115-dd123a947aef",
+        "software--a567db4d-6e56-52ad-9256-ce59b24ab5da",
         "vulnerability--99f708c6-0c04-5b7a-a400-038fb1817bc7"
       ],
       "external_references": [
@@ -53547,21 +53559,45 @@
         {
           "source_name": "reference",
           "url": "https://github.com/advisories/GHSA-hf57-cqmx-p4gr"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/cheaper-inference/OmniRoute/commit/ad6f33f66bda34eba98645d3bfdabbde294bc843"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.52"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149132"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://pwn.watch/i/omniroute-acp-version-probe-rce-cve-2026-149132"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-149132"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.vulncheck.com/advisories/omniroute-before-3.8.52-command-injection-via-tokenizer-backslash-folding"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-09-omniroute-rce",
       "x_craftedsignal_event_id": "brief-2026-09-omniroute-rce",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-omniroute-rce/",
-      "x_craftedsignal_activity_at": "2026-09-11T18:56:20.000Z",
+      "x_craftedsignal_activity_at": "2026-12-10T02:00:39.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_epss_max": 0.01424,
-      "x_craftedsignal_kev_status": "unknown"
+      "x_craftedsignal_epss_max": 0.01382,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -85896,6 +85932,13 @@
       "id": "software--a5473b1f-94ab-524c-afa9-5b0b6e097ef1",
       "name": "Catalyst SD-WAN Manager",
       "vendor": "Cisco"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--a567db4d-6e56-52ad-9256-ce59b24ab5da",
+      "name": "OmniRoute (\u003c 3.8.52)",
+      "vendor": "OmniRoute"
     },
     {
       "type": "software",

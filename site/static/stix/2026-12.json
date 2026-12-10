@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--6e4a72b5-8da2-569b-a14f-3b337007ff5b",
+  "id": "bundle--eaa80f95-b142-5c18-a766-5616ea5a3dea",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2618,6 +2618,17 @@
       "relationship_type": "has",
       "source_ref": "software--5cb3e9b0-cbae-52e7-9cff-8635cf733bc7",
       "target_ref": "vulnerability--2dbc0243-833e-5d57-ac4f-1ddbe66d350b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--04277cc0-53e3-5c71-9e1f-adcfb63e8db6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--cbecf644-c19f-59cb-addc-ae8e82080d1f",
+      "target_ref": "vulnerability--eddab61e-6b6c-5838-8eaf-850bdef33149"
     },
     {
       "type": "relationship",
@@ -5815,9 +5826,20 @@
       "id": "relationship--16b2c4b5-dad4-5bfe-934b-73ca77d56ef2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T00:38:40.000Z",
-      "modified": "2026-12-10T00:38:40.000Z",
+      "modified": "2026-12-10T02:00:39.000Z",
       "relationship_type": "uses",
       "source_ref": "report--c803b733-c8c7-5cdf-9d59-7bd41220d740",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--16bc0a12-734c-5673-97b3-266ea93e5df1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T02:00:06.000Z",
+      "modified": "2026-12-10T02:00:06.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--cbcd6f74-a736-550a-9c6b-c61ee276533d",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
@@ -11513,7 +11535,7 @@
       "id": "relationship--34f566ad-96eb-5021-9ead-2f82c92364ca",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T02:26:34.000Z",
-      "modified": "2026-12-09T02:26:34.000Z",
+      "modified": "2026-12-10T02:00:39.000Z",
       "relationship_type": "uses",
       "source_ref": "report--ad9c34f2-9c8c-52a6-aa1c-fd7f984f3bfd",
       "target_ref": "attack-pattern--33c66a5c-8ecd-580a-924f-8d2319cde466"
@@ -27771,7 +27793,7 @@
       "id": "relationship--90cdb20e-1c15-5127-9311-11827d5dde57",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T00:38:40.000Z",
-      "modified": "2026-12-10T00:38:40.000Z",
+      "modified": "2026-12-10T02:00:39.000Z",
       "relationship_type": "uses",
       "source_ref": "report--c803b733-c8c7-5cdf-9d59-7bd41220d740",
       "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
@@ -109679,7 +109701,7 @@
       "id": "report--ad9c34f2-9c8c-52a6-aa1c-fd7f984f3bfd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T02:26:34.000Z",
-      "modified": "2026-12-09T02:26:34.000Z",
+      "modified": "2026-12-10T02:00:39.000Z",
       "name": "ZITADEL: Identity management platform authentication bypass (CVE-2026-110801)",
       "description": "## Overview\nZITADEL identity management platform is vulnerable to an authentication bypass in the Login V1 flow. When manual account creation is enabled for an external Identity Provider (IdP), the application improperly trusts attacker-supplied identity data (IDPConfigID, ExternalUserID, and verification flags) without validating the IdP authentication callback. This allows an unauthenticated attacker to link an attacker-controlled account to a victim's external identifier. Login V2 and configurations where automatic account creation is enabled (and manual creation is disabled) are not affected.\n\n## Impact\nSuccessful exploitation allows an unauthenticated attacker to bind a new account to a known or guessable victim external identifier. If the victim attempts to use the same external identifier during a genuine first-time external login, they may be forced into the attacker-created account, leading to account takeover or data exposure.\n\n## Recommendation\nUpgrade ZITADEL to version 3.4.14 or 4.16.2 to resolve the vulnerability. Teams should also verify if manual account creation is enabled for external IdPs in their ZITADEL configuration and evaluate transitioning to Login V2, which is not affected by this vulnerability.",
       "published": "2026-12-09T02:26:34.000Z",
@@ -109702,15 +109724,47 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-738m-7888-jfv8"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/zitadel/zitadel/releases/tag/v3.4.14"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/zitadel/zitadel/releases/tag/v4.16.2"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/zitadel/zitadel/security/advisories/GHSA-45f2-5q3r-xgg6"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/zitadel/zitadel/security/advisories/GHSA-738m-7888-jfv8"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110796"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110801"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://pwn.watch/i/zitadel-login-passkey-enrollment-idp-prehijack-cve-2026-110796"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=16AF984E-0468-5CA8-AC56-F93AA6E6929B\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-09-zitadel-auth-bypass-cve-2026-110801",
       "x_craftedsignal_event_id": "brief-2026-12-09-zitadel-auth-bypass-cve-2026-110801",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-zitadel-auth-bypass-cve-2026-110801/",
-      "x_craftedsignal_activity_at": "2026-12-09T02:26:34.000Z",
+      "x_craftedsignal_activity_at": "2026-12-10T02:00:39.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -118343,7 +118397,7 @@
       "id": "report--c803b733-c8c7-5cdf-9d59-7bd41220d740",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T00:38:40.000Z",
-      "modified": "2026-12-10T00:38:40.000Z",
+      "modified": "2026-12-10T02:00:39.000Z",
       "name": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests (CVE-2026-95856)",
       "description": "## Overview\n\nCircleCI MCP Server versions prior to 0.16.1 are vulnerable to remote code execution due to improper input validation in the run_evaluation_tests tool. An unconstrained promptFiles[].fileName parameter is interpolated without quoting into shell commands within a generated CircleCI pipeline configuration. In shared-token remote deployment modes where REQUIRE_REQUEST_TOKEN is unset, this vulnerability is reachable by unauthenticated network callers. Exploitation allows an attacker to execute arbitrary commands using the server's CIRCLE_TOKEN and access environment secrets, granting full control over the affected CI/CD project.\n\n## Impact\n\nSuccessful exploitation grants an attacker full control over the project's CI/CD pipeline, including the ability to trigger pipelines, rerun workflows, and initiate production rollbacks. Attackers can exfiltrate sensitive CI/CD environment secrets and tokens.\n\n## Recommendation\n\n* Upgrade @circleci/mcp-server-circleci to version 0.16.1 or later.\n* For deployments unable to upgrade immediately, enforce authentication by setting REQUIRE_REQUEST_TOKEN=true.\n* Audit existing shared-token remote deployments, as the fix introduces a breaking change requiring explicit configuration of REQUIRE_REQUEST_TOKEN=false if unauthenticated access is intentionally permitted.",
       "published": "2026-12-10T00:38:40.000Z",
@@ -118375,14 +118429,18 @@
         {
           "source_name": "reference",
           "url": "https://github.com/advisories/GHSA-m9x7-h9px-p447"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=DF363916-113A-5768-806C-70C68C33B4CD\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-10-circleci-mcp-rce-ghsa-m9x7-h9px-p447",
       "x_craftedsignal_event_id": "brief-2026-12-10-circleci-mcp-rce-ghsa-m9x7-h9px-p447",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-circleci-mcp-rce-ghsa-m9x7-h9px-p447/",
-      "x_craftedsignal_activity_at": "2026-12-10T00:38:40.000Z",
+      "x_craftedsignal_activity_at": "2026-12-10T02:00:39.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -119786,6 +119844,65 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--cbcd6f74-a736-550a-9c6b-c61ee276533d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T02:00:06.000Z",
+      "modified": "2026-12-10T02:00:06.000Z",
+      "name": "dotCMS Core: SQL injection in Publish Audit API (CVE-2026-8054)",
+      "description": "## Overview\n\ndotCMS Core versions 25.11.04-1 through 26.04.28-02 contain a critical SQL injection vulnerability in the Publish Audit API endpoints (/api/auditPublishing/get and /api/auditPublishing/getAll). The vulnerability arises because the application fails to sanitize input provided in the JSON array of bundle IDs, which is then concatenated into a database query. This flaw allows unauthenticated remote attackers to perform time-based blind SQL injection to read, modify, or destroy arbitrary database content.\n\n## Impact\n\nThe vulnerability allows unauthenticated attackers to interact directly with the backend PostgreSQL database. The documented exploit uses time-based blind SQL injection probes (pg_sleep) to confirm the vulnerability and potentially extract database information.\n\n## Recommendation\n\n- Immediately upgrade all instances of dotCMS Core to version 26.04.28-03 or later, which enforces authentication and uses parameterized queries to prevent injection.\n- Monitor logs for unauthorized access attempts to the `/api/auditPublishing/` endpoints.\n- Restrict network access to management and API endpoints where possible to reduce the attack surface.",
+      "published": "2026-12-10T02:00:06.000Z",
+      "labels": [
+        "cve",
+        "sql-injection",
+        "vulnerability",
+        "web-application"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--cbecf644-c19f-59cb-addc-ae8e82080d1f",
+        "vulnerability--eddab61e-6b6c-5838-8eaf-850bdef33149"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-dotcms-sql-injection-cve-2026-8054",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-dotcms-sql-injection-cve-2026-8054/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-8054"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-jpx3-25r2-jq5g"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=E2101650-C437-5060-AA97-ACC1A1B6490A"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=E2101650-C437-5060-AA97-ACC1A1B6490A\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-dotcms-sql-injection-cve-2026-8054",
+      "x_craftedsignal_event_id": "brief-2026-12-10-dotcms-sql-injection-cve-2026-8054",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-dotcms-sql-injection-cve-2026-8054/",
+      "x_craftedsignal_activity_at": "2026-12-10T02:00:06.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_epss_max": 0.01584,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -150330,6 +150447,13 @@
       "id": "software--cbd7f188-b525-5bc7-a0b9-aef1423705d4",
       "name": "iNetVu 7715 Firmware (\u003c 9.11.1.1)",
       "vendor": "C-COM Satellite Systems"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--cbecf644-c19f-59cb-addc-ae8e82080d1f",
+      "name": "dotCMS Core (25.11.04-1 through 26.04.28-02)",
+      "vendor": "dotCMS"
     },
     {
       "type": "software",
@@ -205467,6 +205591,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-80004",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80004"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--eddab61e-6b6c-5838-8eaf-850bdef33149",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-8054",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-8054",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-8054"
         }
       ]
     },

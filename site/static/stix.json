@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--c1819194-aab0-50fe-aebd-67fe7db6182e",
+  "id": "bundle--9b2c2804-1a67-5543-a2b9-c8fd1ca55b06",
   "objects": [
     {
       "type": "attack-pattern",
@@ -6517,6 +6517,17 @@
       "relationship_type": "has",
       "source_ref": "software--8a86bfa1-3c54-59d6-8a15-e5a27e3e84a8",
       "target_ref": "vulnerability--8586b2b4-e4a8-5b20-b19d-30c84f7437f2"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--04277cc0-53e3-5c71-9e1f-adcfb63e8db6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--cbecf644-c19f-59cb-addc-ae8e82080d1f",
+      "target_ref": "vulnerability--eddab61e-6b6c-5838-8eaf-850bdef33149"
     },
     {
       "type": "relationship",
@@ -16534,7 +16545,7 @@
       "id": "relationship--16b2c4b5-dad4-5bfe-934b-73ca77d56ef2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T00:38:40.000Z",
-      "modified": "2026-12-10T00:38:40.000Z",
+      "modified": "2026-12-10T02:00:39.000Z",
       "relationship_type": "uses",
       "source_ref": "report--c803b733-c8c7-5cdf-9d59-7bd41220d740",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -16549,6 +16560,17 @@
       "relationship_type": "has",
       "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
       "target_ref": "vulnerability--b46347cb-fb78-5dbb-89da-d0b7c1890fdf"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--16bc0a12-734c-5673-97b3-266ea93e5df1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T02:00:06.000Z",
+      "modified": "2026-12-10T02:00:06.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--cbcd6f74-a736-550a-9c6b-c61ee276533d",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -32154,7 +32176,7 @@
       "id": "relationship--34f566ad-96eb-5021-9ead-2f82c92364ca",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T02:26:34.000Z",
-      "modified": "2026-12-09T02:26:34.000Z",
+      "modified": "2026-12-10T02:00:39.000Z",
       "relationship_type": "uses",
       "source_ref": "report--ad9c34f2-9c8c-52a6-aa1c-fd7f984f3bfd",
       "target_ref": "attack-pattern--33c66a5c-8ecd-580a-924f-8d2319cde466"
@@ -78519,7 +78541,7 @@
       "id": "relationship--90cdb20e-1c15-5127-9311-11827d5dde57",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T00:38:40.000Z",
-      "modified": "2026-12-10T00:38:40.000Z",
+      "modified": "2026-12-10T02:00:39.000Z",
       "relationship_type": "uses",
       "source_ref": "report--c803b733-c8c7-5cdf-9d59-7bd41220d740",
       "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
@@ -130894,17 +130916,6 @@
       "relationship_type": "has",
       "source_ref": "software--7c0b0534-54df-5ec4-a8b2-33f46d528834",
       "target_ref": "vulnerability--cbf402a0-454a-58c1-83ce-77e8e58c7b63"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--f54725da-bbc0-5a5b-94d7-7ed4f34245ec",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--8bfb498e-43aa-5eda-8fe3-ab6030e8b05a",
-      "target_ref": "vulnerability--9ca86df9-023a-5197-8173-b120fd52b9bc"
     },
     {
       "type": "relationship",
@@ -226732,47 +226743,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--5cc159ae-e9ef-5287-87b4-04d3f84f5b1b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-10T02:00:29.000Z",
-      "modified": "2026-11-10T02:00:29.000Z",
-      "name": "Kubero: Authentication bypass via hardcoded JWT secret (CVE-2026-125370)",
-      "description": "Kubero 3.0.0 through 3.1.1 contains an authentication bypass vulnerability. When JWT_SECRET is unset, the application uses a hardcoded fallback signing secret. This allows unauthenticated remote attackers to forge administrative JWTs with arbitrary role, userGroups, and permissions claims. The JwtStrategy.validate() method trusts these forged tokens without performing a database lookup, allowing attackers to take control of pipelines, applications, users, and API tokens.\n",
-      "published": "2026-11-10T02:00:29.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--8bfb498e-43aa-5eda-8fe3-ab6030e8b05a",
-        "vulnerability--9ca86df9-023a-5197-8173-b120fd52b9bc"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-10-kubero-auth-bypass",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-kubero-auth-bypass/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125370"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-11-10-kubero-auth-bypass",
-      "x_craftedsignal_event_id": "brief-2026-11-10-kubero-auth-bypass",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-kubero-auth-bypass/",
-      "x_craftedsignal_activity_at": "2026-11-10T02:00:29.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.01017,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--5cc3c7ca-cf97-5d6e-9337-97455d570470",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T12:55:21.000Z",
@@ -261519,67 +261489,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.1,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--81327ea4-9554-5ca2-93a3-a73252916393",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-10T02:00:57.000Z",
-      "modified": "2026-11-10T02:09:13.000Z",
-      "name": "SAP Security Updates - November 2026",
-      "description": "## Overview\n\nThis roundup covers 23 SAP security vulnerabilities. CVSS base scores range from 7.1 to 10.0. None are reported as actively exploited at the time of release. The issues affect ABAP Developer Tools, BusinessObjects Business Intelligence Platform, Cloud SDK for Python, HANA XSA Web Dispatcher, Host Agent, Message Server, NetWeaver, NetWeaver AS ABAP, NetWeaver Application Server, NetWeaver Application Server ABAP, NetWeaver Knowledge Management, SAP Gateway, SAP NetWeaver, Web Dispatcher, astonish.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-109795](#cve-2026-109795) | NetWeaver | Critical | 9.9 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109795) (authoritative) |\n| [CVE-2026-109798](#cve-2026-109798) | BusinessObjects Business Intelligence Platform | Critical | 9.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109798) (authoritative) |\n| [CVE-2026-109803](#cve-2026-109803) | NetWeaver Knowledge Management | Critical | 9.9 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109803) (authoritative) |\n| [CVE-2026-120017](#cve-2026-120017) | NetWeaver AS ABAP | Critical | 10.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120017) (authoritative) |\n| [CVE-2026-76964](#cve-2026-76964) | NetWeaver Application Server ABAP | Critical | 10.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-76964) (authoritative) |\n| [CVE-2026-76965](#cve-2026-76965) | NetWeaver Application Server ABAP | Critical | 9.9 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-76965) (authoritative) |\n| [CVE-2026-89103](#cve-2026-89103) | SAP Gateway | Critical | 10.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89103) (authoritative) |\n| [CVE-2026-89119](#cve-2026-89119) | Web Dispatcher | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89119) (authoritative) |\n| [CVE-2026-89126](#cve-2026-89126) | Web Dispatcher | Critical | 10.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89126) (authoritative) |\n| [CVE-2026-109793](#cve-2026-109793) | NetWeaver Application Server ABAP | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109793) (authoritative) |\n| [CVE-2026-109794](#cve-2026-109794) | NetWeaver Application Server ABAP | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109794) (authoritative) |\n| [CVE-2026-109797](#cve-2026-109797) | astonish | High | 7.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109797) (authoritative) |\n| [CVE-2026-109799](#cve-2026-109799) | Cloud SDK for Python | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109799) (authoritative) |\n| [CVE-2026-109800](#cve-2026-109800) | Web Dispatcher | High | 7.7 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109800) (authoritative) |\n| [CVE-2026-109804](#cve-2026-109804) | Message Server | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109804) (authoritative) |\n| [CVE-2026-109806](#cve-2026-109806) | NetWeaver |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109806) (authoritative) |\n| [CVE-2026-109807](#cve-2026-109807) | NetWeaver | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109807) (authoritative) |\n| [CVE-2026-120008](#cve-2026-120008) | NetWeaver | High | 8.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120008) (authoritative) |\n| [CVE-2026-120009](#cve-2026-120009) | ABAP Developer Tools |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120009) (authoritative) |\n| [CVE-2026-120010](#cve-2026-120010) | NetWeaver Application Server |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120010) (authoritative) |\n| [CVE-2026-120014](#cve-2026-120014) | HANA XSA Web Dispatcher |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120014) (authoritative) |\n| [CVE-2026-120015](#cve-2026-120015) | Host Agent |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120015) (authoritative) |\n| [CVE-2026-76966](#cve-2026-76966) | SAP NetWeaver |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-76966) (authoritative) |\n\n\n## CVE-2026-109795\n\nSAP NetWeaver contains a critical vulnerability where remote-enabled functionality lacks proper authorization checks and input validation. A low-privileged attacker can leverage this flaw to inject and execute arbitrary code, potentially leading to full compromise of system confidentiality, integrity, and availability.\n\nAffected products:\n- NetWeaver\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-109795\n\n\n\n\n\n\n\n\nRelated in this roundup: [CVE-2026-109806](#cve-2026-109806), [CVE-2026-109807](#cve-2026-109807), [CVE-2026-120008](#cve-2026-120008).\n\n## CVE-2026-109798\n\nSAP BusinessObjects Business Intelligence Platform (Web Intelligence) fails to properly restrict external entity resolution during the processing of OLAP connection requests. This vulnerability allows an authenticated attacker to perform XML External Entity (XXE) attacks, leading to unauthorized access to sensitive files on the server and potential reach into internal systems that are otherwise restricted.\n\nAffected products:\n- BusinessObjects Business Intelligence Platform\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-109798\n\n## CVE-2026-109803\n\nSAP NetWeaver Knowledge Management (XML Forms) is vulnerable to a flaw where XSL transformations are not sufficiently restricted. An authenticated user can trigger an unauthorized XSL transformation, potentially resulting in remote code execution within the application context, impacting confidentiality, integrity, and availability.\n\nAffected products:\n- NetWeaver Knowledge Management\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-109803\n\n## CVE-2026-120017\n\nSAP NetWeaver AS ABAP and ABAP Platform contain an authentication bypass vulnerability due to insufficient verification of incoming authentication assertions. An unauthenticated attacker can submit specially crafted data to impersonate arbitrary users, including those with high-level privileges, leading to full system compromise and potential lateral movement into connected systems.\n\nAffected products:\n- NetWeaver AS ABAP\n- ABAP Platform\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-120017\n\n## CVE-2026-76964\n\nSAP NetWeaver Application Server ABAP contains a vulnerability where insufficient validation of network input allows an unauthenticated attacker to trigger memory corruption. This flaw can lead to remote code execution and full system compromise, affecting the confidentiality, integrity, and availability of the SAP environment.\n\nAffected products:\n- NetWeaver Application Server ABAP\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-76964\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRelated in this roundup: [CVE-2026-76965](#cve-2026-76965), [CVE-2026-109793](#cve-2026-109793), [CVE-2026-109794](#cve-2026-109794).\n\n## CVE-2026-76965\n\nSAP NetWeaver Application Server ABAP and ABAP Platform contain an authorization bypass vulnerability allowing low-privileged authenticated users to execute arbitrary operating system commands. The lack of proper authorization checks for internal functionality facilitates remote code execution (RCE) with high impact on confidentiality, integrity, and availability.\n\nAffected products:\n- NetWeaver Application Server ABAP\n- ABAP Platform\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-76965\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRelated in this roundup: [CVE-2026-76964](#cve-2026-76964), [CVE-2026-109793](#cve-2026-109793), [CVE-2026-109794](#cve-2026-109794).\n\n## CVE-2026-89103\n\nSAP Gateway contains a vulnerability where the default Access Control List (ACL) is configured with excessive privileges. This allows an unauthenticated, network-adjacent attacker to be miscategorized as an internal application server, potentially enabling unauthorized actions that compromise the confidentiality, integrity, and availability of the SAP environment.\n\nAffected products:\n- SAP Gateway\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-89103\n\n## CVE-2026-89119\n\nSAP Web Dispatcher and SAP NetWeaver Application Server ABAP are vulnerable to a Cross-Site Request Forgery (CSRF) attack due to insufficient request validation within administrative functionality. An unauthenticated attacker can deceive an authenticated administrator into executing malicious actions by clicking a crafted link, potentially resulting in full system compromise.\n\nAffected products:\n- Web Dispatcher\n- NetWeaver Application Server ABAP\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-89119\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRelated in this roundup: [CVE-2026-89126](#cve-2026-89126), [CVE-2026-109800](#cve-2026-109800).\n\n## CVE-2026-89126\n\nSAP Web Dispatcher contains a vulnerability where insufficient validation of network input leads to a memory corruption condition. An unauthenticated attacker can exploit this via specially crafted network traffic to achieve remote code execution, resulting in full system compromise.\n\nAffected products:\n- Web Dispatcher\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-89126\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRelated in this roundup: [CVE-2026-89119](#cve-2026-89119), [CVE-2026-109800](#cve-2026-109800).\n\n## CVE-2026-109793\n\nSAP NetWeaver Application Server ABAP and SAP Web Dispatcher contain a vulnerability where insufficient validation of inbound header values allows an unauthenticated attacker to trigger a denial-of-service condition, impacting system availability.\n\nAffected products:\n- NetWeaver Application Server ABAP\n- SAP Web Dispatcher\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-109793\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRelated in this roundup: [CVE-2026-76964](#cve-2026-76964), [CVE-2026-76965](#cve-2026-76965), [CVE-2026-109794](#cve-2026-109794).\n\n## CVE-2026-109794\n\nSAP NetWeaver Application Server ABAP, ABAP Platform, and SAP Web Dispatcher are vulnerable to a resource exhaustion flaw due to improper handling of specific requests. An unauthenticated attacker can exploit this via specially crafted requests to trigger excessive resource consumption, leading to a denial-of-service condition affecting the availability of the application.\n\nAffected products:\n- NetWeaver Application Server ABAP\n- ABAP Platform\n- SAP Web Dispatcher\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-109794\n\n\n\n\n\n\n\n\n\n\n\n\n\nRelated in this roundup: [CVE-2026-76964](#cve-2026-76964), [CVE-2026-76965](#cve-2026-76965), [CVE-2026-109793](#cve-2026-109793).\n\n## CVE-2026-109797\n\nThe SAP 'astonish' platform is vulnerable to an authentication-related cross-tenant container access flaw within its legacy Incus sandbox-management API. An authenticated user can leverage improper tenant isolation to list, proxy, or delete containers belonging to other teams. The vulnerability is restricted to the legacy Incus backend and does not impact Kubernetes or OpenShell deployment environments.\n\nAffected products:\n- astonish\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-109797\n\n## CVE-2026-109799\n\nThe SAP Cloud SDK for Python contains a vulnerability in the IASContextProvider component where cryptographic signatures of IAS JWTs in the Authorization header are not verified. This allows a remote attacker to submit a self-signed JWT, enabling identity spoofing for specific tenants or users, which subsequently propagates to downstream components including telemetry, logging, audit services, and tenant routing systems.\n\nAffected products:\n- Cloud SDK for Python\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-109799\n\n## CVE-2026-109800\n\nSAP Web Dispatcher is vulnerable to a memory corruption flaw due to insufficient input validation. An authenticated non-administrative user can trigger a process termination, resulting in a denial-of-service condition for the Web Dispatcher and all downstream backend systems.\n\nAffected products:\n- Web Dispatcher\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-109800\n\n\n\n\n\n\n\n\n\n\nRelated in this roundup: [CVE-2026-89119](#cve-2026-89119), [CVE-2026-89126](#cve-2026-89126).\n\n## CVE-2026-109804\n\nSAP Message Server is vulnerable to a flaw where improper handling of malformed requests allows an unauthenticated attacker to retrieve sensitive information, resulting in a high impact on confidentiality.\n\nAffected products:\n- Message Server\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-109804\n\n## CVE-2026-109806\n\nSAP NetWeaver Internet Graphics Service (IGS) contains an integer overflow vulnerability due to insufficient input validation. An unauthenticated remote attacker can exploit this by sending specially crafted malformed image data to trigger a crash of the worker process, resulting in a denial-of-service (DoS) condition.\n\nAffected products:\n- NetWeaver\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-109806\n\n\n\n\n\n\n\n\nRelated in this roundup: [CVE-2026-109795](#cve-2026-109795), [CVE-2026-109807](#cve-2026-109807), [CVE-2026-120008](#cve-2026-120008).\n\n## CVE-2026-109807\n\nSAP NetWeaver Internet Graphics Service (IGS) contains a vulnerability where insufficient input validation allows an unauthenticated remote attacker to trigger a crash of the worker process. The attack results in a denial-of-service condition by causing the process to read beyond its declared memory bounds, leading to repeated service termination.\n\nAffected products:\n- NetWeaver\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-109807\n\n\n\n\n\n\n\nRelated in this roundup: [CVE-2026-109795](#cve-2026-109795), [CVE-2026-109806](#cve-2026-109806), [CVE-2026-120008](#cve-2026-120008).\n\n## CVE-2026-120008\n\nSAP NetWeaver Internet Graphics Service (IGS) contains a vulnerability where insufficient input validation allows an unauthenticated remote attacker to trigger an out-of-bounds memory write. This can lead to memory corruption and repeated process crashes, causing a denial-of-service condition affecting system availability.\n\nAffected products:\n- NetWeaver\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-120008\n\n\n\n\n\n\nRelated in this roundup: [CVE-2026-109795](#cve-2026-109795), [CVE-2026-109806](#cve-2026-109806), [CVE-2026-109807](#cve-2026-109807).\n\n## CVE-2026-120009\n\nSAP ABAP Developer Tools (AMDP Data Preview) is vulnerable to a code injection vulnerability due to insufficient input validation and authorization checks. A high-privileged attacker can leverage this flaw to execute arbitrary code on the underlying system, leading to a full compromise of confidentiality, integrity, and availability.\n\nAffected products:\n- ABAP Developer Tools\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-120009\n\n## CVE-2026-120010\n\nSAP NetWeaver Application Server (SAP Message Server) is vulnerable to a heap buffer overflow due to improper memory allocation sizing when processing specific HTTP requests. An unauthenticated remote attacker can exploit this vulnerability to cause a system crash, leading to a denial-of-service condition affecting system availability. There is no impact on data confidentiality or integrity.\n\nAffected products:\n- NetWeaver Application Server\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-120010\n\n## CVE-2026-120014\n\nSAP HANA XSA Web Dispatcher contains a vulnerability involving insufficient request validation in administrative functionality. An unauthenticated attacker can leverage this via a Cross-Site Request Forgery (CSRF) style attack by tricking an authenticated administrator into clicking a malicious link, potentially leading to unauthorized actions within the administrative session.\n\nAffected products:\n- HANA XSA Web Dispatcher\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-120014\n\n## CVE-2026-120015\n\nSAP Host Agent fails to properly validate inputs, allowing a low-privileged local attacker to influence an internal component to load a malicious file with privileged account permissions. This vulnerability can be leveraged to achieve persistent code execution, compromising the confidentiality, integrity, and availability of the affected system.\n\nAffected products:\n- Host Agent\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-120015\n\n## CVE-2026-76966\n\nSAP Kernel used by the Application Server ABAP of SAP NetWeaver and ABAP Platform is vulnerable to memory corruption due to improper RFC protocol validation. An unauthenticated attacker can send a crafted RFC request to exploit logical errors in memory management, impacting confidentiality and integrity.\n\nAffected products:\n- SAP NetWeaver\n- ABAP Platform\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-76966",
-      "published": "2026-11-10T02:00:57.000Z",
-      "labels": [
-        "roundup"
-      ],
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "vulnerability--0b82b888-eca1-5518-ac8a-094cdfee678e",
-        "vulnerability--1d1d7db0-8c34-50d8-849a-939cfd3c97be",
-        "vulnerability--2074b6ef-9a19-512d-b830-baa2a56ea29c",
-        "vulnerability--35ebd5a2-3c1e-52b6-9636-7717a4a2890e",
-        "vulnerability--45ff7d94-0dc6-58b8-9982-3f1549d63a7c",
-        "vulnerability--460396c2-5c3a-54f2-ba43-63e4b8edcddf",
-        "vulnerability--5b4230f2-5a3b-5cf0-8002-85966c8a7354",
-        "vulnerability--62536e5f-a8df-5a6f-be8e-e620e290a7d4",
-        "vulnerability--6d600aaf-c6e9-5eb6-a439-f998b0bd76ee",
-        "vulnerability--6f3dca58-d11f-5bc5-abf8-bd84ad1d95d1",
-        "vulnerability--71c9d12f-c139-5993-a7d4-1d71769dd531",
-        "vulnerability--807e7b12-e09f-5d82-9a1c-c345ef6c6a18",
-        "vulnerability--812a8e7d-39d9-55c2-994f-46d9287045f1",
-        "vulnerability--813ea555-966e-5f05-a86d-1e765b42a9e4",
-        "vulnerability--82e7c753-73ed-5f03-bdf6-9dbc89d01e9e",
-        "vulnerability--83dc72c4-1878-540d-9929-2b61a9db04a2",
-        "vulnerability--b8f68ba7-02a6-55b0-8db8-744d3ad638b1",
-        "vulnerability--d352bf59-1fc5-5da9-bfe9-cd99c4ccb1af",
-        "vulnerability--dee99723-0760-5442-b888-832f2bb672b0",
-        "vulnerability--f4ed8840-49ec-56b6-9d8f-09cd153b5fc4"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-sap-security-updates",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-sap-security-updates/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76970"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-sap-security-updates",
-      "x_craftedsignal_event_id": "brief-2026-11-sap-security-updates",
-      "x_craftedsignal_revision": 3,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-sap-security-updates/",
-      "x_craftedsignal_activity_at": "2026-11-10T02:09:13.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "threat",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 10,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -307371,7 +307280,7 @@
       "id": "report--ad9c34f2-9c8c-52a6-aa1c-fd7f984f3bfd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T02:26:34.000Z",
-      "modified": "2026-12-09T02:26:34.000Z",
+      "modified": "2026-12-10T02:00:39.000Z",
       "name": "ZITADEL: Identity management platform authentication bypass (CVE-2026-110801)",
       "description": "## Overview\nZITADEL identity management platform is vulnerable to an authentication bypass in the Login V1 flow. When manual account creation is enabled for an external Identity Provider (IdP), the application improperly trusts attacker-supplied identity data (IDPConfigID, ExternalUserID, and verification flags) without validating the IdP authentication callback. This allows an unauthenticated attacker to link an attacker-controlled account to a victim's external identifier. Login V2 and configurations where automatic account creation is enabled (and manual creation is disabled) are not affected.\n\n## Impact\nSuccessful exploitation allows an unauthenticated attacker to bind a new account to a known or guessable victim external identifier. If the victim attempts to use the same external identifier during a genuine first-time external login, they may be forced into the attacker-created account, leading to account takeover or data exposure.\n\n## Recommendation\nUpgrade ZITADEL to version 3.4.14 or 4.16.2 to resolve the vulnerability. Teams should also verify if manual account creation is enabled for external IdPs in their ZITADEL configuration and evaluate transitioning to Login V2, which is not affected by this vulnerability.",
       "published": "2026-12-09T02:26:34.000Z",
@@ -307394,15 +307303,47 @@
         },
         {
           "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-738m-7888-jfv8"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/zitadel/zitadel/releases/tag/v3.4.14"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/zitadel/zitadel/releases/tag/v4.16.2"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/zitadel/zitadel/security/advisories/GHSA-45f2-5q3r-xgg6"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/zitadel/zitadel/security/advisories/GHSA-738m-7888-jfv8"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110796"
+        },
+        {
+          "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110801"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://pwn.watch/i/zitadel-login-passkey-enrollment-idp-prehijack-cve-2026-110796"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=16AF984E-0468-5CA8-AC56-F93AA6E6929B\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-09-zitadel-auth-bypass-cve-2026-110801",
       "x_craftedsignal_event_id": "brief-2026-12-09-zitadel-auth-bypass-cve-2026-110801",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-zitadel-auth-bypass-cve-2026-110801/",
-      "x_craftedsignal_activity_at": "2026-12-09T02:26:34.000Z",
+      "x_craftedsignal_activity_at": "2026-12-10T02:00:39.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -332305,7 +332246,7 @@
       "id": "report--c803b733-c8c7-5cdf-9d59-7bd41220d740",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T00:38:40.000Z",
-      "modified": "2026-12-10T00:38:40.000Z",
+      "modified": "2026-12-10T02:00:39.000Z",
       "name": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests (CVE-2026-95856)",
       "description": "## Overview\n\nCircleCI MCP Server versions prior to 0.16.1 are vulnerable to remote code execution due to improper input validation in the run_evaluation_tests tool. An unconstrained promptFiles[].fileName parameter is interpolated without quoting into shell commands within a generated CircleCI pipeline configuration. In shared-token remote deployment modes where REQUIRE_REQUEST_TOKEN is unset, this vulnerability is reachable by unauthenticated network callers. Exploitation allows an attacker to execute arbitrary commands using the server's CIRCLE_TOKEN and access environment secrets, granting full control over the affected CI/CD project.\n\n## Impact\n\nSuccessful exploitation grants an attacker full control over the project's CI/CD pipeline, including the ability to trigger pipelines, rerun workflows, and initiate production rollbacks. Attackers can exfiltrate sensitive CI/CD environment secrets and tokens.\n\n## Recommendation\n\n* Upgrade @circleci/mcp-server-circleci to version 0.16.1 or later.\n* For deployments unable to upgrade immediately, enforce authentication by setting REQUIRE_REQUEST_TOKEN=true.\n* Audit existing shared-token remote deployments, as the fix introduces a breaking change requiring explicit configuration of REQUIRE_REQUEST_TOKEN=false if unauthenticated access is intentionally permitted.",
       "published": "2026-12-10T00:38:40.000Z",
@@ -332337,14 +332278,18 @@
         {
           "source_name": "reference",
           "url": "https://github.com/advisories/GHSA-m9x7-h9px-p447"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=DF363916-113A-5768-806C-70C68C33B4CD\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-10-circleci-mcp-rce-ghsa-m9x7-h9px-p447",
       "x_craftedsignal_event_id": "brief-2026-12-10-circleci-mcp-rce-ghsa-m9x7-h9px-p447",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-circleci-mcp-rce-ghsa-m9x7-h9px-p447/",
-      "x_craftedsignal_activity_at": "2026-12-10T00:38:40.000Z",
+      "x_craftedsignal_activity_at": "2026-12-10T02:00:39.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -335787,6 +335732,65 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--cbcd6f74-a736-550a-9c6b-c61ee276533d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T02:00:06.000Z",
+      "modified": "2026-12-10T02:00:06.000Z",
+      "name": "dotCMS Core: SQL injection in Publish Audit API (CVE-2026-8054)",
+      "description": "## Overview\n\ndotCMS Core versions 25.11.04-1 through 26.04.28-02 contain a critical SQL injection vulnerability in the Publish Audit API endpoints (/api/auditPublishing/get and /api/auditPublishing/getAll). The vulnerability arises because the application fails to sanitize input provided in the JSON array of bundle IDs, which is then concatenated into a database query. This flaw allows unauthenticated remote attackers to perform time-based blind SQL injection to read, modify, or destroy arbitrary database content.\n\n## Impact\n\nThe vulnerability allows unauthenticated attackers to interact directly with the backend PostgreSQL database. The documented exploit uses time-based blind SQL injection probes (pg_sleep) to confirm the vulnerability and potentially extract database information.\n\n## Recommendation\n\n- Immediately upgrade all instances of dotCMS Core to version 26.04.28-03 or later, which enforces authentication and uses parameterized queries to prevent injection.\n- Monitor logs for unauthorized access attempts to the `/api/auditPublishing/` endpoints.\n- Restrict network access to management and API endpoints where possible to reduce the attack surface.",
+      "published": "2026-12-10T02:00:06.000Z",
+      "labels": [
+        "cve",
+        "sql-injection",
+        "vulnerability",
+        "web-application"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--cbecf644-c19f-59cb-addc-ae8e82080d1f",
+        "vulnerability--eddab61e-6b6c-5838-8eaf-850bdef33149"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-dotcms-sql-injection-cve-2026-8054",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-dotcms-sql-injection-cve-2026-8054/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-8054"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/advisories/GHSA-jpx3-25r2-jq5g"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=E2101650-C437-5060-AA97-ACC1A1B6490A"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=E2101650-C437-5060-AA97-ACC1A1B6490A\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-dotcms-sql-injection-cve-2026-8054",
+      "x_craftedsignal_event_id": "brief-2026-12-10-dotcms-sql-injection-cve-2026-8054",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-dotcms-sql-injection-cve-2026-8054/",
+      "x_craftedsignal_activity_at": "2026-12-10T02:00:06.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_epss_max": 0.01584,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -409968,13 +409972,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--8bfb498e-43aa-5eda-8fe3-ab6030e8b05a",
-      "name": "Kubero (3.0.0 through 3.1.1)",
-      "vendor": "Kubero"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--8c04a021-6d0c-5018-bad8-d4ab5b48cca4",
       "name": "MediaTek chipset (MT7916)",
       "vendor": "MediaTek, Inc."
@@ -420261,6 +420258,13 @@
       "spec_version": "2.1",
       "id": "software--cbe75074-89bf-5f6b-b172-968d014bc972",
       "name": "SAML SSO Login (\u003c= 1.5.2)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--cbecf644-c19f-59cb-addc-ae8e82080d1f",
+      "name": "dotCMS Core (25.11.04-1 through 26.04.28-02)",
+      "vendor": "dotCMS"
     },
     {
       "type": "software",
@@ -433482,22 +433486,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--0b82b888-eca1-5518-ac8a-094cdfee678e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-109806",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-109806",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109806"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--0b873938-89c2-5a8d-9114-e118cf7c89d2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -442196,22 +442184,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-136008",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136008"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--2074b6ef-9a19-512d-b830-baa2a56ea29c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-76970",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-76970",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76970"
         }
       ]
     },
@@ -458730,22 +458702,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--460396c2-5c3a-54f2-ba43-63e4b8edcddf",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-109804",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-109804",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109804"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--4610b5f6-ae3d-5ad8-beb9-8faf6a7376ce",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -470426,22 +470382,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--62536e5f-a8df-5a6f-be8e-e620e290a7d4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-109794",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-109794",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109794"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--625389ed-6f5d-58a1-9f51-b6d6cfe19c67",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -476314,22 +476254,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--6f3dca58-d11f-5bc5-abf8-bd84ad1d95d1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-109799",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-109799",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109799"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--6f4286f2-c620-526c-8add-5a5bbd4c1fc7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -477396,22 +477320,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-136574",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136574"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--71c9d12f-c139-5993-a7d4-1d71769dd531",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-109797",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-109797",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109797"
         }
       ]
     },
@@ -484218,22 +484126,6 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--812a8e7d-39d9-55c2-994f-46d9287045f1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-120008",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-120008",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120008"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
       "id": "vulnerability--812e0638-034e-527d-b58e-1ebf054b2130",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -484308,22 +484200,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-139925",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139925"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--813ea555-966e-5f05-a86d-1e765b42a9e4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-109807",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-109807",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109807"
         }
       ]
     },
@@ -485156,22 +485032,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-86312",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86312"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--82e7c753-73ed-5f03-bdf6-9dbc89d01e9e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-109800",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-109800",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109800"
         }
       ]
     },
@@ -496852,22 +496712,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-125838",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125838"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--9ca86df9-023a-5197-8173-b120fd52b9bc",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-125370",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-125370",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125370"
         }
       ]
     },
@@ -509604,22 +509448,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-142450",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142450"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--b8f68ba7-02a6-55b0-8db8-744d3ad638b1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-120014",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-120014",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120014"
         }
       ]
     },
@@ -533514,6 +533342,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--eddab61e-6b6c-5838-8eaf-850bdef33149",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-8054",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-8054",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-8054"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--ede89299-fdc4-5abe-b821-192fccadac82",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -536484,22 +536328,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-142610",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142610"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--f4ed8840-49ec-56b6-9d8f-09cd153b5fc4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-109793",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-109793",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109793"
         }
       ]
     },
