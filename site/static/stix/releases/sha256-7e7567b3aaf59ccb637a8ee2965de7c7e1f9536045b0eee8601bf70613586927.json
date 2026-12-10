@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--65cc7942-3377-513a-a122-c7c5988fed3f",
+  "id": "bundle--15e7d46b-23da-5c49-81c3-ba55bfe056ed",
   "objects": [
     {
       "type": "attack-pattern",
@@ -63969,17 +63969,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--737c2f26-48be-5705-bd63-92de1198f97b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-10T20:02:01.000Z",
-      "modified": "2026-11-10T20:02:01.000Z",
-      "relationship_type": "attributed-to",
-      "source_ref": "report--ccca7aaf-233a-5a02-a29a-ae158633d592",
-      "target_ref": "threat-actor--7f625955-761f-501a-b26e-38c179e754a7"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--737e4063-4e44-519b-a41a-f1a8fb02326c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -74657,6 +74646,17 @@
       "relationship_type": "has",
       "source_ref": "software--32cc858b-2270-55d4-89be-2c79255556f5",
       "target_ref": "vulnerability--d03400db-fa7d-5c2f-9aed-1caf3ec1b660"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--888ff6df-9453-59a1-9785-885ddd72e6a8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f3c23c82-09ec-571a-9d18-eace8a603bcb",
+      "target_ref": "vulnerability--4e7e83c7-5487-5a61-81ad-556b50c4f35e"
     },
     {
       "type": "relationship",
@@ -113960,6 +113960,17 @@
       "relationship_type": "has",
       "source_ref": "software--83e913ea-0088-59f0-8b21-36af941e389b",
       "target_ref": "vulnerability--930100c6-e95d-57ea-91d8-5cc0cbeeaa06"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d45002d3-f510-5609-b4d4-86ea97570f71",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--50444949-6727-5b7c-9957-cd06cab8f400",
+      "target_ref": "vulnerability--4e7e83c7-5487-5a61-81ad-556b50c4f35e"
     },
     {
       "type": "relationship",
@@ -169961,6 +169972,52 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--22cf50f4-cb73-57d1-85ca-8bc854770872",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T20:03:04.000Z",
+      "modified": "2026-12-10T20:03:04.000Z",
+      "name": "Samsung Semiconductor Exynos: IMS buffer overflow (CVE-2026-108991)",
+      "description": "## Overview\n\nCVE-2026-108991 is a buffer overflow vulnerability in the IP Multimedia Subsystem (IMS) component of Samsung Exynos 9110 and Exynos Modem 5123 products, attributed to insufficient bounds checking. The NVD has assigned a CVSS v3.1 base score of 9.8 to this vulnerability.\n\n## Impact\n\nSuccessful exploitation of this buffer overflow may result in critical impact, though the specific consequences depend on the implementation and context of the affected IMS component.\n\n## Recommendation\n\n- The supplied source identifies a date-based vulnerability range for these products, specifically identifying them as affected for entries prior to December 2026. This record cannot be safely mapped to specific firmware release-version ranges. \n- Organizations should monitor vendor guidance and coordinate directly with device manufacturers to verify the security status of their specific device firmware against current advisories. Remediation steps are unknown based on the provided source.",
+      "published": "2026-12-10T20:03:04.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--50444949-6727-5b7c-9957-cd06cab8f400",
+        "software--f3c23c82-09ec-571a-9d18-eace8a603bcb",
+        "vulnerability--4e7e83c7-5487-5a61-81ad-556b50c4f35e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-samsung-ims-buffer-overflow-cve-2026-108991",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-samsung-ims-buffer-overflow-cve-2026-108991/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-108991"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108991"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-samsung-ims-buffer-overflow-cve-2026-108991",
+      "x_craftedsignal_event_id": "brief-2026-12-10-samsung-ims-buffer-overflow-cve-2026-108991",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-samsung-ims-buffer-overflow-cve-2026-108991/",
+      "x_craftedsignal_activity_at": "2026-12-10T20:03:04.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.0025,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -340927,51 +340984,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--ccca7aaf-233a-5a02-a29a-ae158633d592",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-10T20:02:01.000Z",
-      "modified": "2026-11-10T20:02:01.000Z",
-      "name": "CopperDragon: Sparrow Malware Ecosystem and Espionage Campaigns",
-      "description": "Check Point Research is tracking three distinct threat activity clusters: SilentDelivery, OceanGate, and DarkWire. These clusters, linked to the CopperDragon entity, utilize the Sparrow malware ecosystem. \n\n- SilentDelivery: Uses watering hole attacks with jsjiami-obfuscated JavaScript to distribute trojanized \"Certificate Fix\" utilities, deploying backdoors like SquadC and variants of SparrowDoor. \n- OceanGate: Targets Linux and Windows environments using backdoors (AnnobinDoor, SparrowShell) and post-exploitation tools (CopperAdu, CopperList, CopperLogger, CopperLsa). Kernel rootkits and WinDivert drivers have been observed to facilitate evasion and traffic interception.\n- DarkWire: Targets telecommunications and government entities in Latin America using tools like CopperLoader, CopperDoor, and CopperDNS (which uses DNS tunneling via MX queries).\n\nCopperDragon is assessed to be a digital quartermaster for China-nexus actors including FamousSparrow, Earth Estries, Tropic Trooper, UAT-9244, and UAT-8302.\n",
-      "published": "2026-11-10T20:02:01.000Z",
-      "labels": [
-        "China-nexus",
-        "Espionage"
-      ],
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "threat-actor--7f625955-761f-501a-b26e-38c179e754a7"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-10-sparrow-malware",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-sparrow-malware/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://thehackernews.com/2026/11/three-china-nexus-espionage-campaigns.html"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-10-sparrow-malware",
-      "x_craftedsignal_event_id": "brief-2026-11-10-sparrow-malware",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-sparrow-malware/",
-      "x_craftedsignal_activity_at": "2026-11-10T20:02:01.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "threat",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "confirmed_active",
-        "source_url": "https://thehackernews.com/2026/11/three-china-nexus-espionage-campaigns.html",
-        "observed_at": "2026-11-10T20:02:01.000Z",
-        "confidence": "high"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--ccd328d8-ab60-5d2e-9e07-0c29775e3ca1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-19T09:43:07.000Z",
@@ -405820,6 +405832,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--50444949-6727-5b7c-9957-cd06cab8f400",
+      "name": "Exynos Modem 5123",
+      "vendor": "Samsung Semiconductor"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--504ab052-77ce-535b-935f-675008bc479c",
       "name": "WebLogic Server (= 12.2.1.4.0)",
       "vendor": "Oracle Corporation"
@@ -432471,6 +432490,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--f3c23c82-09ec-571a-9d18-eace8a603bcb",
+      "name": "Exynos 9110",
+      "vendor": "Samsung Semiconductor"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--f3c35084-8d0c-5d5c-beee-4e309358096a",
       "name": "Essential Real Estate (\u003c= 5.3.8)",
       "vendor": "g5theme"
@@ -434495,15 +434521,6 @@
       "created": "2025-01-01T00:00:00.000Z",
       "modified": "2025-01-01T00:00:00.000Z",
       "name": "LLCForge"
-    },
-    {
-      "type": "threat-actor",
-      "spec_version": "2.1",
-      "id": "threat-actor--7f625955-761f-501a-b26e-38c179e754a7",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CopperDragon"
     },
     {
       "type": "threat-actor",
@@ -469039,6 +469056,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-126089",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126089"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--4e7e83c7-5487-5a61-81ad-556b50c4f35e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-108991",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-108991",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108991"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--19fabb97-889e-5182-9dd2-c0f08cb525f4",
+  "id": "bundle--c7ca2f04-bca9-5966-bca3-2799c91d2f72",
   "objects": [
     {
       "type": "attack-pattern",
@@ -29283,6 +29283,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--888ff6df-9453-59a1-9785-885ddd72e6a8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f3c23c82-09ec-571a-9d18-eace8a603bcb",
+      "target_ref": "vulnerability--4e7e83c7-5487-5a61-81ad-556b50c4f35e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--8896021a-11b2-522d-95a9-43f72f24565b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -44833,6 +44844,17 @@
       "relationship_type": "has",
       "source_ref": "software--00adfa07-c388-5fc6-bb3e-babe3272b2ef",
       "target_ref": "vulnerability--de46e597-2dad-5464-a5a2-e6af2dddc45e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d45002d3-f510-5609-b4d4-86ea97570f71",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--50444949-6727-5b7c-9957-cd06cab8f400",
+      "target_ref": "vulnerability--4e7e83c7-5487-5a61-81ad-556b50c4f35e"
     },
     {
       "type": "relationship",
@@ -66920,6 +66942,52 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--22cf50f4-cb73-57d1-85ca-8bc854770872",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T20:03:04.000Z",
+      "modified": "2026-12-10T20:03:04.000Z",
+      "name": "Samsung Semiconductor Exynos: IMS buffer overflow (CVE-2026-108991)",
+      "description": "## Overview\n\nCVE-2026-108991 is a buffer overflow vulnerability in the IP Multimedia Subsystem (IMS) component of Samsung Exynos 9110 and Exynos Modem 5123 products, attributed to insufficient bounds checking. The NVD has assigned a CVSS v3.1 base score of 9.8 to this vulnerability.\n\n## Impact\n\nSuccessful exploitation of this buffer overflow may result in critical impact, though the specific consequences depend on the implementation and context of the affected IMS component.\n\n## Recommendation\n\n- The supplied source identifies a date-based vulnerability range for these products, specifically identifying them as affected for entries prior to December 2026. This record cannot be safely mapped to specific firmware release-version ranges. \n- Organizations should monitor vendor guidance and coordinate directly with device manufacturers to verify the security status of their specific device firmware against current advisories. Remediation steps are unknown based on the provided source.",
+      "published": "2026-12-10T20:03:04.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--50444949-6727-5b7c-9957-cd06cab8f400",
+        "software--f3c23c82-09ec-571a-9d18-eace8a603bcb",
+        "vulnerability--4e7e83c7-5487-5a61-81ad-556b50c4f35e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-samsung-ims-buffer-overflow-cve-2026-108991",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-samsung-ims-buffer-overflow-cve-2026-108991/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-108991"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108991"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-samsung-ims-buffer-overflow-cve-2026-108991",
+      "x_craftedsignal_event_id": "brief-2026-12-10-samsung-ims-buffer-overflow-cve-2026-108991",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-samsung-ims-buffer-overflow-cve-2026-108991/",
+      "x_craftedsignal_activity_at": "2026-12-10T20:03:04.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.0025,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -160731,6 +160799,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--50444949-6727-5b7c-9957-cd06cab8f400",
+      "name": "Exynos Modem 5123",
+      "vendor": "Samsung Semiconductor"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--5052168c-0c77-5565-a2c0-4febb57c8b23",
       "name": "Rack (\u003e= 3.2.0, \u003c 3.2.9)",
       "vendor": "Rack"
@@ -171504,6 +171579,13 @@
       "id": "software--f3b33083-0e85-5931-9832-507a3d151a25",
       "name": "UZ801 4G LTE USB Dongle",
       "vendor": "Elinktek"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--f3c23c82-09ec-571a-9d18-eace8a603bcb",
+      "name": "Exynos 9110",
+      "vendor": "Samsung Semiconductor"
     },
     {
       "type": "software",
@@ -190596,6 +190678,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-66129",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66129"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--4e7e83c7-5487-5a61-81ad-556b50c4f35e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-108991",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-108991",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108991"
         }
       ]
     },
