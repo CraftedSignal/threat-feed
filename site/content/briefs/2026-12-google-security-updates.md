@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 64
-activity_at: "2026-12-10T22:56:59Z"
+revision: 65
+activity_at: "2026-12-10T22:58:30Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -733,11 +733,24 @@ revision_history:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141855
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141875
+  - revision: 65
+    at: "2026-12-10T22:58:30Z"
+    checksum: sha256:c5cefe601d8ef1228eb043ee8eb8efb18351b94115a4aa9b96249a0b4abeb55f
+    summary: added CVE-2026-104156
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-104156
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-10T22:56:20Z"
+lastmod: "2026-12-10T22:58:03Z"
 type: threat
 types:
   - threat
@@ -875,6 +888,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-10T22:07:22.561448432Z
+  CVE-2026-104156:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-10T22:58:03.178433249Z
   CVE-2026-141718:
     status: verified
     source: nvd
@@ -1586,16 +1603,13 @@ cves:
     cvss: 8.8
     epss: 0.00366
     kev_status: "false"
+  - id: CVE-2026-104156
+    cvss: 8.8
+    epss: 0.00308
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-141875
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-104156
 updates:
-  - at: "2026-12-10T22:19:51Z"
-    level: L2
-    summary: added CVE-2026-148071
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-148071
   - at: "2026-12-10T22:31:31Z"
     level: L2
     summary: added CVE-2026-148084
@@ -1618,11 +1632,18 @@ updates:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141855
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141875
+  - at: "2026-12-10T22:58:03Z"
+    level: L2
+    summary: added CVE-2026-104156
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-104156
 ---
 
 ## Overview
 
-This roundup covers 102 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 103 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -1730,6 +1751,7 @@ This roundup covers 102 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-148084](#cve-2026-148084) | n/a | High | 8.3 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148084) (authoritative) |
 | [CVE-2026-148124](#cve-2026-148124) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148124) (authoritative) |
 | [CVE-2026-141855](#cve-2026-141855) | n/a | High | 8.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141855) (authoritative) |
+| [CVE-2026-141875](#cve-2026-141875) | n/a | High | 8.8 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141875) (authoritative) |
 
 
 ## By product
@@ -2615,3 +2637,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-148124
 CVE-2026-141855 is an integer overflow vulnerability in the WebAudio component of Google Chrome. A remote attacker can potentially execute arbitrary code within the browser sandbox by enticing a user to navigate to a specifically crafted HTML page.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141855
+
+## CVE-2026-141875
+
+A use-after-free vulnerability exists in the Layout component of Google Chrome versions prior to 158.0.8127.107. A remote attacker can exploit this flaw by enticing a user to view a specially crafted HTML page, potentially leading to arbitrary code execution within the browser's sandbox environment.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141875
