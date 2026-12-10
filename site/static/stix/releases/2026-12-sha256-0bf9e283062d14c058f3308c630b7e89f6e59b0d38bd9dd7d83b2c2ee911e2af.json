@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--e5272283-7928-57ac-b14c-1460c6a50a2d",
+  "id": "bundle--f2843c4e-a0ab-5cfb-9352-91a0418f3faf",
   "objects": [
     {
       "type": "attack-pattern",
@@ -17274,6 +17274,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--4e056739-4f86-5fd5-be96-96a8aadf807f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T19:04:49.000Z",
+      "modified": "2026-12-10T19:04:49.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--ec86d1d0-91c0-54b6-b693-feb544fc01a2",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--4e1869f0-7c14-51cb-ab68-e67f9b8e0377",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -21553,6 +21564,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--64c66a6e-11f3-53a2-b31a-d83622bb0375",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
+      "target_ref": "vulnerability--ad757d98-9007-5080-a1ec-ba93459394b1"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--64d333a8-b9ac-5fa3-a5a4-5f9f19dd6959",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T20:28:38.000Z",
@@ -24028,6 +24050,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6ff8db40-2178-59ce-8974-208c3502665e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e786b09c-0f95-51b7-b4ee-3447b0c55f4b",
+      "target_ref": "vulnerability--222e433e-582c-57e8-8be7-4d5abeb7a941"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--700c3c99-e237-517f-a5c4-1b7366ed89d6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -26206,6 +26239,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--7a31900e-0c0b-54fd-b4e9-33da60eeaf64",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--cd9a6c48-9070-5d9e-a0f3-b35b0485a8cd",
+      "target_ref": "vulnerability--9b3f945e-cda2-5fc1-bb38-b5714923962d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--7a33eeed-43a8-591b-8530-ea3c826a233b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -27148,6 +27192,17 @@
       "relationship_type": "has",
       "source_ref": "software--1eb8edf0-5bc3-5b56-8620-449d4edb2c1f",
       "target_ref": "vulnerability--e561ec13-1757-509f-a1db-9826f2ecc252"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7feac6a4-8120-56e3-a0d0-bb89bca712b2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--1f812b24-f9d9-5e9d-b4fb-495b004bb32d",
+      "target_ref": "vulnerability--0d4f0e85-8387-5bd4-94cd-0a8ed2601325"
     },
     {
       "type": "relationship",
@@ -31053,6 +31108,17 @@
       "relationship_type": "has",
       "source_ref": "software--b69504a8-e9f9-51e7-a519-489d0163fc25",
       "target_ref": "vulnerability--2f706720-4c45-5305-8975-b57765cf30e4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--940394be-283c-5d73-97d6-6dbbd19d6417",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--bb9ca295-9d89-5597-9369-1cecbac54b62",
+      "target_ref": "vulnerability--222e433e-582c-57e8-8be7-4d5abeb7a941"
     },
     {
       "type": "relationship",
@@ -37778,6 +37844,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--b68c03a4-e7b5-52e1-9345-afebe0329fa0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
+      "target_ref": "vulnerability--fd27e601-9bb8-58e0-8ea3-441828f0d155"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--b6b35b9c-a556-52d0-beeb-56d36496d489",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-05T14:55:48.000Z",
@@ -40282,6 +40359,17 @@
       "relationship_type": "has",
       "source_ref": "software--d256a349-8e32-53b0-8c39-2e57a5129b96",
       "target_ref": "vulnerability--d55c1cda-5fd1-527a-96de-0bbeaaa037e5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c19b335b-f7b7-59da-83e4-627a42eea1a8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8abdc6e9-da9d-5d73-90e9-8073ec9c4a7f",
+      "target_ref": "vulnerability--e44f6ecc-f5b0-565f-be49-1de7c1e35f79"
     },
     {
       "type": "relationship",
@@ -45995,6 +46083,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--ddaf535e-649b-5424-9421-f6185bb86a98",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a064cabe-5925-5f5f-8874-98b71abca1bf",
+      "target_ref": "vulnerability--222e433e-582c-57e8-8be7-4d5abeb7a941"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--ddb73c63-7e54-5031-b053-f738d44ce8fc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -51051,6 +51150,17 @@
       "relationship_type": "has",
       "source_ref": "software--55fc17e7-1f13-5f37-bc77-ee3940cc25c7",
       "target_ref": "vulnerability--d5587cd1-8540-5d5f-b824-f2c680969baa"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f41d73a6-c125-50c1-bbbc-a9cc028c6bf2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5cb66c1d-49c3-5fc2-b3f5-a74f3b0a4d8f",
+      "target_ref": "vulnerability--56d4c00c-a38e-51ca-82ff-5a683a64fc25"
     },
     {
       "type": "relationship",
@@ -91771,6 +91881,49 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--6673ff50-6f4d-5e3e-ae87-74c324a4853a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T19:04:16.000Z",
+      "modified": "2026-12-10T19:04:16.000Z",
+      "name": "Linux: Xen-pciback PCI config space access validation (CVE-2026-145924)",
+      "description": "## Overview\n\nThe Linux kernel xen-pciback driver, used for PCI passthrough to Paravirtualized (PV) guests, incorrectly validates the offsets for configuration space accesses. This vulnerability (CVE-2026-145924, XSA-545) allows for potential access to unassigned PCI configuration space. The issue stems from the driver ensuring proper alignment of the access offset rather than validating that the offset remains within the authorized configuration space page boundaries.\n\n## Impact\n\nAn attacker with control over a PV guest may be able to read sensitive PCI configuration space information, which could lead to information disclosure or support further privilege escalation within the virtualization environment.\n\n## Recommendation\n\n1. Inventory systems running Linux kernels utilizing the xen-pciback driver for PCI passthrough to PV guests.\n2. Monitor the upstream Linux kernel security announcements and XSA-545 documentation for the release of fixed kernel versions. \n3. Given that the provided CNA evidence uses git commit bounds (30edc14bf39afde24ef7db2de66c91805db80828 to dfcc1c2997bae07570f819a21d1a6cf4c904e955) and lacks explicit release versions, confirm patch status with your Linux distribution vendor rather than relying on automated version checks.",
+      "published": "2026-12-10T19:04:16.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--cd9a6c48-9070-5d9e-a0f3-b35b0485a8cd",
+        "vulnerability--9b3f945e-cda2-5fc1-bb38-b5714923962d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-linux-pciback-cve-2026-145924",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-pciback-cve-2026-145924/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145924"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/1085"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-linux-pciback-cve-2026-145924",
+      "x_craftedsignal_event_id": "brief-2026-12-10-linux-pciback-cve-2026-145924",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-pciback-cve-2026-145924/",
+      "x_craftedsignal_activity_at": "2026-12-10T19:04:16.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--6674c76c-2d82-5815-bfe2-184e187f6b8b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T23:53:38.000Z",
@@ -104754,6 +104907,54 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--879dae10-aee6-5e6f-9555-7b510269134b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T19:04:35.000Z",
+      "modified": "2026-12-10T19:04:35.000Z",
+      "name": "Linux Kernel: Xen frontend and backend use-after-free (CVE-2026-145923, CVE-2026-145927)",
+      "description": "## Overview\nThe Linux kernel is affected by two vulnerabilities (CVE-2026-145923 and CVE-2026-145927) involving the Xen hypervisor interface, collectively identified as XSA-544. These issues stem from race conditions involving delayed event handling. \n\n## Attack Chain\nCVE-2026-145923 involves the xen/events subsystem: a concurrent spurious event during device teardown can trigger a use-after-free when the kernel attempts to increment a per-device counter on already-freed data. \n\nCVE-2026-145927 involves the xen/blkback driver: a race condition during device disconnection allows the xenbus-device to be freed while it is still being used by a worker thread, resulting in a use-after-free.\n\n## Impact\nThese vulnerabilities allow the frontend and backend to trigger use-after-free conditions in each other, which may lead to system crashes.\n\n## Recommendation\nRemediation for these vulnerabilities is currently unknown as the provided CNA evidence does not specify fixed release versions. Users should monitor their distribution vendor's security advisories for updates.",
+      "published": "2026-12-10T19:04:35.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
+        "vulnerability--ad757d98-9007-5080-a1ec-ba93459394b1",
+        "vulnerability--fd27e601-9bb8-58e0-8ea3-441828f0d155"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-xen-xsa-544",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-xen-xsa-544/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145923"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145927"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/1084"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-xen-xsa-544",
+      "x_craftedsignal_event_id": "brief-2026-12-10-xen-xsa-544",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-xen-xsa-544/",
+      "x_craftedsignal_activity_at": "2026-12-10T19:04:35.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -121599,6 +121800,49 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--afa0c490-668e-581b-b10e-f330865db15b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T19:05:13.000Z",
+      "modified": "2026-12-10T19:05:13.000Z",
+      "name": "Apache Camel Kamelets: TLS certificate and host name validation bypass (CVE-2026-132172)",
+      "description": "## Overview\n\nApache Camel Kamelets (versions 4.4.0 through 4.23.x) contain a vulnerability in the spring-rabbitmq-source and spring-rabbitmq-sink components where the amqps protocol implementation fails to validate the broker's TLS certificate and host name. The connection factory does not use a trust store by default, allowing attackers on the network path to conduct man-in-the-middle (MitM) attacks. This exposure permits attackers to intercept or modify messages and capture sensitive broker credentials transmitted during the connection handshake.\n\n## Impact\n\nSuccessful exploitation allows an attacker positioned on the network path between the integration and the RabbitMQ broker to perform MitM attacks. This can result in full confidentiality and integrity loss for the data transmitted and the compromise of RabbitMQ broker credentials.\n\n## Recommendation\n\n- Update to Apache Camel Kamelets 4.24.0 or later to receive the fix for CVE-2026-132172.\n- For maintenance lines 4.22.x and 4.18.x, which remain unpatched, do not use the spring-rabbitmq Kamelets with the amqps protocol. Migrate these integrations to use the camel-spring-rabbitmq component directly, configuring the connection factory with explicit SSLContextParameters and a properly configured trust store to ensure certificate and host name validation.",
+      "published": "2026-12-10T19:05:13.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--8abdc6e9-da9d-5d73-90e9-8073ec9c4a7f",
+        "vulnerability--e44f6ecc-f5b0-565f-be49-1de7c1e35f79"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-apache-camel-kamelets-cve-2026-132172",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apache-camel-kamelets-cve-2026-132172/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132172"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/1080"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-apache-camel-kamelets-cve-2026-132172",
+      "x_craftedsignal_event_id": "brief-2026-12-10-apache-camel-kamelets-cve-2026-132172",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-camel-kamelets-cve-2026-132172/",
+      "x_craftedsignal_activity_at": "2026-12-10T19:05:13.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--aff33cd7-6df4-58a5-b35e-1b333187f3d5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T01:19:35.000Z",
@@ -122684,6 +122928,49 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--b3b77db5-1a44-5568-8061-461999f56d11",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T19:04:04.000Z",
+      "modified": "2026-12-10T19:04:04.000Z",
+      "name": "Linux: xen-netback driver multicast filter memory corruption (CVE-2026-145925)",
+      "description": "## Overview\n\nThe Linux kernel xen-netback driver is vulnerable to memory corruption (CVE-2026-145925) due to improper synchronization when updating the multicast filter list. In multi-queue configurations, multiple NAPI instances can process multicast address updates concurrently across different CPUs. This race condition can corrupt the shared filter list, lead to inconsistent state in reference counts, or trigger premature memory deallocation via concurrent deletions.\n\n## Impact\n\nSuccessful exploitation could lead to memory corruption, potentially causing system instability or denial-of-service. The vulnerability affects the xen-netback driver component of the Linux kernel.\n\n## Recommendation\n\nThere is no fixed release version explicitly stated in the source advisory. Monitor official Linux kernel stable release channels for patches addressing XSA-546 or CVE-2026-145925. As a defensive measure, audit xen-netback configurations to identify if the multi-queue feature is actively utilized, as this increases the likelihood of concurrent list access.",
+      "published": "2026-12-10T19:04:04.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--5cb66c1d-49c3-5fc2-b3f5-a74f3b0a4d8f",
+        "vulnerability--56d4c00c-a38e-51ca-82ff-5a683a64fc25"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-linux-xen-netback-corruption-cve-2026-145925",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-xen-netback-corruption-cve-2026-145925/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-145925"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/1086"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-linux-xen-netback-corruption-cve-2026-145925",
+      "x_craftedsignal_event_id": "brief-2026-12-10-linux-xen-netback-corruption-cve-2026-145925",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-xen-netback-corruption-cve-2026-145925/",
+      "x_craftedsignal_activity_at": "2026-12-10T19:04:04.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -144879,6 +145166,57 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--ec86d1d0-91c0-54b6-b693-feb544fc01a2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T19:04:49.000Z",
+      "modified": "2026-12-10T19:04:49.000Z",
+      "name": "OpenStack Mistral: Cross-tenant resource access via X-Target headers (CVE-2026-144709)",
+      "description": "## Overview\nOpenStack Mistral (versions 3.0.0 through 23.0.0) is vulnerable to a cross-tenant resource access issue due to improper validation of request context. The application constructs an authorization context using user-supplied X-Target-Project-Id headers without verifying the associated X-Target-Auth-Token. An authenticated user can bypass Keystone identity validation to read, create, modify, or delete workflows, executions, action executions, cron triggers, and environment data belonging to other tenants. Attackers may also achieve administrative execution by impersonating the admin project and modifying workflows triggered by administrative cron jobs. This flaw only affects deployments where auth_enable is set to True and where an edge proxy does not strip X-Target headers from untrusted clients.\n\n## Impact\nSuccessful exploitation allows an authenticated user to perform operations across arbitrary project boundaries, potentially leading to unauthorized access to sensitive secrets in workflow inputs and outputs and escalation to administrative privilege.\n\n## Recommendation\nUpgrade Mistral to the version appropriate for your release branch: 21.0.1, 22.0.1, or 23.0.1. Additionally, ensure the companion mistral-extra package is patched, as OpenStack actions rely on the modified request context. Organizations should audit their edge proxy configurations to ensure X-Target- headers are stripped from requests originating from untrusted clients.",
+      "published": "2026-12-10T19:04:49.000Z",
+      "labels": [
+        "cloud",
+        "privilege-escalation",
+        "vulnerability"
+      ],
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a064cabe-5925-5f5f-8874-98b71abca1bf",
+        "software--bb9ca295-9d89-5597-9369-1cecbac54b62",
+        "software--e786b09c-0f95-51b7-b4ee-3447b0c55f4b",
+        "vulnerability--222e433e-582c-57e8-8be7-4d5abeb7a941"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-mistral-x-target-vulnerability-cve-2026-144709",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mistral-x-target-vulnerability-cve-2026-144709/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144709"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/1083"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-mistral-x-target-vulnerability-cve-2026-144709",
+      "x_craftedsignal_event_id": "brief-2026-12-10-mistral-x-target-vulnerability-cve-2026-144709",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mistral-x-target-vulnerability-cve-2026-144709/",
+      "x_craftedsignal_activity_at": "2026-12-10T19:04:49.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--ec8da201-169c-5e7a-9fff-cceecf14e665",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T22:17:40.000Z",
@@ -148299,6 +148637,53 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f6dc34cd-5dfe-51e2-81fb-16c051119532",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T19:04:59.000Z",
+      "modified": "2026-12-10T19:04:59.000Z",
+      "name": "OpenStack Skyline: Prometheus query API metric leakage (CVE-2026-131921)",
+      "description": "## Overview\n\nOpenStack skyline-apiserver is vulnerable to a metric leakage flaw (CVE-2026-131921) in its Prometheus query API. The vulnerability occurs because project isolation is enforced via filtering on a 'project_id' label that can be rewritten by the caller within a PromQL expression. By utilizing operators such as 'label_replace' in a malicious query, an authenticated user can bypass isolation checks to access metrics across all projects, as well as platform-level infrastructure data including service versions, capacity metrics, and host inventory. This vulnerability specifically affects deployments where skyline-apiserver is configured with a Prometheus endpoint, which is the default behavior when Prometheus is enabled in Kolla-Ansible.\n\n## Impact\n\nSuccessful exploitation allows an authenticated user to perform unauthorized access to metrics stored within the Prometheus server, potentially exposing sensitive project data and internal platform architecture details.\n\n## Recommendation\n\n- Upgrade skyline-apiserver to version 7.0.1 or later (if using 1.0.0 through 6.x), 8.0.1 (if using 8.0.0), or 9.0.1 (if using 9.0.0).\n- Inspect Prometheus query logs for abnormal 'label_replace' usage or attempts to access metrics outside the user's allocated project scope.\n- Evaluate the necessity of the Prometheus endpoint integration if mitigation cannot be applied immediately.",
+      "published": "2026-12-10T19:04:59.000Z",
+      "labels": [
+        "cloud",
+        "information-disclosure"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--1f812b24-f9d9-5e9d-b4fb-495b004bb32d",
+        "vulnerability--0d4f0e85-8387-5bd4-94cd-0a8ed2601325"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-skyline-prometheus-leak-cve-2026-131921",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-skyline-prometheus-leak-cve-2026-131921/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-131921"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://seclists.org/oss-sec/2026/q4/1082"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-skyline-prometheus-leak-cve-2026-131921",
+      "x_craftedsignal_event_id": "brief-2026-12-10-skyline-prometheus-leak-cve-2026-131921",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-skyline-prometheus-leak-cve-2026-131921/",
+      "x_craftedsignal_activity_at": "2026-12-10T19:04:59.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -154381,6 +154766,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--1f812b24-f9d9-5e9d-b4fb-495b004bb32d",
+      "name": "skyline-apiserver (\u003e=1.0.0 \u003c7.0.1, ==8.0.0, ==9.0.0)",
+      "vendor": "OpenStack"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--1fa05324-7453-519c-82fa-92963ffef07a",
       "name": "ImageMagick (\u003c 6.9.13-61)",
       "vendor": "ImageMagick"
@@ -158190,6 +158582,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--5cb66c1d-49c3-5fc2-b3f5-a74f3b0a4d8f",
+      "name": "Linux kernel (xen-netback driver)",
+      "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--5ce99948-d10f-52e3-854f-0d2e262e15ed",
       "name": "NGINX Gateway Fabric",
       "vendor": "F5"
@@ -161117,6 +161516,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--8abdc6e9-da9d-5d73-90e9-8073ec9c4a7f",
+      "name": "Apache Camel Kamelets (4.4.0 - 4.23.x)",
+      "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--8af88676-8d2f-5aef-baa4-cf5b4d35b8dc",
       "name": "CN100",
       "vendor": "Honeywell International Inc."
@@ -162523,6 +162929,13 @@
       "id": "software--a018a2d9-466f-5af2-b235-718a64b830e7",
       "name": "Apache Camel (4.19.0 through 4.22.1)",
       "vendor": "Apache Software Foundation"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--a064cabe-5925-5f5f-8874-98b71abca1bf",
+      "name": "Mistral (22.0.0)",
+      "vendor": "OpenStack"
     },
     {
       "type": "software",
@@ -164360,6 +164773,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--bb9ca295-9d89-5597-9369-1cecbac54b62",
+      "name": "Mistral (23.0.0)",
+      "vendor": "OpenStack"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--bb9ed90b-605c-5f3b-bb63-1ce36f338c0d",
       "name": "BuddyPress (\u003c= 14.5.2)",
       "vendor": "BuddyPress"
@@ -165518,6 +165938,13 @@
       "id": "software--cd4471f2-c7bb-5ac4-a9c1-e7c4ebe8c73e",
       "name": "HTTP Server",
       "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--cd9a6c48-9070-5d9e-a0f3-b35b0485a8cd",
+      "name": "Linux (xen-pciback driver)",
+      "vendor": "Linux"
     },
     {
       "type": "software",
@@ -167165,6 +167592,13 @@
       "id": "software--e77fc3f9-61c9-53c2-b0fa-f026c9884bbe",
       "name": "FTL (6.8)",
       "vendor": "Pi-hole"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--e786b09c-0f95-51b7-b4ee-3447b0c55f4b",
+      "name": "Mistral (3.0.0 \u003c= version \u003c 21.0.1)",
+      "vendor": "OpenStack"
     },
     {
       "type": "software",
@@ -171452,6 +171886,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-130120",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130120"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--0d4f0e85-8387-5bd4-94cd-0a8ed2601325",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-131921",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-131921",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131921"
         }
       ]
     },
@@ -176300,6 +176750,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-136578",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136578"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--222e433e-582c-57e8-8be7-4d5abeb7a941",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-144709",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-144709",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144709"
         }
       ]
     },
@@ -188748,6 +189214,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-147577",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--56d4c00c-a38e-51ca-82ff-5a683a64fc25",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-145925",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-145925",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145925"
         }
       ]
     },
@@ -204882,6 +205364,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--9b3f945e-cda2-5fc1-bb38-b5714923962d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-145924",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-145924",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145924"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--9b43ea9d-68e2-55ae-900b-2f73cb9efa2f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -209052,6 +209550,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-83404",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83404"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--ad757d98-9007-5080-a1ec-ba93459394b1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-145923",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-145923",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145923"
         }
       ]
     },
@@ -222162,6 +222676,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--e44f6ecc-f5b0-565f-be49-1de7c1e35f79",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-132172",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-132172",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132172"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--e46625bd-2ad9-57bb-9085-6a932bb65677",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -227724,6 +228254,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-134105",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134105"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--fd27e601-9bb8-58e0-8ea3-441828f0d155",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-145927",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-145927",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145927"
         }
       ]
     },
