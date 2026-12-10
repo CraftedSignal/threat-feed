@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--eff5d171-734e-511f-87b3-966545bb9f29",
+  "id": "bundle--d6171acf-aca2-505b-a9d8-31480797a8d4",
   "objects": [
     {
       "type": "attack-pattern",
@@ -4774,6 +4774,17 @@
       "relationship_type": "uses",
       "source_ref": "report--f5e9bc15-727b-5a72-a9f4-d9aa4fffc3c3",
       "target_ref": "attack-pattern--119922bc-1709-5c39-a91d-5cfccacef48a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--00f37dc9-4990-5e6d-9ec3-3c90e36b49d0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d222c530-2236-52a6-bc52-02926a7bf163",
+      "target_ref": "vulnerability--51d1847f-e2b6-5ed7-9e46-136ec2451a46"
     },
     {
       "type": "relationship",
@@ -27137,6 +27148,17 @@
       "relationship_type": "attributed-to",
       "source_ref": "report--36205405-aa6f-521e-a257-c26f2511f7b9",
       "target_ref": "threat-actor--e05b06f8-9697-50fa-9472-54d4813e3851"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2adc572e-20b4-517e-83f3-401f6347be4b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0483b3e4-b19b-5a0e-bafc-5dead4f1f1a3",
+      "target_ref": "vulnerability--51d1847f-e2b6-5ed7-9e46-136ec2451a46"
     },
     {
       "type": "relationship",
@@ -83270,6 +83292,17 @@
       "relationship_type": "uses",
       "source_ref": "report--727f3383-ab57-54b7-a0c5-81472f34915c",
       "target_ref": "attack-pattern--bba68a35-6a0b-5d9c-befe-54dd678156a1"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--992d0e67-3e16-5d0f-8ec8-b1e137f16e08",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T20:05:47.000Z",
+      "modified": "2026-12-10T20:05:47.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--2e8f2d18-82b6-51a1-87da-dec2f17b4748",
+      "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
     },
     {
       "type": "relationship",
@@ -180985,6 +181018,53 @@
       },
       "x_craftedsignal_cvss_max": 9,
       "x_craftedsignal_epss_max": 0.01846,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2e8f2d18-82b6-51a1-87da-dec2f17b4748",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T20:05:47.000Z",
+      "modified": "2026-12-10T20:05:47.000Z",
+      "name": "Nokia 7750 SR: Control-plane traffic denial of service (CVE-2026-140848)",
+      "description": "## Overview\nCertain Nokia 7750 SR platforms (SR-2s, SR-2se, SR-1x, SR-1se) are susceptible to a denial-of-service vulnerability (CVE-2026-140848). A sustained flood of control-plane traffic may cause control protocol session flaps, resulting in a denial of service.\n\n## Impact\nSuccessful exploitation results in a denial-of-service condition, impacting control protocol stability.\n\n## Recommendation\nThe CVE Program indicates that SR OS releases prior to 26.10.R1, 25.10.R8, and 24.10.R10 are affected. This data cannot be mapped safely to specific release-version ranges. Organizations should verify their installed branch against current vendor guidance and contact a Nokia support representative to confirm the appropriate firmware status for their environment.",
+      "published": "2026-12-10T20:05:47.000Z",
+      "object_refs": [
+        "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0483b3e4-b19b-5a0e-bafc-5dead4f1f1a3",
+        "software--d222c530-2236-52a6-bc52-02926a7bf163",
+        "vulnerability--51d1847f-e2b6-5ed7-9e46-136ec2451a46"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-nokia-7750-sr-dos-cve-2026-140848",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-nokia-7750-sr-dos-cve-2026-140848/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-140848"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140848"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-nokia-7750-sr-dos-cve-2026-140848",
+      "x_craftedsignal_event_id": "brief-2026-12-10-nokia-7750-sr-dos-cve-2026-140848",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-nokia-7750-sr-dos-cve-2026-140848/",
+      "x_craftedsignal_activity_at": "2026-12-10T20:05:47.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00246,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -394196,6 +394276,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0483b3e4-b19b-5a0e-bafc-5dead4f1f1a3",
+      "name": "SR OS",
+      "vendor": "Nokia"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--04878c21-9130-5d0d-bd21-b06567dc4e10",
       "name": "Taskosaur (\u003c 0.1.1)",
       "vendor": "Taskosaur"
@@ -427674,6 +427761,13 @@
       "id": "software--d21ebc0b-9e87-5390-99ed-de82ca9dee1d",
       "name": "CODESYS Automation Server Connector (\u003c 1.40.0.0)",
       "vendor": "CODESYS"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--d222c530-2236-52a6-bc52-02926a7bf163",
+      "name": "7750 SR (SR-2s, SR-2se, SR-1x, SR-1se)",
+      "vendor": "Nokia"
     },
     {
       "type": "software",
@@ -471170,6 +471264,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-99356",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99356"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--51d1847f-e2b6-5ed7-9e46-136ec2451a46",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-140848",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-140848",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140848"
         }
       ]
     },
