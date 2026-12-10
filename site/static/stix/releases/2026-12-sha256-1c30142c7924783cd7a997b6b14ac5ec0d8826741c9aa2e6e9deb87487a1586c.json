@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--afefa915-f3db-5ba5-bd6b-7e0bfc2577a7",
+  "id": "bundle--1a531c72-fcb3-5c86-9111-aa8d9cf584ad",
   "objects": [
     {
       "type": "attack-pattern",
@@ -36856,7 +36856,7 @@
       "id": "relationship--bb32a71e-e600-59cc-8ef2-253800b889f1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T12:31:08.000Z",
-      "modified": "2026-12-09T12:31:08.000Z",
+      "modified": "2026-12-10T15:10:40.000Z",
       "relationship_type": "uses",
       "source_ref": "report--33c20234-5944-5e82-bdc1-f628b4e2e5ff",
       "target_ref": "attack-pattern--94afc18a-e28b-5cfc-8590-dcc0c02113cb"
@@ -67796,13 +67796,14 @@
       "id": "report--33c20234-5944-5e82-bdc1-f628b4e2e5ff",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T12:31:08.000Z",
-      "modified": "2026-12-09T12:31:08.000Z",
+      "modified": "2026-12-10T15:10:40.000Z",
       "name": "Adobe Acrobat and Reader: Arbitrary Code Execution (APSB26-204)",
       "description": "## Overview\nAdobe has released security advisory APSB26-204 addressing vulnerabilities in Adobe Acrobat and Adobe Acrobat Reader. These vulnerabilities may allow an attacker to execute arbitrary code by convincing a user to open a crafted PDF file.\n\n## Impact\nSuccessful exploitation could result in arbitrary code execution on the affected host, potentially granting an attacker the ability to perform actions with the privileges of the user running the software.\n\n## Recommendation\n- Inventory all systems running Adobe Acrobat or Adobe Acrobat Reader.\n- Update Adobe Acrobat Continuous and Adobe Acrobat Reader Continuous to version 26.003.22210 or later on both Windows and macOS.\n- Update Adobe Acrobat 2024 Classic to version 24.001.30529 or later on both Windows and macOS.\n- Use the Help \u003e Check for Updates menu option within the product to facilitate the update, or download the latest versions directly from the official Adobe website.",
       "published": "2026-12-09T12:31:08.000Z",
       "object_refs": [
         "attack-pattern--94afc18a-e28b-5cfc-8590-dcc0c02113cb",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--56828b9f-f7b0-5f9f-9185-c17feeba9180",
         "software--cfd35390-2dd4-5961-9d8b-67a853a93952",
         "software--dac748e6-7745-5d8b-92ad-7970b286fa82",
         "software--eff73cca-a123-5016-85ba-6cf812650465"
@@ -67820,14 +67821,18 @@
         {
           "source_name": "reference",
           "url": "https://www.jpcert.or.jp/english/at/2026/at260038.html"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-adobe-acrobat-reader-installeer-de-updates"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-09-adobe-acrobat-vulnerabilities",
       "x_craftedsignal_event_id": "brief-2026-12-09-adobe-acrobat-vulnerabilities",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-adobe-acrobat-vulnerabilities/",
-      "x_craftedsignal_activity_at": "2026-12-09T12:31:08.000Z",
+      "x_craftedsignal_activity_at": "2026-12-10T15:10:40.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -149773,6 +149778,13 @@
       "id": "software--5663f0bd-98b1-5f11-9487-0c146195d640",
       "name": "Camel",
       "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--56828b9f-f7b0-5f9f-9185-c17feeba9180",
+      "name": "Acrobat Reader",
+      "vendor": "Adobe"
     },
     {
       "type": "software",
