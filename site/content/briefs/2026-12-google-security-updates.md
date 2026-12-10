@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 65
-activity_at: "2026-12-10T22:58:30Z"
+revision: 66
+activity_at: "2026-12-10T23:01:18Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -744,6 +744,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-104156
+  - revision: 66
+    at: "2026-12-10T23:01:18Z"
+    checksum: sha256:b87a74129aaacd4e014cb98b450d720127e05214c72dcc1d12c2d40861233bf3
+    summary: added CVE-2026-104156
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-104156
 title: Google Security Updates - December 2026
@@ -1643,7 +1651,7 @@ updates:
 
 ## Overview
 
-This roundup covers 103 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 104 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -1752,6 +1760,7 @@ This roundup covers 103 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-148124](#cve-2026-148124) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148124) (authoritative) |
 | [CVE-2026-141855](#cve-2026-141855) | n/a | High | 8.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141855) (authoritative) |
 | [CVE-2026-141875](#cve-2026-141875) | n/a | High | 8.8 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141875) (authoritative) |
+| [CVE-2026-104156](#cve-2026-104156) | n/a | High | 8.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-104156) (authoritative) |
 
 
 ## By product
@@ -2643,3 +2652,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141855
 A use-after-free vulnerability exists in the Layout component of Google Chrome versions prior to 158.0.8127.107. A remote attacker can exploit this flaw by enticing a user to view a specially crafted HTML page, potentially leading to arbitrary code execution within the browser's sandbox environment.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141875
+
+## CVE-2026-104156
+
+A vulnerability exists in BluetoothPeripheralHandover.java within the Android System component, specifically in the handleIntent method. A confused deputy vulnerability allows an attacker to establish a Bluetooth bond without user consent, resulting in a remote privilege escalation. The attack requires no user interaction and does not require additional execution privileges on the target device.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-104156
