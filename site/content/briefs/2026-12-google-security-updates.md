@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 53
-activity_at: "2026-12-10T08:25:10Z"
+revision: 54
+activity_at: "2026-12-10T08:28:02Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -604,6 +604,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-148125
+  - revision: 54
+    at: "2026-12-10T08:28:02Z"
+    checksum: sha256:01960ceddd0890e6a18810926a7b41bf10432b5703f9211c3b0b0cab5575f4ee
+    summary: added CVE-2026-148125
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-148125
 title: Google Security Updates - December 2026
@@ -1392,7 +1400,7 @@ updates:
 
 ## Overview
 
-This roundup covers 89 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 90 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -1487,6 +1495,7 @@ This roundup covers 89 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-148044](#cve-2026-148044) | Chrome (< 159.0.8154.58) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148044) (authoritative) |
 | [CVE-2026-58940](#cve-2026-58940) | Android (17.0:qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58940) (authoritative) |
 | [CVE-2026-141729](#cve-2026-141729) | n/a | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141729) (authoritative) |
+| [CVE-2026-148125](#cve-2026-148125) | n/a | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148125) (authoritative) |
 
 
 ## By product
@@ -2285,3 +2294,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58940
 A buffer overflow vulnerability exists in the ANGLE graphics abstraction layer within Google Chrome on Android, which could allow a remote attacker to achieve arbitrary code execution outside of the browser sandbox by enticing a user to view a specially crafted HTML page.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141729
+
+## CVE-2026-148125
+
+A race condition vulnerability in the V8 JavaScript engine of Google Chrome, specifically versions prior to 159.0.8154.58, allows a remote attacker to achieve arbitrary code execution within the browser sandbox by enticing a user to visit a specially crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-148125
