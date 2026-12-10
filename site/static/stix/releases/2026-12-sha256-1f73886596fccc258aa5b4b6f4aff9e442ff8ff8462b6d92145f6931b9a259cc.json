@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--af6778ec-346a-54fb-aa0c-f8bc29e66ced",
+  "id": "bundle--c91ca6d7-32d5-50c6-8105-1567943e1dc1",
   "objects": [
     {
       "type": "attack-pattern",
@@ -37368,7 +37368,7 @@
       "id": "relationship--c328f711-3476-514c-a229-c530459b20db",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T03:19:26.000Z",
-      "modified": "2026-12-10T03:19:26.000Z",
+      "modified": "2026-12-10T07:59:26.000Z",
       "relationship_type": "uses",
       "source_ref": "report--11dcf94b-86af-5e29-bbe0-bb601394725f",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -54836,7 +54836,7 @@
       "id": "report--11dcf94b-86af-5e29-bbe0-bb601394725f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T03:19:26.000Z",
-      "modified": "2026-12-10T03:19:26.000Z",
+      "modified": "2026-12-10T07:59:26.000Z",
       "name": "Webmin and Usermin: CRLF injection (CVE-2026-149213)",
       "description": "## Overview\nWebmin before 2.680 and Usermin before 2.580 contain a CRLF injection vulnerability in the validate_external_user function in miniserv-lib.pl. This allows unauthenticated remote attackers to send HTTP Basic passwords containing newlines to desynchronize the shared extauth helper socket, potentially allowing an attacker to claim a queued authentication reply to log in as another user, including root, and execute commands.\n\n## Impact\nSuccessful exploitation allows unauthenticated remote attackers to log in as other users, including root, and execute commands on the affected system.\n\n## Recommendation\nUpgrade to Webmin 2.680 or later or Usermin 2.580 or later to remediate the identified vulnerability.",
       "published": "2026-12-10T03:19:26.000Z",
@@ -54860,14 +54860,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149213"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=2B8CCDC0-7D6F-5B21-A1EA-BCA9FEBE2166\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-10-webmin-usermin-crlf-injection-cve-2026-149213",
       "x_craftedsignal_event_id": "brief-2026-12-10-webmin-usermin-crlf-injection-cve-2026-149213",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-webmin-usermin-crlf-injection-cve-2026-149213/",
-      "x_craftedsignal_activity_at": "2026-12-10T03:19:26.000Z",
+      "x_craftedsignal_activity_at": "2026-12-10T07:59:26.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
