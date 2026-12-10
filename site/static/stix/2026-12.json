@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--558333cf-913c-58f3-ae6f-56bd26c4ef30",
+  "id": "bundle--f8f7fb4f-043a-5e0f-98f9-cf366446145c",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2386,6 +2386,17 @@
       "relationship_type": "has",
       "source_ref": "software--4a7ed537-0669-5bcc-bbe1-ef71dec703b2",
       "target_ref": "vulnerability--32ca75c7-270b-5e20-9c01-734f045d40f5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--027febf9-d4ab-5278-8e9a-719942e17cfe",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T15:32:02.000Z",
+      "modified": "2026-12-10T15:32:02.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--ffabba31-81af-5f4b-a8af-9e6447cc3c14",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
     },
     {
       "type": "relationship",
@@ -14919,6 +14930,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--44c7876b-8730-5c8b-a478-66a790eedc19",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--7d4ba1ef-5f1f-5560-996d-859c0d13f214",
+      "target_ref": "vulnerability--9a7392be-d202-5578-8e54-ab8a951611d8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--44d361bf-1758-54bc-9d79-f00b1c2692e1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T00:28:46.000Z",
@@ -24166,6 +24188,17 @@
       "relationship_type": "has",
       "source_ref": "software--b348ef3e-cbc0-5468-ba03-99609e74da70",
       "target_ref": "vulnerability--de3f7164-3e24-59d9-be74-e8365f760f97"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--75c30543-8caa-5628-b742-d11cf3bbe9a6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8d32e859-1ed5-5fab-87ed-ce14f931b1eb",
+      "target_ref": "vulnerability--e8e296d7-a3c7-554a-8625-8c2bfe5568f9"
     },
     {
       "type": "relationship",
@@ -50456,6 +50489,17 @@
       "relationship_type": "has",
       "source_ref": "software--dca4de2c-c0d9-53c5-8c6d-0e13fde3cc4a",
       "target_ref": "vulnerability--39a92a73-64e1-55b3-997a-77bd53eaf776"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--fb1d9031-6097-5a54-8cf9-77f0c802fdd4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T15:33:50.000Z",
+      "modified": "2026-12-10T15:33:50.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--9b89bfa4-4c14-5136-a784-79dcf63d094b",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
     },
     {
       "type": "relationship",
@@ -108899,6 +108943,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--9b89bfa4-4c14-5136-a784-79dcf63d094b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T15:33:50.000Z",
+      "modified": "2026-12-10T15:33:50.000Z",
+      "name": "Traefik: Compress middleware denial of service (CVE-2026-147640)",
+      "description": "## Overview\nTraefik contains an unbounded memory consumption vulnerability in the Compress middleware's Brotli writer. According to the CVE record, this middleware holds megabytes of state per in-flight response. \n\n## Attack Chain\nAn unauthenticated attacker can send an 'Accept-Encoding: br' header and maintain multiple compressed responses in flight over a single HTTP/2 connection. This behavior exhausts process memory, resulting in a denial of service for all configured routes.\n\n## Impact\nSuccessful exploitation causes a denial-of-service condition due to memory exhaustion.\n\n## Recommendation\nNo official remediation is provided in the source. Verify the installed version and branch against current vendor guidance. The supplied CVE record lists the following affected versions: 3.0.0 before 3.7.20, and 3.8.0-rc.1 before 3.8.0. Applicability outside these specified ranges is unresolved.",
+      "published": "2026-12-10T15:33:50.000Z",
+      "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--8d32e859-1ed5-5fab-87ed-ce14f931b1eb",
+        "vulnerability--e8e296d7-a3c7-554a-8625-8c2bfe5568f9"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-traefik-dos-cve-2026-147640",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-traefik-dos-cve-2026-147640/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147640"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147640"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-traefik-dos-cve-2026-147640",
+      "x_craftedsignal_event_id": "brief-2026-12-10-traefik-dos-cve-2026-147640",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-traefik-dos-cve-2026-147640/",
+      "x_craftedsignal_activity_at": "2026-12-10T15:33:50.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.00488,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--9b911dc5-5ad6-526e-9df9-49e6151ecd26",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T14:27:11.000Z",
@@ -146103,6 +146193,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--ffabba31-81af-5f4b-a8af-9e6447cc3c14",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T15:32:02.000Z",
+      "modified": "2026-12-10T15:32:02.000Z",
+      "name": "PrecisionWP BackupEase Resource Exhaustion Vulnerability (CVE-2026-144132)",
+      "description": "## Overview\nPrecisionWP BackupEase versions before 2.7.0 are affected by an 'Allocation of Resources Without Limits or Throttling' vulnerability. \n\n## Impact\nThe vulnerability allows for HTTP Denial of Service (DoS). The CVSS 3.1 base score is 7.5.\n\n## Recommendation\nUpgrade the WordPress BackupEase plugin to version 2.7.0 or later.",
+      "published": "2026-12-10T15:32:02.000Z",
+      "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--7d4ba1ef-5f1f-5560-996d-859c0d13f214",
+        "vulnerability--9a7392be-d202-5578-8e54-ab8a951611d8"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-precisionwp-backupease-dos-cve-2026-144132",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-precisionwp-backupease-dos-cve-2026-144132/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144132"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144132"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-precisionwp-backupease-dos-cve-2026-144132",
+      "x_craftedsignal_event_id": "brief-2026-12-10-precisionwp-backupease-dos-cve-2026-144132",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-precisionwp-backupease-dos-cve-2026-144132/",
+      "x_craftedsignal_activity_at": "2026-12-10T15:32:02.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--ffd95eed-dd83-5505-8ce4-bdb531febe5f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T04:44:03.000Z",
@@ -153957,6 +154092,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--7d4ba1ef-5f1f-5560-996d-859c0d13f214",
+      "name": "BackupEase (\u003c 2.7.0)",
+      "vendor": "PrecisionWP"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--7d65325a-ffdd-5955-8927-daaed70f30b5",
       "name": "Modular DS (\u003c= 2.5.1)",
       "vendor": "Modular DS"
@@ -154949,6 +155091,13 @@
       "id": "software--8d27998a-2f6d-5f53-877a-e70a48231966",
       "name": "InstaMigrate (\u003c 1.9.4)",
       "vendor": "InstaWP"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--8d32e859-1ed5-5fab-87ed-ce14f931b1eb",
+      "name": "traefik (\u003c 3.7.20)",
+      "vendor": "traefik"
     },
     {
       "type": "software",
@@ -197497,6 +197646,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--9a7392be-d202-5578-8e54-ab8a951611d8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-144132",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-144132",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144132"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--9aa3e9e2-a32d-5120-8fd3-a20ca8e7e22c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -215699,6 +215864,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-104712",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104712"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e8e296d7-a3c7-554a-8625-8c2bfe5568f9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147640",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147640",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147640"
         }
       ]
     },
