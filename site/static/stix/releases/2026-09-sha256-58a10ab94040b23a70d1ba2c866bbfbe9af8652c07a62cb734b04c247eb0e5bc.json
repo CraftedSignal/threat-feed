@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--45ae5b5a-944c-5242-9832-902a8ecadf06",
+  "id": "bundle--c7983952-3221-5cb4-9ab0-87ad7e9c9a8b",
   "objects": [
     {
       "type": "attack-pattern",
@@ -6411,17 +6411,6 @@
       "relationship_type": "has",
       "source_ref": "software--01547b78-2f63-55d8-b2b6-fa610e9fbf08",
       "target_ref": "vulnerability--fc302a0a-d8bb-5bfd-b3c9-222c23f127dd"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--17891349-24be-5bea-bc27-8f72473cf04b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T15:13:40.000Z",
-      "modified": "2026-09-11T15:13:40.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--0ae3f693-82eb-555b-a355-1b893573d68b",
-      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -31792,17 +31781,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--f1ef2d31-ba15-50d3-91bb-38ff1e904917",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--5f650daf-32d0-5cba-903a-66eafccf2658",
-      "target_ref": "vulnerability--a59b1eb0-be44-5cb3-ab38-4ab8e221ac5e"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--f207c439-e6f8-5e84-99d9-9cf8175c12aa",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -34844,52 +34822,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.3,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--0ae3f693-82eb-555b-a355-1b893573d68b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T15:13:40.000Z",
-      "modified": "2026-09-11T15:13:40.000Z",
-      "name": "CVE-2026-57842: Kernel Use-After-Free in NetBSD COMPAT_NETBSD32 Layer",
-      "description": "## Overview\n\nCVE-2026-57842 is a critical vulnerability within the COMPAT_NETBSD32 compatibility layer of the NetBSD kernel. The issue originates in the msg_recv_copyin() function, where a missing return statement on the success path causes the kernel to retain a reference to an iovec buffer that has already been freed. When a local attacker executes a 32-bit binary on a 64-bit NetBSD system, they can invoke the recvmsg() system call with a msg_iovlen value set between 9 and IOV_MAX. This sequence triggers the kernel to access the previously freed iovec buffer and subsequently attempt to free the same memory allocation a second time. This memory corruption vulnerability represents a significant risk for local privilege escalation and system instability, as it allows for controlled disruption of kernel memory management.\n\n## Impact\n\nSuccessful exploitation of this vulnerability allows an unprivileged local user to trigger kernel panics, causing denial of service. Furthermore, the memory corruption primitive provides a pathway for local privilege escalation, potentially allowing a standard user to gain administrative control over the affected system. The vulnerability specifically affects 64-bit NetBSD environments that have the COMPAT_NETBSD32 compatibility layer enabled.\n\n## Recommendation\n\nDetection and mitigation should focus on identifying unauthorized execution of 32-bit binaries or suspicious kernel behavior.\n* Audit systems for the presence and necessity of the COMPAT_NETBSD32 compatibility layer and disable if not required for legacy support.\n* Monitor for unexpected system calls or frequent kernel-level crashes associated with 32-bit binary execution.\n* Patch the NetBSD kernel immediately once the vendor provides the security update addressing CVE-2026-57842.\n",
-      "published": "2026-09-11T15:13:40.000Z",
-      "labels": [
-        "kernel",
-        "privilege-escalation",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--5f650daf-32d0-5cba-903a-66eafccf2658",
-        "vulnerability--a59b1eb0-be44-5cb3-ab38-4ab8e221ac5e"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-11-netbsd-uaf",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-netbsd-uaf/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-57842"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-11-netbsd-uaf",
-      "x_craftedsignal_event_id": "brief-2026-09-11-netbsd-uaf",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-netbsd-uaf/",
-      "x_craftedsignal_activity_at": "2026-09-11T15:13:40.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -81723,13 +81655,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--5f650daf-32d0-5cba-903a-66eafccf2658",
-      "name": "NetBSD",
-      "vendor": "NetBSD"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--5ffb59c4-f880-542b-9174-4d516ab90c0d",
       "name": "JBoss (application server)"
     },
@@ -95843,22 +95768,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-70915",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-70915"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--a59b1eb0-be44-5cb3-ab38-4ab8e221ac5e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-57842",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-57842",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-57842"
         }
       ]
     },
