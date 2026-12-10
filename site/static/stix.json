@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--47bbb904-fea2-5ba3-9384-8c1e411fc1f7",
+  "id": "bundle--7d99bc87-aa16-59ac-993f-13b8c0fe6a88",
   "objects": [
     {
       "type": "attack-pattern",
@@ -22440,6 +22440,17 @@
       "relationship_type": "has",
       "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
       "target_ref": "vulnerability--053e4302-7335-5757-9202-8bf20c03ca3c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--22584efe-f07d-5605-ab84-3b1f754d5b56",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--59c06292-04a2-5aec-ade7-32178ddecc34",
+      "target_ref": "vulnerability--0ce9b1f5-99c9-50b4-88aa-15820a151144"
     },
     {
       "type": "relationship",
@@ -56280,6 +56291,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--64ba8a56-eabf-5846-9f45-6713cf19f5e8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c2700af5-0f41-527b-b5d7-8357e808da4e",
+      "target_ref": "vulnerability--0ce9b1f5-99c9-50b4-88aa-15820a151144"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--64beb65d-fe66-5bb0-9531-d6e22ae8c1db",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -88198,6 +88220,17 @@
       "relationship_type": "has",
       "source_ref": "software--d5031003-d160-5ec7-9713-aea917018620",
       "target_ref": "vulnerability--8a98fea9-bcaf-5a6a-b243-2dce4ca28b44"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a204d061-4f30-5a87-a160-8932bda4c282",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e9d15d49-ad01-5845-a0c5-acb0aa79ff4f",
+      "target_ref": "vulnerability--0ce9b1f5-99c9-50b4-88aa-15820a151144"
     },
     {
       "type": "relationship",
@@ -284569,6 +284602,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--93889d4b-c674-5514-8959-c1a2ecb8c667",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T23:48:17.000Z",
+      "modified": "2026-12-10T23:48:17.000Z",
+      "name": "Hitachi JP1/Automatic Job Management System 3: Incorrect permission assignment (CVE-2026-115667)",
+      "description": "## Overview\n\nHitachi JP1/Automatic Job Management System 3 contains an incorrect permission assignment vulnerability (CVE-2026-115667). The vulnerability allows an unauthenticated attacker with network access to cause a high availability impact on the affected system. The vulnerability affects Manager, Agent, and Agent Minimal Edition components.\n\n## Impact\n\nExploitation of this vulnerability results in a high impact on system availability. According to the CVSS 3.1 vector (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H), the vulnerability is exploitable via a network-based attack with low complexity, requiring no authentication or user interaction.\n\n## Recommendation\n\nOrganizations using the affected versions of Hitachi JP1/Automatic Job Management System 3 should review the versioning ranges provided below and coordinate with Hitachi support to identify the appropriate patch or remediation for their specific environment. As of the current advisory, precise fixed versions for all branches remain subject to verification against official vendor bulletins. Please consult official Hitachi security notifications for specific upgrade guidance.\n\n- JP1/Automatic Job Management System 3 - Manager (10-00 before 13-50-32)\n- JP1/Automatic Job Management System 3 - Agent (10-00 before 13-50-32)\n- JP1/Automatic Job Management System 3 - Agent Minimal Edition (11-50 before 13-50-32)",
+      "published": "2026-12-10T23:48:17.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--59c06292-04a2-5aec-ade7-32178ddecc34",
+        "software--c2700af5-0f41-527b-b5d7-8357e808da4e",
+        "software--e9d15d49-ad01-5845-a0c5-acb0aa79ff4f",
+        "vulnerability--0ce9b1f5-99c9-50b4-88aa-15820a151144"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-hitachi-jp1-permission-vulnerability-cve-2026-115667",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hitachi-jp1-permission-vulnerability-cve-2026-115667/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-115667"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115667"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-hitachi-jp1-permission-vulnerability-cve-2026-115667",
+      "x_craftedsignal_event_id": "brief-2026-12-10-hitachi-jp1-permission-vulnerability-cve-2026-115667",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hitachi-jp1-permission-vulnerability-cve-2026-115667/",
+      "x_craftedsignal_activity_at": "2026-12-10T23:48:17.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--938987f7-a6f5-5dcb-af66-efdba7908ec8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T18:51:18.000Z",
@@ -409576,6 +409654,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--59c06292-04a2-5aec-ade7-32178ddecc34",
+      "name": "JP1/Automatic Job Management System 3 - Agent (10-00 before 13-50-32)",
+      "vendor": "Hitachi"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--59c0eb0b-4693-517f-9023-0ad46930df89",
       "name": "osCommerce (\u003c= 4.14.63493)"
     },
@@ -426872,6 +426957,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--c2700af5-0f41-527b-b5d7-8357e808da4e",
+      "name": "JP1/Automatic Job Management System 3 - Manager (10-00 before 13-50-32)",
+      "vendor": "Hitachi"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--c271074a-0d73-5e17-9235-03d2547913fb",
       "name": "Eclipse Zenoh (zenoh-pico \u003c 1.10.2)",
       "vendor": "Eclipse Foundation"
@@ -433164,6 +433256,13 @@
       "id": "software--e9cc9573-7f15-52a6-b819-0fdfd3d395e2",
       "name": "Automation License Manager V6.0",
       "vendor": "Siemens"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--e9d15d49-ad01-5845-a0c5-acb0aa79ff4f",
+      "name": "JP1/Automatic Job Management System 3 - Agent Minimal Edition (11-50 before 13-50-32)",
+      "vendor": "Hitachi"
     },
     {
       "type": "software",
@@ -442619,6 +442718,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-53590",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53590"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--0ce9b1f5-99c9-50b4-88aa-15820a151144",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-115667",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-115667",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115667"
         }
       ]
     },
