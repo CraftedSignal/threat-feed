@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--2c95f841-e0e7-5de8-9cf0-72bfa95e55dd",
+  "id": "bundle--8b358deb-9767-5035-9a4f-f1cc207c9314",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2039,6 +2039,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--006285f1-8151-5082-a68d-954f8b1cfa6c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T00:34:55.000Z",
+      "modified": "2026-12-10T00:34:55.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--3fe33c52-4ce3-5e94-92b9-0c45c5c411d7",
+      "target_ref": "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--00841a38-a4fb-56bb-bbcf-f7e8b4bdd19a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -3161,6 +3172,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--0767b050-3818-5708-8b6c-94f99deaf683",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--34ddb2b1-97fb-59fe-813f-13a10a9eb107",
+      "target_ref": "vulnerability--6effb82f-2952-587c-a445-c8537e24cbef"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--076b1da2-f709-5e2e-85ec-959d05eaeeaa",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -4015,6 +4037,17 @@
       "relationship_type": "has",
       "source_ref": "software--a3814e40-2c56-5375-b4d7-4928390c5033",
       "target_ref": "vulnerability--69789f6f-4c16-5cc1-99e2-1ca5c6cda61b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0cff69f1-2beb-5de6-8f9d-b98979611278",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--30d844fe-c36c-533a-8fe7-c1fb23af0e3d",
+      "target_ref": "vulnerability--7bd9e079-4624-51c0-8d97-c98fb837bc47"
     },
     {
       "type": "relationship",
@@ -6512,6 +6545,17 @@
       "relationship_type": "has",
       "source_ref": "software--1679ebc7-02c6-5f0b-9b90-22451a7ac222",
       "target_ref": "vulnerability--dd64507b-586f-56c1-9839-a200eec3e6c0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1b4f973a-c856-547c-9cfe-a0b0837b10f8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8006c86f-caf1-5fe2-a4f5-fd4ad4204fa4",
+      "target_ref": "vulnerability--10b35fb5-8d1d-5594-8b67-126554bfd480"
     },
     {
       "type": "relationship",
@@ -10124,6 +10168,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--2cd85892-77bc-5e64-8867-892d62f344b0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--67e5ae9e-d1e2-5c49-8cde-9c0ebe79146b",
+      "target_ref": "vulnerability--7bd9e079-4624-51c0-8d97-c98fb837bc47"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--2cdf8835-85b3-5c22-8843-620c84cb0132",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -10703,6 +10758,17 @@
       "relationship_type": "uses",
       "source_ref": "report--9ca88840-c43f-5238-a6bb-80823c7464be",
       "target_ref": "attack-pattern--3866e24b-251c-5409-b390-26f7184d1897"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--31bc17c5-3799-572b-8a6e-e628fa4d0dcc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b48b49bb-979f-5bec-bfff-cdefcca7f579",
+      "target_ref": "vulnerability--125d124b-69f0-513b-83e1-7478833b6acc"
     },
     {
       "type": "relationship",
@@ -15976,6 +16042,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--507e59a8-a166-5486-88f1-a30802ca77e4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3076c40f-2200-590d-81be-b7160d50cd02",
+      "target_ref": "vulnerability--7bd9e079-4624-51c0-8d97-c98fb837bc47"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--508adf05-5541-50d4-af20-1d609cd607fe",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -18264,6 +18341,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--5d2de489-3f52-5564-ba1a-82e9f3bdcc65",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--1c46ea53-6bca-5661-a1ad-2d08eb58ca7c",
+      "target_ref": "vulnerability--7bd9e079-4624-51c0-8d97-c98fb837bc47"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5d4ab867-afbf-5882-b20e-b8f190d30a5e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -19188,6 +19276,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--63b8aae1-30f3-5da1-9600-f06f51763e29",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f81ac100-dd3e-5c91-a2a0-b897e9a07870",
+      "target_ref": "vulnerability--10b35fb5-8d1d-5594-8b67-126554bfd480"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--63b9569e-a3d5-574c-8647-0772b6d4c710",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -20020,6 +20119,17 @@
       "relationship_type": "uses",
       "source_ref": "report--a95a4519-830e-5aa9-af8a-3822fd126f38",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6787579d-90f3-5748-9cc9-59ea629b4a29",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f4766344-1ef9-5d8b-a1ca-886e58362655",
+      "target_ref": "vulnerability--6effb82f-2952-587c-a445-c8537e24cbef"
     },
     {
       "type": "relationship",
@@ -20966,6 +21076,17 @@
       "relationship_type": "has",
       "source_ref": "software--32cc858b-2270-55d4-89be-2c79255556f5",
       "target_ref": "vulnerability--2eec0317-4254-5a67-84c9-6eff21e01c06"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6bf31434-41ff-5363-9ae1-bcf02146c202",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a4466147-59f0-5b12-8684-763e2d967801",
+      "target_ref": "vulnerability--6effb82f-2952-587c-a445-c8537e24cbef"
     },
     {
       "type": "relationship",
@@ -22440,6 +22561,17 @@
       "relationship_type": "has",
       "source_ref": "software--bfbcef06-f2cc-5763-9dca-3e1fe2c1b73d",
       "target_ref": "vulnerability--764f0068-2033-5499-b55a-33d1bf9236fa"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--74356093-64e3-5a18-95bc-bf029297d067",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--9e94a489-1c74-5719-863a-d8f26ea045d4",
+      "target_ref": "vulnerability--6effb82f-2952-587c-a445-c8537e24cbef"
     },
     {
       "type": "relationship",
@@ -26404,6 +26536,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--8bd17609-0e82-5d01-9853-a9d0d10a932e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--bd2dc3c1-3b99-5e99-9445-401bb510f06c",
+      "target_ref": "vulnerability--6effb82f-2952-587c-a445-c8537e24cbef"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--8bd3303d-ffef-59cf-a72c-813c2c4ee472",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -30118,6 +30261,17 @@
       "relationship_type": "has",
       "source_ref": "software--a427c599-8c78-50d2-8471-87936b00f41e",
       "target_ref": "vulnerability--a8e91a6b-6053-53d7-8ea7-3e9172418ddf"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a0e498bc-bb11-5549-940b-6609685ce9a5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T00:34:45.000Z",
+      "modified": "2026-12-10T00:34:45.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--ae6b2dbb-8c28-5e68-8a18-2199b4aba8e9",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -34797,6 +34951,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--bb30eba2-c73a-575e-86ae-eb529acf6193",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T00:35:11.000Z",
+      "modified": "2026-12-10T00:35:11.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--90c80719-decb-57b4-acf9-5c5b4bd4e15f",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--bb32a71e-e600-59cc-8ef2-253800b889f1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T12:31:08.000Z",
@@ -36480,6 +36645,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c48d6f3e-004c-5007-bdfa-13f0aadad38a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2a203813-4d1b-5696-a4fb-fe777d9856ad",
+      "target_ref": "vulnerability--b7c80df9-873b-5a4f-940a-ae8c521f2b9c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c4944bd0-4476-5b6d-b635-16ae379d2817",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T01:36:36.000Z",
@@ -37411,6 +37587,17 @@
       "relationship_type": "has",
       "source_ref": "software--b8d9c156-1aff-5513-83cb-13ed6ec4804b",
       "target_ref": "vulnerability--7f06cde6-b7a8-5175-9c84-da6da51e38d4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c8e8e03d-dbec-54fa-a70c-1fd2753a5076",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a6166a75-81f0-5a72-8c72-588ef5eec247",
+      "target_ref": "vulnerability--125d124b-69f0-513b-83e1-7478833b6acc"
     },
     {
       "type": "relationship",
@@ -40077,6 +40264,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--d8c57f57-9891-5780-85d9-f271e759cfe1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a9217698-e31f-54fe-9f4b-31921cfa2ba3",
+      "target_ref": "vulnerability--2669d8f9-7fc4-545d-8cf1-b70b5a4caf0a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--d8cfb8c7-d443-55a3-a328-03c9b9edbfd8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -42387,6 +42585,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--e4024f47-3916-546c-872a-0533285267cb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--036be396-b53b-58f3-a10a-e79d1c03b684",
+      "target_ref": "vulnerability--7bd9e079-4624-51c0-8d97-c98fb837bc47"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--e42f56b1-6bda-5c09-8329-a1bf0ff9b44a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -44462,6 +44671,17 @@
       "relationship_type": "has",
       "source_ref": "software--c8a52660-16d5-5e67-8190-07167612d7d6",
       "target_ref": "vulnerability--acf9c669-2cda-5586-a59c-745a82b1b92b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ed3e449d-ed4d-5fcb-ad84-a9b103c97af3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--9982878e-4ae2-5ca5-90fc-b7ddac10db38",
+      "target_ref": "vulnerability--10b35fb5-8d1d-5594-8b67-126554bfd480"
     },
     {
       "type": "relationship",
@@ -52307,6 +52527,45 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--0f6eaa83-8c52-5707-994d-fe5924144a67",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T00:33:04.000Z",
+      "modified": "2026-12-10T00:33:04.000Z",
+      "name": "CVE-2026-0335: Improper Authorization in Idira PAM Self-Hosted Digital Vault",
+      "description": "## Overview\nCVE-2026-0335 is an improper authorization vulnerability in the Idira PAM Self-Hosted Digital Vault. The vulnerability allows an authenticated user with low privileges to capture the credentials of other users. No special configuration is required for exposure.\n\n## Impact\nSuccessful exploitation allows an authenticated user with low privileges to capture the credentials of other users.\n\n## Recommendation\n- Upgrade to 15.2.5 or later for affected 15.2.x versions.\n- Upgrade to 15.2.5 or later for affected 15.0 versions.\n- Upgrade to 14.6.10 or later for affected 14.6.x versions.\n- Upgrade to 14.2.12 or later for affected 14.2.x versions.\n- Upgrade to 14.0.13 or later for affected 14.0.x versions.\n- For unsupported versions, upgrade to a supported fixed version.\n- Restrict network access to TCP/1858 to authorized CPM and PVWA source addresses only.\n- Restrict outbound LDAP/LDAPS connections from CPM hosts to an allow-list of approved domain controllers.",
+      "published": "2026-12-10T00:33:04.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2a203813-4d1b-5696-a4fb-fe777d9856ad",
+        "vulnerability--b7c80df9-873b-5a4f-940a-ae8c521f2b9c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-idira-pam-auth-bypass-cve-2026-0335",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-idira-pam-auth-bypass-cve-2026-0335/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0335"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-idira-pam-auth-bypass-cve-2026-0335",
+      "x_craftedsignal_event_id": "brief-2026-12-10-idira-pam-auth-bypass-cve-2026-0335",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-idira-pam-auth-bypass-cve-2026-0335/",
+      "x_craftedsignal_activity_at": "2026-12-10T00:33:04.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "not_observed"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -63152,6 +63411,55 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--2fab7231-7fa9-5e9b-8808-028358929ce3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T00:35:27.000Z",
+      "modified": "2026-12-10T00:35:27.000Z",
+      "name": "Palo Alto Networks Idira PAM: Deserialization Remote Code Execution (CVE-2026-0340)",
+      "description": "## Overview\n\nPalo Alto Networks has disclosed a deserialization of untrusted data vulnerability (CVE-2026-0340) in the Idira PAM Self-Hosted Digital Vault. The vulnerability enables an authenticated user with low privileges to achieve remote code execution on the Vault server. Palo Alto Networks reports no known malicious exploitation at this time.\n\n## Impact\n\nSuccessful exploitation allows an authenticated attacker to execute arbitrary code with the privileges of the Vault server application, leading to a total loss of confidentiality, integrity, and availability for the affected system.\n\n## Recommendation\n\n- Immediately upgrade Idira PAM Self-Hosted Digital Vault to the following patched versions based on the current branch:\n - Version 15.2: Upgrade to 15.2.5 or later.\n - Version 15.0: Upgrade to 15.2.5 or later.\n - Version 14.6: Upgrade to 14.6.10 or later.\n - Version 14.2: Upgrade to 14.2.12 or later.\n - Version 14.0: Upgrade to 14.0.13 or later.\n- Users running older, unsupported versions must upgrade to a supported release.",
+      "published": "2026-12-10T00:35:27.000Z",
+      "labels": [
+        "cve-2026-0340",
+        "deserialization",
+        "idira-pam",
+        "rce"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--036be396-b53b-58f3-a10a-e79d1c03b684",
+        "software--1c46ea53-6bca-5661-a1ad-2d08eb58ca7c",
+        "software--3076c40f-2200-590d-81be-b7160d50cd02",
+        "software--30d844fe-c36c-533a-8fe7-c1fb23af0e3d",
+        "software--67e5ae9e-d1e2-5c49-8cde-9c0ebe79146b",
+        "vulnerability--7bd9e079-4624-51c0-8d97-c98fb837bc47"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-idira-pam-rce-cve-2026-0340",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-idira-pam-rce-cve-2026-0340/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0340"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-idira-pam-rce-cve-2026-0340",
+      "x_craftedsignal_event_id": "brief-2026-12-10-idira-pam-rce-cve-2026-0340",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-idira-pam-rce-cve-2026-0340/",
+      "x_craftedsignal_activity_at": "2026-12-10T00:35:27.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--2fbec1fd-2b6b-5e57-be12-3e1086940507",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:22:06.000Z",
@@ -65094,6 +65402,45 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3738bd88-5526-588c-9f9f-0446f52d5580",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T00:35:48.000Z",
+      "modified": "2026-12-10T00:35:48.000Z",
+      "name": "Idira PAM Self-Hosted: Sensitive Information Disclosure in Deployment Logs (CVE-2026-0338)",
+      "description": "## Overview\n\nCVE-2026-0338 describes a sensitive information disclosure vulnerability in the deployment automation of Idira PAM Self-Hosted Password Vault Web Access (PVWA). The vulnerability results from the insertion of sensitive information into log files during the deployment process. An attacker with local access to the server and its log files can retrieve this sensitive data. Palo Alto Networks is not aware of any active exploitation.\n\n## Impact\n\nA user with local access to the server can read sensitive information, including credentials, written to log files (e.g., Windows event logs or deployment job outputs) during the deployment process. The vendor notes that upgrading does not retroactively remove data from existing logs.\n\n## Recommendation\n\n- Inventory all instances of Idira PAM Self-Hosted PVWA to identify affected versions.\n- Upgrade PVWA to a supported fixed version: 15.2.4 (for version 15.2), 14.6.7 (for version 14.6), 14.2.9 (for version 14.2), or 14.0.11 (for version 14.0). For version 15.0 or unsupported legacy versions, upgrade to a currently supported version as specified in the advisory.\n- After upgrading, manually rotate the PVWA administrator password.\n- Delete or restrict access to all historical deployment logs and job outputs on systems where the deployment automation was used to prevent further exposure of the leaked credentials.",
+      "published": "2026-12-10T00:35:48.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a9217698-e31f-54fe-9f4b-31921cfa2ba3",
+        "vulnerability--2669d8f9-7fc4-545d-8cf1-b70b5a4caf0a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-idira-pam-cve-2026-0338",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-idira-pam-cve-2026-0338/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0338"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-idira-pam-cve-2026-0338",
+      "x_craftedsignal_event_id": "brief-2026-12-10-idira-pam-cve-2026-0338",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-idira-pam-cve-2026-0338/",
+      "x_craftedsignal_activity_at": "2026-12-10T00:35:48.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -68098,6 +68445,55 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3fe33c52-4ce3-5e94-92b9-0c45c5c411d7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T00:34:55.000Z",
+      "modified": "2026-12-10T00:34:55.000Z",
+      "name": "Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions (CVE-2026-0341)",
+      "description": "## Overview\nA vulnerability identified as an improper check for unusual or exceptional conditions (CWE-754) exists in the Idira Secrets Manager Credential Provider and Central Credential Provider. This flaw enables an application to continue retrieving credentials after an administrator has restricted its access.\n\n## Attack Chain\nThis vulnerability is categorized under CAPEC-115 (Authentication Bypass). It does not require special configuration or user interaction to be exploited. It requires low privileges and can be exploited over the network.\n\n## Impact\nSuccessful exploitation results in high impacts on confidentiality, integrity, and availability. Applications may continue to access sensitive credentials despite explicit administrative restriction.\n\n## Recommendation\nUpgrade to the following versions to remediate the vulnerability:\n- For Idira Secrets Manager 15.2.0: Upgrade to 15.2.1 or later.\n- For Idira Secrets Manager 14.2.0 through 14.2.7: Upgrade to 14.2.8 or later.\n- For all older unsupported versions: Upgrade to a supported fixed version.\nNo known workarounds exist for this issue.",
+      "published": "2026-12-10T00:34:55.000Z",
+      "labels": [
+        "access-control",
+        "vulnerability"
+      ],
+      "object_refs": [
+        "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a6166a75-81f0-5a72-8c72-588ef5eec247",
+        "software--b48b49bb-979f-5bec-bfff-cdefcca7f579",
+        "vulnerability--125d124b-69f0-513b-83e1-7478833b6acc"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-idira-secrets-manager-cve-2026-0341",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-idira-secrets-manager-cve-2026-0341/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-0341"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0341"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-idira-secrets-manager-cve-2026-0341",
+      "x_craftedsignal_event_id": "brief-2026-12-10-idira-secrets-manager-cve-2026-0341",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-idira-secrets-manager-cve-2026-0341/",
+      "x_craftedsignal_activity_at": "2026-12-10T00:34:55.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "not_observed"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -97539,6 +97935,56 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--90c80719-decb-57b4-acf9-5c5b4bd4e15f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T00:35:11.000Z",
+      "modified": "2026-12-10T00:35:11.000Z",
+      "name": "Palo Alto Networks PAN-OS: Authenticated Remote Code Execution (CVE-2026-0343)",
+      "description": "## Overview\n\nA vulnerability (CVE-2026-0343) in Palo Alto Networks PAN-OS software allows an authenticated administrator with network access to execute arbitrary code as root. The vulnerability affects PA-Series and VM-Series firewalls, as well as Panorama (virtual and M-Series) appliances. Cloud NGFW and Prisma Access are unaffected. Palo Alto Networks is not aware of any malicious exploitation in the wild.\n\n## Impact\n\nSuccessful exploitation allows an authenticated administrator to execute arbitrary code with root privileges. The security risk is highest when the management interface is exposed to the internet. \n\n## Recommendation\n\n- Immediately restrict management interface access to trusted internal IP addresses, following vendor best practice deployment guidelines.\n- Upgrade to the following versions or later to remediate the vulnerability: PAN-OS 12.2.4-h5, 12.1.11-h1, 11.2.16-h4, 11.1.16-h8, or 10.2.18-h16.\n- For customers with a Threat Prevention subscription, enable Threat ID 510058; note that this requires SSL decryption to function.\n- Review vendor release notes for specific maintenance releases if the desired version is not listed.",
+      "published": "2026-12-10T00:35:11.000Z",
+      "labels": [
+        "network",
+        "pan-os",
+        "rce",
+        "vulnerability"
+      ],
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--34ddb2b1-97fb-59fe-813f-13a10a9eb107",
+        "software--9e94a489-1c74-5719-863a-d8f26ea045d4",
+        "software--a4466147-59f0-5b12-8684-763e2d967801",
+        "software--bd2dc3c1-3b99-5e99-9445-401bb510f06c",
+        "software--f4766344-1ef9-5d8b-a1ca-886e58362655",
+        "vulnerability--6effb82f-2952-587c-a445-c8537e24cbef"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-pan-os-rce-cve-2026-0343",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-pan-os-rce-cve-2026-0343/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0343"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-pan-os-rce-cve-2026-0343",
+      "x_craftedsignal_event_id": "brief-2026-12-10-pan-os-rce-cve-2026-0343",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-pan-os-rce-cve-2026-0343/",
+      "x_craftedsignal_activity_at": "2026-12-10T00:35:11.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--91058c69-23ae-5cc5-9975-9cc051427d08",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-08T08:10:03.000Z",
@@ -108203,6 +108649,52 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.4,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ae6b2dbb-8c28-5e68-8a18-2199b4aba8e9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T00:34:45.000Z",
+      "modified": "2026-12-10T00:34:45.000Z",
+      "name": "Idira PAM Self-Hosted: Improper authorization in Digital Vault (CVE-2026-0339)",
+      "description": "## Overview\nAn improper authorization vulnerability (CWE-862) exists in the Idira PAM Self-Hosted Digital Vault component. An authenticated user with low privileges can gain elevated privileges if FIDO authentication is enabled on the Password Vault Web Access (PVWA) component. Palo Alto Networks is not aware of any active exploitation of this vulnerability.\n\n## Impact\nSuccessful exploitation allows an authenticated user with low privileges to achieve elevated authorization within the Idira PAM environment. This vulnerability affects confidentiality, integrity, and availability.\n\n## Recommendation\n- Upgrade to the following versions to remediate the vulnerability:\n - For version 15.2, upgrade to 15.2.5 or later.\n - For version 15.0, upgrade to 15.2.5 or later.\n - For version 14.6, upgrade to 14.6.10 or later.\n - For older unsupported versions, upgrade to a supported fixed version.\n- If patching is not immediately feasible, replace FIDO authentication on PVWA with another supported authentication method.\n- Restrict network access to the Digital Vault service port to only authorized PVWA server IP addresses.",
+      "published": "2026-12-10T00:34:45.000Z",
+      "labels": [
+        "cve",
+        "privilege-escalation"
+      ],
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--8006c86f-caf1-5fe2-a4f5-fd4ad4204fa4",
+        "software--9982878e-4ae2-5ca5-90fc-b7ddac10db38",
+        "software--f81ac100-dd3e-5c91-a2a0-b897e9a07870",
+        "vulnerability--10b35fb5-8d1d-5594-8b67-126554bfd480"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-idira-pam-auth-cve-2026-0339",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-idira-pam-auth-cve-2026-0339/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0339"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-idira-pam-auth-cve-2026-0339",
+      "x_craftedsignal_event_id": "brief-2026-12-10-idira-pam-auth-cve-2026-0339",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-idira-pam-auth-cve-2026-0339/",
+      "x_craftedsignal_activity_at": "2026-12-10T00:34:45.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -136612,6 +137104,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--036be396-b53b-58f3-a10a-e79d1c03b684",
+      "name": "Idira PAM Self-Hosted - Digital Vault (\u003c 15.2.5)",
+      "vendor": "Palo Alto Networks"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--0378cdfe-b2d6-5a9c-abbf-592de7c09b70",
       "name": "Vue I18n (12.0.0-alpha.4 - 12.0.0-alpha.9)",
       "vendor": "Intlify"
@@ -138047,6 +138546,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--1c46ea53-6bca-5661-a1ad-2d08eb58ca7c",
+      "name": "Idira PAM Self-Hosted - Digital Vault (\u003c 14.0.13)",
+      "vendor": "Palo Alto Networks"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--1c6ccf6d-ad14-5a1e-bd9a-cad267aae227",
       "name": "pdfminer.six (\u003c= 20260107)",
       "vendor": "pdfminer"
@@ -138856,6 +139362,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--2a203813-4d1b-5696-a4fb-fe777d9856ad",
+      "name": "Idira PAM Self-Hosted - Digital Vault",
+      "vendor": "Palo Alto Networks"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--2a5cb610-7bbc-5c5a-8b03-f891ad9aee58",
       "name": "Ghost (\u003c 6.76.0)",
       "vendor": "TryGhost"
@@ -139238,6 +139751,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--3076c40f-2200-590d-81be-b7160d50cd02",
+      "name": "Idira PAM Self-Hosted - Digital Vault (\u003c 14.2.12)",
+      "vendor": "Palo Alto Networks"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--30b31521-a4c9-5968-ae44-db02244b8ed6",
       "name": "FortiManager (\u003e= 7.6.0, \u003c= 7.6.9)",
       "vendor": "Fortinet"
@@ -139248,6 +139768,13 @@
       "id": "software--30bd1b29-016e-5b98-8525-03c2ab5fe5f8",
       "name": "MongoDB Server (9.0 before 9.0.9)",
       "vendor": "MongoDB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--30d844fe-c36c-533a-8fe7-c1fb23af0e3d",
+      "name": "Idira PAM Self-Hosted - Digital Vault (15.0)",
+      "vendor": "Palo Alto Networks"
     },
     {
       "type": "software",
@@ -139454,6 +139981,13 @@
       "id": "software--34a644e0-c456-52d5-866e-cd9bf7940509",
       "name": "Flock Safety Platform (\u003c 2026-11-03)",
       "vendor": "Flock Safety"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--34ddb2b1-97fb-59fe-813f-13a10a9eb107",
+      "name": "PAN-OS (12.2.0-12.2.4-h4)",
+      "vendor": "Palo Alto Networks"
     },
     {
       "type": "software",
@@ -142271,6 +142805,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--67e5ae9e-d1e2-5c49-8cde-9c0ebe79146b",
+      "name": "Idira PAM Self-Hosted - Digital Vault (\u003c 14.6.10)",
+      "vendor": "Palo Alto Networks"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--68003da8-44d9-5a73-a0f2-8c9b400cc76a",
       "name": "Kong Gateway",
       "vendor": "Kong"
@@ -143592,6 +144133,13 @@
       "id": "software--7fa87baa-4ea5-5119-b6f2-06f2262b933b",
       "name": "Awesome Support – WordPress HelpDesk \u0026 Support Plugin (\u003c= 6.4.2)",
       "vendor": "awesomesupport"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--8006c86f-caf1-5fe2-a4f5-fd4ad4204fa4",
+      "name": "Idira PAM Self-Hosted - Digital Vault (14.6.0 through 14.6.9)",
+      "vendor": "Palo Alto Networks"
     },
     {
       "type": "software",
@@ -145059,6 +145607,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--9982878e-4ae2-5ca5-90fc-b7ddac10db38",
+      "name": "Idira PAM Self-Hosted - Digital Vault (15.0.0)",
+      "vendor": "Palo Alto Networks"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--99837a55-ff56-549a-871b-21a6ed536253",
       "name": "Spring Cloud Gateway (\u003e= 5.0.0, \u003c 5.0.4.1)",
       "vendor": "Spring"
@@ -145375,6 +145930,13 @@
       "id": "software--9e8b1135-755b-521a-a6c1-b565a47b94ba",
       "name": "Grafana Enterprise (\u003e= 13.2.0, \u003c 13.2.7)",
       "vendor": "Grafana Labs"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--9e94a489-1c74-5719-863a-d8f26ea045d4",
+      "name": "PAN-OS (12.1.0-12.1.11)",
+      "vendor": "Palo Alto Networks"
     },
     {
       "type": "software",
@@ -145761,6 +146323,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--a4466147-59f0-5b12-8684-763e2d967801",
+      "name": "PAN-OS (11.1.0-11.1.16-h7)",
+      "vendor": "Palo Alto Networks"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--a46cc54f-214c-5393-8ebb-f6df36ac89ca",
       "name": "Sirat Demo Importer (\u003c 0.0.2)"
     },
@@ -145854,6 +146423,13 @@
       "id": "software--a5e71874-cbf9-5595-b360-301c7f7e649c",
       "name": "HS86Pro14 (E1010.667.FE)",
       "vendor": "Shenzhen Hugsun Technology"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--a6166a75-81f0-5a72-8c72-588ef5eec247",
+      "name": "Idira Secrets Manager - Central Credential Provider",
+      "vendor": "Palo Alto Networks"
     },
     {
       "type": "software",
@@ -145991,6 +146567,13 @@
       "id": "software--a8e38142-074a-542a-93e2-70f8f16a222f",
       "name": "Linux Kernel (\u003e= 6.6.160 and \u003c 6.7)",
       "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--a9217698-e31f-54fe-9f4b-31921cfa2ba3",
+      "name": "Idira PAM Self-Hosted - Password Vault Web Access (PVWA) (\u003c 15.2.4, \u003c 14.6.7, \u003c 14.2.9, \u003c 14.0.11, 15.0)",
+      "vendor": "Palo Alto Networks"
     },
     {
       "type": "software",
@@ -146668,6 +147251,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--b48b49bb-979f-5bec-bfff-cdefcca7f579",
+      "name": "Idira Secrets Manager - Credential Provider",
+      "vendor": "Palo Alto Networks"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--b49ca177-d552-5a90-9f75-6561a9974eb5",
       "name": "phonenumbers/v2 (\u003e= 2.0.0, \u003c 2.0.4)",
       "vendor": "nyaruka"
@@ -147193,6 +147783,13 @@
       "id": "software--bd015716-6322-57e5-87d7-75de10c60085",
       "name": "tar (\u003c 8.0.0)",
       "vendor": "isaacs"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--bd2dc3c1-3b99-5e99-9445-401bb510f06c",
+      "name": "PAN-OS (10.2.0-10.2.18-h15)",
+      "vendor": "Palo Alto Networks"
     },
     {
       "type": "software",
@@ -150259,6 +150856,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--f4766344-1ef9-5d8b-a1ca-886e58362655",
+      "name": "PAN-OS (11.2.0-11.2.16-h3)",
+      "vendor": "Palo Alto Networks"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--f479f07c-0648-551c-b6ca-3d4b65eb4400",
       "name": "UnionTV (R609)",
       "vendor": "TCL"
@@ -150442,6 +151046,13 @@
       "id": "software--f7e62edd-b1af-5529-a709-0bb02932ed54",
       "name": "Joinly (0.3.2 - 0.5.3)",
       "vendor": "Joinly"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--f81ac100-dd3e-5c91-a2a0-b897e9a07870",
+      "name": "Idira PAM Self-Hosted - Digital Vault (15.2.0 through 15.2.4)",
+      "vendor": "Palo Alto Networks"
     },
     {
       "type": "software",
@@ -154059,6 +154670,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--10b35fb5-8d1d-5594-8b67-126554bfd480",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-0339",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-0339",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0339"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--10cf34fa-9e57-5984-a01c-1147c9c82b32",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -154373,6 +155000,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-144364",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144364"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--125d124b-69f0-513b-83e1-7478833b6acc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-0341",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-0341",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0341"
         }
       ]
     },
@@ -158709,6 +159352,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-147588",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147588"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--2669d8f9-7fc4-545d-8cf1-b70b5a4caf0a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-0338",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-0338",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0338"
         }
       ]
     },
@@ -174843,6 +175502,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--6effb82f-2952-587c-a445-c8537e24cbef",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-0343",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-0343",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0343"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--6f06d648-b342-5945-b682-ccef521bf055",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -177685,6 +178360,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-130284",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130284"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--7bd9e079-4624-51c0-8d97-c98fb837bc47",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-0340",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-0340",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0340"
         }
       ]
     },
@@ -190773,6 +191464,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-137204",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137204"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--b7c80df9-873b-5a4f-940a-ae8c521f2b9c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-0335",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-0335",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0335"
         }
       ]
     },
