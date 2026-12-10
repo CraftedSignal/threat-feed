@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--8ae4b2f2-e531-592c-98a1-049df199d1ec",
+  "id": "bundle--dc3898df-f73b-542d-b8ff-b289228ab451",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2717,6 +2717,17 @@
       "relationship_type": "uses",
       "source_ref": "report--af7f3f65-04df-591a-8e5d-7cbc8615407b",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--04c604c7-dbe2-58ff-8a57-8e4356c672c1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2a203813-4d1b-5696-a4fb-fe777d9856ad",
+      "target_ref": "vulnerability--f3dcd505-c79c-51b6-8ccc-a3b56943955e"
     },
     {
       "type": "relationship",
@@ -28149,6 +28160,17 @@
       "relationship_type": "has",
       "source_ref": "software--2f76ede1-00bc-5db5-bcbe-46976ea3be20",
       "target_ref": "vulnerability--34a7e8a6-9385-5c8c-9726-75a69f52c5b9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--933442e2-e3be-593c-882a-70cbf20f31d1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--29d3862a-f779-5609-8c07-cddce60548ee",
+      "target_ref": "vulnerability--77234789-df5a-5539-8b8f-071e30c23d80"
     },
     {
       "type": "relationship",
@@ -71769,6 +71791,49 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--47889908-2473-5569-8845-433d3cd5cbc4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T00:35:36.000Z",
+      "modified": "2026-12-10T00:35:36.000Z",
+      "name": "Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (CVE-2026-0332)",
+      "description": "## Overview\nIdira PAM Self-Hosted Password Vault Web Access (PVWA) contains a session fixation vulnerability (CVE-2026-0332) that occurs when the application is configured to use SAML authentication. This vulnerability allows an unauthenticated attacker to impersonate a legitimate authorized user and perform actions as that user.\n\n## Attack Chain\nSuccessful exploitation requires that the PVWA be configured to use SAML authentication. An unauthenticated attacker must convince a legitimate, authorized user to click on a malicious link provided by the attacker, which then allows the attacker to impersonate the user.\n\n## Impact\nAn unauthenticated attacker can impersonate a legitimate authorized user and perform actions with that user's privileges. The vulnerability is rated as having high confidentiality, integrity, and availability impact on the product.\n\n## Recommendation\n- Upgrade to the following versions or later:\n - PVWA 15.2: Upgrade to 15.2.4 or later.\n - PVWA 14.6: Upgrade to 14.6.7 or later.\n - PVWA 14.2: Upgrade to 14.2.9 or later.\n - PVWA 14.0: Upgrade to 14.0.11 or later.\n- For PVWA 15.0: Upgrade to 15.2.4 or later.\n- For all older unsupported versions: Upgrade to a supported fixed version.\n- Mitigation: Restrict SAML authentication to the modern API assertion consumer (/PasswordVault/api/auth/saml/logon).",
+      "published": "2026-12-10T00:35:36.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--29d3862a-f779-5609-8c07-cddce60548ee",
+        "vulnerability--77234789-df5a-5539-8b8f-071e30c23d80"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-idira-pam-session-fixation-cve-2026-0332",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-idira-pam-session-fixation-cve-2026-0332/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-0332"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0332"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-idira-pam-session-fixation-cve-2026-0332",
+      "x_craftedsignal_event_id": "brief-2026-12-10-idira-pam-session-fixation-cve-2026-0332",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-idira-pam-session-fixation-cve-2026-0332/",
+      "x_craftedsignal_activity_at": "2026-12-10T00:35:36.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "not_observed"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--478a2f7d-9e0c-57dd-b19a-02a1f7d3b06e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T22:31:25.000Z",
@@ -106613,6 +106678,45 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--a6c7a87e-ec97-5d23-a695-1715c01fb6ae",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T00:33:52.000Z",
+      "modified": "2026-12-10T00:33:52.000Z",
+      "name": "Idira PAM Self-Hosted Digital Vault: Sensitive Information Disclosure (CVE-2026-0336)",
+      "description": "## Overview\nCVE-2026-0336 is a sensitive information disclosure vulnerability affecting the deployment automation of Idira PAM Self-Hosted Digital Vault. Exposure occurs only if the deployment automation was used during the installation or deployment of the product. An attacker with local access to server logs - such as Windows event logs or deployment job output - can view sensitive information.\n\n## Attack Chain\nSuccessful exploitation requires an attacker to possess local access to server logs containing information inadvertently written by the deployment automation process.\n\n## Impact\nA local user can view sensitive information exposed in server logs. The vendor classifies the impact to confidentiality as high, and notes high impact to subsequent confidentiality, integrity, and availability.\n\n## Recommendation\nUpgrade to the specified fixed versions to prevent further exposure:\n- For 15.2.0 through 15.2.5: Upgrade to 15.2.6 or later.\n- For 15.0: Upgrade to 15.2.6 or later.\n- For 14.6.0 through 14.6.10: Upgrade to 14.6.11 or 15.2.6 or later.\n- For 14.2.0 through 14.2.12: Upgrade to 14.2.13 or 15.2.6 or later.\n- For 14.0.0 through 14.0.13: Upgrade to 14.0.14 or 15.2.6 or later.\n- For all older unsupported versions: Upgrade to a supported fixed version.\n\nUpgrading does not remove sensitive data already written to logs. Post-upgrade, administrators should change the Digital Vault administrator password and delete or restrict access to logs on systems where the deployment automation was executed.",
+      "published": "2026-12-10T00:33:52.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2a203813-4d1b-5696-a4fb-fe777d9856ad",
+        "vulnerability--f3dcd505-c79c-51b6-8ccc-a3b56943955e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-idira-pam-disclosure-cve-2026-0336",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-idira-pam-disclosure-cve-2026-0336/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0336"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-idira-pam-disclosure-cve-2026-0336",
+      "x_craftedsignal_event_id": "brief-2026-12-10-idira-pam-disclosure-cve-2026-0336",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-idira-pam-disclosure-cve-2026-0336/",
+      "x_craftedsignal_activity_at": "2026-12-10T00:33:52.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "not_observed"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--a6cf0bbf-2ef1-5e09-abfe-57ccd6898b64",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T21:27:15.000Z",
@@ -140197,6 +140301,13 @@
       "spec_version": "2.1",
       "id": "software--29a20c50-7f5a-5dbe-9c2d-b805eb454831",
       "name": "EV-ClickHouse (\u003c 0.09)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--29d3862a-f779-5609-8c07-cddce60548ee",
+      "name": "Idira PAM Self-Hosted - Password Vault Web Access (PVWA)",
+      "vendor": "Palo Alto Networks"
     },
     {
       "type": "software",
@@ -178545,6 +178656,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--77234789-df5a-5539-8b8f-071e30c23d80",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-0332",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-0332",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0332"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--77312e8f-4cb8-56f9-8bd6-3c738a6f8055",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -205723,6 +205850,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-143203",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143203"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f3dcd505-c79c-51b6-8ccc-a3b56943955e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-0336",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-0336",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0336"
         }
       ]
     },
