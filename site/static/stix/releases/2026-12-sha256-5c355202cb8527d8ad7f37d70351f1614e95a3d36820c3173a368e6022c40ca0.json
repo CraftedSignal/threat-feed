@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--f3f78148-ee6b-5d10-b07a-c4f5d1c8641c",
+  "id": "bundle--25930fcc-9619-521d-8deb-6b977e910b59",
   "objects": [
     {
       "type": "attack-pattern",
@@ -7503,6 +7503,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--1b3a6ae4-a1b1-5eba-8cda-eb910246ce3c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--30f523e7-1af1-5b91-8343-31b5138af69a",
+      "target_ref": "vulnerability--8458499f-3cd2-5f20-9daf-0b94f959b543"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--1b403ebd-0fc8-576e-adaa-6363201b27a1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -12097,6 +12108,17 @@
       "relationship_type": "has",
       "source_ref": "software--aac3dc0a-fb8e-5588-ab06-c62e51ef07b4",
       "target_ref": "vulnerability--47036774-cd07-51c9-b818-535c1b1152bd"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--312dc086-bf25-5ac8-8c60-818da15dbcd2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T20:07:57.000Z",
+      "modified": "2026-12-10T20:07:57.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--9f8751c7-9db3-5158-8f01-8c21bacc709d",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -117702,6 +117724,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--9f8751c7-9db3-5158-8f01-8c21bacc709d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T20:07:57.000Z",
+      "modified": "2026-12-10T20:07:57.000Z",
+      "name": "TwinCart Create Generic File Feed for Various Marketplaces: Arbitrary PHP code execution (CVE-2026-141109)",
+      "description": "## Overview\n\nThe TwinCart Create Generic File Feed for Various Marketplaces WordPress plugin prior to version 1.0.1 does not restrict a product feed's file type to an allowed list before using it as the extension of the generated file in a publicly accessible directory.\n\n## Attack Chain\n\nAuthenticated users with the Shop Manager role or above can exploit this flaw by specifying malicious file extensions, which allows them to write and execute arbitrary PHP code on the server.\n\n## Impact\n\nSuccessful exploitation allows an authenticated attacker with 'Shop Manager' privileges or higher to achieve remote code execution on the affected WordPress server.\n\n## Recommendation\n\nUpgrade the TwinCart Create Generic File Feed for Various Marketplaces plugin to version 1.0.1 or later to resolve this vulnerability.",
+      "published": "2026-12-10T20:07:57.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--30f523e7-1af1-5b91-8343-31b5138af69a",
+        "vulnerability--8458499f-3cd2-5f20-9daf-0b94f959b543"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-twin-cart-rce-cve-2026-141109",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-twin-cart-rce-cve-2026-141109/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-141109"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141109"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-twin-cart-rce-cve-2026-141109",
+      "x_craftedsignal_event_id": "brief-2026-12-10-twin-cart-rce-cve-2026-141109",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-twin-cart-rce-cve-2026-141109/",
+      "x_craftedsignal_activity_at": "2026-12-10T20:07:57.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--9f8c0c9e-f179-5bda-bf1b-dabdef761a2b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-08T10:01:21.000Z",
@@ -159154,6 +159221,12 @@
       "id": "software--30daf644-5afb-5439-8bac-05e3c3617047",
       "name": "lwIP",
       "vendor": "lwIP project"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--30f523e7-1af1-5b91-8343-31b5138af69a",
+      "name": "TwinCart Create Generic File Feed for Various Marketplaces (\u003c 1.0.1)"
     },
     {
       "type": "software",
@@ -204254,6 +204327,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-125486",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125486"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--8458499f-3cd2-5f20-9daf-0b94f959b543",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-141109",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-141109",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141109"
         }
       ]
     },
