@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--218c0586-b6b7-5470-a2e7-3010e0482335",
+  "id": "bundle--e2d30f22-6aad-5886-9b99-c75ddbdbfa87",
   "objects": [
     {
       "type": "attack-pattern",
@@ -39593,17 +39593,6 @@
       "relationship_type": "has",
       "source_ref": "software--b969f21c-3f3b-5b78-91b3-d79d01b1a7a2",
       "target_ref": "vulnerability--085fa10b-c5bb-5b61-97ba-253b8d752898"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--441ade47-9cad-53c3-8784-c0a881f36c1c",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--c57aca26-1d7a-51a7-bede-ae92d3a33c46",
-      "target_ref": "vulnerability--7c6adb4f-b601-5ece-97b5-c5286dfd9b5a"
     },
     {
       "type": "relationship",
@@ -110877,17 +110866,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--cf79cdb8-6295-5483-832c-6c5bd78dc3f4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-10T11:53:10.000Z",
-      "modified": "2026-11-10T11:53:10.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--b5a6eeda-7ec3-51c3-bad9-8a12d3a8eb2b",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--cf79da59-5943-5199-9e73-6c5fa72896b3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -144445,6 +144423,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_epss_max": 0.01221,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -156664,7 +156643,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.02527,
+      "x_craftedsignal_epss_max": 0.0742,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -159282,7 +159261,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_epss_max": 0.01841,
+      "x_craftedsignal_epss_max": 0.04833,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -159523,6 +159502,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01383,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -171896,6 +171876,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01785,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -174581,6 +174562,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.05121,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -175498,6 +175480,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_epss_max": 0.01123,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -180215,6 +180198,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.01147,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -183102,7 +183086,8 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_kev_status": "unknown"
+      "x_craftedsignal_epss_max": 0.00785,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -194234,6 +194219,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01074,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -196171,6 +196157,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01284,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -197507,7 +197494,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
-      "x_craftedsignal_epss_max": 0.46134,
+      "x_craftedsignal_epss_max": 0.4884,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -216481,6 +216468,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01063,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -224652,7 +224640,7 @@
       },
       "x_craftedsignal_cvss_max": 3.7,
       "x_craftedsignal_epss_max": 0.00534,
-      "x_craftedsignal_kev_status": "unknown"
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -227395,7 +227383,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.00569,
+      "x_craftedsignal_epss_max": 0.01593,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -237343,6 +237331,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_epss_max": 0.01024,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -247098,46 +247087,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--74259a30-c8cf-5fd5-abc3-8b2746d2f1e4",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-10T12:15:42.000Z",
-      "modified": "2026-11-10T12:15:42.000Z",
-      "name": "SourceCodester Smart Attendance System: Authentication vulnerability (CVE-2026-125075)",
-      "description": "A vulnerability has been identified in SourceCodester Smart Attendance System with QR Code Scanner 1.0. The issue affects the getMessage function in create_admin.php within the Admin Account Creation component. Manipulation of the argument 'e' leads to missing authentication. The attack can be performed remotely, and public exploit code exists.\n",
-      "published": "2026-11-10T12:15:42.000Z",
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--c57aca26-1d7a-51a7-bede-ae92d3a33c46",
-        "vulnerability--7c6adb4f-b601-5ece-97b5-c5286dfd9b5a"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-10-smart-attendance-system-auth-bypass",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-smart-attendance-system-auth-bypass/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125075"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-10-smart-attendance-system-auth-bypass",
-      "x_craftedsignal_event_id": "brief-2026-11-10-smart-attendance-system-auth-bypass",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-smart-attendance-system-auth-bypass/",
-      "x_craftedsignal_activity_at": "2026-11-10T12:15:42.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.3,
-      "x_craftedsignal_kev_status": "false"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--743b9c6b-2907-548c-b51d-34df35b3a4dd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-14T16:14:50.000Z",
@@ -247356,6 +247305,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01471,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -257489,7 +257439,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.01151,
+      "x_craftedsignal_epss_max": 0.05164,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -273365,7 +273315,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.00569,
+      "x_craftedsignal_epss_max": 0.01593,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -278496,7 +278446,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.00901,
+      "x_craftedsignal_epss_max": 0.01027,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -281075,6 +281025,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "not_observed"
       },
+      "x_craftedsignal_epss_max": 0.21634,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -282339,6 +282290,7 @@
         "status": "not_observed"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01211,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -286847,7 +286799,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_epss_max": 0.0111,
+      "x_craftedsignal_epss_max": 0.02187,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -291080,6 +291032,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01806,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -292140,6 +292093,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.09176,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -293136,7 +293090,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.0108,
+      "x_craftedsignal_epss_max": 0.01243,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -293729,6 +293683,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01041,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -303432,6 +303387,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_epss_max": 0.01333,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -305761,6 +305717,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.01105,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -307596,7 +307553,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
-      "x_craftedsignal_epss_max": 0.2211,
+      "x_craftedsignal_epss_max": 0.24259,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -309168,7 +309125,7 @@
         "observed_at": "2026-11-20T15:20:59.000Z",
         "confidence": "high"
       },
-      "x_craftedsignal_epss_max": 0.13979,
+      "x_craftedsignal_epss_max": 0.16849,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -309672,6 +309629,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_epss_max": 0.02755,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -311390,6 +311348,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_epss_max": 0.0238,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -312421,49 +312380,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--b5a6eeda-7ec3-51c3-bad9-8a12d3a8eb2b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-10T11:53:10.000Z",
-      "modified": "2026-11-10T11:53:10.000Z",
-      "name": "Detection of SQL Injection Payloads in Web Server Access Logs",
-      "description": "## Overview\n\nThis alert documents a detection capability for identifying SQL injection attempts targeting web applications. Attackers frequently use SQLi to query database structures, extract sensitive data, or bypass authentication mechanisms by manipulating GET request parameters. The provided detection logic specifically targets common database-specific keywords and syntax observed in web server access logs, such as `UNION SELECT`, `information_schema`, and sleep-based blind SQLi payloads.\n\n## Recommendation\n\n* Deploy the Sigma rule below to the SIEM or Log Management system to identify potential SQL injection attempts.\n* Monitor high-frequency triggers of this rule to distinguish between actual exploitation attempts and legitimate application behavior, such as search functionality or internal vulnerability scanners.\n* Integrate additional context, such as User-Agent headers, to differentiate between automated scanning tools and user-initiated browser requests.\n",
-      "published": "2026-11-10T11:53:10.000Z",
-      "labels": [
-        "sql-injection",
-        "web-application-attack",
-        "webserver"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-10-sql-injection-uri",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-sql-injection-uri/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/SigmaHQ/sigma/blob/main/rules/web/webserver_generic/web_sql_injection_in_access_logs.yml"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-10-sql-injection-uri",
-      "x_craftedsignal_event_id": "brief-2026-11-10-sql-injection-uri",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-sql-injection-uri/",
-      "x_craftedsignal_activity_at": "2026-11-10T11:53:10.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--b5c426d4-0789-503b-9059-3ea187a76958",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-25T20:41:49.000Z",
@@ -312529,7 +312445,7 @@
         "confidence": "medium"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.21548,
+      "x_craftedsignal_epss_max": 0.50443,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -320282,6 +320198,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01019,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -334777,6 +334694,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.02507,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -347373,6 +347291,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.01427,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -347674,7 +347593,8 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "not_observed"
       },
-      "x_craftedsignal_kev_status": "unknown"
+      "x_craftedsignal_epss_max": 0.01556,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -350570,6 +350490,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.6,
+      "x_craftedsignal_epss_max": 0.011,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -353510,6 +353431,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01446,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -358319,6 +358241,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.01597,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -361455,6 +361378,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_epss_max": 0.03511,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -375630,7 +375554,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.0108,
+      "x_craftedsignal_epss_max": 0.01243,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -375916,6 +375840,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01476,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -381464,7 +381389,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.04036,
+      "x_craftedsignal_epss_max": 0.09728,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -417143,13 +417068,6 @@
       "id": "software--c578e4e2-1388-5cc3-9a94-0a4914afca45",
       "name": "MemberPress Discord Addon (\u003c= 1.1.5)",
       "vendor": "expresstechsoftware"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--c57aca26-1d7a-51a7-bede-ae92d3a33c46",
-      "name": "Smart Attendance System with QR Code Scanner (1.0)",
-      "vendor": "SourceCodester"
     },
     {
       "type": "software",
@@ -480700,22 +480618,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-134473",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134473"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--7c6adb4f-b601-5ece-97b5-c5286dfd9b5a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-125075",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-125075",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125075"
         }
       ]
     },
