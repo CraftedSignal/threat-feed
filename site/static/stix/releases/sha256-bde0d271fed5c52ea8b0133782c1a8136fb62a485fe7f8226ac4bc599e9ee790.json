@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--6fa8b745-1ac2-5fd2-bbdf-e98c47157478",
+  "id": "bundle--8ecb2f5e-868b-51e1-a5fd-6e65054d42c3",
   "objects": [
     {
       "type": "attack-pattern",
@@ -4240,6 +4240,17 @@
       "pattern": "[ipv4-addr:value = '204.194.55.189']",
       "pattern_type": "stix",
       "valid_from": "2026-12-08T15:28:07.000Z"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--00011e9a-4b5b-5315-9c22-762647859fc7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3af32c06-a738-55e0-9f0a-2a191152125c",
+      "target_ref": "vulnerability--5bf4cd43-f0ee-5a8b-b521-df92d03def93"
     },
     {
       "type": "relationship",
@@ -8534,6 +8545,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--081f722d-f626-5d8a-891f-c7a31c224687",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:32:30.000Z",
+      "modified": "2026-12-10T17:32:30.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--a1258922-be31-538b-8132-e55e229f8171",
+      "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--08205d00-012f-5731-a066-e540af90af82",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -9982,6 +10004,17 @@
       "relationship_type": "uses",
       "source_ref": "report--d81d62ac-88f5-53cb-8bc0-fbcd841bc0c2",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0acc3698-7695-5a25-8f4b-d23dc355de83",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--78536646-0c0e-5fd1-83c7-beadc0823958",
+      "target_ref": "vulnerability--3322ae59-3a79-5a28-b4c3-6e7beb9a5265"
     },
     {
       "type": "relationship",
@@ -11665,6 +11698,17 @@
       "relationship_type": "uses",
       "source_ref": "report--a7820b98-4425-5343-acb3-3c513ddefc99",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0e0df0c2-ed7a-5f4a-91fe-2d7107f72e3b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:34:35.000Z",
+      "modified": "2026-12-10T17:34:35.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--63986d6a-b5ad-578d-ae0e-f0b1d94c3d57",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -13935,6 +13979,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--12340c0c-a905-5268-8f84-4b7d09c2047a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--78536646-0c0e-5fd1-83c7-beadc0823958",
+      "target_ref": "vulnerability--ac324b06-bff4-504b-a875-307ac1502f44"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--12364197-5e7b-5718-99d8-0f4314e4b9f9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -14239,6 +14294,17 @@
       "relationship_type": "has",
       "source_ref": "software--ad24d812-9519-5e99-9a0d-86ac5de3d796",
       "target_ref": "vulnerability--0b31492c-3190-5ee6-bb40-e6c4f5a69219"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--12c2d0cf-c891-5849-9330-cecaf923123e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--09f352c1-7667-5a68-add3-29c54f059c6f",
+      "target_ref": "vulnerability--36f5bdfd-b049-5e2c-85df-8f267016014a"
     },
     {
       "type": "relationship",
@@ -18452,6 +18518,17 @@
       "relationship_type": "has",
       "source_ref": "software--fcc1d07f-1ffb-56f8-ac2a-158718a977d2",
       "target_ref": "vulnerability--3c7c0a7a-897a-550f-9b4b-1f1a68ebe09a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1b4c0292-d06c-5bfc-955a-c31770d8cdf8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:33:31.000Z",
+      "modified": "2026-12-10T17:33:31.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--45bf359c-85dc-5f94-86d6-566e6aad6814",
+      "target_ref": "attack-pattern--7a7d3073-08a0-5675-9ad3-ea6b2fbac8d9"
     },
     {
       "type": "relationship",
@@ -26695,6 +26772,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--2af171bb-3c2c-5f4f-9b21-20cad6b55d11",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:34:42.000Z",
+      "modified": "2026-12-10T17:34:42.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--837729fa-56e0-55dd-bcfe-08d56ad85a3a",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--2af18c1f-47dd-5fa5-857b-3e0fc8feee59",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -29423,6 +29511,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--30664ed5-9668-5ccf-89ea-bd789f30c38e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--78536646-0c0e-5fd1-83c7-beadc0823958",
+      "target_ref": "vulnerability--6bf969c1-4b86-5990-af9a-6cdf137184fe"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--306ab10a-202f-57b7-9a0c-59c6e84fadb5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-18T20:33:46.000Z",
@@ -29694,6 +29793,17 @@
       "relationship_type": "has",
       "source_ref": "software--7d03cfba-c64d-50db-8ed0-a6662fc3c336",
       "target_ref": "vulnerability--b7a0bd5d-3591-58df-9826-537206c17a16"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--30ecbddf-4904-583d-bdf8-18be8824b8e6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--78536646-0c0e-5fd1-83c7-beadc0823958",
+      "target_ref": "vulnerability--e1cda0ab-b936-5ddf-8eeb-ccf7d5bf4eb7"
     },
     {
       "type": "relationship",
@@ -30706,6 +30816,17 @@
       "relationship_type": "has",
       "source_ref": "software--89745274-df60-54ae-b5c1-78851bd4a176",
       "target_ref": "vulnerability--656f3c60-3a76-5732-8782-53767aba3dab"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--332d0894-fcbe-5357-9b54-4c7c65ad054a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:33:20.000Z",
+      "modified": "2026-12-10T17:33:20.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--370d8d8c-4cf0-5f04-af12-54a8504cdcad",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -32378,6 +32499,17 @@
       "relationship_type": "has",
       "source_ref": "software--7660f12a-e293-52ff-878f-fba1821eb42d",
       "target_ref": "vulnerability--cc09d636-17f0-5173-a3db-42655ca9b28e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--369af6c1-e29e-56b0-a06f-32707e52c809",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b8eb854b-791f-58ac-b9de-5dcad174f574",
+      "target_ref": "vulnerability--faaeb299-c8ba-568d-b6a6-d45b2d3df8c1"
     },
     {
       "type": "relationship",
@@ -36584,6 +36716,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3f2a3e27-d1e5-5abd-a37b-30b9f2489a3b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--906419f8-4cb5-5859-992a-c3764fad2ef6",
+      "target_ref": "vulnerability--eb12cb4a-2a3b-5815-890d-3915a71cb77a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--3f34c810-b19b-5202-b9cd-a214c72eeece",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -36690,6 +36833,17 @@
       "relationship_type": "has",
       "source_ref": "software--8ca64755-b429-5820-8f8b-6f53f9e70f78",
       "target_ref": "vulnerability--39e7ed52-a860-5c03-9bf9-cb5558243371"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3f78c75d-0de7-5514-b618-e673c872d084",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c058724c-36c5-5753-9572-f99eec8cf85f",
+      "target_ref": "vulnerability--4defedd6-3c0a-5c41-a00c-8de4374d110c"
     },
     {
       "type": "relationship",
@@ -37904,6 +38058,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--420636cf-b638-5b4d-9c1c-bd20a169d387",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--78536646-0c0e-5fd1-83c7-beadc0823958",
+      "target_ref": "vulnerability--ef7a5dd2-f1bf-512e-b9a3-347e8dd9d6ee"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--42086dce-9acf-5714-867c-a0ee16ff3595",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -38868,6 +39033,17 @@
       "relationship_type": "uses",
       "source_ref": "report--8f21a6dc-1f82-599b-8127-2fda15070cfe",
       "target_ref": "attack-pattern--bdac887a-047f-51cd-ac19-b994a6bdb903"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--43da1c2c-c465-5820-ac7e-cb20ae1fc0ff",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:35:37.000Z",
+      "modified": "2026-12-10T17:35:37.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--4b11dc29-636b-5dca-b9f6-c88248ef01b8",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -42315,6 +42491,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--4b3777e6-ea9b-52e7-8ac1-e62056ff8d01",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c058724c-36c5-5753-9572-f99eec8cf85f",
+      "target_ref": "vulnerability--d88499f2-5fd9-55a9-aca9-a2ebd0413153"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--4b3dd68e-95b8-5a0a-a410-745e8079b410",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T00:32:44.000Z",
@@ -43510,6 +43697,17 @@
       "relationship_type": "has",
       "source_ref": "software--b88ed930-c64e-58c0-9b0d-e49e46c25c77",
       "target_ref": "vulnerability--091aa920-0a43-5940-92ce-4576a868141b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4da5ca83-0002-5c23-8017-f3255813078a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:33:39.000Z",
+      "modified": "2026-12-10T17:33:39.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e1f9d906-945b-5bce-a3b5-0308dc5aa940",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -45978,6 +46176,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--528f001f-4025-506b-a6be-26cdbf2c0ad7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:35:30.000Z",
+      "modified": "2026-12-10T17:35:30.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--eb45c782-ab5e-593e-9eb8-9caee122ab0d",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5291cb56-a0aa-5c91-8df9-5cbc001e6c98",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -46869,6 +47078,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--543079b2-479b-5c75-8124-91a2bec2c5a4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b8eb854b-791f-58ac-b9de-5dcad174f574",
+      "target_ref": "vulnerability--d88499f2-5fd9-55a9-aca9-a2ebd0413153"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5433a1e4-d041-5f6a-bb6c-a2409c3df402",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -46931,6 +47151,17 @@
       "relationship_type": "has",
       "source_ref": "software--bc58bdea-f12b-57dd-9927-c2294437e674",
       "target_ref": "vulnerability--d28793b0-3d41-5791-8cd2-cc0cbb494be7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--54527208-b0d1-57f0-906d-96e395d2f414",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:33:08.000Z",
+      "modified": "2026-12-10T17:33:08.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--8731d83a-f842-575e-a702-ee3372439fca",
+      "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
     },
     {
       "type": "relationship",
@@ -50180,6 +50411,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--5a766ba3-9e36-526c-a168-a7a594e32ee7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--78536646-0c0e-5fd1-83c7-beadc0823958",
+      "target_ref": "vulnerability--86f00add-83d7-58d7-a0f4-6814764f66b4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5a768783-43e9-51b4-b23e-799390750928",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -52303,6 +52545,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--5f24fbb0-0493-5e76-aaee-2b77ba5eca75",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c3a44330-5232-5f92-9085-3468aa534620",
+      "target_ref": "vulnerability--de02b974-a013-511b-9299-efdb83eb6b17"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5f2d57f2-189c-5870-8fc7-c1482db27276",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -52981,6 +53234,17 @@
       "relationship_type": "has",
       "source_ref": "software--deee4ec7-404c-58ce-b7d7-39607623eaf5",
       "target_ref": "vulnerability--f963780a-225f-540b-8a33-3a53aad7a62c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--608a983c-bbc8-5600-b741-3744f0794a90",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--78536646-0c0e-5fd1-83c7-beadc0823958",
+      "target_ref": "vulnerability--53188d86-832c-5e13-af65-fd4b5417b913"
     },
     {
       "type": "relationship",
@@ -56329,6 +56593,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--673b2cf4-e68d-5bd3-b892-d99f15c24ad5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:33:55.000Z",
+      "modified": "2026-12-10T17:33:55.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--f65858cf-0054-50d9-8db8-e739c931fb50",
+      "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--673be273-198c-5dd6-89ce-3c31a2511912",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-19T08:41:25.000Z",
@@ -56842,6 +57117,17 @@
       "relationship_type": "has",
       "source_ref": "software--bf19a92d-2cbe-50be-a27c-8fe872891623",
       "target_ref": "vulnerability--1d89753e-e81b-5acc-bdad-950d61f24c63"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--681df730-884c-50ea-8161-81630c1ef6f6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:32:40.000Z",
+      "modified": "2026-12-10T17:32:40.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--0548de1f-82d4-50c6-8e14-80ab8015b64f",
+      "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
     },
     {
       "type": "relationship",
@@ -58228,6 +58514,17 @@
       "relationship_type": "has",
       "source_ref": "software--f2f1a87f-0ae9-56a6-98be-e81b46f25706",
       "target_ref": "vulnerability--7e9bc3dc-33fb-5f1e-b140-8ac4f17d1f3b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6a9d4ab2-db86-5d2e-b5c2-57a461cc0ca6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:32:21.000Z",
+      "modified": "2026-12-10T17:32:21.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--92943f7a-1818-5267-9cc4-fba23d2f6e18",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -62676,6 +62973,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--73192eeb-552b-5799-b1f9-6968e01c12c0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b8eb854b-791f-58ac-b9de-5dcad174f574",
+      "target_ref": "vulnerability--16850eff-5acc-58fc-a438-87c1542f43cc"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--73195103-9c11-5fef-9c09-edb443f88e5e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -67083,6 +67391,17 @@
       "relationship_type": "has",
       "source_ref": "software--8a8d34a4-f97e-59e5-abc9-1681679652e3",
       "target_ref": "vulnerability--907d0b2e-c68a-5452-8428-a381d7039beb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7b947464-e96d-5c6f-be03-96527f266dd9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--09f352c1-7667-5a68-add3-29c54f059c6f",
+      "target_ref": "vulnerability--16850eff-5acc-58fc-a438-87c1542f43cc"
     },
     {
       "type": "relationship",
@@ -72906,6 +73225,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--87881026-8275-527a-a453-63403fcec670",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:34:22.000Z",
+      "modified": "2026-12-10T17:34:22.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--c6824d33-38e1-51c1-9f62-b95b082997e8",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--87939b2f-20ff-5f51-bbeb-dbde7d4f946c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -74215,6 +74545,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--8a641b62-3b6c-57f7-abf2-4666414def93",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:34:54.000Z",
+      "modified": "2026-12-10T17:34:54.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--ac7dfb23-2d27-5472-b72d-206ecfbe6e64",
+      "target_ref": "attack-pattern--67193ec2-dec7-586e-a385-cc0f1baa8526"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--8a672fac-1600-54d0-b11a-193aa86d2e43",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -74233,6 +74574,17 @@
       "relationship_type": "has",
       "source_ref": "software--888eae59-6483-53c2-858b-c677d2df15b3",
       "target_ref": "vulnerability--c7abb0e3-fccc-563c-8c18-f3a9cba7ba42"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8a710865-ea26-5f16-819e-5468eef31a78",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:34:15.000Z",
+      "modified": "2026-12-10T17:34:15.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--78d2c148-94fd-5820-afe9-c96b46eeaf39",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -74299,6 +74651,17 @@
       "relationship_type": "has",
       "source_ref": "software--753bf8c2-3bf8-5978-83f5-9a31765676eb",
       "target_ref": "vulnerability--ae5636fa-af6b-51fb-b2dd-deff50220da5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8a949aae-031c-5169-911a-b9deeef89cb7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:32:50.000Z",
+      "modified": "2026-12-10T17:32:50.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--41b446a5-c4d8-5a12-98ea-e449c6fe93ff",
+      "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
     },
     {
       "type": "relationship",
@@ -85864,6 +86227,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a16ef3fa-fe9f-5cdc-a2f2-a4805c51ef32",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0461f2cf-3839-554e-9c1f-20c90830dd85",
+      "target_ref": "vulnerability--b8d916c4-a54b-5d22-8019-023ec12fbcb3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a17483ea-6142-5d7c-9749-8ddc376105af",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -87976,6 +88350,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a55c7ec0-29ce-57ff-a9b4-695ea1971102",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:33:39.000Z",
+      "modified": "2026-12-10T17:33:39.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e1f9d906-945b-5bce-a3b5-0308dc5aa940",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a55e1285-04d3-5d71-b8cd-cc85777f4739",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T11:51:24.000Z",
@@ -89076,6 +89461,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a77e2f4c-cdc3-51aa-8a19-740e4d3c2572",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:35:37.000Z",
+      "modified": "2026-12-10T17:35:37.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--4b11dc29-636b-5dca-b9f6-c88248ef01b8",
+      "target_ref": "attack-pattern--7b7b0568-13d6-5df6-8bef-c0b3fffae460"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a77f016f-c0ab-53aa-ab83-dc9c7cf07d7d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -90084,6 +90480,17 @@
       "relationship_type": "has",
       "source_ref": "software--cb30232b-406b-555d-ad9c-db6fb90657c1",
       "target_ref": "vulnerability--e0beb42e-57f3-54d0-a1e2-7742d759a457"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a9c4b3a1-10c6-545f-a501-7c682ddfa607",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--78536646-0c0e-5fd1-83c7-beadc0823958",
+      "target_ref": "vulnerability--416ce66a-a26f-5c37-a2b7-21100af39def"
     },
     {
       "type": "relationship",
@@ -94730,6 +95137,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--b2cd1d56-a3ac-5454-9c14-64f1cc2a7c6a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c058724c-36c5-5753-9572-f99eec8cf85f",
+      "target_ref": "vulnerability--faaeb299-c8ba-568d-b6a6-d45b2d3df8c1"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--b2cdaff9-afee-522b-9ff1-2bd0ec42aaf4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -95122,6 +95540,17 @@
       "relationship_type": "uses",
       "source_ref": "report--abac9346-29fd-58f5-b1bc-b56ddfd42d56",
       "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b359bb6c-f76c-56dc-9558-0433b04300ec",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--09f352c1-7667-5a68-add3-29c54f059c6f",
+      "target_ref": "vulnerability--a645c070-a5a4-5ff6-8827-3fa2ea4107ab"
     },
     {
       "type": "relationship",
@@ -95881,6 +96310,17 @@
       "relationship_type": "uses",
       "source_ref": "report--d55c4adf-4025-5642-b1fa-0497e9f97fb5",
       "target_ref": "indicator--1b50174d-4817-5879-987b-115cd40549ed"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b49745d0-a015-52c7-af13-ec785dbeaac7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--09f352c1-7667-5a68-add3-29c54f059c6f",
+      "target_ref": "vulnerability--d88499f2-5fd9-55a9-aca9-a2ebd0413153"
     },
     {
       "type": "relationship",
@@ -97234,6 +97674,17 @@
       "relationship_type": "has",
       "source_ref": "software--65672740-35a3-51de-afa6-673fec8f48b6",
       "target_ref": "vulnerability--10513a2a-3065-506f-82d5-eeba5beea5d4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b79ff9d4-7ab9-5472-8629-616866ececd1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:33:48.000Z",
+      "modified": "2026-12-10T17:33:48.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--8e6d417b-36e4-5509-bcbb-d8cd8ed2f9e0",
+      "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
     },
     {
       "type": "relationship",
@@ -100285,6 +100736,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--bd81b32e-4bf1-567b-aa7f-22e8a2c42355",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--78536646-0c0e-5fd1-83c7-beadc0823958",
+      "target_ref": "vulnerability--f1ed6aa7-32ab-5df2-b6b1-24d144a0e5fe"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--bd86ef8c-d705-5395-9e8d-957f448ef56e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-19T18:43:12.000Z",
@@ -100897,6 +101359,17 @@
       "relationship_type": "uses",
       "source_ref": "report--2c71db1d-0d05-51fc-96fa-c54441a62032",
       "target_ref": "attack-pattern--da9f21b3-a4eb-5207-a56d-5c817f7f9765"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--beb1b768-970a-55ab-9b3c-e409507dc50f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c3a44330-5232-5f92-9085-3468aa534620",
+      "target_ref": "vulnerability--c718c777-8854-550c-9c83-69e9a3594eb0"
     },
     {
       "type": "relationship",
@@ -103046,6 +103519,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c25a2260-2f58-5b7a-91b2-13c3dd65f56e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:33:14.000Z",
+      "modified": "2026-12-10T17:33:14.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--994de906-4479-535a-8f9d-a88f71bc7e70",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c2610dc4-245a-57d2-bc16-56870f53d4a8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -103405,6 +103889,17 @@
       "relationship_type": "uses",
       "source_ref": "report--e9f4e417-951e-50dd-95c0-d751fb32a329",
       "target_ref": "attack-pattern--5ef49edb-94d7-5032-9ce1-22d917ae63a7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c31655e7-1754-55aa-b6a7-ec9f993c5fb4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c058724c-36c5-5753-9572-f99eec8cf85f",
+      "target_ref": "vulnerability--36f5bdfd-b049-5e2c-85df-8f267016014a"
     },
     {
       "type": "relationship",
@@ -105598,6 +106093,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c7b26220-85d4-5531-8c26-1f33f92810b5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b8eb854b-791f-58ac-b9de-5dcad174f574",
+      "target_ref": "vulnerability--4defedd6-3c0a-5c41-a00c-8de4374d110c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c7b7a703-b4cd-5d1a-b3ac-0f4e3db59ef5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T18:03:54.000Z",
@@ -107101,6 +107607,17 @@
       "relationship_type": "uses",
       "source_ref": "report--df1a989f-a9e2-506a-ab54-37af5b6ceb15",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ca86a975-3e93-5dde-a4d5-6a649006a634",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b8eb854b-791f-58ac-b9de-5dcad174f574",
+      "target_ref": "vulnerability--a645c070-a5a4-5ff6-8827-3fa2ea4107ab"
     },
     {
       "type": "relationship",
@@ -121262,6 +121779,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--e64bea47-3330-5377-af37-a8ac40c9e779",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b8eb854b-791f-58ac-b9de-5dcad174f574",
+      "target_ref": "vulnerability--36f5bdfd-b049-5e2c-85df-8f267016014a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--e64c347d-c0b8-59ec-9c56-93262839dcf8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -122897,6 +123425,17 @@
       "relationship_type": "uses",
       "source_ref": "report--6d364ff1-4e01-52af-8624-ecd0b83728a3",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e9281b16-0e42-5faf-a648-c672b65fa62a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--09f352c1-7667-5a68-add3-29c54f059c6f",
+      "target_ref": "vulnerability--faaeb299-c8ba-568d-b6a6-d45b2d3df8c1"
     },
     {
       "type": "relationship",
@@ -127983,6 +128522,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--f29bdfce-cad0-525f-a34a-3c27e9cf1aa9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:32:30.000Z",
+      "modified": "2026-12-10T17:32:30.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--a1258922-be31-538b-8132-e55e229f8171",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--f29ccd73-1cc1-5a23-8c21-d0734e26c568",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -128903,6 +129453,17 @@
       "relationship_type": "has",
       "source_ref": "software--ef3479f5-776f-56dd-a8d6-7168ac852920",
       "target_ref": "vulnerability--86795de8-e6f5-5313-91ef-d79c12badc6c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f425de5b-cf2c-52c8-a8ef-78363616108c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c058724c-36c5-5753-9572-f99eec8cf85f",
+      "target_ref": "vulnerability--a645c070-a5a4-5ff6-8827-3fa2ea4107ab"
     },
     {
       "type": "relationship",
@@ -131195,6 +131756,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--f873f504-8514-577f-8dd6-8675cb115270",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c058724c-36c5-5753-9572-f99eec8cf85f",
+      "target_ref": "vulnerability--16850eff-5acc-58fc-a438-87c1542f43cc"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--f87467c4-7f5d-57cf-9632-dc49d9e37227",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -132621,6 +133193,17 @@
       "relationship_type": "uses",
       "source_ref": "report--c1b6cae3-e367-57ef-9f6b-2b91a90d8d44",
       "target_ref": "attack-pattern--6321d9e8-1495-5cee-9dc7-66574584ff1b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--fb491073-ae7e-5fd8-bcb9-00ea5dde0d5a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--09f352c1-7667-5a68-add3-29c54f059c6f",
+      "target_ref": "vulnerability--4defedd6-3c0a-5c41-a00c-8de4374d110c"
     },
     {
       "type": "relationship",
@@ -134326,6 +134909,17 @@
       "relationship_type": "uses",
       "source_ref": "report--cc7bf7f4-263e-5806-9e7b-093bda4084e4",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ff526ea2-7f5d-5219-a8f4-f9582985f9f4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--78536646-0c0e-5fd1-83c7-beadc0823958",
+      "target_ref": "vulnerability--4d4423f3-861b-5f03-8ecb-70d2abf75267"
     },
     {
       "type": "relationship",
@@ -139346,6 +139940,53 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--0548de1f-82d4-50c6-8e14-80ab8015b64f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:32:40.000Z",
+      "modified": "2026-12-10T17:32:40.000Z",
+      "name": "InHand Networks Routers: OS command injection in serial number handling (CVE-2026-142351)",
+      "description": "## Overview\nInHand Networks IR302 (prior to 3.5.120), IR305 (prior to 1.0.130), and IR315 (prior to 1.0.130) contain an OS command injection vulnerability within the device's serial number handling function. An authenticated attacker with configuration privileges can exploit this to achieve arbitrary command execution with root privileges.\n\n## Impact\nSuccessful exploitation allows an authenticated attacker to execute arbitrary system commands with root privileges. The vulnerability exists in the `wifi.cgi` script, which insecurely concatenates a user-supplied serial number into an unquoted file name passed to a `system()` call.\n\n## Recommendation\nUpgrade InHand Networks firmware to the following versions or later:\n- IR302: 3.5.120\n- IR305: 1.0.130\n- IR315: 1.0.130",
+      "published": "2026-12-10T17:32:40.000Z",
+      "object_refs": [
+        "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--09f352c1-7667-5a68-add3-29c54f059c6f",
+        "software--b8eb854b-791f-58ac-b9de-5dcad174f574",
+        "software--c058724c-36c5-5753-9572-f99eec8cf85f",
+        "vulnerability--a645c070-a5a4-5ff6-8827-3fa2ea4107ab"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-inhand-networks-os-command-injection-cve-2026-142351",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-networks-os-command-injection-cve-2026-142351/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142351"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142351"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-inhand-networks-os-command-injection-cve-2026-142351",
+      "x_craftedsignal_event_id": "brief-2026-12-10-inhand-networks-os-command-injection-cve-2026-142351",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-networks-os-command-injection-cve-2026-142351/",
+      "x_craftedsignal_activity_at": "2026-12-10T17:32:40.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--0570281d-4c4b-5544-bb87-be4b2571f1da",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-14T02:52:59.000Z",
@@ -140008,6 +140649,49 @@
       "x_craftedsignal_revision": 1,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-cve-2026-77685/",
       "x_craftedsignal_activity_at": "2026-11-15T13:50:32.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--063f6a8c-70cd-506b-aa14-c3039695b545",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:35:12.000Z",
+      "modified": "2026-12-10T17:35:12.000Z",
+      "name": "HaschekSolutions PictShare: IP spoofing and security bypass (CVE-2026-149399)",
+      "description": "## Overview\nPictShare versions before 3.8.0 contain a use of less trusted source vulnerability in the getUserIP() function. The application trusts client-supplied CF-Connecting-IP, X-Forwarded-For, or Client-IP headers without verifying the request originated from a trusted proxy.\n\n## Impact\nUnauthenticated attackers can spoof these headers to bypass MASTER_DELETE_IP and ALLOWED_SUBNET security checks. This allows for the deletion of any uploaded file without the required delete code, or the uploading of files to restricted instances.\n\n## Recommendation\nUpgrade to version 3.8.0 or later to remediate this vulnerability.",
+      "published": "2026-12-10T17:35:12.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0461f2cf-3839-554e-9c1f-20c90830dd85",
+        "vulnerability--b8d916c4-a54b-5d22-8019-023ec12fbcb3"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-pictshare-ip-spoofing-cve-2026-149399",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-pictshare-ip-spoofing-cve-2026-149399/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-149399"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149399"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-pictshare-ip-spoofing-cve-2026-149399",
+      "x_craftedsignal_event_id": "brief-2026-12-10-pictshare-ip-spoofing-cve-2026-149399",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-pictshare-ip-spoofing-cve-2026-149399/",
+      "x_craftedsignal_activity_at": "2026-12-10T17:35:12.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -185657,6 +186341,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--370d8d8c-4cf0-5f04-af12-54a8504cdcad",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:33:20.000Z",
+      "modified": "2026-12-10T17:33:20.000Z",
+      "name": "InHand Networks ER805 OS Command Injection (CVE-2026-142357)",
+      "description": "## Overview\nInHand Networks ER805 devices running firmware versions earlier than 2.0.30 contain an OS command injection vulnerability in the DDNS configuration function. This allows authenticated attackers to execute arbitrary commands with root privileges. \n\n## Attack Chain\nAn authenticated attacker can embed a newline character and an Inadyn checkip-command directive within the DDNS hostname field. This malicious input is written directly to /etc/inadyn.conf by the device agent. Subsequent processing by the Inadyn agent causes the injected command to be executed via popen() as root.\n\n## Impact\nSuccessful exploitation allows an authenticated attacker to achieve arbitrary command execution on the affected device with root-level privileges.\n\n## Recommendation\nUpgrade to firmware version 2.0.30 or later to remediate this vulnerability.",
+      "published": "2026-12-10T17:33:20.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--78536646-0c0e-5fd1-83c7-beadc0823958",
+        "vulnerability--53188d86-832c-5e13-af65-fd4b5417b913"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-inhand-er805-cmd-injection-cve-2026-142357",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-er805-cmd-injection-cve-2026-142357/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142357"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142357"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-inhand-er805-cmd-injection-cve-2026-142357",
+      "x_craftedsignal_event_id": "brief-2026-12-10-inhand-er805-cmd-injection-cve-2026-142357",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-er805-cmd-injection-cve-2026-142357/",
+      "x_craftedsignal_activity_at": "2026-12-10T17:33:20.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--371a44fa-79b7-5e96-b889-139fbb444ac7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T15:28:57.000Z",
@@ -197037,6 +197766,53 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--41b446a5-c4d8-5a12-98ea-e449c6fe93ff",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:32:50.000Z",
+      "modified": "2026-12-10T17:32:50.000Z",
+      "name": "InHand Networks Industrial Routers OS command injection (CVE-2026-142352)",
+      "description": "## Overview\nInHand Networks IR302 (prior to 3.5.120), IR305 (prior to 1.0.130), and IR315 (prior to 1.0.130) contain an OS command injection vulnerability within the WDS configuration function. Authenticated attackers with configuration privileges can exploit this by placing $() command substitution strings into the WDS SSID field. This input is then inserted into an iwpriv command, which is passed to the system() function when the Wi-Fi service restarts, resulting in execution of arbitrary commands with root privileges.\n\n## Impact\nSuccessful exploitation allows an authenticated attacker with configuration access to execute arbitrary code on the affected device with root-level privileges.\n\n## Recommendation\n- Upgrade InHand Networks IR302 to version 3.5.120 or later.\n- Upgrade InHand Networks IR305 to version 1.0.130 or later.\n- Upgrade InHand Networks IR315 to version 1.0.130 or later.\n- Restrict administrative and configuration access to authorized personnel only to mitigate the risk of authenticated exploitation.",
+      "published": "2026-12-10T17:32:50.000Z",
+      "object_refs": [
+        "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--09f352c1-7667-5a68-add3-29c54f059c6f",
+        "software--b8eb854b-791f-58ac-b9de-5dcad174f574",
+        "software--c058724c-36c5-5753-9572-f99eec8cf85f",
+        "vulnerability--faaeb299-c8ba-568d-b6a6-d45b2d3df8c1"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-inhand-networks-os-command-injection-cve-2026-142352",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-networks-os-command-injection-cve-2026-142352/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142352"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142352"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-inhand-networks-os-command-injection-cve-2026-142352",
+      "x_craftedsignal_event_id": "brief-2026-12-10-inhand-networks-os-command-injection-cve-2026-142352",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-networks-os-command-injection-cve-2026-142352/",
+      "x_craftedsignal_activity_at": "2026-12-10T17:32:50.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--41c4e564-d0c2-5659-a588-123b89f980a9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T14:46:06.000Z",
@@ -201564,6 +202340,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--45bf359c-85dc-5f94-86d6-566e6aad6814",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:33:31.000Z",
+      "modified": "2026-12-10T17:33:31.000Z",
+      "name": "InHand Networks ER805: OS command injection in L2TP VPN (CVE-2026-142358)",
+      "description": "## Overview\n\nInHand Networks ER805 devices before version 2.0.30 contain an OS command injection vulnerability within the L2TP VPN functionality. An authenticated attacker can exploit this by embedding a newline character in the L2TP client username. The system's 'vpnd' process writes this value directly into a PPP options file, allowing the injection of an 'ip-up' directive. This directive replaces the fixed hook script and triggers the execution of arbitrary commands with root privileges when the PPP daemon ('pppd') initiates the L2TP client connection.\n\n## Impact\n\nSuccessful exploitation allows an authenticated attacker to achieve arbitrary command execution on the affected ER805 device with root-level privileges.\n\n## Recommendation\n\nUpgrade the InHand Networks ER805 firmware to version 2.0.30 or later to remediate CVE-2026-142358.",
+      "published": "2026-12-10T17:33:31.000Z",
+      "object_refs": [
+        "attack-pattern--7a7d3073-08a0-5675-9ad3-ea6b2fbac8d9",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--78536646-0c0e-5fd1-83c7-beadc0823958",
+        "vulnerability--86f00add-83d7-58d7-a0f4-6814764f66b4"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-inhand-er805-injection-cve-2026-142358",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-er805-injection-cve-2026-142358/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142358"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142358"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-inhand-er805-injection-cve-2026-142358",
+      "x_craftedsignal_event_id": "brief-2026-12-10-inhand-er805-injection-cve-2026-142358",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-er805-injection-cve-2026-142358/",
+      "x_craftedsignal_activity_at": "2026-12-10T17:33:31.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -208132,6 +208953,52 @@
       },
       "x_craftedsignal_cvss_max": 8,
       "x_craftedsignal_epss_max": 0.01513,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--4b11dc29-636b-5dca-b9f6-c88248ef01b8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:35:37.000Z",
+      "modified": "2026-12-10T17:35:37.000Z",
+      "name": "Finsys Dockhand: Remote code execution (CVE-2026-149410)",
+      "description": "## Overview\nFinsys Dockhand through version 1.0.58 contains a remote code execution vulnerability in its stack validation process. A user with 'stacks:view' permissions can inject reserved environment variables, such as PATH or LD_PRELOAD, into the 'envVars' map of the stack validate endpoint. \n\n## Impact\nSuccessful exploitation allows an attacker to override the PATH environment variable, forcing the Dockhand server to execute a malicious binary instead of the legitimate docker executable. This results in arbitrary code execution with the privileges of the Dockhand server user.\n\n## Recommendation\n- Audit all accounts with 'stacks:view' permissions and restrict access to the stack validate endpoint where possible. \n- Monitor the Dockhand application logs and process environment for suspicious values injected into the 'envVars' map. \n- Check for official updates from Finsys; no fixed version has been disclosed in the primary advisory at this time.",
+      "published": "2026-12-10T17:35:37.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--7b7b0568-13d6-5df6-8bef-c0b3fffae460",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c3a44330-5232-5f92-9085-3468aa534620",
+        "vulnerability--de02b974-a013-511b-9299-efdb83eb6b17"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-dockhand-rce-cve-2026-149410",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-dockhand-rce-cve-2026-149410/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-149410"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149410"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-dockhand-rce-cve-2026-149410",
+      "x_craftedsignal_event_id": "brief-2026-12-10-dockhand-rce-cve-2026-149410",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-dockhand-rce-cve-2026-149410/",
+      "x_craftedsignal_activity_at": "2026-12-10T17:35:37.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -231262,6 +232129,47 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--63986d6a-b5ad-578d-ae0e-f0b1d94c3d57",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:34:35.000Z",
+      "modified": "2026-12-10T17:34:35.000Z",
+      "name": "InHand Networks ER805 OS command injection (CVE-2026-142366)",
+      "description": "## Overview\nInHand Networks ER805 devices prior to version 2.0.30 contain an OS command injection vulnerability in the IPsec peer configuration functionality. An authenticated attacker can manipulate the IPsec peer address field by inserting a strongSwan 'leftupdown' directive. This directive bypasses input validation, is written to the 'ipsec.conf' file, and triggers the updown plugin to execute arbitrary commands as root when a CHILD_SA tunnel is established.\n\n## Impact\nSuccessful exploitation allows an authenticated attacker to execute arbitrary commands with root privileges on the affected ER805 device.\n\n## Recommendation\nUpgrade InHand Networks ER805 to version 2.0.30 or later to remediate CVE-2026-142366. For environments where patching is delayed, restrict administrative access to the IPsec configuration settings to authorized personnel only.",
+      "published": "2026-12-10T17:34:35.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--78536646-0c0e-5fd1-83c7-beadc0823958",
+        "vulnerability--3322ae59-3a79-5a28-b4c3-6e7beb9a5265"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-inhand-er805-rce-cve-2026-142366",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-er805-rce-cve-2026-142366/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142366"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-inhand-er805-rce-cve-2026-142366",
+      "x_craftedsignal_event_id": "brief-2026-12-10-inhand-er805-rce-cve-2026-142366",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-er805-rce-cve-2026-142366/",
+      "x_craftedsignal_activity_at": "2026-12-10T17:34:35.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--63edcdc9-0520-5173-b9ba-352ac3b385be",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-13T02:45:16.000Z",
@@ -250906,6 +251814,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--78d2c148-94fd-5820-afe9-c96b46eeaf39",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:34:15.000Z",
+      "modified": "2026-12-10T17:34:15.000Z",
+      "name": "InHand Networks ER805 OS command injection (CVE-2026-142363)",
+      "description": "## Overview\nInHand Networks ER805 routers prior to 2.0.30 are vulnerable to OS command injection within the Virtual Router Redundancy Protocol (VRRP) configuration function. The vulnerability arises because the input validation for the VRRP virtual IP address only parses the leading IPv4 address. An authenticated attacker can append a newline character and a 'keepalived' notify directive to the virtual IP field. The 'ih_vrrpd' service writes this malicious input into '/etc/keepalived.conf', which leads to the 'keepalived' service executing arbitrary commands with root privileges when a VRRP state change occurs.\n\n## Attack Chain\n1. Authenticated attacker accesses the router's VRRP configuration function.\n2. Attacker modifies a VRRP virtual IP field to include a newline character followed by a 'keepalived' notify directive containing a malicious command.\n3. The 'ih_vrrpd' service fails to validate the entire input string, accepting the injected directive alongside the legitimate IPv4 address.\n4. The application writes the malicious directive into '/etc/keepalived.conf'.\n5. A VRRP state change occurs, triggering the 'keepalived' daemon to read the configuration file.\n6. The 'keepalived' daemon executes the injected command with root privileges.\n\n## Impact\nSuccessful exploitation allows an authenticated attacker to gain arbitrary code execution with root-level privileges on the affected ER805 device.\n\n## Recommendation\nUpgrade the InHand Networks ER805 firmware to version 2.0.30 or later to remediate this vulnerability.",
+      "published": "2026-12-10T17:34:15.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--78536646-0c0e-5fd1-83c7-beadc0823958",
+        "vulnerability--4d4423f3-861b-5f03-8ecb-70d2abf75267"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-inhand-er805-vrrp-injection-cve-2026-142363",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-er805-vrrp-injection-cve-2026-142363/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142363"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142363"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-inhand-er805-vrrp-injection-cve-2026-142363",
+      "x_craftedsignal_event_id": "brief-2026-12-10-inhand-er805-vrrp-injection-cve-2026-142363",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-er805-vrrp-injection-cve-2026-142363/",
+      "x_craftedsignal_activity_at": "2026-12-10T17:34:15.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--78df50d3-3bcd-5273-96d4-30fe8a821aa4",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-18T16:37:10.000Z",
@@ -262295,6 +263248,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--837729fa-56e0-55dd-bcfe-08d56ad85a3a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:34:42.000Z",
+      "modified": "2026-12-10T17:34:42.000Z",
+      "name": "InHand Networks ER805 OS Command Injection (CVE-2026-142367)",
+      "description": "## Overview\n\nInHand Networks ER805 routers running firmware versions prior to 2.0.30 contain an OS command injection vulnerability in the QoS configuration function. An authenticated attacker can append malicious shell syntax to the protocol number or DSCP fields of an enabled QoS rule. Because the service performs insufficient input validation - checking only for leading digits before concatenating the string into an iptables command passed to system() - this allows the execution of arbitrary commands with root privileges.\n\n## Impact\n\nSuccessful exploitation allows an authenticated attacker to execute arbitrary commands as root.\n\n## Recommendation\n\nUpgrade the InHand Networks ER805 firmware to version 2.0.30 or later to remediate this vulnerability.",
+      "published": "2026-12-10T17:34:42.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--3af32c06-a738-55e0-9f0a-2a191152125c",
+        "vulnerability--5bf4cd43-f0ee-5a8b-b521-df92d03def93"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-inhand-er805-rce-cve-2026-142367",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-er805-rce-cve-2026-142367/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142367"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142367"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-inhand-er805-rce-cve-2026-142367",
+      "x_craftedsignal_event_id": "brief-2026-12-10-inhand-er805-rce-cve-2026-142367",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-er805-rce-cve-2026-142367/",
+      "x_craftedsignal_activity_at": "2026-12-10T17:34:42.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--8383d2df-4cbf-5d94-b4b5-32f827e4aaa7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T09:44:32.000Z",
@@ -265647,6 +266645,53 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--8731d83a-f842-575e-a702-ee3372439fca",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:33:08.000Z",
+      "modified": "2026-12-10T17:33:08.000Z",
+      "name": "InHand Networks IR300 Series DDNS command injection (CVE-2026-142354)",
+      "description": "## Overview\nInHand Networks IR302, IR305, and IR315 devices are vulnerable to an OS command injection vulnerability within the DDNS configuration function, tracked as CVE-2026-142354. An authenticated attacker with configuration privileges can exploit this by embedding newline characters in the DDNS custom URL field. This allows the attacker to inject an Inadyn 'checkip-command' directive into the system configuration, which is subsequently executed with root privileges when the Inadyn client checks the WAN address.\n\n## Impact\nSuccessful exploitation allows an authenticated attacker to gain root-level command execution on the affected device, potentially leading to a full system compromise. The vulnerability is rated with a CVSS 3.1 base score of 7.2.\n\n## Recommendation\n- Upgrade IR302 devices to firmware version 3.5.120 or later.\n- Upgrade IR305 devices to firmware version 1.0.130 or later.\n- Upgrade IR315 devices to firmware version 1.0.130 or later.\n- Limit administrative configuration access to trusted users and management interfaces only.",
+      "published": "2026-12-10T17:33:08.000Z",
+      "object_refs": [
+        "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--09f352c1-7667-5a68-add3-29c54f059c6f",
+        "software--b8eb854b-791f-58ac-b9de-5dcad174f574",
+        "software--c058724c-36c5-5753-9572-f99eec8cf85f",
+        "vulnerability--d88499f2-5fd9-55a9-aca9-a2ebd0413153"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-inhand-networks-ddns-command-injection-cve-2026-142354",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-networks-ddns-command-injection-cve-2026-142354/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142354"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142354"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-inhand-networks-ddns-command-injection-cve-2026-142354",
+      "x_craftedsignal_event_id": "brief-2026-12-10-inhand-networks-ddns-command-injection-cve-2026-142354",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-networks-ddns-command-injection-cve-2026-142354/",
+      "x_craftedsignal_activity_at": "2026-12-10T17:33:08.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--8732ef8e-a703-53a8-808c-df531a1b5612",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-13T23:22:42.000Z",
@@ -267638,6 +268683,50 @@
       },
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_epss_max": 0.00573,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--891a5c3c-6c50-59e6-8210-9149c4937e8a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:34:29.000Z",
+      "modified": "2026-12-10T17:34:29.000Z",
+      "name": "InHand Networks ER805 OS command injection (CVE-2026-142365)",
+      "description": "## Overview\nInHand Networks ER805 devices running firmware versions prior to 2.0.30 contain an OS command injection vulnerability within the static routing configuration function. An authenticated attacker can exploit this by crafting a static route gateway that begins with a valid IPv4 address followed by a newline character and arbitrary shell syntax. This input bypasses the gateway validation check and is subsequently concatenated by the `ih_route` utility into an `ip route` command, which is then executed with root privileges.\n\n## Impact\nSuccessful exploitation allows an authenticated attacker with administrative privileges to execute arbitrary commands on the affected device with root permissions, leading to full system compromise.\n\n## Recommendation\nUpgrade the InHand Networks ER805 router to firmware version 2.0.30 or later to remediate this vulnerability.",
+      "published": "2026-12-10T17:34:29.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--78536646-0c0e-5fd1-83c7-beadc0823958",
+        "vulnerability--ef7a5dd2-f1bf-512e-b9a3-347e8dd9d6ee"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-inhand-networks-er805-os-command-injection-cve-2026-142365",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-networks-er805-os-command-injection-cve-2026-142365/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142365"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142365"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-inhand-networks-er805-os-command-injection-cve-2026-142365",
+      "x_craftedsignal_event_id": "brief-2026-12-10-inhand-networks-er805-os-command-injection-cve-2026-142365",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-networks-er805-os-command-injection-cve-2026-142365/",
+      "x_craftedsignal_activity_at": "2026-12-10T17:34:29.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -273073,6 +274162,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--8e6d417b-36e4-5509-bcbb-d8cd8ed2f9e0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:33:48.000Z",
+      "modified": "2026-12-10T17:33:48.000Z",
+      "name": "InHand Networks ER805 OS command injection (CVE-2026-142360)",
+      "description": "## Overview\n\nInHand Networks ER805 routers running firmware versions prior to 2.0.30 contain an OS command injection vulnerability within the packet capture function. An authenticated attacker can exploit this to achieve command execution with root privileges.\n\n## Attack Chain\n\n1. The attacker authenticates to the target device.\n2. The attacker sets a WAN interface alias containing a single quote and shell syntax.\n3. The attacker initiates a file-mode packet capture.\n4. The system() function executes a mkdir command, which processes the attacker-supplied malicious alias, resulting in OS command injection.\n\n## Impact\n\nSuccessful exploitation allows an authenticated attacker to execute arbitrary shell commands as the root user, leading to a full system compromise.\n\n## Recommendation\n\nUpdate InHand Networks ER805 firmware to version 2.0.30 or later to remediate the vulnerability. In the absence of an immediate patch, restrict management access to the device to only trusted administrative sources.",
+      "published": "2026-12-10T17:33:48.000Z",
+      "object_refs": [
+        "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--78536646-0c0e-5fd1-83c7-beadc0823958",
+        "vulnerability--ac324b06-bff4-504b-a875-307ac1502f44"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-inhand-networks-er805-os-command-injection-cve-2026-142360",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-networks-er805-os-command-injection-cve-2026-142360/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142360"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142360"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-inhand-networks-er805-os-command-injection-cve-2026-142360",
+      "x_craftedsignal_event_id": "brief-2026-12-10-inhand-networks-er805-os-command-injection-cve-2026-142360",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-networks-er805-os-command-injection-cve-2026-142360/",
+      "x_craftedsignal_activity_at": "2026-12-10T17:33:48.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--8e938024-848b-59f0-ad60-f8c4b70819fb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T16:21:53.000Z",
@@ -276896,6 +278030,53 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "not_observed"
       },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--92943f7a-1818-5267-9cc4-fba23d2f6e18",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:32:21.000Z",
+      "modified": "2026-12-10T17:32:21.000Z",
+      "name": "InHand Networks Industrial Routers: OS command injection (CVE-2026-142349)",
+      "description": "## Overview\n\nInHand Networks devices, including the IR302, IR305, and IR315, are affected by an OS command injection vulnerability (CVE-2026-142349) in their IPsec identity configuration functionality. An authenticated attacker with configuration privileges can exploit this flaw by embedding a newline character into the IPsec local FQDN identity field.\n\n## Impact\n\nThe injected input is processed by the strongSwan daemon and written verbatim into the `leftid=` line of the configuration. This allows an attacker to inject a `leftupdown` command, which is subsequently executed with root privileges when the VPN tunnel establishes a CHILD SA with a configured peer. Successful exploitation results in arbitrary command execution on the target router with root access.\n\n## Recommendation\n\n* Upgrade InHand Networks IR302 to version 3.5.120 or later.\n* Upgrade InHand Networks IR305 to version 1.0.130 or later.\n* Upgrade InHand Networks IR315 to version 1.0.130 or later.\n* Restrict administrative configuration privileges to trusted users to mitigate the risk of exploitation by malicious insiders or compromised credentials.",
+      "published": "2026-12-10T17:32:21.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--09f352c1-7667-5a68-add3-29c54f059c6f",
+        "software--b8eb854b-791f-58ac-b9de-5dcad174f574",
+        "software--c058724c-36c5-5753-9572-f99eec8cf85f",
+        "vulnerability--36f5bdfd-b049-5e2c-85df-8f267016014a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-inhand-networks-cve-2026-142349",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-networks-cve-2026-142349/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142349"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142349"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-inhand-networks-cve-2026-142349",
+      "x_craftedsignal_event_id": "brief-2026-12-10-inhand-networks-cve-2026-142349",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-networks-cve-2026-142349/",
+      "x_craftedsignal_activity_at": "2026-12-10T17:32:21.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -283998,6 +285179,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--994de906-4479-535a-8f9d-a88f71bc7e70",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:33:14.000Z",
+      "modified": "2026-12-10T17:33:14.000Z",
+      "name": "InHand Networks ER805 OS command injection (CVE-2026-142356)",
+      "description": "## Overview\n\nInHand Networks ER805 routers running firmware versions prior to 2.0.30 contain an OS command injection vulnerability within the Captive Portal deletion function. The vulnerability allows an authenticated attacker to execute arbitrary system commands with root privileges.\n\n## Impact\n\nSuccessful exploitation allows an authenticated attacker to execute arbitrary commands with root privileges on the affected device. CVSS 3.1 base score is 7.2.\n\n## Recommendation\n\nUpgrade InHand Networks ER805 firmware to version 2.0.30 or later to remediate this vulnerability.",
+      "published": "2026-12-10T17:33:14.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--78536646-0c0e-5fd1-83c7-beadc0823958",
+        "vulnerability--f1ed6aa7-32ab-5df2-b6b1-24d144a0e5fe"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-inhand-er805-rce-cve-2026-142356",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-er805-rce-cve-2026-142356/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142356"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142356"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-inhand-er805-rce-cve-2026-142356",
+      "x_craftedsignal_event_id": "brief-2026-12-10-inhand-er805-rce-cve-2026-142356",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-er805-rce-cve-2026-142356/",
+      "x_craftedsignal_activity_at": "2026-12-10T17:33:14.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -292145,6 +293371,54 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--a1258922-be31-538b-8132-e55e229f8171",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:32:30.000Z",
+      "modified": "2026-12-10T17:32:30.000Z",
+      "name": "InHand Networks Industrial Routers: OS Command Injection (CVE-2026-142350)",
+      "description": "## Overview\nInHand Networks IR302, IR305, and IR315 devices are affected by an OS command injection vulnerability within the modem driver upload function (CVE-2026-142350). The vulnerability arises because the device only validates the encrypted ciphertext of the uploaded modem driver configuration, while the decrypted driver value containing malicious shell commands is later executed with root privileges during the next cellular module scan.\n\n## Attack Chain\n1. Authenticated attacker gains configuration access to the device.\n2. Attacker crafts an encrypted modem driver configuration containing malicious shell commands.\n3. Attacker uploads the crafted configuration file; the upload function validates only the ciphertext, allowing the injection.\n4. Device stores the configuration internally.\n5. The device triggers a cellular module scan.\n6. The device decrypts the configuration and concatenates the driver value into an 'insmod' command.\n7. The operating system executes the resulting command with root privileges, leading to arbitrary code execution.\n\n## Impact\nSuccessful exploitation allows an authenticated attacker to execute arbitrary commands with root privileges, leading to full system compromise of the affected industrial router.\n\n## Recommendation\nUpgrade devices to the following firmware versions to remediate the vulnerability:\n- IR302: Upgrade to version 3.5.120 or later.\n- IR305: Upgrade to version 1.0.130 or later.\n- IR315: Upgrade to version 1.0.130 or later.",
+      "published": "2026-12-10T17:32:30.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--09f352c1-7667-5a68-add3-29c54f059c6f",
+        "software--b8eb854b-791f-58ac-b9de-5dcad174f574",
+        "software--c058724c-36c5-5753-9572-f99eec8cf85f",
+        "vulnerability--16850eff-5acc-58fc-a438-87c1542f43cc"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-inhand-networks-cve-2026-142350",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-networks-cve-2026-142350/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142350"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142350"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-inhand-networks-cve-2026-142350",
+      "x_craftedsignal_event_id": "brief-2026-12-10-inhand-networks-cve-2026-142350",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-networks-cve-2026-142350/",
+      "x_craftedsignal_activity_at": "2026-12-10T17:32:30.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -304482,6 +305756,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--ac7dfb23-2d27-5472-b72d-206ecfbe6e64",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:34:54.000Z",
+      "modified": "2026-12-10T17:34:54.000Z",
+      "name": "MikoPBX: Absolute path traversal in API endpoint (CVE-2026-149398)",
+      "description": "## Overview\n\nMikoPBX Core versions prior to 2026.6.99 contain an absolute path traversal vulnerability in the DELETE /pbxcore/api/v3/files/{id} endpoint. This vulnerability allows an authenticated user with sound file save permissions to manipulate the 'id' parameter and delete arbitrary audio files on the system. \n\n## Impact\n\nSuccessful exploitation allows an authenticated attacker to delete system audio files, including call recordings, music-on-hold files, and system prompts. This can lead to disruption of service and loss of sensitive call data.\n\n## Recommendation\n\nUpgrade MikoPBX to version 2026.6.99 or later to remediate this vulnerability.",
+      "published": "2026-12-10T17:34:54.000Z",
+      "object_refs": [
+        "attack-pattern--67193ec2-dec7-586e-a385-cc0f1baa8526",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--906419f8-4cb5-5859-992a-c3764fad2ef6",
+        "vulnerability--eb12cb4a-2a3b-5815-890d-3915a71cb77a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-mikopbx-path-traversal-cve-2026-149398",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mikopbx-path-traversal-cve-2026-149398/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-149398"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149398"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-mikopbx-path-traversal-cve-2026-149398",
+      "x_craftedsignal_event_id": "brief-2026-12-10-mikopbx-path-traversal-cve-2026-149398",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mikopbx-path-traversal-cve-2026-149398/",
+      "x_craftedsignal_activity_at": "2026-12-10T17:34:54.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -328777,6 +330096,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--c6824d33-38e1-51c1-9f62-b95b082997e8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:34:22.000Z",
+      "modified": "2026-12-10T17:34:22.000Z",
+      "name": "InHand Networks ER805 OS command injection (CVE-2026-142364)",
+      "description": "## Overview\nInHand Networks ER805 devices with firmware versions prior to 2.0.30 are susceptible to an OS command injection vulnerability. The issue exists within the VXLAN configuration function. Authenticated attackers with administrative access can manipulate the 'VXLAN remote' field by appending newline characters and arbitrary shell syntax. This input is then concatenated into an 'ip link add' command, which is subsequently processed by the system() function during the creation of the VXLAN tunnel, resulting in command execution with root privileges.\n\n## Impact\nSuccessful exploitation allows an authenticated attacker to gain arbitrary command execution as the root user, leading to a full compromise of the affected device.\n\n## Recommendation\n- Upgrade the InHand Networks ER805 firmware to version 2.0.30 or later to remediate this vulnerability.\n- Restrict administrative access to the device's web management interface to authorized personnel only to mitigate the requirement for authenticated access.",
+      "published": "2026-12-10T17:34:22.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--78536646-0c0e-5fd1-83c7-beadc0823958",
+        "vulnerability--6bf969c1-4b86-5990-af9a-6cdf137184fe"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-inhand-networks-vxlan-injection-cve-2026-142364",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-networks-vxlan-injection-cve-2026-142364/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142364"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142364"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-inhand-networks-vxlan-injection-cve-2026-142364",
+      "x_craftedsignal_event_id": "brief-2026-12-10-inhand-networks-vxlan-injection-cve-2026-142364",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-networks-vxlan-injection-cve-2026-142364/",
+      "x_craftedsignal_activity_at": "2026-12-10T17:34:22.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--c68e2cbd-b99e-54d5-bd28-4a7746afa83c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-12T02:10:42.000Z",
@@ -332589,6 +333953,52 @@
         "status": "unknown"
       },
       "x_craftedsignal_epss_max": 0.00442,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--cadc73f7-8403-5883-90f3-d15d9f6871a9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:32:14.000Z",
+      "modified": "2026-12-10T17:32:14.000Z",
+      "name": "InHand Networks Routers: DHCP Domain Configuration OS Command Injection (CVE-2026-142348)",
+      "description": "## Overview\nInHand Networks IR302 (prior to 3.5.120) and IR305 and IR315 (prior to 1.0.130) are vulnerable to OS command injection within the DHCP domain configuration function. The vulnerability occurs because the DHCP domain name input is not properly sanitized before being written to the dnsmasq.conf file. An authenticated attacker with configuration privileges can embed a newline character in the DHCP domain name field to inject a \"conf-script\" directive, which dnsmasq executes as root upon restarting the DHCP service.\n\n## Impact\nSuccessful exploitation allows an authenticated attacker with configuration privileges to execute arbitrary commands as root on the affected device, potentially leading to full system compromise.\n\n## Recommendation\n- Upgrade InHand Networks IR302 to version 3.5.120 or later.\n- Upgrade InHand Networks IR305 to version 1.0.130 or later.\n- Upgrade InHand Networks IR315 to version 1.0.130 or later.\n- Restrict administrative configuration access to trusted users to mitigate the risk from authenticated users.",
+      "published": "2026-12-10T17:32:14.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--09f352c1-7667-5a68-add3-29c54f059c6f",
+        "software--b8eb854b-791f-58ac-b9de-5dcad174f574",
+        "software--c058724c-36c5-5753-9572-f99eec8cf85f",
+        "vulnerability--4defedd6-3c0a-5c41-a00c-8de4374d110c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-inhand-networks-dhcp-command-injection-cve-2026-142348",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-networks-dhcp-command-injection-cve-2026-142348/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142348"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142348"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-inhand-networks-dhcp-command-injection-cve-2026-142348",
+      "x_craftedsignal_event_id": "brief-2026-12-10-inhand-networks-dhcp-command-injection-cve-2026-142348",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-networks-dhcp-command-injection-cve-2026-142348/",
+      "x_craftedsignal_activity_at": "2026-12-10T17:32:14.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -355881,6 +357291,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e1f9d906-945b-5bce-a3b5-0308dc5aa940",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:33:39.000Z",
+      "modified": "2026-12-10T17:33:39.000Z",
+      "name": "InHand Networks ER805 OS command injection (CVE-2026-142359)",
+      "description": "## Overview\n\nInHand Networks ER805 routers prior to version 2.0.30 contain an OS command injection vulnerability in the PPPoE dial-up configuration function. An authenticated attacker can embed a newline character into the WAN PPPoE username field. This username is written without sanitization to the pppd options file, allowing for the injection of an ip-up directive that overrides the device hook. The injected command is executed by pppd with root privileges upon the establishment of the PPPoE link.\n\n## Attack Chain\n\n1. Authenticated attacker accesses the router's configuration interface.\n2. Attacker modifies the WAN PPPoE username field to include a newline character and an ip-up command injection payload.\n3. Router writes the unescaped username to the pppd options file.\n4. Attacker triggers the PPPoE connection establishment.\n5. The pppd service reads the options file and executes the injected ip-up directive as root.\n\n## Impact\n\nSuccessful exploitation allows an authenticated attacker to execute arbitrary programs with root privileges on the device, resulting in full system compromise.\n\n## Recommendation\n\n* Upgrade InHand Networks ER805 to firmware version 2.0.30 or later to remediate CVE-2026-142359.\n* Restrict administrative access to the router configuration interface to trusted users only, as the vulnerability requires existing authentication to exploit.",
+      "published": "2026-12-10T17:33:39.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--78536646-0c0e-5fd1-83c7-beadc0823958",
+        "vulnerability--e1cda0ab-b936-5ddf-8eeb-ccf7d5bf4eb7"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-inhand-networks-er805-command-injection-cve-2026-142359",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-networks-er805-command-injection-cve-2026-142359/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142359"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142359"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-inhand-networks-er805-command-injection-cve-2026-142359",
+      "x_craftedsignal_event_id": "brief-2026-12-10-inhand-networks-er805-command-injection-cve-2026-142359",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-networks-er805-command-injection-cve-2026-142359/",
+      "x_craftedsignal_activity_at": "2026-12-10T17:33:39.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e20b16ab-dfd4-5a4e-8a70-f8436b4ca651",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-08T09:41:56.000Z",
@@ -365306,6 +366762,51 @@
       },
       "x_craftedsignal_cvss_max": 7.8,
       "x_craftedsignal_epss_max": 0.00206,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--eb45c782-ab5e-593e-9eb8-9caee122ab0d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:35:30.000Z",
+      "modified": "2026-12-10T17:35:30.000Z",
+      "name": "Finsys Dockhand: Authentication bypass and code execution (CVE-2026-149409)",
+      "description": "## Overview\nFinsys Dockhand through version 1.0.58 contains an authentication bypass vulnerability identified as CVE-2026-149409. This vulnerability allows an authenticated non-admin user holding 'settings:edit' permissions to modify global authentication settings by sending a specifically crafted request to the '/api/auth/settings' endpoint.\n\n## Impact\nBy setting the 'authEnabled' parameter to 'false' via the vulnerable API endpoint, an attacker can disable authentication for the entire application. This subsequently grants any user full-admin access to all endpoints, which the source notes can be chained into host code execution. The vulnerability is rated with a CVSS v3.1 base score of 8.8 (High).\n\n## Recommendation\nCurrently, there is no disclosed fixed version. Administrators should restrict 'settings:edit' permissions to strictly authorized users and monitor access to the '/api/auth/settings' endpoint until a security patch is provided by the vendor.",
+      "published": "2026-12-10T17:35:30.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c3a44330-5232-5f92-9085-3468aa534620",
+        "vulnerability--c718c777-8854-550c-9c83-69e9a3594eb0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-dockhand-auth-bypass-cve-2026-149409",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-dockhand-auth-bypass-cve-2026-149409/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-149409"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149409"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-dockhand-auth-bypass-cve-2026-149409",
+      "x_craftedsignal_event_id": "brief-2026-12-10-dockhand-auth-bypass-cve-2026-149409",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-dockhand-auth-bypass-cve-2026-149409/",
+      "x_craftedsignal_activity_at": "2026-12-10T17:35:30.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -375819,6 +377320,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f65858cf-0054-50d9-8db8-e739c931fb50",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T17:33:55.000Z",
+      "modified": "2026-12-10T17:33:55.000Z",
+      "name": "InHand Networks ER805 OS Command Injection (CVE-2026-142361)",
+      "description": "## Overview\n\nInHand Networks ER805 firmware versions prior to 2.0.30 are affected by an OS command injection vulnerability. The issue resides in the link quality monitoring function, where shell expressions injected into the link quality detection DNS domain are passed to 'lqm' without validation and concatenated into a system() command executing 'dig'.\n\n## Impact\n\nAn authenticated attacker can execute arbitrary commands as root on the device.\n\n## Recommendation\n\nUpgrade the InHand Networks ER805 firmware to version 2.0.30 or later.",
+      "published": "2026-12-10T17:33:55.000Z",
+      "object_refs": [
+        "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--78536646-0c0e-5fd1-83c7-beadc0823958",
+        "vulnerability--416ce66a-a26f-5c37-a2b7-21100af39def"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-inhand-er805-rce-cve-2026-142361",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-er805-rce-cve-2026-142361/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-142361"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142361"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-inhand-er805-rce-cve-2026-142361",
+      "x_craftedsignal_event_id": "brief-2026-12-10-inhand-er805-rce-cve-2026-142361",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-inhand-er805-rce-cve-2026-142361/",
+      "x_craftedsignal_activity_at": "2026-12-10T17:33:55.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -386471,6 +388017,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--0461f2cf-3839-554e-9c1f-20c90830dd85",
+      "name": "PictShare (\u003c 3.8.0)",
+      "vendor": "HaschekSolutions"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--0474402a-d188-5db8-876e-a31dada05aa1",
       "name": "PowerStudio SCADA Wave",
       "vendor": "Circutor"
@@ -394943,6 +396496,13 @@
       "id": "software--3ae1dc15-2c50-5531-bb9c-667138cf89e3",
       "name": "Authoritative (4.9.0-4.9.18)",
       "vendor": "PowerDNS"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--3af32c06-a738-55e0-9f0a-2a191152125c",
+      "name": "ER805 (prior to 2.0.30)",
+      "vendor": "InHand Networks"
     },
     {
       "type": "software",
@@ -404861,6 +406421,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--78536646-0c0e-5fd1-83c7-beadc0823958",
+      "name": "ER805 (\u003c 2.0.30)",
+      "vendor": "InHand Networks"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--785b0e08-f482-5b63-9634-1e678471cb54",
       "name": "simple-thumbnail (\u003c= 1.6.5)",
       "vendor": "philipjscott"
@@ -408813,6 +410380,13 @@
       "id": "software--905b4caf-bb20-586b-9aa0-78410fd43679",
       "name": "MeterSphere (3.6.4-lts through 3.6.10-lts)",
       "vendor": "fit2cloud"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--906419f8-4cb5-5859-992a-c3764fad2ef6",
+      "name": "MikoPBX (\u003c 2026.6.99)",
+      "vendor": "MIKO"
     },
     {
       "type": "software",
@@ -417091,6 +418665,13 @@
       "id": "software--c39e8ce0-62b4-5e3e-92cb-8ac3dd9c7bfe",
       "name": "WPC Product Bundles for WooCommerce (\u003c= 8.8.3)",
       "vendor": "WPClever"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--c3a44330-5232-5f92-9085-3468aa534620",
+      "name": "dockhand (\u003c= 1.0.58)",
+      "vendor": "Finsys"
     },
     {
       "type": "software",
@@ -436428,6 +438009,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--16850eff-5acc-58fc-a438-87c1542f43cc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142350",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142350",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142350"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--16895163-2c20-5264-94b3-17f96b7c2583",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -448940,6 +450537,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--3322ae59-3a79-5a28-b4c3-6e7beb9a5265",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142366",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142366",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142366"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--33353bb9-91e6-51c5-8f04-db4e60162a49",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -450854,6 +452467,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-135387",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135387"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--36f5bdfd-b049-5e2c-85df-8f267016014a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142349",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142349",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142349"
         }
       ]
     },
@@ -455302,6 +456931,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-131304",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131304"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--416ce66a-a26f-5c37-a2b7-21100af39def",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142361",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142361",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142361"
         }
       ]
     },
@@ -460364,6 +462009,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--4d4423f3-861b-5f03-8ecb-70d2abf75267",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142363",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142363",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142363"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--4d44c2f1-528b-5430-859e-0573c54f7e7f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -460710,6 +462371,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-135315",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135315"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--4defedd6-3c0a-5c41-a00c-8de4374d110c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142348",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142348",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142348"
         }
       ]
     },
@@ -462838,6 +464515,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-55063",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-55063"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--53188d86-832c-5e13-af65-fd4b5417b913",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142357",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142357",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142357"
         }
       ]
     },
@@ -466454,6 +468147,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-135436",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135436"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--5bf4cd43-f0ee-5a8b-b521-df92d03def93",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142367",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142367",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142367"
         }
       ]
     },
@@ -473766,6 +475475,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-126283",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126283"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--6bf969c1-4b86-5990-af9a-6cdf137184fe",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142364",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142364",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142364"
         }
       ]
     },
@@ -486230,6 +487955,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-137705",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137705"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--86f00add-83d7-58d7-a0f4-6814764f66b4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142358",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142358",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142358"
         }
       ]
     },
@@ -500236,6 +501977,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--a645c070-a5a4-5ff6-8827-3fa2ea4107ab",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142351",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142351",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142351"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--a65b9f9b-4008-59af-b831-90a73c0cb641",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -502870,6 +504627,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-118285",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118285"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--ac324b06-bff4-504b-a875-307ac1502f44",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142360",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142360",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142360"
         }
       ]
     },
@@ -508774,6 +510547,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-122153",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122153"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--b8d916c4-a54b-5d22-8019-023ec12fbcb3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-149399",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-149399",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149399"
         }
       ]
     },
@@ -515142,6 +516931,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-133343",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133343"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--c718c777-8854-550c-9c83-69e9a3594eb0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-149409",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-149409",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149409"
         }
       ]
     },
@@ -522956,6 +524761,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--d88499f2-5fd9-55a9-aca9-a2ebd0413153",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142354",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142354",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142354"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--d894185e-ef40-5655-a80d-666fd8db264b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -525388,6 +527209,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--de02b974-a013-511b-9299-efdb83eb6b17",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-149410",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-149410",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149410"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--de0892d2-59ec-5d1e-a7d8-66cc429793ce",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -526838,6 +528675,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-116304",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116304"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e1cda0ab-b936-5ddf-8eeb-ccf7d5bf4eb7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142359",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142359",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142359"
         }
       ]
     },
@@ -531420,6 +533273,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--eb12cb4a-2a3b-5815-890d-3915a71cb77a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-149398",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-149398",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149398"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--eb179161-efff-5e8a-a87d-e6095062beac",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -533692,6 +535561,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--ef7a5dd2-f1bf-512e-b9a3-347e8dd9d6ee",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142365",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142365",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142365"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--ef80aad8-f1dd-58c8-9b16-13fa1e139069",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -534726,6 +536611,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-115873",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115873"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f1ed6aa7-32ab-5df2-b6b1-24d144a0e5fe",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142356",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142356",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142356"
         }
       ]
     },
@@ -538518,6 +540419,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-35223",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-35223"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--faaeb299-c8ba-568d-b6a6-d45b2d3df8c1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-142352",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142352",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142352"
         }
       ]
     },
