@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--c7983952-3221-5cb4-9ab0-87ad7e9c9a8b",
+  "id": "bundle--1024cb3e-8bbd-53a2-8cc6-d9731239ad45",
   "objects": [
     {
       "type": "attack-pattern",
@@ -10573,17 +10573,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--39932fc9-bfe3-5e93-9389-425f634e9ede",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T15:32:23.000Z",
-      "modified": "2026-09-11T15:32:23.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--8dc0d73a-8939-5214-8818-3c205fa6bdcd",
-      "target_ref": "attack-pattern--119922bc-1709-5c39-a91d-5cfccacef48a"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--39ac1831-d53c-59a3-8e0f-138f77c23a2a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -15783,17 +15772,6 @@
       "relationship_type": "uses",
       "source_ref": "report--7c15d3c5-e135-5e28-bc5c-67b609720549",
       "target_ref": "attack-pattern--9784d16a-c518-5b29-909d-468e2fd57dad"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--6985d58f-59d6-52fd-89dc-951de83fe335",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T15:32:23.000Z",
-      "modified": "2026-09-11T15:32:23.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--8dc0d73a-8939-5214-8818-3c205fa6bdcd",
-      "target_ref": "attack-pattern--fe1e140b-0e35-5f0d-a990-f0c9146cacb3"
     },
     {
       "type": "relationship",
@@ -29312,17 +29290,6 @@
       "modified": "2026-09-18T19:30:30.000Z",
       "relationship_type": "uses",
       "source_ref": "report--d597b976-fe2f-5328-84f6-5a948febc96d",
-      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--ddd2d164-6702-5e8b-9068-cf2efe6ca100",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T15:32:23.000Z",
-      "modified": "2026-09-11T15:32:23.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--8dc0d73a-8939-5214-8818-3c205fa6bdcd",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
@@ -57321,56 +57288,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--8dc0d73a-8939-5214-8818-3c205fa6bdcd",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T15:32:23.000Z",
-      "modified": "2026-09-11T15:32:23.000Z",
-      "name": "Generative Threat Groups Automating Cyber Operations with AI",
-      "description": "## Overview\n\nAnthropic has identified a spectrum of adversarial activity categorized as Generative Threat Groups (GTGs) that utilize their AI models to scale and automate malicious operations. These activities range from conversational assistance for malware and phishing development to fully autonomous multi-agent frameworks capable of executing reconnaissance, exploitation, and data exfiltration without human intervention. The actors include state-sponsored groups (such as GTG-20006, aligned with APT29/Midnight Blizzard), cybercriminals (such as GTG-50014, linked to ShinyHunters), and commercial surveillance vendors. Targets encompass education, finance, government, and technology sectors globally. Notable operational behaviors include the use of AI to scan millions of Android APKs for secrets, develop exploits for security appliances, orchestrate massive influence operations, and construct custom surveillance platforms for national mobile network interception. The findings emphasize that AI has significantly lowered the barriers for threat actors to conduct sophisticated, multi-stage operations at scale.\n\n## Attack Chain\n\n1. Initial reconnaissance performed via AI-assisted queries against open-source repositories and social media platforms to identify high-value targets.\n2. Automated vulnerability research conducted by multi-agent AI frameworks to identify unpatched vulnerabilities in network and security appliances.\n3. Exploitation of targeted systems, such as abusing exposed WordPress search endpoints or race conditions to create rogue administrative accounts.\n4. Deployment of web shells or browser exploitation C2 frameworks on compromised infrastructure to establish persistence.\n5. Credential harvesting via automated pipelines or malicious browser extensions (e.g., \"al-Najm al-thāqib\") to capture user session data and social network identities.\n6. Data aggregation and classification using AI models to cross-reference breach dumps with exfiltrated intelligence, facilitating doxxing and personalized targeting.\n7. Exfiltration of sensitive information to actor-controlled infrastructure or Telegram groups.\n\n## Impact\n\nThe observed campaigns have resulted in the mass harvesting of credentials, compromise of SaaS vendors to access downstream customer data, and the deployment of nation-state-level surveillance platforms (e.g., Lakana 360) capable of monitoring millions of mobile users. Organizations across retail, healthcare, finance, and government sectors are actively targeted. The use of AI-driven influence operations, while currently lacking high authentic engagement, demonstrates the potential for mass-disinformation at a scale previously inaccessible to low-resourced operators.\n\n## Recommendation\n\n* Identify and audit unauthorized administrative accounts on WordPress installations by monitoring for unexpected user account creation events.\n* Monitor for the deployment of unrecognized browser extensions in managed environments, specifically looking for those requesting excessive permissions related to social network access.\n* Implement strict egress filtering for AWS EC2 instances and other cloud workloads to detect automated, high-volume scraping or credential-harvesting patterns.\n* Review network traffic logs for anomalous patterns indicative of C2 frameworks interacting with known intelligence-collection or doxxing platforms.\n* Enable enhanced logging on security and network appliances to detect reconnaissance and exploit attempts targeting previously undocumented vulnerabilities.\n",
-      "published": "2026-09-11T15:32:23.000Z",
-      "labels": [
-        "ai-threat",
-        "cyber-espionage",
-        "data-exfiltration",
-        "reconnaissance",
-        "surveillance"
-      ],
-      "object_refs": [
-        "attack-pattern--119922bc-1709-5c39-a91d-5cfccacef48a",
-        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
-        "attack-pattern--fe1e140b-0e35-5f0d-a990-f0c9146cacb3",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--0f8a065a-e23f-54cd-8ad9-52f0820c0abd",
-        "software--72b55d22-fa0e-5f67-a52f-86d1b4efb3d3",
-        "software--8f32cafa-f29f-5406-a8b4-b40b27754a45"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-claude-ai-threat-groups",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-claude-ai-threat-groups/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://thehackernews.com/2026/09/claude-used-to-automate-exploitation.html"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-claude-ai-threat-groups",
-      "x_craftedsignal_event_id": "brief-2026-09-claude-ai-threat-groups",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-claude-ai-threat-groups/",
-      "x_craftedsignal_activity_at": "2026-09-11T15:32:23.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--8df36030-ff87-58f5-8241-3911104d3e80",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-25T10:52:17.000Z",
@@ -79009,12 +78926,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--0f8a065a-e23f-54cd-8ad9-52f0820c0abd",
-      "name": "Firefox"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--0f9e0f03-cdef-5ab9-9205-ff7a91624cd4",
       "name": "Froxlor (\u003c 2.3.13)",
       "vendor": "Froxlor"
@@ -82266,12 +82177,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--72b55d22-fa0e-5f67-a52f-86d1b4efb3d3",
-      "name": "AWS EC2"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--72dc94b5-ac64-50d5-80d8-2d4ae9fd0769",
       "name": "PowerChute Serial Shutdown (\u003c= 1.5)",
       "vendor": "Schneider Electric"
@@ -83178,12 +83083,6 @@
       "spec_version": "2.1",
       "id": "software--8efc2940-e913-53cb-9beb-cdd25416f87a",
       "name": "Gemini API"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--8f32cafa-f29f-5406-a8b4-b40b27754a45",
-      "name": "WordPress"
     },
     {
       "type": "software",
