@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--29964349-6b9e-5ba1-a219-72d109f9aa20",
+  "id": "bundle--67dd0245-43d6-51b3-a756-297757c5b011",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1855,22 +1855,6 @@
           "source_name": "mitre-attack",
           "external_id": "T1526",
           "url": "https://attack.mitre.org/techniques/T1526"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--c34af3b6-9673-5c89-8e85-54d7a2ef8fd2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "Search Victim-Owned Websites",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1594",
-          "url": "https://attack.mitre.org/techniques/T1594"
         }
       ]
     },
@@ -4623,17 +4607,6 @@
       "relationship_type": "uses",
       "source_ref": "report--e118c61c-adb5-5402-aebc-284dce2f95dc",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--066d542c-7426-539b-9a1b-f1f5e1f7fd7a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--2f9837ae-8c2a-5944-9c3a-41ba8e9992e5",
-      "target_ref": "vulnerability--13aa7535-9f5e-5efe-81b1-7e1c419ff3ba"
     },
     {
       "type": "relationship",
@@ -17442,17 +17415,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--7674db46-5813-599c-8eb6-66aea2bf5fed",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T11:12:47.000Z",
-      "modified": "2026-09-11T11:12:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--ecdb37dc-5e15-5e3f-8864-c5d647f3f5e7",
-      "target_ref": "attack-pattern--c34af3b6-9673-5c89-8e85-54d7a2ef8fd2"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--76b2a351-0fb7-5cb5-9125-56e501c27324",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-14T01:28:44.000Z",
@@ -27998,17 +27960,6 @@
       "relationship_type": "has",
       "source_ref": "software--74ef0944-6926-5734-9432-8c3c52789d36",
       "target_ref": "vulnerability--e5b3274d-9c07-573e-9316-a3fad5c5e874"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--d2a52154-1801-5555-a07c-461fb053f393",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T11:12:47.000Z",
-      "modified": "2026-09-11T11:12:47.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--ecdb37dc-5e15-5e3f-8864-c5d647f3f5e7",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -75632,53 +75583,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--ecdb37dc-5e15-5e3f-8864-c5d647f3f5e7",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T11:12:47.000Z",
-      "modified": "2026-09-11T11:12:47.000Z",
-      "name": "Stored Cross-Site Scripting in Kirki WordPress Plugin",
-      "description": "## Overview\n\nThe Kirki - Freeform Page Builder, Website Builder \u0026 Customizer plugin for WordPress is vulnerable to a Stored Cross-Site Scripting (XSS) vulnerability. Identified as CVE-2026-17037, this flaw exists due to insufficient input sanitization and output escaping within the 'comment' parameter. The vulnerability allows unauthenticated remote attackers to inject malicious web scripts into the site's database. When a site administrator or other users navigate to the affected page, the injected JavaScript executes within their browser session. This could be leveraged to perform actions on behalf of the user, steal session cookies, or redirect users to malicious domains. The vulnerability affects all plugin versions up to and including 6.2.0. Organizations using this plugin should prioritize updating to a version that implements proper input validation and output encoding to mitigate the risk of script injection.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated attackers to execute arbitrary JavaScript in the context of other users' sessions. This can lead to account takeovers, unauthorized administrative actions, or the delivery of secondary payloads to visitors. As a common page-building component, the vulnerability affects a wide range of WordPress-based web properties, increasing the risk of widespread site compromise and secondary victim targeting.\n\n## Recommendation\n\nPrioritize the immediate update of the Kirki plugin to the latest available version that patches the input sanitization flaw identified in CVE-2026-17037. If an immediate update is not feasible, implement a Web Application Firewall (WAF) rule to inspect and block POST requests containing suspicious script tags or JavaScript event handlers in the 'comment' parameter.\n",
-      "published": "2026-09-11T11:12:47.000Z",
-      "labels": [
-        "vulnerability",
-        "wordpress",
-        "xss"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "attack-pattern--c34af3b6-9673-5c89-8e85-54d7a2ef8fd2",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--2f9837ae-8c2a-5944-9c3a-41ba8e9992e5",
-        "vulnerability--13aa7535-9f5e-5efe-81b1-7e1c419ff3ba"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-11-cve-2026-17037",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-17037/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17037"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-11-cve-2026-17037",
-      "x_craftedsignal_event_id": "brief-2026-09-11-cve-2026-17037",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-17037/",
-      "x_craftedsignal_activity_at": "2026-09-11T11:12:47.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.2,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--ed06ff80-4a6d-5aba-bbfc-55f79bcc97f7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T19:25:10.000Z",
@@ -80929,13 +80833,6 @@
       "id": "software--2f85722d-8d02-5ebf-a06d-8d271e4f1e7c",
       "name": "Electron (\u003c 41.10.6)",
       "vendor": "Electron"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--2f9837ae-8c2a-5944-9c3a-41ba8e9992e5",
-      "name": "Kirki – Freeform Page Builder, Website Builder \u0026 Customizer (\u003c= 6.2.0)",
-      "vendor": "Kirki"
     },
     {
       "type": "software",
@@ -88913,22 +88810,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-92805",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92805"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--13aa7535-9f5e-5efe-81b1-7e1c419ff3ba",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-17037",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-17037",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17037"
         }
       ]
     },
