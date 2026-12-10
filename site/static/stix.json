@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--e2d30f22-6aad-5886-9b99-c75ddbdbfa87",
+  "id": "bundle--1ca04bd9-f99a-5d38-916a-95e8b24bbd5f",
   "objects": [
     {
       "type": "attack-pattern",
@@ -153612,6 +153612,44 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--13642c0a-c073-5d58-be8d-05cd108ee4f6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T12:33:49.000Z",
+      "modified": "2026-12-10T12:33:49.000Z",
+      "name": "H2 Database: Remote authenticated code execution",
+      "description": "## Overview\n\nThe German Federal Office for Information Security (BSI) reports a vulnerability in the H2 database engine that enables an authenticated remote attacker to execute arbitrary code. The vulnerability requires the attacker to have existing authentication to the target system.\n\n## Recommendation\n\n- Identify and audit all instances of H2 database software within the environment.\n- Implement strict access controls to limit database authentication to authorized users and systems only.\n- Monitor database administrative activity and configuration changes for unauthorized modifications or unexpected execution patterns.\n- Refer to official vendor updates for patch availability and application instructions.",
+      "published": "2026-12-10T12:33:49.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--071ca777-2111-5eb3-9bf2-78c48a9fd34f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-h2-database-rce",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-h2-database-rce/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-0098"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-h2-database-rce",
+      "x_craftedsignal_event_id": "brief-2026-12-10-h2-database-rce",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-h2-database-rce/",
+      "x_craftedsignal_activity_at": "2026-12-10T12:33:49.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -386683,6 +386721,13 @@
       "id": "software--071c382b-f1d9-5420-939f-fc1de6b2fedd",
       "name": "DJI Mini 2 (\u003c= 01.07.0200)",
       "vendor": "DJI"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--071ca777-2111-5eb3-9bf2-78c48a9fd34f",
+      "name": "H2",
+      "vendor": "H2 Database"
     },
     {
       "type": "software",

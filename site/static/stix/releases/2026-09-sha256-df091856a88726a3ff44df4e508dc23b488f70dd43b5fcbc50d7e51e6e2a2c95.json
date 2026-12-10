@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--eb9b91a7-7657-579e-9e9f-f6ec4d349d7a",
+  "id": "bundle--f6b51e14-28a5-5673-af0e-391227aceecb",
   "objects": [
     {
       "type": "attack-pattern",
@@ -6400,17 +6400,6 @@
       "relationship_type": "has",
       "source_ref": "software--15a820ad-4e03-5a5e-8309-a0296d2c2d45",
       "target_ref": "vulnerability--3a38d5d7-c696-5030-a462-29ef558589df"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--16987040-7908-549b-ab25-dfd616902440",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--15515fc5-71cf-5352-a0a9-e169ca7b2d7e",
-      "target_ref": "vulnerability--18ce0db3-3964-5004-ab30-47b39bcdee26"
     },
     {
       "type": "relationship",
@@ -23443,17 +23432,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--ac0cc599-f264-536d-b9a1-1d614315184b",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T12:31:03.000Z",
-      "modified": "2026-09-11T12:31:03.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--0155eb3a-b30e-5c39-aae9-d83381c3fa56",
-      "target_ref": "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--ac2a604d-5b13-55a1-b0fc-42959ebb63fc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-13T21:17:50.000Z",
@@ -33828,61 +33806,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--0155eb3a-b30e-5c39-aae9-d83381c3fa56",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T12:31:03.000Z",
-      "modified": "2026-09-11T12:31:03.000Z",
-      "name": "Universal XSS in UC Browser for Android via ucapi Bridge",
-      "description": "## Overview\n\nCVE-2026-78997 is a high-severity Universal Cross-Site Scripting (UXSS) vulnerability discovered in UC Browser for Android (version 13.7.8.1314 and likely earlier). The flaw exists within the application's privileged `ucapi` JavaScript bridge, specifically related to how the `account.openLoginWindow` API handles login callbacks. Attackers can leverage a reflected XSS vulnerability on the whitelisted domain `mtmsg.uc.cn` to register malicious JavaScript as a callback in native memory. Due to an implementation error where the callback is stored with an empty URL guard, it persists across page navigations. When a user interacts with the native login dialog and subsequently dismisses it, the browser executes the stored callback via `WebView.evaluateJavascript()` within the origin of the currently loaded page. This mechanism effectively allows an attacker to execute arbitrary code within the context of any destination website, bypassing the browser's Same-Origin Policy.\n\n## Attack Chain\n\n1. Attacker crafts a malicious URL targeting the reflected XSS parameter on the bridge-whitelisted domain `mtmsg.uc.cn`.\n2. The malicious URL triggers the `account.openLoginWindow` bridge API within the UC Browser environment.\n3. The attacker-supplied JavaScript payload is stored in the application's native memory as a callback.\n4. The application navigates to a victim website (e.g., a banking site or webmail) chosen by the attacker.\n5. The attacker lures the user into opening the native login dialog provided by the `ucapi` bridge.\n6. The user dismisses the dialog (e.g., presses the 'X' button or taps outside the window).\n7. The application dispatches the stored callback, which executes the malicious JavaScript payload.\n8. The payload runs in the origin context of the victim website, facilitating data theft or unauthorized actions.\n\n## Impact\n\nSuccessful exploitation allows for the execution of arbitrary JavaScript in the context of any website visited by the user. This grants an attacker the ability to steal sensitive session cookies, tokens, or personal information, as well as perform actions on behalf of the user, such as modifying account settings or initiating fraudulent transactions. This vulnerability is particularly dangerous for users of mobile banking or sensitive web-based services on affected versions of UC Browser.\n\n## Recommendation\n\n1. Update UC Browser for Android to the latest patched version available from the vendor.\n2. If an update is not immediately available, restrict the use of the browser for accessing sensitive web services.\n3. Monitor device-level logs for signs of suspicious `WebView` activity if using advanced mobile threat defense tooling.\n4. Educate users to avoid clicking suspicious links that may redirect to `mtmsg.uc.cn` while using the browser.\n",
-      "published": "2026-09-11T12:31:03.000Z",
-      "labels": [
-        "mobile-security",
-        "uxss",
-        "web-vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--15515fc5-71cf-5352-a0a9-e169ca7b2d7e",
-        "vulnerability--18ce0db3-3964-5004-ab30-47b39bcdee26"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-cve-2026-78997",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-78997/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://gist.github.com/OmriInbar-Novee/9fd65fe08c1b1cff6a19350e44425de2"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78997"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.hunt-benito.com/blog/the-callback-that-outlived-the-page-cve-2026-78997-uc-browser-android-universal-xss/"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-cve-2026-78997",
-      "x_craftedsignal_event_id": "brief-2026-09-cve-2026-78997",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-78997/",
-      "x_craftedsignal_activity_at": "2026-09-11T12:31:03.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.3,
-      "x_craftedsignal_epss_max": 0.00278,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -79958,13 +79881,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--15515fc5-71cf-5352-a0a9-e169ca7b2d7e",
-      "name": "UC Browser (\u003c= 13.7.8.1314)",
-      "vendor": "UCWeb"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--157e13ab-f956-58cc-ba76-652f1e870bef",
       "name": "Data USA platform"
     },
@@ -89194,22 +89110,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-103475",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103475"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--18ce0db3-3964-5004-ab30-47b39bcdee26",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-78997",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-78997",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78997"
         }
       ]
     },
