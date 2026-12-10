@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--738d84c4-36b3-5ec8-b55a-d34fa9791395",
+  "id": "bundle--ad672545-a570-5c87-97ae-b07da326cac0",
   "objects": [
     {
       "type": "attack-pattern",
@@ -6076,6 +6076,17 @@
       "relationship_type": "uses",
       "source_ref": "report--23b8bc37-3a14-5966-9c24-bdae56f9d696",
       "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--03ac8bda-5e57-5ede-8964-27e59f70c97f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T13:33:20.000Z",
+      "modified": "2026-12-10T13:33:20.000Z",
+      "relationship_type": "attributed-to",
+      "source_ref": "report--1b8b10b0-569c-5907-8d07-f5351e6c2dd7",
+      "target_ref": "threat-actor--62567d23-95ec-5698-beb2-ddaf3da82d6f"
     },
     {
       "type": "relationship",
@@ -78823,6 +78834,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--914414bf-2d30-5357-b18f-50f0c4608544",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T13:33:20.000Z",
+      "modified": "2026-12-10T13:33:20.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--1b8b10b0-569c-5907-8d07-f5351e6c2dd7",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--91448add-4a96-5a16-9202-b52ef32ac4e5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-14T22:06:01.000Z",
@@ -88576,6 +88598,17 @@
       "relationship_type": "has",
       "source_ref": "software--864a315c-a985-546e-9113-b24be658a2c5",
       "target_ref": "vulnerability--23dbd58d-d2a1-581e-9a0a-a332423f3d04"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a40fe4bb-092b-5586-8371-2019b38b4271",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T13:33:20.000Z",
+      "modified": "2026-12-10T13:33:20.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--1b8b10b0-569c-5907-8d07-f5351e6c2dd7",
+      "target_ref": "attack-pattern--26ef37e6-18b0-51e5-b888-57037be44a7c"
     },
     {
       "type": "relationship",
@@ -161159,6 +161192,52 @@
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_epss_max": 0.00422,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1b8b10b0-569c-5907-8d07-f5351e6c2dd7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T13:33:20.000Z",
+      "modified": "2026-12-10T13:33:20.000Z",
+      "name": "Turntag ICS Malware Targeted Rockwell Automation PLCs",
+      "description": "## Overview\nIndustrial cybersecurity firm Dragos has documented Turntag, a collection of Python scripts acting as industrial control systems (ICS) malware. Turntag does not exploit vulnerabilities or require credentials, instead using native read and write commands legitimate to Rockwell Automation engineering software. It was used by the threat actor Struvite in a second wave of a campaign conducted between July 28 and 31, 2026, targeting over 300 CompactLogix controllers across water, wastewater, oil and gas, and manufacturing facilities.\n\n## Attack Chain\nStruvite conducted a two-wave campaign against more than 2,000 internet-exposed Rockwell PLCs. The first wave targeted roughly 1,800 MicroLogix controllers using tools suspected to be based on the publicly available EtherSploit/IP to halt devices, erase memory, and reset passwords and IPs. The second wave utilized Turntag to modify stored values on CompactLogix controllers to alter alarm timers, force bypass and shutdown settings, switch equipment on, and reroute alarm notifications.\n\n## Impact\nTurntag operations aimed to strip away safeguards and push physical processes to their limits. Depending on site-specific safety measures and programming, these changes could cause tanks to overflow, pressure to build up, or equipment to shut down. Tampering might go unnoticed until physical processes are affected. The broader campaign, including the first wave of attacks, impacted over 100 US water utilities, leading to manual operations, boil water advisories, and site outages.\n\n## Recommendation\nDragos recommends removing PLCs from the internet and restricting which hosts can write to them. While CIP Security can prevent Turntag-style attacks, the affected CompactLogix 5370 controllers do not support this feature.",
+      "published": "2026-12-10T13:33:20.000Z",
+      "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
+        "attack-pattern--26ef37e6-18b0-51e5-b888-57037be44a7c",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--48ca0f71-58d8-574c-aa51-db0d459d31e0",
+        "software--5c20b17e-7ffc-5261-ad34-7ecadb0cba9d",
+        "software--ec846e2e-b389-592a-9383-f5bb170a1eed",
+        "threat-actor--62567d23-95ec-5698-beb2-ddaf3da82d6f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-turntag-ics-malware",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-turntag-ics-malware/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-turntag-ics-malware",
+      "x_craftedsignal_event_id": "brief-2026-12-10-turntag-ics-malware",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-turntag-ics-malware/",
+      "x_craftedsignal_activity_at": "2026-12-10T13:33:20.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "threat",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "confirmed_active",
+        "source_url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
+        "observed_at": "2026-07-26T00:00:00.000Z",
+        "confidence": "high"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -398682,6 +398761,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--48ca0f71-58d8-574c-aa51-db0d459d31e0",
+      "name": "CompactLogix 5370",
+      "vendor": "Rockwell Automation"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--48cc935f-46f8-5c4d-95e1-289a43f1440e",
       "name": "DreameHome cloud API (\u003c 2026-10-14)",
       "vendor": "Dreame"
@@ -401792,6 +401878,13 @@
       "id": "software--5c0eb8bb-f5ba-532f-9f1b-a633c9089352",
       "name": "DJI Mavic 3 Pro (\u003c= 01.01.0700)",
       "vendor": "DJI"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--5c20b17e-7ffc-5261-ad34-7ecadb0cba9d",
+      "name": "MicroLogix",
+      "vendor": "Rockwell Automation"
     },
     {
       "type": "software",
@@ -424997,6 +425090,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--ec846e2e-b389-592a-9383-f5bb170a1eed",
+      "name": "CompactLogix",
+      "vendor": "Rockwell Automation"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--ec94c23d-9750-5e1a-991e-ee1ff858f84f",
       "name": "parse5 (\u003c 8.1.1)",
       "vendor": "inikulin"
@@ -428212,6 +428312,15 @@
       "created": "2025-01-01T00:00:00.000Z",
       "modified": "2025-01-01T00:00:00.000Z",
       "name": "BabidiGhost"
+    },
+    {
+      "type": "threat-actor",
+      "spec_version": "2.1",
+      "id": "threat-actor--62567d23-95ec-5698-beb2-ddaf3da82d6f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Struvite"
     },
     {
       "type": "threat-actor",
