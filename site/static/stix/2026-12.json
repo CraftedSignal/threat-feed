@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--84cc9af3-f956-5d5d-85b0-7724a023cf92",
+  "id": "bundle--96ab8479-9538-5c28-a1f1-666e9d4487af",
   "objects": [
     {
       "type": "attack-pattern",
@@ -17153,6 +17153,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--55694005-c873-547b-893a-60bd5cfe8fd8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--876dd35a-026f-5b3f-ade4-28afb4cf339f",
+      "target_ref": "vulnerability--249814aa-1549-533e-aca0-d02733e12da9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--5576c3b1-b7ae-54fc-825b-dde22f4bb5ad",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -25828,6 +25839,17 @@
       "relationship_type": "has",
       "source_ref": "software--bced6ef0-dedb-589b-90b2-1db003e5a641",
       "target_ref": "vulnerability--893b1601-2ca7-5a99-a86e-e42579986216"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8459a3c2-c99d-55f7-a7fb-1e4e4cd9e018",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--876dd35a-026f-5b3f-ade4-28afb4cf339f",
+      "target_ref": "vulnerability--99291673-6fae-583b-84aa-27449fcdf8fa"
     },
     {
       "type": "relationship",
@@ -80590,6 +80612,52 @@
       },
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5b61ff6a-99a5-5276-b7bd-82a78d9a0708",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T03:19:46.000Z",
+      "modified": "2026-12-10T03:19:46.000Z",
+      "name": "qs: arrayLimit bypass denial of service (CVE-2026-2391)",
+      "description": "## Overview\nThe qs library for Node.js contains a vulnerability where the `arrayLimit` configuration is bypassed when the `comma: true` option is enabled. This allows an attacker to send query parameters containing a large number of comma-separated values, causing the library to allocate arbitrarily large arrays in memory.\n\n## Attack Chain\nWhen `comma: true` is enabled, the `parseArrayValue` function parses comma-separated strings as arrays. The enforcement of `arrayLimit` occurs after this parsing, allowing the creation of arrays that exceed configured thresholds.\n\n## Impact\nSuccessful exploitation can lead to a Denial of Service (DoS) condition through excessive memory allocation.\n\n## Recommendation\nUpgrade to qs 6.14.2 or later. If using older release lines, upgrade to 6.10.8, 6.11.5, 6.12.7, or 6.13.5. Users of the 6.7, 6.8, and 6.9 lines should upgrade to 6.10.8 or later.",
+      "published": "2026-12-10T03:19:46.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--876dd35a-026f-5b3f-ade4-28afb4cf339f",
+        "vulnerability--249814aa-1549-533e-aca0-d02733e12da9",
+        "vulnerability--99291673-6fae-583b-84aa-27449fcdf8fa"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-qs-arraylimit-bypass-cve-2026-2391",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-qs-arraylimit-bypass-cve-2026-2391/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-2391"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-2391"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-qs-arraylimit-bypass-cve-2026-2391",
+      "x_craftedsignal_event_id": "brief-2026-12-10-qs-arraylimit-bypass-cve-2026-2391",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-qs-arraylimit-bypass-cve-2026-2391/",
+      "x_craftedsignal_activity_at": "2026-12-10T03:19:46.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 3.7,
+      "x_craftedsignal_epss_max": 0.00534,
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -147197,6 +147265,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--876dd35a-026f-5b3f-ade4-28afb4cf339f",
+      "name": "qs (\u003e= 6.7.0, \u003c 6.14.2)",
+      "vendor": "qs_project"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--877b4a6d-1640-58ac-812b-cafd66b2ecef",
       "name": "@cryptoapis-io/mcp-market-data (\u003c 0.4.0)",
       "vendor": "Crypto APIs"
@@ -161848,6 +161923,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-142383",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--249814aa-1549-533e-aca0-d02733e12da9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-2391",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-2391",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-2391"
         }
       ]
     },
@@ -187784,6 +187875,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-145279",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145279"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--99291673-6fae-583b-84aa-27449fcdf8fa",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2025-15284",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2025-15284",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15284"
         }
       ]
     },
