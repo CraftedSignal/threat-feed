@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--682cd92f-3ece-534c-b669-8469fe591949",
+  "id": "bundle--216810d3-4c2c-5276-88dd-2e6635a8cad8",
   "objects": [
     {
       "type": "attack-pattern",
@@ -14982,6 +14982,17 @@
       "relationship_type": "has",
       "source_ref": "software--4125c234-1427-5c4a-a040-901cb0024925",
       "target_ref": "vulnerability--7c4c80f7-5aa3-5b56-9329-be356399dc24"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--13bdeafb-3cbb-5abd-9492-dfbb97c6c573",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--edb3f2ef-7acf-5e4e-bd1b-c3163604adb9",
+      "target_ref": "vulnerability--c844bf72-e605-53d2-90d2-79a01ee0620b"
     },
     {
       "type": "relationship",
@@ -50769,6 +50780,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--598d8633-a83f-59e2-816a-b181cb8e1f3d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--7dacdf74-8a83-51d5-af41-645b7bc8afeb",
+      "target_ref": "vulnerability--c844bf72-e605-53d2-90d2-79a01ee0620b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--598ee734-34ac-58e3-bd1c-09d81688fdda",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-16T13:59:20.000Z",
@@ -55638,6 +55660,17 @@
       "relationship_type": "has",
       "source_ref": "software--bcd1c354-11fc-5324-bff8-cd989b2c0a29",
       "target_ref": "vulnerability--d4790ae3-84c6-5b4f-8f38-cfeaed92c9fa"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--63d218ac-c3f6-5a07-b355-028e47535958",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e0b58de7-fe46-534e-a331-2f652ee62098",
+      "target_ref": "vulnerability--c844bf72-e605-53d2-90d2-79a01ee0620b"
     },
     {
       "type": "relationship",
@@ -98146,6 +98179,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--b52a68fc-eb50-548e-b933-ce253fada6de",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--621ef2da-be52-5488-b0de-877c61ed0669",
+      "target_ref": "vulnerability--c844bf72-e605-53d2-90d2-79a01ee0620b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--b53d6421-72ff-55f1-b8d1-579c31380d7d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-19T15:51:08.000Z",
@@ -112783,6 +112827,17 @@
       "relationship_type": "has",
       "source_ref": "software--b40a5b26-5851-5d1b-91c0-3f25bb278725",
       "target_ref": "vulnerability--c7820d0b-8ae9-568f-9913-093fc0acdbb0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d0d4a388-bdcb-5237-89be-fed03d9088e8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e197f2cc-2da4-52fd-8c0f-0e810594e743",
+      "target_ref": "vulnerability--c844bf72-e605-53d2-90d2-79a01ee0620b"
     },
     {
       "type": "relationship",
@@ -186145,6 +186200,55 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--331c55b6-6c7e-513d-906c-3fa0a2e7ec16",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T23:40:20.000Z",
+      "modified": "2026-12-10T23:40:20.000Z",
+      "name": "Hitachi JP1 products: Improper restriction of communication channel (CVE-2026-115312)",
+      "description": "## Overview\n\nHitachi JP1 products are susceptible to an improper restriction of communication channel to intended endpoints vulnerability, tracked as CVE-2026-115312. This vulnerability allows an attacker with low privileges and local access to potentially impact the confidentiality, integrity, and availability of the affected systems. The vulnerability requires no user interaction for exploitation.\n\n## Impact\n\nSuccessful exploitation of this vulnerability can result in high impacts to the confidentiality, integrity, and availability of the affected system components. The vulnerability carries a CVSS v3.1 base score of 7.8 (CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).\n\n## Recommendation\n\n* Update affected JP1/Integrated Management 3 - Manager, JP1/Automatic Job Management System 3 - Manager, JP1/Automatic Job Management System 3 - Agent, and JP1/Automatic Job Management System 3 - Agent Minimal Edition installations to version 13-50-32 or later.\n* Update JP1/Base installations to version 12-50-71 or later.",
+      "published": "2026-12-10T23:40:20.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--621ef2da-be52-5488-b0de-877c61ed0669",
+        "software--7dacdf74-8a83-51d5-af41-645b7bc8afeb",
+        "software--e0b58de7-fe46-534e-a331-2f652ee62098",
+        "software--e197f2cc-2da4-52fd-8c0f-0e810594e743",
+        "software--edb3f2ef-7acf-5e4e-bd1b-c3163604adb9",
+        "vulnerability--c844bf72-e605-53d2-90d2-79a01ee0620b"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-hitachi-jp1-communication-vulnerability-cve-2026-115312",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hitachi-jp1-communication-vulnerability-cve-2026-115312/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-115312"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115312"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-hitachi-jp1-communication-vulnerability-cve-2026-115312",
+      "x_craftedsignal_event_id": "brief-2026-12-10-hitachi-jp1-communication-vulnerability-cve-2026-115312",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hitachi-jp1-communication-vulnerability-cve-2026-115312/",
+      "x_craftedsignal_activity_at": "2026-12-10T23:40:20.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_epss_max": 0.00233,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -410527,6 +410631,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--621ef2da-be52-5488-b0de-877c61ed0669",
+      "name": "JP1/Base (11-00 to \u003c12-50-71)",
+      "vendor": "Hitachi"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--62237101-a3e4-5ace-aa7d-80a3ca5ff96c",
       "name": "Linux Kernel (\u003e= 6.13, \u003c 6.18.35)",
       "vendor": "Linux"
@@ -414942,6 +415053,13 @@
       "id": "software--7da73c2f-be84-5c92-82e5-16d94338615a",
       "name": "ildis (\u003c 4.17.1)",
       "vendor": "bphndigitalservice"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--7dacdf74-8a83-51d5-af41-645b7bc8afeb",
+      "name": "JP1/Automatic Job Management System 3 - Agent Minimal Edition (13-00 to \u003c13-50-32)",
+      "vendor": "Hitachi"
     },
     {
       "type": "software",
@@ -431130,6 +431248,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--e0b58de7-fe46-534e-a331-2f652ee62098",
+      "name": "JP1/Automatic Job Management System 3 - Manager (13-00 to \u003c13-50-32)",
+      "vendor": "Hitachi"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--e0ba2560-f227-5ac1-b85f-00fa288c8ecf",
       "name": "P20 Lite Firmware (\u003c 9.1.0.200; \u003c 9.1.0.200; \u003c 9.1.0.246; \u003c 9.1.0.200; \u003c 9.1.0.201; \u003c 9.1.0.201)"
     },
@@ -431319,6 +431444,13 @@
       "id": "software--e1972270-61c4-52bc-9933-15b75179901d",
       "name": "Frappe Framework (16.x \u003c 16.33.1)",
       "vendor": "Frappe"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--e197f2cc-2da4-52fd-8c0f-0e810594e743",
+      "name": "JP1/Integrated Management 3 - Manager (13-00 to \u003c13-50-32)",
+      "vendor": "Hitachi"
     },
     {
       "type": "software",
@@ -433367,6 +433499,13 @@
       "id": "software--ed939129-9d46-5347-81fe-5dfe4a49137a",
       "name": "N350RT (9.3.5u.6466, 9.3.5u.6468)",
       "vendor": "TOTOLINK"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--edb3f2ef-7acf-5e4e-bd1b-c3163604adb9",
+      "name": "JP1/Automatic Job Management System 3 - Agent (13-00 to \u003c13-50-32)",
+      "vendor": "Hitachi"
     },
     {
       "type": "software",
@@ -527415,6 +527554,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-87322",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87322"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--c844bf72-e605-53d2-90d2-79a01ee0620b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-115312",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-115312",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115312"
         }
       ]
     },
