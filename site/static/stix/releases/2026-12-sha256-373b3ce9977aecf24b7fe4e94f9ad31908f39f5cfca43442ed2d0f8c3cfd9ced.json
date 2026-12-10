@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--96ab8479-9538-5c28-a1f1-666e9d4487af",
+  "id": "bundle--6e63f20a-d80f-5185-b00f-928e2b6537ea",
   "objects": [
     {
       "type": "attack-pattern",
@@ -39703,6 +39703,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--d1664410-bac1-5ce4-92b8-c6b6324f413c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T04:55:23.000Z",
+      "modified": "2026-12-10T04:55:23.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--c8c6eed4-a5d8-500b-92e5-3c817a16e1b7",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--d166bd7c-c202-5024-b30c-98861d40c173",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -46475,6 +46486,17 @@
       "relationship_type": "has",
       "source_ref": "software--5cb3e9b0-cbae-52e7-9cff-8635cf733bc7",
       "target_ref": "vulnerability--db3c4059-4c58-5213-8dfc-de980bca2f51"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f2881cac-644d-5efe-973b-a6bcf9c1982a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3f8303f3-c429-541e-b147-7e71c912a8df",
+      "target_ref": "vulnerability--01fea05b-05e2-500a-bb32-632d2867a192"
     },
     {
       "type": "relationship",
@@ -119380,6 +119402,66 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--c8c6eed4-a5d8-500b-92e5-3c817a16e1b7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T04:55:23.000Z",
+      "modified": "2026-12-10T04:55:23.000Z",
+      "name": "Kali Forms: Unauthenticated Remote Code Execution (CVE-2026-3584)",
+      "description": "## Overview\nThe Kali Forms plugin for WordPress (up to and including version 2.4.9) contains an unauthenticated remote code execution vulnerability in the `form_process` function. The vulnerability arises because the `prepare_post_data` function maps user-supplied keys directly into internal placeholder storage without validation. An attacker can overwrite built-in placeholders (such as `{thisPermalink}`) with arbitrary PHP callables. When `_save_data` subsequently executes `call_user_func` on these placeholders, the attacker-supplied code is executed on the server. This issue is fixed in version 2.4.10, which implements strict submission key validation against a defined field map and restores trusted placeholder defaults.\n\n## Impact\nSuccessful exploitation allows unauthenticated attackers to achieve remote code execution on the server hosting the WordPress instance. This can lead to full system compromise, as demonstrated by proof-of-concept exploits that execute `phpinfo()` within the application response.\n\n## Recommendation\n- Upgrade the Kali Forms WordPress plugin to version 2.4.10 or later immediately.\n- If an immediate upgrade is not possible, disable the plugin or restrict access to forms until the patch can be applied.\n- Audit web server logs for HTTP POST requests to `/wp-admin/admin-ajax.php` that include the `kaliforms_form_process` action and suspicious keys in the `data` parameter.",
+      "published": "2026-12-10T04:55:23.000Z",
+      "labels": [
+        "cve",
+        "rce",
+        "webserver",
+        "wordpress"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--3f8303f3-c429-541e-b147-7e71c912a8df",
+        "vulnerability--01fea05b-05e2-500a-bb32-632d2867a192"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-kali-forms-rce-cve-2026-3584",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-kali-forms-rce-cve-2026-3584/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-3584"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://plugins.trac.wordpress.org/changeset/3487024/kali-forms"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=F85A466F-FCD7-52AB-BE46-9E3608AA831A\u0026utm_source=rss\u0026utm_medium=rss"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/kali-forms/kali-forms-249-unauthenticated-remote-code-execution-via-form-process"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-kali-forms-rce-cve-2026-3584",
+      "x_craftedsignal_event_id": "brief-2026-12-10-kali-forms-rce-cve-2026-3584",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-kali-forms-rce-cve-2026-3584/",
+      "x_craftedsignal_activity_at": "2026-12-10T04:55:23.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.07091,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--c9176a62-a75a-5842-8874-2519df0a7794",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T23:41:49.000Z",
@@ -143198,6 +143280,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--3f8303f3-c429-541e-b147-7e71c912a8df",
+      "name": "Kali Forms — Contact Form \u0026 Drag-and-Drop Builder (\u003c= 2.4.9)",
+      "vendor": "wpchill"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--3fad1764-d9d0-5ef8-ab48-22d689eb1357",
       "name": "teleport (\u003e= 18.0.0, \u003c 18.11.3)",
       "vendor": "gravitational"
@@ -154819,6 +154908,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-141365",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141365"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--01fea05b-05e2-500a-bb32-632d2867a192",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-3584",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-3584",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-3584"
         }
       ]
     },
