@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 60
-activity_at: "2026-12-10T22:31:58Z"
+revision: 61
+activity_at: "2026-12-10T22:35:29Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -689,6 +689,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-148084
+  - revision: 61
+    at: "2026-12-10T22:35:29Z"
+    checksum: sha256:784e2837df631cfa6da3f957f7d36ada759df7faf434af64a9c265ed23ec7ff5
+    summary: added CVE-2026-148084
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-148084
 title: Google Security Updates - December 2026
@@ -1546,7 +1554,7 @@ updates:
 
 ## Overview
 
-This roundup covers 99 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 100 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -1651,6 +1659,7 @@ This roundup covers 99 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-141877](#cve-2026-141877) | n/a | Critical | 9.6 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141877) (authoritative) |
 | [CVE-2026-147987](#cve-2026-147987) | Chrome (< 159.0.8154.58) | Critical | 9.6 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147987) (authoritative) |
 | [CVE-2026-148071](#cve-2026-148071) | Chrome (< 159.0.8154.58) | High | 8.3 | 0.36% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148071) (authoritative) |
+| [CVE-2026-148084](#cve-2026-148084) | n/a | High | 8.3 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148084) (authoritative) |
 
 
 ## By product
@@ -2518,3 +2527,9 @@ Affected products:
 - Chrome (< 159.0.8154.58)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-148071
+
+## CVE-2026-148084
+
+An integer overflow vulnerability exists in the Partition component of Google Chrome prior to version 159.0.8154.58. An attacker who has already compromised the renderer process can leverage this vulnerability by enticing a user to navigate to a crafted HTML page to execute arbitrary code outside of the browser sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-148084
