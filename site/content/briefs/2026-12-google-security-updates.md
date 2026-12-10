@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 61
-activity_at: "2026-12-10T22:35:29Z"
+revision: 62
+activity_at: "2026-12-10T22:49:39Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -699,11 +699,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-148084
+  - revision: 62
+    at: "2026-12-10T22:49:39Z"
+    checksum: sha256:7ad03dbe33c436a75d19655430b70f5d2e6e736f442df51ba0520a16bbdef8d0
+    summary: added CVE-2026-148124
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-148124
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-10T22:31:31Z"
+lastmod: "2026-12-10T22:49:05Z"
 type: threat
 types:
   - threat
@@ -1125,6 +1137,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-10T07:45:29.076183564Z
+  CVE-2026-148124:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-10T22:49:05.307896764Z
   CVE-2026-148125:
     status: verified
     source: nvd
@@ -1530,16 +1546,17 @@ cves:
     cvss: 8.3
     epss: 0.00404
     kev_status: "false"
+  - id: CVE-2026-148124
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-148084
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-148124
 updates:
-  - at: "2026-12-10T22:19:22Z"
+  - at: "2026-12-10T22:19:30Z"
     level: L2
-    summary: added CVE-2026-141873 +3
+    summary: added CVE-2026-141877, CVE-2026-147987, CVE-2026-148071
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-141873
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141877
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147987
       - https://nvd.nist.gov/vuln/detail/CVE-2026-148071
@@ -1550,6 +1567,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-148084
+  - at: "2026-12-10T22:49:05Z"
+    level: L2
+    summary: added CVE-2026-148124
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-148124
 ---
 
 ## Overview
