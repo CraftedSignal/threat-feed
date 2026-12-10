@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--703625a0-83ac-546a-b6a5-9f0d8204c9a9",
+  "id": "bundle--c6b2d77f-f639-5493-a540-fd3c201e080d",
   "objects": [
     {
       "type": "attack-pattern",
@@ -655,6 +655,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1098",
           "url": "https://attack.mitre.org/techniques/T1098"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--625bcfd0-9318-5abf-8fe9-295efe008e12",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Data Manipulation",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1565",
+          "url": "https://attack.mitre.org/techniques/T1565"
         }
       ]
     },
@@ -2182,6 +2198,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--015de70c-797b-5d02-93a8-7acbd1216572",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--d63117ad-165a-50b7-94b0-1cae226ab00c",
+      "target_ref": "vulnerability--50be5420-5467-512b-bffb-843df2bdeb47"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--016664fb-7413-58e7-b05c-2936d0674b3b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2277,6 +2304,17 @@
       "relationship_type": "has",
       "source_ref": "software--4866ff1f-6e9a-5d6a-b487-880ea6c0569a",
       "target_ref": "vulnerability--e3fd8d96-f0bb-5058-9000-af8976611bd5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0221760a-be27-5972-9a1e-61cce105e03c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T07:27:12.000Z",
+      "modified": "2026-12-10T07:27:12.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--5d1ad5fb-d556-5f51-845e-913abe880fb9",
+      "target_ref": "attack-pattern--625bcfd0-9318-5abf-8fe9-295efe008e12"
     },
     {
       "type": "relationship",
@@ -2897,6 +2935,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--05c5e752-482d-50e8-8904-d0fd17efe0b2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a3320069-5574-5e7c-971d-9053fe461c60",
+      "target_ref": "vulnerability--fe4a47dc-b2ce-5300-aa95-cbdb15ec780e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--05dc5a73-0b64-591e-ae5e-6dfa706df620",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -3003,6 +3052,17 @@
       "relationship_type": "has",
       "source_ref": "software--955bec94-5ae2-5579-9b77-08ff84c09058",
       "target_ref": "vulnerability--ef4838ff-713d-59ee-abe3-a304067e3358"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--063ade92-676b-5938-8b0f-e7398d60f172",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b67fef10-cbee-54d1-b64e-7d41054002df",
+      "target_ref": "vulnerability--f6831b45-fee6-53d5-811a-e7515ca1d55c"
     },
     {
       "type": "relationship",
@@ -5147,6 +5207,17 @@
       "modified": "2026-12-10T03:17:36.000Z",
       "relationship_type": "uses",
       "source_ref": "report--b7ee48fe-4ed1-5b35-a0a2-a8a6f9e4ab4f",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--128872dc-6fa5-59d2-86b9-23c534db1ec3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T07:28:46.000Z",
+      "modified": "2026-12-10T07:28:46.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--fd5d883b-097e-53f2-8196-09f6a835ae47",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
@@ -8448,6 +8519,17 @@
       "relationship_type": "uses",
       "source_ref": "report--c277cd50-fb5d-51d0-b1ce-0d40357fccf8",
       "target_ref": "attack-pattern--d8100894-0062-563c-a81b-7f4820e4cb88"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--23e18d36-ba7e-563e-b380-7c87853c2cc8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--61f15b2c-44d7-5cb6-9ff9-aa9f4be244bf",
+      "target_ref": "vulnerability--5bb36fc7-28c2-561e-a0da-ab59d1d68f2d"
     },
     {
       "type": "relationship",
@@ -13490,6 +13572,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3f579e71-509a-59ad-9e74-da72039bca23",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a3320069-5574-5e7c-971d-9053fe461c60",
+      "target_ref": "vulnerability--ddec9b1f-a733-559b-b690-c027075139c9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--3f59b8c3-bc4b-5d0a-8323-1204ecd773d0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -15037,6 +15130,17 @@
       "relationship_type": "uses",
       "source_ref": "report--3b09b1e4-fe6d-51a3-b649-897009f2a770",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--48aa9037-3f5e-5b47-8954-968f007dd341",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--ea71a022-0f74-5fc4-986c-774638d34042",
+      "target_ref": "vulnerability--58c682d6-70ab-5d05-a9bb-f226dd22bc12"
     },
     {
       "type": "relationship",
@@ -21146,6 +21250,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6a736493-138e-562b-80b0-000fcb940f71",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T07:28:54.000Z",
+      "modified": "2026-12-10T07:28:54.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--7593e6f1-b8cf-5e42-984a-ad11fe3e78a4",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--6a7d24cd-4b5a-5ed0-94bf-a26868ff054b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -25964,6 +26079,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--84b8252a-673f-5e52-b644-802f7b7366fa",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T07:27:40.000Z",
+      "modified": "2026-12-10T07:27:40.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--8503b3b9-1817-53ab-bd8a-8492f8a72d24",
+      "target_ref": "attack-pattern--fe1e140b-0e35-5f0d-a990-f0c9146cacb3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--84ce29e9-9e15-5bb2-8994-2a577436a3b5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -26730,6 +26856,17 @@
       "relationship_type": "has",
       "source_ref": "software--a7964c4a-e629-5fd0-95d5-da38e8e0d43c",
       "target_ref": "vulnerability--e929e685-048e-5d9c-8b0d-e44900a6dd2c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--89e559e3-36c9-56d0-82f0-b9edae5ca466",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c39e8ce0-62b4-5e3e-92cb-8ac3dd9c7bfe",
+      "target_ref": "vulnerability--049345b0-2e70-5d4c-a3d4-03319b0b815e"
     },
     {
       "type": "relationship",
@@ -27973,6 +28110,17 @@
       "relationship_type": "has",
       "source_ref": "software--0393315f-5051-56a4-9435-fde925de179b",
       "target_ref": "vulnerability--bd1c5164-55ef-59e5-97a8-85f62597dbd0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--904013d5-12f7-513f-a4ee-028cc3a0e74d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T07:28:08.000Z",
+      "modified": "2026-12-10T07:28:08.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--476e4702-96a5-58b8-b058-4a280f6a90ba",
+      "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
     },
     {
       "type": "relationship",
@@ -29271,6 +29419,17 @@
       "relationship_type": "has",
       "source_ref": "software--ade1a4c9-f5f3-5bed-9954-87360e44e06d",
       "target_ref": "vulnerability--55358793-d24a-5d6b-9351-9942bc582a41"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--97ed7f2e-dcda-5a23-bf2e-c59feaf97fa0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T07:29:25.000Z",
+      "modified": "2026-12-10T07:29:25.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d1dbb553-35ce-5e30-8790-0786011d0b8b",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -31911,6 +32070,17 @@
       "relationship_type": "uses",
       "source_ref": "report--f8e876ff-8a5c-5b6a-95a7-8269c511deab",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a63515f4-7cfd-53f1-9c09-48d3f0d4d545",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--eecb7602-bbbc-56a0-81a8-21e3fb0f04c6",
+      "target_ref": "vulnerability--8c59350a-3c92-5b8c-a193-9e64f870f812"
     },
     {
       "type": "relationship",
@@ -36557,6 +36727,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--bfeffd09-8c2c-5472-86fe-b3cfcc2c9172",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T07:27:26.000Z",
+      "modified": "2026-12-10T07:27:26.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--72c61738-ea62-53e8-83fd-53adc5e61e63",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c0000cce-c0e2-5f23-9b45-3d53e0a9881b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T00:33:59.000Z",
@@ -37389,6 +37570,17 @@
       "relationship_type": "has",
       "source_ref": "software--d12eae1d-2415-51b0-b41f-854ca7aec260",
       "target_ref": "vulnerability--479bb66d-9399-5ef4-bd45-e74086dd3ac9"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c4869009-b243-59f5-ae82-264e0bb5fde8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--4c22aa1c-03ba-5b55-aec3-3ea8a6ae6054",
+      "target_ref": "vulnerability--8099ad32-f26f-5437-808b-9775e4daf141"
     },
     {
       "type": "relationship",
@@ -38779,6 +38971,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--cacf7ba0-7943-5864-a801-96a1aed66ddd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T07:28:08.000Z",
+      "modified": "2026-12-10T07:28:08.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--476e4702-96a5-58b8-b058-4a280f6a90ba",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--cad154c8-ef64-5238-8cbf-a543481c53fc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T19:45:54.000Z",
@@ -39061,6 +39264,17 @@
       "relationship_type": "has",
       "source_ref": "software--0189de1d-352d-59f0-a10a-b3e3d645704b",
       "target_ref": "vulnerability--b70bb44b-49bf-5c92-9205-9e136f36eccd"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--cc9a3ea0-31f9-52a7-b681-fd7a311b83b8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T07:28:00.000Z",
+      "modified": "2026-12-10T07:28:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--1447ef41-b399-5c6e-8922-97d0e93fd373",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -45566,6 +45780,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--ece9402a-4337-506d-899e-471b9b11d060",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--61f15b2c-44d7-5cb6-9ff9-aa9f4be244bf",
+      "target_ref": "vulnerability--b3293945-021b-5966-8381-7de81e4f29d3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--ecff1bb1-7517-548b-9c30-6911a1536214",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -45661,6 +45886,17 @@
       "relationship_type": "has",
       "source_ref": "software--d366d648-61a4-50cf-bf2b-c8784d9aeebc",
       "target_ref": "vulnerability--e2181f39-805f-5311-a12b-41a72cf46d92"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ed887e37-6707-5fd7-9eb5-8b901d66babc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8f456e95-639a-57dc-ae60-fbcbcbae6e6b",
+      "target_ref": "vulnerability--afb41e3a-33a9-5086-81ff-f08766263b54"
     },
     {
       "type": "relationship",
@@ -46992,6 +47228,17 @@
       "relationship_type": "has",
       "source_ref": "software--0741569e-6935-59f2-8a75-aed8a25bded2",
       "target_ref": "vulnerability--e15552d8-ded3-5643-828a-f3454c34e8d8"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f4029868-13b1-5e1d-9574-91cf78093d2c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T07:28:00.000Z",
+      "modified": "2026-12-10T07:28:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--1447ef41-b399-5c6e-8922-97d0e93fd373",
+      "target_ref": "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a"
     },
     {
       "type": "relationship",
@@ -55387,6 +55634,58 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1447ef41-b399-5c6e-8922-97d0e93fd373",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T07:28:00.000Z",
+      "modified": "2026-12-10T07:28:00.000Z",
+      "name": "My Tickets: Stored cross-site scripting (CVE-2026-136938)",
+      "description": "## Overview\n\nThe My Tickets - Accessible Event Ticketing plugin for WordPress is vulnerable to Stored Cross-Site Scripting (XSS) due to insufficient input sanitization and output escaping. The vulnerability exists in the 'mt_cart_order[\u0026lt;event_id\u003e][\u0026lt;key\u003e][count]' parameter. Unauthenticated attackers can inject arbitrary web scripts that execute whenever a user views an affected page. The vulnerability is restricted to frontend rendering; the wp-admin payment edit screen remains unaffected due to existing wp_kses sanitization.\n\n## Attack Chain\n\n1. An unauthenticated attacker creates a payment record through the plugin.\n2. The attacker injects a malicious script into the 'mt_cart_order' parameter during the purchase process.\n3. The attacker crafts a specific URL targeting the /purchase/ endpoint, including the 'payment_id' for the injected record.\n4. The attacker delivers this crafted link to a privileged user (e.g., an administrator).\n5. The privileged user accesses the link within 300 seconds of the payment creation, triggering the XSS payload in the context of the privileged user's session.\n\n## Impact\n\nSuccessful exploitation allows an attacker to execute arbitrary scripts in the browser session of a privileged user who visits the crafted payment page. This could lead to account takeover, unauthorized administrative actions, or theft of sensitive session data. Exploitation is temporally constrained by a 5-minute (300-second) window following payment creation.\n\n## Recommendation\n\n- Inventory all WordPress instances running the 'My Tickets - Accessible Event Ticketing' plugin.\n- Monitor logs for unusual access patterns to the '/purchase/' endpoint, particularly those involving parameters that do not conform to expected numeric input types for payment IDs or counts.\n- Restrict administrative access to sensitive areas of the WordPress site while a fix is unavailable.\n- Monitor vendor security notices for updates that address this vulnerability; as of this brief, no patched version has been identified.",
+      "published": "2026-12-10T07:28:00.000Z",
+      "labels": [
+        "attack.execution",
+        "attack.initial-access",
+        "attack.t1059.007",
+        "attack.t1190"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--61f15b2c-44d7-5cb6-9ff9-aa9f4be244bf",
+        "vulnerability--5bb36fc7-28c2-561e-a0da-ab59d1d68f2d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-my-tickets-xss-cve-2026-136938",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-my-tickets-xss-cve-2026-136938/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-136938"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136938"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-my-tickets-xss-cve-2026-136938",
+      "x_craftedsignal_event_id": "brief-2026-12-10-my-tickets-xss-cve-2026-136938",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-my-tickets-xss-cve-2026-136938/",
+      "x_craftedsignal_activity_at": "2026-12-10T07:28:00.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -64374,6 +64673,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--2f2183f4-9f5c-518e-8891-71f53e04dc1e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T07:29:06.000Z",
+      "modified": "2026-12-10T07:29:06.000Z",
+      "name": "WPGlobus: Stored Cross-Site Scripting (CVE-2026-147722)",
+      "description": "## Overview\nThe WPGlobus plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'language' parameter in all versions up to and including 3.0.8. The vulnerability arises from insufficient input sanitization and output escaping. An unauthenticated attacker can inject arbitrary web scripts into pages that execute when a user accesses the page, provided the WPGlobus Switcher button type is configured to 'languageCode' or 'flagCode'. The default 'flagLanguage' configuration does not render the value as HTML and is not vulnerable.\n\n## Impact\nSuccessful exploitation allows unauthenticated attackers to execute arbitrary web scripts in the browser of a user visiting an affected page. The vulnerability is assigned a CVSS v3.1 base score of 7.2.\n\n## Recommendation\n- Verify the current configuration of the WPGlobus Switcher button. If currently set to 'languageCode' or 'flagCode', consider switching to 'flagLanguage' to mitigate the rendering of malicious payloads until an update is available.\n- Monitor the vendor's security updates for a fix addressing CVE-2026-147722 for affected versions 3.0.8 and earlier.\n- Audit web server logs for suspicious activity targeting the 'language' parameter within requests directed at pages using WPGlobus.",
+      "published": "2026-12-10T07:29:06.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--4c22aa1c-03ba-5b55-aec3-3ea8a6ae6054",
+        "vulnerability--8099ad32-f26f-5437-808b-9775e4daf141"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-wpglobus-xss-cve-2026-147722",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-wpglobus-xss-cve-2026-147722/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147722"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147722"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-wpglobus-xss-cve-2026-147722",
+      "x_craftedsignal_event_id": "brief-2026-12-10-wpglobus-xss-cve-2026-147722",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-wpglobus-xss-cve-2026-147722/",
+      "x_craftedsignal_activity_at": "2026-12-10T07:29:06.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--2f256368-667b-57f3-bd4b-4b22fd397769",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T21:34:49.000Z",
@@ -72704,6 +73047,52 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--476e4702-96a5-58b8-b058-4a280f6a90ba",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T07:28:08.000Z",
+      "modified": "2026-12-10T07:28:08.000Z",
+      "name": "WP Job Portal: Stored Cross-Site Scripting and Privilege Escalation (CVE-2026-140088)",
+      "description": "## Overview\nThe WP Job Portal - AI-Powered Recruitment System for Company or Job Board website plugin for WordPress is affected by a stored cross-site scripting vulnerability in the 'duration' parameter. An attacker can elevate their privileges from a registered subscriber to the 'Employer' role via the role-choice screen. Once elevated, the attacker can submit job listings containing malicious JavaScript payloads. Exploitation requires either an existing subscriber account or, if open registration is enabled on the WordPress site, an account created by an unauthenticated attacker. No fix information is currently available.\n\n## Attack Chain\n1. Attacker registers as a new subscriber (requires open registration) or authenticates with existing subscriber access.\n2. Attacker navigates to the role-choice screen to elevate their account to the 'Employer' role.\n3. Attacker accesses the 'Add Job' form within the plugin.\n4. Attacker inserts a script payload prefixed with whitespace into the 'duration' parameter.\n5. The payload is stored on the server.\n6. The payload executes when an administrative user or other victim visits the page containing the malicious job posting.\n\n## Impact\nSuccessful exploitation allows an attacker to inject arbitrary web scripts into the WordPress site, potentially leading to session hijacking, site defacement, or further unauthorized actions in the context of other users. The vulnerability also facilitates unauthorized privilege escalation to the 'Employer' role.\n\n## Recommendation\n- Disable open registration on WordPress sites using this plugin until a patch is released.\n- Review all user accounts associated with the 'Employer' role for suspicious activity or unauthorized elevation.\n- Restrict access to the plugin's 'Add Job' functionality to trusted user roles only.\n- Monitor the plugin developer's official channels for an update beyond version 2.9.2.",
+      "published": "2026-12-10T07:28:08.000Z",
+      "object_refs": [
+        "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19",
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--d63117ad-165a-50b7-94b0-1cae226ab00c",
+        "vulnerability--50be5420-5467-512b-bffb-843df2bdeb47"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-wp-job-portal-xss-cve-2026-140088",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-wp-job-portal-xss-cve-2026-140088/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-140088"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140088"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-wp-job-portal-xss-cve-2026-140088",
+      "x_craftedsignal_event_id": "brief-2026-12-10-wp-job-portal-xss-cve-2026-140088",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-wp-job-portal-xss-cve-2026-140088/",
+      "x_craftedsignal_activity_at": "2026-12-10T07:28:08.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -81570,6 +81959,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--5d1ad5fb-d556-5f51-845e-913abe880fb9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T07:27:12.000Z",
+      "modified": "2026-12-10T07:27:12.000Z",
+      "name": "ProfilePress: Authorization bypass in legacy avatar deletion (CVE-2026-131840)",
+      "description": "## Overview\n\nThe ProfilePress plugin for WordPress is vulnerable to an authorization bypass in versions up to and including 4.18.1 (CVE-2026-131840). The vulnerability arises from improper verification of user authorization for critical actions, enabling unauthenticated attackers to permanently delete legacy WP User Avatar attachments, associated metadata, and the underlying files from the disk site-wide.\n\n## Attack Chain\n\n1. An unauthenticated visitor can obtain a valid nonce for user_id=0 from a public ProfilePress registration form.\n2. The attacker triggers the vulnerability by sending requests to front-end URLs that do not contain the 'profilepress-edit-profile' shortcode. The login redirect guard, which would otherwise prevent the action, only triggers on pages containing that shortcode.\n\n## Impact\n\nSuccessful exploitation results in the permanent loss of all site-wide legacy WP User Avatar attachments, including removal of post rows, associated metadata, and files stored on the disk.\n\n## Recommendation\n\nAt the time of this brief, no fixed release information is provided in the source evidence. Remediation status is unknown.",
+      "published": "2026-12-10T07:27:12.000Z",
+      "object_refs": [
+        "attack-pattern--625bcfd0-9318-5abf-8fe9-295efe008e12",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--8f456e95-639a-57dc-ae60-fbcbcbae6e6b",
+        "vulnerability--afb41e3a-33a9-5086-81ff-f08766263b54"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-profilepress-auth-bypass-cve-2026-131840",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-profilepress-auth-bypass-cve-2026-131840/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-131840"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131840"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-profilepress-auth-bypass-cve-2026-131840",
+      "x_craftedsignal_event_id": "brief-2026-12-10-profilepress-auth-bypass-cve-2026-131840",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-profilepress-auth-bypass-cve-2026-131840/",
+      "x_craftedsignal_activity_at": "2026-12-10T07:27:12.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--5d1dcef9-74e1-5189-a647-558091fac66f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T20:36:17.000Z",
@@ -88893,6 +89327,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--72c61738-ea62-53e8-83fd-53adc5e61e63",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T07:27:26.000Z",
+      "modified": "2026-12-10T07:27:26.000Z",
+      "name": "Nexi XPay: Stored Cross-Site Scripting and Authentication Bypass (CVE-2026-132204)",
+      "description": "## Overview\n\nThe Nexi XPay plugin for WordPress is vulnerable to Stored Cross-Site Scripting (XSS) via the 'messaggio' parameter in all versions up to and including 8.4.0. The vulnerability stems from insufficient input sanitization and output escaping. Furthermore, the plugin's default configuration facilitates authentication bypasses. The 'nexi_xpay_mac' secret remains empty after activation, allowing attackers to compute valid SHA1 signatures. Additionally, the 'isExpectedCodTrans()' function improperly validates transactions, as it compares empty strings for incomplete transactions, effectively bypassing order-match gate checks.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated attackers to inject arbitrary web scripts that execute within the context of users accessing the affected page. The authentication bypass vulnerabilities may allow attackers to manipulate order processing or perform unauthorized actions by forging signatures.\n\n## Recommendation\n\nAs of the current advisory, no fixed version is reported. Organizations should inventory the Nexi XPay plugin and monitor for unusual traffic or input targeting the 'messaggio' parameter. Implement strict monitoring for administrative changes or unauthorized order updates until an official patch is released.",
+      "published": "2026-12-10T07:27:26.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--b67fef10-cbee-54d1-b64e-7d41054002df",
+        "vulnerability--f6831b45-fee6-53d5-811a-e7515ca1d55c"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-nexi-xpay-xss-cve-2026-132204",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-nexi-xpay-xss-cve-2026-132204/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-132204"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132204"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-nexi-xpay-xss-cve-2026-132204",
+      "x_craftedsignal_event_id": "brief-2026-12-10-nexi-xpay-xss-cve-2026-132204",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-nexi-xpay-xss-cve-2026-132204/",
+      "x_craftedsignal_activity_at": "2026-12-10T07:27:26.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--72dd0285-8c87-5d0f-901a-ec440bcdc6f5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-08T08:13:24.000Z",
@@ -89724,6 +90203,51 @@
       },
       "x_craftedsignal_cvss_max": 8.8,
       "x_craftedsignal_epss_max": 0.00522,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7593e6f1-b8cf-5e42-984a-ad11fe3e78a4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T07:28:54.000Z",
+      "modified": "2026-12-10T07:28:54.000Z",
+      "name": "WPClever WPC Product Bundles for WooCommerce Stored Cross-Site Scripting (CVE-2026-147721)",
+      "description": "## Overview\nThe WPC Product Bundles for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting (XSS) via the 'woosb_ids' parameter. According to the NVD, all versions up to and including 8.8.3 are affected. The vulnerability arises due to insufficient input sanitization and output escaping.\n\n## Impact\nUnauthenticated attackers can inject arbitrary web scripts into pages. These scripts execute when a user accesses an injected page, which may lead to actions taken on behalf of the victim.\n\n## Recommendation\nThere is currently no information regarding a fixed release. Users should monitor for updates from the vendor (WPClever).",
+      "published": "2026-12-10T07:28:54.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c39e8ce0-62b4-5e3e-92cb-8ac3dd9c7bfe",
+        "vulnerability--049345b0-2e70-5d4c-a3d4-03319b0b815e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-wpc-product-bundles-xss-cve-2026-147721",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-wpc-product-bundles-xss-cve-2026-147721/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147721"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147721"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-wpc-product-bundles-xss-cve-2026-147721",
+      "x_craftedsignal_event_id": "brief-2026-12-10-wpc-product-bundles-xss-cve-2026-147721",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-wpc-product-bundles-xss-cve-2026-147721/",
+      "x_craftedsignal_activity_at": "2026-12-10T07:28:54.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -95643,6 +96167,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--8503b3b9-1817-53ab-bd8a-8492f8a72d24",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T07:27:40.000Z",
+      "modified": "2026-12-10T07:27:40.000Z",
+      "name": "GamiPress: Sensitive information exposure (CVE-2026-135624)",
+      "description": "## Overview\n\nThe GamiPress WordPress plugin, versions 8.1.8 and earlier, contains a vulnerability in the handling of the 'user_id' parameter that results in Sensitive Information Exposure. An unauthenticated attacker can exploit this to access the complete earnings history of any site user. This includes point awards, deductions, achievement completions, rank status, and credential verification URLs that are intended to be private. \n\n## Impact\n\nSuccessful exploitation allows unauthenticated users to extract sensitive user data, including personal achievement history, point records, and private verification URLs. The vulnerability relies on a nonce that is exposed within the front-end JavaScript object of every page, allowing an attacker to easily obtain the necessary credential to perform the unauthorized request.\n\n## Recommendation\n\n- Monitor site logs for suspicious HTTP requests involving the 'user_id' parameter directed at GamiPress endpoints.\n- Review GamiPress vendor updates for a patch addressing CVE-2026-135624; currently, no fix has been disclosed by the vendor.\n- In the absence of a patch, restrict access to the GamiPress plugin functionality if it is not critical to operations, or implement temporary WAF rules to block unauthorized requests containing malicious user_id parameters.",
+      "published": "2026-12-10T07:27:40.000Z",
+      "object_refs": [
+        "attack-pattern--fe1e140b-0e35-5f0d-a990-f0c9146cacb3",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a3320069-5574-5e7c-971d-9053fe461c60",
+        "vulnerability--ddec9b1f-a733-559b-b690-c027075139c9"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-gamipress-info-exposure-cve-2026-135624",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-gamipress-info-exposure-cve-2026-135624/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-135624"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135624"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-gamipress-info-exposure-cve-2026-135624",
+      "x_craftedsignal_event_id": "brief-2026-12-10-gamipress-info-exposure-cve-2026-135624",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-gamipress-info-exposure-cve-2026-135624/",
+      "x_craftedsignal_activity_at": "2026-12-10T07:27:40.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--85509a37-58e6-52ce-ad7b-6c2af4b65527",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T17:46:31.000Z",
@@ -97822,31 +98391,37 @@
       "id": "report--8b1cec0d-18d7-521d-b4e2-df72f90dc6b3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T21:42:38.000Z",
-      "modified": "2026-12-09T22:32:51.000Z",
+      "modified": "2026-12-10T07:30:14.000Z",
       "name": "Google Security Updates - December 2026",
-      "description": "## Overview\n\nThis roundup covers 29 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, TensorFlow.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-28592](#cve-2026-28592) | Android | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28592) (authoritative) |\n| [CVE-2026-49936](#cve-2026-49936) | Android (\u003c= 17 QPR2) | High | 7.5 | 0.60% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-49936) (authoritative) |\n| [CVE-2026-55296](#cve-2026-55296) | Android (17 QPR2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55296) (authoritative) |\n| [CVE-2026-59041](#cve-2026-59041) | Android (17 QPR2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59041) (authoritative) |\n| [CVE-2026-28646](#cve-2026-28646) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28646) (authoritative) |\n| [CVE-2026-45530](#cve-2026-45530) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-45530) (authoritative) |\n| [CVE-2026-58887](#cve-2026-58887) | Android (17 QPR2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58887) (authoritative) |\n| [CVE-2026-58889](#cve-2026-58889) | Android | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58889) (authoritative) |\n| [CVE-2026-58849](#cve-2026-58849) | Android (17.0.qpr2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58849) (authoritative) |\n| [CVE-2026-58999](#cve-2026-58999) | Android (17.0:qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58999) (authoritative) |\n| [CVE-2026-55267](#cve-2026-55267) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55267) (authoritative) |\n| [CVE-2026-59036](#cve-2026-59036) | Android (17.0:qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59036) (authoritative) |\n| [CVE-2026-58948](#cve-2026-58948) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58948) (authoritative) |\n| [CVE-2026-59038](#cve-2026-59038) | Android (17.0:qpr2) | High | 8.4 | 0.19% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59038) (authoritative) |\n| [CVE-2026-58950](#cve-2026-58950) | Android (17.0:qpr2) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58950) (authoritative) |\n| [CVE-2026-58952](#cve-2026-58952) | Android (17.0.qpr2) | High | 7.5 | 0.54% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58952) (authoritative) |\n| [CVE-2026-55291](#cve-2026-55291) | Android (17.0:qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55291) (authoritative) |\n| [CVE-2026-59040](#cve-2026-59040) | Android (17.0:qpr2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59040) (authoritative) |\n| [CVE-2020-26269](#cve-2020-26269) | TensorFlow (2.4.0rc0, 2.4.0rc1, 2.4.0rc2, 2.4.0rc3, 2.4.0rc4) | High | 7.5 | 0.70% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-26269) (authoritative) |\n| [CVE-2026-2648](#cve-2026-2648) | Chrome (\u003c 145.0.7632.109) | High | 8.8 | 0.46% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-2648) (authoritative) |\n| [CVE-2026-4455](#cve-2026-4455) | Chrome (\u003c 146.0.7680.153) | High | 8.8 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-4455) (authoritative) |\n| [CVE-2026-6306](#cve-2026-6306) | Chrome (\u003c 147.0.7727.101) | High | 8.8 | 0.35% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-6306) (authoritative) |\n| [CVE-2026-55268](#cve-2026-55268) | n/a | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55268) (authoritative) |\n| [CVE-2026-58860](#cve-2026-58860) | n/a | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58860) (authoritative) |\n| [CVE-2026-58820](#cve-2026-58820) | Android (16.0) | High | 7.8 | 0.08% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58820) (authoritative) |\n| [CVE-2026-141718](#cve-2026-141718) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141718) (authoritative) |\n| [CVE-2026-141722](#cve-2026-141722) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141722) (authoritative) |\n| [CVE-2026-58858](#cve-2026-58858) | Android (17.0.qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58858) (authoritative) |\n| [CVE-2026-0021](#cve-2026-0021) | Android | High | 8.4 | 0.10% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-0021) (authoritative) |\n\n\n## By product\n\n- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889), [CVE-2026-58849](#cve-2026-58849), [CVE-2026-58999](#cve-2026-58999), [CVE-2026-55267](#cve-2026-55267), [CVE-2026-59036](#cve-2026-59036), [CVE-2026-58948](#cve-2026-58948), [CVE-2026-59038](#cve-2026-59038), [CVE-2026-58950](#cve-2026-58950), [CVE-2026-58952](#cve-2026-58952), [CVE-2026-55291](#cve-2026-55291), [CVE-2026-59040](#cve-2026-59040), [CVE-2026-58820](#cve-2026-58820), [CVE-2026-58858](#cve-2026-58858), [CVE-2026-0021](#cve-2026-0021)\n- **Chrome**: [CVE-2026-2648](#cve-2026-2648), [CVE-2026-4455](#cve-2026-4455), [CVE-2026-6306](#cve-2026-6306)\n\n## Recommendation\n\nReview affected products and apply Google's December 2026 security updates.\n\n## CVE-2026-28592\n\nCVE-2026-28592 is a privilege escalation vulnerability in the Android Framework, specifically within the UriGrantsManagerService.java component. The vulnerability arises from a confused deputy issue in the checkGrantUriPermissionUnlocked method, which can be exploited locally without user interaction or additional execution privileges to escalate privileges on the device.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-28592\n\n## CVE-2026-49936\n\nCVE-2026-49936 is a denial of service vulnerability in the Android system component, specifically within MtcLocationObject::GetLocationFromMessage. The vulnerability arises from a logic error that can be triggered remotely without user interaction or elevated privileges, leading to a denial of service state on the affected device.\n\nAffected products:\n- Android (\u003c= 17 QPR2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-49936\n\n## CVE-2026-55296\n\nA privilege escalation vulnerability exists in the 'prepare_app_cache_dir' function of 'utils.cpp' within the Android framework. The issue arises from a confused deputy scenario, which allows a local attacker to escalate privileges without requiring additional execution permissions or user interaction.\n\nAffected products:\n- Android (17 QPR2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-55296\n\n## CVE-2026-59041\n\nA permission bypass vulnerability exists in the GrammaticalInflectionService.java component of the Android framework, specifically within the setRequestedApplicationGrammaticalGender method. The vulnerability, caused by a confused deputy issue, allows for local elevation of privilege without requiring additional execution privileges or user interaction.\n\nAffected products:\n- Android (17 QPR2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-59041\n\n## CVE-2026-28646\n\nA logic error in PackageInstallerService.java within the Android framework allows for a local privilege escalation. Specifically, the setDeveloperVerificationResult method suffers from a permission bypass vulnerability that can be exploited without user interaction or additional execution privileges, potentially allowing a local attacker to elevate privileges on the device.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-28646\n\n## CVE-2026-45530\n\nCVE-2026-45530 is a critical vulnerability in the ParseManifest function of apex_manifest.cpp within the Android system. The issue stems from improper input validation, which can allow a local attacker to achieve privilege escalation without requiring additional execution privileges or user interaction.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-45530\n\n## CVE-2026-58887\n\nCVE-2026-58887 is a vulnerability in the DataLeakPrevention component of the Android framework, specifically within DataLeakPrevention.java. A logic error in the code can lead to a local elevation of privilege (EoP). The vulnerability does not require additional execution privileges or user interaction for successful exploitation.\n\nAffected products:\n- Android (17 QPR2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58887\n\n## CVE-2026-58889\n\nCVE-2026-58889 is a security vulnerability in the sae_pk_set_password function within sae_pk.c. The vulnerability involves a missing bounds check, resulting in a potential out-of-bounds write. This flaw allows a local attacker to achieve elevation of privilege without requiring additional execution privileges or user interaction.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58889\n\n## CVE-2026-58849\n\nA privilege escalation vulnerability exists in the WifiServiceImpl.java component of the Android 17 QPR2 operating system. The vulnerability, caused by a missing permission check in the addOrUpdatePasspointConfiguration function, allows a local attacker to escalate privileges without requiring additional execution privileges or user interaction.\n\nAffected products:\n- Android (17.0.qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58849\n\n## CVE-2026-58999\n\nCVE-2026-58999 is a security vulnerability in the Android Framework categorized as an elevation of privilege (EoP). The issue stems from a 'confused deputy' problem in multiple locations, allowing a local attacker to bypass permissions and escalate privileges without requiring additional execution privileges or user interaction.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58999\n\n## CVE-2026-55267\n\nA vulnerability in the PhoneInterfaceManager.java component of the Android framework allows for local privilege escalation. The issue stems from a missing permission check in multiple functions within the manager, which can be exploited without user interaction or additional execution privileges.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-55267\n\n## CVE-2026-59036\n\nCVE-2026-59036 is a privilege escalation vulnerability in the Android Framework, specifically within the postNotification method of ServiceRecord.java. The vulnerability arises from a confused deputy issue, which could allow a local attacker to escalate privileges without requiring additional execution privileges or user interaction. The vulnerability is classified as an Elevation of Privilege (EoP) flaw.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-59036\n\n## CVE-2026-58948\n\nA privilege escalation vulnerability exists in the IccPhoneBookInterfaceManager.java component of the Android framework. The issue, identified in the getAdnRecordsInEf function, arises from improper input validation, allowing a local attacker to bypass permissions and escalate privileges without requiring user interaction or additional execution permissions.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58948\n\n## CVE-2026-59038\n\nA logic error within the 'setCompoundButtonChecked' function of 'RemoteViews.java' in the Android framework can lead to a local elevation of privilege. The vulnerability does not require additional execution privileges or user interaction for successful exploitation.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-59038\n\n## CVE-2026-58950\n\nCVE-2026-58950 is a race condition vulnerability in Android 17 QPR2 that allows a local attacker to perform an elevation of privilege (EoP). The vulnerability can be exploited without requiring additional privileges or user interaction.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58950\n\n## CVE-2026-58952\n\nA denial of service vulnerability exists in the CarrierKeyDownloadManager.java component of the Android operating system. The vulnerability is triggered by an uncaught exception in the onDownloadComplete method, allowing for a remote denial of service without requiring additional privileges or user interaction.\n\nAffected products:\n- Android (17.0.qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58952\n\n## CVE-2026-55291\n\nCVE-2026-55291 is a vulnerability in the Android System component characterized as a confused deputy issue, which can lead to a local elevation of privilege. The vulnerability does not require additional execution privileges or user interaction for successful exploitation.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-55291\n\n## CVE-2026-59040\n\nA logic error in RemoteViews.java within the Android framework allows for a local privilege escalation. An attacker can exploit this vulnerability without needing additional execution privileges or user interaction, potentially gaining higher system privileges on affected devices running Android 17 QPR2.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-59040\n\n## CVE-2020-26269\n\nTensorFlow versions 2.4.0rc* contain an out-of-bounds access vulnerability in the implementation of filesystem path globbing within the GetMatchingPaths function. The issue arises from unverified assumptions regarding filesystem path matching invariants, which can lead to memory safety issues during path operations.\n\nAffected products:\n- TensorFlow (2.4.0rc0, 2.4.0rc1, 2.4.0rc2, 2.4.0rc3, 2.4.0rc4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2020-26269\n\n## CVE-2026-2648\n\nA heap buffer overflow vulnerability in the PDFium component of Google Chrome (versions prior to 145.0.7632.109) allows a remote attacker to achieve an out-of-bounds memory write by supplying a specially crafted PDF file. This vulnerability could be leveraged to execute arbitrary code within the context of the browser.\n\nAffected products:\n- Chrome (\u003c 145.0.7632.109)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-2648\n\n## CVE-2026-4455\n\nCVE-2026-4455 is a high-severity heap buffer overflow vulnerability in the PDFium component of Google Chrome. A remote attacker could potentially trigger heap corruption by convincing a user to open a specially crafted PDF file. This vulnerability was addressed in the stable channel update released on March 18, 2026.\n\nAffected products:\n- Chrome (\u003c 146.0.7680.153)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-4455\n\n## CVE-2026-6306\n\nA heap buffer overflow vulnerability exists in the PDFium component of Google Chrome prior to version 147.0.7727.101. A remote attacker could exploit this by providing a specially crafted PDF file to execute arbitrary code within the browser sandbox.\n\nAffected products:\n- Chrome (\u003c 147.0.7727.101)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-6306\n\n## CVE-2026-55268\n\nA use-after-free vulnerability exists in the avrcp_service.cc component of the Android Bluetooth service. This vulnerability allows for a paired device to perform an escalation of privilege without requiring user interaction or additional execution privileges.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-55268\n\n## CVE-2026-58860\n\nA heap buffer overflow exists in MediaBuffer.h within the Android MediaFramework component. The vulnerability can be triggered without user interaction, potentially allowing a local attacker to achieve privilege escalation on the affected device.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58860\n\n## CVE-2026-58820\n\nCVE-2026-58820 is a critical vulnerability in the Android System component that allows for local escalation of privilege due to an integer overflow leading to an out-of-bounds read/write condition. The vulnerability does not require additional execution privileges or user interaction for successful exploitation.\n\nAffected products:\n- Android (16.0)\n- Android (16.0 qpr2)\n- Android (17.0)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58820\n\n## CVE-2026-141718\n\nCVE-2026-141718 is a use-after-free vulnerability in the ServiceWorker component of Google Chrome. A remote attacker who has already compromised the renderer process can leverage this flaw via a crafted HTML page to execute arbitrary code outside of the browser sandbox.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-141718\n\n## CVE-2026-141722\n\nCVE-2026-141722 is a critical use-after-free vulnerability in the Preload component of Google Chrome. A remote attacker can exploit this via a specially crafted HTML page to execute arbitrary code outside the browser sandbox.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-141722\n\n## CVE-2026-58858\n\nA privilege escalation vulnerability exists in the Android framework's PendingIntentRecord.java due to a confused deputy flaw within the sendInner method. An attacker can exploit this locally without requiring additional execution privileges or user interaction to achieve elevation of privilege.\n\nAffected products:\n- Android (17.0.qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58858\n\n## CVE-2026-0021\n\nCVE-2026-0021 describes a vulnerability in the AppInfoBase.java component of the Android operating system. A confused deputy issue within the hasInteractAcrossUsersFullPermission function allows for a cross-user permission bypass, which can be leveraged by a local attacker to achieve privilege escalation without requiring user interaction or specific execution privileges.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-0021",
+      "description": "## Overview\n\nThis roundup covers 35 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.\n\n## Summary\n\n| CVE | Product | Severity | CVSS | EPSS | KEV | Source |\n|-----|---------|----------|------|------|-----|--------|\n| [CVE-2026-28592](#cve-2026-28592) | Android | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28592) (authoritative) |\n| [CVE-2026-49936](#cve-2026-49936) | Android (\u003c= 17 QPR2) | High | 7.5 | 0.60% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-49936) (authoritative) |\n| [CVE-2026-55296](#cve-2026-55296) | Android (17 QPR2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55296) (authoritative) |\n| [CVE-2026-59041](#cve-2026-59041) | Android (17 QPR2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59041) (authoritative) |\n| [CVE-2026-28646](#cve-2026-28646) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28646) (authoritative) |\n| [CVE-2026-45530](#cve-2026-45530) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-45530) (authoritative) |\n| [CVE-2026-58887](#cve-2026-58887) | Android (17 QPR2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58887) (authoritative) |\n| [CVE-2026-58889](#cve-2026-58889) | Android | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58889) (authoritative) |\n| [CVE-2026-58849](#cve-2026-58849) | Android (17.0.qpr2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58849) (authoritative) |\n| [CVE-2026-58999](#cve-2026-58999) | Android (17.0:qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58999) (authoritative) |\n| [CVE-2026-55267](#cve-2026-55267) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55267) (authoritative) |\n| [CVE-2026-59036](#cve-2026-59036) | Android (17.0:qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59036) (authoritative) |\n| [CVE-2026-58948](#cve-2026-58948) | Android | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58948) (authoritative) |\n| [CVE-2026-59038](#cve-2026-59038) | Android (17.0:qpr2) | High | 8.4 | 0.19% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59038) (authoritative) |\n| [CVE-2026-58950](#cve-2026-58950) | Android (17.0:qpr2) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58950) (authoritative) |\n| [CVE-2026-58952](#cve-2026-58952) | Android (17.0.qpr2) | High | 7.5 | 0.54% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58952) (authoritative) |\n| [CVE-2026-55291](#cve-2026-55291) | Android (17.0:qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55291) (authoritative) |\n| [CVE-2026-59040](#cve-2026-59040) | Android (17.0:qpr2) | High | 8.4 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59040) (authoritative) |\n| [CVE-2020-26269](#cve-2020-26269) | TensorFlow (2.4.0rc0, 2.4.0rc1, 2.4.0rc2, 2.4.0rc3, 2.4.0rc4) | High | 7.5 | 0.70% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-26269) (authoritative) |\n| [CVE-2026-2648](#cve-2026-2648) | Chrome (\u003c 145.0.7632.109) | High | 8.8 | 0.46% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-2648) (authoritative) |\n| [CVE-2026-4455](#cve-2026-4455) | Chrome (\u003c 146.0.7680.153) | High | 8.8 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-4455) (authoritative) |\n| [CVE-2026-6306](#cve-2026-6306) | Chrome (\u003c 147.0.7727.101) | High | 8.8 | 0.35% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-6306) (authoritative) |\n| [CVE-2026-55268](#cve-2026-55268) | n/a | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55268) (authoritative) |\n| [CVE-2026-58860](#cve-2026-58860) | n/a | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58860) (authoritative) |\n| [CVE-2026-58820](#cve-2026-58820) | Android (16.0) | High | 7.8 | 0.08% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58820) (authoritative) |\n| [CVE-2026-141718](#cve-2026-141718) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141718) (authoritative) |\n| [CVE-2026-141722](#cve-2026-141722) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141722) (authoritative) |\n| [CVE-2026-58858](#cve-2026-58858) | Android (17.0.qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58858) (authoritative) |\n| [CVE-2026-0021](#cve-2026-0021) | Android | High | 8.4 | 0.10% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-0021) (authoritative) |\n| [CVE-2026-147855](#cve-2026-147855) | Chrome (\u003c 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147855) (authoritative) |\n| [CVE-2026-147857](#cve-2026-147857) | Chrome (\u003c 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147857) (authoritative) |\n| [CVE-2026-147862](#cve-2026-147862) | Chrome (\u003c 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147862) (authoritative) |\n| [CVE-2026-147868](#cve-2026-147868) | Chrome (\u003c 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147868) (authoritative) |\n| [CVE-2026-147870](#cve-2026-147870) | Chrome (\u003c 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147870) (authoritative) |\n| [CVE-2026-147875](#cve-2026-147875) | Chrome WebView (\u003c 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147875) (authoritative) |\n\n\n## By product\n\n- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889), [CVE-2026-58849](#cve-2026-58849), [CVE-2026-58999](#cve-2026-58999), [CVE-2026-55267](#cve-2026-55267), [CVE-2026-59036](#cve-2026-59036), [CVE-2026-58948](#cve-2026-58948), [CVE-2026-59038](#cve-2026-59038), [CVE-2026-58950](#cve-2026-58950), [CVE-2026-58952](#cve-2026-58952), [CVE-2026-55291](#cve-2026-55291), [CVE-2026-59040](#cve-2026-59040), [CVE-2026-58820](#cve-2026-58820), [CVE-2026-58858](#cve-2026-58858), [CVE-2026-0021](#cve-2026-0021)\n- **Chrome**: [CVE-2026-2648](#cve-2026-2648), [CVE-2026-4455](#cve-2026-4455), [CVE-2026-6306](#cve-2026-6306), [CVE-2026-147855](#cve-2026-147855), [CVE-2026-147857](#cve-2026-147857), [CVE-2026-147862](#cve-2026-147862), [CVE-2026-147868](#cve-2026-147868), [CVE-2026-147870](#cve-2026-147870)\n\n## Recommendation\n\nReview affected products and apply Google's December 2026 security updates.\n\n## CVE-2026-28592\n\nCVE-2026-28592 is a privilege escalation vulnerability in the Android Framework, specifically within the UriGrantsManagerService.java component. The vulnerability arises from a confused deputy issue in the checkGrantUriPermissionUnlocked method, which can be exploited locally without user interaction or additional execution privileges to escalate privileges on the device.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-28592\n\n## CVE-2026-49936\n\nCVE-2026-49936 is a denial of service vulnerability in the Android system component, specifically within MtcLocationObject::GetLocationFromMessage. The vulnerability arises from a logic error that can be triggered remotely without user interaction or elevated privileges, leading to a denial of service state on the affected device.\n\nAffected products:\n- Android (\u003c= 17 QPR2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-49936\n\n## CVE-2026-55296\n\nA privilege escalation vulnerability exists in the 'prepare_app_cache_dir' function of 'utils.cpp' within the Android framework. The issue arises from a confused deputy scenario, which allows a local attacker to escalate privileges without requiring additional execution permissions or user interaction.\n\nAffected products:\n- Android (17 QPR2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-55296\n\n## CVE-2026-59041\n\nA permission bypass vulnerability exists in the GrammaticalInflectionService.java component of the Android framework, specifically within the setRequestedApplicationGrammaticalGender method. The vulnerability, caused by a confused deputy issue, allows for local elevation of privilege without requiring additional execution privileges or user interaction.\n\nAffected products:\n- Android (17 QPR2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-59041\n\n## CVE-2026-28646\n\nA logic error in PackageInstallerService.java within the Android framework allows for a local privilege escalation. Specifically, the setDeveloperVerificationResult method suffers from a permission bypass vulnerability that can be exploited without user interaction or additional execution privileges, potentially allowing a local attacker to elevate privileges on the device.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-28646\n\n## CVE-2026-45530\n\nCVE-2026-45530 is a critical vulnerability in the ParseManifest function of apex_manifest.cpp within the Android system. The issue stems from improper input validation, which can allow a local attacker to achieve privilege escalation without requiring additional execution privileges or user interaction.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-45530\n\n## CVE-2026-58887\n\nCVE-2026-58887 is a vulnerability in the DataLeakPrevention component of the Android framework, specifically within DataLeakPrevention.java. A logic error in the code can lead to a local elevation of privilege (EoP). The vulnerability does not require additional execution privileges or user interaction for successful exploitation.\n\nAffected products:\n- Android (17 QPR2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58887\n\n## CVE-2026-58889\n\nCVE-2026-58889 is a security vulnerability in the sae_pk_set_password function within sae_pk.c. The vulnerability involves a missing bounds check, resulting in a potential out-of-bounds write. This flaw allows a local attacker to achieve elevation of privilege without requiring additional execution privileges or user interaction.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58889\n\n## CVE-2026-58849\n\nA privilege escalation vulnerability exists in the WifiServiceImpl.java component of the Android 17 QPR2 operating system. The vulnerability, caused by a missing permission check in the addOrUpdatePasspointConfiguration function, allows a local attacker to escalate privileges without requiring additional execution privileges or user interaction.\n\nAffected products:\n- Android (17.0.qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58849\n\n## CVE-2026-58999\n\nCVE-2026-58999 is a security vulnerability in the Android Framework categorized as an elevation of privilege (EoP). The issue stems from a 'confused deputy' problem in multiple locations, allowing a local attacker to bypass permissions and escalate privileges without requiring additional execution privileges or user interaction.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58999\n\n## CVE-2026-55267\n\nA vulnerability in the PhoneInterfaceManager.java component of the Android framework allows for local privilege escalation. The issue stems from a missing permission check in multiple functions within the manager, which can be exploited without user interaction or additional execution privileges.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-55267\n\n## CVE-2026-59036\n\nCVE-2026-59036 is a privilege escalation vulnerability in the Android Framework, specifically within the postNotification method of ServiceRecord.java. The vulnerability arises from a confused deputy issue, which could allow a local attacker to escalate privileges without requiring additional execution privileges or user interaction. The vulnerability is classified as an Elevation of Privilege (EoP) flaw.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-59036\n\n## CVE-2026-58948\n\nA privilege escalation vulnerability exists in the IccPhoneBookInterfaceManager.java component of the Android framework. The issue, identified in the getAdnRecordsInEf function, arises from improper input validation, allowing a local attacker to bypass permissions and escalate privileges without requiring user interaction or additional execution permissions.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58948\n\n## CVE-2026-59038\n\nA logic error within the 'setCompoundButtonChecked' function of 'RemoteViews.java' in the Android framework can lead to a local elevation of privilege. The vulnerability does not require additional execution privileges or user interaction for successful exploitation.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-59038\n\n## CVE-2026-58950\n\nCVE-2026-58950 is a race condition vulnerability in Android 17 QPR2 that allows a local attacker to perform an elevation of privilege (EoP). The vulnerability can be exploited without requiring additional privileges or user interaction.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58950\n\n## CVE-2026-58952\n\nA denial of service vulnerability exists in the CarrierKeyDownloadManager.java component of the Android operating system. The vulnerability is triggered by an uncaught exception in the onDownloadComplete method, allowing for a remote denial of service without requiring additional privileges or user interaction.\n\nAffected products:\n- Android (17.0.qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58952\n\n## CVE-2026-55291\n\nCVE-2026-55291 is a vulnerability in the Android System component characterized as a confused deputy issue, which can lead to a local elevation of privilege. The vulnerability does not require additional execution privileges or user interaction for successful exploitation.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-55291\n\n## CVE-2026-59040\n\nA logic error in RemoteViews.java within the Android framework allows for a local privilege escalation. An attacker can exploit this vulnerability without needing additional execution privileges or user interaction, potentially gaining higher system privileges on affected devices running Android 17 QPR2.\n\nAffected products:\n- Android (17.0:qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-59040\n\n## CVE-2020-26269\n\nTensorFlow versions 2.4.0rc* contain an out-of-bounds access vulnerability in the implementation of filesystem path globbing within the GetMatchingPaths function. The issue arises from unverified assumptions regarding filesystem path matching invariants, which can lead to memory safety issues during path operations.\n\nAffected products:\n- TensorFlow (2.4.0rc0, 2.4.0rc1, 2.4.0rc2, 2.4.0rc3, 2.4.0rc4)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2020-26269\n\n## CVE-2026-2648\n\nA heap buffer overflow vulnerability in the PDFium component of Google Chrome (versions prior to 145.0.7632.109) allows a remote attacker to achieve an out-of-bounds memory write by supplying a specially crafted PDF file. This vulnerability could be leveraged to execute arbitrary code within the context of the browser.\n\nAffected products:\n- Chrome (\u003c 145.0.7632.109)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-2648\n\n## CVE-2026-4455\n\nCVE-2026-4455 is a high-severity heap buffer overflow vulnerability in the PDFium component of Google Chrome. A remote attacker could potentially trigger heap corruption by convincing a user to open a specially crafted PDF file. This vulnerability was addressed in the stable channel update released on March 18, 2026.\n\nAffected products:\n- Chrome (\u003c 146.0.7680.153)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-4455\n\n## CVE-2026-6306\n\nA heap buffer overflow vulnerability exists in the PDFium component of Google Chrome prior to version 147.0.7727.101. A remote attacker could exploit this by providing a specially crafted PDF file to execute arbitrary code within the browser sandbox.\n\nAffected products:\n- Chrome (\u003c 147.0.7727.101)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-6306\n\n## CVE-2026-55268\n\nA use-after-free vulnerability exists in the avrcp_service.cc component of the Android Bluetooth service. This vulnerability allows for a paired device to perform an escalation of privilege without requiring user interaction or additional execution privileges.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-55268\n\n## CVE-2026-58860\n\nA heap buffer overflow exists in MediaBuffer.h within the Android MediaFramework component. The vulnerability can be triggered without user interaction, potentially allowing a local attacker to achieve privilege escalation on the affected device.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58860\n\n## CVE-2026-58820\n\nCVE-2026-58820 is a critical vulnerability in the Android System component that allows for local escalation of privilege due to an integer overflow leading to an out-of-bounds read/write condition. The vulnerability does not require additional execution privileges or user interaction for successful exploitation.\n\nAffected products:\n- Android (16.0)\n- Android (16.0 qpr2)\n- Android (17.0)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58820\n\n## CVE-2026-141718\n\nCVE-2026-141718 is a use-after-free vulnerability in the ServiceWorker component of Google Chrome. A remote attacker who has already compromised the renderer process can leverage this flaw via a crafted HTML page to execute arbitrary code outside of the browser sandbox.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-141718\n\n## CVE-2026-141722\n\nCVE-2026-141722 is a critical use-after-free vulnerability in the Preload component of Google Chrome. A remote attacker can exploit this via a specially crafted HTML page to execute arbitrary code outside the browser sandbox.\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-141722\n\n## CVE-2026-58858\n\nA privilege escalation vulnerability exists in the Android framework's PendingIntentRecord.java due to a confused deputy flaw within the sendInner method. An attacker can exploit this locally without requiring additional execution privileges or user interaction to achieve elevation of privilege.\n\nAffected products:\n- Android (17.0.qpr2)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-58858\n\n## CVE-2026-0021\n\nCVE-2026-0021 describes a vulnerability in the AppInfoBase.java component of the Android operating system. A confused deputy issue within the hasInteractAcrossUsersFullPermission function allows for a cross-user permission bypass, which can be leveraged by a local attacker to achieve privilege escalation without requiring user interaction or specific execution privileges.\n\nAffected products:\n- Android\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-0021\n\n## CVE-2026-147855\n\nA use-after-free vulnerability exists in the Ozone component of Google Chrome prior to version 159.0.8154.58. A remote attacker can exploit this flaw by compromising the renderer process to achieve arbitrary code execution outside the browser sandbox using a specially crafted HTML page.\n\nAffected products:\n- Chrome (\u003c 159.0.8154.58)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147855\n\n## CVE-2026-147857\n\nA use-after-free vulnerability exists in the WebMCP component of Google Chrome prior to version 159.0.8154.58. An attacker who has already compromised the renderer process can leverage this vulnerability via a crafted HTML page to achieve arbitrary code execution within the browser sandbox.\n\nAffected products:\n- Chrome (\u003c 159.0.8154.58)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147857\n\n## CVE-2026-147862\n\nA use-after-free vulnerability exists in the Compositing component of Google Chrome prior to version 159.0.8154.58. A remote attacker who has already compromised the renderer process can leverage this flaw via a crafted HTML page to execute arbitrary code outside of the browser sandbox.\n\nAffected products:\n- Chrome (\u003c 159.0.8154.58)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147862\n\n## CVE-2026-147868\n\nA use-after-free vulnerability exists in the PDFium component of Google Chrome prior to version 159.0.8154.58. This vulnerability allows a remote attacker to execute arbitrary code within the browser sandbox by enticing a user to open a specially crafted PDF file.\n\nAffected products:\n- Chrome (\u003c 159.0.8154.58)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147868\n\n## CVE-2026-147870\n\nA use-after-free vulnerability exists in the Images component of Google Chrome prior to version 159.0.8154.58. An attacker can leverage social engineering to trick a user into installing a crafted Chrome extension, which leads to arbitrary code execution outside the browser sandbox.\n\nAffected products:\n- Chrome (\u003c 159.0.8154.58)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147870\n\n## CVE-2026-147875\n\nA use-after-free vulnerability exists in the WebView component of Google Chrome for Android. A remote attacker can exploit this flaw by enticing a user to navigate to a crafted HTML page, potentially allowing for arbitrary code execution outside of the application's sandbox.\n\nAffected products:\n- Chrome WebView (\u003c 159.0.8154.58)\n\nSource: https://nvd.nist.gov/vuln/detail/CVE-2026-147875",
       "published": "2026-12-01T21:42:38.000Z",
       "labels": [
         "roundup"
       ],
       "object_refs": [
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "vulnerability--02799b48-8ae4-54c9-84b9-bf362aa35957",
         "vulnerability--02eb61d3-5858-5729-ba68-126b3639257e",
         "vulnerability--12a3291f-ca70-52b8-9260-7ec6ce16b7d6",
+        "vulnerability--16609217-e3d5-51fe-8c51-6622a6189693",
         "vulnerability--183b57a9-2f26-53ff-affc-d5787985580d",
         "vulnerability--1e588ea6-cf76-5b41-acea-093b1f1de84c",
         "vulnerability--29b7718f-4403-54bd-8463-e5687cfb3fb5",
         "vulnerability--31267ad0-a60b-56f4-a649-489a942973f8",
         "vulnerability--3abdf925-ef1c-5efc-b269-d3177ad02147",
         "vulnerability--3ebe59ac-cd64-5547-a5ae-d61487d75c9c",
+        "vulnerability--4756fa9b-80eb-5d8c-a1be-6f171f7a9b46",
         "vulnerability--4878c712-5eed-5d3e-ac18-643c34cdd8ec",
         "vulnerability--5aa20129-0088-596d-b77d-d697a7f38a6c",
         "vulnerability--60b986bc-dcdc-5af6-9d29-588576d6fa1f",
+        "vulnerability--61d64bcc-6709-536c-8729-07837790327f",
+        "vulnerability--62d67b4d-5eb8-5c34-8536-2a21bd8ad099",
         "vulnerability--68c6ef82-384d-5213-b814-8b64658b98a3",
         "vulnerability--6ca9fb5f-3008-51a6-a725-2f71e461e340",
         "vulnerability--6d4df804-7ef9-52ef-8ab0-5b5da93ae52d",
         "vulnerability--6e7a3e17-e9b0-5951-81a9-19915ef4d058",
         "vulnerability--703ed3d1-876a-5e73-afca-fedd9abd7ced",
+        "vulnerability--706e74fb-fcc1-5503-bf35-659f78e59a13",
         "vulnerability--76ab977e-58f0-5adc-8803-916b63681d85",
         "vulnerability--78544bef-9bf0-558a-a25d-7bd7c860d39e",
         "vulnerability--7866f9b5-2f1e-5542-bf70-8208bff15b7d",
@@ -97856,6 +98431,7 @@
         "vulnerability--a7350a1e-3b33-5f54-81d8-2bd5dfa9ef99",
         "vulnerability--a9c59027-784c-513c-8c40-2f70c4bc54c2",
         "vulnerability--cd9db626-f6bd-5f82-bdb5-a58b39ad33b3",
+        "vulnerability--dae91cb9-9d4b-5ab0-a2b7-6cbef9a503ec",
         "vulnerability--e32c32aa-ffbd-58b4-8d71-f8a27d06fc59",
         "vulnerability--eed2f8cf-731d-50cc-ad75-b1878dc77940",
         "vulnerability--f2e1ed82-0e81-5369-bf7b-4dc6abf8af8d",
@@ -97869,15 +98445,15 @@
         },
         {
           "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0021"
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147880"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-google-security-updates",
       "x_craftedsignal_event_id": "brief-2026-12-google-security-updates",
-      "x_craftedsignal_revision": 43,
+      "x_craftedsignal_revision": 44,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-google-security-updates/",
-      "x_craftedsignal_activity_at": "2026-12-09T22:32:51.000Z",
+      "x_craftedsignal_activity_at": "2026-12-10T07:30:14.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
@@ -101938,6 +102514,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--94e50f7e-d4bf-59e2-8b1a-c3171cc2cee3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T07:28:25.000Z",
+      "modified": "2026-12-10T07:28:25.000Z",
+      "name": "PB Integrações for WooCommerce: Stored Cross-Site Scripting (CVE-2026-147712)",
+      "description": "## Overview\nThe PB Integrações (antigo PagBank Integrações) for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'charges[0].payment_method.card.brand' parameter in all versions up to, and including, 5.2.0. This vulnerability arises from insufficient input sanitization and output escaping, allowing unauthenticated attackers to inject arbitrary web scripts that execute when a user accesses an affected page.\n\n## Impact\nSuccessful exploitation allows unauthenticated attackers to inject arbitrary web scripts into pages. Additionally, for orders created prior to version 5.1.7, the webhook authentication mechanism is vulnerable to brute-force attacks because the webhook hash gate relies on a 5-character (20-bit) truncated wp_hash() of the order ID, resulting in approximately 1,048,576 possible combinations.\n\n## Recommendation\nRemediation for this vulnerability is currently unknown as the provided sources do not specify a fixed release version. Users should monitor for vendor-supplied updates.",
+      "published": "2026-12-10T07:28:25.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--ea71a022-0f74-5fc4-986c-774638d34042",
+        "vulnerability--58c682d6-70ab-5d05-a9bb-f226dd22bc12"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-pb-integracoes-xss-cve-2026-147712",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-pb-integracoes-xss-cve-2026-147712/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147712"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147712"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-pb-integracoes-xss-cve-2026-147712",
+      "x_craftedsignal_event_id": "brief-2026-12-10-pb-integracoes-xss-cve-2026-147712",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-pb-integracoes-xss-cve-2026-147712/",
+      "x_craftedsignal_activity_at": "2026-12-10T07:28:25.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--95202ba2-323d-5ad2-9e7c-11f059460686",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-05T14:54:08.000Z",
@@ -102313,6 +102933,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--95a5d701-a98c-5bdd-b676-bce4d97ce58f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T07:27:33.000Z",
+      "modified": "2026-12-10T07:27:33.000Z",
+      "name": "GamiPress: Information exposure vulnerability (CVE-2026-135623)",
+      "description": "## Overview\n\nThe GamiPress plugin for WordPress is vulnerable to an information exposure issue in all versions up to and including 8.1.8. An unauthenticated attacker can exploit the 'context' parameter within the REST API to bypass access restrictions on protected content. \n\n## Impact\n\nSuccessful exploitation allows unauthenticated users to extract sensitive data from posts that should be restricted, including password-protected entries, private posts, and drafts. The vulnerability manifests when the API receives a request with the 'context=edit' parameter, causing the application to improperly include fields that are typically withheld from unauthenticated REST API requests.\n\n## Recommendation\n\nDefenders should inventory all WordPress instances running the GamiPress plugin to identify versions 8.1.8 and earlier. Since no patched version is currently identified in the primary advisory, monitor the GamiPress vendor security announcements for a fix. In the interim, restrict access to the WordPress REST API where possible or disable the affected GamiPress plugin if it is not business-critical.",
+      "published": "2026-12-10T07:27:33.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--a3320069-5574-5e7c-971d-9053fe461c60",
+        "vulnerability--fe4a47dc-b2ce-5300-aa95-cbdb15ec780e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-gamipress-information-exposure-cve-2026-135623",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-gamipress-information-exposure-cve-2026-135623/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-135623"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135623"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-gamipress-information-exposure-cve-2026-135623",
+      "x_craftedsignal_event_id": "brief-2026-12-10-gamipress-information-exposure-cve-2026-135623",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-gamipress-information-exposure-cve-2026-135623/",
+      "x_craftedsignal_activity_at": "2026-12-10T07:27:33.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -123105,6 +123769,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--d1dbb553-35ce-5e30-8790-0786011d0b8b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T07:29:25.000Z",
+      "modified": "2026-12-10T07:29:25.000Z",
+      "name": "Mine CloudVod: Authentication bypass (CVE-2026-105000)",
+      "description": "## Overview\nThe Mine CloudVod plugin for WordPress (all versions up to and including 2.6.5) is susceptible to authentication bypass via the `mcv_login` function. When the plugin is in its default, unconfigured state, the SMS verification-code check is bypassed because it is wrapped in a conditional block gated by empty Aliyun `accessKeyID` and `accessKeySecret` credentials. \n\n## Impact\nUnauthenticated attackers can authenticate as any existing WordPress user, including administrators, by providing the phone number bound to the `mcv_phone` user meta via the `POST /wp-json/mine-cloudvod/v1/member/sms_login` REST endpoint. Attackers can also silently create new WordPress user accounts, bypassing the `users_can_register` site setting.\n\n## Recommendation\n- Audit WordPress installations for the presence of the Mine CloudVod plugin.\n- If the plugin is in use, verify if SMS provider credentials have been explicitly configured; exploitation is contingent on the plugin remaining in its unconfigured state.\n- Monitor logs for unusual or frequent access to the `POST /wp-json/mine-cloudvod/v1/member/sms_login` endpoint.",
+      "published": "2026-12-10T07:29:25.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--eecb7602-bbbc-56a0-81a8-21e3fb0f04c6",
+        "vulnerability--8c59350a-3c92-5b8c-a193-9e64f870f812"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-mine-cloudvod-authentication-bypass-cve-2026-105000",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mine-cloudvod-authentication-bypass-cve-2026-105000/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-105000"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105000"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-mine-cloudvod-authentication-bypass-cve-2026-105000",
+      "x_craftedsignal_event_id": "brief-2026-12-10-mine-cloudvod-authentication-bypass-cve-2026-105000",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mine-cloudvod-authentication-bypass-cve-2026-105000/",
+      "x_craftedsignal_activity_at": "2026-12-10T07:29:25.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--d1fbeab6-d59a-5ed7-8889-b216dd286554",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T05:18:17.000Z",
@@ -138925,6 +139634,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--fd5d883b-097e-53f2-8196-09f6a835ae47",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T07:28:46.000Z",
+      "modified": "2026-12-10T07:28:46.000Z",
+      "name": "My Tickets Accessible Event Ticketing Stored Cross-Site Scripting (CVE-2026-147714)",
+      "description": "## Overview\n\nThe My Tickets - Accessible Event Ticketing plugin for WordPress contains a stored cross-site scripting (XSS) vulnerability. The flaw exists due to insufficient input sanitization and output escaping within the 'mt_gateway' parameter.\n\n## Impact\n\nAn unauthenticated attacker can inject arbitrary web scripts into pages that will execute in the browser of any user who accesses the affected page. Successful exploitation requires obtaining a publicly available cart nonce from the front-end purchase page. The vulnerability is caused by a lack of capability checks or gateway allow-list validation before the attacker-supplied value is stored in post meta.\n\n## Recommendation\n\nMonitor the My Tickets plugin for security updates. At the time of this brief, no fixed release is available for versions 2.3.2 and earlier. Limit access to the front-end ticketing features or evaluate disabling the plugin if the site does not require active event ticketing until a patch is released.",
+      "published": "2026-12-10T07:28:46.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--61f15b2c-44d7-5cb6-9ff9-aa9f4be244bf",
+        "vulnerability--b3293945-021b-5966-8381-7de81e4f29d3"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-my-tickets-xss-cve-2026-147714",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-my-tickets-xss-cve-2026-147714/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147714"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147714"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-my-tickets-xss-cve-2026-147714",
+      "x_craftedsignal_event_id": "brief-2026-12-10-my-tickets-xss-cve-2026-147714",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-my-tickets-xss-cve-2026-147714/",
+      "x_craftedsignal_activity_at": "2026-12-10T07:28:46.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--fd5ebc91-cfac-5897-ae5f-86fa06af3d73",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-05T16:43:40.000Z",
@@ -144348,6 +145101,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--4c22aa1c-03ba-5b55-aec3-3ea8a6ae6054",
+      "name": "WPGlobus (\u003c= 3.0.8)",
+      "vendor": "tivnet"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--4c583207-24de-5097-b255-eac62a240abd",
       "name": "Red Hat Enterprise Linux 10 (gstreamer1-plugins-bad-free)",
       "vendor": "Red Hat"
@@ -145718,6 +146478,13 @@
       "id": "software--61d48484-f0ed-5e86-827d-3c804670aa9c",
       "name": "BlueZ",
       "vendor": "BlueZ"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--61f15b2c-44d7-5cb6-9ff9-aa9f4be244bf",
+      "name": "My Tickets – Accessible Event Ticketing (\u003c= 2.3.2)",
+      "vendor": "joedolson"
     },
     {
       "type": "software",
@@ -148304,6 +149071,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--8f456e95-639a-57dc-ae60-fbcbcbae6e6b",
+      "name": "ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration \u0026 Login Form, User Profile \u0026 (\u003c= 4.18.1)",
+      "vendor": "properfraction"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--8f4f49e0-1543-538e-b405-9ac903848a0e",
       "name": "MT6890",
       "vendor": "MediaTek"
@@ -149533,6 +150307,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--a3320069-5574-5e7c-971d-9053fe461c60",
+      "name": "GamiPress – Gamification plugin to reward points, badges \u0026 ranks in WordPress, now with AI (\u003c= 8.1.8)",
+      "vendor": "rubengc"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--a36d3c8a-0fe3-5c86-a0cf-51490580de2f",
       "name": "LMDeploy (0.13.0-0.18.0)",
       "vendor": "InternLM"
@@ -150718,6 +151499,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--b67fef10-cbee-54d1-b64e-7d41054002df",
+      "name": "Nexi XPay (\u003c= 8.4.0)",
+      "vendor": "cartasi"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--b69504a8-e9f9-51e7-a519-489d0163fc25",
       "name": "Microsoft Edge (Chromium-based)"
     },
@@ -151467,6 +152255,13 @@
       "id": "software--c3952f72-31b0-58b1-ac29-3a8450159c13",
       "name": "IBM i (7.4)",
       "vendor": "IBM"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--c39e8ce0-62b4-5e3e-92cb-8ac3dd9c7bfe",
+      "name": "WPC Product Bundles for WooCommerce (\u003c= 8.8.3)",
+      "vendor": "WPClever"
     },
     {
       "type": "software",
@@ -152566,6 +153361,13 @@
       "id": "software--d6243bd1-2520-599a-9ee0-b24513b749db",
       "name": "Double Opt-In for Contact Form 7 – Secure, GDPR-Compliant Email Verification (\u003c 5.16.1)",
       "vendor": "Forge12 Interactive GmbH"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--d63117ad-165a-50b7-94b0-1cae226ab00c",
+      "name": "WP Job Portal – AI-Powered Recruitment System for Company or Job Board website (\u003c= 2.9.2)",
+      "vendor": "WP Job Portal"
     },
     {
       "type": "software",
@@ -153765,6 +154567,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--ea71a022-0f74-5fc4-986c-774638d34042",
+      "name": "PB Integrações (antigo PagBank Integrações) para WooCommerce (\u003c= 5.2.0)",
+      "vendor": "martins56"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--ea7406d4-c1bd-51b4-96ab-a3220bb6708d",
       "name": "witsy (\u003c= 3.5.2)",
       "vendor": "Kochava-Studios"
@@ -154009,6 +154818,13 @@
       "id": "software--eec5646d-4bfc-5c41-8d54-5e99908e167d",
       "name": "Visual Studio Code (\u003c 1.145.3)",
       "vendor": "Microsoft"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--eecb7602-bbbc-56a0-81a8-21e3fb0f04c6",
+      "name": "Mine CloudVod (\u003c= 2.6.5)",
+      "vendor": "Mine"
     },
     {
       "type": "software",
@@ -155457,6 +156273,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--02799b48-8ae4-54c9-84b9-bf362aa35957",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147855",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147855",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147855"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--028dce3f-9c05-5c28-b059-dc17c3956fe8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -155883,6 +156715,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-146636",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146636"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--049345b0-2e70-5d4c-a3d4-03319b0b815e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147721",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147721",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147721"
         }
       ]
     },
@@ -159515,6 +160363,22 @@
           "source_name": "cve",
           "external_id": "CVE-2025-21766",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-21766"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--16609217-e3d5-51fe-8c51-6622a6189693",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147868",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147868",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147868"
         }
       ]
     },
@@ -170385,6 +171249,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--4756fa9b-80eb-5d8c-a1be-6f171f7a9b46",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147857",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147857",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147857"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--4761eaca-c1dd-588d-8aa4-697950a7a40e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -172401,6 +173281,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--50be5420-5467-512b-bffb-843df2bdeb47",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-140088",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-140088",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140088"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--50bfb06d-092f-5002-b85b-9b388fd2ea30",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -174289,6 +175185,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--58c682d6-70ab-5d05-a9bb-f226dd22bc12",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147712",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147712",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147712"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--58ec57b0-1df8-5a77-9eb0-c38dc1d0fd2f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -174795,6 +175707,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-93645",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93645"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--5bb36fc7-28c2-561e-a0da-ab59d1d68f2d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-136938",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-136938",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136938"
         }
       ]
     },
@@ -175969,6 +176897,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--61d64bcc-6709-536c-8729-07837790327f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147875",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147875",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147875"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--61eef759-e092-5867-99f4-3737a5ab4c1f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -176283,6 +177227,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-87165",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87165"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--62d67b4d-5eb8-5c34-8536-2a21bd8ad099",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147870",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147870",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147870"
         }
       ]
     },
@@ -179675,6 +180635,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-144576",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144576"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--706e74fb-fcc1-5503-bf35-659f78e59a13",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147880",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147880",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147880"
         }
       ]
     },
@@ -183297,6 +184273,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--8099ad32-f26f-5437-808b-9775e4daf141",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147722",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147722",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147722"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--80b8a055-1ceb-5853-8c38-944a3b64b84a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -185851,6 +186843,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-147270",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147270"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--8c59350a-3c92-5b8c-a193-9e64f870f812",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-105000",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-105000",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105000"
         }
       ]
     },
@@ -193521,6 +194529,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--afb41e3a-33a9-5086-81ff-f08766263b54",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-131840",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-131840",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131840"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--afc9a896-6886-5b3b-bccd-ee23bb4b5cd5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -194331,6 +195355,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-124138",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124138"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--b3293945-021b-5966-8381-7de81e4f29d3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147714",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147714",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147714"
         }
       ]
     },
@@ -203329,6 +204369,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--dae91cb9-9d4b-5ab0-a2b7-6cbef9a503ec",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147862",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147862",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147862"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--daec97d7-2270-5e54-b58b-a9de43d69f2c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -203995,6 +205051,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-138000",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138000"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--ddec9b1f-a733-559b-b690-c027075139c9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-135624",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-135624",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135624"
         }
       ]
     },
@@ -209313,6 +210385,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--f6831b45-fee6-53d5-811a-e7515ca1d55c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-132204",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-132204",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132204"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--f693999d-e5b3-540c-9b81-302e345f19eb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -210635,6 +211723,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-138544",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138544"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--fe4a47dc-b2ce-5300-aa95-cbdb15ec780e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-135623",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-135623",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135623"
         }
       ]
     },

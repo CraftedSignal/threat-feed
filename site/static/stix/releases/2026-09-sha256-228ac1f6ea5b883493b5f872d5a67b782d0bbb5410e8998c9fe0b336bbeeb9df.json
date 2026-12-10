@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--bd651cb8-79bd-5d5b-ac1b-77748b313d4d",
+  "id": "bundle--68232e9a-8674-544c-a39d-0eab41a5ff0b",
   "objects": [
     {
       "type": "attack-pattern",
@@ -20385,17 +20385,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--8e168cba-48e0-571f-95ff-d1edd7beec18",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--f6be9556-3239-5cee-99c2-7b96be5bfcbf",
-      "target_ref": "vulnerability--6d8dae83-cab0-5c31-b290-5daf3c26320e"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--8e29c08c-20ea-5707-993e-a212381ec742",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -28829,17 +28818,6 @@
       "relationship_type": "has",
       "source_ref": "software--69783007-ab37-5307-b351-f92e3445c6f1",
       "target_ref": "vulnerability--4be8ece1-c972-5e6d-9e31-c7379cf64a42"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--d719833b-4f96-52a1-9aca-fc84db5eae58",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T07:11:45.000Z",
-      "modified": "2026-09-11T07:11:45.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--95d35e28-133d-5853-80ef-61b387f9b624",
-      "target_ref": "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653"
     },
     {
       "type": "relationship",
@@ -59803,52 +59781,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--95d35e28-133d-5853-80ef-61b387f9b624",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T07:11:45.000Z",
-      "modified": "2026-09-11T07:11:45.000Z",
-      "name": "Information Disclosure Vulnerability in multicluster-observability-addon",
-      "description": "## Overview\n\nThe multicluster-observability-addon contains a configuration reference flaw identified as CVE-2026-89060. This vulnerability allows an authenticated actor with control over a managed-cluster identity to bypass standard Kubernetes namespace isolation. Specifically, the addon fails to properly validate the scope of configuration resource requests, permitting the managed identity to reference resources located outside its assigned namespace. If exploited, an attacker can leverage this misconfiguration to gain unauthorized access to and disclose sensitive Secrets stored within the hub cluster. This vulnerability poses a significant risk to multi-cluster environments managed via Red Hat Advanced Cluster Management, as the compromise of hub-level secrets can lead to full administrative control over the management infrastructure or lateral movement across the fleet of clusters.\n\n## Impact\n\nSuccessful exploitation allows for the unauthorized disclosure of sensitive hub-level Secrets, potentially leading to the compromise of management credentials, API tokens, or encryption keys. This affects organizations utilizing the multicluster-observability-addon in a hub-and-spoke cluster architecture, enabling attackers to escalate privileges from a single managed cluster to the central management hub.\n\n## Recommendation\n\n- Audit cluster logs for unauthorized access attempts targeting secret resources originating from managed-cluster service accounts.\n- Apply security patches or updates provided by the vendor for the multicluster-observability-addon to enforce strict namespace isolation for managed identities.\n- Review RBAC and namespace access controls for all managed-cluster identities to limit the blast radius of potential configuration reference bypasses.\n",
-      "published": "2026-09-11T07:11:45.000Z",
-      "labels": [
-        "cloud-native",
-        "kubernetes",
-        "vulnerability"
-      ],
-      "object_refs": [
-        "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--f6be9556-3239-5cee-99c2-7b96be5bfcbf",
-        "vulnerability--6d8dae83-cab0-5c31-b290-5daf3c26320e"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-11-cve-2026-89060",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-89060/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89060"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-11-cve-2026-89060",
-      "x_craftedsignal_event_id": "brief-2026-09-11-cve-2026-89060",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-cve-2026-89060/",
-      "x_craftedsignal_activity_at": "2026-09-11T07:11:45.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.7,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--95dc9655-7686-521e-881a-ddb53af5859b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T19:41:19.000Z",
@@ -87931,13 +87863,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--f6be9556-3239-5cee-99c2-7b96be5bfcbf",
-      "name": "multicluster-observability-addon",
-      "vendor": "Red Hat"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--f6edb23e-02c0-5c80-9196-e3b179269f38",
       "name": "AiSOC (7.2.0 - 11.9.9)",
       "vendor": "AiSOC"
@@ -94294,22 +94219,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-83072",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83072"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--6d8dae83-cab0-5c31-b290-5daf3c26320e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-89060",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-89060",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89060"
         }
       ]
     },
