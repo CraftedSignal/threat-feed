@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--2d407925-3420-536d-b731-7e5545671d9b",
+  "id": "bundle--25827555-fba0-5723-bc0d-e4c1b78788af",
   "objects": [
     {
       "type": "attack-pattern",
@@ -67320,6 +67320,17 @@
       "relationship_type": "has",
       "source_ref": "software--63416055-ae6d-5005-9c4e-9fbcab054f58",
       "target_ref": "vulnerability--108cda14-1032-55e1-8e82-4e6816a91980"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--79819136-6a5d-5b3e-a5a4-ade0532765d8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2fe6592c-ebfa-520f-a72d-a78753c47782",
+      "target_ref": "vulnerability--2ea0736e-aebd-5f05-ae47-ec977e6bcc2b"
     },
     {
       "type": "relationship",
@@ -223422,6 +223433,50 @@
       "x_craftedsignal_cvss_max": 7.8,
       "x_craftedsignal_epss_max": 0.03269,
       "x_craftedsignal_kev_status": "true"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--565eb7aa-1334-5536-84f7-74d19bb1f701",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T21:37:12.000Z",
+      "modified": "2026-12-10T21:37:12.000Z",
+      "name": "Braintrust: Claude Agent SDK API key exposure (CVE-2026-85273)",
+      "description": "## Overview\nBraintrust is a JavaScript tracing and evaluation library. From version 0.4.0 until 3.23.1, the Claude Agent SDK instrumentation added an apiKey passed through query({ options: { apiKey } }) to Braintrust span metadata. This behavior affected wrapClaudeAgentSDK() from 0.4.0 and auto-instrumentation from 3.2.0. The library did not capture ANTHROPIC_API_KEY supplied through process.env or values supplied through options.env.\n\n## Impact\nAPI keys transmitted to Braintrust were stored in customer traces, where users with access to the affected project could view them. Upgrading to version 3.23.1 prevents new traces from recording the key, though it does not remove previously stored values.\n\n## Recommendation\nUpgrade to version 3.23.1 or later. Upgrading does not remove previously stored sensitive values from existing traces.",
+      "published": "2026-12-10T21:37:12.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2fe6592c-ebfa-520f-a72d-a78753c47782",
+        "vulnerability--2ea0736e-aebd-5f05-ae47-ec977e6bcc2b"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-braintrust-api-key-exposure-cve-2026-85273",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-braintrust-api-key-exposure-cve-2026-85273/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-85273"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85273"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-braintrust-api-key-exposure-cve-2026-85273",
+      "x_craftedsignal_event_id": "brief-2026-12-10-braintrust-api-key-exposure-cve-2026-85273",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-braintrust-api-key-exposure-cve-2026-85273/",
+      "x_craftedsignal_activity_at": "2026-12-10T21:37:12.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.7,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -401818,6 +401873,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--2fe6592c-ebfa-520f-a72d-a78753c47782",
+      "name": "braintrust-sdk-javascript",
+      "vendor": "braintrustdata"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--2fea5f79-6138-52c4-bee5-812ee0401284",
       "name": "PraisonAI (\u003c= 0.3.154)",
       "vendor": "MervinPraison"
@@ -456491,6 +456553,22 @@
           "source_name": "cve",
           "external_id": "CVE-2023-39914",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-39914"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--2ea0736e-aebd-5f05-ae47-ec977e6bcc2b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-85273",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-85273",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85273"
         }
       ]
     },
