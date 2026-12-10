@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--14cd33e4-1c75-5b65-8097-385c236d6b44",
+  "id": "bundle--cfc2b77f-6d04-50ee-ac2d-61b34a0dba68",
   "objects": [
     {
       "type": "attack-pattern",
@@ -28569,17 +28569,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--d97047de-bc5b-552c-908a-22b83b74586e",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T18:53:34.000Z",
-      "modified": "2026-09-11T18:53:34.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--0b97cdc5-49d9-5f24-8b57-68c5cf9fbd08",
-      "target_ref": "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--d9810ce3-2290-59cb-bcef-ffc6ed22141c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -28884,17 +28873,6 @@
       "relationship_type": "uses",
       "source_ref": "report--f1a47e3f-2142-502c-a11d-02fba60f9d15",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--dc1a41aa-39b5-5090-af7a-544053a0d7ca",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T18:53:34.000Z",
-      "modified": "2026-09-11T18:53:34.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--0b97cdc5-49d9-5f24-8b57-68c5cf9fbd08",
-      "target_ref": "attack-pattern--d8100894-0062-563c-a81b-7f4820e4cb88"
     },
     {
       "type": "relationship",
@@ -31689,17 +31667,6 @@
       "relationship_type": "has",
       "source_ref": "software--d353b81a-8302-557f-b38a-bf618900ec29",
       "target_ref": "vulnerability--74f6364d-e5bd-5fce-842b-47043d0a7ed9"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--f268c83b-5a8c-5095-ba9c-528acfaf43c7",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T18:53:15.000Z",
-      "modified": "2026-09-12T13:07:11.000Z",
-      "relationship_type": "attributed-to",
-      "source_ref": "report--d48d81b8-6eaa-5f24-a730-8f04cb563428",
-      "target_ref": "threat-actor--da9a2e77-2606-5475-afb7-7249e096a287"
     },
     {
       "type": "relationship",
@@ -34729,52 +34696,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--0b97cdc5-49d9-5f24-8b57-68c5cf9fbd08",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T18:53:34.000Z",
-      "modified": "2026-09-11T18:53:34.000Z",
-      "name": "Cross-Platform Malware Campaign via Malicious Google Doc Sidebar",
-      "description": "## Overview\n\nA social engineering campaign, identified by the Huntress SOC, targets users through X (formerly Twitter) direct messages. Attackers lure victims into interacting with a malicious Google Doc, which utilizes a sidebar mechanism to facilitate the delivery of secondary payloads. The campaign exhibits platform-aware capabilities, distinguishing between macOS and Windows operating systems to deliver distinct malware. Windows-based targets receive an installer for NetSupport Manager, a legitimate remote access tool repurposed for malicious activity. Simultaneously, macOS users are targeted with Atomic macOS Stealer (AMOS), an information stealer designed to extract browser data, credentials, and cryptocurrency wallet information. This campaign highlights the use of legitimate collaborative platforms to bypass perimeter defenses and social engineering to drive user interaction.\n\n## Attack Chain\n\n1. Attacker sends a direct message via X containing a link to a Google Doc.\n2. Victim accesses the Google Doc, which features a malicious sidebar element.\n3. Victim clicks an embedded link or interacts with the document, triggering an external redirection.\n4. The delivery platform performs an operating system check via browser user-agent headers.\n5. Windows targets are prompted to download and execute an installer containing NetSupport Manager.\n6. macOS targets are served a malicious payload that triggers the execution of Atomic macOS Stealer (AMOS).\n7. NetSupport Manager establishes C2 communication to grant the attacker remote control.\n8. AMOS exfiltrates sensitive data, including local browser files and credentials, to attacker infrastructure.\n\n## Impact\n\nThe campaign facilitates unauthorized remote access to Windows systems and comprehensive credential and data exfiltration from macOS systems. Victims face risks ranging from long-term persistence and system compromise to the theft of financial assets and private keys stored on infected machines.\n\n## Recommendation\n\nDeploy endpoint detection mechanisms capable of identifying the execution of remote access tools and unauthorized credential access. Audit organizational policies regarding the use of external Google Docs shared via unsolicited direct messages. Prioritize the investigation of suspicious network connections associated with remote support software if not explicitly permitted by IT policy.\n",
-      "published": "2026-09-11T18:53:34.000Z",
-      "labels": [
-        "malware",
-        "remote-access-trojan",
-        "social-engineering",
-        "stealer",
-        "x-social-media"
-      ],
-      "object_refs": [
-        "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c",
-        "attack-pattern--d8100894-0062-563c-a81b-7f4820e4cb88",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-11-google-doc-malware",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-google-doc-malware/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.huntress.com/blog/google-doc-sidebar-malware-mac-windows"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-11-google-doc-malware",
-      "x_craftedsignal_event_id": "brief-2026-09-11-google-doc-malware",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-google-doc-malware/",
-      "x_craftedsignal_activity_at": "2026-09-11T18:53:34.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -69591,58 +69512,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--d48d81b8-6eaa-5f24-a730-8f04cb563428",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T18:53:15.000Z",
-      "modified": "2026-09-12T13:07:11.000Z",
-      "name": "Cyclops Blink Modular Linux Implant Targeting Network-Edge Appliances",
-      "description": "## Overview\n\nIn August 2026, researchers identified a sophisticated 64-bit Linux modular implant named 'timezone_check' operating on Cisco Firewall Management Center (FMC) appliances. Attributed to the Russia-based IRON VIKING (also known as Sandworm) threat group, this variant represents a significant evolution from the 2022 firmware-based Cyclops Blink implants. By leveraging standard System V (SysV) initialization scripts for persistence instead of vendor-specific firmware modifications, the malware achieves broader compatibility across Linux-based network-edge devices. \n\nThe architecture centers on a 'controller' process that masquerades as a legitimate Linux kernel thread '[kworker/0:1]' to evade casual inspection. This controller coordinates five child-process worker modules that perform host reconnaissance, file exfiltration, arbitrary payload execution, network discovery, and packet surveillance. The ability to load and register new modules at runtime allows the threat actors to maintain persistent remote access and transform compromised network-edge appliances into versatile platforms for intelligence collection and lateral movement within sensitive management environments.\n\n## Attack Chain\n\n1. Initial infection via exploitation of undisclosed vulnerability on the network-edge appliance.\n2. Deployment of the 64-bit ELF executable 'timezone_check' to the target system.\n3. Execution of the malware which immediately initiates a masquerading process named '[kworker/0:1]' to hide in process listings.\n4. Modification of Linux iptables (via libiptc or the iptables utility) to permit outbound TCP traffic on ports 43856 and 49172.\n5. Establishment of persistence via standard SysV init scripts to ensure the implant survives system reboots.\n6. Controller initialization, which synchronizes the shared status structure and IPC channels with five worker modules.\n7. Regular execution of module 0x08 for host and network reconnaissance, including the potential theft of sensitive files like /etc/shadow.\n8. Deployment of module 0x0F for C2-orchestrated file transfers and the execution of additional modular payloads to expand mission objectives.\n\n## Impact\n\nThe compromise of network-edge appliances such as Cisco FMC provides attackers with deep visibility into internal network segments, access to administrative management interfaces, and the potential for intercepting traffic across critical segments. Successful exploitation allows for persistent intelligence collection, lateral movement into internal systems, and the ability to exfiltrate configurations and credentials from the device itself. Given the role of these appliances in securing infrastructure, the impact extends to a complete loss of confidentiality and integrity within the managed environment.\n\n## Recommendation\n\n* Hunt for the masquerading process name '[kworker/0:1]' in process listings, as legitimate kernel threads typically appear in brackets but are managed by the kernel, not as standalone ELF binaries.\n* Monitor for unauthorized modifications to iptables rules, specifically those permitting traffic on non-standard ports 43856 and 49172.\n* Deploy the Sigma rule below to detect suspicious process execution masquerading as kernel threads.\n* Inspect persistent startup directories for non-standard SysV init scripts added without a clear administrative change record.\n* Restrict outbound network access from internal infrastructure components to untrusted external IP addresses.\n",
-      "published": "2026-09-11T18:53:15.000Z",
-      "labels": [
-        "cyclops-blink",
-        "iron-viking",
-        "linux",
-        "modular-malware",
-        "network-edge"
-      ],
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--1e70f43d-174d-561d-bf00-7970bfdbcb2c",
-        "software--6f46f8bd-c846-59fc-a59d-d779ea632d0a",
-        "software--f19046a8-deb4-5e6c-a7e5-c98be1d69d1f",
-        "threat-actor--da9a2e77-2606-5475-afb7-7249e096a287"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-cyclops-blink-linux",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-cyclops-blink-linux/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.reddit.com/r/blueteamsec/comments/1weam99/eye_spy_cyclops_blink_returns_with_extended/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.sophos.com/en-us/blog/-eye-spy-cyclops-blink-returns-with-extended-capabilities"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-cyclops-blink-linux",
-      "x_craftedsignal_event_id": "brief-2026-09-cyclops-blink-linux",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-cyclops-blink-linux/",
-      "x_craftedsignal_activity_at": "2026-09-12T13:07:11.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "threat",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--d497e2f0-f5c7-5b97-be4b-db4a9a445da7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-25T18:54:55.000Z",
@@ -79035,12 +78904,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--1e70f43d-174d-561d-bf00-7970bfdbcb2c",
-      "name": "XTM"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--1e7c1a6e-1150-58bb-bda1-684ce5ca9822",
       "name": "Grav CMS (\u003c= 2.0.15)",
       "vendor": "GetGrav"
@@ -81635,12 +81498,6 @@
       "id": "software--6e69bf40-821c-5d7b-a285-4532f10a3c0e",
       "name": "NetBotz 5 750 (\u003c= 5.5.2)",
       "vendor": "Schneider Electric"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--6f46f8bd-c846-59fc-a59d-d779ea632d0a",
-      "name": "Firebox"
     },
     {
       "type": "software",
@@ -85715,12 +85572,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--f19046a8-deb4-5e6c-a7e5-c98be1d69d1f",
-      "name": "Firewall Management Center"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--f1d2209f-9b42-5cad-af66-b1e0ab8c59ee",
       "name": "jQuery",
       "vendor": "jQuery Foundation"
@@ -86232,15 +86083,6 @@
       "created": "2025-01-01T00:00:00.000Z",
       "modified": "2025-01-01T00:00:00.000Z",
       "name": "Storm-2570"
-    },
-    {
-      "type": "threat-actor",
-      "spec_version": "2.1",
-      "id": "threat-actor--da9a2e77-2606-5475-afb7-7249e096a287",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "IRON VIKING"
     },
     {
       "type": "threat-actor",
