@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--6e8866c4-e4f6-5c42-99e8-5aa8bc189674",
+  "id": "bundle--6ed92ced-475a-5f46-bb45-fe97171cbebf",
   "objects": [
     {
       "type": "attack-pattern",
@@ -5542,17 +5542,6 @@
       "relationship_type": "uses",
       "source_ref": "report--9481651b-6772-5a66-be72-99a43e02f71a",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--0cdb9a72-56be-5bff-9b1a-49f0800e9486",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T01:10:27.000Z",
-      "modified": "2026-09-11T01:10:27.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--73ecd687-f91e-5304-86ae-b136c6c166ab",
-      "target_ref": "attack-pattern--dba05e09-3e54-51b6-af3e-58644b62ad7d"
     },
     {
       "type": "relationship",
@@ -18698,17 +18687,6 @@
       "relationship_type": "has",
       "source_ref": "software--70d64406-91ab-5ff4-a4ef-3b33b7e8c961",
       "target_ref": "vulnerability--72807b4e-1cb4-51fe-8466-0c4a4fb50236"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--7fd2c539-02f0-59e8-86e3-5b7616ce9c2d",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--1c8aa7a1-c184-5789-a7d2-f239387f43a6",
-      "target_ref": "vulnerability--61460005-e938-504b-9bf5-cb7b5eaebf8a"
     },
     {
       "type": "relationship",
@@ -54135,52 +54113,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--73ecd687-f91e-5304-86ae-b136c6c166ab",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T01:10:27.000Z",
-      "modified": "2026-09-11T01:10:27.000Z",
-      "name": "Path Traversal Vulnerability in AcyMailing WordPress Plugin",
-      "description": "## Overview\n\nThe AcyMailing plugin for WordPress, a newsletter and marketing automation tool, contains a path traversal vulnerability in all versions up to and including 11.0.4. The flaw exists within the processing of the user[name] parameter. An unauthenticated remote attacker can leverage this vulnerability to perform directory traversal attacks, resulting in the unauthorized disclosure of arbitrary files stored on the underlying web server.\n\nSuccessful exploitation is contingent upon the site administrator having the Embed images configuration option enabled within the AcyMailing settings. This vulnerability poses a significant risk to confidentiality, as it enables the retrieval of sensitive system files, configuration files, or database credentials. Defenders should monitor web server logs for requests containing path traversal sequences directed at the vulnerable component and ensure the plugin is updated to a patched version once available.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated attackers to read sensitive files on the server hosting the WordPress instance. This could lead to the exposure of configuration data, local credentials, or environment variables, potentially facilitating further unauthorized access to the web application or the hosting infrastructure.\n\n## Recommendation\n\n- Upgrade the AcyMailing WordPress plugin to a version released after 11.0.4 as soon as a patch becomes available.\n- Disable the Embed images feature in the AcyMailing configuration until the plugin can be updated.\n- Implement web application firewall (WAF) rules to detect and block incoming HTTP requests containing directory traversal sequences like ../ directed at the plugin endpoints.\n- Audit web server access logs for anomalous GET or POST requests that contain high frequencies of relative path navigation characters.\n",
-      "published": "2026-09-11T01:10:27.000Z",
-      "labels": [
-        "directory-traversal",
-        "vulnerability",
-        "web-application"
-      ],
-      "object_refs": [
-        "attack-pattern--dba05e09-3e54-51b6-af3e-58644b62ad7d",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--1c8aa7a1-c184-5789-a7d2-f239387f43a6",
-        "vulnerability--61460005-e938-504b-9bf5-cb7b5eaebf8a"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-acymailing-traversal",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-acymailing-traversal/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77807"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-09-acymailing-traversal",
-      "x_craftedsignal_event_id": "brief-2026-09-acymailing-traversal",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-acymailing-traversal/",
-      "x_craftedsignal_activity_at": "2026-09-11T01:10:27.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--7407dea2-9daf-59bd-88a1-0e1988c8ea87",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-13T11:00:36.000Z",
@@ -81464,13 +81396,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--1c8aa7a1-c184-5789-a7d2-f239387f43a6",
-      "name": "AcyMailing (\u003c= 11.0.4)",
-      "vendor": "AcyMailing"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--1caa7e19-ff3e-5ec7-a217-41fad325f6c0",
       "name": "Concert (1.0.0-3.0.0)",
       "vendor": "IBM"
@@ -94346,22 +94271,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-6730",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-6730"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--61460005-e938-504b-9bf5-cb7b5eaebf8a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-77807",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-77807",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77807"
         }
       ]
     },
