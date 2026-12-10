@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b03d8899-99ef-5768-b910-7c1e08225f45",
+  "id": "bundle--ddf4681a-8605-5668-8a36-2920bd4483ac",
   "objects": [
     {
       "type": "attack-pattern",
@@ -114700,7 +114700,7 @@
       "id": "report--9da07aee-250f-51f8-adf0-e7e9aef97137",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T16:14:25.000Z",
-      "modified": "2026-12-10T16:14:25.000Z",
+      "modified": "2026-12-10T19:20:47.000Z",
       "name": "Palo Alto Networks PAN-OS: Improper SAML signature validation (CVE-2026-0342)",
       "description": "## Overview\nPalo Alto Networks PAN-OS software contains an improper validation vulnerability in its SAML authentication feature (CWE-347). An unauthenticated user who can reach an active SAML-enabled service can send a crafted SAML response that results in a denial of service (firewall crash and reboot, or entry into maintenance mode) or allows the firewall to initiate unauthorized requests to internal services. The vendor reports active exploit attempts against unpatched and unmitigated devices. This vulnerability applies to PA-Series and VM-Series firewalls, Panorama (virtual and M-Series), and Prisma Access.\n\n## Attack Chain\n1. Attacker identifies a target PAN-OS instance with an active SAML authentication profile.\n2. Attacker sends a specially crafted SAML response to an active SAML-enabled service endpoint (e.g., GlobalProtect portal/gateway, management interface, or Captive Portal).\n3. PAN-OS SAML signature validation service processes the malicious SAML response.\n4. Due to the signature validation flaw (CWE-347), the authentication service processes the request incorrectly.\n5. Depending on the payload, the firewall either crashes (leading to reboots or maintenance mode) or executes unauthorized requests from the firewall context to internal network services.\n\n## Impact\nSuccessful exploitation results in denial of service, impacting remote access and traffic flow, or potential unauthorized internal network activity initiated by the firewall itself. Repeated attempts may force the appliance into maintenance mode, requiring manual administrator intervention for recovery.\n\n## Recommendation\n- Inventory all PAN-OS and Panorama appliances to identify any active SAML authentication profiles.\n- Upgrade affected devices to the vendor-listed fixed PAN-OS builds immediately, following the Palo Alto Networks security advisory for the specific maintenance train.\n- For devices where patching is not immediately possible, restrict access to management and authentication interfaces to trusted IP addresses only.\n- Enable Threat Prevention signatures (Threat ID 510056, 510059, 510060) and SSL Decryption on affected interfaces as recommended by the vendor.\n- Regularly monitor system logs and HA status for unexpected reboots or service disruptions consistent with the described maintenance mode entry.",
       "published": "2026-12-10T16:14:25.000Z",
@@ -114741,15 +114741,18 @@
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-12-10-0342-cve-2026-0342",
       "x_craftedsignal_event_id": "brief-2026-12-10-0342-cve-2026-0342",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-0342-cve-2026-0342/",
-      "x_craftedsignal_activity_at": "2026-12-10T16:14:25.000Z",
+      "x_craftedsignal_activity_at": "2026-12-10T19:20:47.000Z",
       "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
+        "status": "confirmed_active",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "observed_at": "2026-12-10T00:00:00.000Z",
+        "confidence": "high"
       },
-      "x_craftedsignal_kev_status": "false"
+      "x_craftedsignal_kev_status": "true"
     },
     {
       "type": "report",
