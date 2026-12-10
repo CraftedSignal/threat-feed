@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 44
-activity_at: "2026-12-10T07:30:14Z"
+revision: 45
+activity_at: "2026-12-10T07:33:20Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -486,11 +486,28 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147870
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147875
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147880
+  - revision: 45
+    at: "2026-12-10T07:33:20Z"
+    checksum: sha256:81b777c7fdc8a3e96e94a84da2ae8b129f1fa54b06048875249264c61f6226bf
+    summary: added CVE-2026-147967 +4
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147967
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147982
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147998
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-148002
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-148005
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-10T07:29:48Z"
+lastmod: "2026-12-10T07:32:54Z"
 type: threat
 types:
   - threat
@@ -660,6 +677,106 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-09T12:35:08.210166319Z
+  CVE-2026-147890:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-10T07:31:39.441495442Z
+  CVE-2026-147891:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-10T07:31:42.866851161Z
+  CVE-2026-147895:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-10T07:31:46.639470986Z
+  CVE-2026-147896:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-10T07:31:49.817978789Z
+  CVE-2026-147897:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-10T07:31:52.627534429Z
+  CVE-2026-147905:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-10T07:31:55.506118868Z
+  CVE-2026-147909:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-10T07:31:58.341028438Z
+  CVE-2026-147911:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-10T07:32:01.349038055Z
+  CVE-2026-147913:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-10T07:32:04.655478176Z
+  CVE-2026-147920:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-10T07:32:07.819899701Z
+  CVE-2026-147937:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-10T07:32:10.926254956Z
+  CVE-2026-147939:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-10T07:32:14.10963613Z
+  CVE-2026-147950:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-10T07:32:17.457424572Z
+  CVE-2026-147954:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-10T07:32:20.686340156Z
+  CVE-2026-147956:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-10T07:32:23.89144437Z
+  CVE-2026-147960:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-10T07:32:26.827567749Z
+  CVE-2026-147962:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-10T07:32:30.109772101Z
+  CVE-2026-147963:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-10T07:32:33.231354336Z
+  CVE-2026-147964:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-10T07:32:36.297502441Z
+  CVE-2026-147966:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-10T07:32:39.184391101Z
+  CVE-2026-147967:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-10T07:32:42.283124697Z
+  CVE-2026-147982:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-10T07:32:45.408706412Z
+  CVE-2026-147998:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-10T07:32:48.40647103Z
+  CVE-2026-148002:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-10T07:32:51.724816866Z
+  CVE-2026-148005:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-10T07:32:54.733885867Z
 cves:
   - id: CVE-2026-28592
     product: Android
@@ -813,26 +930,118 @@ cves:
     product: Chrome WebView (< 159.0.8154.58)
     kev_status: "false"
   - id: CVE-2026-147880
+    product: Chrome (< 159.0.8154.58)
+    kev_status: "false"
+  - id: CVE-2026-147890
+    product: Chrome (< 159.0.8154.58)
+    cvss: 9.6
+    kev_status: "false"
+  - id: CVE-2026-147891
+    product: Chrome (< 159.0.8154.58)
+    cvss: 9.6
+    kev_status: "false"
+  - id: CVE-2026-147895
+    product: Chrome (< 159.0.8154.58)
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-147896
+    product: Chrome (< 159.0.8154.58)
+    cvss: 9.6
+    kev_status: "false"
+  - id: CVE-2026-147897
+    product: Chrome (< 159.0.8154.58)
+    cvss: 9.6
+    kev_status: "false"
+  - id: CVE-2026-147905
+    product: Chrome (< 159.0.8154.58)
+    cvss: 9.6
+    kev_status: "false"
+  - id: CVE-2026-147909
+    product: Chrome (< 159.0.8154.58)
+    cvss: 8.3
+    kev_status: "false"
+  - id: CVE-2026-147911
+    product: Chrome (< 159.0.8154.58)
+    cvss: 9.6
+    kev_status: "false"
+  - id: CVE-2026-147913
+    product: Chrome (< 159.0.8154.58)
+    cvss: 9.6
+    kev_status: "false"
+  - id: CVE-2026-147920
+    product: Chrome (< 159.0.8154.58)
+    cvss: 8.3
+    kev_status: "false"
+  - id: CVE-2026-147937
+    product: Chrome (< 159.0.8154.58)
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-147939
+    product: Chrome (< 159.0.8154.58)
+    cvss: 9.6
+    kev_status: "false"
+  - id: CVE-2026-147950
+    product: Chrome (< 159.0.8154.58)
+    kev_status: "false"
+  - id: CVE-2026-147954
+    product: Chrome (< 159.0.8154.58)
+    cvss: 9.6
+    kev_status: "false"
+  - id: CVE-2026-147956
+    product: Chrome (< 159.0.8154.58)
+    kev_status: "false"
+  - id: CVE-2026-147960
+    product: Chrome (< 159.0.8154.58)
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-147962
+    product: Chrome (< 159.0.8154.58)
+    kev_status: "false"
+  - id: CVE-2026-147963
+    product: Chrome (< 159.0.8154.58)
+    kev_status: "false"
+  - id: CVE-2026-147964
+    product: Chrome (< 159.0.8154.58)
+    cvss: 8.8
+    kev_status: "false"
+  - id: CVE-2026-147966
+    product: Chrome (< 159.0.8154.58)
+    kev_status: "false"
+  - id: CVE-2026-147967
+    product: Chrome (< 159.0.8154.58)
+    kev_status: "false"
+  - id: CVE-2026-147982
+    product: Chrome (< 159.0.8154.58)
+    cvss: 9.6
+    kev_status: "false"
+  - id: CVE-2026-147998
+    product: Chrome (< 159.0.8154.58)
+    kev_status: "false"
+  - id: CVE-2026-148002
+    product: Chrome (< 159.0.8154.58)
+    kev_status: "false"
+  - id: CVE-2026-148005
+    cvss: 8.8
     kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-147880
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-148005
 updates:
-  - at: "2026-12-10T07:29:37Z"
+  - at: "2026-12-10T07:32:42Z"
     level: L2
-    summary: added CVE-2026-147862 +4
+    summary: added CVE-2026-147967 +4
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147862
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147868
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147870
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147875
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147880
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147967
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147982
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147998
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-148002
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-148005
 ---
 
 ## Overview
 
-This roundup covers 35 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 60 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -873,12 +1082,37 @@ This roundup covers 35 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-147868](#cve-2026-147868) | Chrome (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147868) (authoritative) |
 | [CVE-2026-147870](#cve-2026-147870) | Chrome (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147870) (authoritative) |
 | [CVE-2026-147875](#cve-2026-147875) | Chrome WebView (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147875) (authoritative) |
+| [CVE-2026-147880](#cve-2026-147880) | Chrome (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147880) (authoritative) |
+| [CVE-2026-147890](#cve-2026-147890) | Chrome (< 159.0.8154.58) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147890) (authoritative) |
+| [CVE-2026-147891](#cve-2026-147891) | Chrome (< 159.0.8154.58) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147891) (authoritative) |
+| [CVE-2026-147895](#cve-2026-147895) | Chrome (< 159.0.8154.58) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147895) (authoritative) |
+| [CVE-2026-147896](#cve-2026-147896) | Chrome (< 159.0.8154.58) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147896) (authoritative) |
+| [CVE-2026-147897](#cve-2026-147897) | Chrome (< 159.0.8154.58) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147897) (authoritative) |
+| [CVE-2026-147905](#cve-2026-147905) | Chrome (< 159.0.8154.58) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147905) (authoritative) |
+| [CVE-2026-147909](#cve-2026-147909) | Chrome (< 159.0.8154.58) | High | 8.3 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147909) (authoritative) |
+| [CVE-2026-147911](#cve-2026-147911) | Chrome (< 159.0.8154.58) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147911) (authoritative) |
+| [CVE-2026-147913](#cve-2026-147913) | Chrome (< 159.0.8154.58) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147913) (authoritative) |
+| [CVE-2026-147920](#cve-2026-147920) | Chrome (< 159.0.8154.58) | High | 8.3 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147920) (authoritative) |
+| [CVE-2026-147937](#cve-2026-147937) | Chrome (< 159.0.8154.58) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147937) (authoritative) |
+| [CVE-2026-147939](#cve-2026-147939) | Chrome (< 159.0.8154.58) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147939) (authoritative) |
+| [CVE-2026-147950](#cve-2026-147950) | Chrome (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147950) (authoritative) |
+| [CVE-2026-147954](#cve-2026-147954) | Chrome (< 159.0.8154.58) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147954) (authoritative) |
+| [CVE-2026-147956](#cve-2026-147956) | Chrome (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147956) (authoritative) |
+| [CVE-2026-147960](#cve-2026-147960) | Chrome (< 159.0.8154.58) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147960) (authoritative) |
+| [CVE-2026-147962](#cve-2026-147962) | Chrome (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147962) (authoritative) |
+| [CVE-2026-147963](#cve-2026-147963) | Chrome (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147963) (authoritative) |
+| [CVE-2026-147964](#cve-2026-147964) | Chrome (< 159.0.8154.58) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147964) (authoritative) |
+| [CVE-2026-147966](#cve-2026-147966) | Chrome (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147966) (authoritative) |
+| [CVE-2026-147967](#cve-2026-147967) | Chrome (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147967) (authoritative) |
+| [CVE-2026-147982](#cve-2026-147982) | Chrome (< 159.0.8154.58) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147982) (authoritative) |
+| [CVE-2026-147998](#cve-2026-147998) | Chrome (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147998) (authoritative) |
+| [CVE-2026-148002](#cve-2026-148002) | Chrome (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148002) (authoritative) |
 
 
 ## By product
 
 - **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889), [CVE-2026-58849](#cve-2026-58849), [CVE-2026-58999](#cve-2026-58999), [CVE-2026-55267](#cve-2026-55267), [CVE-2026-59036](#cve-2026-59036), [CVE-2026-58948](#cve-2026-58948), [CVE-2026-59038](#cve-2026-59038), [CVE-2026-58950](#cve-2026-58950), [CVE-2026-58952](#cve-2026-58952), [CVE-2026-55291](#cve-2026-55291), [CVE-2026-59040](#cve-2026-59040), [CVE-2026-58820](#cve-2026-58820), [CVE-2026-58858](#cve-2026-58858), [CVE-2026-0021](#cve-2026-0021)
-- **Chrome**: [CVE-2026-2648](#cve-2026-2648), [CVE-2026-4455](#cve-2026-4455), [CVE-2026-6306](#cve-2026-6306), [CVE-2026-147855](#cve-2026-147855), [CVE-2026-147857](#cve-2026-147857), [CVE-2026-147862](#cve-2026-147862), [CVE-2026-147868](#cve-2026-147868), [CVE-2026-147870](#cve-2026-147870)
+- **Chrome**: [CVE-2026-2648](#cve-2026-2648), [CVE-2026-4455](#cve-2026-4455), [CVE-2026-6306](#cve-2026-6306), [CVE-2026-147855](#cve-2026-147855), [CVE-2026-147857](#cve-2026-147857), [CVE-2026-147862](#cve-2026-147862), [CVE-2026-147868](#cve-2026-147868), [CVE-2026-147870](#cve-2026-147870), [CVE-2026-147880](#cve-2026-147880), [CVE-2026-147890](#cve-2026-147890), [CVE-2026-147891](#cve-2026-147891), [CVE-2026-147895](#cve-2026-147895), [CVE-2026-147896](#cve-2026-147896), [CVE-2026-147897](#cve-2026-147897), [CVE-2026-147905](#cve-2026-147905), [CVE-2026-147909](#cve-2026-147909), [CVE-2026-147911](#cve-2026-147911), [CVE-2026-147913](#cve-2026-147913), [CVE-2026-147920](#cve-2026-147920), [CVE-2026-147937](#cve-2026-147937), [CVE-2026-147939](#cve-2026-147939), [CVE-2026-147950](#cve-2026-147950), [CVE-2026-147954](#cve-2026-147954), [CVE-2026-147956](#cve-2026-147956), [CVE-2026-147960](#cve-2026-147960), [CVE-2026-147962](#cve-2026-147962), [CVE-2026-147963](#cve-2026-147963), [CVE-2026-147964](#cve-2026-147964), [CVE-2026-147966](#cve-2026-147966), [CVE-2026-147967](#cve-2026-147967), [CVE-2026-147982](#cve-2026-147982), [CVE-2026-147998](#cve-2026-147998), [CVE-2026-148002](#cve-2026-148002)
 
 ## Recommendation
 
@@ -1188,3 +1422,228 @@ Affected products:
 - Chrome WebView (< 159.0.8154.58)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147875
+
+## CVE-2026-147880
+
+A use-after-free vulnerability exists in the Cast component of Google Chrome prior to version 159.0.8154.58. An adjacent attacker can leverage social engineering and crafted network traffic to trigger the vulnerability, potentially achieving arbitrary code execution outside the browser sandbox.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147880
+
+## CVE-2026-147890
+
+A use-after-free vulnerability in the USB component of Google Chrome allows a remote attacker to execute arbitrary code outside the sandbox. Successful exploitation requires a user to be lured into visiting a crafted HTML page through social engineering.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147890
+
+## CVE-2026-147891
+
+A use-after-free vulnerability in the Device component of Google Chrome for Android prior to version 159.0.8154.58 allows a remote attacker to execute arbitrary code outside the sandbox context by tricking a user into visiting a specially crafted HTML page.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147891
+
+## CVE-2026-147895
+
+A use-after-free vulnerability exists in the Loader component of Google Chrome versions prior to 159.0.8154.58. A remote attacker can trigger this vulnerability via a crafted HTML page to execute arbitrary code within the browser sandbox.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147895
+
+## CVE-2026-147896
+
+CVE-2026-147896 is a use-after-free vulnerability in the Media component of Google Chrome versions prior to 159.0.8154.58. A remote attacker can trigger this vulnerability by enticing a user to visit a specially crafted HTML page, potentially leading to arbitrary code execution outside of the browser sandbox.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147896
+
+## CVE-2026-147897
+
+CVE-2026-147897 describes a use-after-free vulnerability within the Google Lens component of the Google Chrome browser. A remote attacker could exploit this vulnerability by tricking a user into interacting with a crafted HTML page, potentially achieving arbitrary code execution outside of the browser sandbox.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147897
+
+## CVE-2026-147905
+
+A use-after-free vulnerability exists in the Views component of Google Chrome for Windows, occurring prior to version 159.0.8154.58. An attacker can exploit this via a specially crafted HTML page to achieve arbitrary code execution outside the browser sandbox.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147905
+
+## CVE-2026-147909
+
+A use-after-free vulnerability exists in the Google Lens component of Google Chrome prior to version 159.0.8154.58. A remote attacker who has already compromised the browser's renderer process can leverage this flaw via a crafted HTML page to achieve arbitrary code execution outside of the sandbox.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147909
+
+## CVE-2026-147911
+
+A use-after-free vulnerability exists in the DNS handling component of Google Chrome prior to version 159.0.8154.58. A remote attacker can exploit this flaw by enticing a user to visit a crafted HTML page, potentially leading to arbitrary code execution outside the browser's sandbox.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147911
+
+## CVE-2026-147913
+
+A use-after-free vulnerability exists in the ANGLE graphics engine component of Google Chrome for Android, allowing a remote attacker to achieve arbitrary code execution outside the browser sandbox by enticing a user to navigate to a crafted HTML page.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147913
+
+## CVE-2026-147920
+
+A use-after-free vulnerability exists in the Device component of Google Chrome for Android prior to version 159.0.8154.58. An attacker who has already compromised the renderer process can leverage this flaw via a crafted HTML page to execute arbitrary code outside the browser sandbox.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147920
+
+## CVE-2026-147937
+
+A use-after-free vulnerability exists in the WebAudio component of Google Chrome prior to version 159.0.8154.58. A remote attacker could exploit this flaw by enticing a user to visit a crafted HTML page, potentially leading to arbitrary code execution within the browser's sandbox.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147937
+
+## CVE-2026-147939
+
+A use-after-free vulnerability exists in the Chromoting component of Google Chrome prior to version 159.0.8154.58. An unauthenticated, remote attacker can exploit this flaw by sending crafted network traffic to trigger memory corruption, potentially leading to arbitrary code execution outside the browser sandbox.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147939
+
+## CVE-2026-147950
+
+A use-after-free vulnerability in the Extensions component of Google Chrome prior to version 159.0.8154.58 allows a remote attacker to achieve arbitrary code execution outside the sandbox. The attack requires social engineering to trick a user into visiting a crafted HTML page.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147950
+
+## CVE-2026-147954
+
+CVE-2026-147954 is a use-after-free vulnerability in the Google Chrome Proxy implementation. A remote attacker could trigger this vulnerability via crafted network traffic, potentially leading to arbitrary code execution outside the browser's sandbox. The vulnerability is rated with a CVSS v3.1 base score of 9.6.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147954
+
+## CVE-2026-147956
+
+A use-after-free vulnerability exists in the Core component of Google Chrome, allowing a remote attacker to execute arbitrary code outside the sandbox by enticing a user to navigate to a crafted HTML page. The vulnerability impacts versions of Google Chrome prior to 159.0.8154.58.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147956
+
+## CVE-2026-147960
+
+A use-after-free vulnerability exists in the Blink rendering engine of Google Chrome prior to version 159.0.8154.58. A remote attacker can leverage a crafted HTML page to trigger this vulnerability, potentially resulting in arbitrary code execution within the browser's sandbox.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147960
+
+## CVE-2026-147962
+
+A use-after-free vulnerability exists in the FileSystem component of Google Chrome prior to version 159.0.8154.58. A remote attacker can exploit this via a crafted HTML page and social engineering to potentially execute arbitrary code outside the browser sandbox.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147962
+
+## CVE-2026-147963
+
+A use-after-free vulnerability exists in the Desktop version of Google Chrome prior to version 159.0.8154.58. A remote attacker could exploit this flaw by convincing a user to visit a crafted HTML page, potentially leading to arbitrary code execution within the browser's sandbox environment.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147963
+
+## CVE-2026-147964
+
+A use-after-free vulnerability exists in the PDFium component of Google Chrome prior to version 159.0.8154.58. An attacker can leverage a crafted PDF file to trigger the vulnerability, potentially allowing for arbitrary code execution within the browser's sandbox.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147964
+
+## CVE-2026-147966
+
+A use-after-free vulnerability exists in the DOM implementation of Google Chrome versions prior to 159.0.8154.58. A remote attacker can exploit this flaw by enticing a user to visit a specially crafted HTML page, potentially leading to arbitrary code execution within the browser's sandbox.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147966
+
+## CVE-2026-147967
+
+A use-after-free vulnerability exists in the Bindings component of Google Chrome prior to version 159.0.8154.58. A remote attacker can exploit this flaw by enticing a user to visit a specially crafted HTML page, potentially leading to arbitrary code execution within the browser's sandbox.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147967
+
+## CVE-2026-147982
+
+A use-after-free vulnerability exists in the browser component of Google Chrome prior to version 159.0.8154.58. The vulnerability allows a remote attacker to execute arbitrary code outside the sandbox context by enticing a user to visit a specially crafted HTML page.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147982
+
+## CVE-2026-147998
+
+A use-after-free vulnerability in the Google Chrome browser for iOS prior to version 159.0.8154.58 allows a remote attacker to execute arbitrary code outside the browser sandbox by enticing a user to navigate to a specially crafted HTML page.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147998
+
+## CVE-2026-148002
+
+A use-after-free vulnerability in the Network component of Google Chrome prior to version 159.0.8154.58 allows a remote attacker who has already compromised the renderer process to achieve arbitrary code execution outside of the sandbox through the use of crafted network traffic.
+
+Affected products:
+- Chrome (< 159.0.8154.58)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-148002
