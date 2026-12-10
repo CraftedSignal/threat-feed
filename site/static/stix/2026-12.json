@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--4ba6ef55-5ccf-5b99-b2f5-f764754f66ff",
+  "id": "bundle--c644afe5-7b65-5a19-bbd5-1944cd2b2254",
   "objects": [
     {
       "type": "attack-pattern",
@@ -4552,6 +4552,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--0ede83c7-1418-53fc-ade3-3b259206c284",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--4073eaba-8998-5f89-97ed-597c61e7c205",
+      "target_ref": "vulnerability--7cb07bf3-f203-5aa6-9f6d-09982d9f2697"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--0ee4deda-3216-5638-906e-5a7997838c6e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -5054,6 +5065,17 @@
       "relationship_type": "uses",
       "source_ref": "report--675ad35e-ed2b-53b0-91ee-12c1d14aee10",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--118f883e-a4d4-5547-8d6c-157f107d8f15",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--4eb69e1f-bdc5-5c5c-8d89-f6a057a752db",
+      "target_ref": "vulnerability--7cb07bf3-f203-5aa6-9f6d-09982d9f2697"
     },
     {
       "type": "relationship",
@@ -23527,6 +23549,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--74fd3382-40a1-5cfd-8b01-9e86654903de",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f9877fa7-859d-5aee-8841-2ac445a0f0fa",
+      "target_ref": "vulnerability--7cb07bf3-f203-5aa6-9f6d-09982d9f2697"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--7516724d-9736-5990-a6c1-663b7b67fbf7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T22:38:52.000Z",
@@ -33108,6 +33141,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--aa51cbd6-dafe-574d-b7ca-ba72d677ea1a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a1e7fd90-8489-580f-bb6d-49ba0ef94234",
+      "target_ref": "vulnerability--7cb07bf3-f203-5aa6-9f6d-09982d9f2697"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--aa53452b-294b-52c3-83ae-fd62751877d1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T09:26:58.000Z",
@@ -37174,6 +37218,17 @@
       "relationship_type": "has",
       "source_ref": "software--d12eae1d-2415-51b0-b41f-854ca7aec260",
       "target_ref": "vulnerability--2a7cb6c3-9c71-5bab-9737-f5f6ac17c12f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c0522cda-019b-5350-8eec-ce044e014518",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--65d0ff8e-0e58-53dd-80a6-a496a5aa414f",
+      "target_ref": "vulnerability--7cb07bf3-f203-5aa6-9f6d-09982d9f2697"
     },
     {
       "type": "relationship",
@@ -69461,6 +69516,57 @@
       },
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_epss_max": 0.01195,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--3b8b78e9-653b-54b2-9dfc-443e1401ede0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T10:09:24.000Z",
+      "modified": "2026-12-10T10:09:24.000Z",
+      "name": "Multiple vulnerabilities in Drupal modules",
+      "description": "## Overview\nMultiple vulnerabilities were identified in the Drupal Webform module and several other modules, including Persistent Visitor Parameters, BankID, and Spambot. These vulnerabilities can be exploited without authentication. A Proof of Concept has been reported for the code injection vulnerability CVE-2026-148970 affecting the Webform module.\n\n## Attack Chain\nAttackers may exploit these vulnerabilities to execute code, gain unauthorized access to sensitive information, modify or delete data, bypass security measures, hijack user accounts, or damage the website. Exploitation of some vulnerabilities requires specific access rights or module configurations.\n\n## Impact\nUnresolved vulnerabilities may lead to a loss of website control, theft or alteration of data, or disruption of site operations.\n\n## Recommendation\nAdministrators should install available updates for the affected modules as soon as possible. Organizations unsure of their usage of these modules or their vulnerability status are advised to contact their IT service provider.",
+      "published": "2026-12-10T10:09:24.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--4073eaba-8998-5f89-97ed-597c61e7c205",
+        "software--4eb69e1f-bdc5-5c5c-8d89-f6a057a752db",
+        "software--65d0ff8e-0e58-53dd-80a6-a496a5aa414f",
+        "software--a1e7fd90-8489-580f-bb6d-49ba0ef94234",
+        "software--f9877fa7-859d-5aee-8841-2ac445a0f0fa",
+        "vulnerability--7cb07bf3-f203-5aa6-9f6d-09982d9f2697"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-drupal-vulnerabilities-cve-2026-148970",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-drupal-vulnerabilities-cve-2026-148970/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-148970"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-drupal-webform-en-andere-modules"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-drupal-webform-en-het-andere-modules"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-drupal-vulnerabilities-cve-2026-148970",
+      "x_craftedsignal_event_id": "brief-2026-12-10-drupal-vulnerabilities-cve-2026-148970",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-drupal-vulnerabilities-cve-2026-148970/",
+      "x_craftedsignal_activity_at": "2026-12-10T10:09:24.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -146043,6 +146149,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--4073eaba-8998-5f89-97ed-597c61e7c205",
+      "name": "Persistent Visitor Parameters",
+      "vendor": "Drupal"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--40942265-a4dd-5df7-93d2-7f23f33bd1d6",
       "name": "Wazuh Manager (4.14.6 to 4.14.9)",
       "vendor": "Wazuh"
@@ -146850,6 +146963,13 @@
       "id": "software--4eae52fb-aa0b-5dd2-8ad2-047b86bf1c5f",
       "name": "uDraw WordPress plugin (\u003c= 3.4.0)",
       "vendor": "The Web To Print Shop"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--4eb69e1f-bdc5-5c5c-8d89-f6a057a752db",
+      "name": "Webform (\u003e= 0.0.0, \u003c 6.2.13)",
+      "vendor": "Drupal"
     },
     {
       "type": "software",
@@ -148284,6 +148404,13 @@
       "id": "software--6595e28d-7fe2-5ae1-b338-52d967d87fea",
       "name": "Payload (4.0.0-canary.0 - 4.0.0-canary.28)",
       "vendor": "Payload"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--65d0ff8e-0e58-53dd-80a6-a496a5aa414f",
+      "name": "Webform (\u003e= 6.3.0, \u003c 6.3.2)",
+      "vendor": "Drupal"
     },
     {
       "type": "software",
@@ -151928,6 +152055,13 @@
       "id": "software--a1e2d55c-6eca-5796-a808-73610e7a79aa",
       "name": "GS1200-5HPv3 firmware (\u003c= 1.00(ACPU.4)C0)",
       "vendor": "Zyxel"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--a1e7fd90-8489-580f-bb6d-49ba0ef94234",
+      "name": "Spambot",
+      "vendor": "Drupal"
     },
     {
       "type": "software",
@@ -157225,6 +157359,13 @@
       "id": "software--f963afde-2c6d-5248-8701-c6bf6ffcc4b5",
       "name": "Salt",
       "vendor": "SaltStack"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--f9877fa7-859d-5aee-8841-2ac445a0f0fa",
+      "name": "BankID",
+      "vendor": "Drupal"
     },
     {
       "type": "software",
@@ -185737,6 +185878,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-130211",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130211"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--7cb07bf3-f203-5aa6-9f6d-09982d9f2697",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-148970",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-148970",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148970"
         }
       ]
     },
