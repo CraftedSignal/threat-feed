@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b554131d-18e1-5371-945e-985840f3a863",
+  "id": "bundle--9b6b1402-4941-5a1c-93dd-0b70fe7996df",
   "objects": [
     {
       "type": "attack-pattern",
@@ -126200,6 +126200,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--ed05e15d-0a8d-5c18-bef3-129358d20352",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--eab6d513-67a6-5003-93b0-29504327441b",
+      "target_ref": "vulnerability--74dea7d5-66f9-5e70-a742-6b3030cc458a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--ed0d1dc6-5db7-564d-8c9c-228f927de66a",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T05:05:05.000Z",
@@ -244811,6 +244822,50 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.6,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--71879ca5-2794-5846-8219-6bb8e1d7da76",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T13:25:23.000Z",
+      "modified": "2026-12-10T13:25:23.000Z",
+      "name": "Pardus USB Formatter: Path traversal (CVE-2026-104685)",
+      "description": "## Overview\n\nA path traversal vulnerability exists in the Pardus USB Formatter utility developed by TÜBİTAK BİLGEM. The flaw allows for improper limitation of pathnames to a restricted directory. This issue affects versions 0.7.0 and 0.7.1.\n\n## Impact\n\nThe vulnerability is assigned a CVSS v3.1 base score of 8.4. Successful exploitation requires local access to the system and low privileges. The flaw may lead to high integrity and availability impact, as an attacker could potentially manipulate files outside of the intended directory.\n\n## Recommendation\n\n- Update Pardus USB Formatter to version 0.7.2 or later to address the vulnerability.",
+      "published": "2026-12-10T13:25:23.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--eab6d513-67a6-5003-93b0-29504327441b",
+        "vulnerability--74dea7d5-66f9-5e70-a742-6b3030cc458a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-pardus-usb-formatter-path-traversal-cve-2026-104685",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-pardus-usb-formatter-path-traversal-cve-2026-104685/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-104685"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104685"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-pardus-usb-formatter-path-traversal-cve-2026-104685",
+      "x_craftedsignal_event_id": "brief-2026-12-10-pardus-usb-formatter-path-traversal-cve-2026-104685",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-pardus-usb-formatter-path-traversal-cve-2026-104685/",
+      "x_craftedsignal_activity_at": "2026-12-10T13:25:23.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.4,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -423126,6 +423181,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--eab6d513-67a6-5003-93b0-29504327441b",
+      "name": "Pardus USB Formatter (0.7.0 - 0.7.1)",
+      "vendor": "TÜBİTAK BİLGEM Yazılım Teknolojileri Araştırma Enstitüsü"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--eabbde6d-3393-5b9b-93d1-92ad2f031b9c",
       "name": "R15 (= 1.20)",
       "vendor": "D-Link"
@@ -477313,6 +477375,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-98070",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-98070"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--74dea7d5-66f9-5e70-a742-6b3030cc458a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-104685",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-104685",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104685"
         }
       ]
     },
