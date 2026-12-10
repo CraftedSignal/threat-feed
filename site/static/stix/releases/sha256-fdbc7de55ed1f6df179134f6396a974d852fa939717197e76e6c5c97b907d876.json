@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--95da03fb-e90f-5dd7-978e-2e8dc92df1a0",
+  "id": "bundle--eff5d171-734e-511f-87b3-966545bb9f29",
   "objects": [
     {
       "type": "attack-pattern",
@@ -8518,6 +8518,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--07fb7e72-6cd2-57fe-a259-ef4364049db4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--e058c4da-5798-50b6-995a-f20fa4673e8b",
+      "target_ref": "vulnerability--a043b6f4-9137-59f6-b5aa-1780487fdd80"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--07fbe92d-6c0d-53b7-8e61-0e01899df3d3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -15642,6 +15653,17 @@
       "relationship_type": "has",
       "source_ref": "software--34876b59-1e5e-5820-8a75-526ef31a25f8",
       "target_ref": "vulnerability--1c4be3c7-6b15-5072-88ab-95f18b6d7dd7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1529d7e2-5cf8-5e2c-864c-8263a99b3d35",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--815be9ba-d508-5571-bb46-d0f957924988",
+      "target_ref": "vulnerability--a043b6f4-9137-59f6-b5aa-1780487fdd80"
     },
     {
       "type": "relationship",
@@ -84238,6 +84260,17 @@
       "relationship_type": "has",
       "source_ref": "software--709d4524-ae03-5c1b-907d-52d3407c824d",
       "target_ref": "vulnerability--8cd426db-b2a4-5da1-a76a-054b247b53ed"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9b014811-6f60-5675-8e5a-f11d18e0e05f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b4a1bbdc-b0ae-5c68-9db6-e7cb4aff770e",
+      "target_ref": "vulnerability--a043b6f4-9137-59f6-b5aa-1780487fdd80"
     },
     {
       "type": "relationship",
@@ -204822,6 +204855,52 @@
       },
       "x_craftedsignal_cvss_max": 10,
       "x_craftedsignal_epss_max": 0.01096,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--456580f3-b8c9-5f14-b3e8-4fb72689be71",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T19:39:32.000Z",
+      "modified": "2026-12-10T19:39:32.000Z",
+      "name": "Mindray TE5, TE7, and TE7 Max Hardcoded Credentials (CVE-2026-130827)",
+      "description": "## Overview\nMindray TE5, TE7, and TE7 Max ultrasound machines contain management accounts with hardcoded credentials and preconfigured server addresses for services that are no longer deployed. An actor who gains physical control of the device can access these management accounts, which may allow for unauthorized device reconfiguration.\n\n## Impact\nSuccessful exploitation requires physical control of the device, which enables an attacker to access management accounts and potentially reconfigure the system.\n\n## Recommendation\n- Mindray recommends updating TE5, TE7, and TE7 Max ultrasound machines to version 5.10.0.\n- If the device does not require internet access, it should be deployed on a network segment that does not allow routing to the internet.\n- If internet access is required, limit outbound traffic to the specific addresses of the third-party QPath application, utilize the device's internal VPN connection, and block all other internet traffic.",
+      "published": "2026-12-10T19:39:32.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--815be9ba-d508-5571-bb46-d0f957924988",
+        "software--b4a1bbdc-b0ae-5c68-9db6-e7cb4aff770e",
+        "software--e058c4da-5798-50b6-995a-f20fa4673e8b",
+        "vulnerability--a043b6f4-9137-59f6-b5aa-1780487fdd80"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-mindray-ultrasound-creds-cve-2026-130827",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mindray-ultrasound-creds-cve-2026-130827/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-130827"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130827"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-mindray-ultrasound-creds-cve-2026-130827",
+      "x_craftedsignal_event_id": "brief-2026-12-10-mindray-ultrasound-creds-cve-2026-130827",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mindray-ultrasound-creds-cve-2026-130827/",
+      "x_craftedsignal_activity_at": "2026-12-10T19:39:32.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -414269,6 +414348,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--815be9ba-d508-5571-bb46-d0f957924988",
+      "name": "TE7 (version 5.9.0 and earlier)",
+      "vendor": "Mindray"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--8164f75b-3484-591b-a405-31adaf9a9fd5",
       "name": "CPAN::Meta::YAML (\u003c 0.021)"
     },
@@ -422794,6 +422880,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--b4a1bbdc-b0ae-5c68-9db6-e7cb4aff770e",
+      "name": "Mindray TE7 Max (version 5.9.0 and earlier)",
+      "vendor": "Mindray"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--b4b1a007-0bdf-5dbd-86d3-373b59de625b",
       "name": "chiaki-ng (\u003e= 1.7.1, \u003c 1.10.1)",
       "vendor": "streetpea"
@@ -429640,6 +429733,13 @@
       "id": "software--e0507bf7-e2b5-5a72-959c-a5ded3fb5541",
       "name": "Automation License Manager V6.2 (\u003c V6.2 Upd3)",
       "vendor": "Siemens"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--e058c4da-5798-50b6-995a-f20fa4673e8b",
+      "name": "TE5 (version 5.9.0 and earlier)",
+      "vendor": "Mindray"
     },
     {
       "type": "software",
@@ -507070,6 +507170,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-126998",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126998"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--a043b6f4-9137-59f6-b5aa-1780487fdd80",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-130827",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-130827",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130827"
         }
       ]
     },
