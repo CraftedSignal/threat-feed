@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--c644afe5-7b65-5a19-bbd5-1944cd2b2254",
+  "id": "bundle--811d3db9-1611-55de-9bba-4138277b9f90",
   "objects": [
     {
       "type": "attack-pattern",
@@ -51558,7 +51558,7 @@
       "id": "report--06d108a6-8b84-52b7-a171-10fcd192543d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T05:17:24.000Z",
-      "modified": "2026-12-10T05:17:24.000Z",
+      "modified": "2026-12-10T11:05:36.000Z",
       "name": "Shinobi: Authentication bypass in superUserAuth (CVE-2025-71481)",
       "description": "## Overview\n\nShinobi versions before commit faf94ed6 contain an authentication bypass vulnerability in the 's.superAuth' and 'superUserAuth' functions. The application accepts the superuser password hash stored within the 'super.json' configuration file as a valid password. An attacker who gains read access to 'super.json', potentially via a separate file disclosure vulnerability, can use the hash to authenticate as the superuser, gaining full control over system settings and user accounts.\n\n## Impact\n\nSuccessful exploitation allows an attacker to bypass authentication, granting them administrative access to the system, including full control over all user accounts and system configuration.\n\n## Recommendation\n\n- Audit instances of Shinobi to determine if the installation is at or beyond commit faf94ed6.\n- Protect the 'super.json' configuration file from unauthorized access; ensure file system permissions are restricted to the service user account.\n- Monitor for unauthorized access or modification of the 'super.json' file.\n- Given the lack of a formal release version for the fix, consult the Shinobi project repository directly to verify the current status of the patch and follow vendor-specific update procedures.",
       "published": "2026-12-10T05:17:24.000Z",
@@ -51580,14 +51580,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71481"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=9A5655BF-44AA-5221-BCB3-65309D0BF16F\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-10-shinobi-auth-bypass-cve-2025-71481",
       "x_craftedsignal_event_id": "brief-2026-12-10-shinobi-auth-bypass-cve-2025-71481",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-shinobi-auth-bypass-cve-2025-71481/",
-      "x_craftedsignal_activity_at": "2026-12-10T05:17:24.000Z",
+      "x_craftedsignal_activity_at": "2026-12-10T11:05:36.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
