@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--bbc559bd-dc5e-5ffc-a5bb-e18303b25b27",
+  "id": "bundle--494f56ca-f0b4-549a-932e-dda71769e709",
   "objects": [
     {
       "type": "attack-pattern",
@@ -8481,6 +8481,17 @@
       "relationship_type": "has",
       "source_ref": "software--6279d230-42cb-540c-9b13-4e286e5fd92b",
       "target_ref": "vulnerability--07076d5b-855e-56c5-a4c6-80c988b5c034"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--242b59e9-1368-5052-b0b8-3a98d418da21",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T01:23:11.000Z",
+      "modified": "2026-12-10T01:23:11.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--df86a39d-22c9-50fc-a22a-5c11c028998d",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -33884,6 +33895,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--b379c096-e09e-585b-87f3-8a6a7c699394",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--72eac160-f46c-5fcf-a8e3-5c47c0142a87",
+      "target_ref": "vulnerability--f88b1d82-e4ba-5e58-8667-33aaf25ddcf3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--b3938fe5-c740-55ac-aab7-c095887aa4fb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -45819,6 +45841,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--f045ee12-a8e1-59cc-acee-7feac061d591",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5ddc5a6e-88a5-5c51-adb1-a60cd41791db",
+      "target_ref": "vulnerability--c59c06c7-674a-54b8-948c-47da765a4f4b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--f046c804-aff5-5d7a-b183-f830d989f082",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -48301,6 +48334,17 @@
       "relationship_type": "has",
       "source_ref": "software--0a8a3c0d-9d40-5448-8fb4-fd7c987df7e3",
       "target_ref": "vulnerability--9baa7fb7-886c-5a87-be32-a7488905d98f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--fe933d40-f7cd-57e2-8de8-6c846c545609",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T01:23:01.000Z",
+      "modified": "2026-12-10T01:23:01.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--2ffd0c01-795f-5acd-af6b-1a4f1329a555",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -64146,6 +64190,51 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2ffd0c01-795f-5acd-af6b-1a4f1329a555",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T01:23:01.000Z",
+      "modified": "2026-12-10T01:23:01.000Z",
+      "name": "ABUS Secvest: Integrated Web Server stack-based buffer overflow (CVE-2026-147482)",
+      "description": "## Overview\n\nA stack-based buffer overflow vulnerability (CVE-2026-147482) exists in the integrated web server component of ABUS Secvest systems. Publicly disclosed exploit code is available for this vulnerability.\n\n## Impact\n\nThe vulnerability allows for remote exploitation of an unknown function in the web server component, which may lead to a stack-based buffer overflow.\n\n## Recommendation\n\nUpgrade to version 3.01.32 to address this issue.",
+      "published": "2026-12-10T01:23:01.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--5ddc5a6e-88a5-5c51-adb1-a60cd41791db",
+        "vulnerability--c59c06c7-674a-54b8-948c-47da765a4f4b"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-abus-secvest-buffer-overflow-cve-2026-147482",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-abus-secvest-buffer-overflow-cve-2026-147482/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147482"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147482"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-abus-secvest-buffer-overflow-cve-2026-147482",
+      "x_craftedsignal_event_id": "brief-2026-12-10-abus-secvest-buffer-overflow-cve-2026-147482",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-abus-secvest-buffer-overflow-cve-2026-147482/",
+      "x_craftedsignal_activity_at": "2026-12-10T01:23:01.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -126502,6 +126591,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--df86a39d-22c9-50fc-a22a-5c11c028998d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T01:23:11.000Z",
+      "modified": "2026-12-10T01:23:11.000Z",
+      "name": "Horde Imap_Client: IMAP command injection (CVE-2026-147845)",
+      "description": "## Overview\nHorde Imap_Client versions before 3.3.4 contain an IMAP command injection vulnerability. An attacker can inject commands by embedding CR, LF, or NUL characters in quoted strings. This vulnerability allows an attacker who controls search criteria or received message headers to terminate existing commands and execute arbitrary IMAP commands within the context of a victim's authenticated session on servers where the UTF8=ACCEPT capability is enabled.\n\n## Impact\nSuccessful exploitation allows for the execution of arbitrary IMAP commands within the context of an authenticated victim session, potentially leading to unauthorized access to or manipulation of email data. The vulnerability requires the target to be using an IMAP server that supports UTF8=ACCEPT.\n\n## Recommendation\nUpgrade Horde Imap_Client to version 3.3.4 or later. For environments where upgrading is not immediately possible, prioritize monitoring for anomalous IMAP command sequences originating from external sources or authenticated users.",
+      "published": "2026-12-10T01:23:11.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--72eac160-f46c-5fcf-a8e3-5c47c0142a87",
+        "vulnerability--f88b1d82-e4ba-5e58-8667-33aaf25ddcf3"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-horde-imap-client-injection-cve-2026-147845",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-horde-imap-client-injection-cve-2026-147845/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-147845"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147845"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-horde-imap-client-injection-cve-2026-147845",
+      "x_craftedsignal_event_id": "brief-2026-12-10-horde-imap-client-injection-cve-2026-147845",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-horde-imap-client-injection-cve-2026-147845/",
+      "x_craftedsignal_activity_at": "2026-12-10T01:23:11.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--df8a8794-d2a4-5282-81ab-ae39677b3c43",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:41:45.000Z",
@@ -143644,6 +143778,13 @@
       "spec_version": "2.1",
       "id": "software--5dcc54be-7dff-57a0-9c83-9321fb14e2ed",
       "name": "hex_core (\u003e= 0.1.0, \u003c 0.12.1)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--5ddc5a6e-88a5-5c51-adb1-a60cd41791db",
+      "name": "Secvest",
+      "vendor": "ABUS"
     },
     {
       "type": "software",
@@ -196438,6 +196579,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--c59c06c7-674a-54b8-948c-47da765a4f4b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147482",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147482",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147482"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--c5a63ef1-4e81-5378-8b6d-329fa98b9270",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -207328,6 +207485,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-137852",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137852"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f88b1d82-e4ba-5e58-8667-33aaf25ddcf3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-147845",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-147845",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147845"
         }
       ]
     },

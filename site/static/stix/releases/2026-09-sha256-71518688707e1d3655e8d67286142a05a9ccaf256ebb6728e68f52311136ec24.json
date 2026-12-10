@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--6ed92ced-475a-5f46-bb45-fe97171cbebf",
+  "id": "bundle--8dd6a3d6-382b-52c1-be25-6aa57cec35da",
   "objects": [
     {
       "type": "attack-pattern",
@@ -4479,6 +4479,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--0433a5ae-bc49-5f45-9a1b-daefef7a4a0b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--6fef59e1-9f40-568b-ba1f-f20879d2ba0f",
+      "target_ref": "vulnerability--c4d987d0-0d46-5286-8d4a-97849f1ecd80"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--0433b55e-add8-5f98-b193-4bf7d440faec",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -8288,7 +8299,7 @@
       "id": "relationship--2443fb2e-0b43-53aa-af02-568f9ebaccd3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-15T16:31:51.000Z",
-      "modified": "2026-09-15T16:31:51.000Z",
+      "modified": "2026-12-10T01:23:58.000Z",
       "relationship_type": "uses",
       "source_ref": "report--b125a5c0-dff0-5aba-86b9-83e04352e053",
       "target_ref": "attack-pattern--c4489928-de90-5790-a03c-dc56a4c9d32b"
@@ -8402,6 +8413,17 @@
       "relationship_type": "has",
       "source_ref": "software--1caa7e19-ff3e-5ec7-a217-41fad325f6c0",
       "target_ref": "vulnerability--1dc4531c-2b58-5dc5-a054-df2de1a801d6"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--25111529-65ed-5ac5-9877-819357ecf12e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5d365346-7b4c-583f-a050-0141138d76b2",
+      "target_ref": "vulnerability--c4d987d0-0d46-5286-8d4a-97849f1ecd80"
     },
     {
       "type": "relationship",
@@ -12388,6 +12410,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--47b167d7-90e6-5902-aa6e-7f7be753f615",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3fc2217e-b698-5dcb-87d8-d9c0ef8130a9",
+      "target_ref": "vulnerability--c4d987d0-0d46-5286-8d4a-97849f1ecd80"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--47dbaefc-b05c-5f41-8d57-8adc0e8a486d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -16271,6 +16304,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--6b35044e-c93c-5ad1-8c36-b7b82d58f70f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--4328a350-c008-5e1c-b53e-5cba60d93718",
+      "target_ref": "vulnerability--c4d987d0-0d46-5286-8d4a-97849f1ecd80"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--6b530b32-48e9-5ded-8bcb-8ed65978c39b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T01:11:09.000Z",
@@ -17451,7 +17495,7 @@
       "id": "relationship--74c59b3c-15e6-5ad8-8c98-ef6e7a3d393f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-15T16:31:51.000Z",
-      "modified": "2026-09-15T16:31:51.000Z",
+      "modified": "2026-12-10T01:23:58.000Z",
       "relationship_type": "uses",
       "source_ref": "report--b125a5c0-dff0-5aba-86b9-83e04352e053",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -19798,6 +19842,17 @@
       "relationship_type": "has",
       "source_ref": "software--b0784fc5-b76e-596a-a002-11af511cbc27",
       "target_ref": "vulnerability--15ebf0b8-7b27-56f1-b97b-a23ac8f36e97"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8850e1be-de0c-5ac2-be4e-4de2af8f93c8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--4f42820d-0f50-5823-bee1-bed0bdca27ea",
+      "target_ref": "vulnerability--c4d987d0-0d46-5286-8d4a-97849f1ecd80"
     },
     {
       "type": "relationship",
@@ -65361,9 +65416,9 @@
       "id": "report--b125a5c0-dff0-5aba-86b9-83e04352e053",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-15T16:31:51.000Z",
-      "modified": "2026-09-15T16:31:51.000Z",
-      "name": "Hard-coded Cryptographic Keys in Wärtsilä FOS-Onboard",
-      "description": "## Overview\n\nWärtsilä has disclosed two critical vulnerabilities in the FOS-Onboard software, version 5.07.0923.01, related to the use of hard-coded cryptographic keys. The first vulnerability, CVE-2026-78225, affects the deployer-ng Update Controller component, while the second, CVE-2026-81855, impacts the robot testing framework. These flaws present a significant risk to maritime transportation systems, as they allow unauthenticated remote attackers to bypass security controls. By leveraging these hard-coded keys, an attacker could potentially sign and deliver malicious software updates, execute arbitrary code, or extract sensitive credentials required to impersonate privileged clients. The vulnerabilities were reported to CISA by Cydome Security Ltd. Given the nature of these assets in global transportation, rapid patching or implementation of strict network isolation is essential to prevent exploitation in critical infrastructure environments.\n\n## Impact\n\nSuccessful exploitation could result in full system compromise, unauthorized persistent access, and the ability to manipulate maritime navigation or fleet management operations. These vulnerabilities impact the transportation sector globally. If exploited, an attacker could gain the ability to push malicious firmware or software updates to onboard systems, leading to severe operational disruption or safety risks. No known public exploitation has been reported as of September 2026.\n\n## Recommendation\n\n* Contact Wärtsilä directly to obtain and deploy the security patch for FOS-Onboard version 5.07.0923.01.\n* Isolate FOS-Onboard systems from the internet and business networks by placing them behind robust firewalls.\n* If remote access to the system is required, enforce the use of secure VPNs, ensuring that the VPN infrastructure itself is patched and hardened.\n* Conduct a risk assessment to determine the exposure of FOS-Onboard assets to unauthorized network segments.\n",
+      "modified": "2026-12-10T01:23:58.000Z",
+      "name": "Wärtsilä FOS-Onboard hardcoded cryptographic key (CVE-2026-81855)",
+      "description": "## Overview\n\nA hardcoded cryptographic client authentication key vulnerability (CVE-2026-81855) exists in the robot testing framework component of Wärtsilä FOS-Onboard. Wärtsilä has confirmed that the key originated in its testing environment and has provided corrective updates for affected software. The vulnerability is accessible only via network access, such as from a protected onboard or bridge network, and is not directly exposed to the public internet.\n\n## Impact\n\nSuccessful exploitation could allow an unauthorized party to impersonate legitimate clients or bypass security controls on the affected fleet operations systems. Wärtsilä has assessed that this vulnerability does not create additional exposure beyond the identified component.\n\n## Recommendation\n\n* Organizations should contact Wärtsilä Customer Support at voyage.support@wartsila.com to obtain the required corrective software and deployment guidance specific to their environment.\n* For Navi-Planner 5 (NPL5) or Smartlog Desktop using version 5.08, upgrade to version 5.08.4059.01 or later.\n* For IoT Gateway (App Server) and MFD4000/MNS35 using version 5.07, upgrade to version 5.07.0976.01 or later.\n* Ensure robust network segmentation is maintained, restricting access to onboard systems to trusted, authorized devices until patches are applied.",
       "published": "2026-09-15T16:31:51.000Z",
       "labels": [
         "cve-2026-78225",
@@ -65376,13 +65431,26 @@
         "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
         "attack-pattern--c4489928-de90-5790-a03c-dc56a4c9d32b",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--4328a350-c008-5e1c-b53e-5cba60d93718"
+        "software--3fc2217e-b698-5dcb-87d8-d9c0ef8130a9",
+        "software--4328a350-c008-5e1c-b53e-5cba60d93718",
+        "software--4f42820d-0f50-5823-bee1-bed0bdca27ea",
+        "software--5d365346-7b4c-583f-a050-0141138d76b2",
+        "software--6fef59e1-9f40-568b-ba1f-f20879d2ba0f",
+        "vulnerability--c4d987d0-0d46-5286-8d4a-97849f1ecd80"
       ],
       "external_references": [
         {
           "source_name": "craftedsignal",
           "external_id": "brief-2026-09-wartsila-fos-onboard",
           "url": "https://feed.craftedsignal.io/briefs/2026-09-wartsila-fos-onboard/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-81855"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81855"
         },
         {
           "source_name": "reference",
@@ -65400,15 +65468,17 @@
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-09-wartsila-fos-onboard",
       "x_craftedsignal_event_id": "brief-2026-09-wartsila-fos-onboard",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-wartsila-fos-onboard/",
-      "x_craftedsignal_activity_at": "2026-09-15T16:31:51.000Z",
+      "x_craftedsignal_activity_at": "2026-12-10T01:23:58.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
-      "x_craftedsignal_kev_status": "unknown"
+      "x_craftedsignal_cvss_max": 8.3,
+      "x_craftedsignal_epss_max": 0.00485,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -82526,6 +82596,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--3fc2217e-b698-5dcb-87d8-d9c0ef8130a9",
+      "name": "Smartlog Desktop (5.08)",
+      "vendor": "Wärtsilä"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--3fe32e08-95a7-56af-833e-dde5b3d303dc",
       "name": "OAKlouds",
       "vendor": "HGiga"
@@ -83018,6 +83095,13 @@
       "spec_version": "2.1",
       "id": "software--4f3faa78-c907-5285-8c2f-75b4071f3d98",
       "name": "pig (\u003c 4.1.0)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--4f42820d-0f50-5823-bee1-bed0bdca27ea",
+      "name": "IoT Gateway (App Server) (5.07)",
+      "vendor": "Wärtsilä"
     },
     {
       "type": "software",
@@ -83547,6 +83631,13 @@
       "spec_version": "2.1",
       "id": "software--5caf361f-68b4-5aa6-a933-525521e84de4",
       "name": "EthPress (\u003c 2.3.6)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--5d365346-7b4c-583f-a050-0141138d76b2",
+      "name": "MFD4000/MNS35 (5.07)",
+      "vendor": "Wärtsilä"
     },
     {
       "type": "software",
@@ -84141,6 +84232,13 @@
       "id": "software--6fdd192a-a7dd-5f8c-8384-59063a2ac466",
       "name": "RouterOS (7.24.0 \u003c= 7.24.1)",
       "vendor": "MikroTik"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--6fef59e1-9f40-568b-ba1f-f20879d2ba0f",
+      "name": "Navi-Planner 5 (NPL5) (5.08)",
+      "vendor": "Wärtsilä"
     },
     {
       "type": "software",
@@ -99727,6 +99825,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-63445",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63445"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--c4d987d0-0d46-5286-8d4a-97849f1ecd80",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-81855",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-81855",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81855"
         }
       ]
     },
