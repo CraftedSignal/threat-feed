@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--873de781-1a44-5f05-baa7-b28977aac6fa",
+  "id": "bundle--3eb31f10-6e81-5e95-8fc0-1764c1317e84",
   "objects": [
     {
       "type": "attack-pattern",
@@ -8652,6 +8652,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--1fd760ec-1550-5fc6-b5c6-f7b6cb44664d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2c9cdb9e-14a4-5e68-8b4d-1036f2bbac49",
+      "target_ref": "vulnerability--7494d6f2-a54c-525d-ab12-78b533a417bb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--1fdc13f9-73b2-5202-8e69-3d234d5d142b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -10775,6 +10786,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--2970232d-ef1a-5b91-941f-f923680cb6a1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--aabb2b79-c4e5-586d-aefb-41e032c6f52c",
+      "target_ref": "vulnerability--7494d6f2-a54c-525d-ab12-78b533a417bb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--297ecf33-a78c-53df-b646-1f272b6c9b06",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T17:40:22.000Z",
@@ -11992,6 +12014,17 @@
       "relationship_type": "uses",
       "source_ref": "report--fa3dfe87-1cb1-5011-af43-dfd27296d884",
       "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2f528755-f4b7-5971-8217-464af6b06ff7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b78006fb-40b2-5d83-b981-b4cd97a20290",
+      "target_ref": "vulnerability--7494d6f2-a54c-525d-ab12-78b533a417bb"
     },
     {
       "type": "relationship",
@@ -26996,6 +27029,17 @@
       "relationship_type": "has",
       "source_ref": "software--dca4de2c-c0d9-53c5-8c6d-0e13fde3cc4a",
       "target_ref": "vulnerability--197d581e-dffc-5055-93a4-7e28efc2c046"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7903a064-6b12-5122-8a07-09824c67e5dc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--30ecc58a-1b2b-597e-957e-7e3687e70047",
+      "target_ref": "vulnerability--7494d6f2-a54c-525d-ab12-78b533a417bb"
     },
     {
       "type": "relationship",
@@ -43144,6 +43188,17 @@
       "relationship_type": "has",
       "source_ref": "software--182f95da-8933-521f-a133-35fa2b726b24",
       "target_ref": "vulnerability--0c67461e-6176-5f67-bc01-99db0a02c079"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c6c2129d-2ba8-562b-b12f-a45031d7ec93",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--89f4328f-264e-5589-a039-67d450dff1c0",
+      "target_ref": "vulnerability--7494d6f2-a54c-525d-ab12-78b533a417bb"
     },
     {
       "type": "relationship",
@@ -91013,6 +91068,55 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--5b145812-ac68-51cc-a6b6-07a48b556c72",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T23:50:11.000Z",
+      "modified": "2026-12-10T23:50:11.000Z",
+      "name": "Ivanti IT Service Management SQL injection (CVE-2026-126126)",
+      "description": "## Overview\n\nIvanti IT Service Management is vulnerable to SQL injection, allowing a remote authenticated attacker to execute arbitrary SQL statements. The vulnerability affects multiple versions of both standard and on-premises deployments. \n\n## Recommendation\n\n- Apply security updates to affected installations immediately. \n- For IT Service Management, upgrade to 2026.3.1.3 or later.\n- For Ivanti IT Service Management (On-Prem), apply the 'Nov 2026 Security Patch' for the relevant branch: 2025.3, 2025.4, 2026.1, or 2026.2.",
+      "published": "2026-12-10T23:50:11.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2c9cdb9e-14a4-5e68-8b4d-1036f2bbac49",
+        "software--30ecc58a-1b2b-597e-957e-7e3687e70047",
+        "software--89f4328f-264e-5589-a039-67d450dff1c0",
+        "software--aabb2b79-c4e5-586d-aefb-41e032c6f52c",
+        "software--b78006fb-40b2-5d83-b981-b4cd97a20290",
+        "vulnerability--7494d6f2-a54c-525d-ab12-78b533a417bb"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-ivanti-itsm-sqli-cve-2026-126126",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-ivanti-itsm-sqli-cve-2026-126126/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-126126"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126126"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-ivanti-itsm-sqli-cve-2026-126126",
+      "x_craftedsignal_event_id": "brief-2026-12-10-ivanti-itsm-sqli-cve-2026-126126",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ivanti-itsm-sqli-cve-2026-126126/",
+      "x_craftedsignal_activity_at": "2026-12-10T23:50:11.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01312,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -161610,6 +161714,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--2c9cdb9e-14a4-5e68-8b4d-1036f2bbac49",
+      "name": "Ivanti IT Service Management (On-Prem) (\u003c 2025.4 Nov 2026 Security Patch)",
+      "vendor": "Ivanti"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--2cc73cbe-35f7-5708-ab58-57bbc6e3668a",
       "name": "Fab-manager (\u003e= 5.5.0, \u003c 6.6.0)",
       "vendor": "Sleede"
@@ -161942,6 +162053,13 @@
       "id": "software--30daf644-5afb-5439-8bac-05e3c3617047",
       "name": "lwIP",
       "vendor": "lwIP project"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--30ecc58a-1b2b-597e-957e-7e3687e70047",
+      "name": "Ivanti IT Service Management (On-Prem) (\u003c 2026.1 Nov 2026 Security Patch)",
+      "vendor": "Ivanti"
     },
     {
       "type": "software",
@@ -167761,6 +167879,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--89f4328f-264e-5589-a039-67d450dff1c0",
+      "name": "Ivanti IT Service Management (On-Prem) (\u003c 2025.3 Nov 2026 Security Patch)",
+      "vendor": "Ivanti"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--89f4f5c6-d1aa-5a6d-96d6-697acc4db41e",
       "name": "Apache Camel (\u003e= 4.23.0, \u003c 4.24.0)",
       "vendor": "Apache"
@@ -170004,6 +170129,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--aabb2b79-c4e5-586d-aefb-41e032c6f52c",
+      "name": "Ivanti IT Service Management (On-Prem) (\u003c 2026.2 Nov 2026 Security Patch)",
+      "vendor": "Ivanti"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--aabe1430-8732-538c-aa55-fddd822df82d",
       "name": "readsb (= 3.14.3)",
       "vendor": "wiedehopf"
@@ -170896,6 +171028,13 @@
       "id": "software--b77338e9-ad5f-5732-9d66-775520978e18",
       "name": "FortiOS (\u003e= 7.4.0, \u003c= 7.4.12)",
       "vendor": "Fortinet"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--b78006fb-40b2-5d83-b981-b4cd97a20290",
+      "name": "IT Service Management (\u003c 2026.3.1.3)",
+      "vendor": "Ivanti"
     },
     {
       "type": "software",
@@ -204029,6 +204168,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-110350",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110350"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--7494d6f2-a54c-525d-ab12-78b533a417bb",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-126126",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-126126",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126126"
         }
       ]
     },
