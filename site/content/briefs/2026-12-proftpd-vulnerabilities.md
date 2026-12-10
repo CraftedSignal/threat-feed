@@ -1,12 +1,25 @@
 ---
 brief_id: brief-2026-12-07-proftpd-vulnerabilities
 event_id: brief-2026-12-07-proftpd-vulnerabilities
-revision: 1
-activity_at: "2026-12-07T12:42:52Z"
+revision: 2
+activity_at: "2026-12-10T12:38:11Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-10T12:38:11Z"
+    checksum: sha256:cfa1f85a8379229b94704458d19c845c456e3e85e6b2a1c43bdef067179e76bb
+    summary: added coverage for ProFTPD
+    changed_fields:
+      - lastmod
+      - references
+      - ttps
+      - updates
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0295
 title: 'ProFTPD: Multiple vulnerabilities'
 slug: 2026-12-proftpd-vulnerabilities
 description: ProFTPD contains multiple vulnerabilities that can be exploited by a remote authenticated attacker to bypass security measures, manipulate or disclose data, or trigger a denial-of-service condition.
 date: "2026-12-07T12:42:52Z"
+lastmod: "2026-12-10T12:36:30Z"
 type: advisory
 types:
   - advisory
@@ -26,8 +39,15 @@ vendors:
   - ProFTPD
 products:
   - ProFTPD
+mitre_ttps:
+  - tactic_id: TA0040
+    tactic_name: Impact
+    technique_id: T1499
+    technique_name: Endpoint Denial of Service
+    evidence: Ein authentisierter Angreifer kann eine Schwachstelle in ProFTPD ausnutzen, um einen Denial of Service zu verursachen.
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5029
+  - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0295
 action_plan:
   priority: elevated
   immediate_actions:
@@ -49,6 +69,14 @@ action_plan:
       owner: Network Security Team
       addresses: ProFTPD service security
       evidence: Exploitation requires remote authenticated access.
+updates:
+  - at: "2026-12-10T12:36:30Z"
+    level: L1
+    summary: added coverage for ProFTPD
+    sources:
+      - bsi
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0295
 ---
 
 ## Overview

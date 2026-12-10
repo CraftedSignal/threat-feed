@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--fb8b72fb-6e9a-5250-8fc8-21171f236c1c",
+  "id": "bundle--e5a98b53-8bac-5add-84b1-d5e88145f4f2",
   "objects": [
     {
       "type": "attack-pattern",
@@ -39946,6 +39946,17 @@
       "relationship_type": "has",
       "source_ref": "software--d2d8b526-bfb0-509e-aeb6-a382d2f508ad",
       "target_ref": "vulnerability--c262472b-3471-53f6-aaf9-dda164f14161"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--cd32e244-ee2a-508a-9c78-e01cfbe20927",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-07T12:42:52.000Z",
+      "modified": "2026-12-10T12:38:11.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--c273a043-1b5f-503d-bfd4-e84e03122b22",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
     },
     {
       "type": "relationship",
@@ -89251,6 +89262,45 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--6eda2c93-ebca-5270-b6fe-20e811c8d4be",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T12:36:53.000Z",
+      "modified": "2026-12-10T12:36:53.000Z",
+      "name": "Libav: Denial of Service vulnerability",
+      "description": "## Overview\n\nThe BSI has reported a vulnerability in libav within the Debian Linux operating system. A remote, unauthenticated attacker can exploit this flaw to trigger a denial-of-service (DoS) condition. No specific CVE identifier is currently associated with this notice.\n\n## Impact\n\nThe vulnerability allows an unauthenticated, remote attacker to disrupt service availability by triggering a denial-of-service condition.\n\n## Recommendation\n\n- Monitor security bulletins from the Debian security team for the release of patched packages.\n- Audit systems using libav and verify that they are up-to-date with the latest security patches provided by the distribution vendor.",
+      "published": "2026-12-10T12:36:53.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--4dafe50f-5194-5111-b8c7-2f36c116c4a8",
+        "software--e6185a37-243c-5da4-b047-1353729a58e0"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-libav-dos",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-libav-dos/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5161"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-libav-dos",
+      "x_craftedsignal_event_id": "brief-2026-12-10-libav-dos",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-libav-dos/",
+      "x_craftedsignal_activity_at": "2026-12-10T12:36:53.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--6edaaae4-f25d-5732-86ab-1455593a5440",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T16:20:24.000Z",
@@ -90350,6 +90400,44 @@
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-macos-file-discovery/",
       "x_craftedsignal_activity_at": "2026-12-02T13:25:21.000Z",
       "x_craftedsignal_severity": "informational",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--71cf2523-772d-5cd6-b82f-7ec81f239cb0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T12:36:35.000Z",
+      "modified": "2026-12-10T12:36:35.000Z",
+      "name": "Checkmk: Multiple vulnerabilities",
+      "description": "## Overview\n\nCheckmk has been identified as vulnerable to several security flaws. These vulnerabilities may enable an attacker to perform cross-site scripting (XSS) attacks, achieve arbitrary code execution, or access sensitive information.\n\n## Recommendation\n\nCheck for vendor updates from the official Checkmk website or security portal. Organizations should monitor the Checkmk advisory page for specific patches and version releases addressing these issues.",
+      "published": "2026-12-10T12:36:35.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f6c4a6cd-ad14-58bd-bea2-a064f706a49e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-checkmk-vulns",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-checkmk-vulns/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-1618"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-checkmk-vulns",
+      "x_craftedsignal_event_id": "brief-2026-12-10-checkmk-vulns",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-checkmk-vulns/",
+      "x_craftedsignal_activity_at": "2026-12-10T12:36:35.000Z",
+      "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -111196,7 +111284,7 @@
       "id": "report--a7cca232-e7df-501a-9258-6e0fb7afbf66",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T12:43:05.000Z",
-      "modified": "2026-12-07T12:43:05.000Z",
+      "modified": "2026-12-10T12:38:11.000Z",
       "name": "Icinga: Information disclosure and file manipulation vulnerabilities",
       "description": "## Overview\n\nIcinga is affected by multiple vulnerabilities that can be exploited by a remote, authenticated attacker. These flaws allow for the disclosure of sensitive information and the unauthorized manipulation of files on the affected system.\n\n## Recommendation\n\nIdentify all Icinga installations within the environment. Consult the official vendor advisory for the specific versions affected by these vulnerabilities and the corresponding security patches. Apply the latest vendor-supplied updates as soon as they are available to mitigate the risk of exploitation.",
       "published": "2026-12-07T12:43:05.000Z",
@@ -111212,16 +111300,20 @@
         },
         {
           "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3429"
+        },
+        {
+          "source_name": "reference",
           "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5027"
         }
       ],
-      "confidence": 40,
+      "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-07-icinga-vulnerabilities",
       "x_craftedsignal_event_id": "brief-2026-12-07-icinga-vulnerabilities",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-icinga-vulnerabilities/",
-      "x_craftedsignal_activity_at": "2026-12-07T12:43:05.000Z",
-      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_activity_at": "2026-12-10T12:38:11.000Z",
+      "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -120263,11 +120355,12 @@
       "id": "report--c273a043-1b5f-503d-bfd4-e84e03122b22",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T12:42:52.000Z",
-      "modified": "2026-12-07T12:42:52.000Z",
+      "modified": "2026-12-10T12:38:11.000Z",
       "name": "ProFTPD: Multiple vulnerabilities",
       "description": "## Overview\nProFTPD is affected by multiple vulnerabilities. A remote, authenticated attacker can leverage these flaws to bypass security controls, perform data manipulation or disclosure, or induce a denial-of-service (DoS) condition. The BSI advisory notes these findings but does not provide specific CVE IDs or fixed version information at this time.\n\n## Recommendation\n- Inventory all instances of ProFTPD within the environment.\n- Monitor the ProFTPD project's official security bulletins for specific CVE identifiers and patch releases.\n- Restrict access to ProFTPD services to trusted network segments to mitigate the risk from remote, unauthenticated, or unauthorized actors.",
       "published": "2026-12-07T12:42:52.000Z",
       "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--3cca7dd7-359e-5615-be99-729a303be1ee"
       ],
@@ -120279,15 +120372,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0295"
+        },
+        {
+          "source_name": "reference",
           "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5029"
         }
       ],
       "confidence": 60,
       "x_craftedsignal_brief_id": "brief-2026-12-07-proftpd-vulnerabilities",
       "x_craftedsignal_event_id": "brief-2026-12-07-proftpd-vulnerabilities",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-proftpd-vulnerabilities/",
-      "x_craftedsignal_activity_at": "2026-12-07T12:42:52.000Z",
+      "x_craftedsignal_activity_at": "2026-12-10T12:38:11.000Z",
       "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -129457,6 +129554,44 @@
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-kmail-info-disclosure/",
       "x_craftedsignal_activity_at": "2026-12-03T14:00:07.000Z",
       "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--dc9acd39-f60e-58bf-88ad-1e1e67d040fe",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T12:35:31.000Z",
+      "modified": "2026-12-10T12:35:31.000Z",
+      "name": "Apache HTTP Server: Multiple vulnerabilities",
+      "description": "## Overview\nThe BSI has reported multiple vulnerabilities affecting the Apache HTTP Server. Successful exploitation of these flaws may enable a remote attacker to bypass security controls, manipulate or delete files, induce a denial-of-service state, or potentially execute arbitrary code. The advisory currently lacks specific CVE identifiers, affected version ranges, and remediation details.\n\n## Recommendation\n- Monitor official Apache security advisories for the release of patches addressing these vulnerabilities.\n- Perform an inventory of all Apache HTTP Server instances across the infrastructure to prepare for upcoming remediation efforts.\n- Apply security best practices by limiting the permissions of the user account running the Apache process to the minimum required level.",
+      "published": "2026-12-10T12:35:31.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--cd4471f2-c7bb-5ac4-a9c1-e7c4ebe8c73e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-apache-http-server-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-apache-http-server-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5165"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-apache-http-server-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-10-apache-http-server-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-apache-http-server-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-10T12:35:31.000Z",
+      "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -147430,6 +147565,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--4dafe50f-5194-5111-b8c7-2f36c116c4a8",
+      "name": "Debian Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--4dbd4aec-6eba-5bc1-a568-2306c5a4bd9b",
       "name": "Windows 11 Version 24H2 (\u003e= 10.0.26100.0, \u003c 10.0.26100.10248)",
       "vendor": "Microsoft"
@@ -155312,6 +155453,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--cd4471f2-c7bb-5ac4-a9c1-e7c4ebe8c73e",
+      "name": "HTTP Server",
+      "vendor": "Apache"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--cdc6b0f1-f35d-5ff7-b243-e9cf278e9df7",
       "name": "Spring Framework (\u003e= 7.0.0, \u003c 7.0.10.1)",
       "vendor": "Spring"
@@ -156780,6 +156928,12 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--e6185a37-243c-5da4-b047-1353729a58e0",
+      "name": "libav"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--e632a813-1d58-5b0c-971f-7d5f85e66aba",
       "name": "symfony/symfony (\u003c 5.4.56, \u003e= 6.0.0 \u003c 6.4.50, \u003e= 7.0.0 \u003c 7.4.23, \u003e= 8.0.0 \u003c 8.1.11)",
       "vendor": "Symfony"
@@ -157754,6 +157908,13 @@
       "id": "software--f6b4d360-ac9e-550f-96c8-e5fa7850c76d",
       "name": "osTicket (\u003e= 1.18.0, \u003c 1.18.5)",
       "vendor": "osTicket"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--f6c4a6cd-ad14-58bd-bea2-a064f706a49e",
+      "name": "Checkmk",
+      "vendor": "Checkmk"
     },
     {
       "type": "software",
