@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--494f56ca-f0b4-549a-932e-dda71769e709",
+  "id": "bundle--6e4a72b5-8da2-569b-a14f-3b337007ff5b",
   "objects": [
     {
       "type": "attack-pattern",
@@ -40876,6 +40876,17 @@
       "relationship_type": "has",
       "source_ref": "software--132a041b-4cd8-57ac-8b57-ac4969e0ca23",
       "target_ref": "vulnerability--06c13bf1-dc7f-57cc-a169-e7b4bb049d8e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d96b4d70-90af-5629-82d8-b5f92d78c736",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8758cd61-0451-50c2-a661-ec384e99afda",
+      "target_ref": "vulnerability--8aad6b59-c3e8-53ba-a169-369a57ab9c11"
     },
     {
       "type": "relationship",
@@ -110322,6 +110333,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--aff33cd7-6df4-58a5-b35e-1b333187f3d5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T01:19:35.000Z",
+      "modified": "2026-12-10T01:19:35.000Z",
+      "name": "AlchemyCMS: Stored cross-site scripting (CVE-2026-149139)",
+      "description": "## Overview\nAlchemyCMS versions 8.4.0 before 8.4.8 contain a stored cross-site scripting (XSS) vulnerability. The flaw arises from unescaped attachment and page names within admin select components.\n\n## Attack Chain\nAuthenticated users with Editor or Author privileges can inject malicious markup through attachment or page names. When an administrator opens a preselected component, such as a Link ingredient dialog, the stored markup executes within the administrator's session.\n\n## Impact\nSuccessful exploitation allows an attacker to perform actions as the victim administrator.\n\n## Recommendation\nUpgrade to AlchemyCMS version 8.4.8 or later.",
+      "published": "2026-12-10T01:19:35.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--8758cd61-0451-50c2-a661-ec384e99afda",
+        "vulnerability--8aad6b59-c3e8-53ba-a169-369a57ab9c11"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-alchemycms-stored-xss-cve-2026-149139",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-alchemycms-stored-xss-cve-2026-149139/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-149139"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149139"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-alchemycms-stored-xss-cve-2026-149139",
+      "x_craftedsignal_event_id": "brief-2026-12-10-alchemycms-stored-xss-cve-2026-149139",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-alchemycms-stored-xss-cve-2026-149139/",
+      "x_craftedsignal_activity_at": "2026-12-10T01:19:35.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.7,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--b00238ff-bb2f-5514-8289-044874106d7f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T14:27:25.000Z",
@@ -146100,6 +146155,13 @@
       "id": "software--874265a2-9378-57c1-9185-74dfb3c76878",
       "name": "ti-ext-user (\u003c 4.2.0)",
       "vendor": "TastyIgniter"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--8758cd61-0451-50c2-a661-ec384e99afda",
+      "name": "alchemy_cms (\u003e= 8.4.0, \u003c 8.4.8)",
+      "vendor": "AlchemyCMS"
     },
     {
       "type": "software",
@@ -183437,6 +183499,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-147795",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147795"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--8aad6b59-c3e8-53ba-a169-369a57ab9c11",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-149139",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-149139",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149139"
         }
       ]
     },
