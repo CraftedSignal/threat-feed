@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--0990cb9e-f9cc-5d01-ae5f-e0d77f12294e",
+  "id": "bundle--7724cec8-2d2d-5a99-a194-d7543b64f35e",
   "objects": [
     {
       "type": "attack-pattern",
@@ -80766,6 +80766,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--94253a94-e6cc-53dd-aacb-2838f7c0b644",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--2e9e728f-09b0-53c3-a9df-ca4ff7490e40",
+      "target_ref": "vulnerability--9ab90a59-1cc3-5cb4-a124-f4ce0c88891b"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--94263287-1c08-5464-95d1-d6fe6fe41d87",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-25T02:44:11.000Z",
@@ -81620,6 +81631,17 @@
       "relationship_type": "has",
       "source_ref": "software--d857d6ec-5362-5f6a-b856-4c92829d5c44",
       "target_ref": "vulnerability--2506ea47-5dbf-5c66-a51f-96dcf6f0984f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--96075d90-ba39-561f-ba27-755ef857c7c1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a06192c8-752e-575a-9e15-24a2e2268237",
+      "target_ref": "vulnerability--9ab90a59-1cc3-5cb4-a124-f4ce0c88891b"
     },
     {
       "type": "relationship",
@@ -117447,6 +117469,17 @@
       "relationship_type": "uses",
       "source_ref": "report--0fd75d7f-aaf5-58ae-a5ac-8d31cc37b870",
       "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d9e4ada9-6fc0-5f25-b0bc-c46b0f6f2c2d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T22:22:04.000Z",
+      "modified": "2026-12-10T22:22:04.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--9c83c423-6a8f-5982-b4dd-96f99e8dc191",
+      "target_ref": "attack-pattern--5d4f3482-da19-5c2a-9f5c-b4aebcbb7c04"
     },
     {
       "type": "relationship",
@@ -293720,6 +293753,55 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--9c83c423-6a8f-5982-b4dd-96f99e8dc191",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T22:22:04.000Z",
+      "modified": "2026-12-10T22:22:04.000Z",
+      "name": "Drupal Webform: Path traversal (CVE-2026-148967)",
+      "description": "## Overview\nThe Drupal Webform module's Attachments sub-module is affected by a path traversal vulnerability (CVE-2026-148967). The issue arises from insufficient validation of file attachment elements during the results export process.\n\n## Attack Chain\nAn attacker must have access to create or edit a webform, the Webform Attachments sub-module must be enabled, and the attacker must be able to obtain a results export. With these conditions met, the attacker may be able to include files from the server in the export.\n\n## Impact\nSuccessful exploitation may lead to the disclosure of confidential server-side information.\n\n## Recommendation\n- For the 6.2.x branch, upgrade to 6.2.13 or later.\n- For the 6.3.x branch, upgrade to 6.3.2 or later.\n- If an immediate upgrade is not possible, restrict access to webform results exports for untrusted users.",
+      "published": "2026-12-10T22:22:04.000Z",
+      "labels": [
+        "path-traversal"
+      ],
+      "object_refs": [
+        "attack-pattern--5d4f3482-da19-5c2a-9f5c-b4aebcbb7c04",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--2e9e728f-09b0-53c3-a9df-ca4ff7490e40",
+        "software--a06192c8-752e-575a-9e15-24a2e2268237",
+        "vulnerability--9ab90a59-1cc3-5cb4-a124-f4ce0c88891b"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-drupal-webform-path-traversal-cve-2026-148967",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-drupal-webform-path-traversal-cve-2026-148967/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148967"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.drupal.org/sa-contrib-2026-0394"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-drupal-webform-path-traversal-cve-2026-148967",
+      "x_craftedsignal_event_id": "brief-2026-12-10-drupal-webform-path-traversal-cve-2026-148967",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-drupal-webform-path-traversal-cve-2026-148967/",
+      "x_craftedsignal_activity_at": "2026-12-10T22:22:04.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--9c922e9d-19e2-5d30-8ed0-5734a79bcfc2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-07T18:03:54.000Z",
@@ -401817,6 +401899,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--2e9e728f-09b0-53c3-a9df-ca4ff7490e40",
+      "name": "Webform \u003e= 6.3.0, \u003c 6.3.2",
+      "vendor": "Drupal"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--2ea1d0a9-fc08-570f-9f94-e7e8d3a19a28",
       "name": "magique-ai",
       "vendor": "PyPI"
@@ -420398,6 +420487,13 @@
       "id": "software--a0405e26-97ec-5376-9b38-0d5aa0339c9a",
       "name": "MONAI Label (\u003c 0.8.6)",
       "vendor": "Project-MONIA"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--a06192c8-752e-575a-9e15-24a2e2268237",
+      "name": "Webform \u003c 6.2.13",
+      "vendor": "Drupal"
     },
     {
       "type": "software",
@@ -505839,6 +505935,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-122810",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122810"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--9ab90a59-1cc3-5cb4-a124-f4ce0c88891b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-148967",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-148967",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148967"
         }
       ]
     },
