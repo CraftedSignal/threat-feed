@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b0d92456-c22b-59fc-bfbb-22f8943fe8a2",
+  "id": "bundle--6021a1d3-869d-562d-99fc-a5e13603446b",
   "objects": [
     {
       "type": "attack-pattern",
@@ -8513,6 +8513,17 @@
       "relationship_type": "has",
       "source_ref": "software--d013920f-a14a-58d4-92a3-b6eded24550b",
       "target_ref": "vulnerability--46f69ca9-67e1-5ed0-a944-3fd253e002d4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--080d8a1c-539a-51d2-8379-174b54412237",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--803a382d-88f5-5a8d-b8f9-32425013467a",
+      "target_ref": "vulnerability--c2acdda5-7bd5-5164-a2d0-028999f8c119"
     },
     {
       "type": "relationship",
@@ -35555,6 +35566,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--3ce8eb35-ab77-5d0a-9dd0-c28e926b37dd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--8ff9df58-8c92-5d68-81f8-5105e26686c4",
+      "target_ref": "vulnerability--c2acdda5-7bd5-5164-a2d0-028999f8c119"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--3ceadb83-059d-5c9a-ba4f-6471b73038e9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -52414,6 +52436,17 @@
       "relationship_type": "uses",
       "source_ref": "report--0e09c4f9-3e3d-5550-af95-995b1594f6fd",
       "target_ref": "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5f0f5559-5916-53f6-be3b-0494a8cdf488",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--17ff9dfa-0c36-5dbf-9923-0e650a390fec",
+      "target_ref": "vulnerability--c2acdda5-7bd5-5164-a2d0-028999f8c119"
     },
     {
       "type": "relationship",
@@ -129843,6 +129876,17 @@
       "relationship_type": "has",
       "source_ref": "software--1ffa936f-10f3-5c49-b2e2-56ae8731e996",
       "target_ref": "vulnerability--52f45d75-ff74-5763-b2a9-643ecbada79c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f576caf2-5be7-53df-92d1-8fe48b5809c2",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--818d54dd-1d71-5ba1-a2b1-a6844b7410b4",
+      "target_ref": "vulnerability--c2acdda5-7bd5-5164-a2d0-028999f8c119"
     },
     {
       "type": "relationship",
@@ -264211,56 +264255,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--84a89f97-ffcb-5471-aaf2-4b0cdbda4edc",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-11-10T16:12:48.000Z",
-      "modified": "2026-11-10T16:12:48.000Z",
-      "name": "Linux: Shell Invocation via Env Command",
-      "description": "## Overview\nThe env command, typically used to set or modify environment variables, can be used to invoke a shell. This technique is documented in GTFOBins as a method to spawn a shell.\n\n## Recommendation\nDeploy the provided Sigma rule to detect the use of the env command to invoke a shell. Monitor for legitimate system operations that may trigger this alert, such as Github operations (e.g., ghe-backup).\n",
-      "published": "2026-11-10T16:12:48.000Z",
-      "labels": [
-        "attack.execution",
-        "attack.t1059.004",
-        "linux"
-      ],
-      "object_refs": [
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-11-10-linux-env-shell",
-          "url": "https://feed.craftedsignal.io/briefs/2026-11-linux-env-shell/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/SigmaHQ/sigma/blob/main/rules/linux/process_creation/proc_creation_lnx_env_shell_invocation.yml"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/elastic/detection-rules/blob/0aacc5e19292f764a002ea2093b2a076db35b589/rules/_deprecated/execution_shell_evasion_linux_binary.toml"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://gtfobins.github.io/gtfobins/env/#shell"
-        }
-      ],
-      "confidence": 80,
-      "x_craftedsignal_brief_id": "brief-2026-11-10-linux-env-shell",
-      "x_craftedsignal_event_id": "brief-2026-11-10-linux-env-shell",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-linux-env-shell/",
-      "x_craftedsignal_activity_at": "2026-11-10T16:12:48.000Z",
-      "x_craftedsignal_severity": "high",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--84b62213-9e36-5c59-873c-b152ce200c2f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T15:23:01.000Z",
@@ -289353,6 +289347,63 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9da07aee-250f-51f8-adf0-e7e9aef97137",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T16:14:25.000Z",
+      "modified": "2026-12-10T16:14:25.000Z",
+      "name": "Palo Alto Networks PAN-OS: Improper SAML signature validation (CVE-2026-0342)",
+      "description": "## Overview\nPalo Alto Networks PAN-OS software contains an improper validation vulnerability in its SAML authentication feature (CWE-347). An unauthenticated user who can reach an active SAML-enabled service can send a crafted SAML response that results in a denial of service (firewall crash and reboot, or entry into maintenance mode) or allows the firewall to initiate unauthorized requests to internal services. The vendor reports active exploit attempts against unpatched and unmitigated devices. This vulnerability applies to PA-Series and VM-Series firewalls, Panorama (virtual and M-Series), and Prisma Access.\n\n## Attack Chain\n1. Attacker identifies a target PAN-OS instance with an active SAML authentication profile.\n2. Attacker sends a specially crafted SAML response to an active SAML-enabled service endpoint (e.g., GlobalProtect portal/gateway, management interface, or Captive Portal).\n3. PAN-OS SAML signature validation service processes the malicious SAML response.\n4. Due to the signature validation flaw (CWE-347), the authentication service processes the request incorrectly.\n5. Depending on the payload, the firewall either crashes (leading to reboots or maintenance mode) or executes unauthorized requests from the firewall context to internal network services.\n\n## Impact\nSuccessful exploitation results in denial of service, impacting remote access and traffic flow, or potential unauthorized internal network activity initiated by the firewall itself. Repeated attempts may force the appliance into maintenance mode, requiring manual administrator intervention for recovery.\n\n## Recommendation\n- Inventory all PAN-OS and Panorama appliances to identify any active SAML authentication profiles.\n- Upgrade affected devices to the vendor-listed fixed PAN-OS builds immediately, following the Palo Alto Networks security advisory for the specific maintenance train.\n- For devices where patching is not immediately possible, restrict access to management and authentication interfaces to trusted IP addresses only.\n- Enable Threat Prevention signatures (Threat ID 510056, 510059, 510060) and SSL Decryption on affected interfaces as recommended by the vendor.\n- Regularly monitor system logs and HA status for unexpected reboots or service disruptions consistent with the described maintenance mode entry.",
+      "published": "2026-12-10T16:14:25.000Z",
+      "labels": [
+        "cve-2026-0342",
+        "denial-of-service",
+        "palo-alto-networks",
+        "pan-os",
+        "saml"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--17ff9dfa-0c36-5dbf-9923-0e650a390fec",
+        "software--803a382d-88f5-5a8d-b8f9-32425013467a",
+        "software--818d54dd-1d71-5ba1-a2b1-a6844b7410b4",
+        "software--8ff9df58-8c92-5d68-81f8-5105e26686c4",
+        "vulnerability--c2acdda5-7bd5-5164-a2d0-028999f8c119"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-0342-cve-2026-0342",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-0342-cve-2026-0342/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-0342"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0342"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=F96FE723-6C9F-5A01-9985-8206C29A793E\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-0342-cve-2026-0342",
+      "x_craftedsignal_event_id": "brief-2026-12-10-0342-cve-2026-0342",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-0342-cve-2026-0342/",
+      "x_craftedsignal_activity_at": "2026-12-10T16:14:25.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -390329,6 +390380,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--17ff9dfa-0c36-5dbf-9923-0e650a390fec",
+      "name": "PAN-OS (PA-Series)",
+      "vendor": "Palo Alto Networks"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--180a0574-c0a3-5c34-8b4f-9b941b4d0da7",
       "name": "HCIPy (\u003c= 0.7.1)",
       "vendor": "ehpor"
@@ -407101,6 +407159,13 @@
       "id": "software--81695425-ff9e-518c-8ae5-1a0420b9eda8",
       "name": "asn1scc (\u003c 4.7.0.1)",
       "vendor": "ESA"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--818d54dd-1d71-5ba1-a2b1-a6844b7410b4",
+      "name": "PAN-OS (VM-Series)",
+      "vendor": "Palo Alto Networks"
     },
     {
       "type": "software",
@@ -514136,6 +514201,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-133377",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133377"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--c2acdda5-7bd5-5164-a2d0-028999f8c119",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-0342",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-0342",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
         }
       ]
     },
