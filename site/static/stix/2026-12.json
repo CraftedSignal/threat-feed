@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--faec60ae-b85c-505f-8c29-c265582b6a5a",
+  "id": "bundle--703625a0-83ac-546a-b6a5-9f0d8204c9a9",
   "objects": [
     {
       "type": "attack-pattern",
@@ -5221,7 +5221,7 @@
       "id": "relationship--12d5e967-2b76-5c90-848a-6c51cbba4d56",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T18:36:28.000Z",
-      "modified": "2026-12-09T18:36:28.000Z",
+      "modified": "2026-12-10T06:58:28.000Z",
       "relationship_type": "uses",
       "source_ref": "report--00047f10-706f-5bfb-a5f9-2ba7a248baa9",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -17655,6 +17655,17 @@
       "relationship_type": "has",
       "source_ref": "software--02ec8081-2323-5fc0-8536-321abc514839",
       "target_ref": "vulnerability--c47b8ea5-66e0-566d-941c-f8cea64193e3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--57abbe4b-d418-5e4c-9bd4-2cd95a4b0d38",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--60ed0933-0ba1-5bfd-bd0f-11d8c49f49d4",
+      "target_ref": "vulnerability--3acb5db5-0622-597f-8163-3e3d556f7b82"
     },
     {
       "type": "relationship",
@@ -49056,7 +49067,7 @@
       "id": "report--00047f10-706f-5bfb-a5f9-2ba7a248baa9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T18:36:28.000Z",
-      "modified": "2026-12-09T18:36:28.000Z",
+      "modified": "2026-12-10T06:58:28.000Z",
       "name": "Cisco Secure Email Gateway: Anti-Spam Engine Code Injection (CVE-2026-131530)",
       "description": "## Overview\nA vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway (CVE-2026-131530) allows an unauthenticated, remote attacker to inject arbitrary code and execute commands with root privileges. The issue arises from insufficient validation in the email headers parsing logic. An attacker can trigger this vulnerability by sending a specially crafted email containing malicious code hidden in SMTP headers through the device. Cisco identified that the final root-level impact results from a chain of weaknesses that are blocked by the provided software updates.\n\n## Impact\nA successful exploit results in unauthenticated remote command execution with root privileges on the underlying operating system of the Secure Email Gateway.\n\n## Recommendation\n- Upgrade Cisco Secure Email Gateway to the versions provided in the official advisory to mitigate the full attack chain.\n- Cisco confirms that there are no workarounds for this vulnerability.\n- Monitor network traffic for anomalous SMTP headers or inbound email patterns directed at the gateway if patching is deferred.",
       "published": "2026-12-09T18:36:28.000Z",
@@ -49071,6 +49082,7 @@
         "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--1b588680-a1fb-5c4c-8ba3-b3a300e5a6c4",
+        "software--60ed0933-0ba1-5bfd-bd0f-11d8c49f49d4",
         "vulnerability--3acb5db5-0622-597f-8163-3e3d556f7b82"
       ],
       "external_references": [
@@ -49086,14 +49098,18 @@
         {
           "source_name": "reference",
           "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-09-cisco-esa-code-injection-cve-2026-131530",
       "x_craftedsignal_event_id": "brief-2026-12-09-cisco-esa-code-injection-cve-2026-131530",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-cisco-esa-code-injection-cve-2026-131530/",
-      "x_craftedsignal_activity_at": "2026-12-09T18:36:28.000Z",
+      "x_craftedsignal_activity_at": "2026-12-10T06:58:28.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
@@ -145612,6 +145628,13 @@
       "id": "software--60d60b99-e484-5a65-8dee-b1d85b8db659",
       "name": "ProcessWire (\u003e= 3.0.166, \u003c 3.0.260)",
       "vendor": "ProcessWire"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--60ed0933-0ba1-5bfd-bd0f-11d8c49f49d4",
+      "name": "Secure Email Gateway",
+      "vendor": "Cisco"
     },
     {
       "type": "software",
