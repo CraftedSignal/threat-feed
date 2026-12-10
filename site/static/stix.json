@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--6b85f802-ec2e-581f-95bd-d16516879012",
+  "id": "bundle--682cd92f-3ece-534c-b669-8469fe591949",
   "objects": [
     {
       "type": "attack-pattern",
@@ -5775,6 +5775,17 @@
       "relationship_type": "has",
       "source_ref": "software--079ef164-daaa-5b95-94b7-cf363d5de26c",
       "target_ref": "vulnerability--34239197-c4b8-58cb-9999-bdd77f784ca7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--03225105-166b-54e7-a939-8f0fcdceed29",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--4731a910-cf2d-5b9e-80da-e2311c456f4c",
+      "target_ref": "vulnerability--7e2ec525-2f85-5887-bc68-1417b8dcb772"
     },
     {
       "type": "relationship",
@@ -41217,6 +41228,17 @@
       "relationship_type": "has",
       "source_ref": "software--f93a316d-0d26-5095-a83d-710c978c241a",
       "target_ref": "vulnerability--0aebbe23-a48d-51cc-831e-a7f1fa5b69cb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4713b968-64ea-5a9e-aeb0-88b6f05ac451",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T23:38:27.000Z",
+      "modified": "2026-12-10T23:38:27.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e74bc363-6da8-5f28-9513-3a64d916228d",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -86090,6 +86112,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--9e47de4c-ab22-5248-a501-dc765e1ba66e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--3669b628-3c56-5814-812d-d20d9587575a",
+      "target_ref": "vulnerability--7e2ec525-2f85-5887-bc68-1417b8dcb772"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--9e4c8d10-f6bf-5c42-be0b-31791a40b6c7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -119053,6 +119086,17 @@
       "relationship_type": "has",
       "source_ref": "software--75708b38-8519-5ee8-8e81-b60ebaaa2429",
       "target_ref": "vulnerability--915dd365-0cc9-5f4a-b463-f5e266725da3"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--dd38cf8a-f242-556c-aa92-ced1e514b0b4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--a77002a3-a996-5f6c-be1d-e1f4b2daad94",
+      "target_ref": "vulnerability--7e2ec525-2f85-5887-bc68-1417b8dcb772"
     },
     {
       "type": "relationship",
@@ -369393,6 +369437,54 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e74bc363-6da8-5f28-9513-3a64d916228d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T23:38:27.000Z",
+      "modified": "2026-12-10T23:38:27.000Z",
+      "name": "Hitachi JP1/IT Desktop Management 2: SQL injection vulnerability (CVE-2026-129561)",
+      "description": "## Overview\n\nA critical SQL injection vulnerability (CVE-2026-129561) affects multiple versions of Hitachi JP1/IT Desktop Management 2. This vulnerability allows an unauthenticated remote attacker to interact with the backend database, potentially leading to unauthorized data access, modification, or system compromise. The CVSS base score for this issue is 10.0.\n\n## Impact\n\nSuccessful exploitation allows an attacker with network access to the target system to perform arbitrary SQL operations. This could lead to a full breach of confidentiality, integrity, and availability of the managed environment.\n\n## Recommendation\n\n- Inventory all instances of JP1/IT Desktop Management 2 within the enterprise environment.\n- Hitachi has identified version-specific ranges for the affected products. Organizations should review their installed versions against the following:\n - JP1/IT Desktop Management 2 - Manager: Versions 10-50 before 13-50-07 are affected.\n - JP1/IT Desktop Management 2 - Operations Director: Versions 11-01 before 13-50-07 are affected.\n - Job Management Partner 1/IT Desktop Management 2 - Manager: Versions 10-50 through 10-50-11 are affected.\n- Contact Hitachi support to obtain the correct security patches or updates for the identified versions, as official fixed releases are not explicitly detailed in the current primary evidence.",
+      "published": "2026-12-10T23:38:27.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--3669b628-3c56-5814-812d-d20d9587575a",
+        "software--4731a910-cf2d-5b9e-80da-e2311c456f4c",
+        "software--a77002a3-a996-5f6c-be1d-e1f4b2daad94",
+        "vulnerability--7e2ec525-2f85-5887-bc68-1417b8dcb772"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-hitachi-jp1-sql-injection-cve-2026-129561",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hitachi-jp1-sql-injection-cve-2026-129561/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-129561"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129561"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-hitachi-jp1-sql-injection-cve-2026-129561",
+      "x_craftedsignal_event_id": "brief-2026-12-10-hitachi-jp1-sql-injection-cve-2026-129561",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hitachi-jp1-sql-injection-cve-2026-129561/",
+      "x_craftedsignal_activity_at": "2026-12-10T23:38:27.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.00458,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e7556898-b24e-51ad-980a-81ccba25f2c8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-21T00:49:34.000Z",
@@ -492731,6 +492823,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-91579",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91579"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--7e2ec525-2f85-5887-bc68-1417b8dcb772",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-129561",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-129561",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129561"
         }
       ]
     },
