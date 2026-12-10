@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--92bd4cbe-f1cd-5785-aec4-cb64a5203b71",
+  "id": "bundle--99346a23-8e04-59cc-b5bb-ab7e3feb4199",
   "objects": [
     {
       "type": "attack-pattern",
@@ -5267,17 +5267,6 @@
       "relationship_type": "uses",
       "source_ref": "report--d217e447-9afc-5c2e-9d7c-363433c4021d",
       "target_ref": "attack-pattern--745c9492-77e4-5572-9132-308959464536"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--0bfc53a4-0d5f-5d63-b7a1-4d91320987e0",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T19:14:44.000Z",
-      "modified": "2026-09-11T19:15:21.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--6a87d098-8134-569f-9dc0-4a887685c0b1",
-      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -24213,17 +24202,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--b50eb0c9-fc09-5b86-a229-b29b97cc54b2",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T19:14:44.000Z",
-      "modified": "2026-09-11T19:15:21.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--6a87d098-8134-569f-9dc0-4a887685c0b1",
-      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--b578af90-6004-5eb5-85e3-c8d9757e3bc6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-17T16:02:03.000Z",
@@ -24891,17 +24869,6 @@
       "relationship_type": "has",
       "source_ref": "software--479d58ff-de3e-5ad4-a9a4-0d3149160463",
       "target_ref": "vulnerability--c433177b-07cc-5e4a-9300-b2c1b34748fc"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--bc25373e-e898-5049-84bb-298758fa1222",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "relationship_type": "has",
-      "source_ref": "software--c15ad7c6-c8e6-5c0b-9aaf-9b7baaf3369b",
-      "target_ref": "vulnerability--d303ebb0-74f2-575c-907b-0cc6be722c02"
     },
     {
       "type": "relationship",
@@ -50108,60 +50075,6 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--6a87d098-8134-569f-9dc0-4a887685c0b1",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-11T19:14:44.000Z",
-      "modified": "2026-09-11T19:15:21.000Z",
-      "name": "Remote Code Execution in SPIP via editer_objet Action",
-      "description": "## Overview\n\nSPIP versions prior to 4.4.18 are affected by a critical remote code execution (RCE) vulnerability within the editer_objet action. The vulnerability arises because the arg parameter resolves SQL table names without validating them against an editable columns allowlist. An attacker possessing a valid nonce can exploit this to inject arbitrary, attacker-controlled rows into the spip_jobs database table. \n\nThe injected entries are later processed by the system's cron job queue. Because the application unserializes these malicious payloads during the queue execution process, it leads to arbitrary PHP function execution on the underlying server. Given the severity of this flaw, which carries a CVSS v3.1 base score of 9.8, immediate patching to version 4.4.18 or later is required to prevent unauthorized system compromise. Defenders should focus on monitoring for unauthorized access to administrative actions or suspicious manipulation of the spip_jobs table.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated or low-privileged attackers with a valid nonce to achieve full remote code execution on the hosting server. This enables complete system compromise, potential data exfiltration, and lateral movement within the environment. All sectors deploying SPIP versions below 4.4.18 are at risk of total infrastructure takeover.\n\n## Recommendation\n\n* Patch all instances of SPIP to version 4.4.18 or later immediately.\n* Audit database activity specifically targeting the spip_jobs table for suspicious or unexpected entries.\n* Monitor webserver access logs for anomalous requests targeting the editer_objet action, particularly those containing encoded or serialized PHP objects.\n",
-      "published": "2026-09-11T19:14:44.000Z",
-      "labels": [
-        "cve",
-        "rce",
-        "sql-injection",
-        "vulnerability",
-        "web-application"
-      ],
-      "object_refs": [
-        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
-        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--c15ad7c6-c8e6-5c0b-9aaf-9b7baaf3369b",
-        "vulnerability--d303ebb0-74f2-575c-907b-0cc6be722c02"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-11-spip-rce",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-spip-rce/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72708"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72710"
-        }
-      ],
-      "confidence": 95,
-      "x_craftedsignal_brief_id": "brief-2026-09-11-spip-rce",
-      "x_craftedsignal_event_id": "brief-2026-09-11-spip-rce",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-spip-rce/",
-      "x_craftedsignal_activity_at": "2026-09-11T19:15:21.000Z",
-      "x_craftedsignal_severity": "critical",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.01122,
       "x_craftedsignal_kev_status": "unknown"
     },
     {
@@ -83809,13 +83722,6 @@
     {
       "type": "software",
       "spec_version": "2.1",
-      "id": "software--c15ad7c6-c8e6-5c0b-9aaf-9b7baaf3369b",
-      "name": "SPIP (\u003c 4.4.18)",
-      "vendor": "SPIP"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
       "id": "software--c16d8811-e895-5f5c-8bf2-7a7a27b6ab7b",
       "name": "Electron (\u003c 41.10.4, \u003e= 42.0.0-alpha.1 \u003c 42.5.2, \u003e= 43.0.0-alpha.1 \u003c 43.0.0)",
       "vendor": "Electron"
@@ -97247,22 +97153,6 @@
           "source_name": "cve",
           "external_id": "CVE-2026-76648",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76648"
-        }
-      ]
-    },
-    {
-      "type": "vulnerability",
-      "spec_version": "2.1",
-      "id": "vulnerability--d303ebb0-74f2-575c-907b-0cc6be722c02",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2025-01-01T00:00:00.000Z",
-      "modified": "2025-01-01T00:00:00.000Z",
-      "name": "CVE-2026-72710",
-      "external_references": [
-        {
-          "source_name": "cve",
-          "external_id": "CVE-2026-72710",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72710"
         }
       ]
     },
