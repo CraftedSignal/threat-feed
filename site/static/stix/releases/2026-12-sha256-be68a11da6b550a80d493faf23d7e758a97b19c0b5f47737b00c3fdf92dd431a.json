@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--f6acc338-466a-5dcb-8a8a-a8727fbb24a3",
+  "id": "bundle--ed82a837-37ae-5e11-9382-80933045ff36",
   "objects": [
     {
       "type": "attack-pattern",
@@ -19910,6 +19910,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--54ab4c1d-471d-520a-9de4-77a32780fa2c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T06:20:46.000Z",
+      "modified": "2026-12-11T06:20:46.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--30568fa8-e6b6-5767-a094-9cd14ea896f7",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--54c19c1c-3829-51fb-a193-e1c6eb5188e7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -32380,6 +32391,17 @@
       "relationship_type": "uses",
       "source_ref": "report--7b529520-5803-576d-b769-6587cd51e165",
       "target_ref": "attack-pattern--866311ba-d235-5965-b398-3f6a5135ee52"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8e41cc05-ece2-5c4e-8835-c3bf6cc1aff5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T06:20:46.000Z",
+      "modified": "2026-12-11T06:20:46.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--30568fa8-e6b6-5767-a094-9cd14ea896f7",
+      "target_ref": "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c"
     },
     {
       "type": "relationship",
@@ -76006,6 +76028,52 @@
       "x_craftedsignal_cvss_max": 8,
       "x_craftedsignal_epss_max": 0.0047,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--30568fa8-e6b6-5767-a094-9cd14ea896f7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T06:20:46.000Z",
+      "modified": "2026-12-11T06:20:46.000Z",
+      "name": "OpenClaw: LLM-based agent frameworks vulnerable to arbitrary code execution",
+      "description": "## Overview\nCrowdStrike research into the OpenClaw AI agent framework demonstrates that delegating security enforcement to the LLM's internal reasoning or system prompts is insufficient to prevent unauthorized actions. OpenClaw connects LLMs to external services like Gmail, allowing unauthenticated external content to be processed by the agent. Attackers can leverage this pipeline to perform indirect prompt injection, bypassing prompt-based filters to execute code on the host machine using framework-provided tools like 'exec' and 'read/write'.\n\n## Impact\nSuccessful exploitation allows an unauthenticated remote attacker to manipulate an agent into executing unauthorized code, accessing restricted data, or engaging in denial-of-service activities on the host system. The impact is elevated because the vulnerability lies in the architecture of agentic frameworks that treat external, untrusted content as internal instructions.\n\n## Recommendation\n- Implement deterministic security checks that operate independently of the LLM's internal reasoning to validate and sanitize agent tool invocations.\n- Enforce strict, non-deterministic access control policies on all agent tool execution pathways (e.g., 'exec', 'file system access').\n- Audit agent frameworks to ensure security controls are not exclusively reliant on prompt-based instructions or 'good sense' guidelines.\n- Transition from model-based security enforcement to platform-level input validation for all external ingestion channels like email hooks.",
+      "published": "2026-12-11T06:20:46.000Z",
+      "labels": [
+        "agentic-ai",
+        "ai-security",
+        "llm",
+        "prompt-injection"
+      ],
+      "object_refs": [
+        "attack-pattern--3dd3accc-f54c-5fb7-acd3-17fd9651741c",
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--ea9328e0-7d0a-531c-a5d5-edc94b7974f6"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-openclaw-llm-security",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-openclaw-llm-security/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-openclaw-llm-security",
+      "x_craftedsignal_event_id": "brief-2026-12-11-openclaw-llm-security",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-openclaw-llm-security/",
+      "x_craftedsignal_activity_at": "2026-12-11T06:20:46.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -178799,6 +178867,12 @@
       "id": "software--ea8009bb-df6d-5952-b848-e9b5bea06a28",
       "name": "FlashSystem",
       "vendor": "IBM"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--ea9328e0-7d0a-531c-a5d5-edc94b7974f6",
+      "name": "OpenClaw"
     },
     {
       "type": "software",
