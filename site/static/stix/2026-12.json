@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--25a94e7d-d422-5d2a-842d-5a9bc4c12647",
+  "id": "bundle--39da8cd6-2826-57b1-b2e9-734cc00cd3bb",
   "objects": [
     {
       "type": "attack-pattern",
@@ -42831,6 +42831,17 @@
       "relationship_type": "has",
       "source_ref": "software--d744957f-0c4d-534e-889e-a35409253d9f",
       "target_ref": "vulnerability--23ba0214-7730-5c91-a478-a72c43126763"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--bad08554-8d80-586a-ab9b-78c939b7cfb5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T13:06:59.000Z",
+      "modified": "2026-12-11T13:06:59.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--be9ca6d6-d27f-5e92-8583-e1674d3d179f",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
     },
     {
       "type": "relationship",
@@ -106209,6 +106220,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--7484b70c-104d-5553-80f4-af92b3c57791",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T13:06:37.000Z",
+      "modified": "2026-12-11T13:06:37.000Z",
+      "name": "JasPer: Information disclosure vulnerability",
+      "description": "## Overview\n\nThe BSI has issued a security advisory regarding a vulnerability in the JasPer library. The vulnerability allows a remote, anonymous attacker to disclose sensitive information. No specific CVE identifier or technical details regarding the root cause or exploitation path were provided in the advisory.\n\n## Recommendation\n\n- Inventory all applications in the environment that utilize the JasPer library.\n- Monitor vendor security bulletins and the official JasPer repository for the release of security patches or updated versions.",
+      "published": "2026-12-11T13:06:37.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--eed3813e-6041-52f2-aab3-49d4c9693a46"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-jasper-info-disclosure",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-jasper-info-disclosure/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5207"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-jasper-info-disclosure",
+      "x_craftedsignal_event_id": "brief-2026-12-11-jasper-info-disclosure",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-jasper-info-disclosure/",
+      "x_craftedsignal_activity_at": "2026-12-11T13:06:37.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--748503ad-c0e3-5ae3-9868-5aec5123bb71",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T22:17:56.000Z",
@@ -138091,6 +138140,45 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--be9ca6d6-d27f-5e92-8583-e1674d3d179f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T13:06:59.000Z",
+      "modified": "2026-12-11T13:06:59.000Z",
+      "name": "JasPer: Multiple denial of service vulnerabilities",
+      "description": "## Overview\nMultiple vulnerabilities have been identified in the JasPer image processing library, which can be exploited by a remote, anonymous attacker to perform a denial of service attack. The advisory does not specify affected versions or remediation steps.\n\n## Impact\nSuccessful exploitation allows a remote, anonymous attacker to trigger a denial of service condition.\n\n## Recommendation\nMonitor official vendor and maintainer channels for further information regarding affected versions and security updates.",
+      "published": "2026-12-11T13:06:59.000Z",
+      "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--ef6e0afd-c58a-5bc9-99de-594282999d03"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-jasper-dos",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-jasper-dos/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-0284"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-jasper-dos",
+      "x_craftedsignal_event_id": "brief-2026-12-11-jasper-dos",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-jasper-dos/",
+      "x_craftedsignal_activity_at": "2026-12-11T13:06:59.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--bea2a0d3-3383-5441-bd93-3b14d11e5074",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T17:44:31.000Z",
@@ -156735,6 +156823,44 @@
       },
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--eaa24e00-1bb9-5719-b35b-5f5312b5e627",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T13:07:10.000Z",
+      "modified": "2026-12-11T13:07:10.000Z",
+      "name": "ImageMagick: Multiple vulnerabilities",
+      "description": "## Overview\n\nThe German Federal Office for Information Security (BSI) has issued an advisory regarding multiple vulnerabilities within the ImageMagick software suite. These flaws allow a remote, unauthenticated attacker to execute arbitrary code with the privileges of the running process, modify data, or gain unauthorized access to sensitive information.\n\n## Recommendation\n\n- Immediately identify all systems in the environment utilizing ImageMagick for image processing.\n- Monitor vendor and security distribution channels for updated releases that address these vulnerabilities.\n- Apply security patches as soon as they become available for your specific deployment version and operating system.",
+      "published": "2026-12-11T13:07:10.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--da52b0f5-9e95-5d2c-9a28-5b9c8e26905d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-imagemagick-vulns",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-imagemagick-vulns/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5204"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-imagemagick-vulns",
+      "x_craftedsignal_event_id": "brief-2026-12-11-imagemagick-vulns",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-imagemagick-vulns/",
+      "x_craftedsignal_activity_at": "2026-12-11T13:07:10.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -181608,6 +181734,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--da52b0f5-9e95-5d2c-9a28-5b9c8e26905d",
+      "name": "ImageMagick",
+      "vendor": "ImageMagick Studio"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--da6122c2-8b91-5b4e-bc5f-38a8c1dace1f",
       "name": "Customer Reviews for WooCommerce (\u003c 5.130.0)",
       "vendor": "CusRev"
@@ -183056,6 +183189,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--eed3813e-6041-52f2-aab3-49d4c9693a46",
+      "name": "JasPer",
+      "vendor": "JasPer"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--eeefe2db-c845-5f30-af3c-b92881530fe7",
       "name": "libcsp (\u003c= 2.1)",
       "vendor": "libcsp"
@@ -183080,6 +183220,12 @@
       "id": "software--ef5b3849-349f-52b5-aafb-bb3669c5ce6a",
       "name": "MongoDB Server (7.0 before 7.0.50)",
       "vendor": "MongoDB"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--ef6e0afd-c58a-5bc9-99de-594282999d03",
+      "name": "JasPer"
     },
     {
       "type": "software",
