@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--f4f56760-c0f3-5c51-bdc8-107edea2aa00",
+  "id": "bundle--32c95bed-4488-5941-adf9-dff2c7598477",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1269,6 +1269,22 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
+      "id": "attack-pattern--54500921-0f86-5a32-bf2e-550a4f6013ef",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Software Discovery",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1518",
+          "url": "https://attack.mitre.org/techniques/T1518"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
       "id": "attack-pattern--5817493e-ef12-5a84-adbd-e6ff66112ecd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -1295,6 +1311,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1611",
           "url": "https://attack.mitre.org/techniques/T1611"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--5ab6c3a1-4583-5f4d-b87c-48cb453d62f5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Automated Collection",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1119",
+          "url": "https://attack.mitre.org/techniques/T1119"
         }
       ]
     },
@@ -1989,6 +2021,22 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
+      "id": "attack-pattern--8fa27bd5-d2f2-5f4f-9ce9-673b83944e1c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Inter-Process Communication",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1559",
+          "url": "https://attack.mitre.org/techniques/T1559"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
       "id": "attack-pattern--8fc56897-9604-585d-b9ba-92e6c29d47c9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -2047,6 +2095,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1204.002",
           "url": "https://attack.mitre.org/techniques/T1204/002"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--94afedf1-5742-5d0f-96e9-bfb003fcb746",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Boot or Logon Initialization Scripts",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1037",
+          "url": "https://attack.mitre.org/techniques/T1037"
         }
       ]
     },
@@ -6492,6 +6556,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--043f46bb-36b8-5596-a506-420d190bab7d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:38:26.000Z",
+      "modified": "2026-12-11T12:38:26.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d60f1f5f-9724-557b-a97e-3817b748e426",
+      "target_ref": "attack-pattern--54500921-0f86-5a32-bf2e-550a4f6013ef"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--044581a9-d083-5c7d-b9b6-ac48534b0ee1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -8776,6 +8851,17 @@
       "relationship_type": "has",
       "source_ref": "software--e05f1fd6-5266-5f34-baeb-db7ea4c8745f",
       "target_ref": "vulnerability--3ab7e3a1-40f1-5cb5-9454-9d6da03c3019"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--083e189e-a850-5dad-944f-6c2c0d529084",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:39:16.000Z",
+      "modified": "2026-12-11T12:39:16.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--74ae26db-0705-522e-bd6e-687c27561e94",
+      "target_ref": "attack-pattern--8fa27bd5-d2f2-5f4f-9ce9-673b83944e1c"
     },
     {
       "type": "relationship",
@@ -28811,6 +28897,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--2d22b0b2-f520-5a8b-8827-2b8b2e457156",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:38:26.000Z",
+      "modified": "2026-12-11T12:38:26.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d60f1f5f-9724-557b-a97e-3817b748e426",
+      "target_ref": "attack-pattern--dba05e09-3e54-51b6-af3e-58644b62ad7d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--2d233e07-e108-5024-a6fd-7677ed7aecb8",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -30336,6 +30433,17 @@
       "relationship_type": "uses",
       "source_ref": "report--75502947-f686-524b-b6d8-19403735d379",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--30514157-d7d1-5d03-b0ad-3d1a8b71552c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:39:08.000Z",
+      "modified": "2026-12-11T12:39:08.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--2dbcb319-f1d5-5740-84de-2619266bae41",
+      "target_ref": "attack-pattern--52831579-b429-5ae3-9159-6d06d9383198"
     },
     {
       "type": "relationship",
@@ -74274,6 +74382,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--8506b863-d7d2-5d25-8e21-69c73b73e6a4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:39:08.000Z",
+      "modified": "2026-12-11T12:39:08.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--2dbcb319-f1d5-5740-84de-2619266bae41",
+      "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--850bb356-c5dc-5117-9e12-5e53a97b111f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -80830,6 +80949,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--9231b36b-6aa8-56b8-86b0-1f05c4c5ff43",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:41:19.000Z",
+      "modified": "2026-12-11T12:41:19.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--2d79be25-6e5a-5185-a70b-6a4235774cb5",
+      "target_ref": "attack-pattern--3b9eadfb-cda2-56c5-95f3-e9f47c4788ee"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--9231ca12-92e3-5d6f-a564-4102f3fcfd71",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-18T14:35:55.000Z",
@@ -81101,6 +81231,17 @@
       "relationship_type": "has",
       "source_ref": "software--4b163cc9-40b0-57d5-b2c1-bc2d735b02a1",
       "target_ref": "vulnerability--6744fb7c-3af0-5bba-bc6b-e11c352a8b5e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--92a88352-e9a2-5387-88fa-9c3d96fe01ee",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:41:33.000Z",
+      "modified": "2026-12-11T12:41:33.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e56df133-6b2e-5b61-b68b-6816d90accbc",
+      "target_ref": "attack-pattern--5ab6c3a1-4583-5f4d-b87c-48cb453d62f5"
     },
     {
       "type": "relationship",
@@ -83323,6 +83464,17 @@
       "relationship_type": "uses",
       "source_ref": "report--d334484a-4b27-5da9-ac27-3b805117a4dd",
       "target_ref": "attack-pattern--7db75a2f-c85d-5f91-89a5-49d8c79eef0e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--97595167-aeb4-58d6-a0d4-20b7a1448594",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:40:00.000Z",
+      "modified": "2026-12-11T12:40:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--5ba5645d-b5ef-56ba-9b8f-8e376315a57e",
+      "target_ref": "attack-pattern--94afedf1-5742-5d0f-96e9-bfb003fcb746"
     },
     {
       "type": "relationship",
@@ -90308,6 +90460,17 @@
       "relationship_type": "uses",
       "source_ref": "report--c20f9d7e-0336-54b3-b14f-4ac784c349bc",
       "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a3f53bfe-b3a4-5921-93d1-3e74879508b3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:38:01.000Z",
+      "modified": "2026-12-11T12:38:01.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--79f36516-457e-55bb-9f8f-5e88961272a6",
+      "target_ref": "attack-pattern--28d03a61-6721-5e78-9180-8568afb94860"
     },
     {
       "type": "relationship",
@@ -122003,6 +122166,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--e0013ecf-325c-5cd7-8da4-b080fe770ee4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:41:19.000Z",
+      "modified": "2026-12-11T12:41:19.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--2d79be25-6e5a-5185-a70b-6a4235774cb5",
+      "target_ref": "attack-pattern--59f348cb-9ef6-5341-9b2e-325eadda7b79"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--e003680f-ad86-52a2-984f-c290884d58d7",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -124819,6 +124993,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--e55295ad-a8d3-5418-bd80-d05a7ba78ef1",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:38:26.000Z",
+      "modified": "2026-12-11T12:38:26.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--d60f1f5f-9724-557b-a97e-3817b748e426",
+      "target_ref": "attack-pattern--19dfae38-8eb6-5945-a348-04b8ce043122"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--e554143d-ad03-5385-a110-7dfb913dd417",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -127004,6 +127189,17 @@
       "relationship_type": "has",
       "source_ref": "software--3f3b1c21-869e-553d-a9fa-df06f629e964",
       "target_ref": "vulnerability--3f7faf23-adc8-54f9-9936-98e318bfce56"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e8d0cd51-70fb-57a3-9570-9b1f178233f5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:40:00.000Z",
+      "modified": "2026-12-11T12:40:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--5ba5645d-b5ef-56ba-9b8f-8e376315a57e",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -138334,6 +138530,17 @@
       "relationship_type": "has",
       "source_ref": "software--2f50e802-8d45-55b4-afce-721f0d38effb",
       "target_ref": "vulnerability--7c8ee8bc-3060-528a-97de-cabb65ff51f0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--fddb0494-dea3-5efb-80f4-2ad8b6be763f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:38:01.000Z",
+      "modified": "2026-12-11T12:38:01.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--79f36516-457e-55bb-9f8f-5e88961272a6",
+      "target_ref": "attack-pattern--e36dde55-a247-51ae-915b-0aac12302837"
     },
     {
       "type": "relationship",
@@ -182344,6 +182551,50 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--2d79be25-6e5a-5185-a70b-6a4235774cb5",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:41:19.000Z",
+      "modified": "2026-12-11T12:41:19.000Z",
+      "name": "Potential Privilege Escalation through Writable Docker Socket",
+      "description": "## Overview\nDocker sockets provide communication between the Docker client and the daemon and are typically restricted to the root user and the docker group. Unauthorized write access to these sockets allows users to execute containers with elevated privileges, which can facilitate a container escape and lead to host file system access.\n\n## Attack Chain\n- Access: A non-root, non-docker group user gains interaction capability with the Docker or dockershim socket.\n- Execution: The user utilizes tools such as the Docker client or socat to issue commands that create or run containers through the socket.\n- Impact: The unauthorized container execution can lead to host system privilege escalation.\n\n## Recommendation\n- Audit system user and group memberships to ensure restrictive access to Docker socket files.\n- Review system logs and Docker daemon logs for suspicious interactions with unix://*/docker.sock or unix://*/dockershim.sock.\n- Investigate existing containers and their configurations for signs of unauthorized execution or privilege escalation attempts.",
+      "published": "2026-12-11T12:41:19.000Z",
+      "labels": [
+        "container-escape",
+        "linux",
+        "privilege-escalation"
+      ],
+      "object_refs": [
+        "attack-pattern--3b9eadfb-cda2-56c5-95f3-e9f47c4788ee",
+        "attack-pattern--59f348cb-9ef6-5341-9b2e-325eadda7b79",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-writable-docker-socket",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-writable-docker-socket/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/linux/privilege_escalation_writable_docker_socket.toml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-writable-docker-socket",
+      "x_craftedsignal_event_id": "brief-2026-12-11-writable-docker-socket",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-writable-docker-socket/",
+      "x_craftedsignal_activity_at": "2026-12-11T12:41:19.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--2d9ced9c-e00d-5dcb-ac1f-8ff4e9872c4d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T13:29:07.000Z",
@@ -182519,6 +182770,50 @@
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-artex-consoles/",
       "x_craftedsignal_activity_at": "2026-11-26T12:36:48.000Z",
       "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2dbcb319-f1d5-5740-84de-2619266bae41",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:39:08.000Z",
+      "modified": "2026-12-11T12:39:08.000Z",
+      "name": "Linux: Potential Reverse Shell via UDP",
+      "description": "## Overview\nThis detection rule monitors Linux systems for suspicious network behavior consistent with UDP-based reverse shells. Attackers use these techniques to bypass firewall restrictions and maintain covert remote access. The rule uses EQL to correlate three distinct events for common shell interpreters or network utilities: a process execution, a subsequent socket syscall indicating a UDP connection, and an outbound connection event to a non-local IP address.\n\n## Attack Chain\n1. Initial process execution of a shell or utility (e.g., bash, python, socat).\n2. Invocation of a socket syscall indicating the intent to create a UDP socket.\n3. Initiation of an egress network connection to an external, non-local destination IP address.\n\n## Recommendation\n- Deploy the provided EQL rule to your SIEM environment to monitor for suspicious process-network correlation.\n- Baseline common administrative scripts or automation tools that utilize UDP to reduce false positives.\n- Investigate triggers by examining process parent-child relationships, command-line arguments, and the destination IP address of the flagged connection.\n- Isolate hosts identified in high-confidence alerts and perform forensic analysis for indicators of persistence or unauthorized access.",
+      "published": "2026-12-11T12:39:08.000Z",
+      "labels": [
+        "execution",
+        "linux",
+        "reverse-shell"
+      ],
+      "object_refs": [
+        "attack-pattern--52831579-b429-5ae3-9159-6d06d9383198",
+        "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-udp-reverse-shell",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-udp-reverse-shell/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/linux/execution_shell_via_udp_cli_utility_linux.toml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-udp-reverse-shell",
+      "x_craftedsignal_event_id": "brief-2026-12-11-udp-reverse-shell",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-udp-reverse-shell/",
+      "x_craftedsignal_activity_at": "2026-12-11T12:39:08.000Z",
+      "x_craftedsignal_severity": "medium",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
@@ -230925,6 +231220,54 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--5ba5645d-b5ef-56ba-9b8f-8e376315a57e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:40:00.000Z",
+      "modified": "2026-12-11T12:40:00.000Z",
+      "name": "Linux Message-of-the-Day (MOTD) Script Execution",
+      "description": "## Overview\nLinux systems utilize scripts in the /etc/update-motd.d/ directory to display information to users upon login via SSH or serial connection. Adversaries may abuse this by placing malicious files in this directory to gain persistence, as these scripts execute when a user connects to the system.\n\n## Attack Chain\nAn adversary with sufficient privileges to create or modify files in /etc/update-motd.d/ can ensure that arbitrary commands or scripts are executed whenever a user authenticates via SSH or a serial connection.\n\n## Impact\nSuccessful exploitation allows for the execution of backdoor scripts or commands with root privileges each time a user connects to the system.\n\n## Recommendation\nMonitor the /etc/update-motd.d/ directory for unauthorized file creation or modification. Investigate any suspicious processes spawned by files within this directory.",
+      "published": "2026-12-11T12:40:00.000Z",
+      "labels": [
+        "linux",
+        "persistence",
+        "ssh"
+      ],
+      "object_refs": [
+        "attack-pattern--94afedf1-5742-5d0f-96e9-bfb003fcb746",
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-motd-persistence",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-motd-persistence/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/linux/persistence_message_of_the_day_execution.toml"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://pberba.github.io/security/2022/02/06/linux-threat-hunting-for-persistence-initialization-scripts-and-shell-configuration/#10-boot-or-logon-initialization-scripts-motd"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-motd-persistence",
+      "x_craftedsignal_event_id": "brief-2026-12-11-motd-persistence",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-motd-persistence/",
+      "x_craftedsignal_activity_at": "2026-12-11T12:40:00.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--5ba818ba-8760-5113-bb85-de7eed362530",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T15:29:27.000Z",
@@ -254654,6 +254997,49 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--74ae26db-0705-522e-bd6e-687c27561e94",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:39:16.000Z",
+      "modified": "2026-12-11T12:39:16.000Z",
+      "name": "Linux: Unix socket inter-process communication monitoring",
+      "description": "## Overview\nThis rule monitors for inter-process communication (IPC) via Unix sockets. Adversaries may attempt to communicate with local Unix sockets to enumerate application details, identify vulnerabilities or configuration mistakes, and potentially escalate privileges or set up malicious communication channels to evade detection.\n\n## Attack Chain\nAdversaries utilize networking utilities, specifically `netcat`, `socat`, or `curl`, to interact with Unix sockets. This activity is monitored by inspecting process names and command-line arguments to identify suspicious socket connections.\n\n## Impact\nUnauthorized use of Unix sockets can allow for application probing, identification of security weaknesses, or the establishment of covert channels on the local host.\n\n## Recommendation\n- Investigate process execution details (netcat, socat, curl) and arguments to verify legitimacy.\n- Check user context and process lineage for signs of privilege escalation.\n- Correlate with other logs for indicators of broader attack patterns.\n- Establish whitelists for known legitimate services (e.g., libvirt) and administrative scripts to minimize false positives.",
+      "published": "2026-12-11T12:39:16.000Z",
+      "labels": [
+        "execution",
+        "linux",
+        "threat-detection"
+      ],
+      "object_refs": [
+        "attack-pattern--8fa27bd5-d2f2-5f4f-9ce9-673b83944e1c",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-linux-unix-socket-monitoring",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-unix-socket-monitoring/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/linux/execution_unix_socket_communication.toml"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-linux-unix-socket-monitoring",
+      "x_craftedsignal_event_id": "brief-2026-12-11-linux-unix-socket-monitoring",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-unix-socket-monitoring/",
+      "x_craftedsignal_activity_at": "2026-12-11T12:39:16.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--74b8e5fd-6d15-5473-af1e-2a2d567f7a25",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-20T10:38:36.000Z",
@@ -260237,6 +260623,50 @@
       },
       "x_craftedsignal_cvss_max": 7.5,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--79f36516-457e-55bb-9f8f-5e88961272a6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:38:01.000Z",
+      "modified": "2026-12-11T12:38:01.000Z",
+      "name": "Linux: Potential Network Scan Executed From Host",
+      "description": "## Overview\n\nAdversaries may use built-in Linux utilities to execute ping sweeps and identify network services, particularly when dedicated scanning tools are unavailable. This detection rule monitors for the rapid execution of utilities including ping, nping, hping, hping2, hping3, nc, ncat, netcat, and socat to identify potential reconnaissance activity.\n\n## Attack Chain\n\nAdversaries use built-in tools such as ping, netcat, or socat to execute ping sweeps across the network while attempting to evade detection or due to the lack of network mapping tools available on the compromised host.\n\n## Impact\n\nMisuse of diagnostic utilities for network scanning can identify reachable hosts and services, serving as a precursor to further exploitation.\n\n## Recommendation\n\nInvestigate process initiation events, associated user accounts, and command-line arguments to distinguish between unauthorized reconnaissance and legitimate administrative or maintenance activity. Create exceptions for known administrative accounts, scheduled tasks, and automated health-check scripts to reduce false positives.",
+      "published": "2026-12-11T12:38:01.000Z",
+      "labels": [
+        "discovery",
+        "linux",
+        "threat-detection"
+      ],
+      "object_refs": [
+        "attack-pattern--28d03a61-6721-5e78-9180-8568afb94860",
+        "attack-pattern--e36dde55-a247-51ae-915b-0aac12302837",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-linux-ping-sweep",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-ping-sweep/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/linux/discovery_ping_sweep_detected.toml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-linux-ping-sweep",
+      "x_craftedsignal_event_id": "brief-2026-12-11-linux-ping-sweep",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-ping-sweep/",
+      "x_craftedsignal_activity_at": "2026-12-11T12:38:01.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -354399,6 +354829,46 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--d60f1f5f-9724-557b-a97e-3817b748e426",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:38:26.000Z",
+      "modified": "2026-12-11T12:38:26.000Z",
+      "name": "Linux: Suspicious which command enumeration",
+      "description": "## Overview\n\nThe `which` command in Linux is used to locate the executable path of a binary. Adversaries may leverage this utility to enumerate the system for installed software, which can aid in privilege escalation or lateral movement. The detection rule flags instances where the `which` command is invoked with 10 or more arguments, excluding specific benign scenarios such as containerized environment paths, the 'jem' parent process, and the '--tty-only' flag.\n\n## Attack Chain\n\nAdversaries enumerate installed software and utilities on a compromised system to identify tools for further exploitation or lateral movement.\n\n## Impact\n\nAbuse of the `which` command may facilitate privilege escalation and lateral movement by allowing attackers to identify installed software and utilities.\n\n## Recommendation\n\nDeploy the provided detection logic to monitor for high-argument usage of the `which` utility. Investigate flagged executions by reviewing parent process lineage and the specific arguments passed. Refine the rule's exception list based on environment-specific usage patterns, such as common utility combinations with shell interpreters, to reduce false positives.",
+      "published": "2026-12-11T12:38:26.000Z",
+      "object_refs": [
+        "attack-pattern--19dfae38-8eb6-5945-a348-04b8ce043122",
+        "attack-pattern--54500921-0f86-5a32-bf2e-550a4f6013ef",
+        "attack-pattern--dba05e09-3e54-51b6-af3e-58644b62ad7d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-suspicious-which-discovery",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-suspicious-which-discovery/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/linux/discovery_suspicious_which_command_execution.toml"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-suspicious-which-discovery",
+      "x_craftedsignal_event_id": "brief-2026-12-11-suspicious-which-discovery",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-suspicious-which-discovery/",
+      "x_craftedsignal_activity_at": "2026-12-11T12:38:26.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--d611cac7-272b-57f9-904c-34540cb3a43f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-18T20:33:26.000Z",
@@ -370778,6 +371248,51 @@
       "x_craftedsignal_cvss_max": 7.8,
       "x_craftedsignal_epss_max": 0.00177,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--e56df133-6b2e-5b61-b68b-6816d90accbc",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:41:33.000Z",
+      "modified": "2026-12-11T12:41:33.000Z",
+      "name": "Database Collection via Command Line Burst",
+      "description": "## Overview\n\nAttackers may use native database command-line utilities to enumerate schemas, search for credentials, or collect database contents for exfiltration. This rule identifies high-frequency, distinct command-line executions using common database clients (e.g., psql, mysql, mongosh, sqlcmd) from the same parent process. Grouping by host, user, and parent process helps distinguish this behavior from legitimate, stable application or administrative activity.\n\n## Impact\n\nUnauthorized use of database utilities can lead to data exposure, credential harvesting from configuration tables, and large-scale data exfiltration. \n\n## Recommendation\n\n- Deploy the provided detection logic to monitor for bursts of distinct database command executions.\n- Investigate alerts by reviewing the parent process lineage to differentiate between authorized administrative scripts, deployment tools, and malicious activity.\n- Correlate flagged events with database audit logs to identify the authenticated principal and the specific queries executed.\n- Validate that legitimate administrative, backup, and health-check workflows are not triggering false positives before scoping exceptions.",
+      "published": "2026-12-11T12:41:33.000Z",
+      "labels": [
+        "collection",
+        "endpoint",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "object_refs": [
+        "attack-pattern--5ab6c3a1-4583-5f4d-b87c-48cb453d62f5",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-database-collection-burst",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-database-collection-burst/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/collection_database_command_line_utility_burst.toml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-database-collection-burst",
+      "x_craftedsignal_event_id": "brief-2026-12-11-database-collection-burst",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-database-collection-burst/",
+      "x_craftedsignal_activity_at": "2026-12-11T12:41:33.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
