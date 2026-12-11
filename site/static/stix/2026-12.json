@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--f281fbd8-ce0f-5c43-838f-88f49264e6f9",
+  "id": "bundle--7ccd18be-9c69-57a7-96ee-f3d933f14da6",
   "objects": [
     {
       "type": "attack-pattern",
@@ -56338,6 +56338,17 @@
       "relationship_type": "uses",
       "source_ref": "report--92cdf599-54d4-5928-825c-495c4bfd221e",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f67a8cac-4f22-5e14-a218-b29e14589619",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--9c59666d-e85d-50f1-9e4b-2c6ea350e072",
+      "target_ref": "vulnerability--440551a3-9c89-5113-8d83-e24d6eb3d6d7"
     },
     {
       "type": "relationship",
@@ -141619,6 +141630,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--caee016f-7189-5e3d-812e-8c8405286c2a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T09:46:11.000Z",
+      "modified": "2026-12-11T09:46:11.000Z",
+      "name": "MyComplianceOffice MCO Unauthorized Access Control Structure Retrieval (CVE-2026-53905)",
+      "description": "## Overview\nMyComplianceOffice (MCO) contains an authorization vulnerability in the /customer/servlet/mco/webapi/admin-view-hierarchy/get-acl-tree-structure endpoint. The vulnerability allows an authenticated, low-privileged user to retrieve administrator access control structures without proper authorization checks. The issue has been confirmed in version 25.3.3.1; the vendor has not confirmed if other versions are affected.\n\n## Impact\nSuccessful exploitation may expose sensitive permission mappings and internal configuration details. The CVSS v4.0 base score is 5.3.\n\n## Recommendation\nNo vendor-provided fix is currently available. It is recommended to monitor for official vendor security updates.",
+      "published": "2026-12-11T09:46:11.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--9c59666d-e85d-50f1-9e4b-2c6ea350e072",
+        "vulnerability--440551a3-9c89-5113-8d83-e24d6eb3d6d7"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-mco-auth-bypass-cve-2026-53905",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mco-auth-bypass-cve-2026-53905/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-53905"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53905"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-mco-auth-bypass-cve-2026-53905",
+      "x_craftedsignal_event_id": "brief-2026-12-11-mco-auth-bypass-cve-2026-53905",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mco-auth-bypass-cve-2026-53905/",
+      "x_craftedsignal_activity_at": "2026-12-11T09:46:11.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_epss_max": 0.00193,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--cafba8c6-39d7-5d15-9e18-b57f674a6168",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T15:36:03.000Z",
@@ -197987,6 +198043,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-130099",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130099"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--440551a3-9c89-5113-8d83-e24d6eb3d6d7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-53905",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-53905",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53905"
         }
       ]
     },
