@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--848c6ce3-c551-5a91-b5fb-0f5e252505b5",
+  "id": "bundle--58f6de5c-0a0e-5a24-a0b6-cbe262f506b3",
   "objects": [
     {
       "type": "attack-pattern",
@@ -63734,7 +63734,7 @@
       "id": "relationship--82807afc-fa72-5176-b73d-9dbe271ae4ae",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-16T18:42:55.000Z",
-      "modified": "2026-11-16T18:42:55.000Z",
+      "modified": "2026-12-11T04:41:33.000Z",
       "relationship_type": "uses",
       "source_ref": "report--48e8bde3-3877-5181-bc97-5d773e1d5b86",
       "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
@@ -175961,7 +175961,7 @@
       "id": "report--48e8bde3-3877-5181-bc97-5d773e1d5b86",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-16T18:42:55.000Z",
-      "modified": "2026-11-16T18:42:55.000Z",
+      "modified": "2026-12-11T04:41:33.000Z",
       "name": "Go toolchain: Arbitrary command execution via cgo and GCC spec files (CVE-2026-97034)",
       "description": "## Overview\nWhen using GCC, building a malicious package that uses cgo could cause arbitrary command execution at link time via untrusted GCC spec files ('specs' or '*.spec'). When linking with '-fopenmp', '-fopenacc', or '-fsanitize=' in '#cgo LDFLAGS', GCC's built-in link spec evaluates '%:include(libgomp.spec)' or '%:include(libsanitizer.spec)' and searches for spec files in '-L' and sysroot directories (including subdirectories and multilib sibling directories such as '../lib64'), as well as the working directory when '-fopenmp' or '-fopenacc' is used or when '-fsanitize=' is combined with '-static' or '-static-lib*'.\n\n## Attack Chain\nThe vulnerability occurs during the link-time phase of a cgo-enabled Go build when specific GCC flags trigger the search for and evaluation of untrusted spec files located in directories reachable by the compiler.\n\n## Impact\nSuccessful exploitation results in arbitrary command execution at link time during the build of a Go package that utilizes cgo.\n\n## Recommendation\nThe Go toolchain includes remediations in versions 1.26.11 and 1.27.4, which reject potentially malicious directory paths and restrict '-fsanitize=' flag values.",
       "published": "2026-11-16T18:42:55.000Z",
@@ -175988,21 +175988,25 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97034"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=8D1B4A6A-A4EB-510F-9FAB-77C73AF55806\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-11-16-cgo-gcc-command-execution-cve-2026-97034",
       "x_craftedsignal_event_id": "brief-2026-11-16-cgo-gcc-command-execution-cve-2026-97034",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-11-cgo-gcc-command-execution-cve-2026-97034/",
-      "x_craftedsignal_activity_at": "2026-11-16T18:42:55.000Z",
+      "x_craftedsignal_activity_at": "2026-12-11T04:41:33.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
-      "x_craftedsignal_epss_max": 0.0028,
+      "x_craftedsignal_epss_max": 0.00844,
       "x_craftedsignal_kev_status": "false"
     },
     {
