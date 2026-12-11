@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--3eb31f10-6e81-5e95-8fc0-1764c1317e84",
+  "id": "bundle--34a978cd-29cc-580f-bc57-c463fd80326b",
   "objects": [
     {
       "type": "attack-pattern",
@@ -9884,6 +9884,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--2567a204-b754-5119-9c50-c447e61830bd",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b1fcd04d-adc8-5ab1-a315-bea952e96a68",
+      "target_ref": "vulnerability--f09dc30c-2846-5cc5-b67e-2cd8160fe7b4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--2585ed30-b2fc-548b-aee0-333101e66eea",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T16:20:24.000Z",
@@ -13026,6 +13037,17 @@
       "relationship_type": "has",
       "source_ref": "software--af7509d8-13ef-5760-9563-6efce96a7485",
       "target_ref": "vulnerability--d774958f-b3e6-504d-908c-ad8df050e17e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--34ac2843-c781-5849-95c0-ddee1cd9d14e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T23:59:06.000Z",
+      "modified": "2026-12-10T23:59:06.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--c2e988ab-d4c9-5d5d-94fb-fa8beeb8402c",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -26197,6 +26219,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--753d018f-8e65-51a7-b7dd-a630c4013b92",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T23:59:24.000Z",
+      "modified": "2026-12-10T23:59:24.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--ef325209-c430-5932-b3af-ca9ee8ff32ab",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--753d01fe-f5bc-5457-88b5-5d6748b9e60f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-08T16:26:27.000Z",
@@ -30696,6 +30729,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--8c06cf9f-6c27-5551-99b6-90f455b6d50a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--0cba17b8-2d1e-56ae-aa35-8b29377ea180",
+      "target_ref": "vulnerability--44bd462c-bd30-5170-9212-883ae22dd4e4"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--8c0ca75c-1c80-5619-aa0b-dd10fbf68a33",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -30967,6 +31011,17 @@
       "relationship_type": "uses",
       "source_ref": "report--838d46a7-9a3c-5494-bad2-772a81605a49",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8d928c38-001b-5631-90b0-0fe45cc071d7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f7dcb187-14c1-5808-9ab2-a96145e047bb",
+      "target_ref": "vulnerability--d1bf48b1-ed46-531c-9b4e-f5492f6d92e6"
     },
     {
       "type": "relationship",
@@ -34509,6 +34564,17 @@
       "relationship_type": "has",
       "source_ref": "software--88f7270a-c00d-55d9-9661-5d84b54c7caf",
       "target_ref": "vulnerability--ad9eb2b5-32d2-5029-96c3-f93879da30c0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9df408d9-b089-53f6-a13a-5a29bf18ab5d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T23:57:03.000Z",
+      "modified": "2026-12-10T23:57:03.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--c0a18d3d-bc76-5bdf-b798-d9bb0b3ebbee",
+      "target_ref": "attack-pattern--87359d00-b027-5304-90b1-8daf8ca531ed"
     },
     {
       "type": "relationship",
@@ -47434,6 +47500,17 @@
       "relationship_type": "has",
       "source_ref": "software--d1c53858-95ff-570c-ba7f-d75e16f9c774",
       "target_ref": "vulnerability--51509718-b84f-54f3-a22b-8a739c05dc6f"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--dadc3f61-1acb-575f-b0b4-a3f4c4ae3575",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T23:59:06.000Z",
+      "modified": "2026-12-10T23:59:06.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--c2e988ab-d4c9-5d5d-94fb-fa8beeb8402c",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -133039,6 +133116,52 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--c0a18d3d-bc76-5bdf-b798-d9bb0b3ebbee",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T23:57:03.000Z",
+      "modified": "2026-12-10T23:57:03.000Z",
+      "name": "Fortra DCS for Windows: Arbitrary code execution via COM automation (CVE-2026-123457)",
+      "description": "## Overview\nFortra DCS for Windows contains a vulnerability in its COM automation workflow for applying password protection to Office attachments. The application does not explicitly disable macros when opening documents for processing. If an attacker provides a crafted, macro-enabled Office document, and the system's Office security policy allows macro execution, the malicious active content may execute when the DCS utility processes the file. Successful exploitation allows an attacker to execute arbitrary code within the security context of the user running the protection operation.\n\n## Impact\nSuccessful exploitation results in arbitrary code execution running in the security context of the user performing the attachment password-protection operation. The vulnerability is rated with a CVSS v3.1 base score of 8.8.\n\n## Recommendation\n- Patch CVE-2026-123457 on all affected Windows systems by upgrading to version 7.1 or later immediately.\n- Review Office Trust Center settings to enforce stricter macro security policies (e.g., \"Disable all macros with notification\" or \"Disable all macros except digitally signed macros\") to mitigate potential execution if the patch cannot be applied immediately.",
+      "published": "2026-12-10T23:57:03.000Z",
+      "object_refs": [
+        "attack-pattern--87359d00-b027-5304-90b1-8daf8ca531ed",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--b1fcd04d-adc8-5ab1-a315-bea952e96a68",
+        "vulnerability--f09dc30c-2846-5cc5-b67e-2cd8160fe7b4"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-fortra-dcs-cve-2026-123457",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-fortra-dcs-cve-2026-123457/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-123457"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123457"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-fortra-dcs-cve-2026-123457",
+      "x_craftedsignal_event_id": "brief-2026-12-10-fortra-dcs-cve-2026-123457",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-fortra-dcs-cve-2026-123457/",
+      "x_craftedsignal_activity_at": "2026-12-10T23:57:03.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.00527,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--c135c7ec-377c-5d35-a8ad-ebc1c2c3a3bf",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T20:24:06.000Z",
@@ -133741,6 +133864,53 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.1,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c2e988ab-d4c9-5d5d-94fb-fa8beeb8402c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T23:59:06.000Z",
+      "modified": "2026-12-10T23:59:06.000Z",
+      "name": "Chunghwa Telecom HiCOS PKI Smart Card: OS command injection (CVE-2026-148140)",
+      "description": "## Overview\n\nThe HiPKI Local Sign Server component of the Chunghwa Telecom HiCOS PKI Smart Card software (versions 3.2.5 through 3.2.8) contains an OS command injection vulnerability. An unauthenticated remote attacker can exploit this by tricking a user into visiting a malicious webpage, which then triggers arbitrary command execution on the host system with the privileges of the logged-in user.\n\n## Attack Chain\n\n1. Attacker hosts a malicious webpage designed to interact with the HiPKI Local Sign Server.\n2. Attacker lures a victim, who has the HiCOS PKI Smart Card software installed, into visiting the malicious webpage.\n3. The webpage triggers the OS command injection in the Local Sign Server component.\n4. The server executes arbitrary OS commands on the victim's local machine with the privileges of the currently logged-in user.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated remote attackers to execute arbitrary OS commands on the victim's machine, potentially leading to full system compromise depending on the user's local privileges.\n\n## Recommendation\n\nUpdate HiCOS PKI Smart Card to version 3.2.9 or later to remediate the vulnerability.",
+      "published": "2026-12-10T23:59:06.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--f7dcb187-14c1-5808-9ab2-a96145e047bb",
+        "vulnerability--d1bf48b1-ed46-531c-9b4e-f5492f6d92e6"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-hicos-pki-command-injection-cve-2026-148140",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-hicos-pki-command-injection-cve-2026-148140/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-148140"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148140"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-hicos-pki-command-injection-cve-2026-148140",
+      "x_craftedsignal_event_id": "brief-2026-12-10-hicos-pki-command-injection-cve-2026-148140",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-hicos-pki-command-injection-cve-2026-148140/",
+      "x_craftedsignal_activity_at": "2026-12-10T23:59:06.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01445,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -151780,6 +151950,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--ef325209-c430-5932-b3af-ca9ee8ff32ab",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T23:59:24.000Z",
+      "modified": "2026-12-10T23:59:24.000Z",
+      "name": "Jenkins Git client Plugin: Remote Code Execution (CVE-2026-148490)",
+      "description": "## Overview\nJenkins Git client Plugin 6.7.1 and earlier fails to validate the remote URL and the refspec when pushing to a remote repository. This vulnerability allows attackers who can control the remote URL or the tag name of a push (for example, through a build parameter) to execute arbitrary OS commands.\n\n## Impact\nSuccessful exploitation allows for the execution of arbitrary OS commands on the agent running the build. If the build is running on the built-in node, the command execution occurs on the Jenkins controller.\n\n## Recommendation\nRemediation status is currently unknown as the provided source material does not identify a fixed release. Users should monitor official Jenkins security advisory channels for updates.",
+      "published": "2026-12-10T23:59:24.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--0cba17b8-2d1e-56ae-aa35-8b29377ea180",
+        "vulnerability--44bd462c-bd30-5170-9212-883ae22dd4e4"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-jenkins-git-client-plugin-cve-2026-148490",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-jenkins-git-client-plugin-cve-2026-148490/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-148490"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148490"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-jenkins-git-client-plugin-cve-2026-148490",
+      "x_craftedsignal_event_id": "brief-2026-12-10-jenkins-git-client-plugin-cve-2026-148490",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-jenkins-git-client-plugin-cve-2026-148490/",
+      "x_craftedsignal_activity_at": "2026-12-10T23:59:24.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--ef540723-bf50-5307-b760-94a7c4765b55",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T05:33:38.000Z",
@@ -159580,6 +159795,13 @@
       "id": "software--0cae3cb4-3a84-516e-9d98-6d37c7f36606",
       "name": "SUSE Linux Enterprise Server for SAP Applications 15 SP7",
       "vendor": "SUSE"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--0cba17b8-2d1e-56ae-aa35-8b29377ea180",
+      "name": "Jenkins Git client Plugin (\u003c= 6.7.1)",
+      "vendor": "Jenkins Project"
     },
     {
       "type": "software",
@@ -175329,6 +175551,13 @@
       "id": "software--f77c09ed-0bf2-530c-ba6f-efef91b08e3e",
       "name": "express-restify-mongoose",
       "vendor": "florianholzapfel"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--f7dcb187-14c1-5808-9ab2-a96145e047bb",
+      "name": "HiCOS PKI Smart Card (3.2.5-3.2.8)",
+      "vendor": "Chunghwa Telecom"
     },
     {
       "type": "software",
@@ -192024,6 +192253,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-122795",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122795"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--44bd462c-bd30-5170-9212-883ae22dd4e4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-148490",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-148490",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148490"
         }
       ]
     },
@@ -226846,6 +227091,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--d1bf48b1-ed46-531c-9b4e-f5492f6d92e6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-148140",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-148140",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148140"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--d1c65e25-018f-58c8-95e1-3b5db9b1695c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -234120,6 +234381,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-130146",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130146"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f09dc30c-2846-5cc5-b67e-2cd8160fe7b4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-123457",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-123457",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123457"
         }
       ]
     },
