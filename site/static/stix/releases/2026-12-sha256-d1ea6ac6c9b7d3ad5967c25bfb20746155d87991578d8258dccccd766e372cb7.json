@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--d897cb28-a20a-59b6-9fc7-d9defa34475c",
+  "id": "bundle--fa96b8d0-bf86-529f-9d67-360c51080768",
   "objects": [
     {
       "type": "attack-pattern",
@@ -23004,7 +23004,7 @@
       "id": "relationship--64976f2b-97d3-5dd8-9ad3-f82ef0d260ab",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-11T01:33:56.000Z",
-      "modified": "2026-12-11T01:33:56.000Z",
+      "modified": "2026-12-11T02:41:06.000Z",
       "relationship_type": "uses",
       "source_ref": "report--eb6202b5-e93f-53b9-8f7e-eee006213b81",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -47699,7 +47699,7 @@
       "id": "relationship--d74342be-8229-5cfd-bcbb-1e9b01521b62",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-11T01:33:47.000Z",
-      "modified": "2026-12-11T01:33:47.000Z",
+      "modified": "2026-12-11T02:41:06.000Z",
       "relationship_type": "uses",
       "source_ref": "report--03aca1de-9ae1-5648-b9d6-b7bdd935ae02",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -49525,7 +49525,7 @@
       "id": "relationship--de9e3c71-468c-508e-9d4e-500b3ada9d3d",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T13:28:38.000Z",
-      "modified": "2026-12-10T13:28:38.000Z",
+      "modified": "2026-12-11T02:41:06.000Z",
       "relationship_type": "uses",
       "source_ref": "report--4feb9274-7123-57d2-8b62-161fb334fd48",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -58411,7 +58411,7 @@
       "id": "report--03aca1de-9ae1-5648-b9d6-b7bdd935ae02",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-11T01:33:47.000Z",
-      "modified": "2026-12-11T01:33:47.000Z",
+      "modified": "2026-12-11T02:41:06.000Z",
       "name": "Pangolin: Incorrect authorization vulnerability (CVE-2026-149967)",
       "description": "## Overview\nPangolin versions prior to 1.27.0 contain an incorrect authorization vulnerability in the createTarget() and updateTarget() functions. The software fails to verify that a supplied site belongs to the resource's organization, allowing authenticated attackers with target creation rights to bind a resource to a site owned by another organization.\n\n## Impact\nAn attacker can use this vulnerability to route network traffic through the victim organization's tunnel, potentially enabling access to internal private hosts that would otherwise be inaccessible.\n\n## Recommendation\n- Upgrade Pangolin to version 1.27.0 or later to remediate the authorization check flaw.\n- Audit existing resource and target bindings to identify any unauthorized cross-organizational associations.\n- Restrict the issuance and use of API keys with target creation permissions to strictly necessary users and services.",
       "published": "2026-12-11T01:33:47.000Z",
@@ -58434,14 +58434,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149967"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=CVE-2026-149967\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-11-pangolin-authorization-cve-2026-149967",
       "x_craftedsignal_event_id": "brief-2026-12-11-pangolin-authorization-cve-2026-149967",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-pangolin-authorization-cve-2026-149967/",
-      "x_craftedsignal_activity_at": "2026-12-11T01:33:47.000Z",
+      "x_craftedsignal_activity_at": "2026-12-11T02:41:06.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -88745,7 +88749,7 @@
       "id": "report--4feb9274-7123-57d2-8b62-161fb334fd48",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T13:28:38.000Z",
-      "modified": "2026-12-10T13:28:38.000Z",
+      "modified": "2026-12-11T02:41:06.000Z",
       "name": "Easy Upload Files During Checkout: SQL Injection (CVE-2026-15347)",
       "description": "## Overview\nThe Easy Upload Files During Checkout plugin for WordPress is vulnerable to generic SQL injection via the 'eufdc' parameter in all versions up to and including 3.0.3. The issue arises because the plugin applies sanitization functions sanitize_text_field() and sanitize_eufdc_data() to the base64-encoded input before decoding it. Consequently, malicious SQL metacharacters within the base64 payload remain active after the decoding process, allowing unauthenticated attackers to inject additional SQL queries into existing database operations and potentially extract sensitive data.\n\n## Impact\nUnauthenticated attackers can potentially read unauthorized sensitive information from the database through SQL injection.\n\n## Recommendation\n- Verify your current installation of the Easy Upload Files During Checkout plugin.\n- Monitor vendor updates from fahadmahmood for a patch addressing this vulnerability, as no remediation is currently documented.\n- If a fix is unavailable, consider temporarily disabling the plugin if it is not business-critical.",
       "published": "2026-12-10T13:28:38.000Z",
@@ -88768,14 +88772,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15347"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=6341C8DF-2652-5BC0-B826-8358B409DF92\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-10-easy-upload-files-sql-injection-cve-2026-15347",
       "x_craftedsignal_event_id": "brief-2026-12-10-easy-upload-files-sql-injection-cve-2026-15347",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-easy-upload-files-sql-injection-cve-2026-15347/",
-      "x_craftedsignal_activity_at": "2026-12-10T13:28:38.000Z",
+      "x_craftedsignal_activity_at": "2026-12-11T02:41:06.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -152970,7 +152978,7 @@
       "id": "report--eb6202b5-e93f-53b9-8f7e-eee006213b81",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-11T01:33:56.000Z",
-      "modified": "2026-12-11T01:33:56.000Z",
+      "modified": "2026-12-11T02:41:06.000Z",
       "name": "Ocelot: Incorrect comparison vulnerability in IPSecurityPolicy (CVE-2026-149991)",
       "description": "## Overview\n\nOcelot through version 25.0.3 contains an incorrect comparison vulnerability in the `IPSecurityPolicy.Security` component. The vulnerability arises when the application utilizes dual-stack listeners. Kestrel reports incoming IPv4 clients as IPv4-mapped IPv6 addresses, which fail string comparison checks against IPv4 block list entries in the `IPBlockedList`. Consequently, `SecurityMiddleware` fails to properly filter these requests, allowing traffic that should have been restricted to reach downstream services.\n\n## Impact\n\nAn unauthenticated remote attacker can bypass configured IP-based access control restrictions. Successful exploitation permits access to services that were intended to be protected by the IP-based blacklist.\n\n## Recommendation\n\n1. Inventory all instances of Ocelot within the environment, specifically identifying services that use dual-stack listeners or rely on `IPBlockedList` for access control.\n2. Monitor application logs and network traffic for suspicious requests originating from IPv4 addresses that are explicitly blocked in the `IPBlockedList` configuration.\n3. Verify if a patch has been released by the ThreeMammals maintainers to address this comparison logic flaw; as of the current advisory, a specific fixed release is not documented.",
       "published": "2026-12-11T01:33:56.000Z",
@@ -152993,14 +153001,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149991"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=CVE-2026-149991\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-11-ocelot-ip-bypass-cve-2026-149991",
       "x_craftedsignal_event_id": "brief-2026-12-11-ocelot-ip-bypass-cve-2026-149991",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ocelot-ip-bypass-cve-2026-149991/",
-      "x_craftedsignal_activity_at": "2026-12-11T01:33:56.000Z",
+      "x_craftedsignal_activity_at": "2026-12-11T02:41:06.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
