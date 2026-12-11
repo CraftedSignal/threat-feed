@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 68
-activity_at: "2026-12-11T00:10:04Z"
+revision: 69
+activity_at: "2026-12-11T01:07:40Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -775,11 +775,23 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141843
+  - revision: 69
+    at: "2026-12-11T01:07:40Z"
+    checksum: sha256:4eaf7148916a5d2c475648afd98fdf924dd66ed406d59af16dddb4965a5fd4a8
+    summary: added CVE-2026-59062
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-59062
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-11T00:06:29Z"
+lastmod: "2026-12-11T01:06:31Z"
 type: threat
 types:
   - threat
@@ -917,6 +929,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-10T22:07:22.561448432Z
+  CVE-2026-59062:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-11T01:06:30.861453028Z
   CVE-2026-104156:
     status: verified
     source: nvd
@@ -1645,16 +1661,13 @@ cves:
     cvss: 8.8
     epss: 0.00338
     kev_status: "false"
+  - id: CVE-2026-59062
+    cvss: 7.5
+    epss: 0.00382
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-141843
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-59062
 updates:
-  - at: "2026-12-10T22:49:05Z"
-    level: L2
-    summary: added CVE-2026-148124
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-148124
   - at: "2026-12-10T22:56:16Z"
     level: L2
     summary: added CVE-2026-141855, CVE-2026-141875
@@ -1677,6 +1690,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141843
+  - at: "2026-12-11T01:06:31Z"
+    level: L2
+    summary: added CVE-2026-59062
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-59062
 ---
 
 ## Overview
