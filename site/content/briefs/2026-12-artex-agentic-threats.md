@@ -1,12 +1,24 @@
 ---
 brief_id: brief-2026-12-10-artex-agentic-threats
 event_id: brief-2026-12-10-artex-agentic-threats
-revision: 1
-activity_at: "2026-12-10T18:34:16Z"
+revision: 2
+activity_at: "2026-12-11T00:31:27Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-11T00:31:27Z"
+    checksum: sha256:bf3f837766e71bfd3b4bebecf86ab7beeaca096af42fef6e4b9e55269b66ce31
+    summary: exploited:true
+    changed_fields:
+      - exploitation_evidence
+      - lastmod
+      - updates
+    source_urls:
+      - https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/
 title: Adversarial Use of the ARTEX Agentic AI Framework
 slug: 2026-12-artex-agentic-threats
 description: ARTEX is an open-source, multi-agent AI framework currently exploited by threat actors like VAPOR PANDA to conduct automated, large-scale cyberattacks against internet-facing applications and cloud workloads.
 date: "2026-12-10T18:34:16Z"
+lastmod: "2026-12-11T00:29:30Z"
 type: threat
 types:
   - threat
@@ -14,8 +26,12 @@ severities:
   - high
 actors:
   - VAPOR PANDA
+exploited: true
 exploitation_evidence:
-  status: unknown
+  status: confirmed_active
+  source_url: https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/
+  observed_at: "2026-12-11T00:20:00Z"
+  confidence: high
 source_assessment:
   reliability: A
   credibility: "1"
@@ -64,6 +80,14 @@ action_plan:
       confidence: medium
       disposition: hunt_now
       evidence: AI agents can systematically explore these connections across internet-facing applications and APIs.
+updates:
+  - at: "2026-12-11T00:29:30Z"
+    level: L3
+    summary: exploited:true
+    sources:
+      - crowdstrike
+    source_urls:
+      - https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/
 ---
 
 ## Overview

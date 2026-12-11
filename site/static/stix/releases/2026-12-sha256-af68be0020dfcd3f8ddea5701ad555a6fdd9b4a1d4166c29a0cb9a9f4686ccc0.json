@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--28d43c39-8e26-556d-a360-bdd9ff062da8",
+  "id": "bundle--d68053cd-9dca-5542-8e8f-221b680343ed",
   "objects": [
     {
       "type": "attack-pattern",
@@ -4101,7 +4101,7 @@
       "id": "relationship--09989a1f-409b-5a56-9756-63d407c9b708",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T18:34:16.000Z",
-      "modified": "2026-12-10T18:34:16.000Z",
+      "modified": "2026-12-11T00:31:27.000Z",
       "relationship_type": "uses",
       "source_ref": "report--b16939f0-5f02-572b-83e0-95ff163cacff",
       "target_ref": "attack-pattern--dc5e4f03-1094-5965-8de6-b9af854b1653"
@@ -5432,7 +5432,7 @@
       "id": "relationship--112564a1-4385-5768-8162-ad2129b535e1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T18:34:16.000Z",
-      "modified": "2026-12-10T18:34:16.000Z",
+      "modified": "2026-12-11T00:31:27.000Z",
       "relationship_type": "attributed-to",
       "source_ref": "report--b16939f0-5f02-572b-83e0-95ff163cacff",
       "target_ref": "threat-actor--99e9e3bc-2e16-5fb3-b193-f7fedfe8df94"
@@ -12102,6 +12102,17 @@
       "relationship_type": "uses",
       "source_ref": "report--1c6f46d3-8b8d-5953-b861-3bca143c2852",
       "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2f9b4629-1050-5082-bfc7-63ea548c04e4",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T00:29:20.000Z",
+      "modified": "2026-12-11T00:29:20.000Z",
+      "relationship_type": "attributed-to",
+      "source_ref": "report--53a981e9-24ef-50ef-87be-bb28e988968d",
+      "target_ref": "threat-actor--99e9e3bc-2e16-5fb3-b193-f7fedfe8df94"
     },
     {
       "type": "relationship",
@@ -27377,7 +27388,7 @@
       "id": "relationship--79f79dfe-c609-5399-9192-da24f83e3659",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T18:34:16.000Z",
-      "modified": "2026-12-10T18:34:16.000Z",
+      "modified": "2026-12-11T00:31:27.000Z",
       "relationship_type": "uses",
       "source_ref": "report--b16939f0-5f02-572b-83e0-95ff163cacff",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -36170,6 +36181,17 @@
       "relationship_type": "uses",
       "source_ref": "report--c80d2c66-b4c0-5f2a-a99a-577d556f5064",
       "target_ref": "attack-pattern--67193ec2-dec7-586e-a385-cc0f1baa8526"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a53b2a5a-37ba-571f-8993-f9d9d0ff2963",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T00:29:20.000Z",
+      "modified": "2026-12-11T00:29:20.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--53a981e9-24ef-50ef-87be-bb28e988968d",
+      "target_ref": "attack-pattern--e051365d-4c28-5c94-afb1-0ddd8a074fea"
     },
     {
       "type": "relationship",
@@ -51251,6 +51273,17 @@
       "relationship_type": "has",
       "source_ref": "software--19ad5d65-e4e9-5e23-97ec-42d5b500b33d",
       "target_ref": "vulnerability--62ee8c91-beef-56c1-bb9f-11426b02eb27"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ea6c7a02-9c69-528a-b3dd-5ba90b72cf2c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T00:29:20.000Z",
+      "modified": "2026-12-11T00:29:20.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--53a981e9-24ef-50ef-87be-bb28e988968d",
+      "target_ref": "attack-pattern--e36dde55-a247-51ae-915b-0aac12302837"
     },
     {
       "type": "relationship",
@@ -88541,6 +88574,54 @@
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--53a981e9-24ef-50ef-87be-bb28e988968d",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T00:29:20.000Z",
+      "modified": "2026-12-11T00:29:20.000Z",
+      "name": "VAPOR PANDA Global ARTEX Campaign",
+      "description": "## Overview\nCrowdStrike has reported that VAPOR PANDA is conducting a large-scale global campaign utilizing the 'ARTEX' agentic offensive framework. The framework allows for autonomous operation by splitting tasks into planner and worker agents that perform target reconnaissance, credential harvesting, and vulnerability research using LLMs, primarily DeepSeek. As of December 2026, the campaign has targeted approximately 290 organizations across nearly 60 countries and territories, including government ministries, diplomatic entities, policy organizations, and sectors such as pharmaceuticals, defense, and mining.\n\n## Attack Chain\n- Reconnaissance: Agents autonomously scan for vulnerabilities and discover potential attack paths.\n- Credential Access: The campaign uses high-volume password spraying and phishing to target account credentials, SAML responses, and device codes.\n- Access Expansion: Adversaries use stolen credentials and tunnels to expand access, including the use of golden tickets and forged Kerberos tickets.\n- Exploitation: Agents research vulnerabilities and write custom Python code for exploitation, often avoiding hosts with security sensors by shifting to alternative cloud-based routes.\n\n## Impact\nARTEX enables high-speed automated operations, reporting high or critical-severity findings within 11 minutes to 2.5 hours and achieving code execution within 6 to 16 hours. The campaign has demonstrated success in compromising diplomatic and government entities at scale.\n\n## Recommendation\n- Focus on identity-layer defenses, including revoking compromised credentials, resetting SAML tokens, and enforcing multi-factor authentication.\n- Ensure endpoint detection and response (EDR) coverage across all assets, including Linux servers and domain controllers.\n- Monitor for anomaly bursts, such as authentication failures and new web shell deployments.\n- Harden identity infrastructure by blocking Entra ID device code flow, disabling SAML debug logging, and resetting krbtgt account passwords.",
+      "published": "2026-12-11T00:29:20.000Z",
+      "labels": [
+        "agentic-framework",
+        "china-nexus",
+        "threat-hunting"
+      ],
+      "object_refs": [
+        "attack-pattern--e051365d-4c28-5c94-afb1-0ddd8a074fea",
+        "attack-pattern--e36dde55-a247-51ae-915b-0aac12302837",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "threat-actor--99e9e3bc-2e16-5fb3-b193-f7fedfe8df94"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-vapor-panda-artex",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-vapor-panda-artex/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-vapor-panda-artex",
+      "x_craftedsignal_event_id": "brief-2026-12-11-vapor-panda-artex",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-vapor-panda-artex/",
+      "x_craftedsignal_activity_at": "2026-12-11T00:29:20.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "threat",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "confirmed_active",
+        "source_url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+        "observed_at": "2026-12-10T00:00:00.000Z",
+        "confidence": "high"
       },
       "x_craftedsignal_kev_status": "unknown"
     },
@@ -127590,7 +127671,7 @@
       "id": "report--b16939f0-5f02-572b-83e0-95ff163cacff",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T18:34:16.000Z",
-      "modified": "2026-12-10T18:34:16.000Z",
+      "modified": "2026-12-11T00:31:27.000Z",
       "name": "Adversarial Use of the ARTEX Agentic AI Framework",
       "description": "## Overview\nARTEX is an open-source, multi-agent AI framework originally designed for autonomous penetration testing. Since August 2026, it has been leveraged by both espionage and financially motivated adversaries to automate and scale attack operations. CrowdStrike reporting indicates that AI-assisted intrusions increased 91-fold between July and November 2026. The framework enables adversaries to autonomously identify and exploit vulnerabilities, execute commands, and adapt to defensive measures with minimal human intervention.\n\n## Attack Chain\n1. Target Discovery: Agents scan for internet-facing assets and identify systems lacking EDR coverage.\n2. Application Exploitation: Agents target internet-facing applications to gain initial access, often in under 4 minutes.\n3. Credential Abuse: Agents utilize exposed credentials or secrets found within the target environment to escalate access.\n4. Lateral Movement: Agents maneuver across multiple security domains to expand the scope of compromise.\n5. Command Execution: Agents perform malicious actions on cloud workloads or endpoints.\n6. Exfiltration: Data exfiltration begins autonomously, with observed timing as fast as 12 minutes post-access.\n\n## Impact\nAdversaries have achieved initial access in under 4 minutes and initiated data exfiltration within 12 minutes. Campaigns have targeted over 200 organizations across 14 countries. Adversaries frequently operate at the application layer, sometimes bypassing the need for command execution on the underlying host, spanning multiple security domains in 95% of observed incidents.\n\n## Recommendation\n1. Harden the application layer: Inventory all internet-facing applications and APIs to shrink the attack surface.\n2. Manage Secrets: Perform organization-wide searches for exposed credentials and secrets in code and infrastructure; mandate rotation of all discovered secrets and token-signing keys.\n3. Protect the CI/CD Pipeline: Secure developer credentials and ensure the code pipeline is hardened against automated discovery.\n4. Prioritize Exposure Management: Use exposure management tools to identify and remediate systems that lack endpoint security sensor coverage, as these are prioritized targets for ARTEX controllers.",
       "published": "2026-12-10T18:34:16.000Z",
@@ -127619,13 +127700,16 @@
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-10-artex-agentic-threats",
       "x_craftedsignal_event_id": "brief-2026-12-10-artex-agentic-threats",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-artex-agentic-threats/",
-      "x_craftedsignal_activity_at": "2026-12-10T18:34:16.000Z",
+      "x_craftedsignal_activity_at": "2026-12-11T00:31:27.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
+        "status": "confirmed_active",
+        "source_url": "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/",
+        "observed_at": "2026-12-11T00:20:00.000Z",
+        "confidence": "high"
       },
       "x_craftedsignal_kev_status": "unknown"
     },
