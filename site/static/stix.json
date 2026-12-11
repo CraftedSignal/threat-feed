@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b4ca9d3b-8ec8-5344-8929-9385ac3c249d",
+  "id": "bundle--5004daaf-8c72-574b-a536-1d9558228976",
   "objects": [
     {
       "type": "attack-pattern",
@@ -44491,6 +44491,17 @@
       "relationship_type": "uses",
       "source_ref": "report--e9ea8297-56cf-5a06-83d6-b30704ccbc1b",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4ccaaac1-242c-5b22-98da-5cf9d29d0f15",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T13:03:23.000Z",
+      "modified": "2026-12-11T13:03:23.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--13b2bd5b-3086-51f2-be65-cd1591f20125",
+      "target_ref": "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563"
     },
     {
       "type": "relationship",
@@ -158196,6 +158207,45 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--13b2bd5b-3086-51f2-be65-cd1591f20125",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T13:03:23.000Z",
+      "modified": "2026-12-11T13:03:23.000Z",
+      "name": "MIT Kerberos: Denial of Service vulnerability",
+      "description": "## Overview\n\nA vulnerability exists in MIT Kerberos that can be exploited by a remote, authenticated attacker to conduct a Denial of Service (DoS) attack. The advisory does not provide information regarding specific affected versions or remediation steps.\n\n## Impact\n\nSuccessful exploitation allows a remote, authenticated attacker to cause a Denial of Service condition.\n\n## Recommendation\n\nMonitor official channels for further information regarding affected versions and availability of fixes.",
+      "published": "2026-12-11T13:03:23.000Z",
+      "object_refs": [
+        "attack-pattern--15983b63-d99e-55d9-9324-bf68f3de5563",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--01d1bb6c-7130-53bf-9373-b6c1d88ce875"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-mit-kerberos-dos",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mit-kerberos-dos/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0218"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-mit-kerberos-dos",
+      "x_craftedsignal_event_id": "brief-2026-12-11-mit-kerberos-dos",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mit-kerberos-dos/",
+      "x_craftedsignal_activity_at": "2026-12-11T13:03:23.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--13c934e0-d1bb-5efc-a45c-3db7af4c48bd",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-04T20:35:56.000Z",
@@ -225842,6 +225892,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--55f386db-51d3-5d8a-9b68-fcbfd5ce340b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T13:01:58.000Z",
+      "modified": "2026-12-11T13:01:58.000Z",
+      "name": "F5 F5OS: Remote denial of service vulnerability",
+      "description": "## Overview\n\nF5 has disclosed a vulnerability in F5OS that permits a remote, unauthenticated attacker to perform a Denial of Service (DoS) attack. No further details regarding the specific vulnerability mechanism or affected versions were provided in the BSI advisory.\n\n## Impact\n\nSuccessful exploitation results in a Denial of Service condition, potentially impacting the availability of the affected F5 network device.\n\n## Recommendation\n\n- Monitor the F5 official security advisory page for the release of fixed software versions.\n- Inventory all systems running F5OS to ensure readiness for patch deployment once available.",
+      "published": "2026-12-11T13:01:58.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--5b2cf527-9db8-5b89-a11d-d7f53f2431f6"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-f5-f5os-dos",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-f5-f5os-dos/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5230"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-f5-f5os-dos",
+      "x_craftedsignal_event_id": "brief-2026-12-11-f5-f5os-dos",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-f5-f5os-dos/",
+      "x_craftedsignal_activity_at": "2026-12-11T13:01:58.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--55f7d7fd-b9a6-5aaa-b5a2-3dedbbbf3f08",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-14T02:51:11.000Z",
@@ -269183,6 +269271,44 @@
       },
       "x_craftedsignal_cvss_max": 7.3,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--822003e1-bf4d-5842-a338-dd372b1d354f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T13:03:38.000Z",
+      "modified": "2026-12-11T13:03:38.000Z",
+      "name": "Nextcloud: Multiple vulnerabilities",
+      "description": "## Overview\n\nNextcloud is affected by multiple vulnerabilities that allow a remote, authenticated attacker to impact the system in several ways. The vulnerabilities permit the execution of denial-of-service (DoS) attacks, unauthorized information disclosure, cross-site scripting (XSS) attacks, or the circumvention of existing security controls.\n\n## Impact\n\nSuccessful exploitation by an authenticated attacker can result in service disruption, the exposure of sensitive data, malicious script execution in user sessions, or the bypass of security mechanisms.\n\n## Recommendation\n\nNextcloud administrators should monitor the official Nextcloud advisory portal for specific version releases addressing these issues. Given the requirement for authentication, prioritize reviewing user access logs and hardening authentication mechanisms to minimize the risk of unauthorized account exploitation.",
+      "published": "2026-12-11T13:03:38.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--88e894af-ac07-5ab4-8a2f-902fc7efac45"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-nextcloud-vulnerabilities",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-nextcloud-vulnerabilities/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-2183"
+        }
+      ],
+      "confidence": 40,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-nextcloud-vulnerabilities",
+      "x_craftedsignal_event_id": "brief-2026-12-11-nextcloud-vulnerabilities",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-nextcloud-vulnerabilities/",
+      "x_craftedsignal_activity_at": "2026-12-11T13:03:38.000Z",
+      "x_craftedsignal_severity": "low",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -387240,6 +387366,44 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--f58fdad7-32f2-5dbf-b4c5-d2e338c1ffe3",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T13:02:49.000Z",
+      "modified": "2026-12-11T13:02:49.000Z",
+      "name": "Sudo: Denial of Service vulnerability",
+      "description": "## Overview\n\nThe German Federal Office for Information Security (BSI) has reported a vulnerability in the sudo utility that allows a remote, anonymous attacker to conduct a Denial of Service (DoS) attack. The vulnerability is currently categorized as unpatched.\n\n## Impact\n\nSuccessful exploitation of this vulnerability results in a Denial of Service condition, potentially impacting system availability.\n\n## Recommendation\n\nMonitor security advisories for patches addressing this issue. No specific fixed release is currently provided by the source.",
+      "published": "2026-12-11T13:02:49.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c63b1cd9-2ca0-5d8a-b3ee-3357e6980e64"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-sudo-dos",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-sudo-dos/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5221"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-sudo-dos",
+      "x_craftedsignal_event_id": "brief-2026-12-11-sudo-dos",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-sudo-dos/",
+      "x_craftedsignal_activity_at": "2026-12-11T13:02:49.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--f5976985-8435-51de-9692-afedefb2cbea",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-11T22:08:28.000Z",
@@ -399026,6 +399190,13 @@
       "id": "software--01ce91dd-e096-5742-b53e-2962d1171bc2",
       "name": "GRUB2",
       "vendor": "GNU"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--01d1bb6c-7130-53bf-9373-b6c1d88ce875",
+      "name": "Kerberos",
+      "vendor": "MIT"
     },
     {
       "type": "software",
@@ -413544,6 +413715,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--5b2cf527-9db8-5b89-a11d-d7f53f2431f6",
+      "name": "F5OS",
+      "vendor": "F5"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--5b325af1-ff8f-5b18-b698-e6ab542f7a69",
       "name": "Trilium (\u003c= 0.107.0)",
       "vendor": "TriliumNext"
@@ -421023,6 +421201,13 @@
       "id": "software--88e5ea69-4fc4-54a5-a2d2-f35144943f89",
       "name": "DIR-2150 (= 1.06B01)",
       "vendor": "D-Link"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--88e894af-ac07-5ab4-8a2f-902fc7efac45",
+      "name": "Nextcloud",
+      "vendor": "Nextcloud"
     },
     {
       "type": "software",
@@ -431519,6 +431704,12 @@
       "spec_version": "2.1",
       "id": "software--c6364beb-3f53-5d80-9c15-059dcb244f96",
       "name": "Red Hat Enterprise Linux 9.6 Extended Update Support (glib2: 2.68.4-16.el9_6.7 or later)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--c63b1cd9-2ca0-5d8a-b3ee-3357e6980e64",
+      "name": "sudo"
     },
     {
       "type": "software",
