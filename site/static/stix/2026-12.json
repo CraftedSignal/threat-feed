@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--26cc615f-ca40-55f5-a500-5862efac5342",
+  "id": "bundle--3ed48c36-1589-510c-a02c-b7186b2e5e8d",
   "objects": [
     {
       "type": "attack-pattern",
@@ -8521,6 +8521,17 @@
       "relationship_type": "has",
       "source_ref": "software--32cc858b-2270-55d4-89be-2c79255556f5",
       "target_ref": "vulnerability--663d4423-172b-52d9-b610-85d00ae79b42"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1d792f05-256f-517b-827f-5ae507552026",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:29:15.000Z",
+      "modified": "2026-12-11T12:29:15.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--1a2b7e34-820b-5102-a2e0-8a4f8bb5eab8",
+      "target_ref": "attack-pattern--e26451c2-381a-5681-88b3-9fe88c4d5e5a"
     },
     {
       "type": "relationship",
@@ -58684,6 +58695,7 @@
         "observed_at": "2026-12-09T18:36:28.000Z",
         "confidence": "high"
       },
+      "x_craftedsignal_epss_max": 0.02379,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -60005,6 +60017,7 @@
         "observed_at": "2026-12-09T17:10:59.000Z",
         "confidence": "high"
       },
+      "x_craftedsignal_epss_max": 0.04357,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -61020,6 +61033,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_epss_max": 0.0166,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -63975,7 +63989,8 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.1,
-      "x_craftedsignal_kev_status": "unknown"
+      "x_craftedsignal_epss_max": 0.00178,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
@@ -65334,6 +65349,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01021,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -67808,6 +67824,45 @@
       },
       "x_craftedsignal_cvss_max": 7,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--1a2b7e34-820b-5102-a2e0-8a4f8bb5eab8",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:29:15.000Z",
+      "modified": "2026-12-11T12:29:15.000Z",
+      "name": "Kaspersky: Machine learning approach for detecting lateral movement",
+      "description": "## Overview\nKaspersky researchers developed an ML-based approach to detect potential lateral movement by analyzing anomalous network logon behavior. The technique specifically targets Windows Event IDs 4624 (successful logon) and 4625 (failed logon), filtering for network logons with LogonType 3 or 10. The researchers identified that attackers often use legitimate tools such as RDP, SMB, WinRM, or WMI, making it difficult to distinguish malicious activity from administrative tasks using simple correlation rules.\n\n## Attack Chain\nAttackers leverage compromised accounts to access network hosts using tools such as RDP, SMB, WinRM, or WMI. The detection methodology focuses on identifying deviations in login history, specifically: \n- Known accounts logging on to previously unobserved hosts.\n- Known accounts logging on from previously unobserved IP addresses.\n\n## Impact\nThe use of ML-based anomaly detection aims to reduce the volume of alerts for Security Operations Center (SOC) teams, allowing for the identification of lateral movement that standard correlation rules might overlook or misidentify as legitimate administrative activity.\n\n## Recommendation\n- Implement log monitoring for Windows Event IDs 4624 and 4625, specifically filtering for network logons (LogonType 3 and 10).\n- Build historical baselines for user account activity, specifically tracking associations between accounts, source IP addresses, and target hosts.\n- Consider utilizing statistical metrics like Z-scores or relative scores to detect outliers in user logon patterns.\n- Tune detection thresholds to manage the volume of anomalies, potentially by excluding known infrastructure like domain controllers or filtering by known VPN subnets.",
+      "published": "2026-12-11T12:29:15.000Z",
+      "object_refs": [
+        "attack-pattern--e26451c2-381a-5681-88b3-9fe88c4d5e5a",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--10d92f73-8f68-5d0c-81db-df1f19e85e2d"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-ml-lateral-movement-detection",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-ml-lateral-movement-detection/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-ml-lateral-movement-detection",
+      "x_craftedsignal_event_id": "brief-2026-12-11-ml-lateral-movement-detection",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ml-lateral-movement-detection/",
+      "x_craftedsignal_activity_at": "2026-12-11T12:29:15.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -70480,6 +70535,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_epss_max": 0.04076,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -70741,6 +70797,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "not_observed"
       },
+      "x_craftedsignal_epss_max": 0.02683,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -73282,6 +73339,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01108,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -73326,6 +73384,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01059,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -74296,6 +74355,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01043,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -74768,6 +74828,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01258,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -75422,6 +75483,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_epss_max": 0.01267,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -75649,6 +75711,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.6,
+      "x_craftedsignal_epss_max": 0.01066,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -76635,6 +76698,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01518,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -76770,6 +76834,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01515,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -77340,6 +77405,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01124,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -77871,7 +77937,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
-      "x_craftedsignal_epss_max": 0.00785,
+      "x_craftedsignal_epss_max": 0.01197,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -78727,6 +78793,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.01061,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -79353,6 +79420,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01587,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -80262,6 +80330,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01446,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -80546,6 +80615,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.01573,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -80684,6 +80754,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.01332,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -81329,6 +81400,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01012,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -81708,6 +81780,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.02334,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -82035,6 +82108,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01041,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -86394,6 +86468,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01411,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -88187,7 +88262,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 10,
-      "x_craftedsignal_epss_max": 0.63268,
+      "x_craftedsignal_epss_max": 0.99064,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -89786,6 +89861,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01346,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -90434,6 +90510,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.013,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -90650,6 +90727,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.02331,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -92249,6 +92327,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_epss_max": 0.99064,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -93598,6 +93677,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01057,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -93643,6 +93723,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_epss_max": 0.01057,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -94275,6 +94356,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01065,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -103160,6 +103242,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_epss_max": 0.01117,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -105157,6 +105240,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01122,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -106845,6 +106929,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01093,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -107079,6 +107164,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01422,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -107681,6 +107767,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.4,
+      "x_craftedsignal_epss_max": 0.01035,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -107857,6 +107944,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01576,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -111266,6 +111354,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_epss_max": 0.01254,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -113520,6 +113609,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01065,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -113982,6 +114072,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01085,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -114166,6 +114257,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.01083,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -115606,6 +115698,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 9.1,
+      "x_craftedsignal_epss_max": 0.01662,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -116259,6 +116352,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01095,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -116397,6 +116491,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.02072,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -121657,6 +121752,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_epss_max": 0.01043,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -125195,7 +125291,7 @@
         "confidence": "high"
       },
       "x_craftedsignal_cvss_max": 9.8,
-      "x_craftedsignal_epss_max": 0.09176,
+      "x_craftedsignal_epss_max": 0.99064,
       "x_craftedsignal_kev_status": "true"
     },
     {
@@ -125825,6 +125921,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_epss_max": 0.01053,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -127044,6 +127141,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01022,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -128599,6 +128697,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_epss_max": 0.01527,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -131521,6 +131620,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01031,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -132727,6 +132827,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01123,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -133515,6 +133616,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.01045,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -134331,6 +134433,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.02466,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -134595,6 +134698,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.9,
+      "x_craftedsignal_epss_max": 0.01173,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -135403,6 +135507,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.01497,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -137218,6 +137323,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_epss_max": 0.01208,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -139388,6 +139494,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_epss_max": 0.03292,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -139891,6 +139998,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01518,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -140989,6 +141097,7 @@
       "x_craftedsignal_exploitation_evidence": {
         "status": "unknown"
       },
+      "x_craftedsignal_epss_max": 0.01169,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -145918,6 +146027,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01152,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -146183,6 +146293,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_epss_max": 0.01339,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -147518,6 +147629,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_epss_max": 0.01123,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -148454,6 +148566,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.2,
+      "x_craftedsignal_epss_max": 0.01284,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -150079,6 +150192,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.6,
+      "x_craftedsignal_epss_max": 0.0102,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -151653,6 +151767,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 8.1,
+      "x_craftedsignal_epss_max": 0.01053,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -154638,6 +154753,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01319,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -158413,6 +158529,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01897,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -161925,6 +162042,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.5,
+      "x_craftedsignal_epss_max": 0.01359,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -162109,6 +162227,7 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 9.8,
+      "x_craftedsignal_epss_max": 0.01182,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -164234,7 +164353,8 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.1,
-      "x_craftedsignal_kev_status": "unknown"
+      "x_craftedsignal_epss_max": 0.00178,
+      "x_craftedsignal_kev_status": "false"
     },
     {
       "type": "report",
