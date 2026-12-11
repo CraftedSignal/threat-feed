@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--66f5f3ee-6d95-5c6e-871b-13d5d6f0a08b",
+  "id": "bundle--6e11072d-abbf-5773-adb9-2b61ac906236",
   "objects": [
     {
       "type": "attack-pattern",
@@ -6239,17 +6239,6 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
-      "id": "relationship--164190a9-be25-5bb8-a42d-850831cb7156",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-12T06:50:36.000Z",
-      "modified": "2026-09-12T06:50:36.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--55f2c165-cc12-5b98-8ad8-2d124b0c5667",
-      "target_ref": "attack-pattern--5c7b2996-04b0-587c-b2de-8b20afcc2de6"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
       "id": "relationship--164e64d0-88a6-59b0-9a81-b7ce6d292ce3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -10822,17 +10811,6 @@
       "relationship_type": "has",
       "source_ref": "software--90ccb478-807e-52b5-800c-3dec30953133",
       "target_ref": "vulnerability--def5c9be-8ac2-5b2c-98f2-fa3f4e96d641"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--3dbeb958-bc99-59b1-9e9b-42758adc484a",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-12T06:50:36.000Z",
-      "modified": "2026-09-12T06:50:36.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--55f2c165-cc12-5b98-8ad8-2d124b0c5667",
-      "target_ref": "attack-pattern--465a38e0-65ed-5b24-b51b-228c2afdc195"
     },
     {
       "type": "relationship",
@@ -24616,17 +24594,6 @@
       "relationship_type": "uses",
       "source_ref": "report--637f6c8e-09ff-5868-b958-1833ab6b2991",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--bbeef5d7-bd2e-55a3-8407-f3207ef908f0",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-12T07:04:28.000Z",
-      "modified": "2026-09-12T07:04:28.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--f5511c1f-889b-5ec3-95cf-0cb1842df658",
-      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -46078,55 +46045,6 @@
       "x_craftedsignal_cvss_max": 9.8,
       "x_craftedsignal_epss_max": 0.99933,
       "x_craftedsignal_kev_status": "true"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
-      "id": "report--55f2c165-cc12-5b98-8ad8-2d124b0c5667",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-12T06:50:36.000Z",
-      "modified": "2026-09-12T06:50:36.000Z",
-      "name": "Detection of Unusual Network Connections to Web Services on macOS",
-      "description": "## Overview\n\nAdversaries often weaponize legitimate web services to facilitate command-and-control (C2) communication and data exfiltration from compromised macOS endpoints. By blending in with routine enterprise traffic, attackers leverage infrastructure such as paste sites, cloud storage providers, and dynamic DNS or tunneling services to bypass traditional network defenses. This threat intelligence focuses on a detection methodology designed to baseline and identify unusual outbound connections from non-standard or non-browser processes to a curated list of high-risk domains. Defenders should monitor for these connections, especially when initiated by unsigned binaries or unexpected system processes, as they often indicate malware or post-exploitation tooling attempting to exfiltrate sensitive information or establish a persistent remote foothold.\n\n## Attack Chain\n\n1. An attacker gains initial execution on a macOS host via a malicious file or script.\n2. The payload initiates an outbound network connection to a publicly accessible web service (e.g., a paste site, cloud storage, or tunnel provider).\n3. The malicious process attempts to blend in by mimicking legitimate HTTP/S traffic to avoid detection by basic network filters.\n4. The process performs a C2 check-in to download secondary stages or configuration data from the external service.\n5. The attacker executes commands or scripts to discover sensitive local information.\n6. Data is staged locally within the compromised environment.\n7. The staged data is exfiltrated to the previously identified external web service or tunnel endpoint.\n\n## Impact\n\nSuccessful exploitation of these techniques allows adversaries to maintain long-term command and control of macOS systems while exfiltrating sensitive organizational data. Because these connections utilize legitimate, often unblocked web infrastructure, defenders may face challenges in isolating malicious traffic from normal business operations. Failure to detect these patterns can lead to undetected data breaches, unauthorized remote access, and persistent threat actor presence.\n\n## Recommendation\n\nDeploy the provided detection logic to flag unusual connections to high-risk domains and tune the environment by whitelisting legitimate, organization-specific cloud storage and collaboration tool usage.\n\n* Deploy the Sigma rule below to detect suspicious network connections from processes that are not standard web browsers or trusted enterprise applications.\n* Use endpoint telemetry to baseline normal network behavior for critical assets and create exclusions for authorized internal processes.\n* Investigate alerts by confirming the source process path and the reputation of the destination domain to determine if the activity is related to unauthorized tool usage.\n",
-      "published": "2026-09-12T06:50:36.000Z",
-      "labels": [
-        "command-and-control",
-        "exfiltration",
-        "macos",
-        "network"
-      ],
-      "object_refs": [
-        "attack-pattern--465a38e0-65ed-5b24-b51b-228c2afdc195",
-        "attack-pattern--5c7b2996-04b0-587c-b2de-8b20afcc2de6",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-macos-c2-webservice",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-macos-c2-webservice/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://github.com/elastic/detection-rules/blob/main/rules/macos/command_and_control_unusual_network_connection_to_suspicious_web_service.toml"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://specterops.io/blog/2026/01/30/weaponizing-whitelists-an-azure-blob-storage-mythic-c2-profile/"
-        }
-      ],
-      "confidence": 60,
-      "x_craftedsignal_brief_id": "brief-2026-09-macos-c2-webservice",
-      "x_craftedsignal_event_id": "brief-2026-09-macos-c2-webservice",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-macos-c2-webservice/",
-      "x_craftedsignal_activity_at": "2026-09-12T06:50:36.000Z",
-      "x_craftedsignal_severity": "medium",
-      "x_craftedsignal_type": "advisory",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
@@ -74720,54 +74638,6 @@
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--f5511c1f-889b-5ec3-95cf-0cb1842df658",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-12T07:04:28.000Z",
-      "modified": "2026-09-12T07:04:28.000Z",
-      "name": "Monitoring Malicious Use of SCCM Application Execution",
-      "description": "## Overview\n\nMicrosoft System Center Configuration Manager (SCCM) is a powerful administrative tool used to manage enterprise software deployments. Security research indicates that attackers can abuse the legitimate application execution capabilities of SCCM to execute malicious payloads, scripts, or post-exploitation tools at scale across an environment. The SCCM client service, primarily executing as CcmExec.exe, often acts as the parent process for software installation tasks. Because this service typically operates with SYSTEM-level privileges, any unauthorized application execution managed through this channel grants the attacker elevated persistence and control. Defenders should focus on baselining legitimate software deployment behavior and identifying suspicious child processes or anomalous command-line arguments initiated by the SCCM agent. Monitoring these service-side execution patterns is critical to detecting both administrative misuse and unauthorized lateral movement attempts that leverage management infrastructure.\n\n## Impact\n\nSuccessful abuse of the SCCM application execution process allows an attacker to achieve code execution with SYSTEM-level privileges across any number of managed endpoints. This can lead to widespread malware deployment, credential harvesting, or complete system compromise within the targeted environment.\n\n## Recommendation\n\nDetection engineering teams should focus on visibility into process lineage for SCCM-related services:\n\n* Enable Sysmon process-creation logging to capture parent-child process relationships involving CcmExec.exe and related child processes.\n* Establish a baseline for common SCCM-managed processes (e.g., msiexec.exe, powershell.exe) initiated by the SCCM service to differentiate between authorized software updates and attacker-injected tasks.\n* Audit software deployment logs for unauthorized or unexpected packages being staged or executed via the SCCM console.\n",
-      "published": "2026-09-12T07:04:28.000Z",
-      "labels": [
-        "enterprise-management",
-        "execution",
-        "monitoring",
-        "windows"
-      ],
-      "object_refs": [
-        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
-        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-        "software--43085b60-5e9d-5381-bb18-a68dccf11c83"
-      ],
-      "external_references": [
-        {
-          "source_name": "craftedsignal",
-          "external_id": "brief-2026-09-12-sccm-execution",
-          "url": "https://feed.craftedsignal.io/briefs/2026-09-sccm-execution/"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://specterops.io/blog/2026/09/10/unmasking-sccm-application-execution/#h-additional-detection-opportunities"
-        },
-        {
-          "source_name": "reference",
-          "url": "https://www.reddit.com/r/blueteamsec/comments/1we3m3s/unmasking-sccm-application-execution/"
-        }
-      ],
-      "x_craftedsignal_brief_id": "brief-2026-09-12-sccm-execution",
-      "x_craftedsignal_event_id": "brief-2026-09-12-sccm-execution",
-      "x_craftedsignal_revision": 1,
-      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-sccm-execution/",
-      "x_craftedsignal_activity_at": "2026-09-12T07:04:28.000Z",
-      "x_craftedsignal_severity": "rumour",
-      "x_craftedsignal_type": "rumour",
-      "x_craftedsignal_exploitation_evidence": {
-        "status": "unknown"
-      },
-      "x_craftedsignal_kev_status": "unknown"
-    },
-    {
-      "type": "report",
-      "spec_version": "2.1",
       "id": "report--f57e46e3-3877-5e2a-afdb-2923d546afa9",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-24T02:45:57.000Z",
@@ -78841,13 +78711,6 @@
       "id": "software--42f64d6b-0246-59e0-9c5b-7a32a3176318",
       "name": "Financial Transaction Manager (for RedHat OpenShift)",
       "vendor": "IBM"
-    },
-    {
-      "type": "software",
-      "spec_version": "2.1",
-      "id": "software--43085b60-5e9d-5381-bb18-a68dccf11c83",
-      "name": "System Center Configuration Manager",
-      "vendor": "Microsoft"
     },
     {
       "type": "software",
