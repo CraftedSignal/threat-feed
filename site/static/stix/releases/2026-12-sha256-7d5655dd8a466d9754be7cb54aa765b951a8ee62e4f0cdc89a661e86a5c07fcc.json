@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--91ed5e98-4e04-5f94-9be8-3cc312c87a97",
+  "id": "bundle--5c56ad49-f1a8-52ac-83f5-6a5926ea9557",
   "objects": [
     {
       "type": "attack-pattern",
@@ -9246,6 +9246,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--21efb9b4-389e-5f6e-8524-898e72894ba9",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--68961d77-a55d-5fe2-a3c5-233a7ec550ce",
+      "target_ref": "vulnerability--48ddc475-1d71-5f80-9256-82ad12bd9612"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--21f38a8a-c417-5e88-b010-757eff16b96c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -14031,6 +14042,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--384b49c5-981e-506f-9b5b-2f893ddf8510",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c1d14ddb-5136-5f1e-b7a2-e00ef562b6c2",
+      "target_ref": "vulnerability--5974e1e5-bc95-5772-8037-e383a3c58920"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--386c70cd-597e-59df-a516-20a89a4d1be0",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -15028,6 +15050,17 @@
       "relationship_type": "uses",
       "source_ref": "report--3e6781fe-9f12-54d5-b1db-90c3729c647c",
       "target_ref": "attack-pattern--6b03145b-7498-5541-90f0-417695744f7a"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3d58f695-6465-5a93-b984-fcf7d89f8a59",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--f6a691c8-45c4-5a7c-83d2-c00893f62309",
+      "target_ref": "vulnerability--48ddc475-1d71-5f80-9256-82ad12bd9612"
     },
     {
       "type": "relationship",
@@ -18481,6 +18514,17 @@
       "modified": "2026-12-07T15:42:14.000Z",
       "relationship_type": "uses",
       "source_ref": "report--e9b9e361-cd7a-53ee-944f-1b87e917a57f",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4eee5016-fe6d-5d21-9927-cc27fc645558",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T23:50:06.000Z",
+      "modified": "2026-12-10T23:50:06.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--2a2528a3-ebb4-5e5d-828d-37ec1e90b020",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
@@ -24961,6 +25005,17 @@
       "relationship_type": "has",
       "source_ref": "software--22cb1f1f-a72b-571d-b467-f021f7fecb57",
       "target_ref": "vulnerability--ef00d946-e901-5848-a135-155b8bbf74d5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6ca480ef-dfaf-5f79-b5c8-820cd04910a0",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--de4beefa-f6f9-5144-8fc2-7fe8db65d5d9",
+      "target_ref": "vulnerability--5974e1e5-bc95-5772-8037-e383a3c58920"
     },
     {
       "type": "relationship",
@@ -72399,6 +72454,53 @@
         "status": "unknown"
       },
       "x_craftedsignal_cvss_max": 7.8,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2a2528a3-ebb4-5e5d-828d-37ec1e90b020",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T23:50:06.000Z",
+      "modified": "2026-12-10T23:50:06.000Z",
+      "name": "Ivanti IT Service Management Remote Code Execution (CVE-2026-126124)",
+      "description": "## Overview\nIvanti IT Service Management and Ivanti IT Service Management (On-Prem) are affected by a deserialization of untrusted data vulnerability. This vulnerability allows for remote code execution by an unauthenticated attacker.\n\n## Attack Chain\nAn unauthenticated attacker can execute arbitrary code remotely via the identified deserialization weakness. The vulnerability requires no user interaction and operates over a network.\n\n## Impact\nA remote, unauthenticated attacker can achieve remote code execution, with the vulnerability resulting in high impact to confidentiality, integrity, and availability.\n\n## Recommendation\nThe following versions are identified as affected by the vendor. Ivanti IT Service Management is affected before version 2026.3.1.3. Ivanti IT Service Management (On-Prem) is affected before the version 2025.3 Nov 2026 Security Patch, 2025.4 Nov 2026 Security Patch, 2026.1 Nov 2026 Security Patch, and 2026.2 Nov 2026 Security Patch. Consult official vendor documentation to determine the applicability of these updates to your specific environment.",
+      "published": "2026-12-10T23:50:06.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--c1d14ddb-5136-5f1e-b7a2-e00ef562b6c2",
+        "software--de4beefa-f6f9-5144-8fc2-7fe8db65d5d9",
+        "vulnerability--5974e1e5-bc95-5772-8037-e383a3c58920"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-ivanti-itsm-rce-cve-2026-126124",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-ivanti-itsm-rce-cve-2026-126124/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-126124"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126124"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-ivanti-itsm-rce-cve-2026-126124",
+      "x_craftedsignal_event_id": "brief-2026-12-10-ivanti-itsm-rce-cve-2026-126124",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-ivanti-itsm-rce-cve-2026-126124/",
+      "x_craftedsignal_activity_at": "2026-12-10T23:50:06.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 10,
+      "x_craftedsignal_epss_max": 0.02989,
       "x_craftedsignal_kev_status": "false"
     },
     {
@@ -137485,6 +137587,59 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--c84caf8d-7fdf-5c7b-bac5-5a5c15f45406",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-10T23:58:22.000Z",
+      "modified": "2026-12-10T23:58:22.000Z",
+      "name": "Huawei HarmonyOS: Configuration framework improper input verification (CVE-2026-137769)",
+      "description": "## Overview\n\nHuawei disclosed a vulnerability (CVE-2026-137769) in the configuration framework module of HarmonyOS versions 6.1.0 and 7.0.0. The vulnerability is caused by improper input verification.\n\n## Impact\n\nSuccessful exploitation of this vulnerability may affect service confidentiality. The vulnerability has a CVSS v3.1 base score of 7.6 (CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H), indicating it requires physical access to exploit.\n\n## Recommendation\n\nRemediation information is not currently available in vendor advisories for this CVE. Users should consult the December 2026 Huawei Security Bulletin for updates.",
+      "published": "2026-12-10T23:58:22.000Z",
+      "labels": [
+        "cve-2026-137769"
+      ],
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--68961d77-a55d-5fe2-a3c5-233a7ec550ce",
+        "software--f6a691c8-45c4-5a7c-83d2-c00893f62309",
+        "vulnerability--48ddc475-1d71-5f80-9256-82ad12bd9612"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-10-huawei-harmonyos-config-framework-cve-2026-137769",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-huawei-harmonyos-config-framework-cve-2026-137769/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://consumer.huawei.com/en/support/bulletin/2026/12/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-137769"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137769"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-10-huawei-harmonyos-config-framework-cve-2026-137769",
+      "x_craftedsignal_event_id": "brief-2026-12-10-huawei-harmonyos-config-framework-cve-2026-137769",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-huawei-harmonyos-config-framework-cve-2026-137769/",
+      "x_craftedsignal_activity_at": "2026-12-10T23:58:22.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 7.6,
+      "x_craftedsignal_epss_max": 0.00174,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--c8545412-cdee-55a2-9c4f-d42b45d4175f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T04:31:10.000Z",
@@ -167730,6 +167885,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--68961d77-a55d-5fe2-a3c5-233a7ec550ce",
+      "name": "HarmonyOS (= 6.1.0)",
+      "vendor": "Huawei"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--68ae0cd7-452b-52f6-8f5b-3d6e1bbc330c",
       "name": "Boa Web Interface Router",
       "vendor": "BDCOM"
@@ -175801,6 +175963,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--de4beefa-f6f9-5144-8fc2-7fe8db65d5d9",
+      "name": "Ivanti IT Service Management (On-Prem)",
+      "vendor": "Ivanti"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--de6609e3-3ed2-5798-a09b-e011edb8b00e",
       "name": "REST Data Services",
       "vendor": "Oracle"
@@ -177508,6 +177677,13 @@
       "spec_version": "2.1",
       "id": "software--f69c42c0-634d-5cd1-a445-fdc454f68e77",
       "name": "Ignition (8.1.x, 8.3.x)"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--f6a691c8-45c4-5a7c-83d2-c00893f62309",
+      "name": "HarmonyOS (= 7.0.0)",
+      "vendor": "Huawei"
     },
     {
       "type": "software",
@@ -195564,6 +195740,22 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--48ddc475-1d71-5f80-9256-82ad12bd9612",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-137769",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-137769",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137769"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--48ebb252-6188-5367-b046-2720c6bb7bef",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -199542,6 +199734,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-135265",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135265"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--5974e1e5-bc95-5772-8037-e383a3c58920",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-126124",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-126124",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126124"
         }
       ]
     },
