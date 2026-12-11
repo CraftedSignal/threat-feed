@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--ed82a837-37ae-5e11-9382-80933045ff36",
+  "id": "bundle--3f00314d-9529-5e08-9374-cb9cfb74c3c1",
   "objects": [
     {
       "type": "attack-pattern",
@@ -54640,7 +54640,7 @@
       "id": "relationship--f18d0615-8eca-5cb9-967a-095569bf3598",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-11T05:42:19.000Z",
-      "modified": "2026-12-11T05:42:19.000Z",
+      "modified": "2026-12-11T06:41:51.000Z",
       "relationship_type": "uses",
       "source_ref": "report--537c9d8b-1ba6-50c1-af7c-3a91521f74f3",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -90921,7 +90921,7 @@
       "id": "report--537c9d8b-1ba6-50c1-af7c-3a91521f74f3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-11T05:42:19.000Z",
-      "modified": "2026-12-11T05:42:19.000Z",
+      "modified": "2026-12-11T06:41:51.000Z",
       "name": "Microsoft IIS and .NET Framework: Remote code execution vulnerabilities (CVE-2026-105519, CVE-2026-142748)",
       "description": "## Overview\nMicrosoft has issued an emergency, out-of-band security update addressing two critical vulnerabilities. CVE-2026-105519 is an Internet Information Services (IIS) remote code execution vulnerability stemming from improper path equivalence resolution. An unauthenticated attacker can trigger this flaw by sending a specially crafted network request to an application using ASP.NET Forms authentication and configuration-based access restrictions. Microsoft confirms active exploitation of this vulnerability in the wild.\n\nSimultaneously, Microsoft addressed CVE-2026-142748, a critical ASP.NET vulnerability (CVSS 9.8) codenamed NemesIIS, which is currently subject to widespread exploitation. Telemetry from Previdian recorded over 20,000 exploitation attempts globally.\n\n## Impact\nSuccessful exploitation of CVE-2026-105519 may lead to access restriction bypass, sensitive information exposure, unauthorized access to protected functionality, denial-of-service, or remote code execution. For CVE-2026-142748, thousands of servers have already been impacted across multiple industries.\n\n## Recommendation\n- Prioritize patching for all internet-facing IIS systems and servers hosting business-critical applications.\n- Complete all required server restarts immediately following the installation of security updates to ensure patches take effect.\n- If threat activity is suspected on systems running classic ASP.NET on .NET Framework, investigate whether ASP.NET machine keys or other sensitive data have been exposed and rotate compromised keys according to Microsoft-supported guidance.\n- Monitor for exploitation attempts using the indicators identified by security partners such as Huntress and Previdian.",
       "published": "2026-12-11T05:42:19.000Z",
@@ -90984,9 +90984,9 @@
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-11-iis-rce",
       "x_craftedsignal_event_id": "brief-2026-12-11-iis-rce",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-iis-rce/",
-      "x_craftedsignal_activity_at": "2026-12-11T05:42:19.000Z",
+      "x_craftedsignal_activity_at": "2026-12-11T06:41:51.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
