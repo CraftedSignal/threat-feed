@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--baaef6ee-5e98-5e42-a1ea-4d718be2be7c",
+  "id": "bundle--5fda075d-9a57-56fc-b117-e98a3f078d05",
   "objects": [
     {
       "type": "attack-pattern",
@@ -64658,6 +64658,17 @@
       "relationship_type": "has",
       "source_ref": "software--0ee6a647-8940-5950-9c18-058dec70e533",
       "target_ref": "vulnerability--5a8d55b4-22bc-5824-bcf1-ec1ea06b4f7d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--73291403-4269-54f3-924c-f624c229da1f",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--b1bb4169-1a64-5b11-a3d4-766ff6cdeea8",
+      "target_ref": "vulnerability--623dbb80-f019-5c5b-aef6-b311a1a3a95a"
     },
     {
       "type": "relationship",
@@ -308887,6 +308898,51 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--a8aecc35-64cc-524b-a767-7fbe00883a45",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T05:30:53.000Z",
+      "modified": "2026-12-11T05:30:53.000Z",
+      "name": "Cyberdigm DestinyECM: Local API Server Cross-domain Policy CSRF (CVE-2024-11071)",
+      "description": "## Overview\nA permissive cross-domain policy in the local API server of the Cyberdigm DestinyECM solution allows untrusted domains to interact with the service. This vulnerability enables Cross-Site Request Forgery (CSRF) attacks, which can lead to JSON Hijacking via a malicious web page.\n\n## Impact\nSuccessful exploitation may allow an attacker to perform JSON hijacking (also known as JavaScript Hijacking) against users of the software. The vulnerability is rated with a CVSS 3.1 base score of 8.8.\n\n## Recommendation\nDue to potential product customization, version information may differ from the following described ranges. Contact Cyberdigm directly to verify the status of your specific installation and obtain guidance on necessary patches or configurations.",
+      "published": "2026-12-11T05:30:53.000Z",
+      "object_refs": [
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--b1bb4169-1a64-5b11-a3d4-766ff6cdeea8",
+        "vulnerability--623dbb80-f019-5c5b-aef6-b311a1a3a95a"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-destinyecm-csrf-cve-2024-11071",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-destinyecm-csrf-cve-2024-11071/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2024-11071"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-11071"
+        }
+      ],
+      "confidence": 80,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-destinyecm-csrf-cve-2024-11071",
+      "x_craftedsignal_event_id": "brief-2026-12-11-destinyecm-csrf-cve-2024-11071",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-destinyecm-csrf-cve-2024-11071/",
+      "x_craftedsignal_activity_at": "2026-12-11T05:30:53.000Z",
+      "x_craftedsignal_severity": "high",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 8.8,
+      "x_craftedsignal_epss_max": 0.00204,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--a8c78836-7dff-5cbe-b03f-e9ba700a7431",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-26T16:36:19.000Z",
@@ -425856,6 +425912,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--b1bb4169-1a64-5b11-a3d4-766ff6cdeea8",
+      "name": "DestinyECM",
+      "vendor": "Cyberdigm"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--b1bcb78a-757a-5fb5-ac53-30b30e40b816",
       "name": "Business Support System (BSS) (9.2.0 - 9.2.40)",
       "vendor": "AsiaInfo"
@@ -482174,6 +482237,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-114871",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114871"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--623dbb80-f019-5c5b-aef6-b311a1a3a95a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2024-11071",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2024-11071",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-11071"
         }
       ]
     },
