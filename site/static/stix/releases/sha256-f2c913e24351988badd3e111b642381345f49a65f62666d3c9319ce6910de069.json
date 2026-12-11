@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--82a9ea46-73d5-5c92-bca7-5985e6a9bddf",
+  "id": "bundle--44fc5ad7-a9fe-570d-bcb7-4bcb88b50351",
   "objects": [
     {
       "type": "attack-pattern",
@@ -25652,6 +25652,17 @@
       "relationship_type": "has",
       "source_ref": "software--7ee6f861-b0dc-51cf-a385-43a8c7d62aa6",
       "target_ref": "vulnerability--1357afee-1edd-5837-a2d7-0887bd486b29"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--278ac9d5-b1f0-5cd9-87a3-099a78bd6061",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T06:44:26.000Z",
+      "modified": "2026-12-11T06:44:26.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--c5cb367c-494a-50b5-97c8-ec0e388cd2af",
+      "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
     },
     {
       "type": "relationship",
@@ -57468,6 +57479,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--66141fbc-4fe6-57af-b73d-00745657f76e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--5430146a-84f3-598f-9fd4-dc1d2b71f83f",
+      "target_ref": "vulnerability--f2dc7609-5e07-54d3-8274-9c025814e3b7"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--661fee9e-4be4-5120-af36-477157863ff1",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-01T09:23:34.000Z",
@@ -80047,6 +80069,17 @@
       "relationship_type": "uses",
       "source_ref": "report--599a20e6-6ccc-5c59-bc55-096f91190cd2",
       "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--90cd3e45-98b6-53be-8c3b-de0d57e07a67",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T06:44:26.000Z",
+      "modified": "2026-12-11T06:44:26.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--c5cb367c-494a-50b5-97c8-ec0e388cd2af",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -337448,6 +337481,61 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--c5cb367c-494a-50b5-97c8-ec0e388cd2af",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T06:44:26.000Z",
+      "modified": "2026-12-11T06:44:26.000Z",
+      "name": "Shenzhen Aitemi M300 Wi-Fi Repeater: Unauthenticated Remote Code Execution (CVE-2025-34152)",
+      "description": "## Overview\nThe Shenzhen Aitemi M300 Wi-Fi Repeater (hardware model MT02) is susceptible to an unauthenticated OS command injection vulnerability, tracked as CVE-2025-34152. The vulnerability exists in the 'time' parameter of the '/protocol.csp' endpoint, where user-supplied input is passed to the internal 'date -s' command without sanitization. Exploitation allows an attacker to execute arbitrary commands as root without requiring authentication or disrupting the device's standard web services.\n\n## Impact\nSuccessful exploitation results in full root-level compromise of the affected Wi-Fi repeater. Observed capabilities of published exploit code include persistent modifications to the device's MAC address, SSID, and WISP configuration via persistent UCI settings, as well as the deployment of temporary root shells (telnetd).\n\n## Recommendation\n- Inventory all Shenzhen Aitemi M300/MT02 hardware within the network environment.\n- Isolate vulnerable repeaters from internal network segments and prioritize placing them behind restrictive WPA2 or WPA3 authentication to limit unauthorized access.\n- Monitor for network traffic directed at 192.168.11.1 that contains command injection patterns (such as backticks or shell meta-characters) in the 'time' parameter of the '/protocol.csp' URI.\n- Enforce the use of unique, complex credentials for all management interfaces, although note that the vulnerability bypasses authentication entirely.",
+      "published": "2026-12-11T06:44:26.000Z",
+      "labels": [
+        "cve-2025-34152",
+        "network-device",
+        "rce"
+      ],
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--5430146a-84f3-598f-9fd4-dc1d2b71f83f",
+        "vulnerability--f2dc7609-5e07-54d3-8274-9c025814e3b7"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-aitemi-rce-cve-2025-34152",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-aitemi-rce-cve-2025-34152/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2025-34152"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=3A4886BF-8123-530E-BA98-D59FEA6E3B8A"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=3A4886BF-8123-530E-BA98-D59FEA6E3B8A\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 95,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-aitemi-rce-cve-2025-34152",
+      "x_craftedsignal_event_id": "brief-2026-12-11-aitemi-rce-cve-2025-34152",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-aitemi-rce-cve-2025-34152/",
+      "x_craftedsignal_activity_at": "2026-12-11T06:44:26.000Z",
+      "x_craftedsignal_severity": "critical",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_epss_max": 0.83764,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--c5cf7793-85e0-518e-b1d2-9372a07ddd46",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-09T15:53:03.000Z",
@@ -410847,6 +410935,13 @@
       "id": "software--54123cd9-2362-5874-adc7-0e4e0ec0a577",
       "name": "chgnet (\u003c= 0.4.2)",
       "vendor": "CederGroupHub"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--5430146a-84f3-598f-9fd4-dc1d2b71f83f",
+      "name": "M300 Wi-Fi Repeater (all versions)",
+      "vendor": "Shenzhen Aitemi E Commerce Co. Ltd."
     },
     {
       "type": "software",
@@ -549880,6 +549975,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-130095",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130095"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--f2dc7609-5e07-54d3-8274-9c025814e3b7",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2025-34152",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2025-34152",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-34152"
         }
       ]
     },
