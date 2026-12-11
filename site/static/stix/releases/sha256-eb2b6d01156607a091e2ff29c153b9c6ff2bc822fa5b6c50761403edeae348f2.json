@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--253dfa44-187c-54ae-a9a9-b1713fcc3186",
+  "id": "bundle--79ce4d61-8a57-5a9b-917b-472b699d9a5c",
   "objects": [
     {
       "type": "attack-pattern",
@@ -23426,6 +23426,17 @@
       "relationship_type": "has",
       "source_ref": "software--8aa6c47f-a711-512e-afd7-d1df4429146c",
       "target_ref": "vulnerability--0b31492c-3190-5ee6-bb40-e6c4f5a69219"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--23b0f3e7-a930-57ff-a9b2-eb8d1e8b8482",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T13:21:05.000Z",
+      "modified": "2026-12-11T13:21:05.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--e801df8e-4bf4-5720-92e7-ac38c19bf180",
+      "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
     },
     {
       "type": "relationship",
@@ -59909,7 +59920,7 @@
       "id": "relationship--6a02f8ca-61b8-5a20-9bde-d7c6a54cca4c",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T17:28:36.000Z",
-      "modified": "2026-12-10T17:28:36.000Z",
+      "modified": "2026-12-11T13:21:49.000Z",
       "relationship_type": "uses",
       "source_ref": "report--6ca5af35-e3f1-586c-8a15-cdc9550da762",
       "target_ref": "attack-pattern--d926d47d-35a0-52a4-a1d8-4137c8ec385a"
@@ -61966,7 +61977,7 @@
       "id": "relationship--6d69a942-0945-5b04-b977-cf5b3dd34132",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T17:28:36.000Z",
-      "modified": "2026-12-10T17:28:36.000Z",
+      "modified": "2026-12-11T13:21:49.000Z",
       "relationship_type": "uses",
       "source_ref": "report--6ca5af35-e3f1-586c-8a15-cdc9550da762",
       "target_ref": "attack-pattern--d14a8d82-ce61-5344-abe4-5d71bb25404b"
@@ -109362,6 +109373,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--c7532489-27cb-5102-8c43-0e149b37da0c",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--9ab732d2-b495-536c-b335-592359acb9f3",
+      "target_ref": "vulnerability--e7179613-40e5-55a1-a1b1-86edc5d9766e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--c757b705-d96a-5ba2-bb2a-062a2669d673",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -134929,7 +134951,7 @@
       "id": "relationship--f6851609-abe5-5440-8718-0e698cc4f038",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T17:29:20.000Z",
-      "modified": "2026-12-10T17:29:20.000Z",
+      "modified": "2026-12-11T13:21:49.000Z",
       "relationship_type": "uses",
       "source_ref": "report--650c18bf-a793-5456-84f5-fe1e52676e74",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -240272,7 +240294,7 @@
       "id": "report--650c18bf-a793-5456-84f5-fe1e52676e74",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T17:29:20.000Z",
-      "modified": "2026-12-10T17:29:20.000Z",
+      "modified": "2026-12-11T13:21:49.000Z",
       "name": "D-Link DIR-868L: SetMACFilters2 OS Command Injection (CVE-2026-149309)",
       "description": "## Overview\n\nThe D-Link DIR-868L router, specifically version 2.03b01, contains an OS command injection vulnerability within the SetMACFilters2 function of the HNAP component. This vulnerability is remotely exploitable.\n\n## Impact\n\nSuccessful exploitation allows for the execution of arbitrary OS commands on the target device. This vulnerability is assigned a CVSS v3.1 base score of 10.0.\n\n## Recommendation\n\nRemediation information is currently unknown. No fixed release is identified in the available source data.",
       "published": "2026-12-10T17:29:20.000Z",
@@ -240295,14 +240317,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149309"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=A38667EC-FFE8-5EB5-B5E8-1B54DDF39237\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-10-dlink-dir-868l-cve-2026-149309",
       "x_craftedsignal_event_id": "brief-2026-12-10-dlink-dir-868l-cve-2026-149309",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-dlink-dir-868l-cve-2026-149309/",
-      "x_craftedsignal_activity_at": "2026-12-10T17:29:20.000Z",
+      "x_craftedsignal_activity_at": "2026-12-11T13:21:49.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -247385,7 +247411,7 @@
       "id": "report--6ca5af35-e3f1-586c-8a15-cdc9550da762",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T17:28:36.000Z",
-      "modified": "2026-12-10T17:28:36.000Z",
+      "modified": "2026-12-11T13:21:49.000Z",
       "name": "SiYuan: Stored cross-site scripting and remote code execution (CVE-2026-149437)",
       "description": "## Overview\n\nSiYuan versions prior to 3.9.0 are vulnerable to a stored cross-site scripting (XSS) vulnerability that allows attackers to inject malicious markup. The vulnerability exists within an unencoded database field identifier processed during the rendering of calendar HTML attributes. An attacker can trigger the execution of arbitrary scripts by providing a specially crafted .sy.zip file for import.\n\n## Impact\n\nSuccessful exploitation allows an attacker to execute scripts within the application context. Because SiYuan operates with desktop process privileges, this vulnerability facilitates remote code execution on the host system.\n\n## Recommendation\n\n- Update SiYuan to version 3.9.0 or later to remediate the vulnerability.",
       "published": "2026-12-10T17:28:36.000Z",
@@ -247409,14 +247435,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149437"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=DD14240B-ABB3-52BB-82B1-394F12452142\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-10-siyuan-xss-rce-cve-2026-149437",
       "x_craftedsignal_event_id": "brief-2026-12-10-siyuan-xss-rce-cve-2026-149437",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-siyuan-xss-rce-cve-2026-149437/",
-      "x_craftedsignal_activity_at": "2026-12-10T17:28:36.000Z",
+      "x_craftedsignal_activity_at": "2026-12-11T13:21:49.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -374420,6 +374450,55 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--e801df8e-4bf4-5720-92e7-ac38c19bf180",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T13:21:05.000Z",
+      "modified": "2026-12-11T13:21:05.000Z",
+      "name": "Rallly: Unauthenticated participant information disclosure (CVE-2026-149765)",
+      "description": "## Overview\n\nRallly before version 4.17.0 contains an information disclosure vulnerability. Attackers can leverage the public polls.participants.list tRPC procedure or React Server Components payloads to harvest participant email addresses and unique user identifiers. This vulnerability is accessible without authentication, provided the attacker possesses a valid poll link or ID.\n\n## Impact\n\nSuccessful exploitation results in the unauthorized disclosure of participant email addresses and unique identifiers (userId). While poll IDs are generated using nanoid, they are widely distributed to participants and may be exposed via browser history, referrers, or logs, facilitating continued unauthorized access to sensitive PII.\n\n## Recommendation\n\nUpgrade Rallly to version 4.17.0 or later immediately. The vendor fix restricts participant email and identifier fields to authorized administrators, bypassing the previous reliance on the hideParticipants flag for security enforcement.\n\n## Disclosure\n\nThe vulnerability was identified by Behzod Abdullayev and publicly disclosed on 2026-12-11 alongside proof-of-concept exploit code.",
+      "published": "2026-12-11T13:21:05.000Z",
+      "object_refs": [
+        "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--9ab732d2-b495-536c-b335-592359acb9f3",
+        "vulnerability--e7179613-40e5-55a1-a1b1-86edc5d9766e"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-rallly-pii-disclosure-cve-2026-149765",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-rallly-pii-disclosure-cve-2026-149765/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-149765"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=602C9CFA-C002-5178-86D5-F838211D5C00"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=602C9CFA-C002-5178-86D5-F838211D5C00\u0026utm_source=rss\u0026utm_medium=rss"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-rallly-pii-disclosure-cve-2026-149765",
+      "x_craftedsignal_event_id": "brief-2026-12-11-rallly-pii-disclosure-cve-2026-149765",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-rallly-pii-disclosure-cve-2026-149765/",
+      "x_craftedsignal_activity_at": "2026-12-11T13:21:05.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_cvss_max": 5.3,
+      "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--e8040466-ec64-5cf3-afc8-9c2a6f1a878b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-03T09:53:56.000Z",
@@ -424472,6 +424551,13 @@
       "id": "software--9aa8a3bc-4d31-591e-a0d8-a6810a590aab",
       "name": "SCALANCE LPE9423",
       "vendor": "Siemens"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--9ab732d2-b495-536c-b335-592359acb9f3",
+      "name": "rallly (\u003c 4.17.0)",
+      "vendor": "lukevella"
     },
     {
       "type": "software",
@@ -546656,6 +546742,22 @@
           "source_name": "cve",
           "external_id": "CVE-2026-134393",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134393"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e7179613-40e5-55a1-a1b1-86edc5d9766e",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "CVE-2026-149765",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-149765",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149765"
         }
       ]
     },
