@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--eaf22c8e-b03c-531e-8ad3-31f415a73d48",
+  "id": "bundle--f281fbd8-ce0f-5c43-838f-88f49264e6f9",
   "objects": [
     {
       "type": "attack-pattern",
@@ -29648,7 +29648,7 @@
       "id": "relationship--7f9f3df8-293c-536c-8946-3af78d6e21f2",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-11T07:36:49.000Z",
-      "modified": "2026-12-11T07:36:49.000Z",
+      "modified": "2026-12-11T09:59:47.000Z",
       "relationship_type": "uses",
       "source_ref": "report--5d5815a8-b1c2-5945-bc2e-75ea80ec44dc",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -30154,7 +30154,7 @@
       "id": "relationship--826110f6-8f7d-5974-8433-320ddce692fe",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-11T09:43:20.000Z",
-      "modified": "2026-12-11T09:43:20.000Z",
+      "modified": "2026-12-11T09:59:47.000Z",
       "relationship_type": "uses",
       "source_ref": "report--f5cebe26-52e1-5095-bc71-a3baf2d59f83",
       "target_ref": "attack-pattern--03c83a54-7fcd-5e1a-99d5-88d0bbd8fb19"
@@ -37557,7 +37557,7 @@
       "id": "relationship--a4d5720c-e768-5ed2-b364-9415ec2c3fbc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-11T07:36:20.000Z",
-      "modified": "2026-12-11T07:36:20.000Z",
+      "modified": "2026-12-11T09:59:47.000Z",
       "relationship_type": "uses",
       "source_ref": "report--b64696dd-cafd-598a-97ca-64c60a09a9a6",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -39603,7 +39603,7 @@
       "id": "relationship--af2080c7-99f2-54c4-a66d-61006370c801",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-11T07:36:20.000Z",
-      "modified": "2026-12-11T07:36:20.000Z",
+      "modified": "2026-12-11T09:59:47.000Z",
       "relationship_type": "uses",
       "source_ref": "report--b64696dd-cafd-598a-97ca-64c60a09a9a6",
       "target_ref": "attack-pattern--da9f21b3-a4eb-5207-a56d-5c817f7f9765"
@@ -65220,7 +65220,7 @@
       "id": "report--12c3bb88-cd87-5a4a-94d4-453a6c73515f",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-11T07:38:05.000Z",
-      "modified": "2026-12-11T07:38:05.000Z",
+      "modified": "2026-12-11T09:59:47.000Z",
       "name": "Advanced Access Manager: Local PHP File Inclusion (CVE-2026-3420)",
       "description": "## Overview\nThe Advanced Access Manager - Access Governance for WordPress plugin is vulnerable to Local PHP File Inclusion (LFI). According to the primary source, this vulnerability affects all versions up to and including 7.0.11 via the 'aam-post-list' shortcode.\n\n## Impact\nAuthenticated attackers with at least Contributor-level access can use this vulnerability to include and execute arbitrary files on the server. This may lead to the bypass of access controls, theft of sensitive data, or remote code execution if an attacker can upload files containing malicious PHP code.\n\n## Recommendation\n- Audit WordPress environments to ensure appropriate use of Contributor-level and higher permissions.\n- Monitor for the use of the 'aam-post-list' shortcode in suspicious contexts. \n- As of current reporting, no fixed release is available; check with the vendor for security updates.",
       "published": "2026-12-11T07:38:05.000Z",
@@ -65242,14 +65242,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-3420"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=CVE-2026-3420\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-11-aam-lfi-vulnerability-cve-2026-3420",
       "x_craftedsignal_event_id": "brief-2026-12-11-aam-lfi-vulnerability-cve-2026-3420",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-aam-lfi-vulnerability-cve-2026-3420/",
-      "x_craftedsignal_activity_at": "2026-12-11T07:38:05.000Z",
+      "x_craftedsignal_activity_at": "2026-12-11T09:59:47.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -95662,7 +95666,7 @@
       "id": "report--5d5815a8-b1c2-5945-bc2e-75ea80ec44dc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-11T07:36:49.000Z",
-      "modified": "2026-12-11T07:36:49.000Z",
+      "modified": "2026-12-11T09:59:47.000Z",
       "name": "Support Genix: Time-based SQL injection (CVE-2026-136525)",
       "description": "## Overview\n\nThe Support Genix WordPress plugin contains a time-based SQL injection vulnerability in versions 1.4.59 and earlier (CVE-2026-136525). Insufficient escaping and lack of parameterized queries in the plugin's payload parameter handling allow unauthenticated attackers to append malicious SQL queries to existing database operations. Exploitation is facilitated by the public exposure of a required nonce on any page where the [supportgenix] shortcode is rendered.\n\n## Impact\n\nSuccessful exploitation allows unauthenticated remote attackers to execute arbitrary SQL queries against the underlying database, potentially resulting in unauthorized sensitive information extraction.\n\n## Recommendation\n\nAs of the current advisory, no patch has been identified to remediate this vulnerability. Until a vendor-provided fix is available, it is recommended to deactivate or uninstall the Support Genix plugin to prevent unauthorized access to the database.",
       "published": "2026-12-11T07:36:49.000Z",
@@ -95685,14 +95689,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136525"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=CVE-2026-136525\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-11-support-genix-sql-injection-cve-2026-136525",
       "x_craftedsignal_event_id": "brief-2026-12-11-support-genix-sql-injection-cve-2026-136525",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-support-genix-sql-injection-cve-2026-136525/",
-      "x_craftedsignal_activity_at": "2026-12-11T07:36:49.000Z",
+      "x_craftedsignal_activity_at": "2026-12-11T09:59:47.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -132812,7 +132820,7 @@
       "id": "report--b64696dd-cafd-598a-97ca-64c60a09a9a6",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-11T07:36:20.000Z",
-      "modified": "2026-12-11T07:36:20.000Z",
+      "modified": "2026-12-11T09:59:47.000Z",
       "name": "frogerme OTP Authenticator: Authentication bypass (CVE-2026-119082)",
       "description": "## Overview\n\nThe OTP Authenticator plugin for WordPress, developed by frogerme, contains an authentication bypass vulnerability (CVE-2026-119082) affecting all versions up to and including 1.1. The flaw resides in the passwordless-login API handler, specifically the `request_otp_code` endpoint. This endpoint returns the generated OTP within its JSON response to unauthenticated visitors. \n\n## Attack Chain\n\n1. The attacker identifies a target user's identifier (typically an email address) that has been initialized in the plugin.\n2. The attacker sends a request to the unauthenticated `request_otp_code` endpoint with the target's identifier.\n3. The application generates an OTP and sends it back to the attacker in the clear within the JSON response.\n4. The handler promotes the session to the target user's context via `wp_set_current_user()` before the OTP is even verified.\n5. The attacker submits the disclosed OTP to the `verify_otp_code` endpoint.\n6. The application validates the code and issues a `wp_set_auth_cookie()`, granting the attacker access as the target user, including administrative accounts.\n\n## Impact\n\nUnauthenticated remote attackers can perform account takeover for any user whose `otpa_mail` identifier is initialized, provided the Passwordless Authentication feature is enabled. This results in full compromise of the affected WordPress site if an administrator's account is targeted.\n\n## Recommendation\n\nThere is currently no known patch available for this vulnerability. Organizations should immediately disable the Passwordless Authentication feature or deactivate the plugin entirely until an update addressing this issue is released.",
       "published": "2026-12-11T07:36:20.000Z",
@@ -132836,14 +132844,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119082"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=CVE-2026-119082\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-11-otp-authenticator-auth-bypass-cve-2026-119082",
       "x_craftedsignal_event_id": "brief-2026-12-11-otp-authenticator-auth-bypass-cve-2026-119082",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-otp-authenticator-auth-bypass-cve-2026-119082/",
-      "x_craftedsignal_activity_at": "2026-12-11T07:36:20.000Z",
+      "x_craftedsignal_activity_at": "2026-12-11T09:59:47.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
@@ -158898,7 +158910,7 @@
       "id": "report--f5cebe26-52e1-5095-bc71-a3baf2d59f83",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-11T09:43:20.000Z",
-      "modified": "2026-12-11T09:43:20.000Z",
+      "modified": "2026-12-11T09:59:47.000Z",
       "name": "Samba: AD LDAP directory module missing authorization check (CVE-2026-110538)",
       "description": "## Overview\nA missing authorization check flaw exists in the extended_base_callback() function within the AD LDAP directory module (extended_dn_in.c) of the Samba package. An authenticated, low-privileged attacker who can write to the otherWellKnownObjects attribute on a reachable object can store a pointer to the internal @MODULES record and subsequently modify it through a WKGUID name. This manipulation allows the attacker to alter the module list loaded for new directory connections, effectively bypassing directory permission checks.\n\n## Impact\nExploitation enables an attacker to read the directory, modify records, change membership of protected administrator groups, and prevent new directory connections from loading. The vulnerability is rated with a CVSS v3.1 base score of 8.8.\n\n## Recommendation\n- Upgrade Samba installations to the fixed releases: 4.23.14 (for the 4.0.0-4.23.14 range), 4.24.10 (for the 4.24.0-4.24.10 range), or 4.25.3 (for the 4.25.0-4.25.3 range).\n- Audit existing directory permissions and monitor for unauthorized modifications to protected administrative groups.",
       "published": "2026-12-11T09:43:20.000Z",
@@ -158928,14 +158940,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110538"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=CVE-2026-110538\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-12-11-samba-ad-ldap-auth-bypass-cve-2026-110538",
       "x_craftedsignal_event_id": "brief-2026-12-11-samba-ad-ldap-auth-bypass-cve-2026-110538",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-samba-ad-ldap-auth-bypass-cve-2026-110538/",
-      "x_craftedsignal_activity_at": "2026-12-11T09:43:20.000Z",
+      "x_craftedsignal_activity_at": "2026-12-11T09:59:47.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
