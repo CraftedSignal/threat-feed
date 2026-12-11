@@ -1,0 +1,64 @@
+name: Release Feed Bundle
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'output/manifest.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+
+concurrency:
+  group: release-feed-bundle
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Publish Bundle
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      - name: Authenticate private immutable feed objects
+        id: objects
+        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
+        with:
+          workload_identity_provider: projects/589210153874/locations/global/workloadIdentityPools/threat-feed-build/providers/github-main
+          service_account: threat-feed-bundle-reader@craftedsignal-prod.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/devstorage.read_only
+          create_credentials_file: false
+
+      - name: Materialize verified encrypted release assets
+        env:
+          FEED_OBJECT_ACCESS_TOKEN: ${{ steps.objects.outputs.access_token }}
+        run: python3 .github/scripts/materialize-feed.py --destination "$RUNNER_TEMP/feed-release"
+
+      - name: Materialize public STIX archive bytes
+        env:
+          FEED_OBJECT_ACCESS_TOKEN: ${{ steps.objects.outputs.access_token }}
+        run: python3 .github/scripts/materialize-stix.py --archive "$RUNNER_TEMP/stix-objects"
+
+      - name: Publish immutable public STIX archive
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/publish-stix-archive.py "$RUNNER_TEMP/stix-objects" --target "$GITHUB_SHA"
+
+      - name: Create Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          COMMIT_SHA: ${{ github.sha }}
+        run: |
+          TAG="v$(date -u +%Y.%m.%d)-${COMMIT_SHA:0:7}"
+          # Upload original encrypted manifests, never private object references.
+          assets=("$RUNNER_TEMP/feed-release/"*.json)
+          gh release create "$TAG" \
+            "${assets[@]}" \
+            --title "Feed $TAG" \
+            --notes "Bundle updated from commit $COMMIT_SHA" \
+            --latest

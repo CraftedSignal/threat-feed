@@ -1,0 +1,55 @@
+name: Test
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  static-server:
+    name: Static HTTP Server
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      - name: Set up verified Go toolchain
+        uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16
+        with:
+          go-version-file: site/tools/cloud-run/go.mod
+          cache: false
+
+      - name: Test static server routes and graceful shutdown
+        working-directory: site/tools/cloud-run
+        env:
+          GOWORK: 'off'
+        run: go test -race ./... && go vet ./...
+
+  test:
+    name: Static Site Contracts
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      - name: Verify Claude review workflow policy
+        run: ruby .github/scripts/verify-claude-workflow.rb
+
+      - name: Set up Python for subscriber contract tests
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.x'
+
+      - name: Test subscriber payload and taxonomy link contracts
+        run: |
+          python3 -m pip install PyYAML==6.0.3
+          python3 -m unittest discover -s .github/scripts -p 'test_*.py' -v

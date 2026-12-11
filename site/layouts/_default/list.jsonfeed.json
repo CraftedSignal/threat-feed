@@ -1,0 +1,56 @@
+{{- $items := slice -}}
+{{- $pages := .Pages -}}
+{{- if .IsHome -}}
+{{-   $pages = where .Site.RegularPages "Section" "in" .Site.Params.mainSections -}}
+{{- end -}}
+{{- $excerptOnly := in (slice "term" "taxonomy") .Kind -}}
+{{- $paginator := .Paginate ($pages.ByDate.Reverse) 100 -}}
+{{- range $paginator.Pages -}}
+{{-   $content := .Content -}}
+{{-   if $excerptOnly -}}
+{{-     $content = printf "<p>%s</p>" ((or .Params.description .Summary) | plainify | truncate 480 | htmlEscape) -}}
+{{-   end -}}
+{{-   $cves := slice -}}
+{{-   range (.Params.cves | default slice) -}}
+{{-     $cveItem := dict "id" (.id | default "") -}}
+{{-     if isset . "cvss" -}}
+{{-       $cveItem = merge $cveItem (dict "cvss" .cvss) -}}
+{{-     end -}}
+{{-     $cves = $cves | append $cveItem -}}
+{{-   end -}}
+{{-   $item := dict
+        "id"              .Permalink
+        "url"             .Permalink
+        "title"           .Title
+        "summary"         (or .Params.description .Summary)
+        "content_html"    $content
+        "date_published"  (.Date.Format "2006-01-02T15:04:05Z07:00")
+        "date_modified"   (.Lastmod.Format "2006-01-02T15:04:05Z07:00")
+        "_cs_type"        (or .Params.type "threat")
+        "_cs_severities"  (.Params.severities | default slice)
+        "_cs_products"    (.Params.products | default slice | uniq)
+        "_cs_vendors"     (.Params.vendors | default slice | uniq)
+        "_cs_actors"      (.Params.actors | default slice)
+        "_cs_tags"        (.Params.tags | default slice)
+        "_cs_exploited"       (.Params.exploited | default false)
+        "_cs_has_poc"         (.Params.has_poc | default false)
+        "_cs_poc_references"  (.Params.poc_references | default slice)
+        "_cs_cpes"            (.Params.cpes | default slice)
+        "_cs_cves"            $cves -}}
+{{-   $items = $items | append $item -}}
+{{- end -}}
+{{- $feedURL := (.OutputFormats.Get "jsonfeed").Permalink -}}
+{{- $feed := dict
+      "version"        "https://jsonfeed.org/version/1.1"
+      "title"          (printf "%s - %s" .Site.Title (.Title | default "All briefs"))
+      "home_page_url"  .Site.Home.Permalink
+      "feed_url"       $feedURL
+      "description"    (or .Description .Site.Params.description)
+      "icon"           ("apple-touch-icon.png" | absURL)
+      "favicon"        ("favicon-32x32.png" | absURL)
+      "language"       .Language.Lang
+      "items"          $items -}}
+{{- if $paginator.HasNext -}}
+{{-   $feed = merge $feed (dict "next_url" ($paginator.Next.URL | absURL)) -}}
+{{- end -}}
+{{- $feed | jsonify | safeJS -}}

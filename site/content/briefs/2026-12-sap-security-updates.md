@@ -1,0 +1,367 @@
+---
+brief_id: brief-2026-12-sap-security-updates
+event_id: brief-2026-12-sap-security-updates
+revision: 5
+activity_at: "2026-12-08T08:29:27Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-08T04:02:16Z"
+    checksum: sha256:4e953cf26eed04f20d7aca54a493d6fcc9f5818a8a42a2e8cd4c84f7bacdc54d
+    summary: added CVE-2026-135833 +4
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-135833
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-66769
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-89109
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-89123
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-89132
+  - revision: 3
+    at: "2026-12-08T04:05:15Z"
+    checksum: sha256:a441f41e3e14787214493de8082e83f46a2aad8f22d9fc3d14c1fe232705e999
+    summary: added CVE-2026-135833 +4
+    changed_fields:
+      - content
+      - cves
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-135833
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-66769
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-89109
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-89123
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-89132
+  - revision: 4
+    at: "2026-12-08T08:09:03Z"
+    checksum: sha256:9219d561b64e36a4be61be5484b4aa9e2a4a23b9f4a483d6b1c63b8008b3029a
+    summary: added CVE-2026-120164
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-120164
+  - revision: 5
+    at: "2026-12-08T08:29:27Z"
+    checksum: sha256:430082d7d88cc981b72d2831f41ef5c70fdc5c4503688d38ace9ed519b538b6d
+    summary: added CVE-2026-120164
+    changed_fields:
+      - content
+      - cves
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-120164
+title: SAP Security Updates - December 2026
+slug: 2026-12-sap-security-updates
+description: Roundup of SAP security advisories published in December 2026.
+date: "2026-12-08T03:58:13Z"
+lastmod: "2026-12-08T08:08:37Z"
+type: threat
+types:
+  - threat
+severities:
+  - high
+exploitation_evidence:
+  status: unknown
+tags:
+  - roundup
+vendors:
+  - SAP
+cve_verification:
+  CVE-2026-66769:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T04:01:12.736693194Z
+  CVE-2026-89109:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T04:01:14.697300122Z
+  CVE-2026-89123:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-08T04:01:16.035730108Z
+  CVE-2026-89132:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T04:01:18.158009498Z
+  CVE-2026-109792:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T04:01:01.115279405Z
+  CVE-2026-120161:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T03:58:15.416233561Z
+  CVE-2026-120162:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T04:01:04.369743888Z
+  CVE-2026-120164:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T08:08:37.377729095Z
+  CVE-2026-120166:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T03:58:16.027957459Z
+  CVE-2026-120171:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T03:58:17.42280067Z
+  CVE-2026-120172:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T03:58:18.864333739Z
+  CVE-2026-120174:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T04:01:06.23703367Z
+  CVE-2026-120179:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T04:01:08.58142748Z
+  CVE-2026-135833:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-08T04:01:10.956816831Z
+cves:
+  - id: CVE-2026-120161
+    product: Web Dispatcher
+    cvss: 9
+    kev_status: "false"
+  - id: CVE-2026-120166
+    product: SAP Cloud SDK for JavaScript
+    cvss: 9.6
+    kev_status: "false"
+  - id: CVE-2026-120171
+    product: Commerce Cloud
+    cvss: 10
+    kev_status: "false"
+  - id: CVE-2026-120172
+    product: HANA
+    cvss: 9.1
+    kev_status: "false"
+  - id: CVE-2026-109792
+    product: NetWeaver Application Server for ABAP
+    cvss: 7.5
+    kev_status: "false"
+  - id: CVE-2026-120162
+    product: SAP Gateway
+    cvss: 7.5
+    kev_status: "false"
+  - id: CVE-2026-120174
+    product: Extended Passport
+    cvss: 7.5
+    kev_status: "false"
+  - id: CVE-2026-120179
+    product: NetWeaver
+    cvss: 7.5
+    kev_status: "false"
+  - id: CVE-2026-135833
+    product: NetWeaver Application Server ABAP
+    cvss: 7.4
+    kev_status: "false"
+  - id: CVE-2026-66769
+    product: CommonCryptoLib
+    cvss: 7.5
+    kev_status: "false"
+  - id: CVE-2026-89109
+    product: NetWeaver Application Server ABAP
+    cvss: 8.1
+    kev_status: "false"
+  - id: CVE-2026-89123
+    product: NetWeaver Application Server for ABAP
+    kev_status: "false"
+  - id: CVE-2026-89132
+    product: SNC
+    cvss: 7.5
+    kev_status: "false"
+  - id: CVE-2026-120164
+    product: Kyma
+    cvss: 10
+    kev_status: "false"
+references:
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-120164
+updates:
+  - at: "2026-12-08T04:01:12Z"
+    level: L2
+    summary: added CVE-2026-66769 +3
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-66769
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-89109
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-89123
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-89132
+  - at: "2026-12-08T08:08:37Z"
+    level: L2
+    summary: added CVE-2026-120164
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-120164
+---
+
+## Overview
+
+This roundup covers 14 SAP security vulnerabilities. CVSS base scores range from 7.4 to 10.0. None are reported as actively exploited at the time of release. The issues affect Commerce Cloud, CommonCryptoLib, Extended Passport, HANA, Kyma, NetWeaver, NetWeaver Application Server ABAP, NetWeaver Application Server for ABAP, SAP Cloud SDK for JavaScript, SAP Gateway, SNC, Web Dispatcher.
+
+## Summary
+
+| CVE | Product | Severity | CVSS | EPSS | KEV | Source |
+|-----|---------|----------|------|------|-----|--------|
+| [CVE-2026-120161](#cve-2026-120161) | Web Dispatcher | Critical | 9.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120161) (authoritative) |
+| [CVE-2026-120166](#cve-2026-120166) | SAP Cloud SDK for JavaScript | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120166) (authoritative) |
+| [CVE-2026-120171](#cve-2026-120171) | Commerce Cloud | Critical | 10.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120171) (authoritative) |
+| [CVE-2026-120172](#cve-2026-120172) | HANA | Critical | 9.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120172) (authoritative) |
+| [CVE-2026-109792](#cve-2026-109792) | NetWeaver Application Server for ABAP | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109792) (authoritative) |
+| [CVE-2026-120162](#cve-2026-120162) | SAP Gateway | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120162) (authoritative) |
+| [CVE-2026-120174](#cve-2026-120174) | Extended Passport | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120174) (authoritative) |
+| [CVE-2026-120179](#cve-2026-120179) | NetWeaver | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120179) (authoritative) |
+| [CVE-2026-135833](#cve-2026-135833) | NetWeaver Application Server ABAP | High | 7.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135833) (authoritative) |
+| [CVE-2026-66769](#cve-2026-66769) | CommonCryptoLib | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66769) (authoritative) |
+| [CVE-2026-89109](#cve-2026-89109) | NetWeaver Application Server ABAP | High | 8.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89109) (authoritative) |
+| [CVE-2026-89123](#cve-2026-89123) | NetWeaver Application Server for ABAP |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89123) (authoritative) |
+| [CVE-2026-89132](#cve-2026-89132) | SNC | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89132) (authoritative) |
+| [CVE-2026-120164](#cve-2026-120164) | Kyma | Critical | 10.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120164) (authoritative) |
+
+
+## By product
+
+- **NetWeaver Application Server ABAP**: [CVE-2026-135833](#cve-2026-135833), [CVE-2026-89109](#cve-2026-89109)
+- **NetWeaver Application Server for ABAP**: [CVE-2026-109792](#cve-2026-109792), [CVE-2026-89123](#cve-2026-89123)
+
+## Recommendation
+
+Review affected products and apply SAP's December 2026 security updates.
+
+## CVE-2026-120161
+
+SAP Web Dispatcher is vulnerable to a memory corruption flaw within its Extended Passport Protocol (EPP) processing library. An unauthenticated remote attacker can trigger this vulnerability by sending a crafted network request with a malformed EPP header under specific, undocumented configuration conditions, potentially leading to a denial-of-service or remote code execution scenario.
+
+Affected products:
+- Web Dispatcher
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-120161
+
+## CVE-2026-120166
+
+The SAP Cloud SDK for JavaScript OpenAPI Generator is vulnerable to code injection because the 'operation.pathPattern' value is not properly escaped before being interpolated into generated JavaScript code. An attacker can supply a crafted OpenAPI specification to achieve arbitrary JavaScript execution, which can lead to OS command injection, credential theft, and unauthorized file access.
+
+Affected products:
+- SAP Cloud SDK for JavaScript
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-120166
+
+## CVE-2026-120171
+
+SAP Commerce Cloud contains a configuration vulnerability that allows unauthenticated, remote attackers to access internal components. Successful exploitation enables unauthorized operations and content modification, posing a critical risk to the confidentiality, integrity, and availability of the application.
+
+Affected products:
+- Commerce Cloud
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-120171
+
+## CVE-2026-120172
+
+SAP HANA contains a vulnerability due to a logical error in memory management. An unauthenticated remote attacker can exploit this via a crafted network request to the SQL port, triggering memory corruption that results in an indexserver crash and potential disclosure of up to 256 bytes of data from the network receive buffer.
+
+Affected products:
+- HANA
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-120172
+
+## CVE-2026-109792
+
+SAP NetWeaver Application Server for ABAP contains a vulnerability in an underlying cryptographic library due to insufficient input validation. An unauthenticated remote attacker can exploit this by sending a specially crafted request that triggers an arithmetic error, leading to the termination of the work process and resulting in a denial-of-service (DoS) condition.
+
+Affected products:
+- NetWeaver Application Server for ABAP
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-109792
+
+## CVE-2026-120162
+
+SAP Gateway is vulnerable to an information disclosure flaw due to improper memory initialization. An unauthenticated remote attacker can send a crafted request to the SAP Gateway, causing it to return sensitive memory contents in the response, leading to a significant impact on data confidentiality.
+
+Affected products:
+- SAP Gateway
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-120162
+
+## CVE-2026-120174
+
+A vulnerability in the SAP Extended Passport library allows an unauthenticated remote attacker to cause a denial-of-service condition by sending specially crafted requests. Successful exploitation causes the affected process to crash; repeated requests can sustain this impact, affecting system availability without compromising confidentiality or integrity.
+
+Affected products:
+- Extended Passport
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-120174
+
+## CVE-2026-120179
+
+SAP NetWeaver Message Server contains an authentication bypass vulnerability that allows unauthenticated attackers to retrieve sensitive information via specific, unprotected functionality. The impact is limited to information disclosure (confidentiality), with no impact on system integrity or availability.
+
+Affected products:
+- NetWeaver
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-120179
+
+## CVE-2026-135833
+
+SAP NetWeaver Application Server ABAP contains an authorization vulnerability within its CCMS Monitoring component. An attacker with low-privileged access can transmit crafted requests to invoke restricted monitoring functions, potentially impacting the confidentiality, integrity, and availability of the application.
+
+Affected products:
+- NetWeaver Application Server ABAP
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-135833
+
+## CVE-2026-66769
+
+SAP CommonCryptoLib fails to properly validate input during cryptographic handshake requests, allowing an unauthenticated attacker to trigger an out-of-bounds write. This vulnerability leads to application crashes, which can be leveraged repeatedly to cause a denial-of-service (availability impact).
+
+Affected products:
+- CommonCryptoLib
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-66769
+
+## CVE-2026-89109
+
+SAP NetWeaver Application Server ABAP and ABAP Platform contain an authorization bypass vulnerability that allows authenticated, low-privileged attackers to inject arbitrary content into cached responses. This flaw leads to stored cross-user content manipulation, impacting the integrity and availability of information delivered to other users on the system.
+
+Affected products:
+- NetWeaver Application Server ABAP
+- ABAP Platform
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-89109
+
+## CVE-2026-89123
+
+SAP NetWeaver Application Server for ABAP contains a vulnerability where insufficient input validation in an underlying cryptographic library allows an unauthenticated attacker to trigger an arithmetic error. This error causes the affected work process to terminate, leading to a denial-of-service condition when exploited repeatedly.
+
+Affected products:
+- NetWeaver Application Server for ABAP
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-89123
+
+## CVE-2026-89132
+
+SAP SNC fails to properly validate incoming requests, allowing an unauthenticated remote attacker to trigger a crash via a specially crafted request. This vulnerability leads to a denial-of-service condition affecting the availability of the component.
+
+Affected products:
+- SNC
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-89132
+
+## CVE-2026-120164
+
+SAP Kyma API Gateway contains an authorization bypass vulnerability caused by improper enforcement of rules when routing configurations overlap. An unauthenticated attacker can exploit this via crafted requests to access protected backend functionality, leading to unauthorized data read or modification capabilities.
+
+Affected products:
+- Kyma
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-120164

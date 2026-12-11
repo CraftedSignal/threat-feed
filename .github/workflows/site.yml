@@ -1,0 +1,596 @@
+# Build and deploy the public threat-feed site (Hugo + Pagefind) to
+# Cloud Run at feed.craftedsignal.io (the Pages history remains archived).
+#
+# ti-bot writes one brief per commit, so deploying on every content push would
+# create a backlog of identical full-site builds. Its final commit updates the
+# rolling STIX compatibility alias, which triggers one deployment for the
+# completed batch. Site code and configuration changes deploy immediately.
+# The schedule remains a fallback and workflow_dispatch an operator escape
+# hatch. Pull requests still build the full site as a check.
+name: Site Deploy
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      # Human-maintained site code, configuration, and non-feed content.
+      - "site/assets/**"
+      - "site/layouts/**"
+      - "site/data/**"
+      - "site/content/**"
+      - "!site/content/briefs/**"
+      - "site/content/briefs/_index.md"
+      - "site/static/**"
+      # Keep generated feed assets on the existing completed-batch trigger.
+      - "!site/static/stix/**"
+      - "!site/static/briefs/**"
+      - "site/hugo.toml"
+      - "site/Makefile"
+      - "site/package.json"
+      - "site/package-lock.json"
+      - "site/postcss.config.cjs"
+      - "site/tailwind.config.js"
+      - "site/scripts/**"
+      - "site/tools/hugo/**"
+      - ".github/workflows/site.yml"
+      - ".github/scripts/install-hugo.sh"
+      - ".github/scripts/install-feedcheck.py"
+      - ".github/scripts/check_taxonomy_links.py"
+      - ".github/scripts/validate-and-index.sh"
+      - ".github/tooling/feedcheck.json"
+      # Final commit in a successful ti-bot publication sequence.
+      - "site/static/stix.json"
+  schedule:
+    # Offset from the top of the hour to avoid GitHub Actions' busiest cron window.
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+  pull_request:
+    branches: ["main"]
+    # Required validation must report a result on every PR, including docs.
+
+permissions:
+  contents: read
+
+# Keep at most one production build and one build per PR. Production publishes
+# must finish once started; newer snapshots can replace the pending run. PR
+# builds remain cancelable when a newer commit supersedes them.
+concurrency:
+  group: "site-${{ github.event_name == 'pull_request' && github.event.pull_request.number || 'production' }}"
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+defaults:
+  run:
+    working-directory: site
+
+jobs:
+  changes:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    permissions:
+      actions: read
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      site_changed: ${{ steps.diff.outputs.site_changed }}
+      previous_sha: ${{ steps.previous.outputs.sha }}
+      previous_comparable: ${{ steps.previous.outputs.comparable }}
+    steps:
+      - name: Find previous successful production run
+        id: previous
+        working-directory: .
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          previous_sha="$(
+            gh api -X GET \
+              "repos/${GITHUB_REPOSITORY}/actions/workflows/site.yml/runs" \
+              -f branch=main \
+              -f status=success \
+              -f per_page=100 \
+              --jq '.workflow_runs[] | select(.event == "schedule" or .event == "workflow_dispatch" or .event == "push") | .head_sha' \
+              | sed -n '1p'
+          )"
+          comparable=false
+          if [ -n "$previous_sha" ] && [[ ! "$previous_sha" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "Ignoring malformed previous production SHA"
+          elif [ -n "$previous_sha" ]; then
+            comparison="$(gh api -X GET \
+              "repos/${GITHUB_REPOSITORY}/compare/${previous_sha}...${GITHUB_SHA}" \
+              --jq '.status' 2>/dev/null || true)"
+            if [ "$comparison" = "ahead" ] || [ "$comparison" = "identical" ]; then
+              comparable=true
+            else
+              echo "Previous production commit is not a verified ancestor"
+            fi
+          fi
+          echo "sha=$previous_sha" >> "$GITHUB_OUTPUT"
+          echo "comparable=$comparable" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout current deployment tree
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            .github/workflows/site.yml
+          sparse-checkout-cone-mode: false
+
+      - name: Fetch previous production commit
+        if: steps.previous.outputs.sha != ''
+        working-directory: .
+        env:
+          PREVIOUS_SHA: ${{ steps.previous.outputs.sha }}
+        run: |
+          if [[ "$PREVIOUS_SHA" =~ ^[0-9a-f]{40}$ ]]; then
+            git fetch --no-tags --depth=1 origin "$PREVIOUS_SHA" || true
+          fi
+
+      - name: Check for undeployed site changes
+        id: diff
+        working-directory: .
+        env:
+          PREVIOUS_SHA: ${{ steps.previous.outputs.sha }}
+          PREVIOUS_COMPARABLE: ${{ steps.previous.outputs.comparable }}
+          CURRENT_SHA: ${{ github.sha }}
+        run: |
+          # Manual runs are explicitly asking for a fresh deployment even if
+          # the selected commit was deployed already.
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+            echo "site_changed=true" >> "$GITHUB_OUTPUT"
+          elif [ -z "$PREVIOUS_SHA" ]; then
+            echo "No previous production run found; building defensively"
+            echo "site_changed=true" >> "$GITHUB_OUTPUT"
+          elif ! git cat-file -e "${PREVIOUS_SHA}^{commit}"; then
+            echo "Previous production commit is unavailable; building defensively"
+            echo "site_changed=true" >> "$GITHUB_OUTPUT"
+          elif [ "$PREVIOUS_COMPARABLE" != "true" ]; then
+            echo "Previous production commit is not an ancestor; building defensively"
+            echo "site_changed=true" >> "$GITHUB_OUTPUT"
+          elif git diff --quiet "$PREVIOUS_SHA" "$CURRENT_SHA" -- \
+            site/ .github/workflows/site.yml \
+            .github/scripts/install-hugo.sh .github/scripts/install-feedcheck.py \
+            .github/scripts/check_taxonomy_links.py .github/scripts/validate-and-index.sh \
+            .github/tooling/feedcheck.json; then
+            echo "No undeployed site changes"
+            echo "site_changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "Undeployed site changes found"
+            echo "site_changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  validate:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          # Keep ancestry for append-only comparisons without downloading
+          # every historical generated feed and STIX blob.
+          filter: blob:none
+
+      # The public validator contains only previously public feed code.
+      # Its immutable URL, source revision and digest are committed together.
+      - name: Materialize public STIX for untrusted PR validation
+        working-directory: .
+        run: python3 .github/scripts/materialize-stix.py --public-only
+
+      - name: Install pinned public feed validator
+        working-directory: .
+        run: |
+          python3 .github/scripts/install-feedcheck.py --output "$RUNNER_TEMP/feedcheck"
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+
+      - name: Validate changed public artifacts
+        shell: bash
+        working-directory: .
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          CURRENT_SHA: ${{ github.sha }}
+        run: |
+          base="$BASE_SHA"
+          if [ -z "$base" ] || ! git cat-file -e "${base}^{commit}" || ! git merge-base --is-ancestor "$base" "$CURRENT_SHA"; then
+            base="$(git rev-parse --verify "${CURRENT_SHA}^" 2>/dev/null || git hash-object -t tree /dev/null)"
+          fi
+
+          diff_file="$(mktemp)"
+          trap 'rm -f "$diff_file"' EXIT
+          git diff --find-renames --name-status -z --diff-filter=AMRD "$base" "$CURRENT_SHA" -- \
+            'site/content/briefs/*.md' ':(exclude)site/content/briefs/_index.md' \
+            'site/static/stix.json' 'site/static/stix/**' > "$diff_file"
+
+          changed=()
+          previous_args=()
+          stix_changed=false
+          index_present=false
+          while IFS= read -r -d '' status; do
+            IFS= read -r -d '' path
+            if [[ "$status" == D* ]]; then
+              if [[ "$path" == site/static/stix.json || "$path" == site/static/stix/* ]]; then
+                stix_changed=true
+              fi
+              continue
+            fi
+            if [[ "$status" == R* ]]; then
+              previous="$path"
+              IFS= read -r -d '' path
+              previous_args+=(--previous-path "$path=$previous")
+            fi
+            changed+=("$path")
+            if [[ "$path" == site/static/stix.json || "$path" == site/static/stix/* ]]; then
+              stix_changed=true
+            fi
+            if [[ "$path" == site/static/stix/index.json ]]; then
+              index_present=true
+            fi
+          done < "$diff_file"
+
+          # The index is the parity authority. Validate it and every immutable
+          # release it references whenever any STIX artifact changes; stable
+          # aliases are also checked structurally through the changed list.
+          if $stix_changed && ! $index_present; then
+            changed+=("site/static/stix/index.json")
+          fi
+
+          if [ "${#changed[@]}" -eq 0 ]; then
+            echo "No changed public brief or STIX artifacts"
+          else
+            if git cat-file -e "${base}^{commit}" 2>/dev/null; then
+              feedcheck --base-ref "$base" "${previous_args[@]}" "${changed[@]}"
+            else
+              feedcheck "${changed[@]}"
+            fi
+          fi
+
+      - name: Install pinned Hugo
+        working-directory: .
+        run: |
+          .github/scripts/install-hugo.sh "$RUNNER_TEMP/hugo"
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          # Hugo 0.161+ invokes `node --permission` to sandbox the
+          # postcss subprocess. The flag only landed unprefixed in
+          # Node 24 — earlier majors only recognise the experimental
+          # form and the build dies with `bad option: --permission`.
+          node-version: '24'
+
+      - name: Install dependencies
+        run: npm ci || npm install
+
+      - name: Copy fonts
+        run: make fonts
+
+      - name: Build site
+        run: hugo --minify --gc
+
+      - name: Test site behavior, compiled CSS and sitemap sharding
+        run: npm test
+
+      - name: Shard generated sitemap
+        run: python3 scripts/shard_sitemap.py public
+
+      - name: Stage current STIX releases
+        run: npm run stage-stix
+
+      - name: Validate generated sitemap and build Pagefind index
+        working-directory: .
+        run: .github/scripts/validate-and-index.sh
+
+  build:
+    needs: changes
+    if: github.ref == 'refs/heads/main' && needs.changes.outputs.site_changed == 'true'
+    permissions:
+      contents: read
+      id-token: write
+    runs-on: ubuntu-latest
+    # Hugo + Pagefind on the full feed normally runs in 2-4 minutes. Fail fast
+    # on a stuck worker so a later scheduled snapshot can take over.
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          # The build needs full commit ancestry, while only current-tree
+          # blobs are needed to render and publish the site.
+          filter: blob:none
+
+      # The public validator contains only previously public feed code.
+      # Its immutable URL, source revision and digest are committed together.
+      - name: Authenticate private STIX reader
+        id: stix-objects
+        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
+        with:
+          workload_identity_provider: projects/589210153874/locations/global/workloadIdentityPools/threat-feed-build/providers/github-main
+          service_account: threat-feed-site-publisher@craftedsignal-prod.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/devstorage.read_only
+          create_credentials_file: false
+
+      - name: Materialize private STIX objects
+        working-directory: .
+        env:
+          FEED_OBJECT_ACCESS_TOKEN: ${{ steps.stix-objects.outputs.access_token }}
+        run: python3 .github/scripts/materialize-stix.py
+
+      - name: Install pinned public feed validator
+        working-directory: .
+        run: |
+          python3 .github/scripts/install-feedcheck.py --output "$RUNNER_TEMP/feedcheck"
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+
+      - name: Validate changed public artifacts
+        shell: bash
+        working-directory: .
+        env:
+          BASE_SHA: ${{ needs.changes.outputs.previous_sha }}
+          CURRENT_SHA: ${{ github.sha }}
+        run: |
+          base="$BASE_SHA"
+          if [ -z "$base" ] || ! git cat-file -e "${base}^{commit}" || ! git merge-base --is-ancestor "$base" "$CURRENT_SHA"; then
+            base="$(git rev-parse --verify "${CURRENT_SHA}^" 2>/dev/null || git hash-object -t tree /dev/null)"
+          fi
+
+          diff_file="$(mktemp)"
+          trap 'rm -f "$diff_file"' EXIT
+          git diff --find-renames --name-status -z --diff-filter=AMRD "$base" "$CURRENT_SHA" -- \
+            'site/content/briefs/*.md' ':(exclude)site/content/briefs/_index.md' \
+            'site/static/stix.json' 'site/static/stix/**' > "$diff_file"
+
+          changed=()
+          previous_args=()
+          stix_changed=false
+          index_present=false
+          while IFS= read -r -d '' status; do
+            IFS= read -r -d '' path
+            if [[ "$status" == D* ]]; then
+              if [[ "$path" == site/static/stix.json || "$path" == site/static/stix/* ]]; then
+                stix_changed=true
+              fi
+              continue
+            fi
+            if [[ "$status" == R* ]]; then
+              previous="$path"
+              IFS= read -r -d '' path
+              previous_args+=(--previous-path "$path=$previous")
+            fi
+            changed+=("$path")
+            if [[ "$path" == site/static/stix.json || "$path" == site/static/stix/* ]]; then
+              stix_changed=true
+            fi
+            if [[ "$path" == site/static/stix/index.json ]]; then
+              index_present=true
+            fi
+          done < "$diff_file"
+
+          if $stix_changed && ! $index_present; then
+            changed+=("site/static/stix/index.json")
+          fi
+
+          if [ "${#changed[@]}" -eq 0 ]; then
+            echo "No changed public brief or STIX artifacts"
+          else
+            if git cat-file -e "${base}^{commit}" 2>/dev/null; then
+              feedcheck --base-ref "$base" "${previous_args[@]}" "${changed[@]}"
+            else
+              feedcheck "${changed[@]}"
+            fi
+          fi
+
+      - name: Install pinned Hugo
+        working-directory: .
+        run: |
+          .github/scripts/install-hugo.sh "$RUNNER_TEMP/hugo"
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+
+      - name: Install dependencies
+        run: npm ci || npm install
+
+      - name: Copy fonts
+        run: make fonts
+
+      - name: Build site
+        run: hugo --minify --gc
+
+      - name: Test site behavior, compiled CSS and sitemap sharding
+        run: npm test
+
+      - name: Shard generated sitemap
+        run: python3 scripts/shard_sitemap.py public
+
+      - name: Stage current STIX releases
+        run: npm run stage-stix
+
+      - name: Validate generated sitemap and build Pagefind index
+        working-directory: .
+        # Both independent gates must succeed before the artifact is uploaded.
+        run: .github/scripts/validate-and-index.sh
+
+      - name: Package immutable static site
+        working-directory: .
+        run: |
+          python3 .github/scripts/site-inventory.py site/public --output "$RUNNER_TEMP/site-inventory.json"
+          tar -czf "$RUNNER_TEMP/site-cloud-run-context.tar.gz" .dockerignore site/tools/cloud-run site/public
+          (cd "$RUNNER_TEMP" && sha256sum site-cloud-run-context.tar.gz > site-context.sha256)
+
+      - name: Upload static site snapshot
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: static-site
+          path: |
+            ${{ runner.temp }}/site-cloud-run-context.tar.gz
+            ${{ runner.temp }}/site-inventory.json
+            ${{ runner.temp }}/site-context.sha256
+          compression-level: 0
+          retention-days: 1
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main' && needs.build.result == 'success'
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      id-token: write
+    runs-on: ubuntu-latest
+    environment:
+      name: production
+      url: https://feed.craftedsignal.io
+    defaults:
+      run:
+        working-directory: .
+    steps:
+      - name: Download verified static site snapshot
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
+        with:
+          name: static-site
+          path: ${{ runner.temp }}/site-build
+
+      - name: Authenticate scoped site publisher
+        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
+        with:
+          workload_identity_provider: projects/589210153874/locations/global/workloadIdentityPools/threat-feed-build/providers/github-main
+          service_account: threat-feed-site-publisher@craftedsignal-prod.iam.gserviceaccount.com
+
+      - name: Set up gcloud
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db
+
+      - name: Install pinned image vulnerability scanner
+        uses: aquasecurity/setup-trivy@a0e5e8d8f5936915ac0292775f38a64d6fabe7a7
+        with:
+          version: v0.77.0
+          cache: false
+
+      - name: Publish immutable snapshot and deploy image
+        env:
+          COMMIT_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/site-build"
+          sha256sum --check site-context.sha256
+          snapshot_sha="$(sha256sum site-cloud-run-context.tar.gz | cut -d ' ' -f 1)"
+          snapshot="gs://craftedsignal-prod-threat-feed-bundles/site-snapshots/$COMMIT_SHA/$snapshot_sha"
+          gcloud storage cp --if-generation-match=0 site-cloud-run-context.tar.gz "$snapshot/site.tar.gz"
+          gcloud storage cp --if-generation-match=0 site-inventory.json "$snapshot/site-inventory.json"
+          mkdir "$RUNNER_TEMP/site-context"
+          tar -xzf site-cloud-run-context.tar.gz -C "$RUNNER_TEMP/site-context"
+          image="europe-west1-docker.pkg.dev/craftedsignal-prod/feed-site/feed-site:$COMMIT_SHA"
+          gcloud auth configure-docker europe-west1-docker.pkg.dev --quiet
+          docker build --platform linux/amd64 -f "$RUNNER_TEMP/site-context/site/tools/cloud-run/Dockerfile" -t "$image" "$RUNNER_TEMP/site-context"
+          trivy image --scanners vuln --severity HIGH,CRITICAL --ignore-unfixed --exit-code 1 "$image"
+          docker push "$image"
+          digest="$(gcloud artifacts docker images describe "$image" --format='value(image_summary.digest)')"
+          [[ "$digest" =~ ^sha256:[0-9a-f]{64}$ ]]
+          suffix="r${COMMIT_SHA:0:12}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          revision="feed-site-prod-$suffix"
+          gcloud run services update feed-site-prod --project craftedsignal-prod --region europe-west1 --image "$image@$digest" --revision-suffix "$suffix" --async --quiet
+          # Service-scoped IAM grants get/update; avoid operations.get polling.
+          for attempt in $(seq 1 90); do
+            service="$(gcloud run services describe feed-site-prod --project craftedsignal-prod --region europe-west1 --format=json)"
+            if python3 -c 'import json,sys; s=json.load(sys.stdin).get("status",{}); ready=s.get("latestReadyRevisionName")==sys.argv[1] and any(c.get("type")=="Ready" and c.get("status")=="True" for c in s.get("conditions",[])); sys.exit(0 if ready else 1)' "$revision" <<< "$service"; then
+              echo "Verified ready revision: $revision"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "Cloud Run did not make the expected revision ready within the bounded wait" >&2
+          exit 1
+
+  notify-subscribers:
+    # Notify only after the matching batch is live. The diff starts at the
+    # previous successful production deployment, so a failed/cancelled batch
+    # is retried by the next successful run without losing new briefs.
+    needs: [changes, deploy]
+    if: github.ref == 'refs/heads/main' && needs.deploy.result == 'success'
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: .
+    steps:
+      - name: Checkout current notification inputs
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            .github/scripts/build-dispatch-payload.py
+            site/content/briefs
+          sparse-checkout-cone-mode: false
+
+      - name: Fetch previous production commit
+        if: needs.changes.outputs.previous_sha != ''
+        env:
+          PREVIOUS_SHA: ${{ needs.changes.outputs.previous_sha }}
+        run: |
+          if [[ "$PREVIOUS_SHA" =~ ^[0-9a-f]{40}$ ]]; then
+            git fetch --no-tags --depth=1 origin "$PREVIOUS_SHA" || true
+          fi
+
+      - name: Find new briefs in this deployment batch
+        id: briefs
+        env:
+          PREVIOUS_SHA: ${{ needs.changes.outputs.previous_sha }}
+          PREVIOUS_COMPARABLE: ${{ needs.changes.outputs.previous_comparable }}
+          CURRENT_SHA: ${{ github.sha }}
+        run: |
+          : > /tmp/changed.txt
+
+          if [ -z "$PREVIOUS_SHA" ]; then
+            echo "No previous production deployment found; skipping subscriber backfill"
+          elif ! git cat-file -e "${PREVIOUS_SHA}^{commit}"; then
+            echo "Previous deployment commit is unavailable; skipping subscriber backfill"
+          elif [ "$PREVIOUS_COMPARABLE" != "true" ]; then
+            echo "Previous deployment is not an ancestor of this deployment; skipping subscriber backfill"
+          else
+            # Only newly added briefs generate new-brief notifications. Brief
+            # modifications use ti-bot's separately deduplicated update path.
+            git diff --name-only --diff-filter=A \
+              "$PREVIOUS_SHA" "$CURRENT_SHA" -- \
+              'site/content/briefs/*.md' > /tmp/changed.txt
+          fi
+
+          count="$(wc -l < /tmp/changed.txt | tr -d ' ')"
+          echo "count=$count" >> "$GITHUB_OUTPUT"
+          echo "Newly-added brief files in deployed batch: $count"
+
+      - name: Set up Python
+        if: steps.briefs.outputs.count != '0'
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.x'
+
+      - name: Install PyYAML
+        if: steps.briefs.outputs.count != '0'
+        run: pip install pyyaml
+
+      - name: Build dispatch payload
+        if: steps.briefs.outputs.count != '0'
+        run: |
+          python3 .github/scripts/build-dispatch-payload.py \
+            < /tmp/changed.txt > /tmp/payload.json
+          jq '.briefs | length' /tmp/payload.json
+
+      - name: POST /dispatch
+        if: steps.briefs.outputs.count != '0' && startsWith(env.NOTIFIER_URL, 'http') && env.NOTIFIER_DISPATCH_TOKEN != ''
+        env:
+          NOTIFIER_URL: ${{ secrets.NOTIFIER_URL }}
+          NOTIFIER_DISPATCH_TOKEN: ${{ secrets.NOTIFIER_DISPATCH_TOKEN }}
+        run: |
+          echo "Notifier URL configured (${#NOTIFIER_URL} chars)"
+          curl -fsS --max-time 60 \
+            --request POST \
+            --url "${NOTIFIER_URL%/}/dispatch" \
+            --header "Authorization: Bearer $NOTIFIER_DISPATCH_TOKEN" \
+            --header "Content-Type: application/json" \
+            --data @/tmp/payload.json

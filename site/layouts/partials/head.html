@@ -1,0 +1,77 @@
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<!-- Pre-paint theme: applies the stored theme before first render so the page
+     never flashes the wrong palette. External (not inline) so the CSP can drop
+     script-src 'unsafe-inline'; loaded synchronously so it runs before paint. -->
+{{ $theme := resources.Get "js/theme.js" | js.Build (dict "minify" true "target" "es2020") | fingerprint }}
+<script src="{{ $theme.RelPermalink }}" integrity="{{ $theme.Data.Integrity }}" crossorigin="anonymous"></script>
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#070b12">
+<link rel="preload" href="/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/space-grotesk-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+{{ $title := .Site.Title }}
+{{ $description := .Site.Params.description }}
+{{ $pageTitle := "" }}
+{{ if and .Title (not .IsHome) }}
+  {{ $pageTitle = printf "%s – %s" .Title .Site.Title }}
+{{ else }}
+  {{ $pageTitle = printf "%s – %s" .Site.Title (.Site.Params.tagline | default "Threat intelligence feed") }}
+{{ end }}
+{{ if and .Params.description (not .IsHome) }}
+  {{ $description = .Params.description }}
+{{ end }}
+<title>{{ $pageTitle }}</title>
+<meta name="title" content="{{ $pageTitle }}">
+<meta name="description" content="{{ $description }}">
+<meta name="keywords" content="threat intelligence, threat feed, MITRE ATT&CK, CVE, IOC, SOC, IR, detection engineering, sigma, SIEM">
+
+<link rel="canonical" href="{{ .Permalink }}">
+
+<!-- Feed autodiscovery. Only advertise canonical syndication formats. -->
+{{ range .AlternativeOutputFormats -}}
+{{- if and .Permalink (or (eq .MediaType.Type "application/rss+xml") (eq .MediaType.Type "application/feed+json")) }}
+<link rel="alternate" type="{{ .MediaType.Type }}" href="{{ .Permalink | safeURL }}" title="{{ $.Site.Title }}">
+{{- end }}
+{{ end -}}
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:title" content="{{ $pageTitle }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:site_name" content="{{ .Site.Title }}">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ $pageTitle }}">
+<meta name="twitter:description" content="{{ $description }}">
+
+<!-- Security headers.
+     'unsafe-inline' is required:
+       - style-src: chart bars use inline style="height: …%" / "opacity: …".
+       - script-src: pre-paint theme script in <head> avoids the FOUC.
+     Pagefind's runtime fetches sit under 'self'. -->
+{{/* frame-ancestors is ignored when CSP is delivered via <meta>;
+     Cloudflare's response headers carry it at the HTTP layer.
+     Allow Google's reCAPTCHA Enterprise + the notifier API (subscribe form). */}}
+{{ $csp := printf "default-src 'none'; script-src 'self' 'wasm-unsafe-eval' https://www.google.com https://www.gstatic.com https://www.recaptcha.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.gstatic.com; font-src 'self'; connect-src 'self' %s https://www.google.com https://www.recaptcha.net; frame-src https://www.google.com https://www.recaptcha.net; form-action 'none'; base-uri 'self'" .Site.Params.notifierURL }}
+{{ if hugo.IsServer }}
+  {{ $csp = printf "default-src 'none'; script-src 'self' 'wasm-unsafe-eval' https://www.google.com https://www.gstatic.com https://www.recaptcha.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.gstatic.com; font-src 'self'; connect-src 'self' ws://localhost:1313 ws://localhost:8765 %s https://www.google.com https://www.recaptcha.net; frame-src https://www.google.com https://www.recaptcha.net; form-action 'none'; base-uri 'self'" .Site.Params.notifierURL }}
+{{ end }}
+<meta http-equiv="Content-Security-Policy" content="{{ $csp }}">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="index, follow">
+
+<!-- Pagefind UI styles load FIRST so our main.css can override them.
+     onerror detaches the tag silently if the index isn't built yet. -->
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+<script src="/pagefind/pagefind-ui.js" defer></script>
+
+{{ $css := resources.Get "css/main.css" | css.PostCSS | minify | fingerprint "sha384" }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}" crossorigin="anonymous" />

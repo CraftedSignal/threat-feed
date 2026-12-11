@@ -1,0 +1,681 @@
+@import "tailwindcss" source(none);
+@config "./tailwind.config.js";
+@plugin "@tailwindcss/typography";
+
+/* Keep source detection deterministic when Hugo invokes PostCSS. */
+@source "./layouts";
+@source "./content";
+@source "./assets/js";
+
+/* Severity utilities are assembled dynamically by Hugo templates. */
+@source inline("{bg-,text-,group-hover:text-}sev-{critical,high,medium,low,rumour}");
+
+/* ---------------------------------------------------------------------- */
+/* Theme tokens. Exposed as CSS variables so Tailwind utilities (rgb(var))
+   resolve based on the active theme. Light is default; .dark on <html>
+   switches to the dark palette. */
+/* ---------------------------------------------------------------------- */
+
+:root {
+  /* Light theme - calm, professional, high contrast for long reading sessions. */
+  --color-base:     247 249 252;   /* #f7f9fc page background */
+  --color-panel:    255 255 255;   /* card/panel surface */
+  --color-panel-2:  241 245 249;   /* subtle alt panel */
+  --color-stroke:   209 218 232;   /* hairlines / borders */
+  --color-accent:    37  99 235;   /* #2563eb primary blue */
+  --color-accent2:   13 148 136;   /* teal */
+  --color-muted:     71  85 105;   /* secondary text */
+  --color-text:      15  23  42;   /* primary text */
+
+  /* Severity scale - tuned for light backgrounds */
+  --color-sev-critical: 220  38  38;  /* red-600 */
+  --color-sev-high:     234  88  12;  /* orange-600 */
+  --color-sev-medium:   202 138   4;  /* yellow-600 */
+  --color-sev-low:       22 163  74;  /* green-600 */
+  --color-sev-rumour:   100 116 139;  /* slate-500 - unconfirmed/low-confidence */
+
+  --shadow-soft: 0 8px 24px rgba(15, 23, 42, 0.06);
+  color-scheme: light;
+}
+
+.dark {
+  /* Dark theme - mirrors craftedsignal.io palette. */
+  --color-base:       7  11  18;    /* #070b12 */
+  --color-panel:     14  20  33;    /* #0e1421 */
+  --color-panel-2:   18  26  43;
+  --color-stroke:    38  50  72;
+  --color-accent:    61 142 212;    /* #3d8ed4 */
+  --color-accent2:  126 208 192;    /* #7ed0c0 */
+  --color-muted:    155 170 192;
+  --color-text:     228 234 245;
+
+  /* Severity - slightly brighter on dark */
+  --color-sev-critical: 248 113 113;  /* red-400 */
+  --color-sev-high:     251 146  60;  /* orange-400 */
+  --color-sev-medium:   250 204  21;  /* yellow-400 */
+  --color-sev-low:       74 222 128;  /* green-400 */
+  --color-sev-rumour:   148 163 184;  /* slate-400 - unconfirmed/low-confidence */
+
+  --shadow-soft: 0 20px 60px rgba(0, 0, 0, 0.28);
+  color-scheme: dark;
+}
+
+/* Pre-paint: the inline script in <head> sets data-theme-loaded on <html>
+   before the first paint. We only enable transitions afterwards so the
+   initial render doesn't flash. */
+html[data-theme-loaded] body,
+html[data-theme-loaded] *::before,
+html[data-theme-loaded] *::after {
+  transition:
+    background-color 200ms ease,
+    border-color 200ms ease,
+    color 200ms ease;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Fonts */
+/* ---------------------------------------------------------------------- */
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/inter-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/inter-latin-500-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/inter-latin-600-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/inter-latin-700-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/space-grotesk-latin-500-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/space-grotesk-latin-600-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/space-grotesk-latin-700-normal.woff2') format('woff2');
+}
+
+/* ---------------------------------------------------------------------- */
+/* Base */
+/* ---------------------------------------------------------------------- */
+
+/* Month anchors: JS sets --scroll-offset to the combined sticky header +
+   filter bar height at runtime so jump links land in the right spot. */
+[data-month-section] {
+  scroll-margin-top: var(--scroll-offset, 160px);
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: rgb(var(--color-base));
+  color: rgb(var(--color-text));
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(61, 142, 212, 0.05), transparent 25%),
+    radial-gradient(circle at 80% 10%, rgba(126, 208, 192, 0.05), transparent 22%);
+}
+
+.dark body {
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(90, 176, 255, 0.08), transparent 25%),
+    radial-gradient(circle at 80% 10%, rgba(126, 208, 192, 0.08), transparent 22%);
+}
+
+/* Styled scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(var(--color-muted) / 0.25) transparent;
+}
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-track { background: transparent; }
+*::-webkit-scrollbar-thumb {
+  background: rgb(var(--color-muted) / 0.25);
+  border-radius: 4px;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--color-muted) / 0.4);
+}
+
+/* Selection */
+::selection {
+  background: rgb(var(--color-accent) / 0.25);
+}
+
+/* ---------------------------------------------------------------------- */
+/* Severity badges */
+/* ---------------------------------------------------------------------- */
+
+.sev-badge {
+  @apply inline-flex items-center gap-1 px-2 py-0.5 rounded text-xs font-mono font-semibold uppercase tracking-wide;
+}
+.sev-critical { background: rgb(var(--color-sev-critical) / 0.12); color: rgb(var(--color-sev-critical)); }
+.sev-high     { background: rgb(var(--color-sev-high)     / 0.12); color: rgb(var(--color-sev-high)); }
+.sev-medium   { background: rgb(var(--color-sev-medium)   / 0.12); color: rgb(var(--color-sev-medium)); }
+.sev-low      { background: rgb(var(--color-sev-low)      / 0.12); color: rgb(var(--color-sev-low)); }
+.sev-rumour   { background: rgb(var(--color-sev-rumour)   / 0.12); color: rgb(var(--color-sev-rumour)); }
+/* Informational rule severity reuses the rumour palette - slate, deliberately
+   muted so it doesn't compete with critical/high. The badge text itself is
+   shortened to "INFO" in templates. */
+.sev-informational { background: rgb(var(--color-sev-rumour) / 0.12); color: rgb(var(--color-sev-rumour)); }
+
+/* ---------------------------------------------------------------------- */
+/* Brief sidebar */
+/* ---------------------------------------------------------------------- */
+
+.brief-sidebar-toggle {
+  @apply ml-auto flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-stroke bg-panel/70 text-muted hover:text-accent hover:border-accent/40 transition;
+}
+
+.brief-sidebar-toggle svg {
+  transition: transform 160ms ease;
+}
+
+[data-brief-layout][data-sidebar-collapsed="true"] [data-brief-sidebar-toggle-icon] {
+  transform: rotate(180deg);
+}
+
+[data-brief-layout][data-sidebar-collapsed="true"] [data-brief-sidebar-content] {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  [data-brief-layout][data-sidebar-collapsed="true"] {
+    grid-template-columns: minmax(0, 1fr) 2.5rem;
+  }
+
+  [data-brief-layout][data-sidebar-collapsed="true"] > [data-brief-main] {
+    grid-column: 1 / span 1;
+  }
+
+  [data-brief-layout][data-sidebar-collapsed="true"] > [data-brief-sidebar] {
+    grid-column: 2 / span 1;
+    justify-self: end;
+    max-height: none;
+    overflow: visible;
+    width: 2.5rem;
+  }
+}
+
+/* Type badge - orthogonal to severity. Describes WHAT the brief is. */
+.type-badge {
+  @apply inline-flex items-center gap-1 px-2 py-0.5 rounded text-xs font-mono font-semibold uppercase tracking-wide;
+}
+.type-threat   { background: rgb(var(--color-sev-critical) / 0.10); color: rgb(var(--color-sev-critical)); }
+.type-coverage { background: rgb(var(--color-accent)       / 0.10); color: rgb(var(--color-accent)); }
+.type-advisory { background: rgb(var(--color-sev-medium)   / 0.10); color: rgb(var(--color-sev-medium)); }
+.type-rumour   { background: rgb(var(--color-sev-rumour)   / 0.10); color: rgb(var(--color-sev-rumour)); }
+
+/* Exploited-in-wild - distinct from severity; outlined "warning" pill. */
+.exploited-badge {
+  @apply inline-flex items-center gap-1 px-2 py-0.5 rounded text-xs font-mono font-semibold uppercase tracking-wide;
+  background: rgb(var(--color-sev-critical) / 0.08);
+  color: rgb(var(--color-sev-critical));
+  border: 1px solid rgb(var(--color-sev-critical) / 0.4);
+}
+.exploited-badge::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgb(var(--color-sev-critical));
+  box-shadow: 0 0 0 0 rgb(var(--color-sev-critical) / 0.6);
+  animation: exploited-pulse 2s infinite;
+}
+@keyframes exploited-pulse {
+  0%   { box-shadow: 0 0 0 0 rgb(var(--color-sev-critical) / 0.5); }
+  70%  { box-shadow: 0 0 0 6px rgb(var(--color-sev-critical) / 0); }
+  100% { box-shadow: 0 0 0 0 rgb(var(--color-sev-critical) / 0); }
+}
+
+/* PoC available - orange, static (no pulse), distinct from active exploitation */
+.poc-badge {
+  @apply inline-flex items-center gap-1 px-2 py-0.5 rounded text-xs font-mono font-semibold uppercase tracking-wide;
+  background: rgb(var(--color-sev-high) / 0.10);
+  color: rgb(var(--color-sev-high));
+  border: 1px solid rgb(var(--color-sev-high) / 0.35);
+}
+
+/* Briefs newer than the visitor's last seen timestamp. The timestamp-side
+   "new" pill carries the label; this just gives the row a quiet visual edge. */
+.brief-card[data-brief-unseen="true"] {
+  border-color: rgb(var(--color-accent) / 0.45);
+  background:
+    linear-gradient(90deg, rgb(var(--color-accent) / 0.08), transparent 18%),
+    rgb(var(--color-panel) / 0.78);
+  box-shadow: inset 3px 0 0 rgb(var(--color-accent) / 0.65);
+}
+
+/* ---------------------------------------------------------------------- */
+/* Theme toggle - show only the icon matching the stored mode */
+/* ---------------------------------------------------------------------- */
+
+.theme-toggle .theme-icon-auto,
+.theme-toggle .theme-icon-light,
+.theme-toggle .theme-icon-dark { display: none; }
+
+.theme-toggle[data-theme-state="auto"]  .theme-icon-auto  { display: inline; }
+.theme-toggle[data-theme-state="light"] .theme-icon-light { display: inline; }
+.theme-toggle[data-theme-state="dark"]  .theme-icon-dark  { display: inline; }
+
+/* ---------------------------------------------------------------------- */
+/* Pagefind UI overrides - match site theme */
+/* ---------------------------------------------------------------------- */
+
+:root,
+.pagefind-ui {
+  --pagefind-ui-scale: 0.85;
+  --pagefind-ui-primary: rgb(var(--color-accent));
+  --pagefind-ui-text: rgb(var(--color-text));
+  --pagefind-ui-background: rgb(var(--color-panel));
+  --pagefind-ui-border: rgb(var(--color-stroke));
+  --pagefind-ui-tag: rgb(var(--color-panel-2));
+  --pagefind-ui-border-width: 1px;
+  --pagefind-ui-border-radius: 12px;
+  --pagefind-ui-image-border-radius: 8px;
+  --pagefind-ui-image-box-ratio: 3 / 2;
+  --pagefind-ui-font: 'Inter', system-ui, sans-serif;
+}
+
+/* Force the input + result tiles to pick up our theme - Pagefind's defaults
+   sometimes win on specificity. */
+.pagefind-ui form .pagefind-ui__search-input {
+  background: rgb(var(--color-panel-2));
+  color: rgb(var(--color-text));
+  border-color: rgb(var(--color-stroke));
+}
+.pagefind-ui form .pagefind-ui__search-input::placeholder {
+  color: rgb(var(--color-muted));
+}
+.pagefind-ui .pagefind-ui__search-clear,
+.pagefind-ui .pagefind-ui__button {
+  color: rgb(var(--color-muted));
+}
+.pagefind-ui .pagefind-ui__result {
+  border-color: rgb(var(--color-stroke));
+}
+.pagefind-ui .pagefind-ui__result-title a {
+  color: rgb(var(--color-text));
+}
+.pagefind-ui .pagefind-ui__result-title a:hover {
+  color: rgb(var(--color-accent));
+}
+.pagefind-ui .pagefind-ui__result-excerpt {
+  color: rgb(var(--color-muted));
+}
+.pagefind-ui mark {
+  background: rgb(var(--color-accent) / 0.2);
+  color: inherit;
+}
+
+/* Tighten the Pagefind layout. Defaults inflate the input row, leave a
+   wide gutter between filters and results, and pad each result tile
+   heavily. Compact the spacing so the search panel feels in line with
+   the rest of the cards on the site. */
+.pagefind-ui {
+  --pagefind-ui-result-spacing: 0.5rem;
+}
+.search-panel {
+  background: transparent;
+}
+.pagefind-ui__form {
+  margin-bottom: 0.75rem !important;
+  padding-bottom: 0 !important;
+}
+.pagefind-ui__search-input {
+  /* Both sides need padding for icons Pagefind renders inside the
+     input box: the magnifying-glass on the left, the (now-hidden)
+     clear button on the right. Without 2.5rem on each side the typed
+     query slides under the icons. */
+  padding: 0.5rem 2.5rem !important;
+  font-size: 0.95rem !important;
+  border-width: 1px !important;
+  box-shadow: none !important;
+}
+.pagefind-ui__search-input:focus {
+  border-color: rgb(var(--color-accent)) !important;
+  box-shadow: 0 0 0 1px rgb(var(--color-accent) / 0.18) !important;
+}
+/* Hide the trailing clear (×) button - the input clears on its own
+   when you backspace, the dedicated control was just visual noise. */
+.pagefind-ui__search-clear {
+  display: none !important;
+}
+.pagefind-ui__drawer {
+  gap: 0.5rem !important;
+  /* Single column - the filter panel below is hidden, give all
+     horizontal space to the results column. */
+  grid-template-columns: 1fr !important;
+}
+/* Hide the filter sidebar entirely - duplicates the chrome (severity /
+   actor / product nav already lives in the header) and just narrowed
+   the result column. */
+.pagefind-ui__filter-panel,
+.pagefind-ui__filter-block {
+  display: none !important;
+}
+.pagefind-ui__results-area {
+  padding-top: 0 !important;
+}
+.pagefind-ui__result {
+  padding: 0.5rem 0.25rem !important;
+  margin-bottom: 0 !important;
+}
+.pagefind-ui__result + .pagefind-ui__result {
+  border-top: 1px solid rgb(var(--color-stroke));
+}
+.pagefind-ui__result-title {
+  font-size: 0.95rem !important;
+  margin-bottom: 0.15rem !important;
+  line-height: 1.25 !important;
+}
+.pagefind-ui__result-excerpt {
+  font-size: 0.825rem !important;
+  margin: 0 !important;
+  line-height: 1.4 !important;
+}
+.pagefind-ui__result-thumb,
+.pagefind-ui__result-image {
+  display: none !important; /* showImages:false already, belt-and-suspenders */
+}
+.pagefind-ui__result-inner {
+  margin: 0 !important;
+}
+.pagefind-ui__result-nested {
+  padding: 0.25rem 0 0.25rem 0.75rem !important;
+  margin-top: 0.25rem !important;
+  border-left: 2px solid rgb(var(--color-stroke));
+}
+.pagefind-ui__filter-panel {
+  padding: 0 !important;
+}
+.pagefind-ui__message,
+.pagefind-ui__results-area > p {
+  font-size: 0.85rem !important;
+  margin: 0.5rem 0 !important;
+  color: rgb(var(--color-muted));
+}
+
+/* ---------------------------------------------------------------------- */
+/* Activity strip                                                          */
+/* ---------------------------------------------------------------------- */
+
+.activity-chart {
+  position: relative;
+  height: 11rem;
+  margin-top: 0.25rem;
+  background:
+    linear-gradient(to top, rgb(var(--color-stroke) / 0.24) 1px, transparent 1px) 0 100% / 100% 33.34%,
+    linear-gradient(to top, rgb(var(--color-stroke) / 0.12) 1px, transparent 1px) 0 100% / 100% 16.67%;
+}
+
+.activity-chart-bars {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.activity-chart-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.activity-line {
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.activity-line-crits {
+  stroke: rgb(var(--color-sev-critical));
+}
+
+.activity-line-vulns {
+  stroke: rgb(var(--color-sev-medium));
+  stroke-width: 1.5;
+  stroke-dasharray: 3 3;
+  opacity: 0.85;
+}
+
+.activity-spark-bar {
+  display: block;
+  flex: 1 1 0;
+  min-width: 2px;
+  border-radius: 999px 999px 2px 2px;
+  transform-origin: bottom;
+}
+
+.activity-spark-bar:hover {
+  opacity: 1;
+  transform: scaleY(1.02);
+}
+
+.activity-spark-briefs {
+  background: linear-gradient(to top, rgb(var(--color-accent) / 0.5), rgb(var(--color-accent2) / 0.6));
+  opacity: 0.78;
+}
+
+/* Bar heights as classes (bucketed to 5%) instead of an inline style="height",
+   so the page CSP can drop style-src 'unsafe-inline'. See chart-strip.html. */
+.activity-spark-bar.h5   { height: 5%; }
+.activity-spark-bar.h10  { height: 10%; }
+.activity-spark-bar.h15  { height: 15%; }
+.activity-spark-bar.h20  { height: 20%; }
+.activity-spark-bar.h25  { height: 25%; }
+.activity-spark-bar.h30  { height: 30%; }
+.activity-spark-bar.h35  { height: 35%; }
+.activity-spark-bar.h40  { height: 40%; }
+.activity-spark-bar.h45  { height: 45%; }
+.activity-spark-bar.h50  { height: 50%; }
+.activity-spark-bar.h55  { height: 55%; }
+.activity-spark-bar.h60  { height: 60%; }
+.activity-spark-bar.h65  { height: 65%; }
+.activity-spark-bar.h70  { height: 70%; }
+.activity-spark-bar.h75  { height: 75%; }
+.activity-spark-bar.h80  { height: 80%; }
+.activity-spark-bar.h85  { height: 85%; }
+.activity-spark-bar.h90  { height: 90%; }
+.activity-spark-bar.h95  { height: 95%; }
+.activity-spark-bar.h100 { height: 100%; }
+
+/* Addressable brief filters keep pointer and keyboard targets usable at the
+   compact density of the feed. Menus inherit the same minimum target size. */
+.brief-filter-controls button,
+.brief-filter-page {
+  min-height: 44px;
+}
+
+.brief-filter-page {
+  display: inline-flex;
+  align-items: center;
+  padding-inline: 0.875rem;
+  border: 1px solid rgb(var(--color-stroke));
+  border-radius: 0.5rem;
+  color: rgb(var(--color-muted));
+  transition: color 150ms ease, border-color 150ms ease, background-color 150ms ease;
+}
+
+.brief-filter-page:hover {
+  color: rgb(var(--color-text));
+  border-color: rgb(var(--color-accent) / 0.4);
+}
+
+.brief-filter-controls :focus-visible,
+.brief-filter-page:focus-visible {
+  outline: 2px solid rgb(var(--color-accent));
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brief-filter-controls *,
+  .brief-filter-page,
+  .brief-card {
+    scroll-behavior: auto;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.brief-triage-label {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.6875rem;
+  line-height: 1rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgb(var(--color-muted));
+}
+
+.brief-revision-history > summary {
+  min-height: 44px;
+}
+
+.brief-revision-history > summary:focus-visible {
+  outline: 2px solid rgb(var(--color-accent));
+  outline-offset: 2px;
+}
+
+/* Legend/line color swatches (were inline style="background: …"). */
+.chart-swatch-accent   { background: rgb(var(--color-accent)); }
+.chart-swatch-medium   { background: rgb(var(--color-sev-medium)); }
+.chart-swatch-critical { background: rgb(var(--color-sev-critical)); }
+
+/* ---------------------------------------------------------------------- */
+/* Prose - Hugo's rendered Markdown */
+/* ---------------------------------------------------------------------- */
+
+.prose-feed {
+  @apply prose max-w-none;
+  --tw-prose-body:        rgb(var(--color-text));
+  --tw-prose-headings:    rgb(var(--color-text));
+  --tw-prose-links:       rgb(var(--color-accent));
+  --tw-prose-bold:        rgb(var(--color-text));
+  --tw-prose-bullets:     rgb(var(--color-muted));
+  --tw-prose-quotes:      rgb(var(--color-muted));
+  --tw-prose-code:        rgb(var(--color-accent));
+  --tw-prose-pre-code:    rgb(var(--color-text));
+  --tw-prose-pre-bg:      rgb(var(--color-panel-2));
+  --tw-prose-hr:          rgb(var(--color-stroke));
+  --tw-prose-th-borders:  rgb(var(--color-stroke));
+  --tw-prose-td-borders:  rgb(var(--color-stroke));
+}
+
+/* Inline code - suppress Tailwind Typography backtick pseudo-content and
+   style like the platform: accent text on panel-2 background. */
+.prose-feed :not(pre) > code::before,
+.prose-feed :not(pre) > code::after {
+  content: none;
+}
+.prose-feed :not(pre) > code {
+  color: rgb(var(--color-accent));
+  background: rgb(var(--color-panel-2));
+  padding: 0.15em 0.4em;
+  border-radius: 0.25rem;
+  font-size: 0.875em;
+  border: 1px solid rgb(var(--color-stroke));
+}
+
+/* ---------------------------------------------------------------------- */
+/* Chroma syntax highlighting                                              */
+/* Background/text are handled by --tw-prose-pre-bg / --tw-prose-pre-code */
+/* so we omit the .chroma wrapper color/background-color here.             */
+/* ---------------------------------------------------------------------- */
+
+/* Light (github) */
+.chroma .lnlinks { outline:none;text-decoration:none;color:inherit }
+.chroma .lntd    { vertical-align:top;padding:0;margin:0;border:0 }
+.chroma .lntable { border-spacing:0;padding:0;margin:0;border:0 }
+.chroma .hl      { background-color:#dedede }
+.chroma .lnt     { white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f }
+.chroma .ln      { white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f7f7f }
+.chroma .line    { display:flex }
+.chroma .k,.chroma .kc,.chroma .kd,.chroma .kn,.chroma .kp,.chroma .kr,.chroma .kt { color:#cf222e }
+.chroma .na,.chroma .nc,.chroma .nx { color:#1f2328 }
+.chroma .no,.chroma .nd,.chroma .nt { color:#0550ae }
+.chroma .ni      { color:#6639ba }
+.chroma .nl      { color:#900;font-weight:bold }
+.chroma .nn      { color:#24292e }
+.chroma .nb,.chroma .nf,.chroma .fm { color:#6639ba }
+.chroma .bp      { color:#6a737d }
+.chroma .nv,.chroma .vc,.chroma .vg,.chroma .vi,.chroma .vm { color:#953800 }
+.chroma .s,.chroma .sa,.chroma .sb,.chroma .sc,.chroma .dl,.chroma .sd,
+.chroma .s2,.chroma .se,.chroma .sh,.chroma .si,.chroma .sx,.chroma .s1 { color:#0a3069 }
+.chroma .sr      { color:#0a3069 }
+.chroma .ss      { color:#032f62 }
+.chroma .m,.chroma .mb,.chroma .mf,.chroma .mh,.chroma .mi,.chroma .il,.chroma .mo { color:#0550ae }
+.chroma .o,.chroma .ow { color:#0550ae }
+.chroma .p       { color:#1f2328 }
+.chroma .c,.chroma .ch,.chroma .cm,.chroma .c1,.chroma .cs,.chroma .cp,.chroma .cpf { color:#57606a }
+.chroma .gd      { color:#82071e;background-color:#ffebe9 }
+.chroma .ge      { color:#1f2328 }
+.chroma .gi      { color:#116329;background-color:#dafbe1 }
+.chroma .gl      { text-decoration:underline }
+.chroma .err     { color:#f6f8fa;background-color:#82071e }
+
+/* Dark (nord) */
+.dark .chroma .hl  { background-color:#424853 }
+.dark .chroma .lnt,.dark .chroma .ln { color:#6c6f74 }
+.dark .chroma .k,.dark .chroma .kc,.dark .chroma .kd,.dark .chroma .kn,
+.dark .chroma .kr,.dark .chroma .kt { color:#81a1c1;font-weight:bold }
+.dark .chroma .kp  { color:#81a1c1 }
+.dark .chroma .na,.dark .chroma .nc,.dark .chroma .no,.dark .chroma .nl,
+.dark .chroma .nn,.dark .chroma .py { color:#8fbcbb }
+.dark .chroma .nd,.dark .chroma .ni { color:#d08770 }
+.dark .chroma .ne  { color:#bf616a }
+.dark .chroma .nt,.dark .chroma .nb,.dark .chroma .bp { color:#81a1c1 }
+.dark .chroma .nf,.dark .chroma .fm { color:#88c0d0 }
+.dark .chroma .s,.dark .chroma .sa,.dark .chroma .sb,.dark .chroma .sc,
+.dark .chroma .dl,.dark .chroma .sh,.dark .chroma .si,.dark .chroma .sx,
+.dark .chroma .s1,.dark .chroma .ss,.dark .chroma .s2 { color:#a3be8c }
+.dark .chroma .sd  { color:#616e87 }
+.dark .chroma .se,.dark .chroma .sr { color:#ebcb8b }
+.dark .chroma .m,.dark .chroma .mb,.dark .chroma .mf,.dark .chroma .mh,
+.dark .chroma .mi,.dark .chroma .il,.dark .chroma .mo { color:#b48ead }
+.dark .chroma .o,.dark .chroma .ow { color:#81a1c1 }
+.dark .chroma .p   { color:#eceff4 }
+.dark .chroma .c,.dark .chroma .ch,.dark .chroma .cm,.dark .chroma .c1,
+.dark .chroma .cs  { color:#616e87;font-style:italic }
+.dark .chroma .cp,.dark .chroma .cpf { color:#5e81ac;font-style:italic }
+.dark .chroma .gd  { color:#bf616a }
+.dark .chroma .ge  { font-style:italic }
+.dark .chroma .gr,.dark .chroma .gt { color:#bf616a }
+.dark .chroma .gh,.dark .chroma .gu { color:#88c0d0;font-weight:bold }
+.dark .chroma .gi  { color:#a3be8c }
+.dark .chroma .gp  { color:#4c566a;font-weight:bold }
+.dark .chroma .gs  { font-weight:bold }
+.dark .chroma .err { color:#bf616a }

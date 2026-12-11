@@ -1,0 +1,82 @@
+---
+title: Azure Service Principal Sign-In Followed by Arc Cluster Credential Access
+slug: 2024-01-02-azure-arc-credential-access
+description: Detects a service principal authenticating to Microsoft Entra ID and then listing credentials for an Azure Arc-connected Kubernetes cluster within a short time window, indicating potential unauthorized access to Kubernetes clusters via stolen service principal secrets.
+date: "2026-03-17T15:06:47Z"
+type: advisory
+types:
+  - advisory
+severities:
+  - medium
+tags:
+  - azure
+  - azure-arc
+  - credential-access
+  - initial-access
+mitre_ttps:
+  - tactic_id: TA0006
+    tactic_name: Credential Access
+    technique_id: T1552
+    technique_name: Unsecured Credentials
+  - tactic_id: TA0001
+    tactic_name: Initial Access
+    technique_id: T1078
+    technique_name: Valid Accounts
+references:
+  - https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/cluster-connect
+  - https://learn.microsoft.com/en-us/cli/azure/connectedk8s#az-connectedk8s-proxy
+  - https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-ins
+  - https://www.ibm.com/think/x-force/identifying-abusing-azure-arc-for-hybrid-escalation-persistence
+  - https://www.microsoft.com/en-us/security/blog/2025/08/27/storm-0501s-evolving-techniques-lead-to-cloud-based-ransomware/
+rules:
+  - title: Azure Service Principal Sign-In and Arc Credential Access
+    description: Detects a service principal authenticating to Azure and then listing credentials for an Azure Arc-connected Kubernetes cluster.
+    platform: sigma
+    severity: medium
+    tactics:
+      - credential_access
+      - initial_access
+    techniques:
+      - T1078.004
+      - T1552.007
+    data_sources:
+      - activitylogs
+      - azure
+  - title: Suspicious Azure Arc Credential Listing
+    description: Detects access to Azure Arc cluster credentials by a service principal outside of normal business hours or from unexpected locations.
+    platform: sigma
+    severity: medium
+    tactics:
+      - credential_access
+    techniques:
+      - T1552.007
+    data_sources:
+      - activitylogs
+      - azure
+rules_count: 2
+---
+
+This detection rule identifies a specific attack chain targeting Azure Arc-connected Kubernetes clusters. The attack begins with a service principal authenticating to Microsoft Entra ID and immediately requesting credentials for an Azure Arc-connected Kubernetes cluster. This `listClusterUserCredential` action retrieves tokens enabling `kubectl` access via the Arc Cluster Connect proxy. This behavior is indicative of adversaries using stolen service principal secrets to gain unauthorized access and establish a proxy tunnel into Kubernetes environments. The rule prioritizes external service principal authentications (excluding managed identities) followed by Arc cluster credential access, particularly when sign-in origins are from unexpected locations or Autonomous System Numbers (ASNs). This activity was observed in attacks documented by IBM X-Force and Microsoft, as referenced below.
+
+## Attack Chain
+
+1.  The attacker compromises or obtains valid credentials for an Azure Service Principal.
+2.  The attacker authenticates to Microsoft Entra ID using the compromised service principal credentials, generating a ServicePrincipalSignInLogs event in Azure.
+3.  The attacker attempts to list cluster user credentials for a connected Kubernetes cluster using the compromised service principal. This generates an Azure Activity Log event: `MICROSOFT.KUBERNETES/CONNECTEDCLUSTERS/LISTCLUSTERUSERCREDENTIAL/ACTION`.
+4.  If successful, the `listClusterUserCredential` action provides the attacker with tokens to access the Kubernetes cluster through the Arc Cluster Connect proxy.
+5.  The attacker uses the acquired credentials to interact with the Kubernetes cluster via `kubectl` proxied through Azure Arc.
+6.  The attacker performs reconnaissance within the Kubernetes cluster to identify valuable targets.
+7.  The attacker attempts to create, read, update, or delete (CRUD) sensitive Kubernetes resources, such as secrets or configmaps.
+8.  The attacker may attempt to escalate privileges within the cluster or pivot to other resources within the Azure environment.
+
+## Impact
+
+Compromise of service principal credentials and subsequent access to Azure Arc-connected Kubernetes clusters can lead to significant data breaches, service disruption, and unauthorized resource access. Successful exploitation allows attackers to gain control over Kubernetes clusters, potentially leading to lateral movement within the environment, exfiltration of sensitive data, and deployment of malicious workloads. The number of victims and specific sectors targeted vary based on the attacker's objectives and the compromised environment.
+
+## Recommendation
+
+*   Deploy the provided Sigma rule to your SIEM to detect the described attack chain, tuning the `maxspan` value based on observed authentication patterns and network latency.
+*   Investigate any alerts generated by the Sigma rule, focusing on unexpected sign-in locations or ASNs for the service principal (refer to the investigation fields in the rule definition).
+*   Implement regular rotation of service principal credentials and enforce multi-factor authentication where possible (refer to Microsoft Entra ID documentation).
+*   Review and restrict Azure role assignments for service principals on Arc-connected clusters to minimize potential impact from compromised credentials (refer to Azure RBAC documentation).
+*   Enable logging for Azure sign-in logs and activity logs to ensure the data sources are available for the detection rule (refer to Azure Monitor documentation).

@@ -1,0 +1,366 @@
+"""Static-site workflow contracts migrated from internal/workflowconfig Go tests.
+
+Tests read the actual repository workflow files; no tooling-repository fixtures.
+"""
+from pathlib import Path
+from fnmatch import fnmatchcase
+import json
+import os
+import subprocess
+import tempfile
+import unittest
+import yaml
+
+ROOT = Path(__file__).resolve().parents[2]
+
+
+def workflow(name):
+    return yaml.safe_load((ROOT / '.github' / 'workflows' / name).read_text())
+
+
+def triggers(value):
+    # PyYAML's YAML 1.1 resolver treats the Actions key `on` as boolean true.
+    return value.get('on', value.get(True, {}))
+
+
+def steps(job):
+    return job['steps']
+
+
+def action(job, name):
+    return next(s for s in steps(job) if name in s.get('uses', ''))
+
+
+class SiteWorkflowContracts(unittest.TestCase):
+    def setUp(self):
+        self.site = workflow('site.yml')
+        self.jobs = self.site['jobs']
+
+    def test_batches_production_and_keeps_manual_pr_gates(self):
+        event = triggers(self.site)
+        self.assertEqual(event['push']['branches'], ['main'])
+        paths = event['push']['paths']
+        # GitHub evaluates ordered negative patterns and allows a later
+        # positive pattern to re-include a path.
+        def starts_deploy(path):
+            matched = False
+            for pattern in paths:
+                negative = pattern.startswith('!')
+                if fnmatchcase(path, pattern[1:] if negative else pattern):
+                    matched = not negative
+            return matched
+
+        for path in ['site/layouts/briefs/list.html', 'site/assets/js/app.js',
+                     'site/data/actor_aliases.yml', 'site/hugo.toml',
+                     'site/content/about.md', 'site/content/briefs/_index.md',
+                     'site/static/fonts/inter.woff2', 'site/static/favicon.svg',
+                     'site/package-lock.json', 'site/Makefile', 'site/tools/hugo/Dockerfile',
+                     'site/scripts/stage-current-stix-releases.mjs',
+                     '.github/workflows/site.yml', '.github/scripts/install-hugo.sh',
+                     '.github/scripts/install-feedcheck.py', '.github/scripts/check_taxonomy_links.py',
+                     '.github/scripts/validate-and-index.sh',
+                     '.github/tooling/feedcheck.json', 'site/static/stix.json']:
+            with self.subTest(path=path):
+                self.assertTrue(starts_deploy(path))
+        for path in ['site/content/briefs/new-brief.md',
+                     'site/static/stix/2026-12.json',
+                     'site/static/stix/releases/hash.json',
+                     'site/static/briefs/old-brief/index.html', 'README.md']:
+            with self.subTest(path=path):
+                self.assertFalse(starts_deploy(path))
+        self.assertEqual(event['schedule'], [{'cron': '7,22,37,52 * * * *'}])
+        self.assertIn('workflow_dispatch', event)
+        self.assertEqual(self.site['concurrency']['cancel-in-progress'], "${{ github.event_name == 'pull_request' }}")
+        group = self.site['concurrency']['group']
+        for term in ['pull_request', 'production']:
+            self.assertIn(term, group)
+        # A required check cannot live behind a workflow path filter: GitHub
+        # otherwise leaves documentation-only PRs waiting for an absent check.
+        self.assertNotIn('paths', event['pull_request'])
+        self.assertIn('pull_request', self.jobs['validate']['if'])
+        for name in ['build', 'deploy', 'notify-subscribers']:
+            self.assertIn('refs/heads/main', self.jobs[name]['if'])
+
+    def test_cloud_run_snapshot_and_permissions_are_bounded(self):
+        self.assertEqual(self.site['permissions'], {'contents': 'read'})
+        build, deploy = self.jobs['build'], self.jobs['deploy']
+        self.assertEqual(build['permissions'], {'contents': 'read', 'id-token': 'write'})
+        self.assertEqual(deploy['permissions'], {'contents': 'read', 'id-token': 'write'})
+        self.assertEqual(deploy['timeout-minutes'], 30)
+        upload = action(build, 'actions/upload-artifact')
+        self.assertEqual(upload['with']['retention-days'], 1)
+        self.assertEqual(upload['with']['compression-level'], 0)
+        auth = action(deploy, 'google-github-actions/auth')['with']
+        self.assertEqual(auth['service_account'], 'threat-feed-site-publisher@craftedsignal-prod.iam.gserviceaccount.com')
+        deploy_run = next(s['run'] for s in steps(deploy) if s.get('name') == 'Publish immutable snapshot and deploy image')
+        for required in ['--if-generation-match=0', 'site-snapshots/', 'gcloud run services update feed-site-prod',
+                         '--image "$image@$digest"', '--async', 'gcloud run services describe feed-site-prod',
+                         'latestReadyRevisionName', 'sha256:', 'europe-west1-docker.pkg.dev']:
+            self.assertIn(required, deploy_run)
+        self.assertFalse(any('deploy-pages' in s.get('uses', '') for s in steps(deploy)))
+        action(deploy, 'aquasecurity/setup-trivy')
+        scan = 'trivy image --scanners vuln --severity HIGH,CRITICAL --ignore-unfixed --exit-code 1'
+        self.assertIn(scan, deploy_run)
+        self.assertLess(deploy_run.index(scan), deploy_run.index('docker push'))
+
+
+    def test_stages_only_current_stix_before_pages_upload(self):
+        build = self.jobs['build']
+        stage = next(i for i, s in enumerate(steps(build)) if 'npm run stage-stix' in s.get('run', ''))
+        upload = steps(build).index(action(build, 'actions/upload-artifact'))
+        self.assertLess(stage, upload)
+
+    def test_stix_materialization_keeps_pr_credentials_isolated(self):
+        validate = self.jobs['validate']
+        self.assertFalse(any('google-github-actions/auth' in step.get('uses', '') for step in steps(validate)))
+        public = next(step for step in steps(validate) if step.get('name') == 'Materialize public STIX for untrusted PR validation')
+        self.assertIn('--public-only', public['run'])
+        build = self.jobs['build']
+        auth = action(build, 'google-github-actions/auth')
+        self.assertEqual(auth['with']['service_account'], 'threat-feed-site-publisher@craftedsignal-prod.iam.gserviceaccount.com')
+        materialize = next(i for i, step in enumerate(steps(build)) if step.get('name') == 'Materialize private STIX objects')
+        validation = next(i for i, step in enumerate(steps(build)) if step.get('name') == 'Validate changed public artifacts')
+        self.assertLess(materialize, validation)
+        release = workflow('release.yml')['jobs']['release']
+        archive = next(step for step in steps(release) if step.get('name') == 'Publish immutable public STIX archive')
+        self.assertIn('publish-stix-archive.py', archive['run'])
+        publisher = (ROOT / '.github/scripts/publish-stix-archive.py').read_text()
+        self.assertIn('--latest=false', publisher)
+        self.assertNotIn('--clobber', archive['run'])
+
+    def test_skips_noop_schedules_and_bounds_notification_history(self):
+        changes = self.jobs['changes']
+        for name in ['site_changed', 'previous_sha', 'previous_comparable']:
+            self.assertIn(name, changes['outputs'])
+        for name, paths in [('changes', ['.github/workflows/site.yml']),
+                            ('notify-subscribers', ['.github/scripts/build-dispatch-payload.py', 'site/content/briefs'])]:
+            checkout = action(self.jobs[name], 'actions/checkout')['with']
+            self.assertEqual(checkout['fetch-depth'], 1)
+            for path in paths:
+                self.assertIn(path, checkout['sparse-checkout'])
+        self.assertEqual(self.jobs['build']['needs'], 'changes')
+        self.assertIn("needs.changes.outputs.site_changed == 'true'", self.jobs['build']['if'])
+        self.assertEqual(self.jobs['notify-subscribers']['needs'], ['changes', 'deploy'])
+        comparison = next(s['run'] for s in steps(changes) if s.get('id') == 'diff')
+        for path in ['.github/workflows/site.yml', '.github/scripts/install-hugo.sh',
+                     '.github/scripts/install-feedcheck.py', '.github/scripts/check_taxonomy_links.py',
+                     '.github/scripts/validate-and-index.sh',
+                     '.github/tooling/feedcheck.json']:
+            self.assertIn(path, comparison)
+
+    def test_pinned_hugo_is_shared_and_dependabot_managed(self):
+        config = yaml.safe_load((ROOT / '.github/dependabot.yml').read_text())
+        self.assertIn('/site/tools/hugo', [u['directory'] for u in config['updates']
+                                         if u['package-ecosystem'] == 'docker'])
+        dockerfile = (ROOT / 'site/tools/hugo/Dockerfile').read_text()
+        self.assertRegex(dockerfile, r'(?m)^FROM ghcr\.io/gohugoio/hugo:v\d+\.\d+\.\d+@sha256:[0-9a-f]{64} AS upstream$')
+        self.assertIn('COPY --from=upstream /usr/bin/hugo /hugo', dockerfile)
+        for name in ['validate', 'build']:
+            with self.subTest(job=name):
+                named = {step.get('name'): (i, step) for i, step in enumerate(steps(self.jobs[name]))}
+                index, install = named['Install pinned Hugo']
+                self.assertEqual(install['working-directory'], '.')
+                self.assertIn('.github/scripts/install-hugo.sh "$RUNNER_TEMP/hugo"', install['run'])
+                self.assertIn('"$RUNNER_TEMP" >> "$GITHUB_PATH"', install['run'])
+                build_index, build = named['Build site']
+                self.assertLess(index, build_index)
+                self.assertIn('hugo --minify --gc', build['run'])
+                self.assertFalse(any('actions-hugo' in step.get('uses', '') for step in steps(self.jobs[name])))
+
+    def test_avoids_ineffective_hugo_resource_cache(self):
+        for name in ['validate', 'build']:
+            self.assertFalse(any('actions/cache' in s.get('uses', '') for s in steps(self.jobs[name])))
+
+    def test_strict_history_rename_manifest_and_sitemap_gates(self):
+        for name, base in [('validate', 'github.event.pull_request.base.sha'),
+                           ('build', 'needs.changes.outputs.previous_sha')]:
+            with self.subTest(job=name):
+                job = self.jobs[name]
+                # Only the feed checkout needs ancestry; tooling checkout is bounded.
+                feed_checkout = next(s for s in steps(job) if 'actions/checkout' in s.get('uses', '')
+                                     and s.get('with', {}).get('repository') != 'CraftedSignal/ti-bot')['with']
+                self.assertEqual(feed_checkout['fetch-depth'], 0)
+                self.assertEqual(feed_checkout['filter'], 'blob:none')
+                named = {s['name']: (i, s) for i, s in enumerate(steps(job)) if 'name' in s}
+                validation_index, validation = named['Validate changed public artifacts']
+                self.assertIn(base, validation['env']['BASE_SHA'])
+                self.assertEqual(validation['working-directory'], '.')
+                for required in ['git diff --find-renames --name-status -z --diff-filter=AMRD',
+                                 "read -r -d ''", 'if [[ "$status" == D* ]]; then',
+                                 'stix_changed=true', 'continue', '--previous-path', 'feedcheck --base-ref',
+                                 'site/content/briefs/*.md', ':(exclude)site/content/briefs/_index.md',
+                                 'site/static/stix.json', 'site/static/stix/**',
+                                 'changed+=("site/static/stix/index.json")']:
+                    self.assertIn(required, validation['run'])
+                self.assertNotIn('--legacy', validation['run'])
+                build_index = named['Build site'][0]
+                shard_index, shard = named['Shard generated sitemap']
+                sitemap_index, sitemap = named['Validate generated sitemap and build Pagefind index']
+                self.assertLess(validation_index, build_index)
+                self.assertLess(build_index, shard_index)
+                self.assertLess(shard_index, sitemap_index)
+                self.assertIn('python3 scripts/shard_sitemap.py public', shard['run'])
+                self.assertIn('.github/scripts/validate-and-index.sh', sitemap['run'])
+                helper = (ROOT / '.github/scripts/validate-and-index.sh').read_text()
+                self.assertIn('feedcheck --generated-site site/public', helper)
+                self.assertIn('python3 .github/scripts/check_taxonomy_links.py site/public', helper)
+                self.assertIn("npx pagefind --site public --exclude-selectors '[data-pagefind-ignore], .pagefind-ignore'", helper)
+                self.assertEqual(sitemap['working-directory'], '.')
+
+    def test_tooling_is_public_digest_pinned_without_private_auth_or_source(self):
+        manifest = json.loads((ROOT / '.github/tooling/feedcheck.json').read_text())
+        self.assertRegex(manifest['source_sha'], r'^[0-9a-f]{40}$')
+        self.assertRegex(manifest['sha256'], r'^[0-9a-f]{64}$')
+        self.assertEqual(manifest['platform'], 'linux/amd64')
+        self.assertEqual(manifest['url'], 'https://github.com/CraftedSignal/threat-feed/releases/download/feedcheck-'
+                         + manifest['source_sha'] + '/feedcheck-linux-amd64')
+        self.assertFalse(manifest['build']['cgo_enabled'])
+        self.assertFalse(manifest['build']['buildvcs'])
+        self.assertTrue(manifest['build']['trimpath'])
+        for name in ['validate', 'build']:
+            with self.subTest(job=name):
+                job = self.jobs[name]
+                install = next(s for s in steps(job) if s.get('name') == 'Install pinned public feed validator')
+                self.assertEqual(install['working-directory'], '.')
+                self.assertIn('python3 .github/scripts/install-feedcheck.py', install['run'])
+                self.assertIn('"$RUNNER_TEMP/feedcheck"', install['run'])
+                self.assertIn('"$RUNNER_TEMP" >> "$GITHUB_PATH"', install['run'])
+                self.assertNotIn('secrets.', json.dumps(install))
+                for step in steps(job):
+                    self.assertNotEqual(step.get('with', {}).get('repository'), 'CraftedSignal/ti-bot')
+                    self.assertNotIn('actions/setup-go', step.get('uses', ''))
+                    self.assertNotIn('go run ./cmd/feedcheck', step.get('run', ''))
+
+    def test_changed_artifact_script_preserves_rename_and_feed_cwd(self):
+        # Run the actual workflow shell against real Git history in a standalone
+        # feed checkout. The instrumented binary records exactly what CI invokes.
+        script = next(s['run'] for s in steps(self.jobs['validate'])
+                      if s.get('name') == 'Validate changed public artifacts')
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            def git(*args):
+                return subprocess.check_output(['git', *args], cwd=root, text=True).strip()
+            git('init', '-q')
+            git('config', 'user.email', 'test@example.test')
+            git('config', 'user.name', 'Workflow Test')
+            old = root / 'site/content/briefs/old.md'
+            old.parent.mkdir(parents=True)
+            old.write_text('unchanged brief for exact rename detection\n')
+            git('add', '.')
+            git('commit', '-qm', 'old path')
+            base = git('rev-parse', 'HEAD')
+            new = old.with_name('new.md')
+            old.rename(new)
+            git('add', '-A')
+            git('commit', '-qm', 'rename brief')
+            current = git('rev-parse', 'HEAD')
+            bin_dir = root / 'bin'
+            bin_dir.mkdir()
+            binary = bin_dir / 'feedcheck'
+            binary.write_text('#!/usr/bin/env python3\nimport os,sys,json\n'
+                              'open(os.environ["CAPTURE"],"w").write(json.dumps({"cwd":os.getcwd(),"args":sys.argv[1:]}))\n')
+            binary.chmod(0o755)
+            capture = root / 'capture.json'
+            env = dict(os.environ, BASE_SHA=base, CURRENT_SHA=current, CAPTURE=str(capture),
+                       PATH=str(bin_dir) + os.pathsep + os.environ['PATH'])
+            subprocess.run(['bash', '-euo', 'pipefail', '-c', script], cwd=root, env=env, check=True)
+            called = json.loads(capture.read_text())
+            self.assertEqual(Path(called['cwd']).resolve(), root.resolve())
+            self.assertEqual(called['args'], ['--base-ref', base, '--previous-path',
+                                             'site/content/briefs/new.md=site/content/briefs/old.md',
+                                             'site/content/briefs/new.md'])
+
+    def test_changed_artifact_validation_fails_if_git_diff_fails(self):
+        # A failed diff must never be treated as an empty list of changes.
+        for job in ['validate', 'build']:
+            with self.subTest(job=job), tempfile.TemporaryDirectory() as directory:
+                root = Path(directory)
+                subprocess.run(['git', 'init', '-q'], cwd=root, check=True)
+                subprocess.run(['git', 'config', 'user.email', 'test@example.test'], cwd=root, check=True)
+                subprocess.run(['git', 'config', 'user.name', 'Workflow Test'], cwd=root, check=True)
+                (root / 'file').write_text('test')
+                subprocess.run(['git', 'add', '.'], cwd=root, check=True)
+                subprocess.run(['git', 'commit', '-qm', 'test'], cwd=root, check=True)
+                sha = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=root, text=True).strip()
+                bin_dir = root / 'bin'
+                bin_dir.mkdir()
+                real_git = subprocess.check_output(['which', 'git'], text=True).strip()
+                proxy = bin_dir / 'git'
+                proxy.write_text('#!/bin/bash\nif [[ "$1" == diff ]]; then exit 42; fi\nexec "' + real_git + '" "$@"\n')
+                proxy.chmod(0o755)
+                script = next(s['run'] for s in steps(self.jobs[job])
+                              if s.get('name') == 'Validate changed public artifacts')
+                env = dict(os.environ, BASE_SHA=sha, CURRENT_SHA=sha,
+                           PATH=str(bin_dir) + os.pathsep + os.environ['PATH'])
+                result = subprocess.run(['bash', '-euo', 'pipefail', '-c', script],
+                                        cwd=root, env=env, capture_output=True, text=True)
+                self.assertEqual(result.returncode, 42, result.stdout + result.stderr)
+
+    def test_initial_history_free_commit_validates_without_parent_revision(self):
+        script = next(step['run'] for step in steps(self.jobs['validate'])
+                      if step.get('name') == 'Validate changed public artifacts')
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            def git(*args):
+                return subprocess.check_output(['git', *args], cwd=root, text=True).strip()
+            git('init', '-q')
+            git('config', 'user.email', 'test@example.test')
+            git('config', 'user.name', 'Workflow Test')
+            brief = root/'site/content/briefs/new.md'
+            brief.parent.mkdir(parents=True)
+            brief.write_text('initial public snapshot')
+            git('add', '.')
+            git('commit', '-qm', 'initial snapshot')
+            current = git('rev-parse', 'HEAD')
+            binary = root/'bin/feedcheck'
+            binary.parent.mkdir()
+            binary.write_text('#!/usr/bin/env python3\nimport os,sys,json\nopen(os.environ["CAPTURE"],"w").write(json.dumps(sys.argv[1:]))\n')
+            binary.chmod(0o755)
+            capture = root/'capture.json'
+            env = dict(os.environ, BASE_SHA='', CURRENT_SHA=current, CAPTURE=str(capture),
+                       PATH=str(binary.parent) + os.pathsep + os.environ['PATH'])
+            subprocess.run(['bash', '-euo', 'pipefail', '-c', script], cwd=root, env=env, check=True)
+            self.assertEqual(json.loads(capture.read_text()), ['site/content/briefs/new.md'])
+
+    def test_website_does_not_own_go_source_or_dependencies(self):
+        self.assertFalse((ROOT / 'go.mod').exists())
+        self.assertFalse((ROOT / 'go.sum').exists())
+        for directory in ['cmd', 'internal', 'pkg']:
+            self.assertEqual(list((ROOT / directory).rglob('*.go')), [])
+
+
+class GeneralWorkflowContracts(unittest.TestCase):
+    def test_secret_scanning_uses_bounded_pull_request_history(self):
+        scan = workflow('security.yml')['jobs']['secrets-scan']
+        checkout = action(scan, 'actions/checkout')['with']
+        self.assertIsNotNone(checkout.get('fetch-depth'))
+        self.assertNotEqual(checkout['fetch-depth'], 0)
+        self.assertTrue(any('git fetch --no-tags --depth=1' in s.get('run', '') and 'BASE_SHA' in s.get('run', '') for s in steps(scan)))
+
+    def test_general_ci_gates_prs_without_repeating_on_merge(self):
+        # Go lint moved with Go source; website contract/security checks remain.
+        self.assertFalse((ROOT / '.github/workflows/lint.yml').exists())
+        for name in ['test.yml', 'codeql.yml', 'security.yml']:
+            event = triggers(workflow(name))
+            self.assertNotIn('push', event)
+            self.assertIn('pull_request', event)
+            self.assertIn('workflow_dispatch', event)
+
+    def test_required_checks_emit_on_documentation_only_pull_requests(self):
+        for name in ['test.yml', 'codeql.yml', 'security.yml', 'site.yml']:
+            event = triggers(workflow(name))['pull_request']
+            self.assertNotIn('paths', event, name)
+            self.assertNotIn('paths-ignore', event, name)
+
+    def test_security_analysis_retains_scheduled_static_code_drift_checks(self):
+        for name in ['codeql.yml', 'security.yml']:
+            self.assertTrue(triggers(workflow(name))['schedule'])
+        analysis = workflow('codeql.yml')['jobs']['analyze']
+        languages = action(analysis, 'github/codeql-action/init')['with']['languages']
+        self.assertIn('javascript-typescript', languages)
+        self.assertNotEqual(languages, 'go')
+        self.assertNotIn('govulncheck', workflow('security.yml')['jobs'])
+
+
+if __name__ == '__main__':
+    unittest.main()

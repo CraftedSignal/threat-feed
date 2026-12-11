@@ -1,0 +1,170 @@
+{{ define "main" }}
+{{/* Handles both regular section list pages and taxonomy index pages
+     (e.g. /severities/, /actors/). Term pages use term.html. */}}
+{{ if eq .Kind "taxonomy" }}
+  {{ $taxonomy := .Data.Singular }}
+  {{ $plural := .Data.Plural }}
+  {{ $taxLabel := $taxonomy | humanize | lower }}
+  {{ $pluralLabel := $plural | humanize }}
+
+  <section class="px-4 md:px-0 pt-10 pb-4">
+    <div class="max-w-6xl mx-auto space-y-2">
+      <p class="text-xs font-mono uppercase tracking-[0.18em] text-accent">Browse by {{ $taxLabel }}</p>
+      <h1 class="font-display text-3xl md:text-4xl font-semibold">{{ .Title | default $pluralLabel }}</h1>
+      <p class="text-sm text-muted">Click any term below to see matching briefs. Each one has its own RSS feed.</p>
+    </div>
+  </section>
+
+  {{/* Severity index has 5 curated cards with sparklines - keep
+       full-site Pagefind there. Every other taxonomy index (type,
+       vendor, actor, product, tag) is itself a sortable list of
+       terms; show a client-side filter input so typing "Amaz" on
+       /vendors/ narrows to "Amazon" instead of returning every
+       brief that mentions Amazon. */}}
+  {{ if eq $taxonomy "severity" }}
+    {{ partial "search.html" . }}
+  {{ else }}
+  {{/* Tags/vendors/products/actors can have thousands of terms (and
+       grows linearly with ingestion). HTML default view is capped at
+       top-N by count, listed A-Z; the filter input pulls the full
+       (A-Z) term list from index.json on demand and renders matches
+       client-side. Type only has 4 terms so the input falls through to
+       the DOM-only filter. */}}
+  {{ $jsonMode := ne $taxonomy "type" }}
+  <section class="px-4 md:px-0 py-3">
+    <div class="max-w-6xl mx-auto">
+      <input data-taxonomy-filter type="text" placeholder="Filter {{ $pluralLabel | lower }}…"
+             {{ if $jsonMode }}data-taxonomy-source="json"{{ end }}
+             class="w-full rounded-xl border border-stroke bg-panel-2 px-3 py-2 text-sm font-mono focus:outline-none focus:border-accent placeholder:text-muted"
+             aria-label="Filter {{ $pluralLabel | lower }}">
+    </div>
+  </section>
+  {{ end }}
+
+  <section class="px-4 md:px-0 pb-10">
+    <div class="max-w-6xl mx-auto">
+
+      {{ $terms := .Data.Terms.ByCount }}
+      {{ if eq $taxonomy "severity" }}
+        {{/* Per-severity card: severity badge, total count, 30-day
+             sparkline of daily count drawn in the severity's color.
+             Whole card stays clickable. */}}
+        {{ $order := slice "critical" "high" "medium" "low" "rumour" }}
+        {{ $window := 30 }}
+        {{ $cutoff := now.AddDate 0 0 (mul -1 $window) }}
+
+        {{/* Pre-aggregate per-day counts into a Scratch keyed by
+             "<severity>_YYYY-MM-DD" so each card's loop is O(window). */}}
+        {{ $scratch := newScratch }}
+        {{ $allRecent := where (where $.Site.RegularPages "Section" "briefs") "Date" "ge" $cutoff }}
+        {{ range $allRecent }}
+          {{ $sev := index (.Params.severities | default (slice "medium")) 0 }}
+          {{ $day := .Date.Format "2006-01-02" }}
+          {{ $scratch.Add (printf "%s_%s" $sev $day) 1 }}
+        {{ end }}
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-3">
+          {{ range $order }}
+            {{ $term := . }}
+            {{ $page := $.Site.GetPage (printf "/%s/%s" $plural $term) }}
+            {{ if $page }}
+              {{/* Build sparkline points + find max for normalization */}}
+              {{ $maxN := 0 }}
+              {{ $counts := slice }}
+              {{ range $i := seq $window }}
+                {{ $offset := sub $window $i }}
+                {{ $day := (now.AddDate 0 0 (mul -1 $offset)).Format "2006-01-02" }}
+                {{ $n := $scratch.Get (printf "%s_%s" $term $day) | default 0 }}
+                {{ if gt $n $maxN }}{{ $maxN = $n }}{{ end }}
+                {{ $counts = $counts | append $n }}
+              {{ end }}
+              {{ $denom := math.Max $maxN 1 }}
+
+              <a href="{{ $page.RelPermalink }}" class="flex flex-col gap-3 rounded-xl border border-stroke bg-panel/60 p-4 hover:border-accent/40 transition">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="sev-badge sev-{{ $term }}">{{ if eq $term "informational" }}info{{ else }}{{ $term }}{{ end }}</span>
+                  <span class="text-sm text-muted"><span class="font-mono text-text">{{ len $page.Pages }}</span> {{ if eq (len $page.Pages) 1 }}brief{{ else }}briefs{{ end }}</span>
+                </div>
+                {{/* Sparkline: 100×30 viewBox; one point per day. */}}
+                <svg viewBox="0 0 {{ sub $window 1 }} 30" class="w-full h-10" preserveAspectRatio="none" aria-hidden="true">
+                  {{/* Filled area under the line, faint */}}
+                  {{ $points := slice }}
+                  {{ range $i, $n := $counts }}
+                    {{ $x := $i }}
+                    {{ $y := sub 30 (div (mul $n 30.0) $denom) }}
+                    {{ $points = $points | append (printf "%d,%.2f" $x $y) }}
+                  {{ end }}
+                  <polyline class="text-sev-{{ $term }}" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke" points="{{ delimit $points " " }}"/>
+                </svg>
+              </a>
+            {{ end }}
+          {{ end }}
+        </div>
+      {{ else if eq $taxonomy "type" }}
+        {{/* Custom order for type: threat → coverage → advisory → rumour */}}
+        {{ $order := slice "threat" "coverage" "advisory" "rumour" }}
+        <div data-taxonomy-grid class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          {{ range $order }}
+            {{ $term := . }}
+            {{ $termLabel := cond (eq $term "coverage") "rule" $term }}
+            {{ $page := $.Site.GetPage (printf "/%s/%s" $plural $term) }}
+            {{ if $page }}
+            <a href="{{ $page.RelPermalink }}" data-taxonomy-term="{{ $termLabel | lower }}" class="flex items-center justify-between rounded-xl border border-stroke bg-panel/60 p-4 hover:border-accent/40 transition">
+              <span class="type-badge type-{{ $term }}">{{ $termLabel }}</span>
+              <span class="text-sm text-muted"><span class="font-mono text-text">{{ len $page.Pages }}</span> {{ if eq (len $page.Pages) 1 }}brief{{ else }}briefs{{ end }}</span>
+            </a>
+            {{ end }}
+          {{ end }}
+        </div>
+        <p data-taxonomy-empty class="hidden text-sm text-muted py-6">No matches.</p>
+      {{ else }}
+        {{ $top := 200 }}
+        {{ $totalTerms := len $terms }}
+        {{ $truncated := gt $totalTerms $top }}
+        <div data-taxonomy-default>
+          <div data-taxonomy-grid class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            {{ range sort (first $top $terms) "Page.Title" }}
+            <a href="{{ .Page.RelPermalink }}" data-taxonomy-term="{{ .Page.Title | lower }}" class="flex items-center justify-between rounded-xl border border-stroke bg-panel/60 px-4 py-3 hover:border-accent/40 transition group">
+              <span class="font-medium text-text group-hover:text-accent transition">{{ .Page.Title }}</span>
+              <span class="font-mono text-sm text-muted">{{ .Count }}</span>
+            </a>
+            {{ end }}
+          </div>
+          {{ if $truncated }}
+          <p class="text-sm text-muted pt-6">Showing the <span class="font-mono text-text">{{ $top }}</span> most-used of <span class="font-mono text-text">{{ $totalTerms }}</span> {{ $taxLabel }}s, A-Z. Use the filter above to find any {{ $taxLabel }}.</p>
+          {{ end }}
+        </div>
+        <div data-taxonomy-results class="hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+        <p data-taxonomy-empty class="hidden text-sm text-muted py-6">No matches.</p>
+      {{ end }}
+    </div>
+  </section>
+
+{{ else }}
+
+  <section class="px-4 md:px-0 py-10">
+    <div class="max-w-6xl mx-auto space-y-6">
+      <header class="space-y-2">
+        <p class="text-xs font-mono uppercase tracking-[0.18em] text-accent">{{ .Type | humanize }}</p>
+        <h1 class="font-display text-3xl md:text-4xl font-semibold">{{ .Title | default "Index" }}</h1>
+        {{ with .Content }}<div class="prose-feed text-muted">{{ . }}</div>{{ end }}
+      </header>
+
+      <div class="grid gap-3">
+        {{ range .Pages }}
+        <a href="{{ .RelPermalink }}" class="block rounded-xl border border-stroke bg-panel/60 px-5 py-4 hover:border-accent/40 transition">
+          <div class="flex items-baseline justify-between gap-3">
+            <span class="font-display text-base font-semibold text-text">{{ .Title }}</span>
+            <span class="text-sm text-muted">View →</span>
+          </div>
+          {{ with .Description | default .Summary }}
+          <p class="mt-1 text-sm text-muted line-clamp-2">{{ . }}</p>
+          {{ end }}
+        </a>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+
+{{ end }}
+{{ end }}

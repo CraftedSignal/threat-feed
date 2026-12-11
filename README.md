@@ -1,0 +1,108 @@
+# CraftedSignal Threat Feed
+
+Commercial threat intelligence feed for the CraftedSignal platform. Translates trending and novel threats into ready-to-use detection rules with tests, MITRE ATT&CK mappings, and IOCs.
+
+## Structure
+
+```
+briefs/          YAML threat brief source files (cleartext, gitignored)
+output/          Compiled bundle output (encrypted)
+site/            Hugo source for feed.craftedsignal.io
+```
+
+## Brief format
+
+Each YAML file in `briefs/` is a self-contained threat brief:
+
+- **Metadata**: title, summary, severity, threat actor, tags, references
+- **Content**: detailed write-up of the threat (Markdown)
+- **Rules**: detection rules with platform-specific queries (SPL, KQL, FalconQL)
+- **Tests**: positive and negative test cases per rule
+- **TTPs**: MITRE ATT&CK tactic/technique mappings
+- **IOCs**: indicators of compromise (IPs, domains, hashes)
+
+## Outputs
+
+Each brief is the source for two artifacts:
+
+1. **Encrypted bundle** - the full brief, AES-256-GCM encrypted, consumed by the CraftedSignal platform.
+2. **Public Markdown** - a redacted derivative published at [feed.craftedsignal.io](https://feed.craftedsignal.io). One Markdown file per brief, written by `ti-bot`'s publisher into `site/content/briefs/`. Hugo builds and deploys via the `Site Deploy` workflow.
+
+### Public surface
+
+The public derivative includes:
+
+- `slug`, `title`, `description` (the summary), `published_at`
+- `type` (threat / coverage / advisory / rumour) and `severity` (critical → low; rumour for unverified)
+- `tags`, `references`
+- `actors`, `vendors`, `products`, `affected_os`
+- `exploited` (true when active exploitation observed)
+- MITRE ATT&CK mappings (`mitre_ttps[]`)
+- CVE references (`cves[]`: id, EPSS, CVSS, KEV)
+- The full `content` body (rendered by Hugo)
+- Per-rule metadata: title, description, platform, severity, MITRE tactics/techniques, data sources
+- IOCs (type + value) and aggregate `ioc_counts`
+
+The redacted fields - never included in the public output:
+
+- Detection rule **queries** (the operational logic)
+- Rule **tests** (real TTP samples)
+- Internal **priority scoring** fields
+- Anything outside the whitelisted set above
+
+Brief authors should write `summary` and `content` assuming everything except the explicitly-withheld fields above is publicly indexable.
+
+Subscribers can filter the public feed by any of the published fields and receive matching briefs by email, Slack, or Microsoft Teams via the [subscription form](https://feed.craftedsignal.io/subscribe/) ([ti-bot/cmd/notifier](https://github.com/CraftedSignal/ti-bot/tree/main/cmd/notifier)).
+
+## Build
+
+All Go tools, compiler code and subscription-service code live in [ti-bot](https://github.com/CraftedSignal/ti-bot). This repository owns the content, encrypted release artifacts and Hugo static website. The Site Deploy workflow downloads only a public validator binary, verifies its committed SHA256/size/source revision in `.github/tooling/feedcheck.json`, then runs it from this checkout. Public PR runners need no private repository access. Git history and rename validation remain local to this repository.
+
+Both PR and production site builds install Hugo from the official image pinned by tag and digest in `site/tools/hugo/Dockerfile`. Dependabot checks that Dockerfile for updates; the builds extract and verify the image's Hugo binary before using it. For local builds, use the same Hugo version and Node.js 24.
+
+The footer links to a shared deployment-details page, which works without JavaScript. JavaScript also fetches the details for display in the footer without reusing the browser's HTTP cache. Intermediary caches may delay updates to either response, and the details do not identify the build of a separately cached page.
+
+The main branch requires `Static Site Contracts`, Site Deploy `validate`, `Analyze Website`, `Dependency Review` and `Secret Scanning`. These replace the old feed Go checks; Go tests, lint, formatting, module hygiene and vulnerability checks belong to ti-bot. Keep repository rules aligned with these workflow job names when changing CI.
+
+Build `feedgen` and `feedcheck` from a reviewed ti-bot checkout, then run them **from this feed checkout**:
+
+```bash
+/path/to/feedgen -public-key <ed25519-hex> -briefs ./briefs -out ./output/bundle.json
+/path/to/feedcheck --base-ref BASE_SHA site/content/briefs/example.md
+/path/to/feedcheck --generated-site site/public
+```
+
+The release workflow and platform download URLs remain in this repository. See [ti-bot's tooling instructions](https://github.com/CraftedSignal/ti-bot/blob/main/docs/feed-tooling.md) for binary and notifier image builds.
+
+Options:
+
+| Flag | Description |
+|------|-------------|
+| `-public-key` | Ed25519 public key (64 hex chars). Also reads `PUBLIC_KEY` env var. |
+| `-briefs` | Directory containing YAML brief files. Default: `briefs` |
+| `-out` | Output path for encrypted bundle. Default: `output/bundle.json` |
+| `-version` | Bundle version. Defaults to `YYYY.MM.DD.<git-sha>` |
+| `-max-age-days` | Exclude briefs older than N days. Default: ~5 years |
+
+## Adding a brief
+
+1. Create a new YAML file in `briefs/` following the naming convention: `YYYY-MM-DD-<slug>.yaml`
+2. Fill in metadata, content, rules (with tests), TTPs, and IOCs
+3. Run `feedgen` to compile and verify
+4. The platform fetches the updated bundle automatically
+
+### Brief titles
+
+For a brief about one software product, start the title with the recognizable
+vendor and product name, then state the specific issue or observed behavior.
+Put a CVE identifier at the end when one is central to the brief:
+
+`Apache Struts: File upload remote code execution (CVE-2024-53677)`
+
+For a campaign or incident spanning products, lead with the actor or campaign
+and the activity. Avoid starting software advisories with a CVE, severity,
+"vulnerability in", or an acronym such as RCE; severity and CVE are already
+shown separately in the feed. Keep the title stable when enriching a brief.
+Before publishing a new brief, search existing titles and CVE IDs for the same
+issue. Add new evidence to an existing brief when it covers the same event;
+create a separate brief only when the detection question is materially different.

@@ -1,0 +1,5 @@
+{{- $sha := os.Getenv "GITHUB_SHA" -}}
+{{- if $sha -}}{{- $sha = substr $sha 0 7 -}}{{- else -}}{{- $sha = "dev" -}}{{- end -}}
+<!doctype html>
+<html lang="en" data-pagefind-ignore><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Deployment details</title></head>
+<body><main><h1>Deployment details</h1><p>Deployment details: Version {{ $sha }} · {{ now.UTC.Format "2006-01-02 15:04 UTC" }}</p><p><a href="/">Return to the feed</a></p></main></body></html>

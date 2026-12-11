@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "source_repository": "CraftedSignal/ti-bot",
+  "source_sha": "2265b7f68639ef1857cf0ac2de59fa01cfffccd0",
+  "platform": "linux/amd64",
+  "url": "https://github.com/CraftedSignal/threat-feed/releases/download/feedcheck-2265b7f68639ef1857cf0ac2de59fa01cfffccd0/feedcheck-linux-amd64",
+  "sha256": "9239d28a2edd92bece197eec8807827806c8c21d53b06cba20651723defc5d13",
+  "size_bytes": 4067488,
+  "go_version": "go1.27.4",
+  "dependencies": [
+    {
+      "module": "gopkg.in/yaml.v3",
+      "version": "v3.0.1",
+      "checksum": "h1:fxVm/GzAzEWqLHuvctI91KS9hhNmmWOoWu0XTYJS7CA="
+    }
+  ],
+  "source_files": {
+    "cmd/feedcheck/main.go": "61a5de140bae25cae77997eb6803d3388382b00356a1b7d38c346dfdcdbe4402",
+    "cmd/feedcheck/main_test.go": "a137b6ce9c77f0655b3b941d0579f38a2651765aabc8c78b416e70ebfd7b868b",
+    "go.mod": "c9ea81f797fda76ccbf688cdeaa2277d93d4639dfbd03d62bdb832b0cc7e22f2",
+    "go.sum": "b9a07a064f98fffabfa68f345a44d76161f88686d27329f1c850c50d4e506796",
+    "pkg/mitre/attack.go": "6122ab21ae8b3c6e61b5d5bd45060733bf402e547122fd0a0ff2b66e4e269d11",
+    "pkg/mitre/attack_test.go": "add5a4445e685548621f3bd25e06557d47cebf72c3c9ee394ae3fa047fffd2de",
+    "pkg/mitre/compiler_contract_test.go": "0bdfec5b527e77ea090e482357d818ac6bcc8cdc20f9357ce0b64da60ab507a7",
+    "pkg/mitre/local_contract_test.go": "fbdaef92209e4674c99a91609b5a8dfc4166a89b8e40c3b33e9041d2fdc5d4bd",
+    "pkg/publicfeed/check.go": "ba7171dbf90d19c572f47361a5b714ea0aef407be853261c69ddb7df5a1f8e78",
+    "pkg/publicfeed/check_test.go": "33902809c78d07ed7ce0feb62e6646eed810781bce04b14b00074b9864c67bb4",
+    "pkg/publicfeed/quality.go": "a4dec8e8769df3798de840d93d7a93e8c1b3c8d20b2b52dbe0d5a8a05c694c3e",
+    "pkg/publicfeed/quality_test.go": "eb633e03527512112369cd460907e020236ce9e3a8f9e9c3a8c1670ce146d4f0"
+  },
+  "build": {
+    "cgo_enabled": false,
+    "trimpath": true,
+    "buildvcs": false,
+    "linker_flags": "-s -w"
+  }
+}

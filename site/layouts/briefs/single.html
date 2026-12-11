@@ -1,0 +1,298 @@
+{{ define "main" }}
+{{ $sev := index (.Params.severities | default (slice "medium")) 0 }}
+{{ $sevClass := printf "sev-%s" $sev }}
+{{/* "informational" is too long for a chip and risks wrapping. Render
+     it as the conventional "info" abbrev - CSS class still tracks the
+     full taxonomy term so colors stay aligned. */}}
+{{ $sevLabel := cond (eq $sev "informational") "info" $sev }}
+{{/* See partials/brief-card.html - same rationale. */}}
+{{ $type := .Params.type | default "threat" }}
+{{ $typeLabel := cond (eq $type "coverage") "rule" $type }}
+{{ $tags := .Params.tags | default slice }}
+{{ $actors := .Params.actors | default slice }}
+{{ $vendors := .Params.vendors | default slice | uniq }}
+{{ $products := .Params.products | default slice | uniq }}
+{{ $productVersions := .Params.product_versions | default slice }}
+{{ $exploited := .Params.exploited | default false }}
+{{ with .Params.exploitation_evidence }}
+  {{ $exploited = eq (.status | default "unknown") "confirmed_active" }}
+{{ end }}
+{{ $os := .Params.affected_os | default (.Params.affectedOs | default slice) | uniq }}
+{{ $ttps := .Params.mitre_ttps | default (.Params.mitreTtps | default slice) }}
+{{ $cves := .Params.cves | default slice }}
+{{ $rules := .Params.rules | default slice }}
+{{ $rulesCount := .Params.rules_count | default (.Params.rulesCount | default (len $rules)) }}
+{{ $iocs := .Params.iocs | default slice }}
+{{ $iocCounts := .Params.ioc_counts | default (.Params.iocCounts | default dict) }}
+{{ $refs := .Params.references | default slice }}
+
+<article class="px-4 md:px-0 py-10" data-pagefind-body>
+  <div class="max-w-6xl mx-auto">
+
+    {{/* Header spans full width above the 2-column grid. */}}
+    <header class="space-y-4 mb-8">
+      <nav class="text-xs text-muted">
+        <a href="/" class="hover:text-accent">Home</a>
+        <span class="mx-1">/</span>
+        <a href="/briefs/" class="hover:text-accent">Briefs</a>
+      </nav>
+
+      <div class="flex flex-wrap items-center gap-2 text-xs">
+        <span class="sev-badge {{ $sevClass }}">{{ $sevLabel }}</span>
+        <a href="/types/{{ $type }}/" class="type-badge type-{{ $type }} hover:opacity-80 transition" title="See all {{ $typeLabel }} briefs">{{ $typeLabel }}</a>
+        {{ if $exploited }}<span class="exploited-badge" title="Active exploitation observed in the wild">exploited</span>{{ end }}
+        <time class="font-mono text-muted" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}" data-pagefind-sort="date[datetime]">{{ .Date.Format "January 2, 2006" }}</time>
+        {{/* Updated pill mirrors brief-card.html: same 6h debounce + 7d
+             freshness window. Title carries the precise timestamp. */}}
+        {{ if and .Lastmod (gt (sub .Lastmod.Unix .Date.Unix) 21600) }}
+          {{ $age := sub now.Unix .Lastmod.Unix }}
+          {{ if and (lt $age 604800) (gt $age 0) }}
+          <span class="inline-flex items-center px-1.5 py-0.5 rounded font-mono uppercase tracking-wider text-[10px] bg-accent/10 text-accent" title="Last updated {{ .Lastmod.Format "January 2, 2006 15:04 MST" }}">updated</span>
+          {{ end }}
+        {{ end }}
+      </div>
+
+      <h1 class="font-display text-3xl md:text-4xl font-semibold leading-tight">{{ .Title }}</h1>
+      {{ with .Params.description }}
+      <p class="text-lg text-muted leading-relaxed">{{ . }}</p>
+      {{ end }}
+    </header>
+
+    {{ partial "brief-cve-search-index.html" . }}
+    {{ partial "brief-triage.html" . }}
+
+    {{/* Two-column on lg+. Main: prose body, detection coverage,
+         IOC table - the long-running analysis. Sidebar: every
+         analyst-facing reference card (CVEs, MITRE ATT&CK, threat
+         actors, affected vendors / products / OS, tags, refs).
+         Sidebar sticks to top-20 so it tracks the body when reading. */}}
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8" data-brief-layout data-sidebar-collapsed="false">
+
+      <div class="lg:col-span-8 space-y-8 min-w-0" data-brief-main>
+
+        {{/* "What's new" bar: rendered when a merge enriched this brief
+             with structured data from a later source. Reads from the
+             frontmatter `updates:` list; the publisher caps it at the
+             last 5 events so this stays compact. Only shows when there
+             is at least one event with a non-empty summary. */}}
+        {{ $updates := .Params.updates | default slice }}
+        {{ if and $updates (eq (len (.Params.revision_history | default slice)) 0) }}
+        <section class="rounded-xl border border-accent/30 bg-accent/5 p-4 space-y-2">
+          <h2 class="text-xs font-mono uppercase tracking-[0.14em] text-accent">What's new</h2>
+          <ul class="space-y-1.5 text-sm">
+ {{ range $i, $u := ($updates | collections.Reverse) }}
+ {{ $sourceURLs := $u.source_urls | default slice }}
+ {{ $sourceLabels := $u.sources | default slice }}
+ <li class="flex flex-wrap items-baseline gap-x-2 gap-y-1">
+              <span class="font-mono text-[11px] text-accent flex-none">{{ add $i 1 }}.</span>
+              <span class="text-text">{{ $u.summary }}</span>
+              {{ with $u.at }}<span class="font-mono text-[11px] text-muted flex-none" title="{{ . }}">{{ dateFormat "Jan 2, 15:04" (time .) }}</span>{{ end }}
+              {{ if $sourceURLs }}<span class="font-mono text-[11px] text-muted flex-none">via {{ range $j, $url := $sourceURLs }}{{ if $j }}, {{ end }}{{ $label := "source" }}{{ if lt $j (len $sourceLabels) }}{{ $label = index $sourceLabels $j }}{{ end }}<a class="text-accent hover:underline" href="{{ $url }}" target="_blank" rel="noopener noreferrer">{{ $label }}</a>{{ end }}</span>{{ else }}{{ with $sourceLabels }}<span class="font-mono text-[11px] text-muted flex-none">via {{ delimit . ", " }}</span>{{ end }}{{ end }}
+            </li>
+            {{ end }}
+          </ul>
+        </section>
+        {{ end }}
+
+        {{ if .Content }}
+        <section class="prose-feed" data-pagefind-ignore>
+          {{ .Content }}
+        </section>
+        {{ end }}
+
+        {{ partial "brief-response-plan.html" . }}
+
+        {{ if $rules }}
+        <section class="space-y-3">
+          <h2 class="text-xs font-mono uppercase tracking-[0.14em] text-muted">Detection coverage <span class="text-text font-mono">{{ $rulesCount }}</span></h2>
+          <div class="grid gap-3">
+            {{ range $rules }}
+            <div class="rounded-xl border border-stroke bg-panel/60 p-4 space-y-2">
+              <div class="flex items-start justify-between gap-3">
+                <p class="font-display text-sm font-semibold text-text">{{ .title }}</p>
+                {{ with .severity }}<span class="sev-badge sev-{{ . }}">{{ if eq . "informational" }}info{{ else }}{{ . }}{{ end }}</span>{{ end }}
+              </div>
+              {{ with .description }}<p class="text-sm text-muted">{{ . }}</p>{{ end }}
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-muted">
+                {{ with .platform }}<span><span class="font-mono uppercase tracking-wider text-text">{{ . }}</span></span>{{ end }}
+                {{ with .tactics }}<span>tactics: <span class="font-mono text-text">{{ delimit . ", " }}</span></span>{{ end }}
+                {{ with .techniques }}<span>techniques: <span class="font-mono text-text">{{ delimit . ", " }}</span></span>{{ end }}
+                {{ with .data_sources }}<span>sources: <span class="text-text">{{ delimit . ", " }}</span></span>{{ end }}
+              </div>
+            </div>
+            {{ end }}
+          </div>
+          <p class="text-xs text-muted">Detection queries are available on the platform. <a class="text-accent hover:underline" href="{{ .Site.Params.appURL }}" target="_blank" rel="noopener noreferrer">Get full rules →</a></p>
+        </section>
+        {{ end }}
+
+        {{ if or $iocs $iocCounts }}
+        <section class="space-y-3">
+          <h2 class="text-xs font-mono uppercase tracking-[0.14em] text-muted">Indicators of compromise</h2>
+
+          {{ if $iocCounts }}
+          <div class="rounded-xl border border-stroke bg-panel/60 p-4">
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-sm">
+              {{ range $iocType, $count := $iocCounts }}
+              <div>
+                <p class="font-mono text-2xl text-text">{{ $count }}</p>
+                <p class="text-xs uppercase tracking-wider text-muted">{{ $iocType }}</p>
+              </div>
+              {{ end }}
+            </div>
+          </div>
+          {{ end }}
+
+          {{ if $iocs }}
+          <div class="rounded-xl border border-stroke bg-panel/60 overflow-x-auto">
+            <table class="w-full text-sm">
+              <thead class="text-xs font-mono uppercase tracking-wider text-muted">
+                <tr class="border-b border-stroke">
+                  <th class="text-left p-3 w-32">Type</th>
+                  <th class="text-left p-3">Value</th>
+                </tr>
+              </thead>
+              <tbody>
+                {{ range $iocs }}
+                <tr class="border-b border-stroke last:border-0">
+                  <td class="p-3"><span class="inline-flex px-1.5 py-0.5 rounded font-mono uppercase tracking-wider text-[11px] bg-panel-2 text-muted">{{ .type }}</span></td>
+                  <td class="p-3 font-mono text-text break-all">{{ .value }}{{ with .context }}<span class="block text-xs text-muted mt-1 font-sans not-italic">{{ . }}</span>{{ end }}</td>
+                </tr>
+                {{ end }}
+              </tbody>
+            </table>
+          </div>
+          {{ end }}
+        </section>
+        {{ end }}
+
+      </div>
+
+      <aside class="lg:col-span-4 space-y-4 lg:sticky lg:top-20 lg:self-start lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto min-w-0" data-brief-sidebar>
+        {{ partial "brief-sidebar-toggle.html" . }}
+        <div id="brief-sidebar-content" class="space-y-4" data-brief-sidebar-content>
+
+        {{ if or $vendors $products $os }}
+        <section class="rounded-xl border border-stroke bg-panel/60 p-4 space-y-3">
+          <h2 class="text-xs font-mono uppercase tracking-[0.14em] text-muted">Affected</h2>
+          {{ if $vendors }}
+          <div class="space-y-1.5">
+            <p class="text-[11px] font-mono uppercase tracking-wider text-muted">Vendors</p>
+            <div class="flex flex-wrap gap-1.5">
+              {{ range $vendors }}{{ partial "taxonomy-term-link.html" (dict "taxonomy" "vendors" "term" . "class" "inline-flex px-2 py-0.5 rounded text-xs bg-panel-2 hover:text-accent transition") }} <a href="/subscribe/?vendor={{ . | urlquery }}" class="text-[11px] text-muted hover:text-accent" aria-label="Subscribe to {{ . }}">Subscribe</a>{{ end }}
+            </div>
+          </div>
+          {{ end }}
+          {{ if $products }}
+          <div class="space-y-1.5">
+            <p class="text-[11px] font-mono uppercase tracking-wider text-muted">Products</p>
+            <div class="space-y-1">
+              {{ range $products }}
+              {{ $bare := trim (index (split . "(") 0) " " }}
+              {{ $ver := "" }}
+              {{ if in . "(" }}{{ $ver = trim (replace (index (split . "(") 1) ")" "") " " }}{{ end }}
+              <div class="text-sm">
+                {{ partial "taxonomy-term-link.html" (dict "taxonomy" "products" "term" $bare "class" "font-mono text-text hover:text-accent transition break-all") }}
+                {{ if $ver }}<span class="block text-[11px] font-mono text-muted">{{ $ver }}</span>{{ end }}
+                {{ range where $productVersions "product" $bare }}{{ with .range }}<span class="block text-[11px] font-mono text-muted">Affected range: {{ . }}</span>{{ end }}{{ end }}
+              </div>
+              {{ end }}
+            </div>
+          </div>
+          {{ end }}
+          {{ if $os }}
+          <div class="space-y-1.5">
+            <p class="text-[11px] font-mono uppercase tracking-wider text-muted">Operating systems</p>
+            <div class="flex flex-wrap gap-1.5">{{ range $os }}<span class="inline-flex px-2 py-0.5 rounded text-xs bg-panel-2">{{ . }}</span>{{ end }}</div>
+          </div>
+          {{ end }}
+        </section>
+        {{ end }}
+
+        {{ if $cves }}
+        <section class="rounded-xl border border-stroke bg-panel/60 p-4 space-y-3">
+          <h2 class="text-xs font-mono uppercase tracking-[0.14em] text-muted">CVEs</h2>
+          <div class="space-y-2">
+            {{ range $cves }}
+            <div class="flex items-center justify-between gap-2 text-sm">
+              <a class="font-mono text-accent hover:underline truncate" href="https://nvd.nist.gov/vuln/detail/{{ .id }}" target="_blank" rel="noopener noreferrer">{{ .id }}</a>
+              <div class="flex items-center gap-1.5 text-xs flex-none">
+                {{/* CVSS / EPSS may decode as YAML strings (e.g. "5e-05" for
+                     a tiny EPSS), so coerce to float before printf - without
+                     this, Go's fmt prints "%!f(string=5e-05)" on the page. */}}
+                {{ $cvss := 0.0 }}{{ with .cvss }}{{ $cvss = float . }}{{ end }}
+                {{ $epss := 0.0 }}{{ with .epss }}{{ $epss = float . }}{{ end }}
+                {{ if gt $cvss 0.0 }}<span class="font-mono text-muted" title="CVSS">{{ printf "%.1f" $cvss }}</span>{{ end }}
+                {{ if gt $epss 0.0 }}<span class="font-mono text-muted" title="EPSS">{{ printf "%.2f%%" (mul $epss 100.0) }}</span>{{ end }}
+                {{ if .kev }}<span class="sev-badge sev-critical">KEV</span>{{ end }}
+              </div>
+            </div>
+            {{ end }}
+          </div>
+        </section>
+        {{ end }}
+
+        {{ partial "brief-cpes.html" . }}
+
+        {{ if $refs }}
+        <section class="rounded-xl border border-stroke bg-panel/60 p-4 space-y-2">
+          <h2 class="text-xs font-mono uppercase tracking-[0.14em] text-muted">References</h2>
+          <ul class="space-y-1.5 text-sm">
+            {{ range $refs }}
+            <li><a class="text-accent hover:underline break-all" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ . }}</a></li>
+            {{ end }}
+          </ul>
+        </section>
+        {{ end }}
+
+        {{ if $ttps }}
+        <section class="rounded-xl border border-stroke bg-panel/60 p-4 space-y-3">
+          <h2 class="text-xs font-mono uppercase tracking-[0.14em] text-muted">MITRE ATT&CK</h2>
+          <div class="space-y-2.5">
+            {{ range $ttps }}
+            <div class="text-sm">
+              <div class="flex items-baseline gap-2 text-xs font-mono">
+                <span class="text-accent">{{ .technique_id }}</span>
+                {{ with .subtechnique_id }}<span class="text-muted">.{{ . }}</span>{{ end }}
+                <span class="text-muted">·</span>
+                <span class="text-muted">{{ .tactic_id }}</span>
+              </div>
+              <p class="text-text">{{ .technique_name }}</p>
+              {{ with .subtechnique_name }}<p class="text-xs text-muted">{{ . }}</p>{{ end }}
+              <p class="text-[11px] text-muted">{{ .tactic_name }}</p>
+            </div>
+            {{ end }}
+          </div>
+        </section>
+        {{ end }}
+
+        {{ if $actors }}
+        <section class="rounded-xl border border-stroke bg-panel/60 p-4 space-y-2">
+          <h2 class="text-xs font-mono uppercase tracking-[0.14em] text-muted">Threat actors</h2>
+          <div class="flex flex-wrap gap-1.5">
+            {{ range $actors }}
+            <a href="/actors/{{ . | urlize }}/" class="inline-flex items-center px-2 py-0.5 rounded font-mono uppercase tracking-wide text-[11px] bg-accent/10 text-accent hover:bg-accent/20 transition" data-pagefind-filter="actor">{{ . }}</a>
+            {{ end }}
+          </div>
+        </section>
+        {{ end }}
+
+        {{ if $tags }}
+        <section class="rounded-xl border border-stroke bg-panel/60 p-4 space-y-2">
+          <h2 class="text-xs font-mono uppercase tracking-[0.14em] text-muted">Tags</h2>
+          <div class="flex flex-wrap gap-1.5">
+            {{ range $tags }}
+            <a href="/tags/{{ . | urlize }}/" class="inline-flex px-2 py-0.5 rounded font-mono text-[11px] uppercase tracking-wide bg-panel-2 text-muted hover:text-accent transition" data-pagefind-filter="tag">{{ . }}</a>
+            {{ end }}
+          </div>
+        </section>
+        {{ end }}
+
+        </div>
+      </aside>
+
+    </div>
+
+  </div>
+</article>
+{{ end }}

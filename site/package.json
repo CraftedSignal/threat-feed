@@ -1,0 +1,41 @@
+{
+  "name": "craftedsignal-threat-feed-site",
+  "version": "1.0.0",
+  "description": "Public threat feed site for CraftedSignal - Hugo + Tailwind CSS",
+  "type": "module",
+  "scripts": {
+    "dev": "hugo server --buildDrafts --buildFuture",
+    "build": "hugo --minify && npm run shard:sitemap && pagefind --site public",
+    "test": "node --test tests/*.test.mjs assets/js/*.test.js && npm run test:sitemap",
+    "test:sitemap": "python3 -m unittest scripts.test_shard_sitemap",
+    "shard:sitemap": "python3 scripts/shard_sitemap.py public",
+    "test:details": "node scripts/assert-detail-contract.mjs",
+    "test:public-contract": "node scripts/assert-public-contract.mjs",
+    "stage-stix": "node scripts/stage-current-stix-releases.mjs",
+    "clean": "rm -rf public resources"
+  },
+  "keywords": [
+    "hugo",
+    "tailwindcss",
+    "threat-intelligence",
+    "detection-engineering"
+  ],
+  "author": "CraftedSignal",
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/space-grotesk": "^5.3.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tailwindcss/typography": "^0.5.20",
+    "pagefind": "^1.6.0",
+    "postcss": "^8.5.34",
+    "postcss-cli": "^12.0.0",
+    "tailwindcss": "^4.3.3"
+  },
+  "overrides": {
+    "postcss-selector-parser": "7.1.6"
+  }
+}

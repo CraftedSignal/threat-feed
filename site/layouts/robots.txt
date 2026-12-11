@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Brief detail pages and listings are intended to be indexed.
+# Pagefind index files are static and may be crawled freely.
+
+Sitemap: {{ "sitemap.xml" | absURL }}

@@ -1,0 +1,51 @@
+name: Validate IoCs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/content/briefs/**'
+      - 'scripts/cleanup_iocs.py'
+      - '.github/workflows/validate-iocs.yml'
+  pull_request:
+    paths:
+      - 'site/content/briefs/**'
+      - 'scripts/cleanup_iocs.py'
+      - '.github/workflows/validate-iocs.yml'
+
+jobs:
+  validate:
+    name: Check IoC quality
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      - name: Fetch comparison commit
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [[ ! "$BASE_SHA" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "Invalid comparison commit: $BASE_SHA" >&2
+            exit 1
+          fi
+          git fetch --no-tags --depth=1 origin "$BASE_SHA"
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.x'
+
+      - run: pip install pyyaml
+
+      - name: Check for invalid IoCs
+        shell: bash
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+          HEAD_SHA: ${{ github.sha }}
+        run: |
+          mapfile -d '' briefs < <(git diff --name-only -z --diff-filter=ACMR "$BASE_SHA" "$HEAD_SHA" -- 'site/content/briefs/*.md')
+          if [[ ${#briefs[@]} -eq 0 ]]; then
+            echo "No added or modified briefs to validate."
+            exit 0
+          fi
+          python3 scripts/cleanup_iocs.py --check -v "${briefs[@]}"
