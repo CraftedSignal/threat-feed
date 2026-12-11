@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--df3f3acd-ac16-5da8-ac13-631e7b31d8be",
+  "id": "bundle--2fc13bce-21d6-5c61-bdac-d713c0932394",
   "objects": [
     {
       "type": "attack-pattern",
@@ -386831,7 +386831,7 @@
       "id": "report--f679b537-c8cf-5b1d-ab75-6c5bd46a1afa",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T19:40:01.000Z",
-      "modified": "2026-12-10T19:40:01.000Z",
+      "modified": "2026-12-11T08:49:50.000Z",
       "name": "pgAdmin 4: Kerberos authentication bypass (CVE-2026-145783)",
       "description": "## Overview\n\nA critical vulnerability exists in pgAdmin 4 when running in server mode with Kerberos authentication enabled. The application incorrectly validates the `Authorization` header during login requests. When a request includes an `Authorization` header with a scheme other than `Negotiate` (such as `Basic` or `Bearer`) without a password, the application treats the request as a successful Kerberos authentication without verifying a ticket, logging the user in as the account named in the email field of the request.\n\n## Impact\n\nAn unauthenticated attacker who knows the username of an account can impersonate that user and gain access to their roles and servers. In releases before 9.19, any account, including the administrator account, could be taken over. From 9.19 onwards, the vulnerability is limited to accounts created through Kerberos. Desktop mode is not affected.\n\n## Recommendation\n\nUpgrade pgAdmin 4 to version 9.20 or later. The fix ensures that only `Negotiate` scheme headers with GSSAPI-verified principals are accepted, and rejects other schemes or malformed headers.",
       "published": "2026-12-10T19:40:01.000Z",
@@ -386856,14 +386856,18 @@
         {
           "source_name": "reference",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145783"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://sploitus.com/exploit?id=EB0EA7CC-9287-5354-B855-9567BEBFC08D\u0026utm_source=rss\u0026utm_medium=rss"
         }
       ],
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-10-pgadmin4-kerberos-auth-bypass-cve-2026-145783",
       "x_craftedsignal_event_id": "brief-2026-12-10-pgadmin4-kerberos-auth-bypass-cve-2026-145783",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-pgadmin4-kerberos-auth-bypass-cve-2026-145783/",
-      "x_craftedsignal_activity_at": "2026-12-10T19:40:01.000Z",
+      "x_craftedsignal_activity_at": "2026-12-11T08:49:50.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {
