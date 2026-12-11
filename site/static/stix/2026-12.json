@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--67cc2b5f-816a-55d6-93cb-fd47a36f51f2",
+  "id": "bundle--d897cb28-a20a-59b6-9fc7-d9defa34475c",
   "objects": [
     {
       "type": "attack-pattern",
@@ -1809,7 +1809,7 @@
       "id": "indicator--140bcd9d-d1e1-5dc5-86eb-8cc37f11f3dc",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T18:34:01.000Z",
-      "modified": "2026-12-10T19:37:08.000Z",
+      "modified": "2026-12-11T01:39:58.000Z",
       "name": "ip: 166.88.100.226",
       "description": "Source of exploitation activity",
       "pattern": "[ipv4-addr:value = '166.88.100.226']",
@@ -1952,7 +1952,7 @@
       "id": "indicator--9423dde8-8aba-5b52-9fd3-bf91b1869a84",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T18:34:01.000Z",
-      "modified": "2026-12-10T19:37:08.000Z",
+      "modified": "2026-12-11T01:39:58.000Z",
       "name": "ip: 107.149.105.246",
       "description": "Source of exploitation activity",
       "pattern": "[ipv4-addr:value = '107.149.105.246']",
@@ -1991,7 +1991,7 @@
       "id": "indicator--d9172e66-cbfe-550b-b22d-54b50c71cc8b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T18:34:01.000Z",
-      "modified": "2026-12-10T19:37:08.000Z",
+      "modified": "2026-12-11T01:39:58.000Z",
       "name": "ip: 96.126.191.254",
       "description": "Source of exploitation activity",
       "pattern": "[ipv4-addr:value = '96.126.191.254']",
@@ -2017,7 +2017,7 @@
       "id": "indicator--e845ce78-6e8b-502f-a1de-7c26f9f7fc95",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T18:34:01.000Z",
-      "modified": "2026-12-10T19:37:08.000Z",
+      "modified": "2026-12-11T01:39:58.000Z",
       "name": "ip: 13.193.195.208",
       "description": "Source of exploitation activity",
       "pattern": "[ipv4-addr:value = '13.193.195.208']",
@@ -4099,6 +4099,17 @@
       "relationship_type": "has",
       "source_ref": "software--053a3207-52c4-5975-b4d1-7944e4f8189c",
       "target_ref": "vulnerability--da366aa4-902a-5d8c-8d52-3986a7bb8cc5"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--094d6bd7-f7a0-542c-8c23-fb9c12d97f85",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--43a76a4a-5857-5709-93e2-2360c23ce534",
+      "target_ref": "vulnerability--56cfba6c-3f6d-5bb8-b8ac-2ffd3ab92b66"
     },
     {
       "type": "relationship",
@@ -18868,7 +18879,7 @@
       "id": "relationship--5025e85b-5893-585f-b98d-73e483f0bd04",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T18:34:01.000Z",
-      "modified": "2026-12-10T19:37:08.000Z",
+      "modified": "2026-12-11T01:39:58.000Z",
       "relationship_type": "uses",
       "source_ref": "report--ae933a76-315e-5672-a3fd-3a9698a95635",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
@@ -19488,6 +19499,17 @@
       "relationship_type": "has",
       "source_ref": "software--af7509d8-13ef-5760-9563-6efce96a7485",
       "target_ref": "vulnerability--c7c56459-c102-5ef9-9ef0-8f0db83b70ed"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5331b6f7-0396-57a5-8038-1239a366967a",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--85e3772d-8bbf-57bf-a625-c7b8b1bb512f",
+      "target_ref": "vulnerability--56cfba6c-3f6d-5bb8-b8ac-2ffd3ab92b66"
     },
     {
       "type": "relationship",
@@ -22091,7 +22113,7 @@
       "id": "relationship--604deed5-6a75-5c5d-80a3-df24bcf4ff51",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T18:34:01.000Z",
-      "modified": "2026-12-10T19:37:08.000Z",
+      "modified": "2026-12-11T01:39:58.000Z",
       "relationship_type": "uses",
       "source_ref": "report--ae933a76-315e-5672-a3fd-3a9698a95635",
       "target_ref": "indicator--d9172e66-cbfe-550b-b22d-54b50c71cc8b"
@@ -39647,7 +39669,7 @@
       "id": "relationship--b2cec469-8f47-5c9a-8403-04c53d1a2d0e",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T18:34:01.000Z",
-      "modified": "2026-12-10T19:37:08.000Z",
+      "modified": "2026-12-11T01:39:58.000Z",
       "relationship_type": "uses",
       "source_ref": "report--ae933a76-315e-5672-a3fd-3a9698a95635",
       "target_ref": "indicator--9423dde8-8aba-5b52-9fd3-bf91b1869a84"
@@ -42159,6 +42181,17 @@
       "relationship_type": "has",
       "source_ref": "software--e3e7ec93-bded-5697-81a1-f9b6d37da2da",
       "target_ref": "vulnerability--ecc96226-9681-5f0c-ad2b-eabecc80003c"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--be5ee4d5-e981-5536-8206-4cb95f4f0250",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--c66bc798-d724-5729-9fb1-13d06500c771",
+      "target_ref": "vulnerability--56cfba6c-3f6d-5bb8-b8ac-2ffd3ab92b66"
     },
     {
       "type": "relationship",
@@ -48422,6 +48455,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--da21bab1-75be-537c-a2f7-7a2fa888019b",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "relationship_type": "has",
+      "source_ref": "software--64370dcd-0930-5823-bcd3-9a714dbd531c",
+      "target_ref": "vulnerability--56cfba6c-3f6d-5bb8-b8ac-2ffd3ab92b66"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--da236fb1-0762-5e0e-8d53-becb8b446459",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2025-01-01T00:00:00.000Z",
@@ -48986,7 +49030,7 @@
       "id": "relationship--dce8762e-3e53-508c-a001-522cf0b7d9eb",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T18:34:01.000Z",
-      "modified": "2026-12-10T19:37:08.000Z",
+      "modified": "2026-12-11T01:39:58.000Z",
       "relationship_type": "uses",
       "source_ref": "report--ae933a76-315e-5672-a3fd-3a9698a95635",
       "target_ref": "indicator--140bcd9d-d1e1-5dc5-86eb-8cc37f11f3dc"
@@ -50317,7 +50361,7 @@
       "id": "relationship--e327ad1e-67a5-541f-8550-c98e4b417957",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T18:34:01.000Z",
-      "modified": "2026-12-10T19:37:08.000Z",
+      "modified": "2026-12-11T01:39:58.000Z",
       "relationship_type": "uses",
       "source_ref": "report--ae933a76-315e-5672-a3fd-3a9698a95635",
       "target_ref": "indicator--e845ce78-6e8b-502f-a1de-7c26f9f7fc95"
@@ -128081,7 +128125,7 @@
       "id": "report--ae933a76-315e-5672-a3fd-3a9698a95635",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-10T18:34:01.000Z",
-      "modified": "2026-12-10T19:37:08.000Z",
+      "modified": "2026-12-11T01:39:58.000Z",
       "name": "Fortinet FortiAnalyzer and FortiManager improper authentication (CVE-2026-147577)",
       "description": "## Overview\nFortinet FortiAnalyzer (8.0.1 through 8.0.2, 7.6.8), FortiAnalyzer Cloud (8.0.1 through 8.0.2, 7.6.8), FortiManager (8.0.1 through 8.0.2, 7.6.8), and FortiManager Cloud (8.0.1 through 8.0.2, 7.6.8) contain an improper authentication vulnerability (CVE-2026-147577). This allows an unauthenticated attacker to execute administrative commands or unauthorized code via crafted HTTP or HTTPS requests.\n\n## Impact\nAn unauthenticated, remote attacker can execute unauthorized commands or code on the affected appliance. This vulnerability is included in the CISA Known Exploited Vulnerabilities (KEV) catalog.\n\n## Recommendation\nUpgrade to the following versions to remediate the vulnerability:\n- FortiAnalyzer: 8.0.3 or later, 7.6.9 or later\n- FortiAnalyzer Cloud: 8.0.3 or later, 7.6.9 or later\n- FortiManager: 8.0.3 or later, 7.6.9 or later\n- FortiManager Cloud: 8.0.3 or later, 7.6.9 or later\nApply mitigations in accordance with vendor instructions and CISA BOD 26-04 guidance.",
       "published": "2026-12-10T18:34:01.000Z",
@@ -128093,11 +128137,15 @@
         "indicator--d9172e66-cbfe-550b-b22d-54b50c71cc8b",
         "indicator--e845ce78-6e8b-502f-a1de-7c26f9f7fc95",
         "software--0b4f77a3-62e4-5b31-a4f1-6e2bf9d82d35",
+        "software--43a76a4a-5857-5709-93e2-2360c23ce534",
         "software--4a0a26da-9a68-5268-977d-2fc21bc94270",
         "software--4e47244d-1d73-5c59-9dcd-80604010f980",
         "software--584c4a9f-a7f4-54f8-962f-460ba51ff83d",
+        "software--64370dcd-0930-5823-bcd3-9a714dbd531c",
         "software--6ecba805-29fc-5bd6-89f1-48069ddf571e",
+        "software--85e3772d-8bbf-57bf-a625-c7b8b1bb512f",
         "software--95f42735-fec2-5e79-844b-5bdc7808bda6",
+        "software--c66bc798-d724-5729-9fb1-13d06500c771",
         "software--d9d7bff7-7045-527f-ac09-e17822ae09a9",
         "software--ea6a4638-b8be-5388-b7cc-0d7cfae1b64c",
         "vulnerability--56cfba6c-3f6d-5bb8-b8ac-2ffd3ab92b66"
@@ -128114,7 +128162,19 @@
         },
         {
           "source_name": "reference",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://pwn.watch/i/fortinet-fortimanager-fortianalyzer-auth-bypass-cve-2026-147577"
+        },
+        {
+          "source_name": "reference",
           "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
         },
         {
           "source_name": "reference",
@@ -128132,9 +128192,9 @@
       "confidence": 95,
       "x_craftedsignal_brief_id": "brief-2026-12-10-fortinet-fortianalyzer-fortimanager-cve-2026-147577",
       "x_craftedsignal_event_id": "brief-2026-12-10-fortinet-fortianalyzer-fortimanager-cve-2026-147577",
-      "x_craftedsignal_revision": 2,
+      "x_craftedsignal_revision": 3,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-fortinet-fortianalyzer-fortimanager-cve-2026-147577/",
-      "x_craftedsignal_activity_at": "2026-12-10T19:37:08.000Z",
+      "x_craftedsignal_activity_at": "2026-12-11T01:39:58.000Z",
       "x_craftedsignal_severity": "critical",
       "x_craftedsignal_type": "threat",
       "x_craftedsignal_exploitation_evidence": {
@@ -165930,6 +165990,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--43a76a4a-5857-5709-93e2-2360c23ce534",
+      "name": "FortiManager Cloud (8.0.1–8.0.2, 7.6.8)",
+      "vendor": "Fortinet"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--43b34487-2ff0-5a81-a92a-3e67a97754eb",
       "name": "PocketSphinx (\u003c= 5.1.1)",
       "vendor": "cmusphinx"
@@ -168216,6 +168283,13 @@
     {
       "type": "software",
       "spec_version": "2.1",
+      "id": "software--64370dcd-0930-5823-bcd3-9a714dbd531c",
+      "name": "FortiAnalyzer Cloud (8.0.1–8.0.2, 7.6.8)",
+      "vendor": "Fortinet"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
       "id": "software--6460e714-9aa3-5601-8c5b-9488c08be972",
       "name": "Fast DDS (\u003e= 3.0.0, \u003c 3.2.5)",
       "vendor": "eProsima"
@@ -170467,6 +170541,13 @@
       "id": "software--85bcc4bf-80a4-5394-a6ab-b10fb9c701d6",
       "name": "Linux kernel (\u003e= 6.13, \u003c 6.15.5)",
       "vendor": "Linux"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--85e3772d-8bbf-57bf-a625-c7b8b1bb512f",
+      "name": "FortiManager (8.0.1–8.0.2, 7.6.8)",
+      "vendor": "Fortinet"
     },
     {
       "type": "software",
@@ -175034,6 +175115,13 @@
       "id": "software--c660f1fc-43c6-52e4-a58e-bd10c692bdf7",
       "name": "Fleet (\u003c 4.92.0)",
       "vendor": "Fleet"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--c66bc798-d724-5729-9fb1-13d06500c771",
+      "name": "FortiAnalyzer (8.0.1–8.0.2, 7.6.8)",
+      "vendor": "Fortinet"
     },
     {
       "type": "software",
