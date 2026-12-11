@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--79ce4d61-8a57-5a9b-917b-472b699d9a5c",
+  "id": "bundle--c4de0498-e626-55f7-8104-b22f30421e96",
   "objects": [
     {
       "type": "attack-pattern",
@@ -2031,6 +2031,22 @@
           "source_name": "mitre-attack",
           "external_id": "T1559",
           "url": "https://attack.mitre.org/techniques/T1559"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--8fc1d6d6-b1da-5334-98f0-dcf1ea8100d6",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2025-01-01T00:00:00.000Z",
+      "modified": "2025-01-01T00:00:00.000Z",
+      "name": "Exploitation for Credential Access",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1212",
+          "url": "https://attack.mitre.org/techniques/T1212"
         }
       ]
     },
@@ -77110,6 +77126,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--8ae3b3f8-29bc-5ea7-bed2-e6ef191ee683",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:35:05.000Z",
+      "modified": "2026-12-11T12:35:05.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--f4e4a660-0130-521d-bfbb-3659403d5f23",
+      "target_ref": "attack-pattern--8fc1d6d6-b1da-5334-98f0-dcf1ea8100d6"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--8ae4de1b-3c73-5aae-80ec-0747e8336fb5",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-27T21:20:21.000Z",
@@ -91465,6 +91492,17 @@
     {
       "type": "relationship",
       "spec_version": "2.1",
+      "id": "relationship--a5975417-5e0f-5a9e-8e0a-d5bb48086697",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:35:05.000Z",
+      "modified": "2026-12-11T12:35:05.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--f4e4a660-0130-521d-bfbb-3659403d5f23",
+      "target_ref": "attack-pattern--633c0a79-a71b-5eb7-9eca-504796091337"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
       "id": "relationship--a5993761-060d-54a6-941b-d2b94cbd1294",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-11-19T22:32:48.000Z",
@@ -102406,6 +102444,17 @@
       "relationship_type": "uses",
       "source_ref": "report--1fe2e6bb-271a-5461-a61f-793911bd8d92",
       "target_ref": "attack-pattern--2e4d9280-53f9-5f98-9c79-9970f1080b3d"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ba99c081-f09c-545b-a3fa-e85b3c76aa12",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:35:05.000Z",
+      "modified": "2026-12-11T12:35:05.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--f4e4a660-0130-521d-bfbb-3659403d5f23",
+      "target_ref": "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669"
     },
     {
       "type": "relationship",
@@ -387299,6 +387348,53 @@
       "x_craftedsignal_cvss_max": 7.8,
       "x_craftedsignal_epss_max": 0.00166,
       "x_craftedsignal_kev_status": "false"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--f4e4a660-0130-521d-bfbb-3659403d5f23",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T12:35:05.000Z",
+      "modified": "2026-12-11T12:35:05.000Z",
+      "name": "Segfault from Sensitive Process Detected",
+      "description": "## Overview\nThis rule monitors Linux kernel logs for segmentation faults originating from a defined list of sensitive services and authentication-related processes. A segmentation fault occurs when a program attempts to access an unauthorized memory location, leading to termination. Such events can indicate attempts to exploit buffer overflows, inject shared objects, or leverage other vulnerabilities to gain code execution or disrupt operation.\n\n## Attack Chain\nAn attacker may provide crafted requests to services such as sshd, sudo, pkexec, or web daemons to trigger a crash. This behavior may be associated with memory corruption or malicious library loading to gain code execution or access secrets.\n\n## Impact\nUnexpected crashes in sensitive processes can signify memory corruption, successful exploitation, or deliberate disruption of privileged execution and credential handling.\n\n## Recommendation\nInvestigate by correlating crash timestamps with application, authentication, and reverse-proxy logs plus inbound connections. Collect core dumps, journald entries, and kernel messages to extract faulting addresses and stack traces. Check for recent changes to executables or loaded libraries. If the crash is linked to suspicious activity, isolate the host, stop the service, and investigate for potential privilege escalation or credential access.",
+      "published": "2026-12-11T12:35:05.000Z",
+      "labels": [
+        "Domain: Endpoint",
+        "OS: Linux",
+        "Tactic: Credential Access",
+        "Tactic: Execution",
+        "Use Case: Threat Detection"
+      ],
+      "object_refs": [
+        "attack-pattern--0430c6d1-8cfb-5747-9d15-4549f2ef9669",
+        "attack-pattern--633c0a79-a71b-5eb7-9eca-504796091337",
+        "attack-pattern--8fc1d6d6-b1da-5334-98f0-dcf1ea8100d6",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-linux-segfault-detection",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-linux-segfault-detection/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://github.com/elastic/detection-rules/blob/main/rules/linux/credential_access_segfault_from_sensitive_process.toml"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-linux-segfault-detection",
+      "x_craftedsignal_event_id": "brief-2026-12-11-linux-segfault-detection",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-linux-segfault-detection/",
+      "x_craftedsignal_activity_at": "2026-12-11T12:35:05.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
     },
     {
       "type": "report",
