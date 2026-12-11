@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--59c928d6-14a9-5dee-b484-1909f1801ece",
+  "id": "bundle--16974aee-f022-54de-95e7-bf834cb91043",
   "objects": [
     {
       "type": "attack-pattern",
@@ -3914,6 +3914,17 @@
       "relationship_type": "has",
       "source_ref": "software--d4c64f7f-f7f7-5cd2-9211-141d73556d20",
       "target_ref": "vulnerability--ccff5cec-b85a-56bc-bfb0-bfad131e6337"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--007e596d-cbb3-5d5b-b626-630926af9156",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-09-18T19:41:19.000Z",
+      "modified": "2026-12-11T12:35:38.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--95dc9655-7686-521e-881a-ddb53af5859b",
+      "target_ref": "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef"
     },
     {
       "type": "relationship",
@@ -13165,17 +13176,6 @@
       "relationship_type": "has",
       "source_ref": "software--e35b319e-1291-540e-bb71-73c53b750c7d",
       "target_ref": "vulnerability--496cbbde-de4d-5e91-99ae-5fba6b6d10e8"
-    },
-    {
-      "type": "relationship",
-      "spec_version": "2.1",
-      "id": "relationship--542be8d3-b686-5f7b-8b04-9e8639060fef",
-      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
-      "created": "2026-09-18T19:41:19.000Z",
-      "modified": "2026-09-18T19:41:19.000Z",
-      "relationship_type": "uses",
-      "source_ref": "report--95dc9655-7686-521e-881a-ddb53af5859b",
-      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -30442,7 +30442,7 @@
       "id": "relationship--eba867f5-adfe-50ce-a920-931879af11f3",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T19:41:19.000Z",
-      "modified": "2026-09-18T19:41:19.000Z",
+      "modified": "2026-12-11T12:35:38.000Z",
       "relationship_type": "uses",
       "source_ref": "report--95dc9655-7686-521e-881a-ddb53af5859b",
       "target_ref": "attack-pattern--1c2f2ef4-96d1-5f02-86f0-bf0721251ef2"
@@ -57058,11 +57058,12 @@
       "id": "report--95dc9655-7686-521e-881a-ddb53af5859b",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-09-18T19:41:19.000Z",
-      "modified": "2026-09-18T19:41:19.000Z",
-      "name": "Suspicious Script Injection in AWS SageMaker Lifecycle Configurations",
-      "description": "## Overview\n\nSecurity teams should be aware of a persistent threat vector targeting AWS SageMaker notebook instances, where attackers modify lifecycle configurations to execute arbitrary code. SageMaker allows administrators to define 'OnCreate' and 'OnStart' scripts that run with root privileges whenever an instance is provisioned or launched. Attackers leverage the 'CreateNotebookInstanceLifecycleConfig' or 'UpdateNotebookInstanceLifecycleConfig' API actions to inject base64-encoded shell scripts. \n\nThese scripts, once decoded, often contain high-signal indicators of malicious intent, including reverse shell commands (e.g., using '/dev/tcp', 'nc -e', or 'socat'), unauthorized access to the Instance Metadata Service (IMDS) at '169.254.169.254' to steal credentials, or 'download-and-execute' patterns to fetch secondary malware. Because these configurations run as root on the notebook instance, a successful injection provides the attacker with immediate, elevated persistence and the ability to pivot within the AWS environment using the notebook's associated IAM execution role. This activity is critical for detection engineering as it represents a direct abuse of legitimate infrastructure management APIs to establish a persistent foothold.\n\n## Attack Chain\n\n1. Attacker obtains valid AWS IAM credentials with permissions to modify SageMaker configurations (e.g., 'sagemaker:UpdateNotebookInstanceLifecycleConfig').\n2. Attacker crafts a malicious script containing shell commands for persistence or credential theft.\n3. Attacker base64-encodes the script content to bypass simple string-based inspection.\n4. Attacker invokes the 'UpdateNotebookInstanceLifecycleConfig' API, supplying the encoded payload within the lifecycle configuration parameters.\n5. AWS CloudTrail logs the API call, capturing the request parameters, including the base64-encoded script.\n6. The target SageMaker notebook instance is started or created, triggering the 'OnStart' or 'OnCreate' script execution with root privileges.\n7. The script executes the embedded malicious payload, establishing a reverse shell, exfiltrating IAM credentials, or downloading additional tools.\n8. Attacker achieves persistent access to the notebook environment and uses the execution role's credentials for broader cloud reconnaissance or impact.\n\n## Impact\n\nSuccessful exploitation allows attackers to bypass notebook instance security controls, gain persistent root-level access, and exfiltrate sensitive cloud credentials. If the execution role assigned to the SageMaker notebook has broad IAM permissions, the attacker can leverage these credentials to escalate privileges, access other AWS services, or exfiltrate data stored in S3 or other connected resources.\n\n## Recommendation\n\nPrioritize monitoring of SageMaker configuration changes and implement automated analysis of lifecycle scripts.\n\n* Deploy the provided ESQL detection rule to your SIEM/data platform to identify base64-encoded payloads containing high-signal malicious indicators.\n* Enable AWS CloudTrail logging for all SageMaker API actions, specifically 'CreateNotebookInstanceLifecycleConfig' and 'UpdateNotebookInstanceLifecycleConfig'.\n* Audit current lifecycle configurations to ensure they only contain approved, business-critical automation scripts.\n* Enforce least-privilege IAM policies, restricting 'sagemaker:CreateNotebookInstanceLifecycleConfig' and 'sagemaker:UpdateNotebookInstanceLifecycleConfig' to a small group of authorized administrators.\n* Review IAM roles attached to SageMaker notebooks and minimize the scope of their permissions to prevent lateral movement following a compromise.\n",
+      "modified": "2026-12-11T12:35:38.000Z",
+      "name": "Amazon SageMaker Notebook Lifecycle Configuration Suspicious Script Content",
+      "description": "## Overview\nAmazon SageMaker notebook lifecycle configurations are shell scripts that execute as root during instance creation or startup. This detection logic decodes the base64-encoded content of OnStart and OnCreate scripts to identify high-signal indicators of malicious activity, including reverse shells, access to EC2 instance metadata (IMDS) for credential theft, download-and-execute commands, and persistence mechanisms.\n\n## Attack Chain\nAn attacker with permissions to modify lifecycle configurations can inject malicious shell commands. Because these scripts execute with root-level privileges on the notebook instance, successful execution leads to full system control, potential credential theft from the notebook's execution role, and established persistence.\n\n## Impact\nSuccessful exploitation allows attackers to gain root-level code execution on a SageMaker notebook instance, enabling credential theft, persistent code execution, and unauthorized resource utilization.\n\n## Recommendation\n- Ingest AWS CloudTrail logs via the Elastic AWS integration.\n- Investigate flagged lifecycle configurations by reviewing the 'Esql_priv.aws_cloudtrail_lifecycle_script' field in the alert.\n- Review the identity responsible for the change via 'aws.cloudtrail.user_identity.arn' and correlate with recent activity, including notebook creations or presigned URL generations.\n- Review all actions performed by the affected notebook's execution role since the suspicious configuration change.\n- Remove compromised lifecycle configurations, stop affected notebook instances, and rotate credentials for the notebook's execution role.\n- Restrict 'sagemaker:CreateNotebookInstanceLifecycleConfig' and 'sagemaker:UpdateNotebookInstanceLifecycleConfig' permissions to trusted administrators.",
       "published": "2026-09-18T19:41:19.000Z",
       "labels": [
+        "SageMaker",
         "aws",
         "cloud",
         "execution",
@@ -57070,7 +57071,7 @@
       ],
       "object_refs": [
         "attack-pattern--1c2f2ef4-96d1-5f02-86f0-bf0721251ef2",
-        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "attack-pattern--7013871c-d448-55a4-81ed-cffcce61c4ef",
         "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
         "software--00cb169b-4db3-5b1e-bcfc-f87146b88508"
       ],
@@ -57092,9 +57093,9 @@
       "confidence": 80,
       "x_craftedsignal_brief_id": "brief-2026-09-sagemaker-lifecycle-persistence",
       "x_craftedsignal_event_id": "brief-2026-09-sagemaker-lifecycle-persistence",
-      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_revision": 2,
       "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-09-sagemaker-lifecycle-persistence/",
-      "x_craftedsignal_activity_at": "2026-09-18T19:41:19.000Z",
+      "x_craftedsignal_activity_at": "2026-12-11T12:35:38.000Z",
       "x_craftedsignal_severity": "high",
       "x_craftedsignal_type": "advisory",
       "x_craftedsignal_exploitation_evidence": {

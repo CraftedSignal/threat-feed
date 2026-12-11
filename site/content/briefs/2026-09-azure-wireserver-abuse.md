@@ -1,14 +1,27 @@
 ---
-title: Abuse of Azure WireServer for Credential Access and Discovery
+brief_id: brief-2026-09-azure-wireserver-abuse
+event_id: brief-2026-09-azure-wireserver-abuse
+revision: 1
+activity_at: "2026-09-11T18:49:36Z"
+title: Azure WireServer Unusual Process Connection
 slug: 2026-09-azure-wireserver-abuse
-description: Adversaries with code execution on Azure Virtual Machines abuse the host-only WireServer endpoint at 168.63.129.16 to exfiltrate sensitive configuration data, certificates, and VM settings.
+description: Adversaries with code execution on an Azure virtual machine may attempt to interact with the Azure WireServer and HostGAPlugin address 168.63.129.16 to enumerate versions, transport certificates, and configuration settings.
 date: "2026-09-11T18:49:36Z"
-lastmod: "2026-09-19T13:09:26Z"
+lastmod: "2026-12-11T12:31:47Z"
 type: advisory
 types:
   - advisory
 severities:
   - medium
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: A
+  credibility: "1"
+  rating: A1
+  likelihood: likely
+qa_status:
+  verdict: pass
 tags:
   - credential-access
   - discovery
@@ -26,6 +39,8 @@ mitre_ttps:
     tactic_name: Credential Access
     technique_id: T1552
     technique_name: Unsecured Credentials
+    subtechnique_id: T1552.005
+    subtechnique_name: Cloud Instance Metadata API
     evidence: Adversaries abuse access to the Azure WireServer to exfiltrate sensitive configuration data.
     confidence_band: high
   - tactic_id: TA0007
@@ -34,6 +49,11 @@ mitre_ttps:
     technique_name: System Information Discovery
     evidence: Attackers interact with the fabric endpoint to enumerate versions.
     confidence_band: high
+  - tactic_id: TA0007
+    tactic_name: Discovery
+    technique_id: T1580
+    technique_name: Cloud Infrastructure Discovery
+    evidence: Adversaries with code execution on an Azure VM (including via Run Command) use curl, PowerShell, openssl, bun, or similar tools to enumerate versions, pull transport certificates, and read HostGAPlugin /vmSettings.
 references:
   - https://www.netspi.com/blog/technical-blog/cloud-pentesting/decrypting-vm-extension-settings-with-azure-wireserver/
   - https://cybercx.com.au/blog/azure-ssrf-metadata/
@@ -85,30 +105,23 @@ updates:
       - elastic
     source_urls:
       - https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/credential_access_azure_wireserver_unusual_process_connection.toml
+  - at: "2026-12-11T12:31:47Z"
+    level: L1
+    summary: 'added detection rule: Azure WireServer Unusual Process Connection'
+    sources:
+      - elastic
+    source_urls:
+      - https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/credential_access_azure_wireserver_unusual_process_connection.toml
 ---
 
-Adversaries with established code execution on Azure Virtual Machines are targeting the Azure internal WireServer and HostGAPlugin service, located at the non-routable IP 168.63.129.16, to conduct discovery and credential theft. This internal fabric endpoint is utilized by the Azure Guest Agent to manage GoalState, transport certificates, and VM settings. 
-
-By executing unauthorized commands against TCP ports 80 or 32526 on this endpoint, attackers can extract metadata and decrypt extension settings, facilitating further lateral movement or privilege escalation within the cloud environment. Attackers typically employ common system utilities such as curl, PowerShell, openssl, or scripting runtimes to interact with this service. This activity bypasses the intended agent-based communication flow. Defenders must distinguish legitimate Guest Agent traffic from unauthorized process execution, which often manifests as descendants of the Azure Guest Agent when utilizing features like Run Command or Custom Script Extensions.
+## Overview
+Adversaries with code execution on an Azure VM can use tools like curl, PowerShell, openssl, and other scripting runtimes to communicate with the internal Azure WireServer and HostGAPlugin management IP address (168.63.129.16) on TCP ports 80 or 32526. This endpoint is used by the guest agent for GoalState, transport certificates, and vmSettings. Unauthorized access attempts by shells, LOLBins, GTFOBins, and scripting runtimes are indicative of potential credential access or discovery.
 
 ## Attack Chain
-
-1. Attacker gains initial code execution on an Azure VM via techniques like command injection or compromised credentials.
-2. Attacker enumerates available services and identifies the local Azure fabric endpoint at 168.63.129.16.
-3. Attacker executes unauthorized commands using system tools (curl, PowerShell, openssl) to reach WireServer ports 80 or 32526.
-4. Attacker performs discovery by pulling version information and VM configuration state from the endpoint.
-5. Attacker requests transport certificates or specific URI paths like /vmSettings from the HostGAPlugin.
-6. Attacker uses openssl or other utilities to decrypt the retrieved sensitive blobs.
-7. Attacker utilizes exfiltrated secrets or identity tokens to escalate privileges or pivot within the Azure environment.
+Adversaries gain code execution on an Azure VM, potentially via Run Command or Custom Script extensions, and leverage common system utilities or scripts to interact with the WireServer management endpoint to pull sensitive information.
 
 ## Impact
-
-Successful exploitation allows attackers to gain unauthorized access to transport certificates, managed identity tokens, and sensitive VM configuration data. This compromise can lead to full VM control, lateral movement to other cloud services, and persistent access within the target's Azure tenant.
+Successful interaction with the WireServer can result in the extraction of transport certificates, vmSettings, and metadata, facilitating credential access and cloud infrastructure discovery.
 
 ## Recommendation
-
-Prioritize the implementation of process-to-network monitoring focusing on the WireServer IP 168.63.129.16.
-- Deploy the provided Sigma rule to alert on unauthorized binaries connecting to the specified WireServer ports.
-- Audit Azure Activity Logs for frequent `runCommand` or `CustomScriptExtension` actions that may indicate automation of this credential access technique.
-- Implement Azure Metadata Security Protocol (audit or enforce mode) to restrict which processes are permitted to communicate with the WireServer fabric.
-- Rotate managed identities and Service Access Signatures (SAS) immediately if unauthorized access to vmSettings or certificate blobs is detected.
+Monitor network connections to 168.63.129.16 on ports 80 or 32526 initiated by unauthorized processes. Exclude only legitimate agent binaries such as waagent and system python used by the agent. Review Azure Activity Logs for runCommand or extension-write operations and consider using the Azure Metadata Security Protocol to restrict access to the WireServer.

@@ -1,18 +1,50 @@
 ---
-title: Suspicious Script Injection in AWS SageMaker Lifecycle Configurations
+brief_id: brief-2026-09-sagemaker-lifecycle-persistence
+event_id: brief-2026-09-sagemaker-lifecycle-persistence
+revision: 2
+activity_at: "2026-12-11T12:35:38Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-11T12:35:38Z"
+    checksum: sha256:8b690f5cc229cabef4783ee761e1a5f2ff9d72282f656cd2aa1427709ecb5700
+    summary: added coverage for SageMaker
+    changed_fields:
+      - action_plan
+      - content
+      - exploitation_evidence
+      - lastmod
+      - summary
+      - tags
+      - title
+      - ttps
+      - updates
+    source_urls:
+      - https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/persistence_sagemaker_lifecycle_config_suspicious_script_content.toml
+title: Amazon SageMaker Notebook Lifecycle Configuration Suspicious Script Content
 slug: 2026-09-sagemaker-lifecycle-persistence
-description: Threat actors are targeting AWS SageMaker notebook lifecycle configurations to achieve persistent, root-level code execution by injecting malicious scripts that trigger automatically upon instance startup.
+description: This rule monitors for high-signal malicious patterns within decoded base64 scripts in Amazon SageMaker notebook lifecycle configurations, which execute with root privileges.
 date: "2026-09-18T19:41:19Z"
+lastmod: "2026-12-11T12:33:23Z"
 type: advisory
 types:
   - advisory
 severities:
   - high
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: A
+  credibility: "1"
+  rating: A1
+  likelihood: likely
+qa_status:
+  verdict: pass
 tags:
   - cloud
   - aws
   - persistence
   - execution
+  - SageMaker
 vendors:
   - Amazon
 products:
@@ -28,6 +60,8 @@ mitre_ttps:
     tactic_name: Execution
     technique_id: T1059
     technique_name: Command and Scripting Interpreter
+    subtechnique_id: T1059.004
+    subtechnique_name: Unix Shell
     evidence: This rule base64-decodes the OnStart/OnCreate script from the request and flags high-signal indicators... including reverse shells.
     confidence_band: high
 references:
@@ -43,39 +77,46 @@ action_plan:
       owner: Detection Engineering
       due: 48h
       evidence: Source detection rule definition
+  hunt_leads:
+    - lead: Identify SageMaker notebook lifecycle configuration updates or creations that include encoded scripts containing suspicious patterns indicative of persistence, such as unauthorized crontab entries or SSH authorized_keys modifications.
+      technique_id: T1546
+      data_needed:
+        - aws.cloudtrail.event_name
+        - aws.cloudtrail.request_parameters
+        - aws.cloudtrail.user_identity.arn
+      priority: high
+      confidence: high
+      disposition: hunt_now
+      evidence: A lifecycle configuration runs as root on the notebook instance, so a script with these patterns is a strong indicator of an attempt to backdoor the notebook, steal the execution role's credentials, or establish persistent code execution.
   mitigation_plan:
     - priority: immediate
       action: Restrict IAM permissions for sagemaker:CreateNotebookInstanceLifecycleConfig and sagemaker:UpdateNotebookInstanceLifecycleConfig
       owner: IT Operations
       addresses: Persistence and Execution TTPs
       evidence: Source response and remediation guide
+updates:
+  - at: "2026-12-11T12:33:23Z"
+    level: L1
+    summary: added coverage for SageMaker
+    sources:
+      - elastic
+    source_urls:
+      - https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/persistence_sagemaker_lifecycle_config_suspicious_script_content.toml
 ---
 
-Security teams should be aware of a persistent threat vector targeting AWS SageMaker notebook instances, where attackers modify lifecycle configurations to execute arbitrary code. SageMaker allows administrators to define 'OnCreate' and 'OnStart' scripts that run with root privileges whenever an instance is provisioned or launched. Attackers leverage the 'CreateNotebookInstanceLifecycleConfig' or 'UpdateNotebookInstanceLifecycleConfig' API actions to inject base64-encoded shell scripts. 
-
-These scripts, once decoded, often contain high-signal indicators of malicious intent, including reverse shell commands (e.g., using '/dev/tcp', 'nc -e', or 'socat'), unauthorized access to the Instance Metadata Service (IMDS) at '169.254.169.254' to steal credentials, or 'download-and-execute' patterns to fetch secondary malware. Because these configurations run as root on the notebook instance, a successful injection provides the attacker with immediate, elevated persistence and the ability to pivot within the AWS environment using the notebook's associated IAM execution role. This activity is critical for detection engineering as it represents a direct abuse of legitimate infrastructure management APIs to establish a persistent foothold.
+## Overview
+Amazon SageMaker notebook lifecycle configurations are shell scripts that execute as root during instance creation or startup. This detection logic decodes the base64-encoded content of OnStart and OnCreate scripts to identify high-signal indicators of malicious activity, including reverse shells, access to EC2 instance metadata (IMDS) for credential theft, download-and-execute commands, and persistence mechanisms.
 
 ## Attack Chain
-
-1. Attacker obtains valid AWS IAM credentials with permissions to modify SageMaker configurations (e.g., 'sagemaker:UpdateNotebookInstanceLifecycleConfig').
-2. Attacker crafts a malicious script containing shell commands for persistence or credential theft.
-3. Attacker base64-encodes the script content to bypass simple string-based inspection.
-4. Attacker invokes the 'UpdateNotebookInstanceLifecycleConfig' API, supplying the encoded payload within the lifecycle configuration parameters.
-5. AWS CloudTrail logs the API call, capturing the request parameters, including the base64-encoded script.
-6. The target SageMaker notebook instance is started or created, triggering the 'OnStart' or 'OnCreate' script execution with root privileges.
-7. The script executes the embedded malicious payload, establishing a reverse shell, exfiltrating IAM credentials, or downloading additional tools.
-8. Attacker achieves persistent access to the notebook environment and uses the execution role's credentials for broader cloud reconnaissance or impact.
+An attacker with permissions to modify lifecycle configurations can inject malicious shell commands. Because these scripts execute with root-level privileges on the notebook instance, successful execution leads to full system control, potential credential theft from the notebook's execution role, and established persistence.
 
 ## Impact
-
-Successful exploitation allows attackers to bypass notebook instance security controls, gain persistent root-level access, and exfiltrate sensitive cloud credentials. If the execution role assigned to the SageMaker notebook has broad IAM permissions, the attacker can leverage these credentials to escalate privileges, access other AWS services, or exfiltrate data stored in S3 or other connected resources.
+Successful exploitation allows attackers to gain root-level code execution on a SageMaker notebook instance, enabling credential theft, persistent code execution, and unauthorized resource utilization.
 
 ## Recommendation
-
-Prioritize monitoring of SageMaker configuration changes and implement automated analysis of lifecycle scripts.
-
-* Deploy the provided ESQL detection rule to your SIEM/data platform to identify base64-encoded payloads containing high-signal malicious indicators.
-* Enable AWS CloudTrail logging for all SageMaker API actions, specifically 'CreateNotebookInstanceLifecycleConfig' and 'UpdateNotebookInstanceLifecycleConfig'.
-* Audit current lifecycle configurations to ensure they only contain approved, business-critical automation scripts.
-* Enforce least-privilege IAM policies, restricting 'sagemaker:CreateNotebookInstanceLifecycleConfig' and 'sagemaker:UpdateNotebookInstanceLifecycleConfig' to a small group of authorized administrators.
-* Review IAM roles attached to SageMaker notebooks and minimize the scope of their permissions to prevent lateral movement following a compromise.
+- Ingest AWS CloudTrail logs via the Elastic AWS integration.
+- Investigate flagged lifecycle configurations by reviewing the 'Esql_priv.aws_cloudtrail_lifecycle_script' field in the alert.
+- Review the identity responsible for the change via 'aws.cloudtrail.user_identity.arn' and correlate with recent activity, including notebook creations or presigned URL generations.
+- Review all actions performed by the affected notebook's execution role since the suspicious configuration change.
+- Remove compromised lifecycle configurations, stop affected notebook instances, and rotate credentials for the notebook's execution role.
+- Restrict 'sagemaker:CreateNotebookInstanceLifecycleConfig' and 'sagemaker:UpdateNotebookInstanceLifecycleConfig' permissions to trusted administrators.
