@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--32c95bed-4488-5941-adf9-dff2c7598477",
+  "id": "bundle--b4ca9d3b-8ec8-5344-8929-9385ac3c249d",
   "objects": [
     {
       "type": "attack-pattern",
@@ -15297,6 +15297,17 @@
       "relationship_type": "has",
       "source_ref": "software--6be1fc81-1251-5684-bbc4-6d9e1d6fae82",
       "target_ref": "vulnerability--10a0cf2d-c4de-507c-b79e-e1bf0368e43e"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1414b519-de7b-591e-aede-f4058c1ba387",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T13:00:07.000Z",
+      "modified": "2026-12-11T13:00:07.000Z",
+      "relationship_type": "uses",
+      "source_ref": "report--7d8bbfd0-bd79-5f63-aa26-a434baf5be82",
+      "target_ref": "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb"
     },
     {
       "type": "relationship",
@@ -264582,6 +264593,45 @@
     {
       "type": "report",
       "spec_version": "2.1",
+      "id": "report--7d8bbfd0-bd79-5f63-aa26-a434baf5be82",
+      "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+      "created": "2026-12-11T13:00:07.000Z",
+      "modified": "2026-12-11T13:00:07.000Z",
+      "name": "MLflow: Remote arbitrary code execution",
+      "description": "## Overview\n\nMultiple vulnerabilities in MLflow can be exploited by a remote, anonymous attacker to execute arbitrary code. The code execution occurs within the context of the affected process or the current user. The source advisory does not provide specific CVE identifiers, affected version ranges, or remediation information.\n\n## Impact\n\nSuccessful exploitation allows a remote, anonymous attacker to execute arbitrary code with the privileges of the affected process or user.\n\n## Recommendation\n\nMonitor the BSI advisory portal for updates regarding affected versions or available patches.",
+      "published": "2026-12-11T13:00:07.000Z",
+      "object_refs": [
+        "attack-pattern--e6e63efe-42b5-57bd-b4b7-a8415ab979eb",
+        "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
+        "software--67584233-7e23-5227-aa78-6607d16dd2b8"
+      ],
+      "external_references": [
+        {
+          "source_name": "craftedsignal",
+          "external_id": "brief-2026-12-11-mlflow-code-execution",
+          "url": "https://feed.craftedsignal.io/briefs/2026-12-mlflow-code-execution/"
+        },
+        {
+          "source_name": "reference",
+          "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5233"
+        }
+      ],
+      "confidence": 60,
+      "x_craftedsignal_brief_id": "brief-2026-12-11-mlflow-code-execution",
+      "x_craftedsignal_event_id": "brief-2026-12-11-mlflow-code-execution",
+      "x_craftedsignal_revision": 1,
+      "x_craftedsignal_canonical_url": "https://feed.craftedsignal.io/briefs/2026-12-mlflow-code-execution/",
+      "x_craftedsignal_activity_at": "2026-12-11T13:00:07.000Z",
+      "x_craftedsignal_severity": "medium",
+      "x_craftedsignal_type": "advisory",
+      "x_craftedsignal_exploitation_evidence": {
+        "status": "unknown"
+      },
+      "x_craftedsignal_kev_status": "unknown"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
       "id": "report--7da31bdd-e000-5b71-947a-e80d64bf1f99",
       "created_by_ref": "identity--08adab07-f58c-527d-9c31-5fab939b0d7f",
       "created": "2026-12-02T13:01:15.000Z",
@@ -415592,6 +415642,12 @@
       "id": "software--674df1c5-822b-56d9-8e94-40e5e7d726cc",
       "name": "Video Conferencing with Zoom",
       "vendor": "Deepen Bajracharya"
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--67584233-7e23-5227-aa78-6607d16dd2b8",
+      "name": "MLflow"
     },
     {
       "type": "software",
