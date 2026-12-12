@@ -93,10 +93,12 @@ class SiteWorkflowContracts(unittest.TestCase):
         auth = action(deploy, 'google-github-actions/auth')['with']
         self.assertEqual(auth['service_account'], 'threat-feed-site-publisher@craftedsignal-prod.iam.gserviceaccount.com')
         deploy_run = next(s['run'] for s in steps(deploy) if s.get('name') == 'Publish immutable snapshot and deploy image')
-        for required in ['--if-generation-match=0', 'site-snapshots/', 'gcloud run services update feed-site-prod',
+        for required in ['upload-snapshot.py', '--commit "$COMMIT_SHA"', 'gcloud run services update feed-site-prod',
                          '--image "$image@$digest"', '--async', 'gcloud run services describe feed-site-prod',
                          'latestReadyRevisionName', 'sha256:', 'europe-west1-docker.pkg.dev']:
             self.assertIn(required, deploy_run)
+        self.assertNotIn('gcloud storage cp', deploy_run)
+        self.assertLess(deploy_run.index('tar -xzf'), deploy_run.index('upload-snapshot.py'))
         self.assertFalse(any('deploy-pages' in s.get('uses', '') for s in steps(deploy)))
         action(deploy, 'aquasecurity/setup-trivy')
         scan = 'trivy image --scanners vuln --severity HIGH,CRITICAL --ignore-unfixed --exit-code 1'

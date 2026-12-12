@@ -479,12 +479,11 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/site-build"
           sha256sum --check site-context.sha256
-          snapshot_sha="$(sha256sum site-cloud-run-context.tar.gz | cut -d ' ' -f 1)"
-          snapshot="gs://craftedsignal-prod-threat-feed-bundles/site-snapshots/$COMMIT_SHA/$snapshot_sha"
-          gcloud storage cp --if-generation-match=0 site-cloud-run-context.tar.gz "$snapshot/site.tar.gz"
-          gcloud storage cp --if-generation-match=0 site-inventory.json "$snapshot/site-inventory.json"
           mkdir "$RUNNER_TEMP/site-context"
           tar -xzf site-cloud-run-context.tar.gz -C "$RUNNER_TEMP/site-context"
+          # Direct media uploads avoid the CLI's unneeded bucket-list probe.
+          python3 "$RUNNER_TEMP/site-context/site/tools/cloud-run/upload-snapshot.py" \
+            --context site-cloud-run-context.tar.gz --inventory site-inventory.json --commit "$COMMIT_SHA"
           image="europe-west1-docker.pkg.dev/craftedsignal-prod/feed-site/feed-site:$COMMIT_SHA"
           gcloud auth configure-docker europe-west1-docker.pkg.dev --quiet
           docker build --platform linux/amd64 -f "$RUNNER_TEMP/site-context/site/tools/cloud-run/Dockerfile" -t "$image" "$RUNNER_TEMP/site-context"
