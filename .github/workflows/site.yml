@@ -489,8 +489,24 @@ jobs:
           docker build --platform linux/amd64 -f "$RUNNER_TEMP/site-context/site/tools/cloud-run/Dockerfile" -t "$image" "$RUNNER_TEMP/site-context"
           trivy image --scanners vuln --severity HIGH,CRITICAL --ignore-unfixed --exit-code 1 "$image"
           docker push "$image"
-          digest="$(gcloud artifacts docker images describe "$image" --format='value(image_summary.digest)')"
-          [[ "$digest" =~ ^sha256:[0-9a-f]{64}$ ]]
+          # A successful push records the registry-confirmed digest locally.
+          # Avoid the separate Artifact Registry management API and its IAM.
+          pushed="$(docker image inspect "$image" --format '{{range .RepoDigests}}{{println .}}{{end}}')"
+          digest=""
+          while IFS= read -r candidate; do
+            if [[ "$candidate" == "${image%:*}@sha256:"* ]]; then
+              candidate="${candidate##*@}"
+              if [[ -n "$digest" && "$digest" != "$candidate" ]]; then
+                echo "Ambiguous pushed repository digest" >&2
+                exit 1
+              fi
+              digest="$candidate"
+            fi
+          done <<< "$pushed"
+          if ! [[ "$digest" =~ ^sha256:[0-9a-f]{64}$ ]]; then
+            echo "Missing or invalid exact pushed repository digest" >&2
+            exit 1
+          fi
           suffix="r${COMMIT_SHA:0:12}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           revision="feed-site-prod-$suffix"
           gcloud run services update feed-site-prod --project craftedsignal-prod --region europe-west1 --image "$image@$digest" --revision-suffix "$suffix" --async --quiet

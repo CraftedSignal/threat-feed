@@ -106,6 +106,32 @@ class SiteWorkflowContracts(unittest.TestCase):
         self.assertLess(deploy_run.index(scan), deploy_run.index('docker push'))
 
 
+    def test_deploy_resolves_only_the_exact_successfully_pushed_repository_digest(self):
+        deploy_run = next(step['run'] for step in steps(self.jobs['deploy'])
+                          if step.get('name') == 'Publish immutable snapshot and deploy image')
+        self.assertNotIn('gcloud artifacts docker images describe', deploy_run)
+        self.assertIn('docker image inspect "$image"', deploy_run)
+        start = deploy_run.index('pushed=')
+        end = deploy_run.index('suffix=', start)
+        script = deploy_run[start:end] + '\nprintf "%s" "$digest"\n'
+        image = 'europe-west1-docker.pkg.dev/craftedsignal-prod/feed-site/feed-site:commit'
+        root = image.rsplit(':',1)[0]
+        good = 'sha256:' + 'a'*64
+        cases = [(root+'@'+good, True), ('other.example/site@'+good, False),
+                 (root+'@sha256:wrong', False), ('', False),
+                 (root+'@'+good+'\n'+root+'@sha256:'+'b'*64, False)]
+        with tempfile.TemporaryDirectory() as directory:
+            fake = Path(directory)/'docker'
+            fake.write_text('#!/bin/sh\nprintf "%s\\n" "$PUSHED_DIGESTS"\n')
+            fake.chmod(0o755)
+            for pushed, allowed in cases:
+                with self.subTest(pushed=pushed):
+                    result = subprocess.run(['bash','-euo','pipefail','-c',script], text=True,
+                        capture_output=True, env=os.environ | dict(image=image, PUSHED_DIGESTS=pushed,
+                        PATH=directory+os.pathsep+os.environ.get('PATH','')))
+                    self.assertEqual(result.returncode == 0, allowed, result.stderr)
+                    if allowed:self.assertEqual(result.stdout,good)
+
     def test_stages_only_current_stix_before_pages_upload(self):
         build = self.jobs['build']
         stage = next(i for i, s in enumerate(steps(build)) if 'npm run stage-stix' in s.get('run', ''))
