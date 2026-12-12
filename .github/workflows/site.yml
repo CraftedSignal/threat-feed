@@ -512,21 +512,9 @@ jobs:
             echo "Missing or invalid exact pushed repository digest" >&2
             exit 1
           fi
-          suffix="r${COMMIT_SHA:0:12}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
-          revision="feed-site-prod-$suffix"
-          gcloud run services update feed-site-prod --project craftedsignal-prod --region europe-west1 --image "$image@$digest" --revision-suffix "$suffix" --async --quiet
-          # Service-scoped IAM grants get/update; avoid operations.get polling.
-          for attempt in $(seq 1 90); do
-            echo "Checking expected Cloud Run revision readiness ($attempt/90)"
-            service="$(gcloud run services describe feed-site-prod --project craftedsignal-prod --region europe-west1 --format=json)"
-            if python3 -c 'import json,sys; s=json.load(sys.stdin).get("status",{}); ready=s.get("latestReadyRevisionName")==sys.argv[1] and any(c.get("type")=="Ready" and c.get("status")=="True" for c in s.get("conditions",[])); sys.exit(0 if ready else 1)' "$revision" <<< "$service"; then
-              echo "Verified ready revision: $revision"
-              exit 0
-            fi
-            sleep 5
-          done
-          echo "Cloud Run did not make the expected revision ready within the bounded wait" >&2
-          exit 1
+          gcloud run services update feed-site-prod --project craftedsignal-prod --region europe-west1 --image "$image@$digest" --async --quiet
+          # Let Cloud Run name revisions; verify the exact reconciled image.
+          python3 "$RUNNER_TEMP/site-context/site/tools/cloud-run/wait-ready.py" --image "$image@$digest"
 
   notify-subscribers:
     # Notify only after the matching batch is live. The diff starts at the
