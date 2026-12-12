@@ -54,6 +54,7 @@ jobs:
           # Upload original encrypted manifests, never private object references.
           assets=("$RUNNER_TEMP/feed-release/"*.json)
           gh release create "$TAG" \
+            --target "$COMMIT_SHA" \
             "${assets[@]}" \
             --title "Feed $TAG" \
             --notes "Bundle updated from commit $COMMIT_SHA" \
