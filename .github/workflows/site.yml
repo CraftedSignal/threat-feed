@@ -32,9 +32,13 @@ on:
       - "site/tailwind.config.js"
       - "site/scripts/**"
       - "site/tools/hugo/**"
+      - "site/tools/cloud-run/**"
       - ".github/workflows/site.yml"
       - ".github/scripts/install-hugo.sh"
       - ".github/scripts/install-feedcheck.py"
+      - ".github/scripts/materialize-feed.py"
+      - ".github/scripts/materialize-stix.py"
+      - ".github/scripts/site-inventory.py"
       - ".github/scripts/check_taxonomy_links.py"
       - ".github/scripts/validate-and-index.sh"
       - ".github/tooling/feedcheck.json"
@@ -150,7 +154,8 @@ jobs:
             site/ .github/workflows/site.yml \
             .github/scripts/install-hugo.sh .github/scripts/install-feedcheck.py \
             .github/scripts/check_taxonomy_links.py .github/scripts/validate-and-index.sh \
-            .github/tooling/feedcheck.json; then
+            .github/scripts/materialize-feed.py .github/scripts/materialize-stix.py \
+            .github/scripts/site-inventory.py .github/tooling/feedcheck.json; then
             echo "No undeployed site changes"
             echo "site_changed=false" >> "$GITHUB_OUTPUT"
           else

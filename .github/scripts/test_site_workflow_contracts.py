@@ -55,6 +55,9 @@ class SiteWorkflowContracts(unittest.TestCase):
                      'site/content/about.md', 'site/content/briefs/_index.md',
                      'site/static/fonts/inter.woff2', 'site/static/favicon.svg',
                      'site/package-lock.json', 'site/Makefile', 'site/tools/hugo/Dockerfile',
+                     'site/tools/cloud-run/main.go', 'site/tools/cloud-run/upload-snapshot.py',
+                     '.github/scripts/materialize-stix.py', '.github/scripts/materialize-feed.py',
+                     '.github/scripts/site-inventory.py',
                      'site/scripts/stage-current-stix-releases.mjs',
                      '.github/workflows/site.yml', '.github/scripts/install-hugo.sh',
                      '.github/scripts/install-feedcheck.py', '.github/scripts/check_taxonomy_links.py',
@@ -195,7 +198,8 @@ class SiteWorkflowContracts(unittest.TestCase):
         for path in ['.github/workflows/site.yml', '.github/scripts/install-hugo.sh',
                      '.github/scripts/install-feedcheck.py', '.github/scripts/check_taxonomy_links.py',
                      '.github/scripts/validate-and-index.sh',
-                     '.github/tooling/feedcheck.json']:
+                     '.github/scripts/materialize-feed.py', '.github/scripts/materialize-stix.py',
+                     '.github/scripts/site-inventory.py', '.github/tooling/feedcheck.json']:
             self.assertIn(path, comparison)
 
     def test_pinned_hugo_is_shared_and_dependabot_managed(self):
