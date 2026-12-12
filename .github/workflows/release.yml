@@ -49,16 +49,8 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           COMMIT_SHA: ${{ github.sha }}
-        run: |
-          TAG="v$(date -u +%Y.%m.%d)-${COMMIT_SHA:0:7}"
-          # Upload original encrypted manifests, never private object references.
-          assets=("$RUNNER_TEMP/feed-release/"*.json)
-          gh release create "$TAG" \
-            --target "$COMMIT_SHA" \
-            "${assets[@]}" \
-            --title "Feed $TAG" \
-            --notes "Bundle updated from commit $COMMIT_SHA" \
-            --latest
+        # Upload original encrypted manifests; retries retain verified bytes.
+        run: python3 .github/scripts/publish-feed-release.py "$RUNNER_TEMP/feed-release" --target "$COMMIT_SHA"
 
       - name: Publish immutable public STIX archive
         env:

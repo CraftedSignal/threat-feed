@@ -139,6 +139,7 @@ class SiteWorkflowContracts(unittest.TestCase):
                         names.index('Publish immutable public STIX archive'))
         create = next(step for step in release if step.get('name') == 'Create Release')
         self.assertIn('--target "$COMMIT_SHA"', create['run'])
+        self.assertIn('publish-feed-release.py', create['run'])
 
     def test_authentication_pins_the_providers_exact_allowed_audience(self):
         expected = 'projects/589210153874/locations/global/workloadIdentityPools/threat-feed-build/providers/github-main'
