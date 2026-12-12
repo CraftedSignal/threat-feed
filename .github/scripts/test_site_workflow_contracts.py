@@ -128,6 +128,17 @@ class SiteWorkflowContracts(unittest.TestCase):
         self.assertIn('--latest=false', publisher)
         self.assertNotIn('--clobber', archive['run'])
 
+    def test_authentication_pins_the_providers_exact_allowed_audience(self):
+        expected = 'projects/589210153874/locations/global/workloadIdentityPools/threat-feed-build/providers/github-main'
+        authenticated = []
+        for document in [self.site, workflow('release.yml')]:
+            for job in document['jobs'].values():
+                for step in steps(job):
+                    if 'google-github-actions/auth' in step.get('uses', ''):
+                        authenticated.append(step)
+                        self.assertEqual(step['with'].get('audience'), expected)
+        self.assertEqual(len(authenticated), 3)
+
     def test_skips_noop_schedules_and_bounds_notification_history(self):
         changes = self.jobs['changes']
         for name in ['site_changed', 'previous_sha', 'previous_comparable']:

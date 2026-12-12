@@ -307,6 +307,7 @@ jobs:
         uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
         with:
           workload_identity_provider: projects/589210153874/locations/global/workloadIdentityPools/threat-feed-build/providers/github-main
+          audience: projects/589210153874/locations/global/workloadIdentityPools/threat-feed-build/providers/github-main
           service_account: threat-feed-site-publisher@craftedsignal-prod.iam.gserviceaccount.com
           token_format: access_token
           access_token_scopes: https://www.googleapis.com/auth/devstorage.read_only
@@ -459,6 +460,7 @@ jobs:
         uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
         with:
           workload_identity_provider: projects/589210153874/locations/global/workloadIdentityPools/threat-feed-build/providers/github-main
+          audience: projects/589210153874/locations/global/workloadIdentityPools/threat-feed-build/providers/github-main
           service_account: threat-feed-site-publisher@craftedsignal-prod.iam.gserviceaccount.com
 
       - name: Set up gcloud
@@ -495,6 +497,7 @@ jobs:
           gcloud run services update feed-site-prod --project craftedsignal-prod --region europe-west1 --image "$image@$digest" --revision-suffix "$suffix" --async --quiet
           # Service-scoped IAM grants get/update; avoid operations.get polling.
           for attempt in $(seq 1 90); do
+            echo "Checking expected Cloud Run revision readiness ($attempt/90)"
             service="$(gcloud run services describe feed-site-prod --project craftedsignal-prod --region europe-west1 --format=json)"
             if python3 -c 'import json,sys; s=json.load(sys.stdin).get("status",{}); ready=s.get("latestReadyRevisionName")==sys.argv[1] and any(c.get("type")=="Ready" and c.get("status")=="True" for c in s.get("conditions",[])); sys.exit(0 if ready else 1)' "$revision" <<< "$service"; then
               echo "Verified ready revision: $revision"
