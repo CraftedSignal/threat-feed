@@ -128,6 +128,14 @@ class SiteWorkflowContracts(unittest.TestCase):
         self.assertIn('--latest=false', publisher)
         self.assertNotIn('--clobber', archive['run'])
 
+    def test_canonical_feed_release_precedes_archive_tags(self):
+        release = steps(workflow('release.yml')['jobs']['release'])
+        names = [step.get('name') for step in release]
+        # GitHub can select an archive as latest while no canonical release
+        # exists, even when the archive is created with --latest=false.
+        self.assertLess(names.index('Create Release'),
+                        names.index('Publish immutable public STIX archive'))
+
     def test_authentication_pins_the_providers_exact_allowed_audience(self):
         expected = 'projects/589210153874/locations/global/workloadIdentityPools/threat-feed-build/providers/github-main'
         authenticated = []

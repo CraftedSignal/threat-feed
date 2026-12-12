@@ -45,11 +45,6 @@ jobs:
           FEED_OBJECT_ACCESS_TOKEN: ${{ steps.objects.outputs.access_token }}
         run: python3 .github/scripts/materialize-stix.py --archive "$RUNNER_TEMP/stix-objects"
 
-      - name: Publish immutable public STIX archive
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 .github/scripts/publish-stix-archive.py "$RUNNER_TEMP/stix-objects" --target "$GITHUB_SHA"
-
       - name: Create Release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -63,3 +58,8 @@ jobs:
             --title "Feed $TAG" \
             --notes "Bundle updated from commit $COMMIT_SHA" \
             --latest
+
+      - name: Publish immutable public STIX archive
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/publish-stix-archive.py "$RUNNER_TEMP/stix-objects" --target "$GITHUB_SHA"
