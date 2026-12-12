@@ -97,9 +97,16 @@ class SiteWorkflowContracts(unittest.TestCase):
         self.assertEqual(auth['service_account'], 'threat-feed-site-publisher@craftedsignal-prod.iam.gserviceaccount.com')
         deploy_run = next(s['run'] for s in steps(deploy) if s.get('name') == 'Publish immutable snapshot and deploy image')
         for required in ['upload-snapshot.py', '--commit "$COMMIT_SHA"', 'gcloud run services update feed-site-prod',
-                         '--image "$image@$digest"', '--async', 'gcloud run services describe feed-site-prod',
-                         'latestReadyRevisionName', 'sha256:', 'europe-west1-docker.pkg.dev']:
+                         '--image "$image@$digest"', '--async', 'wait-ready.py',
+                         'sha256:', 'europe-west1-docker.pkg.dev']:
             self.assertIn(required, deploy_run)
+        self.assertNotIn('--revision-suffix', deploy_run)
+        ready = (ROOT / 'site/tools/cloud-run/wait-ready.py').read_text()
+        for required in ['observedGeneration','latestReadyRevisionName','latestCreatedRevisionName',
+                         'captured_generation','expected_image',
+                         "'gcloud','run','services','describe'"]:
+            self.assertIn(required, ready)
+        self.assertNotIn('operations', ready.split('def main():',1)[1])
         self.assertNotIn('gcloud storage cp', deploy_run)
         self.assertLess(deploy_run.index('tar -xzf'), deploy_run.index('upload-snapshot.py'))
         self.assertFalse(any('deploy-pages' in s.get('uses', '') for s in steps(deploy)))
@@ -115,7 +122,7 @@ class SiteWorkflowContracts(unittest.TestCase):
         self.assertNotIn('gcloud artifacts docker images describe', deploy_run)
         self.assertIn('docker image inspect "$image"', deploy_run)
         start = deploy_run.index('pushed=')
-        end = deploy_run.index('suffix=', start)
+        end = deploy_run.index('gcloud run services update', start)
         script = deploy_run[start:end] + '\nprintf "%s" "$digest"\n'
         image = 'europe-west1-docker.pkg.dev/craftedsignal-prod/feed-site/feed-site:commit'
         root = image.rsplit(':',1)[0]
