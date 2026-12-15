@@ -17,7 +17,7 @@ class PublishFeedReleaseTests(unittest.TestCase):
     def setUp(self):
         self.target = 'a'*40
         self.tag = 'v2026.12.12-'+self.target[:7]
-        self.repository = 'CraftedSignal/threat-feed-live'
+        self.repository = 'CraftedSignal/threat-feed'
 
     def run_publish(self, callback, files=None):
         with tempfile.TemporaryDirectory() as directory:

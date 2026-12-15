@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 import subprocess
 
-REPOSITORY = 'CraftedSignal/threat-feed-live'
+REPOSITORY = 'CraftedSignal/threat-feed'
 
 
 def gh(*args, check=True):
