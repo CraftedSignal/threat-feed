@@ -1,25 +1,65 @@
 ---
-title: Automated LLM-Based User Account Compromise Triage
+brief_id: brief-2026-08-llm-compromised-user-triage
+event_id: brief-2026-08-llm-compromised-user-triage
+revision: 2
+activity_at: "2026-12-15T18:12:17Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-15T18:12:17Z"
+    checksum: sha256:ff2239141e0308156a288e76ff9392f975bede2b6d8f059bee4becbb250fbd98
+    summary: added coverage for Elastic Stack (9.4.0+)
+    changed_fields:
+      - action_plan
+      - affected_products
+      - content
+      - exploitation_evidence
+      - lastmod
+      - qa_status
+      - source_assessment
+      - summary
+      - tags
+      - title
+      - updates
+    source_urls:
+      - https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/multiple_alerts_llm_compromised_user_triage.toml
+title: 'Elastic Stack: LLM-based compromised user triage rule'
 slug: 2026-08-llm-compromised-user-triage
-description: An automated detection framework that uses Large Language Models to correlate disparate security alerts and assess potential account compromise based on behavioral indicators.
+description: Elastic has introduced a higher-order detection rule that uses LLM analysis to correlate multiple security alerts for a single user to identify potential account compromise.
 date: "2026-08-01T01:42:24Z"
-lastmod: "2026-10-01T20:07:04Z"
+lastmod: "2026-12-15T18:11:50Z"
 type: advisory
 types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: A
+  credibility: "1"
+  rating: A1
+  likelihood: likely
+qa_status:
+  verdict: pass
+  validation_status: Reviewed against official Elastic detection rule source
 tags:
   - identity-compromise
   - llm-security
   - detection-engineering
   - automated-triage
+  - Identity
+  - Threat Detection
+  - LLM
+  - Identity and Access Audit
 vendors:
   - Elastic
 products:
-  - Elastic Stack (9.3.0)
-  - Elastic Stack
   - Elastic Security
+  - Elastic Stack
+  - Elastic Stack (9.4.0+)
+product_versions:
+  - product: Elastic Stack
+    range: 9.3.0
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -43,6 +83,32 @@ references:
   - https://www.elastic.co/docs/reference/query-languages/esql/esql-commands#esql-completion
   - https://www.elastic.co/security-labs/elastic-advances-llm-security
   - https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/multiple_alerts_llm_compromised_user_triage.toml
+action_plan:
+  priority: elevated
+  owners:
+    - Detection Engineering
+    - SOC
+  immediate_actions:
+    - action: Deploy and tune the LLM-based triage rule in the Elastic Security environment.
+      owner: Detection Engineering
+      due: 7d
+      evidence: Rule ID 3dc4e312-346b-4a10-b05f-450e1eeab91c
+  hunt_leads:
+    - lead: Investigate users with alerts spanning multiple hosts, even if they do not meet the 3-alert threshold of the automated rule.
+      technique_id: T1021
+      data_needed:
+        - Authentication logs
+        - Kibana alert telemetry
+      priority: medium
+      confidence: medium
+      disposition: hunt_now
+      evidence: Multi-host activity is flagged as a high-value indicator for lateral movement.
+  mitigation_plan:
+    - priority: short_term
+      action: Review OAuth tokens and API keys for users flagged by the LLM triage rule.
+      owner: SOC
+      addresses: Compromised credential persistence
+      evidence: Detection rule investigation guide
 updates:
   - at: "2026-09-19T13:16:30Z"
     level: L1
@@ -58,28 +124,26 @@ updates:
       - elastic
     source_urls:
       - https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/multiple_alerts_llm_compromised_user_triage.toml
+  - at: "2026-12-15T18:11:50Z"
+    level: L2
+    summary: added coverage for Elastic Stack (9.4.0+)
+    sources:
+      - elastic
+    source_urls:
+      - https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/multiple_alerts_llm_compromised_user_triage.toml
 ---
 
-This detection capability, introduced for the Elastic Stack (version 9.3.0+), implements an automated triage mechanism using Large Language Models (LLM) to identify compromised user accounts. The rule functions as a higher-order detection, aggregating existing security alerts within a 30-minute window to look for patterns indicative of credential theft or unauthorized access. By analyzing cross-host activity, MITRE ATT&CK tactic progression, and source anomalies, the integrated LLM generates a confidence score and a verdict for each user. This automated analysis assists SOC analysts in filtering through high volumes of signal, specifically highlighting cases where multiple rules have triggered against a single user across different data sources, such as endpoint authentication logs or cloud provider activity.
+## Overview
 
-## Attack Chain
-
-1. Initial access via credential theft or phishing against a specific user entity.
-2. The attacker triggers multiple low-to-medium fidelity security rules across the network.
-3. The compromised user account performs activity across multiple hosts (lateral movement).
-4. Disparate security signals are generated in the SIEM, including credential access or unusual file modifications.
-5. The LLM-based triage rule aggregates these signals by unique user ID and username.
-6. The LLM evaluates the aggregated alert context for malicious patterns (e.g., initial access to lateral movement).
-7. The rule filters and surfaces high-confidence (score > 0.7) indicators of account compromise for analyst review.
-8. SOC teams initiate response actions such as account suspension or MFA reset based on the LLM verdict.
+Elastic has released a new higher-order detection rule (Rule ID 3dc4e312-346b-4a10-b05f-450e1eeab91c) designed to automate the triage of suspicious user behavior. The rule uses ES|QL and the Elastic Inference Service (defaulting to Claude Sonnet 4.6) to analyze correlated alerts for a single user across multiple hosts and data sources. It evaluates indicators such as MITRE ATT&CK tactic progression, geographic anomalies, and multi-host activity to assign a verdict and confidence score, helping SOC teams prioritize potential credential theft or unauthorized access.
 
 ## Impact
 
-Successful account compromise often leads to unauthorized data access, lateral movement within the environment, and potential exfiltration. By automating the triage of these multi-faceted attacks, the rule reduces the time-to-detect and prevents attackers from lingering within a compromised account by surfacing hidden correlations that human analysts might miss in a high-alert-volume environment.
+The rule assists in identifying account compromise by aggregating disparate alerts into a summarized finding. It is designed to flag activity indicative of lateral movement or unauthorized credential use. The rule specifically filters for users with 3 to 50 alerts across at least two distinct rule types.
 
 ## Recommendation
 
-- Deploy the ES|QL triage rule on Elastic Stack 9.3.0 or later to automate the identification of compromised credentials.
-- Configure the LLM connector in the Elastic Stack to utilize a trusted provider such as Azure OpenAI, Amazon Bedrock, or the native managed LLM v2 if using Elastic Cloud.
-- Prioritize investigations where the LLM verdict is 'TP' (True Positive) and the confidence score exceeds 0.9.
-- Conduct regular audits of users identified by this rule to verify legitimacy and prevent drift in credential access patterns.
+- Deploy this rule in environments running Elastic Stack 9.4.0 or later with appropriate Elastic Inference Service configurations.
+- For high-confidence alerts (>0.9), consider immediate account suspension, password resets, and MFA re-enrollment.
+- Review the `Esql.summary` and `Esql.confidence` fields provided by the LLM output to evaluate the rationale for the flag.
+- Conduct follow-up investigations by correlating alert data with HR systems, directory logs, and recent authentication patterns.
