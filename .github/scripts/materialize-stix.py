@@ -11,7 +11,7 @@ import urllib.request
 SPEC = importlib.util.spec_from_file_location('feed_objects', Path(__file__).with_name('materialize-feed.py'))
 FEED = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(FEED)
-ARCHIVE = 'https://github.com/CraftedSignal/threat-feed-live/releases/download/'
+ARCHIVE = 'https://github.com/CraftedSignal/threat-feed/releases/download/'
 
 
 class HTTPSOnlyRedirect(urllib.request.HTTPRedirectHandler):

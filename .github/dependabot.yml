@@ -46,3 +46,9 @@ updates:
       - "dependencies"
     commit-message:
       prefix: "chore(hugo):"
+    ignore:
+      # v0.171.1 (2026-12-07) and v0.172.1 (2026-12-13) each took the site
+      # down with a Hugo deadlock in the production build. Lift this only
+      # after a newer release passes repeated full production builds.
+      - dependency-name: "gohugoio/hugo"
+        versions: [">= 0.171.0"]

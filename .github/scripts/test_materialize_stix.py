@@ -46,7 +46,7 @@ class MaterializeSTIXTests(unittest.TestCase):
         digest = 'a'*64
         data = MODULE.fetch_public_stix('https://storage.googleapis.com/ignored/'+digest+'.json', 2, opener=opener)
         self.assertEqual(data, b'{}')
-        self.assertEqual(urls, [f'https://github.com/CraftedSignal/threat-feed-live/releases/download/stix-objects-aaa/stix-sha256-{digest}.json'])
+        self.assertEqual(urls, [f'https://github.com/CraftedSignal/threat-feed/releases/download/stix-objects-aaa/stix-sha256-{digest}.json'])
 
     def test_rejects_non_bundle_public_object(self):
         with self.assertRaisesRegex(ValueError, 'STIX'):

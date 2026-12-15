@@ -42,7 +42,7 @@ def gh(*args, check=True):
 
 
 def publish(root, repository, target):
-    if not re.fullmatch(r'CraftedSignal/threat-feed-live', repository):
+    if not re.fullmatch(r'CraftedSignal/threat-feed', repository):
         raise ValueError('STIX archive publication is restricted to the live public feed')
     for tag, paths in archive_plan(root).items():
         release = gh('api', f'repos/{repository}/releases/tags/{tag}', check=False)
@@ -70,7 +70,7 @@ def publish(root, repository, target):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('archive', type=Path)
-    parser.add_argument('--repo', default='CraftedSignal/threat-feed-live')
+    parser.add_argument('--repo', default='CraftedSignal/threat-feed')
     parser.add_argument('--target', required=True)
     args = parser.parse_args()
     publish(args.archive, args.repo, args.target)
