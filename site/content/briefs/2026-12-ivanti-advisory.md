@@ -1,12 +1,29 @@
 ---
 brief_id: brief-2026-12-09-ivanti-advisory
 event_id: brief-2026-12-09-ivanti-advisory
-revision: 1
-activity_at: "2026-12-09T03:02:30Z"
+revision: 2
+activity_at: "2026-12-15T14:39:22Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-15T14:39:22Z"
+    checksum: sha256:42e05eab5321addc07a02f74884f1864b41065977fc0c17b42f92bfa2ad9a3b7
+    summary: poc_available
+    changed_fields:
+      - cve_verification
+      - cves
+      - has_poc
+      - lastmod
+      - poc_references
+      - priority_signals
+      - references
+      - updates
+    source_urls:
+      - https://sploitus.com/exploit?id=7D17BF49-27C3-501A-83AC-87FE64D1F289&utm_source=rss&utm_medium=rss
 title: Ivanti Security Advisory AV26-1242
 slug: 2026-12-ivanti-advisory
 description: Ivanti has reported multiple vulnerabilities affecting its IT Service Management and Virtual Traffic Manager products.
 date: "2026-12-09T03:02:30Z"
+lastmod: "2026-12-15T14:37:37Z"
 type: advisory
 types:
   - advisory
@@ -17,6 +34,9 @@ exploitation_evidence:
 source_assessment: {}
 cpes:
   - cpe:2.3:a:ivanti:virtual_traffic_manager:*:*:*:*:*:*:*:*
+has_poc: true
+poc_references:
+  - https://sploitus.com/exploit?id=7D17BF49-27C3-501A-83AC-87FE64D1F289&utm_source=rss&utm_medium=rss
 tags:
   - patch-management
 vendors:
@@ -28,17 +48,37 @@ products:
 product_versions:
   - product: Virtual Traffic Manager
     range: < 22.9R7
+cve_verification:
+  CVE-2026-141275:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-15T14:37:37.003298863Z
+  CVE-2026-142393:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-15T14:37:37.644613163Z
 cves:
   - id: CVE-2026-141275
     cvss: 9.8
+    epss: 0.04348
     kev_status: "false"
   - id: CVE-2026-142393
     cvss: 7.2
+    epss: 0.03348
     kev_status: "false"
 references:
   - https://cyber.gc.ca/en/alerts-advisories/ivanti-security-advisory-av26-1242
   - https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-ITSM-Multiple-CVEs?language=en_US
   - https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Virtual-Traffic-Manager-CVE-2026-141275-CVE-2026-142393?language=en_US
+  - https://sploitus.com/exploit?id=7D17BF49-27C3-501A-83AC-87FE64D1F289&utm_source=rss&utm_medium=rss
+updates:
+  - at: "2026-12-15T14:37:37Z"
+    level: L2
+    summary: poc_available
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=7D17BF49-27C3-501A-83AC-87FE64D1F289&utm_source=rss&utm_medium=rss
 ---
 
 ## Overview
