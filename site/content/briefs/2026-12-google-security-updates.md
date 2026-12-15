@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 70
-activity_at: "2026-12-11T01:13:40Z"
+revision: 71
+activity_at: "2026-12-15T11:13:20Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -796,11 +796,24 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-59062
+  - revision: 71
+    at: "2026-12-15T11:13:20Z"
+    checksum: sha256:537ee1a44d4d375ceabc80b773d1e26d04cea0fae7247876242bee214686ed8b
+    summary: added CVE-2026-58932
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58932
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-11T01:06:31Z"
+lastmod: "2026-12-12T00:57:10Z"
 type: threat
 types:
   - threat
@@ -829,115 +842,123 @@ cve_verification:
   CVE-2020-26269:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T22:07:16.836686084Z
+    checked_at: 2026-12-11T23:24:00.583993781Z
   CVE-2026-0021:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T22:07:17.365366665Z
+    checked_at: 2026-12-11T23:24:01.18210517Z
   CVE-2026-2648:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T22:07:17.830866196Z
+    source: cve_program
+    checked_at: 2026-12-11T23:24:04.090318898Z
   CVE-2026-4455:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T22:07:18.577339433Z
+    source: cve_program
+    checked_at: 2026-12-11T23:24:04.645987538Z
   CVE-2026-6306:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T22:07:22.744279078Z
+    checked_at: 2026-12-11T23:24:08.692761683Z
   CVE-2026-28592:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T22:07:18.063683012Z
+    source: cve_program
+    checked_at: 2026-12-11T23:24:04.274713775Z
   CVE-2026-28646:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T22:07:18.321392637Z
+    source: cve_program
+    checked_at: 2026-12-11T23:24:04.460513721Z
   CVE-2026-45530:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T22:07:18.829345539Z
+    source: cve_program
+    checked_at: 2026-12-11T23:24:04.832448264Z
   CVE-2026-49936:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T22:07:19.086019324Z
+    source: cve_program
+    checked_at: 2026-12-11T23:24:05.018997121Z
   CVE-2026-55267:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T22:07:19.32504603Z
+    source: cve_program
+    checked_at: 2026-12-11T23:24:05.203393558Z
   CVE-2026-55268:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T22:07:19.598730025Z
+    source: nvd
+    checked_at: 2026-12-11T23:24:05.450407403Z
   CVE-2026-55291:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T22:07:19.791814261Z
+    checked_at: 2026-12-11T23:24:05.720572908Z
+  CVE-2026-55293:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-11T16:09:52.281043971Z
   CVE-2026-55296:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T22:07:19.976366799Z
+    checked_at: 2026-12-11T23:24:05.906952474Z
   CVE-2026-58820:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T22:07:20.163756945Z
+    checked_at: 2026-12-11T23:24:06.092309622Z
   CVE-2026-58849:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T22:07:20.348332272Z
+    checked_at: 2026-12-11T23:24:06.277591078Z
   CVE-2026-58858:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T22:07:20.531184189Z
+    checked_at: 2026-12-11T23:24:06.463142145Z
   CVE-2026-58860:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T22:07:20.718742946Z
+    checked_at: 2026-12-11T23:24:06.649847641Z
   CVE-2026-58887:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T22:07:20.903041432Z
+    checked_at: 2026-12-11T23:24:06.835009638Z
   CVE-2026-58889:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T22:07:21.086152939Z
-  CVE-2026-58940:
+    checked_at: 2026-12-11T23:24:07.021250004Z
+  CVE-2026-58932:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T08:08:43.471137532Z
+    checked_at: 2026-12-12T00:57:10.546363005Z
+  CVE-2026-58940:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-11T15:56:25.428817194Z
   CVE-2026-58948:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T22:07:21.271221395Z
+    checked_at: 2026-12-11T23:24:07.206924681Z
   CVE-2026-58950:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T22:07:21.457877761Z
+    checked_at: 2026-12-11T23:24:07.392626168Z
   CVE-2026-58952:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T22:07:21.642359718Z
+    checked_at: 2026-12-11T23:24:07.579084544Z
   CVE-2026-58999:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T22:07:21.826073855Z
+    checked_at: 2026-12-11T23:24:07.763691451Z
   CVE-2026-59036:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T22:07:22.008811132Z
+    checked_at: 2026-12-11T23:24:07.947570708Z
   CVE-2026-59038:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T22:07:22.193883308Z
+    checked_at: 2026-12-11T23:24:08.133076204Z
   CVE-2026-59040:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T22:07:22.377309515Z
+    checked_at: 2026-12-11T23:24:08.321528361Z
   CVE-2026-59041:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T22:07:22.561448432Z
+    checked_at: 2026-12-11T23:24:08.507276977Z
   CVE-2026-59062:
     status: verified
     source: nvd
@@ -945,311 +966,347 @@ cve_verification:
   CVE-2026-104156:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T22:58:03.178433249Z
+    checked_at: 2026-12-11T23:24:01.394135126Z
   CVE-2026-141718:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T15:34:21.345462614Z
+    checked_at: 2026-12-11T15:56:13.004104407Z
   CVE-2026-141722:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T15:34:21.617351459Z
+    checked_at: 2026-12-11T15:56:13.232561283Z
   CVE-2026-141729:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T08:23:10.977652181Z
+    checked_at: 2026-12-11T15:56:13.471034289Z
+  CVE-2026-141768:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-11T21:48:12.657132528Z
+  CVE-2026-141773:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-11T20:11:46.953756207Z
+  CVE-2026-141774:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-11T20:11:51.502127814Z
+  CVE-2026-141776:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-11T20:11:55.806969596Z
+  CVE-2026-141783:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-11T20:12:00.4521031Z
   CVE-2026-141836:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T22:07:17.58315539Z
+    checked_at: 2026-12-11T23:24:01.604348323Z
   CVE-2026-141839:
     status: verified
+    source: nvd
+    checked_at: 2026-12-11T23:24:01.882019667Z
+  CVE-2026-141842:
+    status: verified
     source: cve_program
-    checked_at: 2026-12-10T22:07:26.684219257Z
+    checked_at: 2026-12-11T23:24:49.728465044Z
   CVE-2026-141843:
     status: verified
     source: nvd
-    checked_at: 2026-12-11T00:06:29.794321835Z
+    checked_at: 2026-12-12T00:57:10.059848535Z
   CVE-2026-141855:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T22:56:15.997105394Z
+    checked_at: 2026-12-11T23:24:02.118810463Z
   CVE-2026-141858:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T22:19:05.300415253Z
+    checked_at: 2026-12-11T23:24:02.326851029Z
   CVE-2026-141869:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T22:19:18.406962877Z
+    checked_at: 2026-12-11T23:24:02.554991455Z
   CVE-2026-141873:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T12:57:27.012841922Z
+    checked_at: 2026-12-11T13:44:57.359250365Z
   CVE-2026-141875:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T12:57:26.794867466Z
+    checked_at: 2026-12-11T13:44:57.140101168Z
   CVE-2026-141877:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T22:19:30.118037245Z
+    checked_at: 2026-12-11T23:24:02.821864151Z
   CVE-2026-147855:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T15:34:21.854686624Z
+    checked_at: 2026-12-11T15:56:13.706694014Z
   CVE-2026-147857:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T15:34:22.146627349Z
+    checked_at: 2026-12-11T15:56:13.978613769Z
   CVE-2026-147862:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T15:34:22.335993466Z
+    checked_at: 2026-12-11T15:56:14.162914026Z
   CVE-2026-147868:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T15:34:22.525140192Z
+    checked_at: 2026-12-11T15:56:14.348646882Z
   CVE-2026-147870:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T15:34:22.713956359Z
+    checked_at: 2026-12-11T15:56:14.533058909Z
   CVE-2026-147875:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T15:34:22.910270235Z
+    checked_at: 2026-12-11T15:56:14.719421495Z
   CVE-2026-147880:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T15:34:23.102924752Z
+    checked_at: 2026-12-11T15:56:14.905783102Z
+  CVE-2026-147885:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-11T23:24:03.037061727Z
   CVE-2026-147890:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:31:39.441495442Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:15.092160979Z
   CVE-2026-147891:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:31:42.866851161Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:15.278117375Z
   CVE-2026-147895:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:31:46.639470986Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:15.464361002Z
   CVE-2026-147896:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:31:49.817978789Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:15.649038648Z
   CVE-2026-147897:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:31:52.627534429Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:15.836114195Z
   CVE-2026-147905:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:31:55.506118868Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:16.022837611Z
   CVE-2026-147909:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T07:31:58.341028438Z
+    checked_at: 2026-12-11T15:56:16.178756419Z
   CVE-2026-147911:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:32:01.349038055Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:16.451174023Z
   CVE-2026-147913:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:32:04.655478176Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:16.63736677Z
   CVE-2026-147920:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:32:07.819899701Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:16.824258646Z
   CVE-2026-147937:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:32:10.926254956Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:17.010827272Z
   CVE-2026-147939:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:32:14.10963613Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:17.197082929Z
   CVE-2026-147950:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T07:32:17.457424572Z
+    checked_at: 2026-12-11T15:56:17.382828525Z
   CVE-2026-147954:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:32:20.686340156Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:17.566318042Z
   CVE-2026-147956:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T07:32:23.89144437Z
+    checked_at: 2026-12-11T15:56:17.751530548Z
   CVE-2026-147960:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:32:26.827567749Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:17.937345925Z
   CVE-2026-147962:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T07:32:30.109772101Z
+    checked_at: 2026-12-11T15:56:18.124302902Z
   CVE-2026-147963:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T07:32:33.231354336Z
+    checked_at: 2026-12-11T15:56:18.309400328Z
   CVE-2026-147964:
     status: verified
+    source: cve_program
+    checked_at: 2026-12-11T15:56:18.496051304Z
+  CVE-2026-147965:
+    status: verified
     source: nvd
-    checked_at: 2026-12-10T07:32:36.297502441Z
+    checked_at: 2026-12-11T20:15:03.560042354Z
   CVE-2026-147966:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T07:32:39.184391101Z
+    checked_at: 2026-12-11T15:56:18.682794731Z
   CVE-2026-147967:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T07:32:42.283124697Z
+    checked_at: 2026-12-11T15:56:18.869418997Z
+  CVE-2026-147973:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-11T15:56:19.054824784Z
   CVE-2026-147982:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:32:45.408706412Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:19.24082229Z
   CVE-2026-147987:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T22:19:34.736995219Z
+    source: cve_program
+    checked_at: 2026-12-11T23:24:03.310997872Z
   CVE-2026-147998:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T07:32:48.40647103Z
+    checked_at: 2026-12-11T15:56:19.427860977Z
   CVE-2026-148002:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T07:32:51.724816866Z
+    checked_at: 2026-12-11T15:56:19.615194003Z
   CVE-2026-148005:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:32:54.733885867Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:19.80322258Z
   CVE-2026-148012:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:42:44.905464777Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:19.987275646Z
   CVE-2026-148017:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:42:48.087097943Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:20.172533713Z
   CVE-2026-148029:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:44:16.343852135Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:20.378139239Z
   CVE-2026-148034:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:44:19.302980391Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:20.564223165Z
   CVE-2026-148036:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:44:22.481222253Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:20.750676672Z
   CVE-2026-148037:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:44:25.681409165Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:20.937664678Z
   CVE-2026-148044:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T08:07:08.845688844Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:21.122714705Z
   CVE-2026-148047:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:44:31.825107274Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:21.307956191Z
   CVE-2026-148048:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:44:34.965899626Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:21.492660518Z
   CVE-2026-148049:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:44:38.049121309Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:21.680869895Z
   CVE-2026-148051:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:44:41.403736739Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:21.867104281Z
   CVE-2026-148052:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:44:44.417245404Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:22.053197248Z
   CVE-2026-148065:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:44:47.538522595Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:22.238937494Z
   CVE-2026-148068:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T07:44:50.997210133Z
+    checked_at: 2026-12-11T15:56:22.426189041Z
   CVE-2026-148071:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T22:19:51.521169488Z
+    source: cve_program
+    checked_at: 2026-12-11T23:24:03.498228708Z
   CVE-2026-148077:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T15:34:23.248434509Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:22.613709817Z
   CVE-2026-148079:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T07:44:54.080061437Z
+    checked_at: 2026-12-11T15:56:22.797743894Z
   CVE-2026-148080:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T07:44:57.112474662Z
+    checked_at: 2026-12-11T15:56:22.98398742Z
   CVE-2026-148083:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T07:45:00.223408906Z
+    source: nvd
+    checked_at: 2026-12-11T15:56:23.280777334Z
   CVE-2026-148084:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T22:31:30.92445123Z
+    source: cve_program
+    checked_at: 2026-12-11T23:24:03.684621625Z
   CVE-2026-148085:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:45:03.434404048Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:23.554276019Z
   CVE-2026-148086:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T07:45:06.803238566Z
+    checked_at: 2026-12-11T15:56:23.740439346Z
   CVE-2026-148089:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:45:10.101448677Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:23.926778982Z
   CVE-2026-148091:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T07:45:13.113679692Z
+    checked_at: 2026-12-11T15:56:24.115390569Z
   CVE-2026-148105:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:45:16.485801802Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:24.305225415Z
   CVE-2026-148107:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:45:19.679043894Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:24.491751252Z
   CVE-2026-148114:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T07:45:22.698872079Z
+    checked_at: 2026-12-11T15:56:24.676663919Z
   CVE-2026-148117:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T07:45:25.873279043Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:24.862306775Z
   CVE-2026-148121:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T07:45:29.076183564Z
+    checked_at: 2026-12-11T15:56:25.048145201Z
   CVE-2026-148124:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T22:49:05.307896764Z
+    checked_at: 2026-12-11T23:24:03.905461261Z
   CVE-2026-148125:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T08:24:44.744718756Z
+    source: cve_program
+    checked_at: 2026-12-11T15:56:25.237294818Z
 cves:
   - id: CVE-2026-28592
     product: Android
@@ -1361,6 +1418,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-55268
     cvss: 8.8
+    epss: 0.00252
     kev_status: "false"
   - id: CVE-2026-58860
     cvss: 8.4
@@ -1372,11 +1430,11 @@ cves:
     kev_status: "false"
   - id: CVE-2026-141718
     cvss: 8.3
-    epss: 0.00378
+    epss: 0.00433
     kev_status: "false"
   - id: CVE-2026-141722
     cvss: 9.6
-    epss: 0.00409
+    epss: 0.0087
     kev_status: "false"
   - id: CVE-2026-58858
     product: Android (17.0.qpr2)
@@ -1386,12 +1444,12 @@ cves:
   - id: CVE-2026-0021
     product: Android
     cvss: 8.4
-    epss: 0.00097
+    epss: 0.00099
     kev_status: "false"
   - id: CVE-2026-147855
     product: Chrome (< 159.0.8154.58)
     cvss: 8.3
-    epss: 0.00377
+    epss: 0.00334
     kev_status: "false"
   - id: CVE-2026-147857
     product: Chrome (< 159.0.8154.58)
@@ -1438,6 +1496,7 @@ cves:
   - id: CVE-2026-147909
     product: Chrome (< 159.0.8154.58)
     cvss: 8.3
+    epss: 0.00589
     kev_status: "false"
   - id: CVE-2026-147911
     product: Chrome (< 159.0.8154.58)
@@ -1562,6 +1621,8 @@ cves:
     kev_status: "false"
   - id: CVE-2026-148083
     product: Chrome (< 159.0.8154.58)
+    cvss: 9.6
+    epss: 0.00769
     kev_status: "false"
   - id: CVE-2026-148085
     product: Chrome (< 159.0.8154.58)
@@ -1606,6 +1667,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-141729
     cvss: 9.6
+    epss: 0.00791
     kev_status: "false"
   - id: CVE-2026-148125
     cvss: 7.5
@@ -1620,6 +1682,8 @@ cves:
     epss: 0.00366
     kev_status: "false"
   - id: CVE-2026-141839
+    cvss: 8.8
+    epss: 0.00366
     kev_status: "false"
   - id: CVE-2026-141858
     cvss: 9.6
@@ -1635,7 +1699,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-141877
     cvss: 9.6
-    epss: 0.00404
+    epss: 0.00442
     kev_status: "false"
   - id: CVE-2026-147987
     product: Chrome (< 159.0.8154.58)
@@ -1655,11 +1719,11 @@ cves:
     kev_status: "false"
   - id: CVE-2026-141855
     cvss: 8.8
-    epss: 0.00267
+    epss: 0.00467
     kev_status: "false"
   - id: CVE-2026-141875
     cvss: 8.8
-    epss: 0.00366
+    epss: 0.00369
     kev_status: "false"
   - id: CVE-2026-104156
     cvss: 8.8
@@ -1675,43 +1739,86 @@ cves:
     cvss: 7.5
     epss: 0.00382
     kev_status: "false"
+  - id: CVE-2026-147973
+    kev_status: "false"
+  - id: CVE-2026-55293
+    product: Android (17.0:qpr2)
+    cvss: 8.4
+    epss: 0.00168
+    kev_status: "false"
+  - id: CVE-2026-141773
+    cvss: 8.8
+    epss: 0.00649
+    kev_status: "false"
+  - id: CVE-2026-141774
+    cvss: 8.8
+    epss: 0.00366
+    kev_status: "false"
+  - id: CVE-2026-141776
+    cvss: 8.8
+    epss: 0.00403
+    kev_status: "false"
+  - id: CVE-2026-141783
+    cvss: 9.6
+    epss: 0.00377
+    kev_status: "false"
+  - id: CVE-2026-147965
+    cvss: 9.6
+    epss: 0.00401
+    kev_status: "false"
+  - id: CVE-2026-141768
+    cvss: 8.3
+    epss: 0.00572
+    kev_status: "false"
+  - id: CVE-2026-147885
+    cvss: 8.3
+    epss: 0.00356
+    kev_status: "false"
+  - id: CVE-2026-141842
+    product: Chrome (< 158.0.8127.107)
+    kev_status: "false"
+  - id: CVE-2026-58932
+    product: Android (17.0 QPR2)
+    cvss: 8.4
+    epss: 0.00161
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-59062
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-58932
 updates:
-  - at: "2026-12-10T22:56:16Z"
+  - at: "2026-12-11T20:15:04Z"
     level: L2
-    summary: added CVE-2026-141855, CVE-2026-141875
+    summary: added CVE-2026-147965
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-141855
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-141875
-  - at: "2026-12-10T22:58:03Z"
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147965
+  - at: "2026-12-11T21:48:13Z"
     level: L2
-    summary: added CVE-2026-104156
+    summary: added CVE-2026-141768
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-104156
-  - at: "2026-12-11T00:06:29Z"
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141768
+  - at: "2026-12-11T23:24:08Z"
     level: L2
-    summary: added CVE-2026-141843
+    summary: added CVE-2026-141842, CVE-2026-147885
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-141843
-  - at: "2026-12-11T01:06:31Z"
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147885
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141842
+  - at: "2026-12-12T00:57:10Z"
     level: L2
-    summary: added CVE-2026-59062
+    summary: added CVE-2026-58932
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-59062
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58932
 ---
 
 ## Overview
 
-This roundup covers 106 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 117 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -1739,14 +1846,14 @@ This roundup covers 106 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-2648](#cve-2026-2648) | Chrome (< 145.0.7632.109) | High | 8.8 | 0.61% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-2648) (authoritative) |
 | [CVE-2026-4455](#cve-2026-4455) | Chrome (< 146.0.7680.153) | High | 8.8 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-4455) (authoritative) |
 | [CVE-2026-6306](#cve-2026-6306) | Chrome (< 147.0.7727.101) | High | 8.8 | 0.35% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-6306) (authoritative) |
-| [CVE-2026-55268](#cve-2026-55268) | n/a | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55268) (authoritative) |
+| [CVE-2026-55268](#cve-2026-55268) | n/a | High | 8.8 | 0.25% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55268) (authoritative) |
 | [CVE-2026-58860](#cve-2026-58860) | n/a | High | 8.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58860) (authoritative) |
 | [CVE-2026-58820](#cve-2026-58820) | Android (16.0) | High | 7.8 | 0.08% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58820) (authoritative) |
-| [CVE-2026-141718](#cve-2026-141718) | n/a | High | 8.3 | 0.38% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141718) (authoritative) |
-| [CVE-2026-141722](#cve-2026-141722) | n/a | Critical | 9.6 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141722) (authoritative) |
+| [CVE-2026-141718](#cve-2026-141718) | n/a | High | 8.3 | 0.43% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141718) (authoritative) |
+| [CVE-2026-141722](#cve-2026-141722) | n/a | Critical | 9.6 | 0.87% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141722) (authoritative) |
 | [CVE-2026-58858](#cve-2026-58858) | Android (17.0.qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58858) (authoritative) |
 | [CVE-2026-0021](#cve-2026-0021) | Android | High | 8.4 | 0.10% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-0021) (authoritative) |
-| [CVE-2026-147855](#cve-2026-147855) | Chrome (< 159.0.8154.58) | High | 8.3 | 0.38% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147855) (authoritative) |
+| [CVE-2026-147855](#cve-2026-147855) | Chrome (< 159.0.8154.58) | High | 8.3 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147855) (authoritative) |
 | [CVE-2026-147857](#cve-2026-147857) | Chrome (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147857) (authoritative) |
 | [CVE-2026-147862](#cve-2026-147862) | Chrome (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147862) (authoritative) |
 | [CVE-2026-147868](#cve-2026-147868) | Chrome (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147868) (authoritative) |
@@ -1759,7 +1866,7 @@ This roundup covers 106 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-147896](#cve-2026-147896) | Chrome (< 159.0.8154.58) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147896) (authoritative) |
 | [CVE-2026-147897](#cve-2026-147897) | Chrome (< 159.0.8154.58) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147897) (authoritative) |
 | [CVE-2026-147905](#cve-2026-147905) | Chrome (< 159.0.8154.58) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147905) (authoritative) |
-| [CVE-2026-147909](#cve-2026-147909) | Chrome (< 159.0.8154.58) | High | 8.3 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147909) (authoritative) |
+| [CVE-2026-147909](#cve-2026-147909) | Chrome (< 159.0.8154.58) | High | 8.3 | 0.59% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147909) (authoritative) |
 | [CVE-2026-147911](#cve-2026-147911) | Chrome (< 159.0.8154.58) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147911) (authoritative) |
 | [CVE-2026-147913](#cve-2026-147913) | Chrome (< 159.0.8154.58) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147913) (authoritative) |
 | [CVE-2026-147920](#cve-2026-147920) | Chrome (< 159.0.8154.58) | High | 8.3 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147920) (authoritative) |
@@ -1793,7 +1900,7 @@ This roundup covers 106 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-148068](#cve-2026-148068) | Chrome (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148068) (authoritative) |
 | [CVE-2026-148079](#cve-2026-148079) | Chrome (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148079) (authoritative) |
 | [CVE-2026-148080](#cve-2026-148080) | Chrome (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148080) (authoritative) |
-| [CVE-2026-148083](#cve-2026-148083) | Chrome (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148083) (authoritative) |
+| [CVE-2026-148083](#cve-2026-148083) | Chrome (< 159.0.8154.58) | Critical | 9.6 | 0.77% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148083) (authoritative) |
 | [CVE-2026-148085](#cve-2026-148085) | Chrome (< 159.0.8154.58) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148085) (authoritative) |
 | [CVE-2026-148086](#cve-2026-148086) | Chrome (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148086) (authoritative) |
 | [CVE-2026-148089](#cve-2026-148089) | Chrome (< 159.0.8154.58) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148089) (authoritative) |
@@ -1805,30 +1912,41 @@ This roundup covers 106 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-148121](#cve-2026-148121) | Chrome (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148121) (authoritative) |
 | [CVE-2026-148044](#cve-2026-148044) | Chrome (< 159.0.8154.58) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148044) (authoritative) |
 | [CVE-2026-58940](#cve-2026-58940) | Android (17.0:qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58940) (authoritative) |
-| [CVE-2026-141729](#cve-2026-141729) | n/a | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141729) (authoritative) |
+| [CVE-2026-141729](#cve-2026-141729) | n/a | Critical | 9.6 | 0.79% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141729) (authoritative) |
 | [CVE-2026-148125](#cve-2026-148125) | n/a | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148125) (authoritative) |
 | [CVE-2026-148077](#cve-2026-148077) | Chrome (< 159.0.8154.58) | Critical | 9.6 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148077) (authoritative) |
 | [CVE-2026-141836](#cve-2026-141836) | n/a | High | 8.8 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141836) (authoritative) |
-| [CVE-2026-141839](#cve-2026-141839) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141839) (authoritative) |
+| [CVE-2026-141839](#cve-2026-141839) | n/a | High | 8.8 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141839) (authoritative) |
 | [CVE-2026-141858](#cve-2026-141858) | n/a | Critical | 9.6 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141858) (authoritative) |
 | [CVE-2026-141869](#cve-2026-141869) | n/a | Critical | 9.6 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141869) (authoritative) |
 | [CVE-2026-141873](#cve-2026-141873) | n/a | High | 8.8 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141873) (authoritative) |
-| [CVE-2026-141877](#cve-2026-141877) | n/a | Critical | 9.6 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141877) (authoritative) |
+| [CVE-2026-141877](#cve-2026-141877) | n/a | Critical | 9.6 | 0.44% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141877) (authoritative) |
 | [CVE-2026-147987](#cve-2026-147987) | Chrome (< 159.0.8154.58) | Critical | 9.6 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147987) (authoritative) |
 | [CVE-2026-148071](#cve-2026-148071) | Chrome (< 159.0.8154.58) | High | 8.3 | 0.36% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148071) (authoritative) |
 | [CVE-2026-148084](#cve-2026-148084) | n/a | High | 8.3 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148084) (authoritative) |
 | [CVE-2026-148124](#cve-2026-148124) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148124) (authoritative) |
-| [CVE-2026-141855](#cve-2026-141855) | n/a | High | 8.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141855) (authoritative) |
+| [CVE-2026-141855](#cve-2026-141855) | n/a | High | 8.8 | 0.47% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141855) (authoritative) |
 | [CVE-2026-141875](#cve-2026-141875) | n/a | High | 8.8 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141875) (authoritative) |
 | [CVE-2026-104156](#cve-2026-104156) | n/a | High | 8.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-104156) (authoritative) |
 | [CVE-2026-141843](#cve-2026-141843) | Chrome (< 158.0.8127.107) | High | 8.8 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141843) (authoritative) |
 | [CVE-2026-59062](#cve-2026-59062) | Android (15, 16, 17, 17-qpr2) | High | 7.5 | 0.38% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-59062) (authoritative) |
+| [CVE-2026-147973](#cve-2026-147973) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147973) (authoritative) |
+| [CVE-2026-55293](#cve-2026-55293) | Android (17.0:qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-55293) (authoritative) |
+| [CVE-2026-141773](#cve-2026-141773) | n/a | High | 8.8 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141773) (authoritative) |
+| [CVE-2026-141774](#cve-2026-141774) | n/a | High | 8.8 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141774) (authoritative) |
+| [CVE-2026-141776](#cve-2026-141776) | n/a | High | 8.8 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141776) (authoritative) |
+| [CVE-2026-141783](#cve-2026-141783) | n/a | Critical | 9.6 | 0.38% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141783) (authoritative) |
+| [CVE-2026-147965](#cve-2026-147965) | n/a | Critical | 9.6 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147965) (authoritative) |
+| [CVE-2026-141768](#cve-2026-141768) | n/a | High | 8.3 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141768) (authoritative) |
+| [CVE-2026-147885](#cve-2026-147885) | n/a | High | 8.3 | 0.36% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147885) (authoritative) |
+| [CVE-2026-141842](#cve-2026-141842) | Chrome (< 158.0.8127.107) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141842) (authoritative) |
+| [CVE-2026-58932](#cve-2026-58932) | Android (17.0 QPR2) | High | 8.4 | 0.16% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58932) (authoritative) |
 
 
 ## By product
 
-- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889), [CVE-2026-58849](#cve-2026-58849), [CVE-2026-58999](#cve-2026-58999), [CVE-2026-55267](#cve-2026-55267), [CVE-2026-59036](#cve-2026-59036), [CVE-2026-58948](#cve-2026-58948), [CVE-2026-59038](#cve-2026-59038), [CVE-2026-58950](#cve-2026-58950), [CVE-2026-58952](#cve-2026-58952), [CVE-2026-55291](#cve-2026-55291), [CVE-2026-59040](#cve-2026-59040), [CVE-2026-58820](#cve-2026-58820), [CVE-2026-58858](#cve-2026-58858), [CVE-2026-0021](#cve-2026-0021), [CVE-2026-58940](#cve-2026-58940), [CVE-2026-59062](#cve-2026-59062)
-- **Chrome**: [CVE-2026-2648](#cve-2026-2648), [CVE-2026-4455](#cve-2026-4455), [CVE-2026-6306](#cve-2026-6306), [CVE-2026-147855](#cve-2026-147855), [CVE-2026-147857](#cve-2026-147857), [CVE-2026-147862](#cve-2026-147862), [CVE-2026-147868](#cve-2026-147868), [CVE-2026-147870](#cve-2026-147870), [CVE-2026-147880](#cve-2026-147880), [CVE-2026-147890](#cve-2026-147890), [CVE-2026-147891](#cve-2026-147891), [CVE-2026-147895](#cve-2026-147895), [CVE-2026-147896](#cve-2026-147896), [CVE-2026-147897](#cve-2026-147897), [CVE-2026-147905](#cve-2026-147905), [CVE-2026-147909](#cve-2026-147909), [CVE-2026-147911](#cve-2026-147911), [CVE-2026-147913](#cve-2026-147913), [CVE-2026-147920](#cve-2026-147920), [CVE-2026-147937](#cve-2026-147937), [CVE-2026-147939](#cve-2026-147939), [CVE-2026-147950](#cve-2026-147950), [CVE-2026-147954](#cve-2026-147954), [CVE-2026-147956](#cve-2026-147956), [CVE-2026-147960](#cve-2026-147960), [CVE-2026-147962](#cve-2026-147962), [CVE-2026-147963](#cve-2026-147963), [CVE-2026-147964](#cve-2026-147964), [CVE-2026-147966](#cve-2026-147966), [CVE-2026-147967](#cve-2026-147967), [CVE-2026-147982](#cve-2026-147982), [CVE-2026-147998](#cve-2026-147998), [CVE-2026-148002](#cve-2026-148002), [CVE-2026-148005](#cve-2026-148005), [CVE-2026-148012](#cve-2026-148012), [CVE-2026-148017](#cve-2026-148017), [CVE-2026-148029](#cve-2026-148029), [CVE-2026-148034](#cve-2026-148034), [CVE-2026-148036](#cve-2026-148036), [CVE-2026-148037](#cve-2026-148037), [CVE-2026-148047](#cve-2026-148047), [CVE-2026-148048](#cve-2026-148048), [CVE-2026-148049](#cve-2026-148049), [CVE-2026-148051](#cve-2026-148051), [CVE-2026-148052](#cve-2026-148052), [CVE-2026-148065](#cve-2026-148065), [CVE-2026-148068](#cve-2026-148068), [CVE-2026-148079](#cve-2026-148079), [CVE-2026-148080](#cve-2026-148080), [CVE-2026-148083](#cve-2026-148083), [CVE-2026-148085](#cve-2026-148085), [CVE-2026-148086](#cve-2026-148086), [CVE-2026-148089](#cve-2026-148089), [CVE-2026-148091](#cve-2026-148091), [CVE-2026-148105](#cve-2026-148105), [CVE-2026-148107](#cve-2026-148107), [CVE-2026-148114](#cve-2026-148114), [CVE-2026-148117](#cve-2026-148117), [CVE-2026-148121](#cve-2026-148121), [CVE-2026-148044](#cve-2026-148044), [CVE-2026-148077](#cve-2026-148077), [CVE-2026-147987](#cve-2026-147987), [CVE-2026-148071](#cve-2026-148071), [CVE-2026-141843](#cve-2026-141843)
+- **Android**: [CVE-2026-28592](#cve-2026-28592), [CVE-2026-49936](#cve-2026-49936), [CVE-2026-55296](#cve-2026-55296), [CVE-2026-59041](#cve-2026-59041), [CVE-2026-28646](#cve-2026-28646), [CVE-2026-45530](#cve-2026-45530), [CVE-2026-58887](#cve-2026-58887), [CVE-2026-58889](#cve-2026-58889), [CVE-2026-58849](#cve-2026-58849), [CVE-2026-58999](#cve-2026-58999), [CVE-2026-55267](#cve-2026-55267), [CVE-2026-59036](#cve-2026-59036), [CVE-2026-58948](#cve-2026-58948), [CVE-2026-59038](#cve-2026-59038), [CVE-2026-58950](#cve-2026-58950), [CVE-2026-58952](#cve-2026-58952), [CVE-2026-55291](#cve-2026-55291), [CVE-2026-59040](#cve-2026-59040), [CVE-2026-58820](#cve-2026-58820), [CVE-2026-58858](#cve-2026-58858), [CVE-2026-0021](#cve-2026-0021), [CVE-2026-58940](#cve-2026-58940), [CVE-2026-59062](#cve-2026-59062), [CVE-2026-55293](#cve-2026-55293), [CVE-2026-58932](#cve-2026-58932)
+- **Chrome**: [CVE-2026-2648](#cve-2026-2648), [CVE-2026-4455](#cve-2026-4455), [CVE-2026-6306](#cve-2026-6306), [CVE-2026-147855](#cve-2026-147855), [CVE-2026-147857](#cve-2026-147857), [CVE-2026-147862](#cve-2026-147862), [CVE-2026-147868](#cve-2026-147868), [CVE-2026-147870](#cve-2026-147870), [CVE-2026-147880](#cve-2026-147880), [CVE-2026-147890](#cve-2026-147890), [CVE-2026-147891](#cve-2026-147891), [CVE-2026-147895](#cve-2026-147895), [CVE-2026-147896](#cve-2026-147896), [CVE-2026-147897](#cve-2026-147897), [CVE-2026-147905](#cve-2026-147905), [CVE-2026-147909](#cve-2026-147909), [CVE-2026-147911](#cve-2026-147911), [CVE-2026-147913](#cve-2026-147913), [CVE-2026-147920](#cve-2026-147920), [CVE-2026-147937](#cve-2026-147937), [CVE-2026-147939](#cve-2026-147939), [CVE-2026-147950](#cve-2026-147950), [CVE-2026-147954](#cve-2026-147954), [CVE-2026-147956](#cve-2026-147956), [CVE-2026-147960](#cve-2026-147960), [CVE-2026-147962](#cve-2026-147962), [CVE-2026-147963](#cve-2026-147963), [CVE-2026-147964](#cve-2026-147964), [CVE-2026-147966](#cve-2026-147966), [CVE-2026-147967](#cve-2026-147967), [CVE-2026-147982](#cve-2026-147982), [CVE-2026-147998](#cve-2026-147998), [CVE-2026-148002](#cve-2026-148002), [CVE-2026-148005](#cve-2026-148005), [CVE-2026-148012](#cve-2026-148012), [CVE-2026-148017](#cve-2026-148017), [CVE-2026-148029](#cve-2026-148029), [CVE-2026-148034](#cve-2026-148034), [CVE-2026-148036](#cve-2026-148036), [CVE-2026-148037](#cve-2026-148037), [CVE-2026-148047](#cve-2026-148047), [CVE-2026-148048](#cve-2026-148048), [CVE-2026-148049](#cve-2026-148049), [CVE-2026-148051](#cve-2026-148051), [CVE-2026-148052](#cve-2026-148052), [CVE-2026-148065](#cve-2026-148065), [CVE-2026-148068](#cve-2026-148068), [CVE-2026-148079](#cve-2026-148079), [CVE-2026-148080](#cve-2026-148080), [CVE-2026-148083](#cve-2026-148083), [CVE-2026-148085](#cve-2026-148085), [CVE-2026-148086](#cve-2026-148086), [CVE-2026-148089](#cve-2026-148089), [CVE-2026-148091](#cve-2026-148091), [CVE-2026-148105](#cve-2026-148105), [CVE-2026-148107](#cve-2026-148107), [CVE-2026-148114](#cve-2026-148114), [CVE-2026-148117](#cve-2026-148117), [CVE-2026-148121](#cve-2026-148121), [CVE-2026-148044](#cve-2026-148044), [CVE-2026-148077](#cve-2026-148077), [CVE-2026-147987](#cve-2026-147987), [CVE-2026-148071](#cve-2026-148071), [CVE-2026-141843](#cve-2026-141843), [CVE-2026-141842](#cve-2026-141842)
 
 ## Recommendation
 
@@ -2738,3 +2856,78 @@ Affected products:
 - Android (15, 16, 17, 17-qpr2)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-59062
+
+## CVE-2026-147973
+
+A high-severity privilege elevation vulnerability exists within the OptimizationGuide component of Google Chrome prior to version 159.0.8154.58. An attacker can exploit this flaw by enticing a user to navigate to a crafted HTML page, potentially allowing for arbitrary code execution outside the browser's security sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147973
+
+## CVE-2026-55293
+
+CVE-2026-55293 is a vulnerability in the WifiAwareDataPathStateManager.java component of the Android framework. It involves a missing permission check within the onDataPathRequest method, which can be leveraged by a local attacker to achieve an escalation of privilege without requiring additional execution privileges or user interaction.
+
+Affected products:
+- Android (17.0:qpr2)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-55293
+
+## CVE-2026-141773
+
+Google Chrome versions prior to 158.0.8127.107 contain an out-of-bounds write vulnerability within the V8 JavaScript engine. A remote attacker could exploit this by enticing a user to navigate to a specifically crafted HTML page, potentially resulting in arbitrary code execution within the browser's sandbox environment.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141773
+
+## CVE-2026-141774
+
+CVE-2026-141774 is a use-after-free vulnerability within the Safebrowsing component of the Google Chrome web browser. A remote attacker could exploit this flaw by enticing a user to navigate to a specially crafted HTML page, potentially resulting in arbitrary code execution within the context of the browser's sandbox environment.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141774
+
+## CVE-2026-141776
+
+A type confusion vulnerability exists within the V8 JavaScript engine of Google Chrome prior to version 158.0.8127.107. The flaw allows a remote attacker to execute arbitrary code within the browser's sandbox environment by tricking a user into navigating to a specifically crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141776
+
+## CVE-2026-141783
+
+CVE-2026-141783 is a use-after-free vulnerability in the Extensions component of Google Chrome. A remote attacker could exploit this flaw by using social engineering to convince a user to install a crafted extension, leading to arbitrary code execution outside the browser sandbox. This vulnerability was addressed in Chrome version 158.0.8127.107.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141783
+
+## CVE-2026-147965
+
+An out-of-bounds write vulnerability exists in the 'Tint' component of Google Chrome on Windows. This flaw allows a remote attacker to potentially execute arbitrary code outside of the browser sandbox by enticing a user to view a crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147965
+
+## CVE-2026-141768
+
+A use-after-free vulnerability exists in the V8 JavaScript engine of Google Chrome prior to version 158.0.8127.107. An attacker who has already compromised the renderer process can leverage this vulnerability via a crafted HTML page to achieve arbitrary code execution outside of the browser's sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141768
+
+## CVE-2026-147885
+
+An incorrect authorization vulnerability in the Core component of Google Chrome prior to version 159.0.8154.58 allows a remote attacker who has already compromised the renderer process to execute arbitrary code outside the browser sandbox via a crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147885
+
+## CVE-2026-141842
+
+CVE-2026-141842 is an incorrect authorization vulnerability in the FileSystem component of Google Chrome. A remote attacker can leverage social engineering to trick a user into interacting with a crafted HTML page, leading to arbitrary code execution outside the browser's sandbox.
+
+Affected products:
+- Chrome (< 158.0.8127.107)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141842
+
+## CVE-2026-58932
+
+CVE-2026-58932 is a privilege escalation vulnerability in the Android WifiServiceImpl.java component, caused by a confused deputy issue. This vulnerability allows a local attacker to bypass permission checks to gain elevated privileges without requiring additional execution privileges or user interaction. The vulnerability was addressed in the Android 17 QPR2 security release.
+
+Affected products:
+- Android (17.0 QPR2)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58932

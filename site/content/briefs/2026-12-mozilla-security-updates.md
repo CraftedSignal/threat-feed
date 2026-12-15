@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-mozilla-security-updates
 event_id: brief-2026-12-mozilla-security-updates
-revision: 17
-activity_at: "2026-12-09T02:39:51Z"
+revision: 18
+activity_at: "2026-12-15T11:13:20Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:32:23Z"
@@ -198,11 +198,24 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147061
+  - revision: 18
+    at: "2026-12-15T11:13:20Z"
+    checksum: sha256:ac24638ddbe31a1cb6d1d79ce70706c3ccacc490599598e9ce01749c1d7243a7
+    summary: added CVE-2026-136230
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-136230
 title: Mozilla Security Updates - December 2026
 slug: 2026-12-mozilla-security-updates
 description: Roundup of Mozilla security advisories published in December 2026.
 date: "2026-12-01T19:27:25Z"
-lastmod: "2026-12-08T21:58:33Z"
+lastmod: "2026-12-11T23:39:29Z"
 type: threat
 types:
   - threat
@@ -217,212 +230,220 @@ vendors:
 cve_verification:
   CVE-2026-124866:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-08T16:45:41.535343298Z
+    source: nvd
+    checked_at: 2026-12-11T22:09:16.112552135Z
   CVE-2026-135564:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T16:21:49.36701077Z
+    checked_at: 2026-12-11T22:09:16.322063091Z
   CVE-2026-135573:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T16:21:49.615025595Z
+    checked_at: 2026-12-11T22:09:16.536884756Z
   CVE-2026-135599:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T16:21:49.982033588Z
+    checked_at: 2026-12-11T22:09:16.745453952Z
   CVE-2026-135609:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T16:21:50.290077532Z
+    checked_at: 2026-12-11T22:09:16.997114798Z
   CVE-2026-135612:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T16:21:50.573301867Z
+    checked_at: 2026-12-11T22:09:17.264681683Z
   CVE-2026-135613:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T16:21:50.775829813Z
+    checked_at: 2026-12-11T22:09:17.44930723Z
+  CVE-2026-136230:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-11T23:39:28.743622973Z
   CVE-2026-147027:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T16:21:50.97685076Z
+    checked_at: 2026-12-11T22:09:17.634038626Z
   CVE-2026-147029:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T17:11:34.817503579Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:17.818191843Z
   CVE-2026-147030:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:21:56.22228063Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:18.003364019Z
   CVE-2026-147032:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T16:21:58.094612094Z
+    checked_at: 2026-12-11T22:09:18.186325945Z
   CVE-2026-147033:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T16:21:59.670944995Z
+    checked_at: 2026-12-11T22:09:18.370799432Z
   CVE-2026-147036:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:22:04.465114255Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:18.555974219Z
   CVE-2026-147038:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T16:22:05.811341699Z
+    checked_at: 2026-12-11T22:09:18.740800795Z
   CVE-2026-147039:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:22:07.348355489Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:18.927350011Z
   CVE-2026-147040:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T16:22:08.773744902Z
+    checked_at: 2026-12-11T22:09:19.112329148Z
   CVE-2026-147046:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T17:11:37.341019012Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:19.300561595Z
   CVE-2026-147048:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:23:50.338878177Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:19.487972761Z
   CVE-2026-147050:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T17:35:49.190358835Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:19.672818097Z
   CVE-2026-147051:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:23:53.719102504Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:19.859097774Z
   CVE-2026-147053:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:23:55.329127353Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:20.050258021Z
   CVE-2026-147054:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:23:57.251366836Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:20.235946507Z
   CVE-2026-147056:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:23:58.892288055Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:20.422874784Z
   CVE-2026-147060:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:24:00.477528246Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:20.60589539Z
   CVE-2026-147061:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T21:58:33.116254014Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:20.790670597Z
+  CVE-2026-147063:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-11T22:09:20.976858204Z
   CVE-2026-147065:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T16:24:03.444289561Z
+    checked_at: 2026-12-11T22:09:21.1491443Z
   CVE-2026-147066:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:24:05.09685476Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:21.418752845Z
   CVE-2026-147067:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:24:06.562239413Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:21.604006961Z
   CVE-2026-147068:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:24:08.396056148Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:21.788747878Z
   CVE-2026-147069:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:24:09.986249868Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:21.973667465Z
   CVE-2026-147070:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T16:24:11.46621533Z
+    checked_at: 2026-12-11T22:09:22.160849661Z
   CVE-2026-147071:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T16:24:12.901082563Z
+    checked_at: 2026-12-11T22:09:22.349330008Z
   CVE-2026-147072:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:24:14.425686095Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:22.537801264Z
   CVE-2026-147074:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T16:24:15.991172845Z
+    checked_at: 2026-12-11T22:09:22.72409015Z
   CVE-2026-147075:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T17:11:40.256378416Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:22.909378927Z
   CVE-2026-147076:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T16:24:18.772074463Z
+    checked_at: 2026-12-11T22:09:23.096110833Z
   CVE-2026-147078:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T16:24:20.54948363Z
+    checked_at: 2026-12-11T22:09:23.314105969Z
   CVE-2026-147079:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T16:24:22.19963569Z
+    checked_at: 2026-12-11T22:09:23.500054837Z
   CVE-2026-147080:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T16:24:23.79731704Z
+    checked_at: 2026-12-11T22:09:23.688617082Z
   CVE-2026-147083:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:24:25.38342926Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:23.874381138Z
   CVE-2026-147085:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T16:24:27.072527629Z
+    checked_at: 2026-12-11T22:09:24.060057165Z
   CVE-2026-147086:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:25:54.929948788Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:24.247374642Z
   CVE-2026-147087:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:25:56.684240966Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:24.432455288Z
   CVE-2026-147090:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:25:58.516362901Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:24.619051265Z
   CVE-2026-147092:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:26:00.22831797Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:24.805714531Z
   CVE-2026-147094:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:26:02.271678022Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:24.991021118Z
   CVE-2026-147095:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:26:04.022332809Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:25.176575554Z
   CVE-2026-147109:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T17:11:41.473668433Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:25.37064973Z
   CVE-2026-147116:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:26:07.010827613Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:25.558744557Z
   CVE-2026-147118:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:26:08.986505246Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:25.744852903Z
   CVE-2026-147137:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:26:10.762401083Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:25.93087404Z
   CVE-2026-147140:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T16:26:14.317219647Z
+    source: cve_program
+    checked_at: 2026-12-11T22:09:26.116453757Z
 cves:
   - id: CVE-2026-135564
     product: Firefox (< 161)
@@ -449,7 +470,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-135599
     cvss: 9.6
-    epss: 0.00559
+    epss: 0.00578
     kev_status: "false"
   - id: CVE-2026-147027
     product: Firefox (< 162)
@@ -505,6 +526,7 @@ cves:
   - id: CVE-2026-147065
     product: Firefox (< 162)
     cvss: 9.6
+    epss: 0.0073
     kev_status: "false"
   - id: CVE-2026-147066
     product: Firefox (< 162)
@@ -596,6 +618,8 @@ cves:
     kev_status: "false"
   - id: CVE-2026-124866
     product: Firefox (< 160)
+    cvss: 8.8
+    epss: 0.00397
     kev_status: "false"
   - id: CVE-2026-147029
     product: Firefox (< 162)
@@ -621,17 +645,23 @@ cves:
     product: Firefox (< 162)
     cvss: 8.8
     kev_status: "false"
+  - id: CVE-2026-147063
+    product: Firefox (< 162)
+    kev_status: "false"
+  - id: CVE-2026-136230
+    product: Thunderbird (< 161)
+    cvss: 8.8
+    epss: 0.00609
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-147061
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-136230
 updates:
-  - at: "2026-12-08T17:11:37Z"
+  - at: "2026-12-08T17:11:41Z"
     level: L2
-    summary: added CVE-2026-147046, CVE-2026-147075, CVE-2026-147109
+    summary: added CVE-2026-147109
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147046
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147075
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147109
   - at: "2026-12-08T17:35:49Z"
     level: L2
@@ -647,11 +677,25 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147061
+  - at: "2026-12-11T22:09:26Z"
+    level: L2
+    summary: added CVE-2026-147063
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147063
+  - at: "2026-12-11T23:39:29Z"
+    level: L2
+    summary: added CVE-2026-136230
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-136230
 ---
 
 ## Overview
 
-This roundup covers 52 Mozilla security vulnerabilities. CVSS base scores range from 8.1 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR.
+This roundup covers 54 Mozilla security vulnerabilities. CVSS base scores range from 8.1 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR, Thunderbird.
 
 ## Summary
 
@@ -662,7 +706,7 @@ This roundup covers 52 Mozilla security vulnerabilities. CVSS base scores range 
 | [CVE-2026-135609](#cve-2026-135609) | Firefox (< 161) | High | 8.2 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135609) (authoritative) |
 | [CVE-2026-135613](#cve-2026-135613) | Firefox ESR (< 153.8) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135613) (authoritative) |
 | [CVE-2026-135612](#cve-2026-135612) | Firefox ESR (< 153.8) | High | 8.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135612) (authoritative) |
-| [CVE-2026-135599](#cve-2026-135599) | n/a | Critical | 9.6 | 0.56% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135599) (authoritative) |
+| [CVE-2026-135599](#cve-2026-135599) | n/a | Critical | 9.6 | 0.58% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135599) (authoritative) |
 | [CVE-2026-147027](#cve-2026-147027) | Firefox (< 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147027) (authoritative) |
 | [CVE-2026-147030](#cve-2026-147030) | Firefox (< 162) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147030) (authoritative) |
 | [CVE-2026-147032](#cve-2026-147032) | Firefox (< 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147032) (authoritative) |
@@ -677,7 +721,7 @@ This roundup covers 52 Mozilla security vulnerabilities. CVSS base scores range 
 | [CVE-2026-147054](#cve-2026-147054) | Firefox (< 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147054) (authoritative) |
 | [CVE-2026-147056](#cve-2026-147056) | Firefox (< 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147056) (authoritative) |
 | [CVE-2026-147060](#cve-2026-147060) | Firefox (< 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147060) (authoritative) |
-| [CVE-2026-147065](#cve-2026-147065) | Firefox (< 162) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147065) (authoritative) |
+| [CVE-2026-147065](#cve-2026-147065) | Firefox (< 162) | Critical | 9.6 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147065) (authoritative) |
 | [CVE-2026-147066](#cve-2026-147066) | Firefox (< 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147066) (authoritative) |
 | [CVE-2026-147067](#cve-2026-147067) | Firefox (< 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147067) (authoritative) |
 | [CVE-2026-147068](#cve-2026-147068) | Firefox (< 162) | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147068) (authoritative) |
@@ -702,18 +746,20 @@ This roundup covers 52 Mozilla security vulnerabilities. CVSS base scores range 
 | [CVE-2026-147118](#cve-2026-147118) | Firefox (< 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147118) (authoritative) |
 | [CVE-2026-147137](#cve-2026-147137) | Firefox (< 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147137) (authoritative) |
 | [CVE-2026-147140](#cve-2026-147140) | Firefox ESR (< 153.9) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147140) (authoritative) |
-| [CVE-2026-124866](#cve-2026-124866) | Firefox (< 160) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124866) (authoritative) |
+| [CVE-2026-124866](#cve-2026-124866) | Firefox (< 160) | High | 8.8 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124866) (authoritative) |
 | [CVE-2026-147029](#cve-2026-147029) | Firefox (< 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147029) (authoritative) |
 | [CVE-2026-147046](#cve-2026-147046) | Firefox (< 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147046) (authoritative) |
 | [CVE-2026-147075](#cve-2026-147075) | Firefox (< 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147075) (authoritative) |
 | [CVE-2026-147109](#cve-2026-147109) | Firefox (< 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147109) (authoritative) |
 | [CVE-2026-147050](#cve-2026-147050) | Firefox (< 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147050) (authoritative) |
 | [CVE-2026-147061](#cve-2026-147061) | Firefox (< 162) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147061) (authoritative) |
+| [CVE-2026-147063](#cve-2026-147063) | Firefox (< 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147063) (authoritative) |
+| [CVE-2026-136230](#cve-2026-136230) | Thunderbird (< 161) | High | 8.8 | 0.61% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136230) (authoritative) |
 
 
 ## By product
 
-- **Firefox**: [CVE-2026-135564](#cve-2026-135564), [CVE-2026-135573](#cve-2026-135573), [CVE-2026-135609](#cve-2026-135609), [CVE-2026-147027](#cve-2026-147027), [CVE-2026-147030](#cve-2026-147030), [CVE-2026-147032](#cve-2026-147032), [CVE-2026-147033](#cve-2026-147033), [CVE-2026-147036](#cve-2026-147036), [CVE-2026-147038](#cve-2026-147038), [CVE-2026-147039](#cve-2026-147039), [CVE-2026-147040](#cve-2026-147040), [CVE-2026-147048](#cve-2026-147048), [CVE-2026-147051](#cve-2026-147051), [CVE-2026-147053](#cve-2026-147053), [CVE-2026-147054](#cve-2026-147054), [CVE-2026-147056](#cve-2026-147056), [CVE-2026-147060](#cve-2026-147060), [CVE-2026-147065](#cve-2026-147065), [CVE-2026-147066](#cve-2026-147066), [CVE-2026-147067](#cve-2026-147067), [CVE-2026-147068](#cve-2026-147068), [CVE-2026-147069](#cve-2026-147069), [CVE-2026-147070](#cve-2026-147070), [CVE-2026-147071](#cve-2026-147071), [CVE-2026-147072](#cve-2026-147072), [CVE-2026-147074](#cve-2026-147074), [CVE-2026-147076](#cve-2026-147076), [CVE-2026-147078](#cve-2026-147078), [CVE-2026-147079](#cve-2026-147079), [CVE-2026-147080](#cve-2026-147080), [CVE-2026-147083](#cve-2026-147083), [CVE-2026-147085](#cve-2026-147085), [CVE-2026-147086](#cve-2026-147086), [CVE-2026-147087](#cve-2026-147087), [CVE-2026-147090](#cve-2026-147090), [CVE-2026-147092](#cve-2026-147092), [CVE-2026-147094](#cve-2026-147094), [CVE-2026-147095](#cve-2026-147095), [CVE-2026-147116](#cve-2026-147116), [CVE-2026-147118](#cve-2026-147118), [CVE-2026-147137](#cve-2026-147137), [CVE-2026-124866](#cve-2026-124866), [CVE-2026-147029](#cve-2026-147029), [CVE-2026-147046](#cve-2026-147046), [CVE-2026-147075](#cve-2026-147075), [CVE-2026-147109](#cve-2026-147109), [CVE-2026-147050](#cve-2026-147050), [CVE-2026-147061](#cve-2026-147061)
+- **Firefox**: [CVE-2026-135564](#cve-2026-135564), [CVE-2026-135573](#cve-2026-135573), [CVE-2026-135609](#cve-2026-135609), [CVE-2026-147027](#cve-2026-147027), [CVE-2026-147030](#cve-2026-147030), [CVE-2026-147032](#cve-2026-147032), [CVE-2026-147033](#cve-2026-147033), [CVE-2026-147036](#cve-2026-147036), [CVE-2026-147038](#cve-2026-147038), [CVE-2026-147039](#cve-2026-147039), [CVE-2026-147040](#cve-2026-147040), [CVE-2026-147048](#cve-2026-147048), [CVE-2026-147051](#cve-2026-147051), [CVE-2026-147053](#cve-2026-147053), [CVE-2026-147054](#cve-2026-147054), [CVE-2026-147056](#cve-2026-147056), [CVE-2026-147060](#cve-2026-147060), [CVE-2026-147065](#cve-2026-147065), [CVE-2026-147066](#cve-2026-147066), [CVE-2026-147067](#cve-2026-147067), [CVE-2026-147068](#cve-2026-147068), [CVE-2026-147069](#cve-2026-147069), [CVE-2026-147070](#cve-2026-147070), [CVE-2026-147071](#cve-2026-147071), [CVE-2026-147072](#cve-2026-147072), [CVE-2026-147074](#cve-2026-147074), [CVE-2026-147076](#cve-2026-147076), [CVE-2026-147078](#cve-2026-147078), [CVE-2026-147079](#cve-2026-147079), [CVE-2026-147080](#cve-2026-147080), [CVE-2026-147083](#cve-2026-147083), [CVE-2026-147085](#cve-2026-147085), [CVE-2026-147086](#cve-2026-147086), [CVE-2026-147087](#cve-2026-147087), [CVE-2026-147090](#cve-2026-147090), [CVE-2026-147092](#cve-2026-147092), [CVE-2026-147094](#cve-2026-147094), [CVE-2026-147095](#cve-2026-147095), [CVE-2026-147116](#cve-2026-147116), [CVE-2026-147118](#cve-2026-147118), [CVE-2026-147137](#cve-2026-147137), [CVE-2026-124866](#cve-2026-124866), [CVE-2026-147029](#cve-2026-147029), [CVE-2026-147046](#cve-2026-147046), [CVE-2026-147075](#cve-2026-147075), [CVE-2026-147109](#cve-2026-147109), [CVE-2026-147050](#cve-2026-147050), [CVE-2026-147061](#cve-2026-147061), [CVE-2026-147063](#cve-2026-147063)
 - **Firefox ESR**: [CVE-2026-135613](#cve-2026-135613), [CVE-2026-135612](#cve-2026-135612), [CVE-2026-147140](#cve-2026-147140)
 
 ## Recommendation
@@ -1256,3 +1302,24 @@ Affected products:
 - Thunderbird (< 162)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147061
+
+## CVE-2026-147063
+
+CVE-2026-147063 describes a same-origin policy (SOP) bypass vulnerability located within the DOM Navigation component of Mozilla Firefox and Thunderbird. This flaw allows an attacker to potentially circumvent security boundaries, leading to unauthorized access to cross-origin data. The vulnerability has been addressed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.
+
+Affected products:
+- Firefox (< 162)
+- Firefox ESR (< 153.9)
+- Thunderbird (< 162)
+- Thunderbird (< 153.9)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147063
+
+## CVE-2026-136230
+
+Thunderbird contains a vulnerability where it improperly leaks CardDAV credentials to an HTTP proxy requesting authentication. When a user connects to a CardDAV address book through such a proxy, Thunderbird sends the credentials configured for the CardDAV server to the proxy, even if the connection to the CardDAV server itself is protected via HTTPS. This could allow a malicious proxy operator to intercept and capture the user's credentials.
+
+Affected products:
+- Thunderbird (< 161)
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-136230

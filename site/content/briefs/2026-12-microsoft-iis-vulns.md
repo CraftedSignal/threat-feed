@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-09-microsoft-iis-vulns
 event_id: brief-2026-12-09-microsoft-iis-vulns
-revision: 2
-activity_at: "2026-12-09T18:17:55Z"
+revision: 3
+activity_at: "2026-12-15T11:13:20Z"
 revision_history:
   - revision: 2
     at: "2026-12-09T18:17:55Z"
@@ -14,11 +14,30 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-15T11:13:20Z"
+    checksum: sha256:2c77ba156e8d739408b73fbff389f87979c2e5614b119971c299e5232316892f
+    summary: added coverage for Microsoft .NET Framework 3.5 (>= 3.5.0, < 2.0.50727.9192) +6 products
+    changed_fields:
+      - action_plan
+      - affected_os
+      - cpes
+      - cves
+      - lastmod
+      - priority_score
+      - priority_signals
+      - qa_status
+      - references
+      - tags
+      - ttps
+      - updates
+    source_urls:
+      - https://watchtowr.com/intelligence/active-exploitation-insights-from-nemesiis-cve-2026-142748/
 title: 'Microsoft IIS and .NET Framework: RCE and Information Disclosure (CVE-2026-142748, CVE-2026-145705)'
 slug: 2026-12-microsoft-iis-vulns
 description: Microsoft has addressed a remote code execution vulnerability (NemesIIS) in .NET Framework and an information disclosure flaw (iis2bleed) in HTTP.sys affecting IIS servers, with active in-the-wild exploitation reported for the RCE.
 date: "2026-12-09T12:34:00Z"
-lastmod: "2026-12-09T18:16:56Z"
+lastmod: "2026-12-12T08:44:11Z"
 type: threat
 types:
   - threat
@@ -31,12 +50,26 @@ exploitation_evidence:
   observed_at: "2026-12-09T12:34:00Z"
   confidence: high
 source_assessment: {}
+qa_status:
+  verdict: pass
+  validation_status: All facts sourced from watchTowr intelligence and CVE registry.
+cpes:
+  - cpe:2.3:a:microsoft:.net_framework:3.5:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_framework:4.6.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_framework:4.7.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_framework:4.7.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_framework:4.7:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_framework:4.8.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:.net_framework:4.8:*:*:*:*:*:*:*
 has_poc: true
 tags:
   - vulnerability
   - rce
   - iis
   - microsoft
+  - remote-code-execution
+  - aspnet
+  - exploitation
 vendors:
   - Microsoft
 products:
@@ -90,6 +123,36 @@ product_versions:
     range: '>= 10.0.26100.0, < 10.0.26100.34029'
   - product: Windows Server 2025 (Server Core installation)
     range: '>= 10.0.26100.0, < 10.0.26100.34029'
+affected_os:
+  - Windows 10
+  - Windows 11
+  - Windows Server 2016
+  - Windows Server 2019
+  - Windows Server 2022
+  - Windows Server 2025
+mitre_ttps:
+  - tactic_id: TA0001
+    tactic_name: Initial Access
+    technique_id: T1190
+    technique_name: Exploit Public-Facing Application
+    evidence: NemesIIS (CVE-2026-142748) is a pre-authentication, logic-only remote code execution vulnerability in Microsoft IIS and ASP.NET , exploitable in a single, unauthenticated HTTP GET request.
+    confidence_band: high
+  - tactic_id: TA0002
+    tactic_name: Execution
+    technique_id: T1059
+    technique_name: Command and Scripting Interpreter
+    subtechnique_id: T1059.003
+    subtechnique_name: Windows Command Shell
+    evidence: A smaller number of attackers tried to execute operating system commands like whoami and exfiltrate hostnames for the same benign purposes.
+    confidence_band: high
+  - tactic_id: TA0009
+    tactic_name: Collection
+    technique_id: T1552
+    technique_name: Unsecured Credentials
+    subtechnique_id: T1552.001
+    subtechnique_name: Credentials In Files
+    evidence: We walk through how attacks escalated from benign probes to cryptominers and machine key theft
+    confidence_band: high
 cves:
   - id: CVE-2026-142748
     cvss: 9.8
@@ -101,6 +164,46 @@ references:
   - https://cert.europa.eu/publications/security-advisories/2026-024/
   - https://cveawg.mitre.org/api/cve/CVE-2026-142748
   - https://cveawg.mitre.org/api/cve/CVE-2026-145705
+  - https://watchtowr.com/intelligence/active-exploitation-insights-from-nemesiis-cve-2026-142748/
+action_plan:
+  priority: immediate_escalation
+  owners:
+    - SOC
+    - IT Operations
+  immediate_actions:
+    - action: Inventory all Windows servers running IIS and ASP.NET to identify versions of .NET Framework.
+      owner: IT Operations
+      due: 24h
+      evidence: If you run internet-facing IIS with ASP.NET and haven't applied the December updates, assume compromise and start triaging.
+    - action: Apply the December 2026 security patches provided by Microsoft to address CVE-2026-142748.
+      owner: IT Operations
+      due: 48h
+      evidence: Microsoft shipped the fix on Patch Tuesday, 8 December.
+  hunt_leads:
+    - lead: Hunt for HTTP requests in web server logs containing sequences of triple-dots (...), cookieless session markers (X(A)), and potential Unicode separators (U+2028 or U+2029).
+      technique_id: T1190
+      data_needed:
+        - IIS Web Server Logs
+        - HTTP Request URI
+      priority: high
+      confidence: high
+      disposition: hunt_now
+      evidence: An .aspx request carrying the cookieless prefix, a smart-quote, a Unicode separator and a ... traversal into a WinSxS path can be trivially identified, matched, and blocked.
+    - lead: Search for HTTP responses containing 'X-Marker' headers or 'hacked' strings, indicating successful exploitation.
+      technique_id: T1190
+      data_needed:
+        - IIS Web Server Logs
+        - HTTP Response Headers
+      priority: medium
+      confidence: high
+      disposition: hunt_now
+      evidence: 'If the HTTP response returns carrying a X-Marker: hackedhacked header, the attackers code has successfully executed, and the bug is proven.'
+  mitigation_plan:
+    - priority: immediate
+      action: Apply Microsoft December 2026 updates.
+      owner: IT Operations
+      addresses: CVE-2026-142748
+      evidence: Microsoft shipped the fix on Patch Tuesday, 8 December.
 updates:
   - at: "2026-12-09T18:16:56Z"
     level: L3
@@ -109,6 +212,13 @@ updates:
       - cisa-kev
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - at: "2026-12-12T08:44:11Z"
+    level: L1
+    summary: added coverage for Microsoft .NET Framework 3.5 (>= 3.5.0, < 2.0.50727.9192) +6 products
+    sources:
+      - watchtowr
+    source_urls:
+      - https://watchtowr.com/intelligence/active-exploitation-insights-from-nemesiis-cve-2026-142748/
 ---
 
 ## Overview
