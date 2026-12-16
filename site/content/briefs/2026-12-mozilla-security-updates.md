@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-mozilla-security-updates
 event_id: brief-2026-12-mozilla-security-updates
-revision: 19
-activity_at: "2026-12-16T07:30:29Z"
+revision: 20
+activity_at: "2026-12-16T08:46:59Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:32:23Z"
@@ -222,6 +222,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147111
+  - revision: 20
+    at: "2026-12-16T08:46:59Z"
+    checksum: sha256:786e5a51c387bc2c28511c8065cb202f96bc7860b9f0a7d2483c27cf7ffee501
+    summary: added CVE-2026-147111
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147111
 title: Mozilla Security Updates - December 2026
@@ -760,7 +768,7 @@ updates:
 
 ## Overview
 
-This roundup covers 59 Mozilla security vulnerabilities. CVSS base scores range from 8.1 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR, Thunderbird.
+This roundup covers 60 Mozilla security vulnerabilities. CVSS base scores range from 8.1 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR, Thunderbird.
 
 ## Summary
 
@@ -825,6 +833,7 @@ This roundup covers 59 Mozilla security vulnerabilities. CVSS base scores range 
 | [CVE-2026-147058](#cve-2026-147058) | n/a | Critical | 9.3 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147058) (authoritative) |
 | [CVE-2026-147088](#cve-2026-147088) | n/a | High | 8.1 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147088) (authoritative) |
 | [CVE-2026-147093](#cve-2026-147093) | n/a | High | 8.1 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147093) (authoritative) |
+| [CVE-2026-147111](#cve-2026-147111) | n/a | High | 8.1 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147111) (authoritative) |
 
 
 ## By product
@@ -1423,3 +1432,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147088
 A site isolation vulnerability exists in the Networking: HTTP component of Mozilla Firefox and Thunderbird, potentially allowing for cross-site data access or information leakage due to improper separation of site contexts.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147093
+
+## CVE-2026-147111
+
+A site isolation vulnerability exists within the DOM: Navigation component of Mozilla Firefox and Thunderbird, which could potentially be leveraged by an attacker to bypass security boundaries between sites. This vulnerability was addressed in Firefox 162 and Thunderbird 162.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147111
