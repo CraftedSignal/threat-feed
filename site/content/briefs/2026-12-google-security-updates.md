@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 72
-activity_at: "2026-12-16T02:03:36Z"
+revision: 73
+activity_at: "2026-12-16T04:46:27Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -820,6 +820,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147994
+  - revision: 73
+    at: "2026-12-16T04:46:27Z"
+    checksum: sha256:0f16e700b41c5b43c2c7dc796d0baa0ccdff94ad7c6e504f04d7cdccd1b108a1
+    summary: added CVE-2026-147994
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147994
 title: Google Security Updates - December 2026
@@ -1894,7 +1902,7 @@ updates:
 
 ## Overview
 
-This roundup covers 118 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 119 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -2018,6 +2026,7 @@ This roundup covers 118 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-141842](#cve-2026-141842) | Chrome (< 158.0.8127.107) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141842) (authoritative) |
 | [CVE-2026-58932](#cve-2026-58932) | Android (17.0 QPR2) | High | 8.4 | 0.16% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58932) (authoritative) |
 | [CVE-2026-141684](#cve-2026-141684) | n/a | High | 8.8 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141684) (authoritative) |
+| [CVE-2026-147994](#cve-2026-147994) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147994) (authoritative) |
 
 
 ## By product
@@ -3014,3 +3023,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58932
 A use-after-free vulnerability exists within the DOM implementation of Google Chrome versions prior to 158.0.8127.107. A remote attacker can exploit this via a crafted browser extension to perform out-of-bounds memory reads within the sandbox environment.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141684
+
+## CVE-2026-147994
+
+Google Chrome versions prior to 159.0.8154.58 contain an incorrect authorization vulnerability in the Modularization component. A remote attacker can exploit this flaw by enticing a user to navigate to a specially crafted HTML page, potentially allowing the attacker to bypass system access restrictions.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147994
