@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 75
-activity_at: "2026-12-16T17:41:44Z"
+revision: 76
+activity_at: "2026-12-16T20:48:59Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -850,11 +850,24 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153275
+  - revision: 76
+    at: "2026-12-16T20:48:59Z"
+    checksum: sha256:ddcd2134aff9354721efa6945c6114919015190e41b203163dd51c2a4afe397f
+    summary: added CVE-2026-153124
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153124
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-16T17:05:04Z"
+lastmod: "2026-12-16T20:48:12Z"
 type: threat
 types:
   - threat
@@ -1356,6 +1369,38 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-15T23:57:11.969631205Z
+  CVE-2026-153112:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-16T17:53:08.24868303Z
+  CVE-2026-153113:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-16T17:53:08.427563637Z
+  CVE-2026-153114:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-16T17:53:08.608932444Z
+  CVE-2026-153116:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-16T17:53:08.973103008Z
+  CVE-2026-153118:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-16T17:53:09.330935523Z
+  CVE-2026-153122:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-16T17:53:10.050289232Z
+  CVE-2026-153123:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-16T17:53:10.230029779Z
+  CVE-2026-153124:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-16T17:53:10.409071646Z
   CVE-2026-153275:
     status: verified
     source: nvd
@@ -1894,49 +1939,65 @@ cves:
     cvss: 8.8
     epss: 0.00401
     kev_status: "false"
+  - id: CVE-2026-153112
+    kev_status: "false"
+  - id: CVE-2026-153113
+    kev_status: "false"
+  - id: CVE-2026-153114
+    kev_status: "false"
+  - id: CVE-2026-153116
+    kev_status: "false"
+  - id: CVE-2026-153118
+    kev_status: "false"
+  - id: CVE-2026-153122
+    kev_status: "false"
+  - id: CVE-2026-153123
+    kev_status: "false"
+  - id: CVE-2026-153124
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-153275
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-153124
 updates:
-  - at: "2026-12-11T23:24:49Z"
+  - at: "2026-12-16T20:31:36Z"
     level: L2
-    summary: added CVE-2026-141842
+    summary: added CVE-2026-153116
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-141842
-  - at: "2026-12-12T00:57:10Z"
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153116
+  - at: "2026-12-16T20:36:15Z"
     level: L2
-    summary: added CVE-2026-58932
+    summary: added CVE-2026-153118
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-58932
-  - at: "2026-12-16T01:58:40Z"
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153118
+  - at: "2026-12-16T20:39:54Z"
     level: L2
-    summary: added CVE-2026-141684
+    summary: added CVE-2026-153122
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-141684
-  - at: "2026-12-16T02:02:25Z"
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153122
+  - at: "2026-12-16T20:44:03Z"
     level: L2
-    summary: added CVE-2026-147994
+    summary: added CVE-2026-153123
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147994
-  - at: "2026-12-16T17:05:04Z"
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153123
+  - at: "2026-12-16T20:48:12Z"
     level: L2
-    summary: added CVE-2026-153275
+    summary: added CVE-2026-153124
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-153275
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153124
 ---
 
 ## Overview
 
-This roundup covers 120 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 127 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -2062,6 +2123,13 @@ This roundup covers 120 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-141684](#cve-2026-141684) | n/a | High | 8.8 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141684) (authoritative) |
 | [CVE-2026-147994](#cve-2026-147994) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147994) (authoritative) |
 | [CVE-2026-153275](#cve-2026-153275) | n/a | High | 8.8 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153275) (authoritative) |
+| [CVE-2026-153112](#cve-2026-153112) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153112) (authoritative) |
+| [CVE-2026-153113](#cve-2026-153113) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153113) (authoritative) |
+| [CVE-2026-153114](#cve-2026-153114) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153114) (authoritative) |
+| [CVE-2026-153116](#cve-2026-153116) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153116) (authoritative) |
+| [CVE-2026-153118](#cve-2026-153118) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153118) (authoritative) |
+| [CVE-2026-153122](#cve-2026-153122) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153122) (authoritative) |
+| [CVE-2026-153123](#cve-2026-153123) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153123) (authoritative) |
 
 
 ## By product
@@ -3070,3 +3138,45 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147994
 A use-after-free vulnerability in the Editing component of Google Chrome allows a remote attacker to achieve arbitrary code execution within the browser sandbox by enticing a user to visit a specially crafted HTML page.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153275
+
+## CVE-2026-153112
+
+A use-after-free vulnerability exists in the CSS implementation of Google Chrome versions prior to 159.0.8154.107. A remote attacker can leverage a crafted HTML page to trigger memory corruption, potentially leading to arbitrary code execution within the browser's sandbox environment.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153112
+
+## CVE-2026-153113
+
+Google Chrome versions prior to 159.0.8154.107 contain a use-after-free vulnerability in the DOM implementation. A remote attacker can exploit this via a specially crafted HTML page to achieve arbitrary code execution within the browser's sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153113
+
+## CVE-2026-153114
+
+Google Chrome versions prior to 159.0.8154.107 are vulnerable to an integer overflow flaw in the Core component. A remote attacker can exploit this vulnerability by enticing a user to navigate to a specially crafted HTML page, potentially resulting in arbitrary code execution within the browser's sandbox environment.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153114
+
+## CVE-2026-153116
+
+CVE-2026-153116 is a use-after-free vulnerability in the Core component of Google Chrome. A remote attacker who has already compromised the renderer process can use social engineering to entice a user into visiting a crafted HTML page to trigger the vulnerability, potentially leading to arbitrary code execution outside the browser sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153116
+
+## CVE-2026-153118
+
+CVE-2026-153118 is a vulnerability in the CacheStorage component of Google Chrome involving improper synchronization during concurrent execution. A remote attacker can exploit this via a specially crafted HTML page to achieve arbitrary code execution within the browser's sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153118
+
+## CVE-2026-153122
+
+A use-after-free vulnerability exists in the Scroll component of Google Chrome prior to version 159.0.8154.107. A remote attacker can exploit this flaw by enticing a user to visit a crafted HTML page to trigger memory corruption, potentially leading to arbitrary code execution within the browser sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153122
+
+## CVE-2026-153123
+
+A use-after-free vulnerability exists in the WebAppInstalls component of Google Chrome prior to version 159.0.8154.107. A remote attacker who has already compromised the renderer process can leverage this vulnerability through social engineering, involving a crafted HTML page, to execute arbitrary code outside the browser sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153123
