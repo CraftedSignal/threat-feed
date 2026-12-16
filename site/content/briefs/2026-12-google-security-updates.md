@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 74
-activity_at: "2026-12-16T17:05:41Z"
+revision: 75
+activity_at: "2026-12-16T17:41:44Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -840,6 +840,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153275
+  - revision: 75
+    at: "2026-12-16T17:41:44Z"
+    checksum: sha256:0d2ed64889166ce2240bea999913d6c8e1991c4218975bf893a0c150a20fa880
+    summary: added CVE-2026-153275
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153275
 title: Google Security Updates - December 2026
@@ -1928,7 +1936,7 @@ updates:
 
 ## Overview
 
-This roundup covers 119 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 120 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -2053,6 +2061,7 @@ This roundup covers 119 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-58932](#cve-2026-58932) | Android (17.0 QPR2) | High | 8.4 | 0.16% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58932) (authoritative) |
 | [CVE-2026-141684](#cve-2026-141684) | n/a | High | 8.8 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141684) (authoritative) |
 | [CVE-2026-147994](#cve-2026-147994) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147994) (authoritative) |
+| [CVE-2026-153275](#cve-2026-153275) | n/a | High | 8.8 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153275) (authoritative) |
 
 
 ## By product
@@ -3055,3 +3064,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141684
 Google Chrome versions prior to 159.0.8154.58 contain an incorrect authorization vulnerability in the Modularization component. A remote attacker can exploit this flaw by enticing a user to navigate to a specially crafted HTML page, potentially allowing the attacker to bypass system access restrictions.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147994
+
+## CVE-2026-153275
+
+A use-after-free vulnerability in the Editing component of Google Chrome allows a remote attacker to achieve arbitrary code execution within the browser sandbox by enticing a user to visit a specially crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153275
