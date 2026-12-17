@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 37
-activity_at: "2026-12-17T14:25:47Z"
+revision: 38
+activity_at: "2026-12-17T14:29:07Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -470,6 +470,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127440
+  - revision: 38
+    at: "2026-12-17T14:29:07Z"
+    checksum: sha256:7a4f34939c99c790e8ada94b85f6b7b2dfa660f3beb820d1f0abac86d805df23
+    summary: added CVE-2026-127440
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-127440
 title: Oracle Security Updates - December 2026
@@ -1410,7 +1418,7 @@ updates:
 
 ## Overview
 
-This roundup covers 106 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.6. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
+This roundup covers 107 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.6. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
 
 ## Summary
 
@@ -1522,6 +1530,7 @@ This roundup covers 106 Oracle security vulnerabilities. CVSS base scores range 
 | [CVE-2026-114922](#cve-2026-114922) | n/a | High | 8.8 | 0.29% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-114922) (authoritative) |
 | [CVE-2026-115045](#cve-2026-115045) | n/a | High | 7.8 | 0.14% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-115045) (authoritative) |
 | [CVE-2026-127433](#cve-2026-127433) | n/a | High | 7.9 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127433) (authoritative) |
+| [CVE-2026-127440](#cve-2026-127440) | n/a | High | 8.1 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127440) (authoritative) |
 
 
 ## By product
@@ -2391,3 +2400,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-115045
 Oracle Fusion Middleware's Service Delivery Platform contains a critical vulnerability in the Messaging Enabler component. An unauthenticated attacker positioned on the physical communication segment of the target hardware can, through human interaction, achieve full system compromise (takeover) of the platform. The vulnerability allows for scope change, potentially impacting auxiliary products integrated with the platform.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127433
+
+## CVE-2026-127440
+
+Oracle Business Process Management Suite (BPM Composer) contains a vulnerability that allows an unauthenticated, network-adjacent attacker to compromise the application. The attack requires human interaction, such as a victim clicking a link. Successful exploitation results in unauthorized modification, deletion, or disclosure of critical data within the suite.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127440
