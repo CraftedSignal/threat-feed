@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 160
-activity_at: "2026-12-17T22:57:08Z"
+revision: 161
+activity_at: "2026-12-17T23:10:29Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -2221,11 +2221,24 @@ revision_history:
       - updates
     source_urls:
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186
+  - revision: 161
+    at: "2026-12-17T23:10:29Z"
+    checksum: sha256:0f892a4dc521f08209caa4e48d37d33c90abbd04fe27ad09faee509881cb7377
+    summary: added CVE-2026-124132
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-17T22:56:32Z"
+lastmod: "2026-12-17T23:08:58Z"
 type: threat
 types:
   - threat
@@ -4080,6 +4093,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-17T22:53:16.356317708Z
+  CVE-2026-124115:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-17T23:03:29.111234419Z
   CVE-2026-124117:
     status: verified
     source: cve_program
@@ -4124,6 +4141,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-17T22:53:18.453067604Z
+  CVE-2026-124132:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-17T23:08:56.806088197Z
   CVE-2026-124137:
     status: verified
     source: cve_program
@@ -13613,17 +13634,13 @@ cves:
     kev_status: "false"
   - id: CVE-2026-122186
     kev_status: "false"
+  - id: CVE-2026-124115
+    kev_status: "false"
+  - id: CVE-2026-124132
+    kev_status: "false"
 references:
-  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186
+  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132
 updates:
-  - at: "2026-12-11T00:57:08Z"
-    level: L2
-    summary: added CVE-2026-145711, CVE-2026-145712
-    sources:
-      - msrc
-    source_urls:
-      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145712
-      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145711
   - at: "2026-12-11T16:33:26Z"
     level: L2
     summary: added CVE-2026-134156
@@ -13645,11 +13662,25 @@ updates:
       - msrc
     source_urls:
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186
+  - at: "2026-12-17T23:03:31Z"
+    level: L2
+    summary: added CVE-2026-124115
+    sources:
+      - msrc
+    source_urls:
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115
+  - at: "2026-12-17T23:08:58Z"
+    level: L2
+    summary: added CVE-2026-124132
+    sources:
+      - msrc
+    source_urls:
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132
 ---
 
 ## Overview
 
-This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores range from 2.1 to 10.0. 3 are listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, .NET Framework, 365 Apps, 365 Copilot, ASP.NET Core, Active Directory, Active Directory Lightweight Directory Services, ActiveX Installer Service, Application Information Services, Application Virtualization, Authenticator, Azure API Management, Azure Arc-enabled SQL Server, Azure CLI, Azure Center for SAP Solutions, Azure CycleCloud, Azure Data Explorer plugin, Azure DevOps CLI, Azure DevOps Server, Azure Functions, Azure Kubernetes Service, Azure Portal, Azure SQL Database, Azure SQL Managed Instance, Azure Storage Library, Background Intelligent Transfer Service, Bluetooth Driver, BranchCache, CNG Key Isolation Service, Client Server Run-Time Subsystem, Color Management, Common Log File System Driver, Configuration Manager, Console Window Host, Content Delivery Manager, Copilot, CoreShell, DHCP Server, DNS Server, DWM Core Library, Defender for Identity, Desktop Window Manager, Diagnostic Policy Service, DirectX, Dynamics 365, Dynamics NAV, EAPHost Service, Encrypting File System, Entra Connect Sync, Excel, Exchange Online, Exchange Server, GitHub Copilot, Graphics Component, HTTP.sys, Host Guardian Service, Hyper-V, Identity Manager, Internet Explorer, Internet Information Services, Internet Messaging API, Intune, Local Security Authority, Local Security Authority Server, M365 Copilot, Microsoft Authentication Library, Microsoft AutoUpdate, Microsoft Defender, Microsoft Graphics Component, Microsoft Management Infrastructure, Microsoft Office Excel, Microsoft QUIC, Mono, NuGet Client, Office, Office Access, Office Click-To-Run, Office Excel, Office Outlook, Office PowerPoint, Office Project, Office Publisher, Office SharePoint, Office Visio, Office Word, OneDrive, OneNote, OpenSSH for Windows, Outlook, PowerPoint, PowerShell, PowerShellGet, Profile Data Roaming Service, Push Message Routing Service, PushToInstall Service, Quality Windows Audio/Video Experience, Remote Desktop, Remote Desktop Client, Remote Desktop Licensing Service, Remote Desktop Services, Routing and Remote Access Service, SQL Server, SQL Server ODBC Driver, Servicing Stack Updates, SharePoint, Skype for Business, SymCrypt, Teams, Teams SDK, Telnet Client, Trace Data Helper, User Experience Virtualization, UxTheme Library, Virtual Hard Disk, Visual Studio, Visual Studio 2022, Visual Studio Code, Windows, Windows 10, Windows Admin Center, Windows App, Windows App Client for Windows Desktop, Windows App Store, Windows AppX Deployment Service, Windows Assigned Access, Windows Audio Service, Windows Autopilot, Windows Bind Filter Driver, Windows Biometric Service, Windows Broadcast DVR User Service, Windows CD-ROM Driver, Windows CNG Key Isolation Service, Windows COM, Windows COM+ Event System Service, Windows Camera Frame Server, Windows Camera Frame Server Monitor, Windows Client for NFS, Windows Client/Server Runtime Subsystem, Windows Cloud Files Mini Filter Driver, Windows CloudStore, Windows Codecs Library, Windows Compatibility Inventory Service, Windows Compressed Folder, Windows Connect Now Service, Windows Connected Devices Platform Service, Windows Connected User Experiences and Telemetry, Windows Console Driver, Windows CoreShell, Windows Credential Manager, Windows Cryptographic Services, Windows DHCP Client, Windows DHCP Server, Windows DIAL Client, Windows DNS, Windows DNS Server, Windows DWM Core Library, Windows Defender Application Control, Windows Defender Engine, Windows Defender Firewall, Windows Defender Firewall Service, Windows Deployment Services, Windows Device Association Service, Windows Device Query Broker, Windows Diagnostic Execution Service, Windows Diagnostic Policy Service, Windows Distributed File System, Windows Distributed Transaction Coordinator, Windows EAPHost Service, Windows Encrypting File System, Windows Error Reporting, Windows Event Collector Service, Windows Event Logging Service, Windows Failover Cluster, Windows Fast FAT Driver, Windows Fax Compose Form, Windows Fax Service, Windows Fax and Scan Service, Windows File Server Resource Management Service, Windows Filtering Platform, Windows Frame Server Network Camera Source, Windows GDI, Windows GDI+, Windows Graphics Kernel, Windows Group Policy, Windows Group Policy Preference Client, Windows HID Telephony Driver, Windows HTTP Protocol Stack, Windows HTTP.sys, Windows Hello, Windows Host Guardian Service, Windows Hyper-V, Windows IP Routing Management Snapin, Windows Image Acquisition, Windows Imaging Component, Windows Input System, Windows Installer, Windows Isolation Session Service, Windows Kernel, Windows Kernel-Mode Drivers, Windows Link Layer Topology Discovery Protocol, Windows Local Security Authority Subsystem Service, Windows MIDI Service Module, Windows Management Instrumentation, Windows Maps, Windows Media, Windows Media Foundation, Windows Message Queuing, Windows Mobile Broadband, Windows Mobile Device Management, Windows Modern Device Management, Windows MultiPoint Services, Windows NFC Class Extension, Windows Narrator, Windows Network Connection Broker, Windows Network Connectivity Assistant Service, Windows Network File System, Windows Network Setup Service, Windows OLE, Windows Overlay Filter, Windows PCI Bus Driver, Windows Performance Counters, Windows Performance Logs and Alerts Service, Windows Point of Service, Windows Portable Device File System Driver, Windows Portable Device MTP Driver, Windows Print Spooler, Windows Print Spooler Components, Windows Private Character Editor, Windows Problem Steps Recorder, Windows Process State Manager, Windows Program Compatibility Assistant Service, Windows Projected File System, Windows Push Notification Core, Windows Push Notifications, Windows Remote Access API, Windows Remote Access Connection Manager, Windows Remote Assistance, Windows Remote Desktop, Windows Remote Desktop Services, Windows Remote POS Driver, Windows Remote Procedure Call, Windows Resource Manager, Windows Routing and Remote Access Service, Windows SMB, Windows SMB Client, Windows SMB Server, Windows SNMP Service, Windows Search Component, Windows Secure Kernel Mode, Windows Security Center, Windows Sensor Data Service, Windows Server, Windows Services and Controller App, Windows Shell, Windows Smart Card, Windows Standards-Based Storage Management Service, Windows Storage, Windows Storage Management Provider, Windows Storage Port Driver, Windows Storage Spaces Controller, Windows Storport Miniport Driver, Windows Subsystem for Linux, Windows TCP/IP, Windows Task Scheduler, Windows Telephony Service, Windows USB Driver, Windows USB Hub Driver, Windows USB Serial Driver, Windows Universal Disk Format File System Driver, Windows Universal Plug and Play, Windows Universal Plug and Play Device Host, Windows Update Stack, Windows User Manager Service, Windows User Profile Service, Windows Virtual Filtering Platform, Windows WLAN AutoConfig Service, Windows Web Platform Storage, Windows Web Threat Defense User Service, Windows Wi-Fi Driver, Windows WinHTTP, Windows Work Folder Service, Windows Work Folders, Windows Workstation Service, Windows iSCSI, Winlogon.
+This roundup covers 1384 Microsoft security vulnerabilities. CVSS base scores range from 2.1 to 10.0. 4 are listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, .NET Framework, 365 Apps, 365 Copilot, ASP.NET Core, Active Directory, Active Directory Lightweight Directory Services, ActiveX Installer Service, Application Information Services, Application Virtualization, Authenticator, Azure API Management, Azure Arc-enabled SQL Server, Azure CLI, Azure Center for SAP Solutions, Azure CycleCloud, Azure Data Explorer plugin, Azure DevOps CLI, Azure DevOps Server, Azure Functions, Azure Kubernetes Service, Azure Portal, Azure SQL Database, Azure SQL Managed Instance, Azure Storage Library, Background Intelligent Transfer Service, Bluetooth Driver, BranchCache, CNG Key Isolation Service, Client Server Run-Time Subsystem, Color Management, Common Log File System Driver, Configuration Manager, Console Window Host, Content Delivery Manager, Copilot, CoreShell, DHCP Server, DNS Server, DWM Core Library, Defender for Identity, Desktop Window Manager, Diagnostic Policy Service, DirectX, Dynamics 365, Dynamics NAV, EAPHost Service, Encrypting File System, Entra Connect Sync, Excel, Exchange Online, Exchange Server, GitHub Copilot, Graphics Component, HTTP.sys, Host Guardian Service, Hyper-V, Identity Manager, Internet Explorer, Internet Information Services, Internet Messaging API, Intune, Local Security Authority, Local Security Authority Server, M365 Copilot, Microsoft Authentication Library, Microsoft AutoUpdate, Microsoft Defender, Microsoft Graphics Component, Microsoft Management Infrastructure, Microsoft Office Excel, Microsoft QUIC, Mono, NuGet Client, Office, Office Access, Office Click-To-Run, Office Excel, Office Outlook, Office PowerPoint, Office Project, Office Publisher, Office SharePoint, Office Visio, Office Word, OneDrive, OneNote, OpenSSH for Windows, Outlook, PowerPoint, PowerShell, PowerShellGet, Profile Data Roaming Service, Push Message Routing Service, PushToInstall Service, Quality Windows Audio/Video Experience, Remote Desktop, Remote Desktop Client, Remote Desktop Licensing Service, Remote Desktop Services, Routing and Remote Access Service, SQL Server, SQL Server ODBC Driver, Servicing Stack Updates, SharePoint, Skype for Business, SymCrypt, Teams, Teams SDK, Telnet Client, Trace Data Helper, User Experience Virtualization, UxTheme Library, Virtual Hard Disk, Visual Studio, Visual Studio 2022, Visual Studio Code, Windows, Windows 10, Windows Admin Center, Windows App, Windows App Client for Windows Desktop, Windows App Store, Windows AppX Deployment Service, Windows Assigned Access, Windows Audio Service, Windows Autopilot, Windows Bind Filter Driver, Windows Biometric Service, Windows Broadcast DVR User Service, Windows CD-ROM Driver, Windows CNG Key Isolation Service, Windows COM, Windows COM+ Event System Service, Windows Camera Frame Server, Windows Camera Frame Server Monitor, Windows Client for NFS, Windows Client/Server Runtime Subsystem, Windows Cloud Files Mini Filter Driver, Windows CloudStore, Windows Codecs Library, Windows Compatibility Inventory Service, Windows Compressed Folder, Windows Connect Now Service, Windows Connected Devices Platform Service, Windows Connected User Experiences and Telemetry, Windows Console Driver, Windows CoreShell, Windows Credential Manager, Windows Cryptographic Services, Windows DHCP Client, Windows DHCP Server, Windows DIAL Client, Windows DNS, Windows DNS Server, Windows DWM Core Library, Windows Defender Application Control, Windows Defender Engine, Windows Defender Firewall, Windows Defender Firewall Service, Windows Deployment Services, Windows Device Association Service, Windows Device Query Broker, Windows Diagnostic Execution Service, Windows Diagnostic Policy Service, Windows Distributed File System, Windows Distributed Transaction Coordinator, Windows EAPHost Service, Windows Encrypting File System, Windows Error Reporting, Windows Event Collector Service, Windows Event Logging Service, Windows Failover Cluster, Windows Fast FAT Driver, Windows Fax Compose Form, Windows Fax Service, Windows Fax and Scan Service, Windows File Server Resource Management Service, Windows Filtering Platform, Windows Frame Server Network Camera Source, Windows GDI, Windows GDI+, Windows Graphics Kernel, Windows Group Policy, Windows Group Policy Preference Client, Windows HID Telephony Driver, Windows HTTP Protocol Stack, Windows HTTP.sys, Windows Hello, Windows Host Guardian Service, Windows Hyper-V, Windows IP Routing Management Snapin, Windows Image Acquisition, Windows Imaging Component, Windows Input System, Windows Installer, Windows Isolation Session Service, Windows Kernel, Windows Kernel-Mode Drivers, Windows Link Layer Topology Discovery Protocol, Windows Local Security Authority Subsystem Service, Windows MIDI Service Module, Windows Management Instrumentation, Windows Maps, Windows Media, Windows Media Foundation, Windows Message Queuing, Windows Mobile Broadband, Windows Mobile Device Management, Windows Modern Device Management, Windows MultiPoint Services, Windows NFC Class Extension, Windows Narrator, Windows Network Connection Broker, Windows Network Connectivity Assistant Service, Windows Network File System, Windows Network Setup Service, Windows OLE, Windows Overlay Filter, Windows PCI Bus Driver, Windows Performance Counters, Windows Performance Logs and Alerts Service, Windows Point of Service, Windows Portable Device File System Driver, Windows Portable Device MTP Driver, Windows Print Spooler, Windows Print Spooler Components, Windows Private Character Editor, Windows Problem Steps Recorder, Windows Process State Manager, Windows Program Compatibility Assistant Service, Windows Projected File System, Windows Push Notification Core, Windows Push Notifications, Windows Remote Access API, Windows Remote Access Connection Manager, Windows Remote Assistance, Windows Remote Desktop, Windows Remote Desktop Services, Windows Remote POS Driver, Windows Remote Procedure Call, Windows Resource Manager, Windows Routing and Remote Access Service, Windows SMB, Windows SMB Client, Windows SMB Server, Windows SNMP Service, Windows Search Component, Windows Secure Kernel Mode, Windows Security Center, Windows Sensor Data Service, Windows Server, Windows Services and Controller App, Windows Shell, Windows Smart Card, Windows Standards-Based Storage Management Service, Windows Storage, Windows Storage Management Provider, Windows Storage Port Driver, Windows Storage Spaces Controller, Windows Storport Miniport Driver, Windows Subsystem for Linux, Windows TCP/IP, Windows Task Scheduler, Windows Telephony Service, Windows USB Driver, Windows USB Hub Driver, Windows USB Serial Driver, Windows Universal Disk Format File System Driver, Windows Universal Plug and Play, Windows Universal Plug and Play Device Host, Windows Update Stack, Windows User Manager Service, Windows User Profile Service, Windows Virtual Filtering Platform, Windows WLAN AutoConfig Service, Windows Web Platform Storage, Windows Web Threat Defense User Service, Windows Wi-Fi Driver, Windows WinHTTP, Windows Work Folder Service, Windows Work Folders, Windows Workstation Service, Windows iSCSI, Winlogon.
 
 ## Summary
 
@@ -13661,7 +13692,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-81955](#cve-2026-81955) | 365 Apps | High | 8.8 | 0.84% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-81955) (authoritative) |
 | [CVE-2026-102232](#cve-2026-102232) | Visual Studio Code | High | 7.0 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-102232) (authoritative) |
 | [CVE-2026-69370](#cve-2026-69370) | Visual Studio Code | High | 8.8 | 0.86% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-69370) (authoritative) |
-| [CVE-2026-70049](#cve-2026-70049) | Configuration Manager | High | 8.0 | 2.66% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70049) (authoritative) |
+| [CVE-2026-70049](#cve-2026-70049) | Configuration Manager | High | 8.0 | 1.10% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70049) (authoritative) |
 | [CVE-2026-109480](#cve-2026-109480) | Profile Data Roaming Service | Critical | 9.6 | 1.11% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109480) (authoritative) |
 | [CVE-2026-69515](#cve-2026-69515) | Azure Portal | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515) (authoritative) |
 | [CVE-2026-133300](#cve-2026-133300) | Azure Center for SAP Solutions | Critical | 10.0 | 1.50% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300) (authoritative) |
@@ -13670,7 +13701,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2020-17141](#cve-2020-17141) | Exchange Server (2016 CU17, 2016 CU18, 2019 CU6, 2019 CU7) | High | 8.4 | 6.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-17141) (authoritative) |
 | [CVE-2021-24112](#cve-2021-24112) | .NET Core | High | 8.1 | 3.76% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112) (authoritative) |
 | [CVE-2026-70571](#cve-2026-70571) | Exchange Server (2016 cumulative update 23) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70571) (authoritative) |
-| [CVE-2026-77910](#cve-2026-77910) | Exchange Server (2016 CU23) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-77910) (authoritative) |
+| [CVE-2026-77910](#cve-2026-77910) | Exchange Server (2016 CU23) | High | 8.8 | 0.85% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-77910) (authoritative) |
 | [CVE-2019-1301](#cve-2019-1301) | .NET Core (2.1, 2.2) | High | 7.5 | 5.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2019-1301) (authoritative) |
 | [CVE-2020-1108](#cve-2020-1108) | .NET Core | High | 7.5 | 6.46% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-1108) (authoritative) |
 | [CVE-2021-26423](#cve-2021-26423) | .NET | High | 7.5 | 3.90% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2021-26423) (authoritative) |
@@ -13720,7 +13751,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-122213](#cve-2026-122213) | Remote Desktop |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122213) (authoritative) |
 | [CVE-2026-122214](#cve-2026-122214) | Windows Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122214) (authoritative) |
 | [CVE-2026-122215](#cve-2026-122215) | Windows Cryptographic Services |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122215) (authoritative) |
-| [CVE-2026-122216](#cve-2026-122216) | Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122216) (authoritative) |
+| [CVE-2026-122216](#cve-2026-122216) | Hyper-V | High | 7.5 | 0.21% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122216) (authoritative) |
 | [CVE-2026-122217](#cve-2026-122217) | Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122217) (authoritative) |
 | [CVE-2026-122218](#cve-2026-122218) | Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122218) (authoritative) |
 | [CVE-2026-122219](#cve-2026-122219) | Windows GDI+ |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122219) (authoritative) |
@@ -13730,8 +13761,8 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-122278](#cve-2026-122278) | Hyper-V | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122278) (authoritative) |
 | [CVE-2026-122280](#cve-2026-122280) | Windows Encrypting File System | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122280) (authoritative) |
 | [CVE-2026-122283](#cve-2026-122283) | Windows DNS | High | 8.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122283) (authoritative) |
-| [CVE-2026-122284](#cve-2026-122284) | Windows Update Stack | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122284) (authoritative) |
-| [CVE-2026-122294](#cve-2026-122294) | Encrypting File System | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122294) (authoritative) |
+| [CVE-2026-122284](#cve-2026-122284) | Windows Update Stack | High | 7.8 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122284) (authoritative) |
+| [CVE-2026-122294](#cve-2026-122294) | Encrypting File System | High | 7.0 | 0.26% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122294) (authoritative) |
 | [CVE-2026-122295](#cve-2026-122295) | Windows Management Instrumentation | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122295) (authoritative) |
 | [CVE-2026-122478](#cve-2026-122478) | Graphics Component | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122478) (authoritative) |
 | [CVE-2026-122479](#cve-2026-122479) | Windows Push Notification Core | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122479) (authoritative) |
@@ -13743,7 +13774,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-122499](#cve-2026-122499) | Windows |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122499) (authoritative) |
 | [CVE-2026-122505](#cve-2026-122505) | Windows |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122505) (authoritative) |
 | [CVE-2026-122506](#cve-2026-122506) | Windows Mobile Device Management |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122506) (authoritative) |
-| [CVE-2026-122510](#cve-2026-122510) | Windows Graphics Kernel |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122510) (authoritative) |
+| [CVE-2026-122510](#cve-2026-122510) | Windows Graphics Kernel | High | 7.0 | 0.20% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122510) (authoritative) |
 | [CVE-2026-122511](#cve-2026-122511) | Windows Defender Application Control |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122511) (authoritative) |
 | [CVE-2026-122514](#cve-2026-122514) | Windows Kernel |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122514) (authoritative) |
 | [CVE-2026-122516](#cve-2026-122516) | Windows DNS |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122516) (authoritative) |
@@ -13764,13 +13795,13 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-122560](#cve-2026-122560) | Host Guardian Service | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122560) (authoritative) |
 | [CVE-2026-122563](#cve-2026-122563) | Windows MultiPoint Services | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122563) (authoritative) |
 | [CVE-2026-122566](#cve-2026-122566) | Windows |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122566) (authoritative) |
-| [CVE-2026-122572](#cve-2026-122572) | Windows |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122572) (authoritative) |
+| [CVE-2026-122572](#cve-2026-122572) | Windows | High | 7.0 | 0.21% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122572) (authoritative) |
 | [CVE-2026-122573](#cve-2026-122573) | Windows Imaging Component | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122573) (authoritative) |
 | [CVE-2026-122577](#cve-2026-122577) | Windows Services and Controller App |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122577) (authoritative) |
 | [CVE-2026-122580](#cve-2026-122580) | Windows GDI | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122580) (authoritative) |
 | [CVE-2026-122585](#cve-2026-122585) | Windows |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122585) (authoritative) |
 | [CVE-2026-122588](#cve-2026-122588) | Windows MIDI Service Module |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122588) (authoritative) |
-| [CVE-2026-122589](#cve-2026-122589) | Windows | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122589) (authoritative) |
+| [CVE-2026-122589](#cve-2026-122589) | Windows | High | 7.8 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122589) (authoritative) |
 | [CVE-2026-122590](#cve-2026-122590) | Winlogon |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122590) (authoritative) |
 | [CVE-2026-122591](#cve-2026-122591) | Windows |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122591) (authoritative) |
 | [CVE-2026-122594](#cve-2026-122594) | Windows Event Logging Service | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122594) (authoritative) |
@@ -13785,7 +13816,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-122618](#cve-2026-122618) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122618) (authoritative) |
 | [CVE-2026-122622](#cve-2026-122622) | Windows | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122622) (authoritative) |
 | [CVE-2026-122626](#cve-2026-122626) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122626) (authoritative) |
-| [CVE-2026-122630](#cve-2026-122630) | Windows Remote Assistance | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122630) (authoritative) |
+| [CVE-2026-122630](#cve-2026-122630) | Windows Remote Assistance | High | 8.8 | 0.69% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122630) (authoritative) |
 | [CVE-2026-122632](#cve-2026-122632) | Console Window Host | High | 8.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122632) (authoritative) |
 | [CVE-2026-122636](#cve-2026-122636) | Windows DWM Core Library |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122636) (authoritative) |
 | [CVE-2026-122638](#cve-2026-122638) | PushToInstall Service |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122638) (authoritative) |
@@ -13799,9 +13830,9 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-122687](#cve-2026-122687) | PowerShell | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122687) (authoritative) |
 | [CVE-2026-122688](#cve-2026-122688) | Windows |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122688) (authoritative) |
 | [CVE-2026-122690](#cve-2026-122690) | Windows | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122690) (authoritative) |
-| [CVE-2026-122694](#cve-2026-122694) | Windows Kernel |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122694) (authoritative) |
-| [CVE-2026-122696](#cve-2026-122696) | Windows Audio Service | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122696) (authoritative) |
-| [CVE-2026-122704](#cve-2026-122704) | Windows |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122704) (authoritative) |
+| [CVE-2026-122694](#cve-2026-122694) | Windows Kernel | High | 7.0 | 0.20% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122694) (authoritative) |
+| [CVE-2026-122696](#cve-2026-122696) | Windows Audio Service | High | 7.8 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122696) (authoritative) |
+| [CVE-2026-122704](#cve-2026-122704) | Windows | High | 7.0 | 0.29% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122704) (authoritative) |
 | [CVE-2026-122705](#cve-2026-122705) | Windows | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122705) (authoritative) |
 | [CVE-2026-122706](#cve-2026-122706) | Windows Autopilot | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122706) (authoritative) |
 | [CVE-2026-122709](#cve-2026-122709) | Windows Media | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122709) (authoritative) |
@@ -13809,7 +13840,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-122713](#cve-2026-122713) | ActiveX Installer Service | High | 7.0 | 1.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122713) (authoritative) |
 | [CVE-2026-122714](#cve-2026-122714) | Windows Graphics Kernel | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122714) (authoritative) |
 | [CVE-2026-122716](#cve-2026-122716) | Windows Search Component | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122716) (authoritative) |
-| [CVE-2026-122717](#cve-2026-122717) | Windows Connected User Experiences and Telemetry | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122717) (authoritative) |
+| [CVE-2026-122717](#cve-2026-122717) | Windows Connected User Experiences and Telemetry | High | 7.0 | 0.26% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122717) (authoritative) |
 | [CVE-2026-122722](#cve-2026-122722) | Graphics Component | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122722) (authoritative) |
 | [CVE-2026-122725](#cve-2026-122725) | Windows Installer | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122725) (authoritative) |
 | [CVE-2026-122732](#cve-2026-122732) | Visual Studio |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122732) (authoritative) |
@@ -13817,7 +13848,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-122738](#cve-2026-122738) | Windows Fast FAT Driver |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122738) (authoritative) |
 | [CVE-2026-122739](#cve-2026-122739) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122739) (authoritative) |
 | [CVE-2026-122742](#cve-2026-122742) | Windows CoreShell |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122742) (authoritative) |
-| [CVE-2026-122743](#cve-2026-122743) | Windows |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122743) (authoritative) |
+| [CVE-2026-122743](#cve-2026-122743) | Windows | High | 7.0 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122743) (authoritative) |
 | [CVE-2026-122744](#cve-2026-122744) | Windows AppX Deployment Service | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122744) (authoritative) |
 | [CVE-2026-122745](#cve-2026-122745) | Windows Shell |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122745) (authoritative) |
 | [CVE-2026-122754](#cve-2026-122754) | Windows Kernel | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122754) (authoritative) |
@@ -13834,8 +13865,8 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-122783](#cve-2026-122783) | Teams | High | 8.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122783) (authoritative) |
 | [CVE-2026-122786](#cve-2026-122786) | Windows Biometric Service | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122786) (authoritative) |
 | [CVE-2026-122787](#cve-2026-122787) | Windows Biometric Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122787) (authoritative) |
-| [CVE-2026-122789](#cve-2026-122789) | Visual Studio Code | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122789) (authoritative) |
-| [CVE-2026-122791](#cve-2026-122791) | Windows Biometric Service | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122791) (authoritative) |
+| [CVE-2026-122789](#cve-2026-122789) | Visual Studio Code | High | 8.8 | 0.80% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122789) (authoritative) |
+| [CVE-2026-122791](#cve-2026-122791) | Windows Biometric Service | High | 7.8 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122791) (authoritative) |
 | [CVE-2026-122793](#cve-2026-122793) | Windows DNS | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122793) (authoritative) |
 | [CVE-2026-122798](#cve-2026-122798) | Windows Biometric Service | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122798) (authoritative) |
 | [CVE-2026-122801](#cve-2026-122801) | Windows | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122801) (authoritative) |
@@ -13857,7 +13888,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-122843](#cve-2026-122843) | Windows Remote Procedure Call | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122843) (authoritative) |
 | [CVE-2026-122845](#cve-2026-122845) | Servicing Stack Updates | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122845) (authoritative) |
 | [CVE-2026-122846](#cve-2026-122846) | Windows User Manager Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122846) (authoritative) |
-| [CVE-2026-122849](#cve-2026-122849) | Windows Kernel | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122849) (authoritative) |
+| [CVE-2026-122849](#cve-2026-122849) | Windows Kernel | High | 7.8 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122849) (authoritative) |
 | [CVE-2026-122853](#cve-2026-122853) | Windows | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122853) (authoritative) |
 | [CVE-2026-122854](#cve-2026-122854) | Windows Autopilot | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122854) (authoritative) |
 | [CVE-2026-122855](#cve-2026-122855) | Bluetooth Driver | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122855) (authoritative) |
@@ -13873,14 +13904,14 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-122899](#cve-2026-122899) | Windows Search Component | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122899) (authoritative) |
 | [CVE-2026-122903](#cve-2026-122903) | Windows EAPHost Service |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122903) (authoritative) |
 | [CVE-2026-122905](#cve-2026-122905) | SharePoint | High | 7.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122905) (authoritative) |
-| [CVE-2026-122906](#cve-2026-122906) | Windows |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122906) (authoritative) |
-| [CVE-2026-122907](#cve-2026-122907) | Windows | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122907) (authoritative) |
+| [CVE-2026-122906](#cve-2026-122906) | Windows | High | 7.5 | 0.62% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122906) (authoritative) |
+| [CVE-2026-122907](#cve-2026-122907) | Windows | High | 8.8 | 0.84% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122907) (authoritative) |
 | [CVE-2026-122908](#cve-2026-122908) | Windows | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122908) (authoritative) |
 | [CVE-2026-122910](#cve-2026-122910) | Windows Biometric Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122910) (authoritative) |
 | [CVE-2026-122916](#cve-2026-122916) | Windows Narrator | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122916) (authoritative) |
 | [CVE-2026-122917](#cve-2026-122917) | DHCP Server | High | 8.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122917) (authoritative) |
 | [CVE-2026-122920](#cve-2026-122920) | Windows Kernel | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122920) (authoritative) |
-| [CVE-2026-122926](#cve-2026-122926) | Windows Mobile Device Management | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122926) (authoritative) |
+| [CVE-2026-122926](#cve-2026-122926) | Windows Mobile Device Management | High | 7.0 | 0.24% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122926) (authoritative) |
 | [CVE-2026-122929](#cve-2026-122929) | Routing and Remote Access Service | High | 7.3 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122929) (authoritative) |
 | [CVE-2026-122936](#cve-2026-122936) | Windows COM+ Event System Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122936) (authoritative) |
 | [CVE-2026-122937](#cve-2026-122937) | Windows Encrypting File System | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122937) (authoritative) |
@@ -13891,12 +13922,12 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-122945](#cve-2026-122945) | Office Word |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122945) (authoritative) |
 | [CVE-2026-122947](#cve-2026-122947) | Windows Biometric Service | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122947) (authoritative) |
 | [CVE-2026-122949](#cve-2026-122949) | Windows Biometric Service | High | 7.0 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122949) (authoritative) |
-| [CVE-2026-122951](#cve-2026-122951) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122951) (authoritative) |
+| [CVE-2026-122951](#cve-2026-122951) | Windows | High | 7.0 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122951) (authoritative) |
 | [CVE-2026-122970](#cve-2026-122970) | Windows Biometric Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122970) (authoritative) |
 | [CVE-2026-122972](#cve-2026-122972) | Windows Biometric Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122972) (authoritative) |
-| [CVE-2026-122973](#cve-2026-122973) | Windows AppX Deployment Service |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122973) (authoritative) |
+| [CVE-2026-122973](#cve-2026-122973) | Windows AppX Deployment Service | High | 7.0 | 0.29% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122973) (authoritative) |
 | [CVE-2026-122975](#cve-2026-122975) | Windows DNS | High | 8.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122975) (authoritative) |
-| [CVE-2026-122978](#cve-2026-122978) | Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122978) (authoritative) |
+| [CVE-2026-122978](#cve-2026-122978) | Hyper-V | High | 7.2 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122978) (authoritative) |
 | [CVE-2026-122981](#cve-2026-122981) | SharePoint | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122981) (authoritative) |
 | [CVE-2026-123399](#cve-2026-123399) | Diagnostic Policy Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123399) (authoritative) |
 | [CVE-2026-124080](#cve-2026-124080) | Windows SNMP Service | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124080) (authoritative) |
@@ -13909,13 +13940,13 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-124095](#cve-2026-124095) | Windows DNS | High | 8.8 | 0.80% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124095) (authoritative) |
 | [CVE-2026-124096](#cve-2026-124096) | Windows Search Component | High | 8.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124096) (authoritative) |
 | [CVE-2026-124100](#cve-2026-124100) | Windows SNMP Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124100) (authoritative) |
-| [CVE-2026-124101](#cve-2026-124101) | Office SharePoint | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124101) (authoritative) |
+| [CVE-2026-124101](#cve-2026-124101) | Office SharePoint | High | 8.8 | 1.72% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124101) (authoritative) |
 | [CVE-2026-124103](#cve-2026-124103) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124103) (authoritative) |
 | [CVE-2026-124107](#cve-2026-124107) | Windows Camera Frame Server |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124107) (authoritative) |
 | [CVE-2026-124109](#cve-2026-124109) | Windows |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124109) (authoritative) |
 | [CVE-2026-124110](#cve-2026-124110) | Windows Diagnostic Policy Service |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124110) (authoritative) |
 | [CVE-2026-124118](#cve-2026-124118) | Windows Diagnostic Policy Service |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124118) (authoritative) |
-| [CVE-2026-124119](#cve-2026-124119) | Windows Search Component |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124119) (authoritative) |
+| [CVE-2026-124119](#cve-2026-124119) | Windows Search Component | High | 7.8 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124119) (authoritative) |
 | [CVE-2026-124120](#cve-2026-124120) | Windows Event Logging Service |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124120) (authoritative) |
 | [CVE-2026-124127](#cve-2026-124127) | Windows Connected Devices Platform Service | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124127) (authoritative) |
 | [CVE-2026-124129](#cve-2026-124129) | Windows Biometric Service | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124129) (authoritative) |
@@ -13924,14 +13955,14 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-124154](#cve-2026-124154) | Windows Device Query Broker | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124154) (authoritative) |
 | [CVE-2026-124157](#cve-2026-124157) | Windows | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124157) (authoritative) |
 | [CVE-2026-124162](#cve-2026-124162) | Windows HTTP Protocol Stack | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124162) (authoritative) |
-| [CVE-2026-124169](#cve-2026-124169) | Windows Sensor Data Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124169) (authoritative) |
+| [CVE-2026-124169](#cve-2026-124169) | Windows Sensor Data Service | High | 7.0 | 0.21% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124169) (authoritative) |
 | [CVE-2026-124186](#cve-2026-124186) | Windows Performance Logs and Alerts Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124186) (authoritative) |
 | [CVE-2026-124189](#cve-2026-124189) | Windows | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124189) (authoritative) |
 | [CVE-2026-124193](#cve-2026-124193) | Windows Task Scheduler | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124193) (authoritative) |
 | [CVE-2026-124197](#cve-2026-124197) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124197) (authoritative) |
-| [CVE-2026-124202](#cve-2026-124202) | Windows Fast FAT Driver | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124202) (authoritative) |
+| [CVE-2026-124202](#cve-2026-124202) | Windows Fast FAT Driver | High | 7.8 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124202) (authoritative) |
 | [CVE-2026-124203](#cve-2026-124203) | Windows Management Instrumentation | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124203) (authoritative) |
-| [CVE-2026-124208](#cve-2026-124208) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124208) (authoritative) |
+| [CVE-2026-124208](#cve-2026-124208) | Office Excel | High | 8.8 | 1.49% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124208) (authoritative) |
 | [CVE-2026-124232](#cve-2026-124232) | Office SharePoint | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124232) (authoritative) |
 | [CVE-2026-124234](#cve-2026-124234) | SQL Server | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124234) (authoritative) |
 | [CVE-2026-124237](#cve-2026-124237) | SQL Server |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124237) (authoritative) |
@@ -13947,7 +13978,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-125153](#cve-2026-125153) | Excel | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125153) (authoritative) |
 | [CVE-2026-125156](#cve-2026-125156) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125156) (authoritative) |
 | [CVE-2026-125458](#cve-2026-125458) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125458) (authoritative) |
-| [CVE-2026-125464](#cve-2026-125464) | Windows Performance Counters | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125464) (authoritative) |
+| [CVE-2026-125464](#cve-2026-125464) | Windows Performance Counters | High | 7.5 | 0.62% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125464) (authoritative) |
 | [CVE-2026-125471](#cve-2026-125471) | Windows Management Instrumentation | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125471) (authoritative) |
 | [CVE-2026-125473](#cve-2026-125473) | Windows Search Component | High | 7.8 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125473) (authoritative) |
 | [CVE-2026-125475](#cve-2026-125475) | Windows Link Layer Topology Discovery Protocol | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125475) (authoritative) |
@@ -13963,8 +13994,8 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-125499](#cve-2026-125499) | Windows Imaging Component | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125499) (authoritative) |
 | [CVE-2026-125502](#cve-2026-125502) | Application Information Services |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125502) (authoritative) |
 | [CVE-2026-125505](#cve-2026-125505) | Windows Search Component | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125505) (authoritative) |
-| [CVE-2026-125513](#cve-2026-125513) | Windows Management Instrumentation | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125513) (authoritative) |
-| [CVE-2026-125516](#cve-2026-125516) | Windows COM |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125516) (authoritative) |
+| [CVE-2026-125513](#cve-2026-125513) | Windows Management Instrumentation | High | 7.8 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125513) (authoritative) |
+| [CVE-2026-125516](#cve-2026-125516) | Windows COM | High | 7.8 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125516) (authoritative) |
 | [CVE-2026-125524](#cve-2026-125524) | OneDrive | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125524) (authoritative) |
 | [CVE-2026-125526](#cve-2026-125526) | Windows Shell | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125526) (authoritative) |
 | [CVE-2026-125527](#cve-2026-125527) | Windows | High | 7.8 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125527) (authoritative) |
@@ -13979,7 +14010,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-125548](#cve-2026-125548) | Windows Point of Service | High | 8.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125548) (authoritative) |
 | [CVE-2026-125550](#cve-2026-125550) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125550) (authoritative) |
 | [CVE-2026-125553](#cve-2026-125553) | Windows | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125553) (authoritative) |
-| [CVE-2026-125554](#cve-2026-125554) | Windows | High | 8.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125554) (authoritative) |
+| [CVE-2026-125554](#cve-2026-125554) | Windows | High | 8.1 | 0.72% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125554) (authoritative) |
 | [CVE-2026-125555](#cve-2026-125555) | Office Excel |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125555) (authoritative) |
 | [CVE-2026-125557](#cve-2026-125557) | Windows Installer | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125557) (authoritative) |
 | [CVE-2026-125558](#cve-2026-125558) | PowerShell | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125558) (authoritative) |
@@ -13991,13 +14022,13 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-125581](#cve-2026-125581) | Windows Fast FAT Driver | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125581) (authoritative) |
 | [CVE-2026-125583](#cve-2026-125583) | Windows Management Instrumentation | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125583) (authoritative) |
 | [CVE-2026-125586](#cve-2026-125586) | Windows CNG Key Isolation Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125586) (authoritative) |
-| [CVE-2026-125587](#cve-2026-125587) | Windows Connected User Experiences and Telemetry | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125587) (authoritative) |
+| [CVE-2026-125587](#cve-2026-125587) | Windows Connected User Experiences and Telemetry | High | 7.0 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125587) (authoritative) |
 | [CVE-2026-125590](#cve-2026-125590) | Azure CLI | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125590) (authoritative) |
 | [CVE-2026-125593](#cve-2026-125593) | Windows Management Instrumentation | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125593) (authoritative) |
 | [CVE-2026-125595](#cve-2026-125595) | Windows Shell | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125595) (authoritative) |
 | [CVE-2026-125596](#cve-2026-125596) | Windows Wi-Fi Driver |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125596) (authoritative) |
 | [CVE-2026-125597](#cve-2026-125597) | Windows Network Connectivity Assistant Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125597) (authoritative) |
-| [CVE-2026-125600](#cve-2026-125600) | Windows TCP/IP |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125600) (authoritative) |
+| [CVE-2026-125600](#cve-2026-125600) | Windows TCP/IP | High | 7.5 | 0.51% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125600) (authoritative) |
 | [CVE-2026-125601](#cve-2026-125601) | Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125601) (authoritative) |
 | [CVE-2026-125602](#cve-2026-125602) | Routing and Remote Access Service |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125602) (authoritative) |
 | [CVE-2026-125605](#cve-2026-125605) | Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125605) (authoritative) |
@@ -14005,13 +14036,13 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-125609](#cve-2026-125609) | Hyper-V | High | 7.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125609) (authoritative) |
 | [CVE-2026-125610](#cve-2026-125610) | Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125610) (authoritative) |
 | [CVE-2026-125611](#cve-2026-125611) | Windows Hyper-V | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125611) (authoritative) |
-| [CVE-2026-126507](#cve-2026-126507) | Windows Hyper-V | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-126507) (authoritative) |
-| [CVE-2026-126509](#cve-2026-126509) | Windows Update Stack | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-126509) (authoritative) |
+| [CVE-2026-126507](#cve-2026-126507) | Windows Hyper-V | High | 7.5 | 0.22% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-126507) (authoritative) |
+| [CVE-2026-126509](#cve-2026-126509) | Windows Update Stack | High | 7.0 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-126509) (authoritative) |
 | [CVE-2026-126511](#cve-2026-126511) | Windows Workstation Service |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-126511) (authoritative) |
 | [CVE-2026-126514](#cve-2026-126514) | Windows Update Stack | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-126514) (authoritative) |
 | [CVE-2026-126515](#cve-2026-126515) | Windows Imaging Component | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-126515) (authoritative) |
 | [CVE-2026-126516](#cve-2026-126516) | Graphics Component | High | 8.8 | 0.84% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-126516) (authoritative) |
-| [CVE-2026-126517](#cve-2026-126517) | Hyper-V | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-126517) (authoritative) |
+| [CVE-2026-126517](#cve-2026-126517) | Hyper-V | High | 7.5 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-126517) (authoritative) |
 | [CVE-2026-126520](#cve-2026-126520) | Hyper-V | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-126520) (authoritative) |
 | [CVE-2026-126521](#cve-2026-126521) | Azure Arc-enabled SQL Server | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-126521) (authoritative) |
 | [CVE-2026-126522](#cve-2026-126522) | Azure CLI | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-126522) (authoritative) |
@@ -14033,7 +14064,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-127966](#cve-2026-127966) | Windows Kernel | High | 7.0 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127966) (authoritative) |
 | [CVE-2026-127968](#cve-2026-127968) | Windows Routing and Remote Access Service |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127968) (authoritative) |
 | [CVE-2026-127971](#cve-2026-127971) | Windows Kernel |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127971) (authoritative) |
-| [CVE-2026-127972](#cve-2026-127972) | Windows Kernel | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127972) (authoritative) |
+| [CVE-2026-127972](#cve-2026-127972) | Windows Kernel | High | 7.0 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127972) (authoritative) |
 | [CVE-2026-127976](#cve-2026-127976) | Windows Kernel | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127976) (authoritative) |
 | [CVE-2026-127980](#cve-2026-127980) | Windows NFC Class Extension |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127980) (authoritative) |
 | [CVE-2026-127983](#cve-2026-127983) | Windows Kernel | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127983) (authoritative) |
@@ -14053,7 +14084,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-128153](#cve-2026-128153) | Windows Projected File System | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128153) (authoritative) |
 | [CVE-2026-128155](#cve-2026-128155) | Routing and Remote Access Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128155) (authoritative) |
 | [CVE-2026-128160](#cve-2026-128160) | Windows Remote Assistance | High | 8.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128160) (authoritative) |
-| [CVE-2026-128163](#cve-2026-128163) | Encrypting File System | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128163) (authoritative) |
+| [CVE-2026-128163](#cve-2026-128163) | Encrypting File System | High | 7.0 | 0.21% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128163) (authoritative) |
 | [CVE-2026-128164](#cve-2026-128164) | Windows Remote Assistance | High | 7.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128164) (authoritative) |
 | [CVE-2026-128168](#cve-2026-128168) | Configuration Manager | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128168) (authoritative) |
 | [CVE-2026-128170](#cve-2026-128170) | Internet Information Services | High | 8.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128170) (authoritative) |
@@ -14063,12 +14094,12 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-128185](#cve-2026-128185) | Windows |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128185) (authoritative) |
 | [CVE-2026-128243](#cve-2026-128243) | Windows Biometric Service | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128243) (authoritative) |
 | [CVE-2026-128247](#cve-2026-128247) | Windows Storage Spaces Controller |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128247) (authoritative) |
-| [CVE-2026-128248](#cve-2026-128248) | Windows Storage Management Provider | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128248) (authoritative) |
+| [CVE-2026-128248](#cve-2026-128248) | Windows Storage Management Provider | High | 7.0 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128248) (authoritative) |
 | [CVE-2026-128254](#cve-2026-128254) | Internet Information Services |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128254) (authoritative) |
 | [CVE-2026-128256](#cve-2026-128256) | Windows | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128256) (authoritative) |
 | [CVE-2026-128268](#cve-2026-128268) | Windows Distributed File System | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128268) (authoritative) |
 | [CVE-2026-128272](#cve-2026-128272) | Windows Hyper-V | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128272) (authoritative) |
-| [CVE-2026-128276](#cve-2026-128276) | Servicing Stack Updates | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128276) (authoritative) |
+| [CVE-2026-128276](#cve-2026-128276) | Servicing Stack Updates | High | 7.8 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128276) (authoritative) |
 | [CVE-2026-128280](#cve-2026-128280) | Hyper-V | High | 7.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128280) (authoritative) |
 | [CVE-2026-128282](#cve-2026-128282) | Hyper-V | High | 7.7 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128282) (authoritative) |
 | [CVE-2026-128283](#cve-2026-128283) | Graphics Component | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128283) (authoritative) |
@@ -14078,15 +14109,15 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-128292](#cve-2026-128292) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128292) (authoritative) |
 | [CVE-2026-128303](#cve-2026-128303) | Common Log File System Driver | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128303) (authoritative) |
 | [CVE-2026-128304](#cve-2026-128304) | Windows Fax and Scan Service | High | 8.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128304) (authoritative) |
-| [CVE-2026-128307](#cve-2026-128307) | Windows Distributed File System | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128307) (authoritative) |
+| [CVE-2026-128307](#cve-2026-128307) | Windows Distributed File System | High | 7.8 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128307) (authoritative) |
 | [CVE-2026-128311](#cve-2026-128311) | BranchCache | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128311) (authoritative) |
 | [CVE-2026-128314](#cve-2026-128314) | Windows Failover Cluster | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128314) (authoritative) |
 | [CVE-2026-128315](#cve-2026-128315) | Windows Failover Cluster | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128315) (authoritative) |
 | [CVE-2026-128319](#cve-2026-128319) | Windows Failover Cluster | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128319) (authoritative) |
 | [CVE-2026-129191](#cve-2026-129191) | Office Word |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-129191) (authoritative) |
 | [CVE-2026-129193](#cve-2026-129193) | Console Window Host |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-129193) (authoritative) |
-| [CVE-2026-129194](#cve-2026-129194) | Windows Mobile Broadband | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-129194) (authoritative) |
-| [CVE-2026-129197](#cve-2026-129197) | Hyper-V |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-129197) (authoritative) |
+| [CVE-2026-129194](#cve-2026-129194) | Windows Mobile Broadband | High | 7.0 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-129194) (authoritative) |
+| [CVE-2026-129197](#cve-2026-129197) | Hyper-V | High | 7.5 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-129197) (authoritative) |
 | [CVE-2026-129198](#cve-2026-129198) | Windows Connected User Experiences and Telemetry | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-129198) (authoritative) |
 | [CVE-2026-129199](#cve-2026-129199) | Windows Hyper-V | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-129199) (authoritative) |
 | [CVE-2026-129200](#cve-2026-129200) | CNG Key Isolation Service | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-129200) (authoritative) |
@@ -14100,24 +14131,24 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-129212](#cve-2026-129212) | Microsoft Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-129212) (authoritative) |
 | [CVE-2026-129213](#cve-2026-129213) | Office Visio | High | 8.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-129213) (authoritative) |
 | [CVE-2026-129214](#cve-2026-129214) | Excel | High | 8.8 | 0.84% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-129214) (authoritative) |
-| [CVE-2026-129216](#cve-2026-129216) | Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-129216) (authoritative) |
+| [CVE-2026-129216](#cve-2026-129216) | Excel | High | 8.8 | 0.82% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-129216) (authoritative) |
 | [CVE-2026-130096](#cve-2026-130096) | Excel |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130096) (authoritative) |
 | [CVE-2026-130097](#cve-2026-130097) | Office Word |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130097) (authoritative) |
 | [CVE-2026-130100](#cve-2026-130100) | Office Outlook | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130100) (authoritative) |
 | [CVE-2026-130101](#cve-2026-130101) | Office Word |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130101) (authoritative) |
 | [CVE-2026-130102](#cve-2026-130102) | Excel | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130102) (authoritative) |
 | [CVE-2026-130103](#cve-2026-130103) | Office Word | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130103) (authoritative) |
-| [CVE-2026-130104](#cve-2026-130104) | OneNote | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130104) (authoritative) |
+| [CVE-2026-130104](#cve-2026-130104) | OneNote | High | 7.5 | 0.62% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130104) (authoritative) |
 | [CVE-2026-130105](#cve-2026-130105) | Office Word | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130105) (authoritative) |
 | [CVE-2026-130106](#cve-2026-130106) | Office Word |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130106) (authoritative) |
 | [CVE-2026-130107](#cve-2026-130107) | Office Word | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130107) (authoritative) |
-| [CVE-2026-130108](#cve-2026-130108) | Office Word | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130108) (authoritative) |
+| [CVE-2026-130108](#cve-2026-130108) | Office Word | High | 8.8 | 0.82% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130108) (authoritative) |
 | [CVE-2026-130109](#cve-2026-130109) | Office PowerPoint | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130109) (authoritative) |
 | [CVE-2026-130110](#cve-2026-130110) | Office Word | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130110) (authoritative) |
 | [CVE-2026-130112](#cve-2026-130112) | Office | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130112) (authoritative) |
 | [CVE-2026-130113](#cve-2026-130113) | Office Word | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130113) (authoritative) |
-| [CVE-2026-130116](#cve-2026-130116) | Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130116) (authoritative) |
-| [CVE-2026-130117](#cve-2026-130117) | Office Word | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130117) (authoritative) |
+| [CVE-2026-130116](#cve-2026-130116) | Excel | High | 8.8 | 0.82% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130116) (authoritative) |
+| [CVE-2026-130117](#cve-2026-130117) | Office Word | High | 8.8 | 0.82% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130117) (authoritative) |
 | [CVE-2026-130119](#cve-2026-130119) | Office Excel | High | 8.8 | 0.84% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130119) (authoritative) |
 | [CVE-2026-130120](#cve-2026-130120) | Office Access | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130120) (authoritative) |
 | [CVE-2026-130122](#cve-2026-130122) | Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130122) (authoritative) |
@@ -14129,14 +14160,14 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-130129](#cve-2026-130129) | Excel |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130129) (authoritative) |
 | [CVE-2026-130130](#cve-2026-130130) | Office Access | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130130) (authoritative) |
 | [CVE-2026-130133](#cve-2026-130133) | Office PowerPoint | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130133) (authoritative) |
-| [CVE-2026-130135](#cve-2026-130135) | Office | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130135) (authoritative) |
+| [CVE-2026-130135](#cve-2026-130135) | Office | High | 8.8 | 0.84% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130135) (authoritative) |
 | [CVE-2026-130136](#cve-2026-130136) | Office Word | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130136) (authoritative) |
-| [CVE-2026-130137](#cve-2026-130137) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130137) (authoritative) |
+| [CVE-2026-130137](#cve-2026-130137) | Office Excel | High | 8.8 | 0.82% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130137) (authoritative) |
 | [CVE-2026-130140](#cve-2026-130140) | Office | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130140) (authoritative) |
-| [CVE-2026-130141](#cve-2026-130141) | SharePoint | High | 7.3 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130141) (authoritative) |
+| [CVE-2026-130141](#cve-2026-130141) | SharePoint | High | 7.3 | 0.71% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130141) (authoritative) |
 | [CVE-2026-130142](#cve-2026-130142) | Office Word | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130142) (authoritative) |
 | [CVE-2026-130143](#cve-2026-130143) | Office PowerPoint | High | 7.5 | 0.69% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130143) (authoritative) |
-| [CVE-2026-130145](#cve-2026-130145) | Office Word | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130145) (authoritative) |
+| [CVE-2026-130145](#cve-2026-130145) | Office Word | High | 8.8 | 0.82% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130145) (authoritative) |
 | [CVE-2026-130146](#cve-2026-130146) | Excel | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130146) (authoritative) |
 | [CVE-2026-130147](#cve-2026-130147) | SharePoint | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130147) (authoritative) |
 | [CVE-2026-130181](#cve-2026-130181) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130181) (authoritative) |
@@ -14145,7 +14176,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-130186](#cve-2026-130186) | Office Excel | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130186) (authoritative) |
 | [CVE-2026-130187](#cve-2026-130187) | Office Excel | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130187) (authoritative) |
 | [CVE-2026-130188](#cve-2026-130188) | Office Excel | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130188) (authoritative) |
-| [CVE-2026-130189](#cve-2026-130189) | Office Word | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130189) (authoritative) |
+| [CVE-2026-130189](#cve-2026-130189) | Office Word | High | 8.8 | 0.82% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130189) (authoritative) |
 | [CVE-2026-130191](#cve-2026-130191) | SharePoint | High | 7.3 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130191) (authoritative) |
 | [CVE-2026-130193](#cve-2026-130193) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130193) (authoritative) |
 | [CVE-2026-130194](#cve-2026-130194) | Office Excel | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130194) (authoritative) |
@@ -14154,21 +14185,21 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-130198](#cve-2026-130198) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130198) (authoritative) |
 | [CVE-2026-130199](#cve-2026-130199) | SharePoint | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130199) (authoritative) |
 | [CVE-2026-130201](#cve-2026-130201) | Office SharePoint | High | 7.3 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130201) (authoritative) |
-| [CVE-2026-130202](#cve-2026-130202) | Office Word |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130202) (authoritative) |
+| [CVE-2026-130202](#cve-2026-130202) | Office Word | High | 8.8 | 0.82% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130202) (authoritative) |
 | [CVE-2026-130204](#cve-2026-130204) | Office Excel |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130204) (authoritative) |
-| [CVE-2026-130205](#cve-2026-130205) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130205) (authoritative) |
+| [CVE-2026-130205](#cve-2026-130205) | Office Excel | High | 8.8 | 0.84% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130205) (authoritative) |
 | [CVE-2026-130207](#cve-2026-130207) | Office Word | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130207) (authoritative) |
 | [CVE-2026-130209](#cve-2026-130209) | Office Excel | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130209) (authoritative) |
-| [CVE-2026-130210](#cve-2026-130210) | Microsoft Office Excel | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130210) (authoritative) |
+| [CVE-2026-130210](#cve-2026-130210) | Microsoft Office Excel | High | 7.5 | 0.62% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130210) (authoritative) |
 | [CVE-2026-130213](#cve-2026-130213) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130213) (authoritative) |
 | [CVE-2026-130214](#cve-2026-130214) | Office | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130214) (authoritative) |
 | [CVE-2026-130215](#cve-2026-130215) | Office Excel |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130215) (authoritative) |
 | [CVE-2026-130216](#cve-2026-130216) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130216) (authoritative) |
-| [CVE-2026-130217](#cve-2026-130217) | Office Excel | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130217) (authoritative) |
+| [CVE-2026-130217](#cve-2026-130217) | Office Excel | High | 7.8 | 0.48% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130217) (authoritative) |
 | [CVE-2026-130218](#cve-2026-130218) | Office Visio | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130218) (authoritative) |
 | [CVE-2026-130219](#cve-2026-130219) | Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130219) (authoritative) |
 | [CVE-2026-130220](#cve-2026-130220) | Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130220) (authoritative) |
-| [CVE-2026-130222](#cve-2026-130222) | Office Word | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130222) (authoritative) |
+| [CVE-2026-130222](#cve-2026-130222) | Office Word | High | 8.8 | 0.82% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130222) (authoritative) |
 | [CVE-2026-130223](#cve-2026-130223) | Azure DevOps Server | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130223) (authoritative) |
 | [CVE-2026-130224](#cve-2026-130224) | Excel | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130224) (authoritative) |
 | [CVE-2026-130225](#cve-2026-130225) | Office Word | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130225) (authoritative) |
@@ -14180,7 +14211,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-130232](#cve-2026-130232) | Office Word | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130232) (authoritative) |
 | [CVE-2026-130237](#cve-2026-130237) | PowerPoint | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130237) (authoritative) |
 | [CVE-2026-130238](#cve-2026-130238) | Office Word | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130238) (authoritative) |
-| [CVE-2026-130239](#cve-2026-130239) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130239) (authoritative) |
+| [CVE-2026-130239](#cve-2026-130239) | Office Excel | High | 8.8 | 0.84% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130239) (authoritative) |
 | [CVE-2026-130240](#cve-2026-130240) | Office Word | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130240) (authoritative) |
 | [CVE-2026-130241](#cve-2026-130241) | Excel |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130241) (authoritative) |
 | [CVE-2026-130244](#cve-2026-130244) | Office Word |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130244) (authoritative) |
@@ -14196,8 +14227,8 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-130255](#cve-2026-130255) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130255) (authoritative) |
 | [CVE-2026-130256](#cve-2026-130256) | Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130256) (authoritative) |
 | [CVE-2026-130257](#cve-2026-130257) | Office Word | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130257) (authoritative) |
-| [CVE-2026-130258](#cve-2026-130258) | Office Excel | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130258) (authoritative) |
-| [CVE-2026-130259](#cve-2026-130259) | Excel | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130259) (authoritative) |
+| [CVE-2026-130258](#cve-2026-130258) | Office Excel | High | 7.5 | 0.62% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130258) (authoritative) |
+| [CVE-2026-130259](#cve-2026-130259) | Excel | High | 7.5 | 0.62% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130259) (authoritative) |
 | [CVE-2026-130260](#cve-2026-130260) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130260) (authoritative) |
 | [CVE-2026-130261](#cve-2026-130261) | Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130261) (authoritative) |
 | [CVE-2026-130262](#cve-2026-130262) | Excel | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130262) (authoritative) |
@@ -14208,13 +14239,13 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-130269](#cve-2026-130269) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130269) (authoritative) |
 | [CVE-2026-130270](#cve-2026-130270) | Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130270) (authoritative) |
 | [CVE-2026-130271](#cve-2026-130271) | Office Word | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130271) (authoritative) |
-| [CVE-2026-130272](#cve-2026-130272) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130272) (authoritative) |
+| [CVE-2026-130272](#cve-2026-130272) | Office Excel | High | 8.8 | 0.84% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130272) (authoritative) |
 | [CVE-2026-130273](#cve-2026-130273) | Office Outlook | High | 8.1 | 0.71% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130273) (authoritative) |
 | [CVE-2026-130274](#cve-2026-130274) | Office Word | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130274) (authoritative) |
 | [CVE-2026-130275](#cve-2026-130275) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130275) (authoritative) |
 | [CVE-2026-130277](#cve-2026-130277) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130277) (authoritative) |
 | [CVE-2026-130278](#cve-2026-130278) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130278) (authoritative) |
-| [CVE-2026-130279](#cve-2026-130279) | Office Word | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130279) (authoritative) |
+| [CVE-2026-130279](#cve-2026-130279) | Office Word | High | 8.8 | 0.82% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130279) (authoritative) |
 | [CVE-2026-130280](#cve-2026-130280) | Excel | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130280) (authoritative) |
 | [CVE-2026-130281](#cve-2026-130281) | Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130281) (authoritative) |
 | [CVE-2026-130284](#cve-2026-130284) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130284) (authoritative) |
@@ -14230,7 +14261,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-130314](#cve-2026-130314) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130314) (authoritative) |
 | [CVE-2026-130316](#cve-2026-130316) | Office Word | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130316) (authoritative) |
 | [CVE-2026-131659](#cve-2026-131659) | Office Word | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-131659) (authoritative) |
-| [CVE-2026-131660](#cve-2026-131660) | Office Publisher | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-131660) (authoritative) |
+| [CVE-2026-131660](#cve-2026-131660) | Office Publisher | High | 7.8 | 0.48% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-131660) (authoritative) |
 | [CVE-2026-131661](#cve-2026-131661) | Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-131661) (authoritative) |
 | [CVE-2026-131662](#cve-2026-131662) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-131662) (authoritative) |
 | [CVE-2026-131669](#cve-2026-131669) | M365 Copilot | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-131669) (authoritative) |
@@ -14242,8 +14273,8 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-131681](#cve-2026-131681) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-131681) (authoritative) |
 | [CVE-2026-131683](#cve-2026-131683) | Windows Print Spooler Components | High | 7.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-131683) (authoritative) |
 | [CVE-2026-132563](#cve-2026-132563) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132563) (authoritative) |
-| [CVE-2026-132564](#cve-2026-132564) | Windows | High | 7.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132564) (authoritative) |
-| [CVE-2026-132565](#cve-2026-132565) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132565) (authoritative) |
+| [CVE-2026-132564](#cve-2026-132564) | Windows | High | 7.1 | 0.47% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132564) (authoritative) |
+| [CVE-2026-132565](#cve-2026-132565) | Windows | High | 7.0 | 0.21% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132565) (authoritative) |
 | [CVE-2026-132567](#cve-2026-132567) | GitHub Copilot | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132567) (authoritative) |
 | [CVE-2026-132569](#cve-2026-132569) | Exchange Server | High | 8.1 | 2.74% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132569) (authoritative) |
 | [CVE-2026-132572](#cve-2026-132572) | Exchange Server | High | 8.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132572) (authoritative) |
@@ -14252,7 +14283,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-132584](#cve-2026-132584) | Skype for Business | High | 8.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132584) (authoritative) |
 | [CVE-2026-132585](#cve-2026-132585) | Skype for Business | High | 7.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132585) (authoritative) |
 | [CVE-2026-132586](#cve-2026-132586) | Skype for Business | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132586) (authoritative) |
-| [CVE-2026-132587](#cve-2026-132587) | Skype for Business | High | 7.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132587) (authoritative) |
+| [CVE-2026-132587](#cve-2026-132587) | Skype for Business | High | 7.4 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132587) (authoritative) |
 | [CVE-2026-133277](#cve-2026-133277) | Skype for Business | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133277) (authoritative) |
 | [CVE-2026-133279](#cve-2026-133279) | Skype for Business | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133279) (authoritative) |
 | [CVE-2026-133280](#cve-2026-133280) | Skype for Business | High | 7.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133280) (authoritative) |
@@ -14265,16 +14296,16 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-133375](#cve-2026-133375) | Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133375) (authoritative) |
 | [CVE-2026-133377](#cve-2026-133377) | SQL Server | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133377) (authoritative) |
 | [CVE-2026-133379](#cve-2026-133379) | SQL Server | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133379) (authoritative) |
-| [CVE-2026-133380](#cve-2026-133380) | SQL Server | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133380) (authoritative) |
+| [CVE-2026-133380](#cve-2026-133380) | SQL Server | High | 8.8 | 1.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133380) (authoritative) |
 | [CVE-2026-133381](#cve-2026-133381) | SQL Server | High | 8.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133381) (authoritative) |
 | [CVE-2026-133382](#cve-2026-133382) | SQL Server | High | 8.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133382) (authoritative) |
 | [CVE-2026-133383](#cve-2026-133383) | SQL Server | High | 8.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133383) (authoritative) |
 | [CVE-2026-133384](#cve-2026-133384) | SQL Server | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133384) (authoritative) |
-| [CVE-2026-133386](#cve-2026-133386) | SQL Server | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133386) (authoritative) |
+| [CVE-2026-133386](#cve-2026-133386) | SQL Server | High | 7.5 | 1.09% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133386) (authoritative) |
 | [CVE-2026-133387](#cve-2026-133387) | SQL Server | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133387) (authoritative) |
 | [CVE-2026-133392](#cve-2026-133392) | SQL Server | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133392) (authoritative) |
 | [CVE-2026-133394](#cve-2026-133394) | SQL Server | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133394) (authoritative) |
-| [CVE-2026-134071](#cve-2026-134071) | SQL Server | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-134071) (authoritative) |
+| [CVE-2026-134071](#cve-2026-134071) | SQL Server | High | 8.8 | 1.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-134071) (authoritative) |
 | [CVE-2026-134076](#cve-2026-134076) | SQL Server | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-134076) (authoritative) |
 | [CVE-2026-134077](#cve-2026-134077) | SQL Server | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-134077) (authoritative) |
 | [CVE-2026-134078](#cve-2026-134078) | SQL Server | High | 7.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-134078) (authoritative) |
@@ -14282,7 +14313,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-134081](#cve-2026-134081) | SQL Server | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-134081) (authoritative) |
 | [CVE-2026-134083](#cve-2026-134083) | SQL Server | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-134083) (authoritative) |
 | [CVE-2026-134091](#cve-2026-134091) | SQL Server | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-134091) (authoritative) |
-| [CVE-2026-134093](#cve-2026-134093) | SQL Server | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-134093) (authoritative) |
+| [CVE-2026-134093](#cve-2026-134093) | SQL Server | High | 7.5 | 1.21% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-134093) (authoritative) |
 | [CVE-2026-134095](#cve-2026-134095) | SQL Server | High | 7.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-134095) (authoritative) |
 | [CVE-2026-134096](#cve-2026-134096) | SQL Server | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-134096) (authoritative) |
 | [CVE-2026-134098](#cve-2026-134098) | Office Click-To-Run | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-134098) (authoritative) |
@@ -14310,12 +14341,12 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-135305](#cve-2026-135305) | Windows Fax and Scan Service | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135305) (authoritative) |
 | [CVE-2026-135306](#cve-2026-135306) | Windows iSCSI | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135306) (authoritative) |
 | [CVE-2026-135308](#cve-2026-135308) | Windows Kernel | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135308) (authoritative) |
-| [CVE-2026-135309](#cve-2026-135309) | Windows Fax and Scan Service | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135309) (authoritative) |
+| [CVE-2026-135309](#cve-2026-135309) | Windows Fax and Scan Service | High | 7.5 | 1.20% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135309) (authoritative) |
 | [CVE-2026-135313](#cve-2026-135313) | Windows Message Queuing | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135313) (authoritative) |
 | [CVE-2026-135314](#cve-2026-135314) | Windows | High | 8.8 | 0.95% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135314) (authoritative) |
 | [CVE-2026-135315](#cve-2026-135315) | Windows Storage Port Driver | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135315) (authoritative) |
 | [CVE-2026-135321](#cve-2026-135321) | Windows File Server Resource Management Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135321) (authoritative) |
-| [CVE-2026-135322](#cve-2026-135322) | Routing and Remote Access Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135322) (authoritative) |
+| [CVE-2026-135322](#cve-2026-135322) | Routing and Remote Access Service | High | 7.0 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135322) (authoritative) |
 | [CVE-2026-135326](#cve-2026-135326) | Windows Device Association Service | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135326) (authoritative) |
 | [CVE-2026-135327](#cve-2026-135327) | Hyper-V | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135327) (authoritative) |
 | [CVE-2026-135332](#cve-2026-135332) | Microsoft Defender | Critical | 9.8 | 1.90% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135332) (authoritative) |
@@ -14324,18 +14355,18 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-135342](#cve-2026-135342) | Outlook | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135342) (authoritative) |
 | [CVE-2026-135344](#cve-2026-135344) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135344) (authoritative) |
 | [CVE-2026-135347](#cve-2026-135347) | PowerShell | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135347) (authoritative) |
-| [CVE-2026-135349](#cve-2026-135349) | Windows Server | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135349) (authoritative) |
-| [CVE-2026-135351](#cve-2026-135351) | Windows | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135351) (authoritative) |
+| [CVE-2026-135349](#cve-2026-135349) | Windows Server | High | 7.0 | 0.54% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135349) (authoritative) |
+| [CVE-2026-135351](#cve-2026-135351) | Windows | High | 7.5 | 0.42% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135351) (authoritative) |
 | [CVE-2026-135352](#cve-2026-135352) | Microsoft QUIC | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135352) (authoritative) |
 | [CVE-2026-135353](#cve-2026-135353) | Windows OLE | Critical | 9.8 | 5.59% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135353) (authoritative) |
 | [CVE-2026-135354](#cve-2026-135354) | Windows Storage Spaces Controller | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135354) (authoritative) |
 | [CVE-2026-136557](#cve-2026-136557) | EAPHost Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136557) (authoritative) |
 | [CVE-2026-136558](#cve-2026-136558) | Azure Kubernetes Service | Critical | 9.9 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136558) (authoritative) |
 | [CVE-2026-136561](#cve-2026-136561) | SharePoint | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136561) (authoritative) |
-| [CVE-2026-136562](#cve-2026-136562) | SharePoint | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136562) (authoritative) |
+| [CVE-2026-136562](#cve-2026-136562) | SharePoint | Critical | 9.8 | 5.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136562) (authoritative) |
 | [CVE-2026-136563](#cve-2026-136563) | Visual Studio | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136563) (authoritative) |
 | [CVE-2026-136564](#cve-2026-136564) | Visual Studio | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136564) (authoritative) |
-| [CVE-2026-136565](#cve-2026-136565) | Visual Studio | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136565) (authoritative) |
+| [CVE-2026-136565](#cve-2026-136565) | Visual Studio | High | 7.0 | 0.26% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136565) (authoritative) |
 | [CVE-2026-136567](#cve-2026-136567) | NuGet Client | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136567) (authoritative) |
 | [CVE-2026-136568](#cve-2026-136568) | ASP.NET Core | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136568) (authoritative) |
 | [CVE-2026-136569](#cve-2026-136569) | Visual Studio | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136569) (authoritative) |
@@ -14352,15 +14383,15 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-136580](#cve-2026-136580) | ASP.NET Core | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136580) (authoritative) |
 | [CVE-2026-136582](#cve-2026-136582) | Windows Installer | High | 7.0 | 0.51% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136582) (authoritative) |
 | [CVE-2026-137207](#cve-2026-137207) | Windows Distributed Transaction Coordinator | High | 8.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137207) (authoritative) |
-| [CVE-2026-137210](#cve-2026-137210) | Quality Windows Audio/Video Experience | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137210) (authoritative) |
+| [CVE-2026-137210](#cve-2026-137210) | Quality Windows Audio/Video Experience | High | 7.0 | 0.50% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137210) (authoritative) |
 | [CVE-2026-137211](#cve-2026-137211) | Windows Work Folder Service | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137211) (authoritative) |
 | [CVE-2026-137213](#cve-2026-137213) | Windows Kernel | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137213) (authoritative) |
 | [CVE-2026-137217](#cve-2026-137217) | Servicing Stack Updates | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137217) (authoritative) |
-| [CVE-2026-137222](#cve-2026-137222) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137222) (authoritative) |
+| [CVE-2026-137222](#cve-2026-137222) | Windows | High | 7.0 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137222) (authoritative) |
 | [CVE-2026-137223](#cve-2026-137223) | Windows Remote Access Connection Manager | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137223) (authoritative) |
 | [CVE-2026-137225](#cve-2026-137225) | Background Intelligent Transfer Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137225) (authoritative) |
 | [CVE-2026-137226](#cve-2026-137226) | Windows Storage | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137226) (authoritative) |
-| [CVE-2026-137227](#cve-2026-137227) | Windows | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137227) (authoritative) |
+| [CVE-2026-137227](#cve-2026-137227) | Windows | High | 7.5 | 1.00% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137227) (authoritative) |
 | [CVE-2026-139915](#cve-2026-139915) | Microsoft Management Infrastructure | High | 8.8 | 1.53% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-139915) (authoritative) |
 | [CVE-2026-139917](#cve-2026-139917) | Exchange Server | High | 7.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-139917) (authoritative) |
 | [CVE-2026-139920](#cve-2026-139920) | Teams SDK | High | 8.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-139920) (authoritative) |
@@ -14388,7 +14419,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-141579](#cve-2026-141579) | Graphics Component | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141579) (authoritative) |
 | [CVE-2026-141580](#cve-2026-141580) | Microsoft Graphics Component | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141580) (authoritative) |
 | [CVE-2026-141581](#cve-2026-141581) | Outlook | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141581) (authoritative) |
-| [CVE-2026-141582](#cve-2026-141582) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141582) (authoritative) |
+| [CVE-2026-141582](#cve-2026-141582) | Office Excel | High | 8.8 | 0.95% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141582) (authoritative) |
 | [CVE-2026-141583](#cve-2026-141583) | Outlook | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141583) (authoritative) |
 | [CVE-2026-141584](#cve-2026-141584) | Graphics Component | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141584) (authoritative) |
 | [CVE-2026-141586](#cve-2026-141586) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141586) (authoritative) |
@@ -14398,9 +14429,9 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-141652](#cve-2026-141652) | Outlook | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141652) (authoritative) |
 | [CVE-2026-141653](#cve-2026-141653) | Office Outlook | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141653) (authoritative) |
 | [CVE-2026-141654](#cve-2026-141654) | Office Outlook | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141654) (authoritative) |
-| [CVE-2026-141655](#cve-2026-141655) | Outlook | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141655) (authoritative) |
+| [CVE-2026-141655](#cve-2026-141655) | Outlook | High | 7.5 | 0.70% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141655) (authoritative) |
 | [CVE-2026-141656](#cve-2026-141656) | Office Outlook | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141656) (authoritative) |
-| [CVE-2026-141657](#cve-2026-141657) | Outlook | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141657) (authoritative) |
+| [CVE-2026-141657](#cve-2026-141657) | Outlook | High | 8.8 | 0.95% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141657) (authoritative) |
 | [CVE-2026-141659](#cve-2026-141659) | Office PowerPoint | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141659) (authoritative) |
 | [CVE-2026-141660](#cve-2026-141660) | Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141660) (authoritative) |
 | [CVE-2026-141661](#cve-2026-141661) | Office Visio | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141661) (authoritative) |
@@ -14409,8 +14440,8 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-141665](#cve-2026-141665) | Office PowerPoint | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141665) (authoritative) |
 | [CVE-2026-141666](#cve-2026-141666) | Windows Imaging Component | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141666) (authoritative) |
 | [CVE-2026-141667](#cve-2026-141667) | Windows Imaging Component | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141667) (authoritative) |
-| [CVE-2026-141668](#cve-2026-141668) | Windows Imaging Component | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141668) (authoritative) |
-| [CVE-2026-141669](#cve-2026-141669) | Windows Imaging Component | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141669) (authoritative) |
+| [CVE-2026-141668](#cve-2026-141668) | Windows Imaging Component | High | 8.8 | 0.78% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141668) (authoritative) |
+| [CVE-2026-141669](#cve-2026-141669) | Windows Imaging Component | High | 7.8 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141669) (authoritative) |
 | [CVE-2026-141670](#cve-2026-141670) | Windows Imaging Component | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141670) (authoritative) |
 | [CVE-2026-141671](#cve-2026-141671) | Windows | High | 8.8 | 0.95% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141671) (authoritative) |
 | [CVE-2026-141672](#cve-2026-141672) | Office | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141672) (authoritative) |
@@ -14421,7 +14452,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-142662](#cve-2026-142662) | Windows MIDI Service Module | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142662) (authoritative) |
 | [CVE-2026-142663](#cve-2026-142663) | Windows Fax and Scan Service | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142663) (authoritative) |
 | [CVE-2026-142664](#cve-2026-142664) | Windows Overlay Filter | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142664) (authoritative) |
-| [CVE-2026-142671](#cve-2026-142671) | Windows | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142671) (authoritative) |
+| [CVE-2026-142671](#cve-2026-142671) | Windows | High | 7.8 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142671) (authoritative) |
 | [CVE-2026-142672](#cve-2026-142672) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142672) (authoritative) |
 | [CVE-2026-142675](#cve-2026-142675) | Windows Kernel | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142675) (authoritative) |
 | [CVE-2026-142676](#cve-2026-142676) | Windows Bind Filter Driver | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142676) (authoritative) |
@@ -14440,12 +14471,12 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-142728](#cve-2026-142728) | Windows Fast FAT Driver | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142728) (authoritative) |
 | [CVE-2026-142730](#cve-2026-142730) | Windows Codecs Library | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142730) (authoritative) |
 | [CVE-2026-142731](#cve-2026-142731) | DirectX | High | 7.5 | 0.29% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142731) (authoritative) |
-| [CVE-2026-142732](#cve-2026-142732) | SQL Server | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142732) (authoritative) |
+| [CVE-2026-142732](#cve-2026-142732) | SQL Server | High | 8.8 | 0.92% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142732) (authoritative) |
 | [CVE-2026-142740](#cve-2026-142740) | Windows Management Instrumentation | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142740) (authoritative) |
 | [CVE-2026-142741](#cve-2026-142741) | DWM Core Library | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142741) (authoritative) |
-| [CVE-2026-142744](#cve-2026-142744) | SQL Server ODBC Driver | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142744) (authoritative) |
-| [CVE-2026-142747](#cve-2026-142747) | Windows DNS | High | 8.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142747) (authoritative) |
-| [CVE-2026-142748](#cve-2026-142748) | .NET Framework | Critical | 9.8 | 99.06% | yes | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142748) (authoritative) |
+| [CVE-2026-142744](#cve-2026-142744) | SQL Server ODBC Driver | High | 8.8 | 0.61% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142744) (authoritative) |
+| [CVE-2026-142747](#cve-2026-142747) | Windows DNS | High | 8.1 | 0.55% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142747) (authoritative) |
+| [CVE-2026-142748](#cve-2026-142748) | .NET Framework | Critical | 9.8 | 99.80% | yes | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142748) (authoritative) |
 | [CVE-2026-142749](#cve-2026-142749) | Visual Studio | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142749) (authoritative) |
 | [CVE-2026-142750](#cve-2026-142750) | Visual Studio | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142750) (authoritative) |
 | [CVE-2026-142751](#cve-2026-142751) | Visual Studio | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142751) (authoritative) |
@@ -14461,7 +14492,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-142763](#cve-2026-142763) | SQL Server | High | 8.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142763) (authoritative) |
 | [CVE-2026-142764](#cve-2026-142764) | SQL Server | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142764) (authoritative) |
 | [CVE-2026-144357](#cve-2026-144357) | SQL Server | High | 7.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-144357) (authoritative) |
-| [CVE-2026-144359](#cve-2026-144359) | Visual Studio | High | 8.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-144359) (authoritative) |
+| [CVE-2026-144359](#cve-2026-144359) | Visual Studio | High | 8.2 | 0.76% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-144359) (authoritative) |
 | [CVE-2026-144360](#cve-2026-144360) | Visual Studio | High | 7.0 | 0.50% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-144360) (authoritative) |
 | [CVE-2026-144361](#cve-2026-144361) | Visual Studio | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-144361) (authoritative) |
 | [CVE-2026-144362](#cve-2026-144362) | Visual Studio | High | 8.1 | 0.67% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-144362) (authoritative) |
@@ -14481,9 +14512,9 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-145296](#cve-2026-145296) | Windows Broadcast DVR User Service | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145296) (authoritative) |
 | [CVE-2026-145298](#cve-2026-145298) | Windows Graphics Kernel | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145298) (authoritative) |
 | [CVE-2026-145303](#cve-2026-145303) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145303) (authoritative) |
-| [CVE-2026-145304](#cve-2026-145304) | Windows Smart Card | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145304) (authoritative) |
+| [CVE-2026-145304](#cve-2026-145304) | Windows Smart Card | High | 7.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145304) (authoritative) |
 | [CVE-2026-145305](#cve-2026-145305) | Windows Fax and Scan Service | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145305) (authoritative) |
-| [CVE-2026-145308](#cve-2026-145308) | Windows | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145308) (authoritative) |
+| [CVE-2026-145308](#cve-2026-145308) | Windows | High | 7.0 | 0.20% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145308) (authoritative) |
 | [CVE-2026-145309](#cve-2026-145309) | Windows | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145309) (authoritative) |
 | [CVE-2026-145311](#cve-2026-145311) | Windows Remote POS Driver | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145311) (authoritative) |
 | [CVE-2026-145312](#cve-2026-145312) | Windows Fax Compose Form | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145312) (authoritative) |
@@ -14500,14 +14531,14 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-145335](#cve-2026-145335) | Remote Desktop Client | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145335) (authoritative) |
 | [CVE-2026-145698](#cve-2026-145698) | Windows Update Stack | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145698) (authoritative) |
 | [CVE-2026-145701](#cve-2026-145701) | Windows Network Connectivity Assistant Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145701) (authoritative) |
-| [CVE-2026-145702](#cve-2026-145702) | Windows Storage | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145702) (authoritative) |
+| [CVE-2026-145702](#cve-2026-145702) | Windows Storage | High | 7.0 | 0.16% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145702) (authoritative) |
 | [CVE-2026-145704](#cve-2026-145704) | Windows | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145704) (authoritative) |
-| [CVE-2026-145705](#cve-2026-145705) | HTTP.sys | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145705) (authoritative) |
+| [CVE-2026-145705](#cve-2026-145705) | HTTP.sys | High | 7.5 |  | yes | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145705) (authoritative) |
 | [CVE-2026-145706](#cve-2026-145706) | Office Excel | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145706) (authoritative) |
 | [CVE-2026-145707](#cve-2026-145707) | Windows Push Notifications | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145707) (authoritative) |
 | [CVE-2026-145709](#cve-2026-145709) | Windows Fax and Scan Service | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145709) (authoritative) |
 | [CVE-2026-20961](#cve-2026-20961) | Entra Connect Sync | High | 7.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-20961) (authoritative) |
-| [CVE-2026-44816](#cve-2026-44816) | Identity Manager | Critical | 9.9 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-44816) (authoritative) |
+| [CVE-2026-44816](#cve-2026-44816) | Identity Manager | Critical | 9.9 | 0.80% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-44816) (authoritative) |
 | [CVE-2026-45477](#cve-2026-45477) | Identity Manager | High | 7.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-45477) (authoritative) |
 | [CVE-2026-45493](#cve-2026-45493) | Identity Manager | Critical | 9.9 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-45493) (authoritative) |
 | [CVE-2026-45590](#cve-2026-45590) | Identity Manager | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-45590) (authoritative) |
@@ -14518,8 +14549,8 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-70061](#cve-2026-70061) | Windows | High | 8.1 | 0.58% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70061) (authoritative) |
 | [CVE-2026-81965](#cve-2026-81965) | Windows Standards-Based Storage Management Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-81965) (authoritative) |
 | [CVE-2026-81966](#cve-2026-81966) | Windows Standards-Based Storage Management Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-81966) (authoritative) |
-| [CVE-2026-81967](#cve-2026-81967) | Windows Standards-Based Storage Management Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-81967) (authoritative) |
-| [CVE-2026-81968](#cve-2026-81968) | Windows Standards-Based Storage Management Service | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-81968) (authoritative) |
+| [CVE-2026-81967](#cve-2026-81967) | Windows Standards-Based Storage Management Service | High | 7.0 | 0.45% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-81967) (authoritative) |
+| [CVE-2026-81968](#cve-2026-81968) | Windows Standards-Based Storage Management Service | High | 7.0 | 0.45% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-81968) (authoritative) |
 | [CVE-2026-81970](#cve-2026-81970) | Windows Maps | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-81970) (authoritative) |
 | [CVE-2026-84002](#cve-2026-84002) | Office Project | High | 8.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-84002) (authoritative) |
 | [CVE-2026-85937](#cve-2026-85937) | Windows Maps | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-85937) (authoritative) |
@@ -14530,15 +14561,15 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-96221](#cve-2026-96221) | Windows Assigned Access | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-96221) (authoritative) |
 | [CVE-2026-96240](#cve-2026-96240) | Identity Manager | Critical | 9.9 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-96240) (authoritative) |
 | [CVE-2026-125144](#cve-2026-125144) | Windows Isolation Session Service | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125144) (authoritative) |
-| [CVE-2026-145696](#cve-2026-145696) | Windows Host Guardian Service |  |  |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696) (authoritative) |
+| [CVE-2026-145696](#cve-2026-145696) | Windows Host Guardian Service | Medium | 5.5 | 0.35% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696) (authoritative) |
 | [CVE-2026-145697](#cve-2026-145697) | Windows Storage | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145697) (authoritative) |
 | [CVE-2026-139913](#cve-2026-139913) | Windows Workstation Service | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139913) (authoritative) |
 | [CVE-2026-58648](#cve-2026-58648) | SQL Server | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-58648) (authoritative) |
 | [CVE-2026-135333](#cve-2026-135333) | SharePoint | Medium | 6.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135333) (authoritative) |
 | [CVE-2026-144363](#cve-2026-144363) | Windows | High | 7.0 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144363) (authoritative) |
-| [CVE-2026-134145](#cve-2026-134145) | PowerShellGet | Medium | 6.7 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134145) (authoritative) |
+| [CVE-2026-134145](#cve-2026-134145) | PowerShellGet | Medium | 6.7 | 1.05% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134145) (authoritative) |
 | [CVE-2026-134146](#cve-2026-134146) | Windows Remote Access Connection Manager | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134146) (authoritative) |
-| [CVE-2026-134147](#cve-2026-134147) | Windows | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134147) (authoritative) |
+| [CVE-2026-134147](#cve-2026-134147) | Windows | Medium | 6.6 | 0.40% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134147) (authoritative) |
 | [CVE-2026-134150](#cve-2026-134150) | Local Security Authority Server | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134150) (authoritative) |
 | [CVE-2026-134151](#cve-2026-134151) | Windows | Medium | 5.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134151) (authoritative) |
 | [CVE-2026-134153](#cve-2026-134153) | Windows | Medium | 5.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134153) (authoritative) |
@@ -14552,7 +14583,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-135318](#cve-2026-135318) | Windows SMB Client | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135318) (authoritative) |
 | [CVE-2026-135319](#cve-2026-135319) | Windows | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135319) (authoritative) |
 | [CVE-2026-135325](#cve-2026-135325) | Windows SMB Client | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135325) (authoritative) |
-| [CVE-2026-136566](#cve-2026-136566) | Visual Studio | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136566) (authoritative) |
+| [CVE-2026-136566](#cve-2026-136566) | Visual Studio | Medium | 5.5 | 0.36% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136566) (authoritative) |
 | [CVE-2026-137220](#cve-2026-137220) | Routing and Remote Access Service | Medium | 5.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137220) (authoritative) |
 | [CVE-2026-139923](#cve-2026-139923) | Windows Kernel | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139923) (authoritative) |
 | [CVE-2026-144364](#cve-2026-144364) | Windows Remote Desktop Services | Medium | 6.5 | 1.62% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144364) (authoritative) |
@@ -14563,8 +14594,8 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-125150](#cve-2026-125150) | Microsoft Office Excel | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125150) (authoritative) |
 | [CVE-2026-126513](#cve-2026-126513) | Excel | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126513) (authoritative) |
 | [CVE-2026-128158](#cve-2026-128158) | Office Excel | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128158) (authoritative) |
-| [CVE-2026-135334](#cve-2026-135334) | Office Excel | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135334) (authoritative) |
-| [CVE-2026-135335](#cve-2026-135335) | Excel | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135335) (authoritative) |
+| [CVE-2026-135334](#cve-2026-135334) | Office Excel | Medium | 6.5 | 0.94% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135334) (authoritative) |
+| [CVE-2026-135335](#cve-2026-135335) | Excel | Medium | 6.5 | 0.94% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135335) (authoritative) |
 | [CVE-2026-135337](#cve-2026-135337) | SharePoint | Medium | 4.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135337) (authoritative) |
 | [CVE-2026-135339](#cve-2026-135339) | Office Word | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135339) (authoritative) |
 | [CVE-2026-135340](#cve-2026-135340) | Office Word | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135340) (authoritative) |
@@ -14588,10 +14619,10 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-142666](#cve-2026-142666) | Windows Smart Card | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142666) (authoritative) |
 | [CVE-2026-142667](#cve-2026-142667) | Windows NFC Class Extension | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142667) (authoritative) |
 | [CVE-2026-142668](#cve-2026-142668) | Windows Modern Device Management | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142668) (authoritative) |
-| [CVE-2026-142669](#cve-2026-142669) | Windows | Medium | 6.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142669) (authoritative) |
+| [CVE-2026-142669](#cve-2026-142669) | Windows | Medium | 6.3 | 0.36% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142669) (authoritative) |
 | [CVE-2026-142670](#cve-2026-142670) | Windows SMB Client | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142670) (authoritative) |
 | [CVE-2026-142674](#cve-2026-142674) | Application Virtualization | High | 7.0 | 0.33% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142674) (authoritative) |
-| [CVE-2026-142677](#cve-2026-142677) | Windows Portable Device MTP Driver | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142677) (authoritative) |
+| [CVE-2026-142677](#cve-2026-142677) | Windows Portable Device MTP Driver | Medium | 5.5 | 0.40% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142677) (authoritative) |
 | [CVE-2026-142680](#cve-2026-142680) | Windows Private Character Editor | Medium | 6.7 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142680) (authoritative) |
 | [CVE-2026-142682](#cve-2026-142682) | Windows | Medium | 4.7 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142682) (authoritative) |
 | [CVE-2026-142715](#cve-2026-142715) | Windows Universal Disk Format File System Driver | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142715) (authoritative) |
@@ -14603,7 +14634,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-142729](#cve-2026-142729) | Windows | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142729) (authoritative) |
 | [CVE-2026-142733](#cve-2026-142733) | SQL Server | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142733) (authoritative) |
 | [CVE-2026-142745](#cve-2026-142745) | Windows SMB Client | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142745) (authoritative) |
-| [CVE-2026-142746](#cve-2026-142746) | Windows Universal Plug and Play (UPnP) Device Host | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746) (authoritative) |
+| [CVE-2026-142746](#cve-2026-142746) | Windows Universal Plug and Play (UPnP) Device Host | Medium | 5.5 | 0.35% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746) (authoritative) |
 | [CVE-2026-142757](#cve-2026-142757) | SQL Server | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142757) (authoritative) |
 | [CVE-2026-144354](#cve-2026-144354) | SQL Server | High | 8.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144354) (authoritative) |
 | [CVE-2026-144355](#cve-2026-144355) | SQL Server | Medium | 6.5 | 0.75% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144355) (authoritative) |
@@ -14620,12 +14651,12 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-145268](#cve-2026-145268) | Windows Storage Port Driver | Medium | 6.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145268) (authoritative) |
 | [CVE-2026-145269](#cve-2026-145269) | Windows Portable Device MTP Driver | Medium | 6.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145269) (authoritative) |
 | [CVE-2026-145270](#cve-2026-145270) | Windows Portable Device MTP Driver | Medium | 6.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145270) (authoritative) |
-| [CVE-2026-145272](#cve-2026-145272) | Windows Portable Device MTP Driver | Medium | 6.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145272) (authoritative) |
+| [CVE-2026-145272](#cve-2026-145272) | Windows Portable Device MTP Driver | Medium | 6.3 | 0.30% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145272) (authoritative) |
 | [CVE-2026-145273](#cve-2026-145273) | Windows Portable Device MTP Driver | Medium | 6.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145273) (authoritative) |
 | [CVE-2026-145275](#cve-2026-145275) | Windows Storage Port Driver | Medium | 6.4 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145275) (authoritative) |
 | [CVE-2026-145276](#cve-2026-145276) | Windows Media | Low | 3.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145276) (authoritative) |
 | [CVE-2026-145277](#cve-2026-145277) | Windows Autopilot | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145277) (authoritative) |
-| [CVE-2026-145278](#cve-2026-145278) | Windows Point of Service | Low | 2.1 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145278) (authoritative) |
+| [CVE-2026-145278](#cve-2026-145278) | Windows Point of Service | Low | 2.1 | 0.29% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145278) (authoritative) |
 | [CVE-2026-145279](#cve-2026-145279) | Windows Point of Service | Low | 2.1 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145279) (authoritative) |
 | [CVE-2026-145280](#cve-2026-145280) | Windows Routing and Remote Access Service | Low | 3.1 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145280) (authoritative) |
 | [CVE-2026-145281](#cve-2026-145281) | Windows Print Spooler | Medium | 6.4 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145281) (authoritative) |
@@ -14644,25 +14675,25 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-145300](#cve-2026-145300) | Windows HID Telephony Driver | Medium | 6.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145300) (authoritative) |
 | [CVE-2026-145307](#cve-2026-145307) | Windows | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145307) (authoritative) |
 | [CVE-2026-145310](#cve-2026-145310) | Windows Storage Port Driver | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145310) (authoritative) |
-| [CVE-2026-145317](#cve-2026-145317) | Windows Kernel | Medium | 6.4 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145317) (authoritative) |
+| [CVE-2026-145317](#cve-2026-145317) | Windows Kernel | Medium | 6.4 | 0.25% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145317) (authoritative) |
 | [CVE-2026-145319](#cve-2026-145319) | Windows | Medium | 6.3 | 0.23% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145319) (authoritative) |
 | [CVE-2026-145321](#cve-2026-145321) | Windows | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145321) (authoritative) |
 | [CVE-2026-145322](#cve-2026-145322) | Windows Remote POS Driver | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145322) (authoritative) |
 | [CVE-2026-145329](#cve-2026-145329) | Windows | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145329) (authoritative) |
 | [CVE-2026-145332](#cve-2026-145332) | Windows Failover Cluster | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145332) (authoritative) |
-| [CVE-2026-145336](#cve-2026-145336) | Remote Desktop Client | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145336) (authoritative) |
+| [CVE-2026-145336](#cve-2026-145336) | Remote Desktop Client | Medium | 6.8 | 0.27% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145336) (authoritative) |
 | [CVE-2026-145337](#cve-2026-145337) | Remote Desktop Client | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145337) (authoritative) |
 | [CVE-2026-119915](#cve-2026-119915) | Windows Input System | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119915) (authoritative) |
 | [CVE-2026-105576](#cve-2026-105576) | Windows CNG Key Isolation Service | Medium | 4.7 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105576) (authoritative) |
-| [CVE-2026-125577](#cve-2026-125577) | Windows | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125577) (authoritative) |
+| [CVE-2026-125577](#cve-2026-125577) | Windows | Medium | 5.5 | 0.49% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125577) (authoritative) |
 | [CVE-2026-122887](#cve-2026-122887) | Windows Search Component | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122887) (authoritative) |
 | [CVE-2026-127942](#cve-2026-127942) | Windows Search Component | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127942) (authoritative) |
 | [CVE-2026-134154](#cve-2026-134154) | Windows Remote Access API | Medium | 4.7 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134154) (authoritative) |
 | [CVE-2026-145703](#cve-2026-145703) | Content Delivery Manager | High | 7.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145703) (authoritative) |
 | [CVE-2026-145708](#cve-2026-145708) | Microsoft QUIC | Medium | 5.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145708) (authoritative) |
 | [CVE-2026-144366](#cve-2026-144366) | Windows Hyper-V | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144366) (authoritative) |
-| [CVE-2026-144365](#cve-2026-144365) | Hyper-V | Medium | 6.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144365) (authoritative) |
-| [CVE-2026-124112](#cve-2026-124112) | Azure Functions | Medium | 5.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124112) (authoritative) |
+| [CVE-2026-144365](#cve-2026-144365) | Hyper-V | Medium | 6.3 | 0.59% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144365) (authoritative) |
+| [CVE-2026-124112](#cve-2026-124112) | Azure Functions | Medium | 5.9 | 0.62% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124112) (authoritative) |
 | [CVE-2026-145694](#cve-2026-145694) | Visual Studio Code | Medium | 6.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145694) (authoritative) |
 | [CVE-2026-133284](#cve-2026-133284) | .NET | High | 7.4 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133284) (authoritative) |
 | [CVE-2026-133286](#cve-2026-133286) | .NET | High | 7.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133286) (authoritative) |
@@ -14684,7 +14715,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-105550](#cve-2026-105550) | Windows Maps | Medium | 4.7 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105550) (authoritative) |
 | [CVE-2026-88108](#cve-2026-88108) | Windows Message Queuing | Medium | 5.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88108) (authoritative) |
 | [CVE-2026-70180](#cve-2026-70180) | Windows | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70180) (authoritative) |
-| [CVE-2026-130243](#cve-2026-130243) | Authenticator | Medium | 6.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130243) (authoritative) |
+| [CVE-2026-130243](#cve-2026-130243) | Authenticator | Medium | 6.3 | 0.51% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130243) (authoritative) |
 | [CVE-2026-127945](#cve-2026-127945) | Windows Hyper-V | Medium | 6.0 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127945) (authoritative) |
 | [CVE-2026-105019](#cve-2026-105019) | Windows Codecs Library | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105019) (authoritative) |
 | [CVE-2026-125462](#cve-2026-125462) | Azure Storage Library | Medium | 5.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125462) (authoritative) |
@@ -14694,7 +14725,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-124244](#cve-2026-124244) | SQL Server | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124244) (authoritative) |
 | [CVE-2026-124245](#cve-2026-124245) | SQL Server | Medium | 4.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124245) (authoritative) |
 | [CVE-2026-124246](#cve-2026-124246) | SQL Server | High | 7.1 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124246) (authoritative) |
-| [CVE-2026-125459](#cve-2026-125459) | Windows | Medium | 5.4 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125459) (authoritative) |
+| [CVE-2026-125459](#cve-2026-125459) | Windows | Medium | 5.4 | 0.48% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125459) (authoritative) |
 | [CVE-2026-125465](#cve-2026-125465) | Windows | Low | 3.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125465) (authoritative) |
 | [CVE-2026-125467](#cve-2026-125467) | Windows | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125467) (authoritative) |
 | [CVE-2026-125481](#cve-2026-125481) | Windows Event Collector Service | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125481) (authoritative) |
@@ -14704,7 +14735,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-125501](#cve-2026-125501) | Windows | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125501) (authoritative) |
 | [CVE-2026-125511](#cve-2026-125511) | Windows App Store | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125511) (authoritative) |
 | [CVE-2026-125517](#cve-2026-125517) | Windows | Medium | 6.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125517) (authoritative) |
-| [CVE-2026-125528](#cve-2026-125528) | Active Directory | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125528) (authoritative) |
+| [CVE-2026-125528](#cve-2026-125528) | Active Directory | Medium | 6.5 | 1.29% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125528) (authoritative) |
 | [CVE-2026-125537](#cve-2026-125537) | Windows HTTP.sys | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125537) (authoritative) |
 | [CVE-2026-125540](#cve-2026-125540) | Windows Shell | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125540) (authoritative) |
 | [CVE-2026-125543](#cve-2026-125543) | Windows | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125543) (authoritative) |
@@ -14713,26 +14744,26 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-125594](#cve-2026-125594) | Windows | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125594) (authoritative) |
 | [CVE-2026-125599](#cve-2026-125599) | Windows | Low | 2.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125599) (authoritative) |
 | [CVE-2026-126512](#cve-2026-126512) | Windows Overlay Filter | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126512) (authoritative) |
-| [CVE-2026-126529](#cve-2026-126529) | Windows Web Threat Defense User Service | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126529) (authoritative) |
-| [CVE-2026-126531](#cve-2026-126531) | Windows Projected File System | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126531) (authoritative) |
+| [CVE-2026-126529](#cve-2026-126529) | Windows Web Threat Defense User Service | Medium | 5.5 | 0.31% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126529) (authoritative) |
+| [CVE-2026-126531](#cve-2026-126531) | Windows Projected File System | Medium | 5.5 | 0.31% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126531) (authoritative) |
 | [CVE-2026-127931](#cve-2026-127931) | Windows MIDI Service Module | High | 7.0 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127931) (authoritative) |
 | [CVE-2026-127950](#cve-2026-127950) | Windows | Medium | 6.7 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127950) (authoritative) |
-| [CVE-2026-127952](#cve-2026-127952) | Windows Connected User Experiences and Telemetry |  |  |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127952) (authoritative) |
+| [CVE-2026-127952](#cve-2026-127952) | Windows Connected User Experiences and Telemetry | Medium | 4.7 | 0.27% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127952) (authoritative) |
 | [CVE-2026-127964](#cve-2026-127964) | Windows Private Character Editor |  |  |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127964) (authoritative) |
 | [CVE-2026-127967](#cve-2026-127967) | Windows |  |  |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127967) (authoritative) |
 | [CVE-2026-127969](#cve-2026-127969) | Windows Hyper-V |  |  |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127969) (authoritative) |
 | [CVE-2026-127973](#cve-2026-127973) | Internet Information Services | Medium | 5.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127973) (authoritative) |
-| [CVE-2026-127989](#cve-2026-127989) | Windows | Medium | 6.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127989) (authoritative) |
+| [CVE-2026-127989](#cve-2026-127989) | Windows | Medium | 6.3 | 0.32% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127989) (authoritative) |
 | [CVE-2026-127994](#cve-2026-127994) | Windows Event Logging Service | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127994) (authoritative) |
 | [CVE-2026-128002](#cve-2026-128002) | Internet Information Services | Medium | 5.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128002) (authoritative) |
-| [CVE-2026-128007](#cve-2026-128007) | Windows | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128007) (authoritative) |
-| [CVE-2026-128142](#cve-2026-128142) | Internet Information Services | High | 8.1 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128142) (authoritative) |
+| [CVE-2026-128007](#cve-2026-128007) | Windows | Medium | 5.3 | 0.69% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128007) (authoritative) |
+| [CVE-2026-128142](#cve-2026-128142) | Internet Information Services | High | 8.1 | 0.72% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128142) (authoritative) |
 | [CVE-2026-128150](#cve-2026-128150) | Windows Storage Spaces Controller | Medium | 4.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128150) (authoritative) |
 | [CVE-2026-128167](#cve-2026-128167) | Windows DHCP Server | Medium | 5.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128167) (authoritative) |
 | [CVE-2026-128174](#cve-2026-128174) | Internet Information Services | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128174) (authoritative) |
 | [CVE-2026-128175](#cve-2026-128175) | Windows SMB Server | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128175) (authoritative) |
 | [CVE-2026-128177](#cve-2026-128177) | Windows NFC Class Extension | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128177) (authoritative) |
-| [CVE-2026-128179](#cve-2026-128179) | Windows | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128179) (authoritative) |
+| [CVE-2026-128179](#cve-2026-128179) | Windows | Medium | 6.5 | 0.41% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128179) (authoritative) |
 | [CVE-2026-128191](#cve-2026-128191) | Windows Overlay Filter | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128191) (authoritative) |
 | [CVE-2026-128192](#cve-2026-128192) | Windows Search Component | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128192) (authoritative) |
 | [CVE-2026-128252](#cve-2026-128252) | Windows EAPHost Service | Medium | 5.5 | 0.41% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128252) (authoritative) |
@@ -14742,7 +14773,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-128279](#cve-2026-128279) | Windows DNS | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128279) (authoritative) |
 | [CVE-2026-128288](#cve-2026-128288) | Internet Information Services | Medium | 5.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128288) (authoritative) |
 | [CVE-2026-128289](#cve-2026-128289) | Windows | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128289) (authoritative) |
-| [CVE-2026-128291](#cve-2026-128291) | Windows | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128291) (authoritative) |
+| [CVE-2026-128291](#cve-2026-128291) | Windows | Medium | 5.3 | 0.83% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128291) (authoritative) |
 | [CVE-2026-128293](#cve-2026-128293) | Windows Console Driver | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128293) (authoritative) |
 | [CVE-2026-128295](#cve-2026-128295) | Windows Error Reporting | Medium | 4.7 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128295) (authoritative) |
 | [CVE-2026-128298](#cve-2026-128298) | Windows | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128298) (authoritative) |
@@ -14761,14 +14792,14 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-122617](#cve-2026-122617) | Office SharePoint | Medium | 6.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122617) (authoritative) |
 | [CVE-2026-129201](#cve-2026-129201) | SharePoint | Medium | 5.4 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129201) (authoritative) |
 | [CVE-2026-129202](#cve-2026-129202) | SharePoint | Medium | 6.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129202) (authoritative) |
-| [CVE-2026-129206](#cve-2026-129206) | SharePoint | Medium | 5.4 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129206) (authoritative) |
+| [CVE-2026-129206](#cve-2026-129206) | SharePoint | Medium | 5.4 | 0.39% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129206) (authoritative) |
 | [CVE-2026-129211](#cve-2026-129211) | Office Excel | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129211) (authoritative) |
-| [CVE-2026-129215](#cve-2026-129215) | Office Word | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129215) (authoritative) |
+| [CVE-2026-129215](#cve-2026-129215) | Office Word | Medium | 6.5 | 0.92% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129215) (authoritative) |
 | [CVE-2026-130099](#cve-2026-130099) | Office Excel | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130099) (authoritative) |
 | [CVE-2026-130111](#cve-2026-130111) | Office Word | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130111) (authoritative) |
 | [CVE-2026-130114](#cve-2026-130114) | Office Word | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130114) (authoritative) |
-| [CVE-2026-130115](#cve-2026-130115) | Office | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130115) (authoritative) |
-| [CVE-2026-130118](#cve-2026-130118) | Excel | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130118) (authoritative) |
+| [CVE-2026-130115](#cve-2026-130115) | Office | Medium | 6.5 | 0.92% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130115) (authoritative) |
+| [CVE-2026-130118](#cve-2026-130118) | Excel | Medium | 6.5 | 0.92% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130118) (authoritative) |
 | [CVE-2026-130126](#cve-2026-130126) | Office | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130126) (authoritative) |
 | [CVE-2026-130131](#cve-2026-130131) | Office Word | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130131) (authoritative) |
 | [CVE-2026-130132](#cve-2026-130132) | SharePoint | Medium | 6.6 | 1.23% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130132) (authoritative) |
@@ -14789,13 +14820,13 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-130264](#cve-2026-130264) | Excel | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130264) (authoritative) |
 | [CVE-2026-130242](#cve-2026-130242) | Office | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130242) (authoritative) |
 | [CVE-2026-130247](#cve-2026-130247) | Microsoft Office Excel | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130247) (authoritative) |
-| [CVE-2026-130276](#cve-2026-130276) | Microsoft Office Excel | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130276) (authoritative) |
+| [CVE-2026-130276](#cve-2026-130276) | Microsoft Office Excel | Medium | 6.5 | 0.94% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130276) (authoritative) |
 | [CVE-2026-130283](#cve-2026-130283) | Microsoft Office Excel | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130283) (authoritative) |
 | [CVE-2026-130294](#cve-2026-130294) | SharePoint | Medium | 4.3 | 0.48% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130294) (authoritative) |
 | [CVE-2026-130295](#cve-2026-130295) | SharePoint | Medium | 4.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130295) (authoritative) |
 | [CVE-2026-130296](#cve-2026-130296) | Microsoft Office Excel | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130296) (authoritative) |
-| [CVE-2026-131674](#cve-2026-131674) | Windows Credential Manager | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131674) (authoritative) |
-| [CVE-2026-131675](#cve-2026-131675) | Windows | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131675) (authoritative) |
+| [CVE-2026-131674](#cve-2026-131674) | Windows Credential Manager | Medium | 5.5 | 0.41% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131674) (authoritative) |
+| [CVE-2026-131675](#cve-2026-131675) | Windows | Medium | 6.6 | 0.31% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131675) (authoritative) |
 | [CVE-2026-131677](#cve-2026-131677) | Windows WLAN AutoConfig Service | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131677) (authoritative) |
 | [CVE-2026-131682](#cve-2026-131682) | PowerShell | Medium | 4.7 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131682) (authoritative) |
 | [CVE-2026-133374](#cve-2026-133374) | Microsoft Office Excel | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133374) (authoritative) |
@@ -14805,7 +14836,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-133390](#cve-2026-133390) | SQL Server | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133390) (authoritative) |
 | [CVE-2026-133391](#cve-2026-133391) | SQL Server | Medium | 4.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133391) (authoritative) |
 | [CVE-2026-133393](#cve-2026-133393) | SQL Server | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133393) (authoritative) |
-| [CVE-2026-133395](#cve-2026-133395) | SQL Server | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133395) (authoritative) |
+| [CVE-2026-133395](#cve-2026-133395) | SQL Server | Medium | 6.5 | 1.19% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133395) (authoritative) |
 | [CVE-2026-134072](#cve-2026-134072) | SQL Server | Medium | 6.5 | 0.99% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134072) (authoritative) |
 | [CVE-2026-134073](#cve-2026-134073) | SQL Server | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134073) (authoritative) |
 | [CVE-2026-134074](#cve-2026-134074) | SQL Server | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134074) (authoritative) |
@@ -14814,12 +14845,12 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-134082](#cve-2026-134082) | Azure SQL Managed Instance | Medium | 4.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134082) (authoritative) |
 | [CVE-2026-134084](#cve-2026-134084) | SQL Server | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134084) (authoritative) |
 | [CVE-2026-134085](#cve-2026-134085) | SQL Server | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134085) (authoritative) |
-| [CVE-2026-134087](#cve-2026-134087) | SQL Server | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134087) (authoritative) |
+| [CVE-2026-134087](#cve-2026-134087) | SQL Server | Medium | 5.3 | 0.71% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134087) (authoritative) |
 | [CVE-2026-134088](#cve-2026-134088) | SQL Server | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134088) (authoritative) |
 | [CVE-2026-134089](#cve-2026-134089) | SQL Server | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134089) (authoritative) |
 | [CVE-2026-134090](#cve-2026-134090) | SQL Server | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134090) (authoritative) |
 | [CVE-2026-134092](#cve-2026-134092) | SQL Server | Medium | 4.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134092) (authoritative) |
-| [CVE-2026-134097](#cve-2026-134097) | SQL Server | Medium | 5.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134097) (authoritative) |
+| [CVE-2026-134097](#cve-2026-134097) | SQL Server | Medium | 5.9 | 0.73% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134097) (authoritative) |
 | [CVE-2026-134099](#cve-2026-134099) | SQL Server | Medium | 4.9 | 1.76% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134099) (authoritative) |
 | [CVE-2026-134100](#cve-2026-134100) | SQL Server | High | 8.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134100) (authoritative) |
 | [CVE-2026-134101](#cve-2026-134101) | SQL Server | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134101) (authoritative) |
@@ -14828,15 +14859,15 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-134112](#cve-2026-134112) | SQL Server | Medium | 5.7 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134112) (authoritative) |
 | [CVE-2026-134116](#cve-2026-134116) | SQL Server | Medium | 6.4 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134116) (authoritative) |
 | [CVE-2026-134117](#cve-2026-134117) | SQL Server | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134117) (authoritative) |
-| [CVE-2026-134118](#cve-2026-134118) | SQL Server | Medium | 5.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134118) (authoritative) |
+| [CVE-2026-134118](#cve-2026-134118) | SQL Server | Medium | 5.9 | 0.97% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134118) (authoritative) |
 | [CVE-2026-134119](#cve-2026-134119) | Azure SQL Database | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134119) (authoritative) |
 | [CVE-2026-134120](#cve-2026-134120) | Azure SQL Database | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134120) (authoritative) |
 | [CVE-2026-134139](#cve-2026-134139) | SQL Server | High | 7.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134139) (authoritative) |
 | [CVE-2026-122281](#cve-2026-122281) | Windows USB Driver | Medium | 4.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122281) (authoritative) |
 | [CVE-2026-122285](#cve-2026-122285) | Windows | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122285) (authoritative) |
-| [CVE-2026-122287](#cve-2026-122287) | Windows | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122287) (authoritative) |
+| [CVE-2026-122287](#cve-2026-122287) | Windows | Medium | 5.3 | 0.46% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122287) (authoritative) |
 | [CVE-2026-122289](#cve-2026-122289) | Windows | Medium | 5.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122289) (authoritative) |
-| [CVE-2026-122293](#cve-2026-122293) | Windows | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122293) (authoritative) |
+| [CVE-2026-122293](#cve-2026-122293) | Windows | Medium | 5.3 | 0.45% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122293) (authoritative) |
 | [CVE-2026-122507](#cve-2026-122507) | HTTP.sys | Medium | 5.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122507) (authoritative) |
 | [CVE-2026-122508](#cve-2026-122508) | Windows Security Center | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122508) (authoritative) |
 | [CVE-2026-122513](#cve-2026-122513) | Windows | Medium | 5.5 | 0.41% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122513) (authoritative) |
@@ -14849,7 +14880,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-122586](#cve-2026-122586) | Windows DNS | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122586) (authoritative) |
 | [CVE-2026-122595](#cve-2026-122595) | Windows Encrypting File System | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122595) (authoritative) |
 | [CVE-2026-122619](#cve-2026-122619) | Windows Program Compatibility Assistant Service | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122619) (authoritative) |
-| [CVE-2026-122620](#cve-2026-122620) | Windows DHCP Server | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122620) (authoritative) |
+| [CVE-2026-122620](#cve-2026-122620) | Windows DHCP Server | Medium | 6.5 | 0.59% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122620) (authoritative) |
 | [CVE-2026-122625](#cve-2026-122625) | Windows DNS Server | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122625) (authoritative) |
 | [CVE-2026-122628](#cve-2026-122628) | Windows | Medium | 4.7 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122628) (authoritative) |
 | [CVE-2026-122633](#cve-2026-122633) | Windows Event Logging Service | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122633) (authoritative) |
@@ -14869,13 +14900,13 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-122766](#cve-2026-122766) | Windows | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122766) (authoritative) |
 | [CVE-2026-122768](#cve-2026-122768) | Windows | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122768) (authoritative) |
 | [CVE-2026-122772](#cve-2026-122772) | Telnet Client | High | 7.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122772) (authoritative) |
-| [CVE-2026-122773](#cve-2026-122773) | Windows | Medium | 5.4 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122773) (authoritative) |
+| [CVE-2026-122773](#cve-2026-122773) | Windows | Medium | 5.4 | 0.57% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122773) (authoritative) |
 | [CVE-2026-122795](#cve-2026-122795) | Windows DHCP Server | Medium | 6.6 | 0.69% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122795) (authoritative) |
 | [CVE-2026-122800](#cve-2026-122800) | Windows | Medium | 4.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122800) (authoritative) |
 | [CVE-2026-122815](#cve-2026-122815) | Windows Management Instrumentation | Medium | 6.7 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122815) (authoritative) |
 | [CVE-2026-122824](#cve-2026-122824) | Windows USB Hub Driver | Medium | 4.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122824) (authoritative) |
 | [CVE-2026-122833](#cve-2026-122833) | Windows | Medium | 4.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122833) (authoritative) |
-| [CVE-2026-122834](#cve-2026-122834) | Windows WinHTTP | Low | 2.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122834) (authoritative) |
+| [CVE-2026-122834](#cve-2026-122834) | Windows WinHTTP | Low | 2.5 | 0.29% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122834) (authoritative) |
 | [CVE-2026-122838](#cve-2026-122838) | Windows CNG Key Isolation Service | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122838) (authoritative) |
 | [CVE-2026-122841](#cve-2026-122841) | Windows | Medium | 4.7 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122841) (authoritative) |
 | [CVE-2026-122848](#cve-2026-122848) | Windows | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122848) (authoritative) |
@@ -14884,7 +14915,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-122862](#cve-2026-122862) | Windows NFC Class Extension | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122862) (authoritative) |
 | [CVE-2026-122869](#cve-2026-122869) | Windows Cloud Files Mini Filter Driver | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122869) (authoritative) |
 | [CVE-2026-122882](#cve-2026-122882) | Windows Camera Frame Server Monitor | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122882) (authoritative) |
-| [CVE-2026-122892](#cve-2026-122892) | Windows DHCP Server | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122892) (authoritative) |
+| [CVE-2026-122892](#cve-2026-122892) | Windows DHCP Server | Medium | 6.6 | 0.69% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122892) (authoritative) |
 | [CVE-2026-122901](#cve-2026-122901) | Windows Local Security Authority Subsystem Service | Medium | 4.7 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122901) (authoritative) |
 | [CVE-2026-122902](#cve-2026-122902) | Windows | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122902) (authoritative) |
 | [CVE-2026-122904](#cve-2026-122904) | Windows |  |  |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122904) (authoritative) |
@@ -14898,8 +14929,8 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-122968](#cve-2026-122968) | Windows Compatibility Inventory Service | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122968) (authoritative) |
 | [CVE-2026-122969](#cve-2026-122969) | Windows CloudStore | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122969) (authoritative) |
 | [CVE-2026-66823](#cve-2026-66823) | SQL Server |  |  |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-66823) (authoritative) |
-| [CVE-2026-67649](#cve-2026-67649) | SQL Server | Medium | 4.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-67649) (authoritative) |
-| [CVE-2026-123397](#cve-2026-123397) | Windows User Profile Service |  |  |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-123397) (authoritative) |
+| [CVE-2026-67649](#cve-2026-67649) | SQL Server | Medium | 4.9 | 1.00% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-67649) (authoritative) |
+| [CVE-2026-123397](#cve-2026-123397) | Windows User Profile Service | Medium | 4.7 | 0.24% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-123397) (authoritative) |
 | [CVE-2026-124082](#cve-2026-124082) | Windows Device Query Broker |  |  |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124082) (authoritative) |
 | [CVE-2026-124097](#cve-2026-124097) | Windows Camera Frame Server | Medium | 4.7 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124097) (authoritative) |
 | [CVE-2026-124098](#cve-2026-124098) | Windows Connect Now Service | Medium | 5.7 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124098) (authoritative) |
@@ -14910,7 +14941,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-124104](#cve-2026-124104) | Windows Management Instrumentation | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124104) (authoritative) |
 | [CVE-2026-124111](#cve-2026-124111) | Application Virtualization | High | 7.0 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124111) (authoritative) |
 | [CVE-2026-124117](#cve-2026-124117) | Application Virtualization | High | 7.0 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124117) (authoritative) |
-| [CVE-2026-124121](#cve-2026-124121) | Windows PCI Bus Driver | Medium | 6.4 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124121) (authoritative) |
+| [CVE-2026-124121](#cve-2026-124121) | Windows PCI Bus Driver | Medium | 6.4 | 0.27% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124121) (authoritative) |
 | [CVE-2026-124122](#cve-2026-124122) | Windows Bind Filter Driver | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124122) (authoritative) |
 | [CVE-2026-124123](#cve-2026-124123) | Windows | Medium | 4.4 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124123) (authoritative) |
 | [CVE-2026-124124](#cve-2026-124124) | Windows Frame Server Network Camera Source | High | 7.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124124) (authoritative) |
@@ -14923,7 +14954,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-124167](#cve-2026-124167) | Windows | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124167) (authoritative) |
 | [CVE-2026-124180](#cve-2026-124180) | Windows | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124180) (authoritative) |
 | [CVE-2026-124199](#cve-2026-124199) | Windows Portable Device MTP Driver | Medium | 6.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124199) (authoritative) |
-| [CVE-2026-124201](#cve-2026-124201) | Windows | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124201) (authoritative) |
+| [CVE-2026-124201](#cve-2026-124201) | Windows | Medium | 5.5 | 0.83% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124201) (authoritative) |
 | [CVE-2026-124204](#cve-2026-124204) | Windows Hello | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124204) (authoritative) |
 | [CVE-2026-133372](#cve-2026-133372) | SharePoint | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133372) (authoritative) |
 | [CVE-2026-126527](#cve-2026-126527) | SharePoint | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126527) (authoritative) |
@@ -14932,9 +14963,9 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-132576](#cve-2026-132576) | Exchange Server | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132576) (authoritative) |
 | [CVE-2026-132583](#cve-2026-132583) | Skype for Business | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132583) (authoritative) |
 | [CVE-2026-133278](#cve-2026-133278) | Skype for Business | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133278) (authoritative) |
-| [CVE-2026-139916](#cve-2026-139916) | Windows Storage Port Driver | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139916) (authoritative) |
+| [CVE-2026-139916](#cve-2026-139916) | Windows Storage Port Driver | Medium | 6.8 | 0.45% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139916) (authoritative) |
 | [CVE-2026-139921](#cve-2026-139921) | Exchange Server | Medium | 5.4 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139921) (authoritative) |
-| [CVE-2026-139930](#cve-2026-139930) | Visual Studio Code | High | 7.0 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139930) (authoritative) |
+| [CVE-2026-139930](#cve-2026-139930) | Visual Studio Code | High | 7.0 | 0.58% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139930) (authoritative) |
 | [CVE-2026-142661](#cve-2026-142661) | Visual Studio | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142661) (authoritative) |
 | [CVE-2026-142743](#cve-2026-142743) | Visual Studio | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142743) (authoritative) |
 | [CVE-2026-142760](#cve-2026-142760) | Visual Studio | High | 7.0 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142760) (authoritative) |
@@ -14942,10 +14973,10 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-145339](#cve-2026-145339) | Visual Studio | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145339) (authoritative) |
 | [CVE-2026-145340](#cve-2026-145340) | Visual Studio | Low | 3.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145340) (authoritative) |
 | [CVE-2026-145341](#cve-2026-145341) | Visual Studio |  |  |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145341) (authoritative) |
-| [CVE-2026-145342](#cve-2026-145342) | Visual Studio | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145342) (authoritative) |
+| [CVE-2026-145342](#cve-2026-145342) | Visual Studio | Medium | 5.5 | 0.73% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145342) (authoritative) |
 | [CVE-2026-145692](#cve-2026-145692) | Visual Studio | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145692) (authoritative) |
 | [CVE-2026-135323](#cve-2026-135323) | Windows | Medium | 4.7 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135323) (authoritative) |
-| [CVE-2026-137228](#cve-2026-137228) | Windows Remote Access Connection Manager | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137228) (authoritative) |
+| [CVE-2026-137228](#cve-2026-137228) | Windows Remote Access Connection Manager | Medium | 5.5 | 0.49% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137228) (authoritative) |
 | [CVE-2026-141658](#cve-2026-141658) | Office Outlook | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141658) (authoritative) |
 | [CVE-2026-142673](#cve-2026-142673) | Windows | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142673) (authoritative) |
 | [CVE-2026-142725](#cve-2026-142725) | Windows SMB Server | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142725) (authoritative) |
@@ -14953,9 +14984,9 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-145264](#cve-2026-145264) | Windows HID Telephony Driver | Medium | 6.6 | 0.38% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145264) (authoritative) |
 | [CVE-2026-145274](#cve-2026-145274) | Windows Storage Port Driver | Medium | 6.4 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145274) (authoritative) |
 | [CVE-2026-145306](#cve-2026-145306) | Windows Storage | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145306) (authoritative) |
-| [CVE-2026-133285](#cve-2026-133285) | .NET | High | 7.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133285) (authoritative) |
-| [CVE-2026-125151](#cve-2026-125151) | Windows DNS Server | Medium | 4.4 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125151) (authoritative) |
-| [CVE-2026-125509](#cve-2026-125509) | Windows | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125509) (authoritative) |
+| [CVE-2026-133285](#cve-2026-133285) | .NET | High | 7.5 | 1.20% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133285) (authoritative) |
+| [CVE-2026-125151](#cve-2026-125151) | Windows DNS Server | Medium | 4.4 | 0.47% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125151) (authoritative) |
+| [CVE-2026-125509](#cve-2026-125509) | Windows | Medium | 6.6 | 0.47% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125509) (authoritative) |
 | [CVE-2026-125519](#cve-2026-125519) | Windows | Medium | 6.4 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125519) (authoritative) |
 | [CVE-2026-125570](#cve-2026-125570) | OpenSSH for Windows | Critical | 9.8 | 1.00% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125570) (authoritative) |
 | [CVE-2026-128157](#cve-2026-128157) | Windows App Client for Windows Desktop | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128157) (authoritative) |
@@ -14966,10 +14997,10 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-128267](#cve-2026-128267) | Windows Kernel | Medium | 6.7 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128267) (authoritative) |
 | [CVE-2026-128317](#cve-2026-128317) | Windows NFC Class Extension | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128317) (authoritative) |
 | [CVE-2026-125158](#cve-2026-125158) | SharePoint | Medium | 5.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125158) (authoritative) |
-| [CVE-2026-130180](#cve-2026-130180) | SharePoint | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130180) (authoritative) |
+| [CVE-2026-130180](#cve-2026-130180) | SharePoint | Medium | 6.5 | 1.13% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130180) (authoritative) |
 | [CVE-2026-130282](#cve-2026-130282) | Office Word | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130282) (authoritative) |
 | [CVE-2026-130292](#cve-2026-130292) | Office | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130292) (authoritative) |
-| [CVE-2026-133388](#cve-2026-133388) | SQL Server | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133388) (authoritative) |
+| [CVE-2026-133388](#cve-2026-133388) | SQL Server | Medium | 6.6 | 1.22% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133388) (authoritative) |
 | [CVE-2026-133283](#cve-2026-133283) | SQL Server | Medium | 5.9 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133283) (authoritative) |
 | [CVE-2026-122488](#cve-2026-122488) | Graphics Component | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122488) (authoritative) |
 | [CVE-2026-122523](#cve-2026-122523) | Windows Update Stack | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122523) (authoritative) |
@@ -14986,7 +15017,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-145691](#cve-2026-145691) | Visual Studio | Medium | 4.7 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145691) (authoritative) |
 | [CVE-2026-122200](#cve-2026-122200) | Windows Hyper-V | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122200) (authoritative) |
 | [CVE-2026-122272](#cve-2026-122272) | Windows Hyper-V | High | 7.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122272) (authoritative) |
-| [CVE-2026-135324](#cve-2026-135324) | Windows SMB Client | Medium | 4.7 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135324) (authoritative) |
+| [CVE-2026-135324](#cve-2026-135324) | Windows SMB Client | Medium | 4.7 | 0.32% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135324) (authoritative) |
 | [CVE-2026-137205](#cve-2026-137205) | Windows Client for NFS | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137205) (authoritative) |
 | [CVE-2026-145271](#cve-2026-145271) | Windows Portable Device MTP Driver | Medium | 6.3 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145271) (authoritative) |
 | [CVE-2026-124240](#cve-2026-124240) | SQL Server | High | 8.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124240) (authoritative) |
@@ -14997,12 +15028,12 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-87697](#cve-2026-87697) | Visual Studio 2022 | High | 8.8 | 0.84% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87697) (authoritative) |
 | [CVE-2026-96225](#cve-2026-96225) | Visual Studio 2022 | High | 7.8 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-96225) (authoritative) |
 | [CVE-2026-96229](#cve-2026-96229) | .NET (*) | Medium | 6.5 | 0.95% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-96229) (authoritative) |
-| [CVE-2026-96231](#cve-2026-96231) | Visual Studio 2022 | High | 7.8 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-96231) (authoritative) |
+| [CVE-2026-96231](#cve-2026-96231) | Visual Studio 2022 | High | 7.8 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-96231) (authoritative) |
 | [CVE-2026-96232](#cve-2026-96232) | Visual Studio 2022 | High | 7.5 | 0.90% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-96232) (authoritative) |
 | [CVE-2026-96235](#cve-2026-96235) | Visual Studio 2022 | High | 8.8 | 0.86% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-96235) (authoritative) |
 | [CVE-2026-96237](#cve-2026-96237) | Visual Studio 2022 | High | 7.5 | 0.62% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-96237) (authoritative) |
 | [CVE-2026-97801](#cve-2026-97801) | n/a | High | 7.5 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-97801) (authoritative) |
-| [CVE-2026-134155](#cve-2026-134155) | Windows Remote Access Connection Manager | Medium | 5.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134155) (authoritative) |
+| [CVE-2026-134155](#cve-2026-134155) | Windows Remote Access Connection Manager | Medium | 5.5 | 0.41% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134155) (authoritative) |
 | [CVE-2026-136581](#cve-2026-136581) | ASP.NET Core | Medium | 6.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136581) (authoritative) |
 | [CVE-2026-144379](#cve-2026-144379) | Windows Kernel | Medium | 6.8 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144379) (authoritative) |
 | [CVE-2026-125604](#cve-2026-125604) | DNS Server | High | 7.5 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125604) (authoritative) |
@@ -15010,7 +15041,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-124108](#cve-2026-124108) | Windows Problem Steps Recorder | Medium | 6.6 |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124108) (authoritative) |
 | [CVE-2026-122480](#cve-2026-122480) | Windows |  |  |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122480) (authoritative) |
 | [CVE-2026-122184](#cve-2026-122184) | Desktop Window Manager | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-122184) (authoritative) |
-| [CVE-2018-0986](#cve-2018-0986) | Exchange Server | High | 8.8 | 63.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2018-0986) (authoritative) |
+| [CVE-2018-0986](#cve-2018-0986) | Exchange Server | High | 8.8 | 71.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2018-0986) (authoritative) |
 | [CVE-2019-1161](#cve-2019-1161) | Windows Defender Engine | High | 7.1 | 0.95% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2019-1161) (authoritative) |
 | [CVE-2019-1255](#cve-2019-1255) | Windows Defender Engine | High | 7.5 | 4.15% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2019-1255) (authoritative) |
 | [CVE-2020-0835](#cve-2020-0835) | Windows Defender Engine | High | 7.8 | 0.91% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2020-0835) (authoritative) |
@@ -15028,7 +15059,7 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2023-21553](#cve-2023-21553) | Azure DevOps Server (2020.1.2) | High | 7.5 | 1.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2023-21553) (authoritative) |
 | [CVE-2023-21565](#cve-2023-21565) | Azure DevOps Server (2020.1.2, 2022, 2022.0.1) | High | 7.1 | 0.93% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2023-21565) (authoritative) |
 | [CVE-2023-33136](#cve-2023-33136) | Azure DevOps Server | High | 8.8 | 1.68% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2023-33136) (authoritative) |
-| [CVE-2023-38155](#cve-2023-38155) | n/a | High | 7.0 | 1.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2023-38155) (authoritative) |
+| [CVE-2023-38155](#cve-2023-38155) | n/a | High | 7.0 | 1.51% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2023-38155) (authoritative) |
 | [CVE-2023-36561](#cve-2023-36561) | Azure DevOps Server | High | 7.3 | 0.90% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2023-36561) (authoritative) |
 | [CVE-2024-20667](#cve-2024-20667) | Azure DevOps Server (2019.1.2 through 2022.1) | High | 7.5 | 1.36% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2024-20667) (authoritative) |
 | [CVE-2026-105519](#cve-2026-105519) | Internet Information Services | High | 8.1 |  | yes | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-105519) (authoritative) |
@@ -15037,6 +15068,8 @@ This roundup covers 1382 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-145712](#cve-2026-145712) | Windows Distributed File System |  |  |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145712) (authoritative) |
 | [CVE-2026-145711](#cve-2026-145711) | Windows Admin Center |  |  |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145711) (authoritative) |
 | [CVE-2026-134156](#cve-2026-134156) | Windows App | Medium | 5.3 | 0.69% | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134156) (authoritative) |
+| [CVE-2026-122186](#cve-2026-122186) | n/a |  |  |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186) (authoritative) |
+| [CVE-2026-124115](#cve-2026-124115) | n/a |  |  |  | no | [MSRC](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115) (authoritative) |
 
 
 ## By product
@@ -27706,3 +27739,15 @@ Affected products:
 - Windows App
 
 Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134156
+
+## CVE-2026-122186
+
+Microsoft Dataverse is susceptible to an SQL injection vulnerability that can be leveraged by an unauthorized network attacker to achieve privilege escalation. The flaw stems from the improper neutralization of special elements within SQL commands.
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186
+
+## CVE-2026-124115
+
+An information disclosure vulnerability exists in M365 Copilot due to improper neutralization of special elements, which could allow an unauthorized attacker to access sensitive information over a network.
+
+Source: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115
