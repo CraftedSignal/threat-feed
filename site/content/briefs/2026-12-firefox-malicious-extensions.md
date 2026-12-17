@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-16-firefox-malicious-extensions
 event_id: brief-2026-12-16-firefox-malicious-extensions
-revision: 2
-activity_at: "2026-12-17T15:57:28Z"
+revision: 3
+activity_at: "2026-12-17T17:55:14Z"
 revision_history:
   - revision: 2
     at: "2026-12-17T15:57:28Z"
@@ -11,11 +11,18 @@ revision_history:
     changed_fields:
       - lastmod
       - ttps
+  - revision: 3
+    at: "2026-12-17T17:55:14Z"
+    checksum: sha256:5d014702c0959a743adc52247e6f11dfe38d00ce6d8af6303da4e25fc42df150
+    summary: Updated lastmod, ttps
+    changed_fields:
+      - lastmod
+      - ttps
 title: Malicious Firefox extensions targeting Banco do Brasil customers
 slug: 2026-12-firefox-malicious-extensions
 description: Researchers discovered 19 malicious Firefox extensions posing as diagnostic tools used to harvest credentials, session cookies, and one-time codes from Banco do Brasil corporate customers.
 date: "2026-12-16T11:57:18Z"
-lastmod: "2026-12-17T15:56:58Z"
+lastmod: "2026-12-17T17:54:44Z"
 type: threat
 types:
   - threat
@@ -44,6 +51,11 @@ mitre_ttps:
     technique_id: T1566
     technique_name: Phishing
     evidence: According to a blog post published by the bank, the attacks involve the criminals approaching targets via email, SMS, WhatsApp, or a phone call to get them to install malware or a browser extension.
+  - tactic_id: TA0003
+    tactic_name: Persistence
+    technique_id: T1176
+    technique_name: Software Extensions
+    evidence: Researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials.
   - tactic_id: TA0006
     tactic_name: Credential Access
     technique_id: T1555
