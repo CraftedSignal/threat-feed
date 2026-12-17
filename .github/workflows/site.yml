@@ -105,6 +105,49 @@ jobs:
               --jq '.workflow_runs[] | select(.event == "schedule" or .event == "workflow_dispatch" or .event == "push") | .head_sha' \
               | sed -n '1p'
           )"
+
+          # The held-brief list is the artifact that the newest fully
+          # successful production run published as its last step. Runs that
+          # found nothing to deploy publish none, so look for the artifact
+          # itself, newest run first. A lookup error fails this step: falling
+          # back to an older list could deploy a brief that is held.
+          run_id=""
+          list_sha=""
+          candidates="$(
+            gh api -X GET "repos/${GITHUB_REPOSITORY}/actions/artifacts" \
+              -f name=held-briefs -f per_page=30 \
+              --jq '[.artifacts[] | select(.expired | not) | select(.workflow_run.head_branch == "main") | .workflow_run.id] | unique | reverse | .[]'
+          )"
+          for candidate in $candidates; do
+            [[ "$candidate" =~ ^[0-9]+$ ]] || continue
+            outcome="$(gh api -X GET "repos/${GITHUB_REPOSITORY}/actions/runs/${candidate}" \
+              --jq '[.conclusion, .event, .head_sha] | join(" ")')"
+            case "$outcome" in
+              "success push "*|"success schedule "*|"success workflow_dispatch "*)
+                run_id="$candidate"
+                list_sha="${outcome##* }"
+                break
+                ;;
+            esac
+          done
+
+          # The run that published the list succeeded in full, so its commit
+          # is deployed. Right after a run finishes, the run listing above can
+          # miss it for a few seconds while its list is already there. The
+          # list's commit is then ahead of the listed one and is the previous
+          # deployment; with the older commit the gate would refuse the list
+          # and the previous run's briefs would be announced again.
+          if [[ "$previous_sha" =~ ^[0-9a-f]{40}$ ]] && [[ "$list_sha" =~ ^[0-9a-f]{40}$ ]] \
+              && [ "$list_sha" != "$previous_sha" ]; then
+            relation="$(gh api -X GET \
+              "repos/${GITHUB_REPOSITORY}/compare/${previous_sha}...${list_sha}" \
+              --jq '.status' 2>/dev/null || true)"
+            if [ "$relation" = "ahead" ]; then
+              echo "Run $run_id is not in the run listing yet; its commit $list_sha is the previous deployment"
+              previous_sha="$list_sha"
+            fi
+          fi
+
           comparable=false
           if [ -n "$previous_sha" ] && [[ ! "$previous_sha" =~ ^[0-9a-f]{40}$ ]]; then
             echo "Ignoring malformed previous production SHA"
@@ -118,33 +161,11 @@ jobs:
               echo "Previous production commit is not a verified ancestor"
             fi
           fi
-          echo "sha=$previous_sha" >> "$GITHUB_OUTPUT"
-          echo "comparable=$comparable" >> "$GITHUB_OUTPUT"
-
-          # The held-brief list is the artifact that the newest fully
-          # successful production run published as its last step. Runs that
-          # found nothing to deploy publish none, so look for the artifact
-          # itself, newest run first. A lookup error fails this step: falling
-          # back to an older list could deploy a brief that is held.
-          run_id=""
-          candidates="$(
-            gh api -X GET "repos/${GITHUB_REPOSITORY}/actions/artifacts" \
-              -f name=held-briefs -f per_page=30 \
-              --jq '[.artifacts[] | select(.expired | not) | select(.workflow_run.head_branch == "main") | .workflow_run.id] | unique | reverse | .[]'
-          )"
-          for candidate in $candidates; do
-            [[ "$candidate" =~ ^[0-9]+$ ]] || continue
-            outcome="$(gh api -X GET "repos/${GITHUB_REPOSITORY}/actions/runs/${candidate}" \
-              --jq '[.conclusion, .event] | join(" ")')"
-            case "$outcome" in
-              "success push"|"success schedule"|"success workflow_dispatch")
-                run_id="$candidate"
-                break
-                ;;
-            esac
-          done
-          echo "run_id=$run_id" >> "$GITHUB_OUTPUT"
-
+          {
+            echo "sha=$previous_sha"
+            echo "comparable=$comparable"
+            echo "run_id=$run_id"
+          } >> "$GITHUB_OUTPUT"
       - name: Checkout current deployment tree
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
