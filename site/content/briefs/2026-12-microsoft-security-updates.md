@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 158
-activity_at: "2026-12-15T11:13:20Z"
+revision: 159
+activity_at: "2026-12-17T03:02:14Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -2195,11 +2195,24 @@ revision_history:
       - updates
     source_urls:
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134156
+  - revision: 159
+    at: "2026-12-17T03:02:14Z"
+    checksum: sha256:ff34c62d54b2d13061ce3d2ff220b14c64875abbcc93958c7828f2e1a4ebf9ec
+    summary: KEV CVE-2026-145705
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-11T16:33:26Z"
+lastmod: "2026-12-17T03:01:18Z"
 type: threat
 types:
   - threat
@@ -2289,8 +2302,12 @@ cpes:
   - cpe:2.3:a:microsoft:exchange_server:2016:-:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_17:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_18:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_23:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_14:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_15:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_6:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_7:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server_subscription_edition:*:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:forefront_endpoint_protection_2010:-:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:intune_endpoint_protection:-:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:microsoft_365:-:*:*:*:*:macos:*:*
@@ -2367,5531 +2384,5531 @@ cve_verification:
   CVE-2018-0986:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T21:48:16.644247953Z
+    checked_at: 2026-12-12T02:09:21.004927047Z
   CVE-2019-1161:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T21:48:17.258121612Z
+    checked_at: 2026-12-12T02:09:21.238167463Z
   CVE-2019-1255:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T21:48:17.496665908Z
+    checked_at: 2026-12-12T02:09:21.470160159Z
   CVE-2019-1301:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T19:46:12.923977932Z
+    checked_at: 2026-12-12T02:09:21.678966915Z
   CVE-2020-0835:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T21:48:17.709575704Z
+    checked_at: 2026-12-12T02:09:21.93533843Z
   CVE-2020-1002:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T21:48:17.981035859Z
+    checked_at: 2026-12-12T02:09:22.176656886Z
   CVE-2020-1108:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T19:46:13.193269086Z
+    checked_at: 2026-12-12T02:09:22.49090323Z
   CVE-2020-1163:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T21:48:18.192687116Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:22.764628175Z
   CVE-2020-1170:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T21:48:18.409469302Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:22.951120372Z
   CVE-2020-1461:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T21:48:18.635804348Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:23.137848988Z
   CVE-2020-17141:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:46:13.458443582Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:23.327928125Z
   CVE-2021-24092:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T21:48:18.868404284Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:23.514818992Z
   CVE-2021-24112:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:46:13.747667156Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:23.701068468Z
   CVE-2021-26423:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:46:14.08985042Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:23.885228094Z
   CVE-2023-21553:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:51:32.13997269Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:24.072117801Z
   CVE-2023-21564:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:46:14.372188645Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:24.259544087Z
   CVE-2023-21565:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:51:47.369455342Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:24.442871364Z
   CVE-2023-33136:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:52:03.048912294Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:24.62912382Z
   CVE-2023-35373:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:14.66045028Z
+    checked_at: 2026-12-12T02:09:24.814388567Z
   CVE-2023-36561:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:52:30.635762738Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:25.000745744Z
   CVE-2023-38155:
     status: verified
     source: nvd
-    checked_at: 2026-12-10T19:52:18.030124089Z
+    checked_at: 2026-12-12T02:09:25.151992691Z
   CVE-2023-38175:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T21:48:19.09285795Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:25.423878666Z
   CVE-2024-20667:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:52:45.533806756Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:25.607782533Z
   CVE-2026-20961:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:09.48447132Z
+    checked_at: 2026-12-12T02:13:33.209059324Z
   CVE-2026-44816:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:09.697161536Z
+    checked_at: 2026-12-12T02:13:33.39520627Z
   CVE-2026-45477:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:09.902705392Z
+    checked_at: 2026-12-12T02:13:33.579776657Z
   CVE-2026-45493:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:10.113770928Z
+    checked_at: 2026-12-12T02:13:33.764737773Z
   CVE-2026-45590:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:10.333144374Z
+    checked_at: 2026-12-12T02:13:33.95046938Z
   CVE-2026-58648:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:10.54541188Z
+    checked_at: 2026-12-12T02:13:34.135156267Z
   CVE-2026-62804:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:10.759189096Z
+    checked_at: 2026-12-12T02:13:34.325938474Z
   CVE-2026-66823:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:10.980347881Z
+    checked_at: 2026-12-12T02:13:34.51138964Z
   CVE-2026-67634:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:11.206860427Z
+    checked_at: 2026-12-12T02:13:34.697112628Z
   CVE-2026-67640:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:11.441445503Z
+    checked_at: 2026-12-12T02:13:34.882936124Z
   CVE-2026-67647:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:11.690411478Z
+    checked_at: 2026-12-12T02:13:35.067979642Z
   CVE-2026-67649:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:11.904811264Z
+    checked_at: 2026-12-12T02:13:35.251699878Z
   CVE-2026-69370:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:12.12030787Z
+    checked_at: 2026-12-12T02:13:35.437526764Z
   CVE-2026-69515:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:12.324007726Z
+    checked_at: 2026-12-12T02:13:35.621456631Z
   CVE-2026-69689:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T21:48:19.554495232Z
+    checked_at: 2026-12-12T02:13:35.807260398Z
   CVE-2026-69877:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:12.533143782Z
+    checked_at: 2026-12-12T02:13:35.993289754Z
   CVE-2026-70002:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:12.754904728Z
+    checked_at: 2026-12-12T02:13:36.183779591Z
   CVE-2026-70049:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:12.964105894Z
+    checked_at: 2026-12-12T02:13:36.373707028Z
   CVE-2026-70061:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:51:13.152271261Z
+    source: cve_program
+    checked_at: 2026-12-12T02:13:36.559449884Z
   CVE-2026-70106:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T21:48:19.741818148Z
+    checked_at: 2026-12-12T02:13:36.744377811Z
   CVE-2026-70180:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:13.442405085Z
+    checked_at: 2026-12-12T02:13:36.930063218Z
   CVE-2026-70571:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:13.66228489Z
+    checked_at: 2026-12-12T02:13:37.115078155Z
   CVE-2026-77910:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:51:13.874208246Z
+    source: nvd
+    checked_at: 2026-12-12T02:13:37.261431892Z
   CVE-2026-78439:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:14.083523832Z
+    checked_at: 2026-12-12T02:13:37.538743638Z
   CVE-2026-81955:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:14.300806318Z
+    checked_at: 2026-12-12T02:13:37.723726244Z
   CVE-2026-81965:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:14.519349164Z
+    checked_at: 2026-12-12T02:13:37.907977951Z
   CVE-2026-81966:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:14.72833688Z
+    checked_at: 2026-12-12T02:13:38.092670208Z
   CVE-2026-81967:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:14.930876366Z
+    checked_at: 2026-12-12T02:13:38.277177415Z
   CVE-2026-81968:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:15.135259892Z
+    checked_at: 2026-12-12T02:13:38.463835402Z
   CVE-2026-81970:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:15.437884967Z
+    checked_at: 2026-12-12T02:13:38.650188099Z
   CVE-2026-84002:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:15.648574832Z
+    checked_at: 2026-12-12T02:13:38.836523576Z
   CVE-2026-85363:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:15.859525668Z
+    checked_at: 2026-12-12T02:13:39.023454202Z
   CVE-2026-85370:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:16.067519154Z
+    checked_at: 2026-12-12T02:13:39.209642499Z
   CVE-2026-85937:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:16.28156686Z
+    checked_at: 2026-12-12T02:13:39.395264986Z
   CVE-2026-85944:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:16.488158356Z
+    checked_at: 2026-12-12T02:13:39.588495142Z
   CVE-2026-87697:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:16.713366822Z
+    checked_at: 2026-12-12T02:13:39.834970708Z
   CVE-2026-87703:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:17.025514137Z
+    checked_at: 2026-12-12T02:13:40.117569613Z
   CVE-2026-88108:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:17.251621532Z
+    checked_at: 2026-12-12T02:13:40.382985399Z
   CVE-2026-95967:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:17.461360508Z
+    checked_at: 2026-12-12T02:13:40.568984405Z
   CVE-2026-96170:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:17.675078974Z
+    checked_at: 2026-12-12T02:13:40.755447902Z
   CVE-2026-96221:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:17.88629563Z
+    checked_at: 2026-12-12T02:13:40.941160589Z
   CVE-2026-96225:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:18.095938146Z
+    checked_at: 2026-12-12T02:13:41.127294446Z
   CVE-2026-96229:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:18.295787592Z
+    checked_at: 2026-12-12T02:13:41.310853973Z
   CVE-2026-96231:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:18.515645508Z
+    checked_at: 2026-12-12T02:13:41.496904669Z
   CVE-2026-96232:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:18.756009793Z
+    checked_at: 2026-12-12T02:13:41.681516106Z
   CVE-2026-96235:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:18.962390659Z
+    checked_at: 2026-12-12T02:13:41.866246803Z
   CVE-2026-96237:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:51:19.180638545Z
+    source: cve_program
+    checked_at: 2026-12-12T02:13:42.05251008Z
   CVE-2026-96240:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:19.477240609Z
+    checked_at: 2026-12-12T02:13:42.240019486Z
   CVE-2026-97801:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:19.692689045Z
+    checked_at: 2026-12-12T02:13:42.425909433Z
   CVE-2026-100214:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:14.867360176Z
+    checked_at: 2026-12-12T02:09:25.79365978Z
   CVE-2026-102226:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:15.080829712Z
+    checked_at: 2026-12-12T02:09:25.978162306Z
   CVE-2026-102232:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:15.290772148Z
+    checked_at: 2026-12-12T02:09:26.164986913Z
   CVE-2026-103566:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:15.503619014Z
+    checked_at: 2026-12-12T02:09:26.349258709Z
   CVE-2026-105019:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:15.709499701Z
+    checked_at: 2026-12-12T02:09:26.535705406Z
   CVE-2026-105519:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T21:35:43.535149901Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:26.722185093Z
   CVE-2026-105550:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:15.912405747Z
+    checked_at: 2026-12-12T02:09:26.907387689Z
   CVE-2026-105555:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:16.117249853Z
+    checked_at: 2026-12-12T02:09:27.093563946Z
   CVE-2026-105576:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:16.327896339Z
+    checked_at: 2026-12-12T02:09:27.278341893Z
   CVE-2026-105727:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:16.537856235Z
+    checked_at: 2026-12-12T02:09:27.46299588Z
   CVE-2026-105730:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:16.744755201Z
+    checked_at: 2026-12-12T02:09:27.650195966Z
   CVE-2026-106473:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:16.951091497Z
+    checked_at: 2026-12-12T02:09:27.835580173Z
   CVE-2026-109453:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T21:48:19.368587195Z
+    checked_at: 2026-12-12T02:09:28.023586659Z
   CVE-2026-109458:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:17.155935584Z
+    checked_at: 2026-12-12T02:09:28.209221176Z
   CVE-2026-109470:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:17.36427106Z
+    checked_at: 2026-12-12T02:09:28.395127583Z
   CVE-2026-109480:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:17.570442956Z
+    checked_at: 2026-12-12T02:09:28.579925249Z
   CVE-2026-116709:
     status: verified
-    source: nvd
-    checked_at: 2026-12-11T12:20:43.516774805Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:28.764920276Z
   CVE-2026-116711:
     status: verified
-    source: nvd
-    checked_at: 2026-12-11T12:20:44.026016285Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:28.951632202Z
   CVE-2026-116713:
     status: verified
-    source: nvd
-    checked_at: 2026-12-11T12:20:44.267962641Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:29.138971299Z
   CVE-2026-118121:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:17.786409232Z
+    checked_at: 2026-12-12T02:09:29.325002086Z
   CVE-2026-118155:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:17.997514948Z
+    checked_at: 2026-12-12T02:09:29.511386742Z
   CVE-2026-118158:
     status: verified
-    source: nvd
-    checked_at: 2026-12-11T12:20:44.528265606Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:29.695277599Z
   CVE-2026-118281:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:18.205040324Z
+    checked_at: 2026-12-12T02:09:29.881350306Z
   CVE-2026-118284:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:18.407145751Z
+    checked_at: 2026-12-12T02:09:30.067666882Z
   CVE-2026-118738:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:18.619851287Z
+    checked_at: 2026-12-12T02:09:30.253105639Z
   CVE-2026-118743:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:18.832382813Z
+    checked_at: 2026-12-12T02:09:30.439673906Z
   CVE-2026-119915:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:19.037202579Z
+    checked_at: 2026-12-12T02:09:30.624757742Z
   CVE-2026-119926:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:19.239830165Z
+    checked_at: 2026-12-12T02:09:30.810401989Z
   CVE-2026-119973:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:19.453408271Z
+    checked_at: 2026-12-12T02:09:30.995716556Z
   CVE-2026-120781:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:19.661124297Z
+    checked_at: 2026-12-12T02:09:31.180736652Z
   CVE-2026-121666:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:19.875841823Z
+    checked_at: 2026-12-12T02:09:31.366262958Z
   CVE-2026-122184:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T21:35:43.793962527Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:31.551662455Z
   CVE-2026-122185:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:20.08364903Z
+    checked_at: 2026-12-12T02:09:31.737330472Z
   CVE-2026-122187:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:20.292969116Z
+    checked_at: 2026-12-12T02:09:31.921521279Z
   CVE-2026-122195:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:20.513337082Z
+    checked_at: 2026-12-12T02:09:32.105847475Z
   CVE-2026-122199:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:20.721207148Z
+    checked_at: 2026-12-12T02:09:32.290026832Z
   CVE-2026-122200:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:20.939488674Z
+    checked_at: 2026-12-12T02:09:32.477040609Z
   CVE-2026-122201:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:46:21.114246281Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:32.664427585Z
   CVE-2026-122202:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:21.401486145Z
+    checked_at: 2026-12-12T02:09:32.851976532Z
   CVE-2026-122203:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:21.609988061Z
+    checked_at: 2026-12-12T02:09:33.037974428Z
   CVE-2026-122205:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:21.825432697Z
+    checked_at: 2026-12-12T02:09:33.224497395Z
   CVE-2026-122206:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:22.035374693Z
+    checked_at: 2026-12-12T02:09:33.411348332Z
   CVE-2026-122207:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:22.23825287Z
+    checked_at: 2026-12-12T02:09:33.595268749Z
   CVE-2026-122208:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:22.440807336Z
+    checked_at: 2026-12-12T02:09:33.780996305Z
   CVE-2026-122209:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:22.641500402Z
+    checked_at: 2026-12-12T02:09:33.966555072Z
   CVE-2026-122212:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:22.841537489Z
+    checked_at: 2026-12-12T02:09:34.154080159Z
   CVE-2026-122213:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:23.053924435Z
+    checked_at: 2026-12-12T02:09:34.344354005Z
   CVE-2026-122214:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:23.264097641Z
+    checked_at: 2026-12-12T02:09:34.529231472Z
   CVE-2026-122215:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:23.466836788Z
+    checked_at: 2026-12-12T02:09:34.716177609Z
   CVE-2026-122216:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:23.680055624Z
+    checked_at: 2026-12-12T02:09:34.902666705Z
   CVE-2026-122217:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:23.883939021Z
+    checked_at: 2026-12-12T02:09:35.088331302Z
   CVE-2026-122218:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:24.098107296Z
+    checked_at: 2026-12-12T02:09:35.277203539Z
   CVE-2026-122219:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:24.318463872Z
+    checked_at: 2026-12-12T02:09:35.463772695Z
   CVE-2026-122272:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:24.534060778Z
+    checked_at: 2026-12-12T02:09:35.648314852Z
   CVE-2026-122273:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:24.746269895Z
+    checked_at: 2026-12-12T02:09:35.835538858Z
   CVE-2026-122275:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:24.958146451Z
+    checked_at: 2026-12-12T02:09:36.020354745Z
   CVE-2026-122277:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:25.161451907Z
+    checked_at: 2026-12-12T02:09:36.219947611Z
   CVE-2026-122278:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:25.390467392Z
+    checked_at: 2026-12-12T02:09:36.405261108Z
   CVE-2026-122280:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:25.599569688Z
+    checked_at: 2026-12-12T02:09:36.591509875Z
   CVE-2026-122281:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:25.804671065Z
+    checked_at: 2026-12-12T02:09:36.779082191Z
   CVE-2026-122283:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:26.007372001Z
+    checked_at: 2026-12-12T02:09:36.964458418Z
   CVE-2026-122284:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:46:26.207384287Z
+    source: nvd
+    checked_at: 2026-12-12T02:09:37.127019155Z
   CVE-2026-122285:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:26.410139753Z
+    checked_at: 2026-12-12T02:09:37.39850776Z
   CVE-2026-122287:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:26.616826369Z
+    checked_at: 2026-12-12T02:09:37.585301906Z
   CVE-2026-122289:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:26.829668685Z
+    checked_at: 2026-12-12T02:09:37.770751263Z
   CVE-2026-122293:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:27.031014172Z
+    checked_at: 2026-12-12T02:09:37.95706455Z
   CVE-2026-122294:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:27.234177428Z
+    checked_at: 2026-12-12T02:09:38.141215147Z
   CVE-2026-122295:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:27.448342924Z
+    checked_at: 2026-12-12T02:09:38.333493183Z
   CVE-2026-122478:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:27.650700831Z
+    checked_at: 2026-12-12T02:09:38.51912636Z
   CVE-2026-122479:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:27.872663117Z
+    checked_at: 2026-12-12T02:09:38.704103386Z
   CVE-2026-122480:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:28.077687883Z
+    checked_at: 2026-12-12T02:09:38.891974942Z
   CVE-2026-122481:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:28.290456589Z
+    checked_at: 2026-12-12T02:09:39.078558189Z
   CVE-2026-122487:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:28.558782704Z
+    checked_at: 2026-12-12T02:09:39.268162586Z
   CVE-2026-122488:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:28.76986899Z
+    checked_at: 2026-12-12T02:09:39.454758402Z
   CVE-2026-122490:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:28.970878177Z
+    checked_at: 2026-12-12T02:09:39.639684749Z
   CVE-2026-122492:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:29.175587443Z
+    checked_at: 2026-12-12T02:09:39.825479296Z
   CVE-2026-122497:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:29.390109109Z
+    checked_at: 2026-12-12T02:09:40.106871871Z
   CVE-2026-122499:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:29.595877035Z
+    checked_at: 2026-12-12T02:09:40.376865646Z
   CVE-2026-122505:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:29.809753082Z
+    checked_at: 2026-12-12T02:09:40.591642262Z
   CVE-2026-122506:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:30.018827088Z
+    checked_at: 2026-12-12T02:09:40.777562558Z
   CVE-2026-122507:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:30.219419344Z
+    checked_at: 2026-12-12T02:09:40.961770895Z
   CVE-2026-122508:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:30.42406397Z
+    checked_at: 2026-12-12T02:09:41.147232091Z
   CVE-2026-122510:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:30.627853586Z
+    checked_at: 2026-12-12T02:09:41.334028108Z
   CVE-2026-122511:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:30.834736993Z
+    checked_at: 2026-12-12T02:09:41.519270554Z
   CVE-2026-122512:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:31.041522259Z
+    checked_at: 2026-12-12T02:09:41.705188091Z
   CVE-2026-122513:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:46:31.217190225Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:41.891866807Z
   CVE-2026-122514:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:31.51452327Z
+    checked_at: 2026-12-12T02:09:42.077562224Z
   CVE-2026-122516:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:31.734026166Z
+    checked_at: 2026-12-12T02:09:42.263393761Z
   CVE-2026-122517:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:31.949801512Z
+    checked_at: 2026-12-12T02:09:42.448005248Z
   CVE-2026-122519:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:32.184232557Z
+    checked_at: 2026-12-12T02:09:42.632642105Z
   CVE-2026-122520:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:32.397627114Z
+    checked_at: 2026-12-12T02:09:42.817691021Z
   CVE-2026-122523:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:32.645766819Z
+    checked_at: 2026-12-12T02:09:43.003969508Z
   CVE-2026-122528:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:32.860846705Z
+    checked_at: 2026-12-12T02:09:43.189260424Z
   CVE-2026-122530:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:33.073440511Z
+    checked_at: 2026-12-12T02:09:43.373525151Z
   CVE-2026-122533:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:33.282111587Z
+    checked_at: 2026-12-12T02:09:43.559838968Z
   CVE-2026-122535:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:33.503645093Z
+    checked_at: 2026-12-12T02:09:43.743661254Z
   CVE-2026-122536:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:33.725027919Z
+    checked_at: 2026-12-12T02:09:43.930161961Z
   CVE-2026-122537:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:33.936542375Z
+    checked_at: 2026-12-12T02:09:44.115950607Z
   CVE-2026-122538:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:34.140709682Z
+    checked_at: 2026-12-12T02:09:44.301805464Z
   CVE-2026-122539:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:34.339969508Z
+    checked_at: 2026-12-12T02:09:44.488639911Z
   CVE-2026-122541:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:34.568744974Z
+    checked_at: 2026-12-12T02:09:44.674187497Z
   CVE-2026-122542:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:34.76994714Z
+    checked_at: 2026-12-12T02:09:44.858473274Z
   CVE-2026-122546:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:34.984636086Z
+    checked_at: 2026-12-12T02:09:45.045640061Z
   CVE-2026-122547:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:35.187795652Z
+    checked_at: 2026-12-12T02:09:45.234274557Z
   CVE-2026-122548:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:35.410224488Z
+    checked_at: 2026-12-12T02:09:45.421207194Z
   CVE-2026-122549:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:35.643673234Z
+    checked_at: 2026-12-12T02:09:45.60616538Z
   CVE-2026-122550:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:35.85433724Z
+    checked_at: 2026-12-12T02:09:45.792890557Z
   CVE-2026-122553:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:36.072991626Z
+    checked_at: 2026-12-12T02:09:45.978584154Z
   CVE-2026-122554:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:36.283488892Z
+    checked_at: 2026-12-12T02:09:46.163918171Z
   CVE-2026-122555:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:36.492669918Z
+    checked_at: 2026-12-12T02:09:46.353537747Z
   CVE-2026-122560:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:36.700196374Z
+    checked_at: 2026-12-12T02:09:46.539284754Z
   CVE-2026-122562:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:36.90568702Z
+    checked_at: 2026-12-12T02:09:46.725288351Z
   CVE-2026-122563:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:37.133850756Z
+    checked_at: 2026-12-12T02:09:46.915462757Z
   CVE-2026-122566:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:37.337169972Z
+    checked_at: 2026-12-12T02:09:47.100245413Z
   CVE-2026-122572:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:37.541531059Z
+    checked_at: 2026-12-12T02:09:47.28548131Z
   CVE-2026-122573:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:37.743658375Z
+    checked_at: 2026-12-12T02:09:47.472256697Z
   CVE-2026-122577:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:37.949993651Z
+    checked_at: 2026-12-12T02:09:47.659811354Z
   CVE-2026-122578:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:38.149513377Z
+    checked_at: 2026-12-12T02:09:47.84528701Z
   CVE-2026-122580:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:38.362064444Z
+    checked_at: 2026-12-12T02:09:48.030478296Z
   CVE-2026-122582:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:38.568302489Z
+    checked_at: 2026-12-12T02:09:48.217933803Z
   CVE-2026-122583:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:38.769687786Z
+    checked_at: 2026-12-12T02:09:48.40484554Z
   CVE-2026-122585:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:38.968965042Z
+    checked_at: 2026-12-12T02:09:48.590110937Z
   CVE-2026-122586:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:39.174867988Z
+    checked_at: 2026-12-12T02:09:48.775294863Z
   CVE-2026-122588:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:39.378260554Z
+    checked_at: 2026-12-12T02:09:48.96456215Z
   CVE-2026-122589:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:46:39.59272077Z
+    source: nvd
+    checked_at: 2026-12-12T02:09:49.097077467Z
   CVE-2026-122590:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:39.800444306Z
+    checked_at: 2026-12-12T02:09:49.370927863Z
   CVE-2026-122591:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:40.038135922Z
+    checked_at: 2026-12-12T02:09:49.556137829Z
   CVE-2026-122592:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:40.258356317Z
+    checked_at: 2026-12-12T02:09:49.742971876Z
   CVE-2026-122594:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:40.468878134Z
+    checked_at: 2026-12-12T02:09:49.928201272Z
   CVE-2026-122595:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:40.733148519Z
+    checked_at: 2026-12-12T02:09:50.113245079Z
   CVE-2026-122597:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:40.943107845Z
+    checked_at: 2026-12-12T02:09:50.299613435Z
   CVE-2026-122599:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:46:41.138488691Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:50.483850132Z
   CVE-2026-122600:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:41.456780405Z
+    checked_at: 2026-12-12T02:09:50.669354019Z
   CVE-2026-122612:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:41.669412051Z
+    checked_at: 2026-12-12T02:09:50.854954215Z
   CVE-2026-122613:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:41.883852538Z
+    checked_at: 2026-12-12T02:09:51.040039972Z
   CVE-2026-122614:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:42.29463918Z
+    checked_at: 2026-12-12T02:09:51.224294518Z
   CVE-2026-122615:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:42.586183105Z
+    checked_at: 2026-12-12T02:09:51.409127825Z
   CVE-2026-122616:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:42.892705769Z
+    checked_at: 2026-12-12T02:09:51.595268172Z
   CVE-2026-122617:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:43.132918635Z
+    checked_at: 2026-12-12T02:09:51.779323378Z
   CVE-2026-122618:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:43.338298201Z
+    checked_at: 2026-12-12T02:09:51.964558265Z
   CVE-2026-122619:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:43.547650407Z
+    checked_at: 2026-12-12T02:09:52.148245401Z
   CVE-2026-122620:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:43.758523503Z
+    checked_at: 2026-12-12T02:09:52.342117388Z
   CVE-2026-122622:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:43.974763849Z
+    checked_at: 2026-12-12T02:09:52.529221265Z
   CVE-2026-122625:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:44.185204055Z
+    checked_at: 2026-12-12T02:09:52.716528721Z
   CVE-2026-122626:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:44.394149451Z
+    checked_at: 2026-12-12T02:09:52.901722187Z
   CVE-2026-122628:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:44.601999157Z
+    checked_at: 2026-12-12T02:09:53.093879744Z
   CVE-2026-122630:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:44.804781573Z
+    checked_at: 2026-12-12T02:09:53.281367511Z
   CVE-2026-122632:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:45.017719219Z
+    checked_at: 2026-12-12T02:09:53.465637338Z
   CVE-2026-122633:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:45.226452585Z
+    checked_at: 2026-12-12T02:09:53.649838344Z
   CVE-2026-122634:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:45.433242782Z
+    checked_at: 2026-12-12T02:09:53.835441261Z
   CVE-2026-122635:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:45.639344958Z
+    checked_at: 2026-12-12T02:09:54.021471478Z
   CVE-2026-122636:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:45.852647614Z
+    checked_at: 2026-12-12T02:09:54.205994264Z
   CVE-2026-122637:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:46.05589456Z
+    checked_at: 2026-12-12T02:09:54.391497661Z
   CVE-2026-122638:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:46.261989986Z
+    checked_at: 2026-12-12T02:09:54.574700438Z
   CVE-2026-122642:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:46.512267611Z
+    checked_at: 2026-12-12T02:09:54.759054414Z
   CVE-2026-122643:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:47.10944417Z
+    checked_at: 2026-12-12T02:09:54.944129181Z
   CVE-2026-122645:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:47.321974116Z
+    checked_at: 2026-12-12T02:09:55.129200647Z
   CVE-2026-122649:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:47.526728073Z
+    checked_at: 2026-12-12T02:09:55.313633604Z
   CVE-2026-122658:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:47.739626779Z
+    checked_at: 2026-12-12T02:09:55.498976941Z
   CVE-2026-122677:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:47.944097626Z
+    checked_at: 2026-12-12T02:09:55.683752438Z
   CVE-2026-122682:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:48.145933292Z
+    checked_at: 2026-12-12T02:09:55.869421434Z
   CVE-2026-122683:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:48.356231458Z
+    checked_at: 2026-12-12T02:09:56.054540791Z
   CVE-2026-122684:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:48.571084974Z
+    checked_at: 2026-12-12T02:09:56.237267898Z
   CVE-2026-122687:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:48.76918896Z
+    checked_at: 2026-12-12T02:09:56.421961764Z
   CVE-2026-122688:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:48.970678286Z
+    checked_at: 2026-12-12T02:09:56.607229111Z
   CVE-2026-122689:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:49.176738163Z
+    checked_at: 2026-12-12T02:09:56.793574048Z
   CVE-2026-122690:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:49.386052999Z
+    checked_at: 2026-12-12T02:09:56.977253164Z
   CVE-2026-122691:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:49.589628324Z
+    checked_at: 2026-12-12T02:09:57.164447431Z
   CVE-2026-122694:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:49.793495451Z
+    checked_at: 2026-12-12T02:09:57.351678927Z
   CVE-2026-122696:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:50.002852147Z
+    checked_at: 2026-12-12T02:09:57.537246964Z
   CVE-2026-122704:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:50.206501034Z
+    checked_at: 2026-12-12T02:09:57.721769981Z
   CVE-2026-122705:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:50.41269406Z
+    checked_at: 2026-12-12T02:09:57.908540688Z
   CVE-2026-122706:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:50.619161276Z
+    checked_at: 2026-12-12T02:09:58.095853714Z
   CVE-2026-122709:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:50.823167512Z
+    checked_at: 2026-12-12T02:09:58.280522951Z
   CVE-2026-122711:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:51.030984378Z
+    checked_at: 2026-12-12T02:09:58.465899767Z
   CVE-2026-122713:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:46:51.221973065Z
+    source: cve_program
+    checked_at: 2026-12-12T02:09:58.650854684Z
   CVE-2026-122714:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:51.51352934Z
+    checked_at: 2026-12-12T02:09:58.836311651Z
   CVE-2026-122716:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:51.715353097Z
+    checked_at: 2026-12-12T02:09:59.020877227Z
   CVE-2026-122717:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:51.987352701Z
+    checked_at: 2026-12-12T02:09:59.206727214Z
   CVE-2026-122722:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:52.193323848Z
+    checked_at: 2026-12-12T02:09:59.389834201Z
   CVE-2026-122723:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:52.402464354Z
+    checked_at: 2026-12-12T02:09:59.575162777Z
   CVE-2026-122724:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:52.60473209Z
+    checked_at: 2026-12-12T02:09:59.761554574Z
   CVE-2026-122725:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:52.810983786Z
+    checked_at: 2026-12-12T02:09:59.94656164Z
   CVE-2026-122732:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:53.019129783Z
+    checked_at: 2026-12-12T02:10:00.130952257Z
   CVE-2026-122733:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:53.221795929Z
+    checked_at: 2026-12-12T02:10:00.316546053Z
   CVE-2026-122737:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:53.427734475Z
+    checked_at: 2026-12-12T02:10:00.50439685Z
   CVE-2026-122738:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:53.626756421Z
+    checked_at: 2026-12-12T02:10:00.688298626Z
   CVE-2026-122739:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:53.835848347Z
+    checked_at: 2026-12-12T02:10:00.874381573Z
   CVE-2026-122742:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:54.043653394Z
+    checked_at: 2026-12-12T02:10:01.06017274Z
   CVE-2026-122743:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:46:54.2440829Z
+    source: nvd
+    checked_at: 2026-12-12T02:10:01.186474868Z
   CVE-2026-122744:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:54.451002376Z
+    checked_at: 2026-12-12T02:10:01.455970892Z
   CVE-2026-122745:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:54.669755463Z
+    checked_at: 2026-12-12T02:10:01.642322579Z
   CVE-2026-122746:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:54.873240229Z
+    checked_at: 2026-12-12T02:10:01.829895066Z
   CVE-2026-122747:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:55.084272845Z
+    checked_at: 2026-12-12T02:10:02.014848473Z
   CVE-2026-122749:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:55.291988511Z
+    checked_at: 2026-12-12T02:10:02.201329449Z
   CVE-2026-122752:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:55.488848847Z
+    checked_at: 2026-12-12T02:10:02.386869546Z
   CVE-2026-122753:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:55.692191024Z
+    checked_at: 2026-12-12T02:10:02.572327652Z
   CVE-2026-122754:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:55.88967371Z
+    checked_at: 2026-12-12T02:10:02.758699469Z
   CVE-2026-122756:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:56.092851476Z
+    checked_at: 2026-12-12T02:10:02.944279286Z
   CVE-2026-122759:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:56.321608612Z
+    checked_at: 2026-12-12T02:10:03.130770942Z
   CVE-2026-122761:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:56.553333538Z
+    checked_at: 2026-12-12T02:10:03.317305629Z
   CVE-2026-122762:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:56.753448204Z
+    checked_at: 2026-12-12T02:10:03.503962296Z
   CVE-2026-122763:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:56.9608473Z
+    checked_at: 2026-12-12T02:10:03.689393862Z
   CVE-2026-122764:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:57.165075756Z
+    checked_at: 2026-12-12T02:10:03.874857749Z
   CVE-2026-122766:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:57.369244013Z
+    checked_at: 2026-12-12T02:10:04.059996436Z
   CVE-2026-122767:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:57.573646489Z
+    checked_at: 2026-12-12T02:10:04.245752892Z
   CVE-2026-122768:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:57.784114775Z
+    checked_at: 2026-12-12T02:10:04.434256579Z
   CVE-2026-122769:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:57.985588282Z
+    checked_at: 2026-12-12T02:10:04.620682006Z
   CVE-2026-122770:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:58.185337158Z
+    checked_at: 2026-12-12T02:10:04.805835372Z
   CVE-2026-122771:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:58.383063274Z
+    checked_at: 2026-12-12T02:10:04.991922519Z
   CVE-2026-122772:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:58.583371321Z
+    checked_at: 2026-12-12T02:10:05.177042986Z
   CVE-2026-122773:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:58.783115527Z
+    checked_at: 2026-12-12T02:10:05.363140112Z
   CVE-2026-122774:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:58.988122164Z
+    checked_at: 2026-12-12T02:10:05.571563509Z
   CVE-2026-122777:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:59.18589665Z
+    checked_at: 2026-12-12T02:10:05.757153785Z
   CVE-2026-122779:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:59.387260737Z
+    checked_at: 2026-12-12T02:10:05.944062982Z
   CVE-2026-122780:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:59.596013493Z
+    checked_at: 2026-12-12T02:10:06.130708988Z
   CVE-2026-122781:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:59.799901869Z
+    checked_at: 2026-12-12T02:10:06.317080465Z
   CVE-2026-122783:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:46:59.998228925Z
+    checked_at: 2026-12-12T02:10:06.502454612Z
   CVE-2026-122786:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:00.197858231Z
+    checked_at: 2026-12-12T02:10:06.687084268Z
   CVE-2026-122787:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:00.417100707Z
+    checked_at: 2026-12-12T02:10:06.872175155Z
   CVE-2026-122789:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:00.623871094Z
+    checked_at: 2026-12-12T02:10:07.059560162Z
   CVE-2026-122791:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:47:00.832929439Z
+    source: nvd
+    checked_at: 2026-12-12T02:10:07.228314049Z
   CVE-2026-122793:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:01.034052536Z
+    checked_at: 2026-12-12T02:10:07.506016494Z
   CVE-2026-122795:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:47:01.87034227Z
+    source: cve_program
+    checked_at: 2026-12-12T02:10:07.69236838Z
   CVE-2026-122798:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:02.185541374Z
+    checked_at: 2026-12-12T02:10:07.879246127Z
   CVE-2026-122800:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:02.457434569Z
+    checked_at: 2026-12-12T02:10:08.065462543Z
   CVE-2026-122801:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:02.662345846Z
+    checked_at: 2026-12-12T02:10:08.25070991Z
   CVE-2026-122802:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:02.865111982Z
+    checked_at: 2026-12-12T02:10:08.438535057Z
   CVE-2026-122804:
     status: verified
-    source: nvd
-    checked_at: 2026-12-11T12:20:44.734133732Z
+    source: cve_program
+    checked_at: 2026-12-12T02:10:08.623138874Z
   CVE-2026-122805:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:03.076347398Z
+    checked_at: 2026-12-12T02:10:08.80876832Z
   CVE-2026-122810:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:03.280714074Z
+    checked_at: 2026-12-12T02:10:08.997870827Z
   CVE-2026-122813:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:03.48299849Z
+    checked_at: 2026-12-12T02:10:09.182526704Z
   CVE-2026-122814:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:03.690364927Z
+    checked_at: 2026-12-12T02:10:09.36976546Z
   CVE-2026-122815:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:03.914366042Z
+    checked_at: 2026-12-12T02:10:09.554786707Z
   CVE-2026-122819:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:04.150999338Z
+    checked_at: 2026-12-12T02:10:09.742075023Z
   CVE-2026-122820:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:04.357370754Z
+    checked_at: 2026-12-12T02:10:09.92628009Z
   CVE-2026-122821:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:04.565313991Z
+    checked_at: 2026-12-12T02:10:10.111826217Z
   CVE-2026-122823:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:04.769383297Z
+    checked_at: 2026-12-12T02:10:10.297438004Z
   CVE-2026-122824:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:04.977164813Z
+    checked_at: 2026-12-12T02:10:10.4819832Z
   CVE-2026-122825:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:05.182011859Z
+    checked_at: 2026-12-12T02:10:10.667346847Z
   CVE-2026-122829:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:05.392985555Z
+    checked_at: 2026-12-12T02:10:10.853819633Z
   CVE-2026-122833:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:05.607032601Z
+    checked_at: 2026-12-12T02:10:11.03980522Z
   CVE-2026-122834:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:05.904026445Z
+    checked_at: 2026-12-12T02:10:11.226955206Z
   CVE-2026-122837:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:06.108779642Z
+    checked_at: 2026-12-12T02:10:11.414070793Z
   CVE-2026-122838:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:06.346962988Z
+    checked_at: 2026-12-12T02:10:11.60044218Z
   CVE-2026-122839:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:06.548746174Z
+    checked_at: 2026-12-12T02:10:11.785238737Z
   CVE-2026-122840:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:06.76092532Z
+    checked_at: 2026-12-12T02:10:11.969221963Z
   CVE-2026-122841:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:06.963354766Z
+    checked_at: 2026-12-12T02:10:12.15434861Z
   CVE-2026-122842:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:47:07.507944686Z
+    source: cve_program
+    checked_at: 2026-12-12T02:10:12.339086026Z
   CVE-2026-122843:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:07.79405282Z
+    checked_at: 2026-12-12T02:10:12.523497673Z
   CVE-2026-122845:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:08.015308897Z
+    checked_at: 2026-12-12T02:10:12.70966704Z
   CVE-2026-122846:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:08.228046773Z
+    checked_at: 2026-12-12T02:10:12.898938766Z
   CVE-2026-122848:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:08.441743799Z
+    checked_at: 2026-12-12T02:10:13.086268893Z
   CVE-2026-122849:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:47:08.652222265Z
+    source: nvd
+    checked_at: 2026-12-12T02:10:13.221726891Z
   CVE-2026-122851:
     status: verified
-    source: nvd
-    checked_at: 2026-12-11T16:33:21.530454651Z
+    source: cve_program
+    checked_at: 2026-12-12T02:10:13.492208766Z
   CVE-2026-122852:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:08.886477421Z
+    checked_at: 2026-12-12T02:10:13.676922762Z
   CVE-2026-122853:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:09.091907927Z
+    checked_at: 2026-12-12T02:10:13.862942789Z
   CVE-2026-122854:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:09.294135993Z
+    checked_at: 2026-12-12T02:10:14.049907146Z
   CVE-2026-122855:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:09.505535759Z
+    checked_at: 2026-12-12T02:10:14.237061332Z
   CVE-2026-122856:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:09.711460786Z
+    checked_at: 2026-12-12T02:10:14.424470689Z
   CVE-2026-122857:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:09.913724802Z
+    checked_at: 2026-12-12T02:10:14.609707985Z
   CVE-2026-122858:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:10.123272828Z
+    checked_at: 2026-12-12T02:10:14.795911122Z
   CVE-2026-122859:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:10.342862834Z
+    checked_at: 2026-12-12T02:10:14.981341489Z
   CVE-2026-122862:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:10.54734826Z
+    checked_at: 2026-12-12T02:10:15.166869435Z
   CVE-2026-122869:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:10.753618647Z
+    checked_at: 2026-12-12T02:10:15.353412672Z
   CVE-2026-122873:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:10.959403573Z
+    checked_at: 2026-12-12T02:10:15.537974669Z
   CVE-2026-122874:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:11.160408549Z
+    checked_at: 2026-12-12T02:10:15.723981475Z
   CVE-2026-122878:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:11.379461756Z
+    checked_at: 2026-12-12T02:10:15.908085282Z
   CVE-2026-122879:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:11.602002792Z
+    checked_at: 2026-12-12T02:10:16.093790748Z
   CVE-2026-122882:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:11.810130988Z
+    checked_at: 2026-12-12T02:10:16.279622695Z
   CVE-2026-122883:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:12.018423884Z
+    checked_at: 2026-12-12T02:10:16.468222551Z
   CVE-2026-122887:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:12.21978936Z
+    checked_at: 2026-12-12T02:10:16.652925638Z
   CVE-2026-122891:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:12.433502196Z
+    checked_at: 2026-12-12T02:10:16.839318934Z
   CVE-2026-122892:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:12.638735193Z
+    checked_at: 2026-12-12T02:10:17.025795201Z
   CVE-2026-122894:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:12.851632898Z
+    checked_at: 2026-12-12T02:10:17.212267958Z
   CVE-2026-122896:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:13.063984154Z
+    checked_at: 2026-12-12T02:10:17.397729324Z
   CVE-2026-122897:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:47:13.243851501Z
+    source: cve_program
+    checked_at: 2026-12-12T02:10:17.582085821Z
   CVE-2026-122898:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:13.543871785Z
+    checked_at: 2026-12-12T02:10:17.767020198Z
   CVE-2026-122899:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:13.746434732Z
+    checked_at: 2026-12-12T02:10:17.951990204Z
   CVE-2026-122901:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:13.948196948Z
+    checked_at: 2026-12-12T02:10:18.137667941Z
   CVE-2026-122902:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:14.154743054Z
+    checked_at: 2026-12-12T02:10:18.325111258Z
   CVE-2026-122903:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:14.36464657Z
+    checked_at: 2026-12-12T02:10:18.511299254Z
   CVE-2026-122904:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:14.570902866Z
+    checked_at: 2026-12-12T02:10:18.696644031Z
   CVE-2026-122905:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:14.776140612Z
+    checked_at: 2026-12-12T02:10:18.882765258Z
   CVE-2026-122906:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:14.982755639Z
+    checked_at: 2026-12-12T02:10:19.072550044Z
   CVE-2026-122907:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:47:15.198256965Z
+    source: nvd
+    checked_at: 2026-12-12T02:10:19.195765242Z
   CVE-2026-122908:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:15.407677121Z
+    checked_at: 2026-12-12T02:10:19.467341257Z
   CVE-2026-122910:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:15.619305617Z
+    checked_at: 2026-12-12T02:10:19.653464424Z
   CVE-2026-122912:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:15.830068553Z
+    checked_at: 2026-12-12T02:10:19.84046823Z
   CVE-2026-122915:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:16.04249209Z
+    checked_at: 2026-12-12T02:10:20.026759077Z
   CVE-2026-122916:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:16.247705406Z
+    checked_at: 2026-12-12T02:10:20.212676374Z
   CVE-2026-122917:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:16.455651492Z
+    checked_at: 2026-12-12T02:10:20.399043401Z
   CVE-2026-122920:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:16.661362748Z
+    checked_at: 2026-12-12T02:10:20.583984737Z
   CVE-2026-122926:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:16.866390735Z
+    checked_at: 2026-12-12T02:10:20.770050334Z
   CVE-2026-122929:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:17.07825562Z
+    checked_at: 2026-12-12T02:10:20.954208291Z
   CVE-2026-122931:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:17.283118547Z
+    checked_at: 2026-12-12T02:10:21.140396747Z
   CVE-2026-122936:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:17.501353563Z
+    checked_at: 2026-12-12T02:10:21.325746153Z
   CVE-2026-122937:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:17.713898449Z
+    checked_at: 2026-12-12T02:10:21.51147595Z
   CVE-2026-122940:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:17.943268485Z
+    checked_at: 2026-12-12T02:10:21.697260307Z
   CVE-2026-122941:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:18.147578341Z
+    checked_at: 2026-12-12T02:10:21.883501003Z
   CVE-2026-122942:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:18.364988027Z
+    checked_at: 2026-12-12T02:10:22.07013921Z
   CVE-2026-122943:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:18.571330003Z
+    checked_at: 2026-12-12T02:10:22.256006927Z
   CVE-2026-122945:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:18.774243Z
+    checked_at: 2026-12-12T02:10:22.448356663Z
   CVE-2026-122947:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:18.980412476Z
+    checked_at: 2026-12-12T02:10:22.63388486Z
   CVE-2026-122949:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:47:19.157759572Z
+    source: cve_program
+    checked_at: 2026-12-12T02:10:22.820529907Z
   CVE-2026-122951:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:19.443643657Z
+    checked_at: 2026-12-12T02:10:23.006701343Z
   CVE-2026-122952:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:19.666841423Z
+    checked_at: 2026-12-12T02:10:23.19500928Z
   CVE-2026-122953:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:19.883493319Z
+    checked_at: 2026-12-12T02:10:23.381428847Z
   CVE-2026-122960:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:20.105650175Z
+    checked_at: 2026-12-12T02:10:23.568738923Z
   CVE-2026-122965:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:20.313301741Z
+    checked_at: 2026-12-12T02:10:23.75428018Z
   CVE-2026-122967:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:20.514209288Z
+    checked_at: 2026-12-12T02:10:23.941227737Z
   CVE-2026-122968:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:20.725847784Z
+    checked_at: 2026-12-12T02:10:24.126061173Z
   CVE-2026-122969:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:20.92732781Z
+    checked_at: 2026-12-12T02:10:24.31285647Z
   CVE-2026-122970:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:21.139507857Z
+    checked_at: 2026-12-12T02:10:24.499351377Z
   CVE-2026-122972:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:21.372564592Z
+    checked_at: 2026-12-12T02:10:24.689812064Z
   CVE-2026-122973:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:21.593319708Z
+    checked_at: 2026-12-12T02:10:24.87517594Z
   CVE-2026-122975:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:21.805126104Z
+    checked_at: 2026-12-12T02:10:25.060916746Z
   CVE-2026-122978:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:47:22.00982445Z
+    source: nvd
+    checked_at: 2026-12-12T02:10:25.208854584Z
   CVE-2026-122981:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:22.224449486Z
+    checked_at: 2026-12-12T02:10:25.478819309Z
   CVE-2026-123397:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:22.435444652Z
+    checked_at: 2026-12-12T02:10:25.664677655Z
   CVE-2026-123399:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:22.638764589Z
+    checked_at: 2026-12-12T02:10:25.850459552Z
   CVE-2026-124080:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:22.860262215Z
+    checked_at: 2026-12-12T02:10:26.035897089Z
   CVE-2026-124081:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:23.078561071Z
+    checked_at: 2026-12-12T02:10:26.220269305Z
   CVE-2026-124082:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:23.279752647Z
+    checked_at: 2026-12-12T02:10:26.405871472Z
   CVE-2026-124083:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:23.488440964Z
+    checked_at: 2026-12-12T02:10:26.591141969Z
   CVE-2026-124084:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:23.688779551Z
+    checked_at: 2026-12-12T02:10:26.774749855Z
   CVE-2026-124085:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:23.890881346Z
+    checked_at: 2026-12-12T02:10:26.959163312Z
   CVE-2026-124086:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:24.092144492Z
+    checked_at: 2026-12-12T02:10:27.147762458Z
   CVE-2026-124087:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:24.293230649Z
+    checked_at: 2026-12-12T02:10:27.332971745Z
   CVE-2026-124088:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:24.502806155Z
+    checked_at: 2026-12-12T02:10:27.520408232Z
   CVE-2026-124089:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:24.703743881Z
+    checked_at: 2026-12-12T02:10:27.706158188Z
   CVE-2026-124090:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:24.908579308Z
+    checked_at: 2026-12-12T02:10:27.892161685Z
   CVE-2026-124092:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:25.113583714Z
+    checked_at: 2026-12-12T02:10:28.083565091Z
   CVE-2026-124095:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:47:25.31444936Z
+    source: cve_program
+    checked_at: 2026-12-12T02:10:28.270490808Z
   CVE-2026-124096:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:25.623434385Z
+    checked_at: 2026-12-12T02:10:28.454681595Z
   CVE-2026-124097:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:25.844026171Z
+    checked_at: 2026-12-12T02:10:28.638706141Z
   CVE-2026-124098:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:26.073297407Z
+    checked_at: 2026-12-12T02:10:28.823449238Z
   CVE-2026-124100:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:26.278890033Z
+    checked_at: 2026-12-12T02:10:29.009735165Z
   CVE-2026-124101:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:26.482305999Z
+    checked_at: 2026-12-12T02:10:29.196247852Z
   CVE-2026-124103:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:26.690316565Z
+    checked_at: 2026-12-12T02:10:29.383308348Z
   CVE-2026-124104:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:26.900317771Z
+    checked_at: 2026-12-12T02:10:29.571955735Z
   CVE-2026-124107:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:27.110934797Z
+    checked_at: 2026-12-12T02:10:29.756062612Z
   CVE-2026-124108:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:27.403737242Z
+    checked_at: 2026-12-12T02:10:29.940881549Z
   CVE-2026-124109:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:27.626536348Z
+    checked_at: 2026-12-12T02:10:30.126888155Z
   CVE-2026-124110:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:27.840136315Z
+    checked_at: 2026-12-12T02:10:30.314781172Z
   CVE-2026-124111:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:28.08220167Z
+    checked_at: 2026-12-12T02:10:30.499232229Z
   CVE-2026-124112:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:28.362830495Z
+    checked_at: 2026-12-12T02:10:30.684936745Z
   CVE-2026-124117:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:28.581727911Z
+    checked_at: 2026-12-12T02:10:30.868806073Z
   CVE-2026-124118:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:28.806075297Z
+    checked_at: 2026-12-12T02:10:31.055050779Z
   CVE-2026-124119:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:47:29.030732593Z
+    source: nvd
+    checked_at: 2026-12-12T02:10:31.196852307Z
   CVE-2026-124120:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:29.248892469Z
+    checked_at: 2026-12-12T02:10:31.467538442Z
   CVE-2026-124121:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:29.460214874Z
+    checked_at: 2026-12-12T02:10:31.651930228Z
   CVE-2026-124122:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:29.669803691Z
+    checked_at: 2026-12-12T02:10:31.837148885Z
   CVE-2026-124123:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:29.879944817Z
+    checked_at: 2026-12-12T02:10:32.020877872Z
   CVE-2026-124124:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:30.101126683Z
+    checked_at: 2026-12-12T02:10:32.209372869Z
   CVE-2026-124127:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:30.30752795Z
+    checked_at: 2026-12-12T02:10:32.394973865Z
   CVE-2026-124128:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:30.521923975Z
+    checked_at: 2026-12-12T02:10:32.580253512Z
   CVE-2026-124129:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:30.732629722Z
+    checked_at: 2026-12-12T02:10:32.766151518Z
   CVE-2026-124137:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:30.934427968Z
+    checked_at: 2026-12-12T02:10:32.950581515Z
   CVE-2026-124138:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:47:31.167001034Z
+    source: cve_program
+    checked_at: 2026-12-12T02:10:33.137545012Z
   CVE-2026-124139:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:31.463414449Z
+    checked_at: 2026-12-12T02:10:33.321553608Z
   CVE-2026-124140:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:31.672460445Z
+    checked_at: 2026-12-12T02:10:33.505865505Z
   CVE-2026-124143:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:31.885570171Z
+    checked_at: 2026-12-12T02:10:33.692926132Z
   CVE-2026-124150:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:32.086905558Z
+    checked_at: 2026-12-12T02:10:33.878162069Z
   CVE-2026-124154:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:32.293504094Z
+    checked_at: 2026-12-12T02:10:34.064359366Z
   CVE-2026-124157:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:32.50629295Z
+    checked_at: 2026-12-12T02:10:34.249833202Z
   CVE-2026-124160:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:32.708830756Z
+    checked_at: 2026-12-12T02:10:34.437205169Z
   CVE-2026-124161:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:32.924339793Z
+    checked_at: 2026-12-12T02:10:34.622832886Z
   CVE-2026-124162:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:33.141204909Z
+    checked_at: 2026-12-12T02:10:34.809885272Z
   CVE-2026-124167:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:33.346222815Z
+    checked_at: 2026-12-12T02:10:34.995519199Z
   CVE-2026-124169:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:33.552418951Z
+    checked_at: 2026-12-12T02:10:35.179940396Z
   CVE-2026-124180:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:33.754908968Z
+    checked_at: 2026-12-12T02:10:35.366092962Z
   CVE-2026-124186:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:33.962170554Z
+    checked_at: 2026-12-12T02:10:35.549369959Z
   CVE-2026-124189:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:34.18875067Z
+    checked_at: 2026-12-12T02:10:35.734975796Z
   CVE-2026-124193:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:34.411387746Z
+    checked_at: 2026-12-12T02:10:35.920884832Z
   CVE-2026-124197:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:34.611711383Z
+    checked_at: 2026-12-12T02:10:36.106657949Z
   CVE-2026-124199:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:34.822898669Z
+    checked_at: 2026-12-12T02:10:36.290721526Z
   CVE-2026-124201:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:35.036832865Z
+    checked_at: 2026-12-12T02:10:36.482277382Z
   CVE-2026-124202:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:35.255621601Z
+    checked_at: 2026-12-12T02:10:36.666735139Z
   CVE-2026-124203:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:35.466208497Z
+    checked_at: 2026-12-12T02:10:36.851789406Z
   CVE-2026-124204:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:35.679497603Z
+    checked_at: 2026-12-12T02:10:37.038616892Z
   CVE-2026-124208:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:47:35.897414919Z
+    source: nvd
+    checked_at: 2026-12-12T02:10:37.17621468Z
   CVE-2026-124232:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:36.108786756Z
+    checked_at: 2026-12-12T02:10:37.446663915Z
   CVE-2026-124234:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:36.315616712Z
+    checked_at: 2026-12-12T02:10:37.633209332Z
   CVE-2026-124235:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:36.544585598Z
+    checked_at: 2026-12-12T02:10:37.818875558Z
   CVE-2026-124236:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:36.775823643Z
+    checked_at: 2026-12-12T02:10:38.005056405Z
   CVE-2026-124237:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:36.98031166Z
+    checked_at: 2026-12-12T02:10:38.189888342Z
   CVE-2026-124238:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:47:37.158028617Z
+    source: cve_program
+    checked_at: 2026-12-12T02:10:38.376848048Z
   CVE-2026-124239:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:37.464412601Z
+    checked_at: 2026-12-12T02:10:38.573724775Z
   CVE-2026-124240:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:37.692764437Z
+    checked_at: 2026-12-12T02:10:38.759140822Z
   CVE-2026-124241:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:37.909317943Z
+    checked_at: 2026-12-12T02:10:38.942901578Z
   CVE-2026-124242:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:38.124727209Z
+    checked_at: 2026-12-12T02:10:39.126350885Z
   CVE-2026-124243:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:38.341613835Z
+    checked_at: 2026-12-12T02:10:39.311428012Z
   CVE-2026-124244:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:38.567504131Z
+    checked_at: 2026-12-12T02:10:39.497308298Z
   CVE-2026-124245:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:38.774590798Z
+    checked_at: 2026-12-12T02:10:40.059299818Z
   CVE-2026-124246:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:38.990559784Z
+    checked_at: 2026-12-12T02:10:40.380194912Z
   CVE-2026-124247:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:39.2038949Z
+    checked_at: 2026-12-12T02:10:40.567256629Z
   CVE-2026-125133:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:39.405917696Z
+    checked_at: 2026-12-12T02:10:40.752071085Z
   CVE-2026-125141:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:39.617902652Z
+    checked_at: 2026-12-12T02:10:40.938164782Z
   CVE-2026-125144:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:39.818707529Z
+    checked_at: 2026-12-12T02:10:41.124275769Z
   CVE-2026-125145:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:40.025547785Z
+    checked_at: 2026-12-12T02:10:41.310348375Z
   CVE-2026-125150:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:40.233737812Z
+    checked_at: 2026-12-12T02:10:41.497096992Z
   CVE-2026-125151:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:40.453395208Z
+    checked_at: 2026-12-12T02:10:41.684286239Z
   CVE-2026-125152:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:40.660203644Z
+    checked_at: 2026-12-12T02:10:41.869442075Z
   CVE-2026-125153:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:40.87586681Z
+    checked_at: 2026-12-12T02:10:42.054691222Z
   CVE-2026-125156:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:41.080807847Z
+    checked_at: 2026-12-12T02:10:42.240059749Z
   CVE-2026-125158:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:41.282796433Z
+    checked_at: 2026-12-12T02:10:42.424510806Z
   CVE-2026-125458:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:41.490236369Z
+    checked_at: 2026-12-12T02:10:42.609869032Z
   CVE-2026-125459:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:41.692257675Z
+    checked_at: 2026-12-12T02:10:42.794698989Z
   CVE-2026-125462:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:41.894187612Z
+    checked_at: 2026-12-12T02:10:42.980376785Z
   CVE-2026-125464:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:47:42.318281174Z
+    source: nvd
+    checked_at: 2026-12-12T02:10:43.102475043Z
   CVE-2026-125465:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:42.613330538Z
+    checked_at: 2026-12-12T02:10:43.372789228Z
   CVE-2026-125467:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:42.934450082Z
+    checked_at: 2026-12-12T02:10:43.558163245Z
   CVE-2026-125471:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:43.182072298Z
+    checked_at: 2026-12-12T02:10:43.741786272Z
   CVE-2026-125473:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:47:43.359966275Z
+    source: cve_program
+    checked_at: 2026-12-12T02:10:43.928670849Z
   CVE-2026-125475:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:43.65684433Z
+    checked_at: 2026-12-12T02:10:44.115501356Z
   CVE-2026-125478:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:43.863785846Z
+    checked_at: 2026-12-12T02:10:44.301328192Z
   CVE-2026-125480:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:44.079759132Z
+    checked_at: 2026-12-12T02:10:44.488544469Z
   CVE-2026-125481:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:44.284433988Z
+    checked_at: 2026-12-12T02:10:44.675676605Z
   CVE-2026-125483:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:44.600426722Z
+    checked_at: 2026-12-12T02:10:44.861721191Z
   CVE-2026-125484:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:44.847624568Z
+    checked_at: 2026-12-12T02:10:45.049440119Z
   CVE-2026-125486:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:45.053280034Z
+    checked_at: 2026-12-12T02:10:45.234988915Z
   CVE-2026-125488:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:45.26294479Z
+    checked_at: 2026-12-12T02:10:45.420065562Z
   CVE-2026-125490:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:45.474441297Z
+    checked_at: 2026-12-12T02:10:45.607798209Z
   CVE-2026-125492:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:45.692676853Z
+    checked_at: 2026-12-12T02:10:45.794036275Z
   CVE-2026-125494:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:45.898117039Z
+    checked_at: 2026-12-12T02:10:45.980215252Z
   CVE-2026-125495:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:46.107562006Z
+    checked_at: 2026-12-12T02:10:46.165881499Z
   CVE-2026-125497:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:46.338699981Z
+    checked_at: 2026-12-12T02:10:46.359441096Z
   CVE-2026-125498:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:46.550812367Z
+    checked_at: 2026-12-12T02:10:46.547717582Z
   CVE-2026-125499:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:46.749672974Z
+    checked_at: 2026-12-12T02:10:46.732356399Z
   CVE-2026-125501:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:46.97448639Z
+    checked_at: 2026-12-12T02:10:46.917823705Z
   CVE-2026-125502:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:47.187729647Z
+    checked_at: 2026-12-12T02:10:47.102740342Z
   CVE-2026-125505:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:47.403297693Z
+    checked_at: 2026-12-12T02:10:47.289278628Z
   CVE-2026-125509:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:47.619952269Z
+    checked_at: 2026-12-12T02:10:47.477073675Z
   CVE-2026-125511:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:47.835533594Z
+    checked_at: 2026-12-12T02:10:47.662782242Z
   CVE-2026-125513:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:48.037884451Z
+    checked_at: 2026-12-12T02:10:47.848969979Z
   CVE-2026-125516:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:48.251253117Z
+    checked_at: 2026-12-12T02:10:48.035949545Z
   CVE-2026-125517:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:48.455587013Z
+    checked_at: 2026-12-12T02:10:48.222223392Z
   CVE-2026-125519:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:48.662724449Z
+    checked_at: 2026-12-12T02:10:48.406557199Z
   CVE-2026-125524:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:48.868053166Z
+    checked_at: 2026-12-12T02:10:48.590929246Z
   CVE-2026-125526:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:49.072807892Z
+    checked_at: 2026-12-12T02:10:48.782450362Z
   CVE-2026-125527:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:47:49.255293509Z
+    source: cve_program
+    checked_at: 2026-12-12T02:10:48.969892499Z
   CVE-2026-125528:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:47:49.554928143Z
+    source: nvd
+    checked_at: 2026-12-12T02:10:49.103620677Z
   CVE-2026-125529:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:49.75918582Z
+    checked_at: 2026-12-12T02:10:49.372426842Z
   CVE-2026-125530:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:49.970563466Z
+    checked_at: 2026-12-12T02:10:49.557523008Z
   CVE-2026-125532:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:50.177544812Z
+    checked_at: 2026-12-12T02:10:49.746998435Z
   CVE-2026-125534:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:50.390257949Z
+    checked_at: 2026-12-12T02:10:49.932180562Z
   CVE-2026-125537:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:50.608117074Z
+    checked_at: 2026-12-12T02:10:50.118493289Z
   CVE-2026-125539:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:50.809801381Z
+    checked_at: 2026-12-12T02:10:50.304202955Z
   CVE-2026-125540:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:51.010988327Z
+    checked_at: 2026-12-12T02:10:50.488910162Z
   CVE-2026-125541:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:51.220419503Z
+    checked_at: 2026-12-12T02:10:50.673876259Z
   CVE-2026-125543:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:51.43050616Z
+    checked_at: 2026-12-12T02:10:50.862234936Z
   CVE-2026-125546:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:51.637951246Z
+    checked_at: 2026-12-12T02:10:51.047754782Z
   CVE-2026-125547:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:51.844120023Z
+    checked_at: 2026-12-12T02:10:51.234294079Z
   CVE-2026-125548:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:52.046591299Z
+    checked_at: 2026-12-12T02:10:51.418456336Z
   CVE-2026-125550:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:52.250193295Z
+    checked_at: 2026-12-12T02:10:51.604409763Z
   CVE-2026-125553:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:52.464926411Z
+    checked_at: 2026-12-12T02:10:51.789945829Z
   CVE-2026-125554:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:52.676464817Z
+    checked_at: 2026-12-12T02:10:51.976076905Z
   CVE-2026-125555:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:52.879669234Z
+    checked_at: 2026-12-12T02:10:52.161396282Z
   CVE-2026-125557:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:53.09370614Z
+    checked_at: 2026-12-12T02:10:52.348532329Z
   CVE-2026-125558:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:53.318389516Z
+    checked_at: 2026-12-12T02:10:52.532563055Z
   CVE-2026-125561:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:53.529465073Z
+    checked_at: 2026-12-12T02:10:52.718149882Z
   CVE-2026-125562:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:53.742817818Z
+    checked_at: 2026-12-12T02:10:52.903693528Z
   CVE-2026-125567:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:53.946664945Z
+    checked_at: 2026-12-12T02:10:53.088254945Z
   CVE-2026-125568:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:54.156608631Z
+    checked_at: 2026-12-12T02:10:53.274442612Z
   CVE-2026-125570:
     status: verified
-    source: nvd
-    checked_at: 2026-12-11T16:33:21.768288646Z
+    source: cve_program
+    checked_at: 2026-12-12T02:10:53.459569338Z
   CVE-2026-125575:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:54.366525738Z
+    checked_at: 2026-12-12T02:10:53.645559335Z
   CVE-2026-125576:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:54.595052963Z
+    checked_at: 2026-12-12T02:10:53.830849631Z
   CVE-2026-125577:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:54.7957159Z
+    checked_at: 2026-12-12T02:10:54.016943948Z
   CVE-2026-125579:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:55.004761086Z
+    checked_at: 2026-12-12T02:10:54.203787615Z
   CVE-2026-125580:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:47:55.174066573Z
+    source: cve_program
+    checked_at: 2026-12-12T02:10:54.390198701Z
   CVE-2026-125581:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:55.465346947Z
+    checked_at: 2026-12-12T02:10:54.575581548Z
   CVE-2026-125583:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:55.669926503Z
+    checked_at: 2026-12-12T02:10:54.761583455Z
   CVE-2026-125586:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:55.87599175Z
+    checked_at: 2026-12-12T02:10:54.947028361Z
   CVE-2026-125587:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:47:56.082378395Z
+    source: nvd
+    checked_at: 2026-12-12T02:10:55.077936349Z
   CVE-2026-125590:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:56.292840331Z
+    checked_at: 2026-12-12T02:10:55.349316574Z
   CVE-2026-125593:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:56.493437838Z
+    checked_at: 2026-12-12T02:10:55.535132331Z
   CVE-2026-125594:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:56.695179534Z
+    checked_at: 2026-12-12T02:10:55.721046517Z
   CVE-2026-125595:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:56.89854006Z
+    checked_at: 2026-12-12T02:10:55.906723024Z
   CVE-2026-125596:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:57.101953656Z
+    checked_at: 2026-12-12T02:10:56.09208071Z
   CVE-2026-125597:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:57.299800663Z
+    checked_at: 2026-12-12T02:10:56.279133457Z
   CVE-2026-125599:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:57.50918285Z
+    checked_at: 2026-12-12T02:10:56.464367864Z
   CVE-2026-125600:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:57.716352736Z
+    checked_at: 2026-12-12T02:10:56.650232251Z
   CVE-2026-125601:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:57.923742632Z
+    checked_at: 2026-12-12T02:10:56.837347937Z
   CVE-2026-125602:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:58.130872069Z
+    checked_at: 2026-12-12T02:10:57.022836533Z
   CVE-2026-125604:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:58.349192635Z
+    checked_at: 2026-12-12T02:10:57.20841612Z
   CVE-2026-125605:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:58.578038211Z
+    checked_at: 2026-12-12T02:10:57.392987746Z
   CVE-2026-125608:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:58.800302847Z
+    checked_at: 2026-12-12T02:10:57.579404563Z
   CVE-2026-125609:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:59.003929653Z
+    checked_at: 2026-12-12T02:10:57.76404581Z
   CVE-2026-125610:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:59.218165429Z
+    checked_at: 2026-12-12T02:10:57.948563766Z
   CVE-2026-125611:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:59.436832795Z
+    checked_at: 2026-12-12T02:10:58.135913773Z
   CVE-2026-126507:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:59.652426731Z
+    checked_at: 2026-12-12T02:10:58.321387429Z
   CVE-2026-126509:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:47:59.859289608Z
+    checked_at: 2026-12-12T02:10:58.505571846Z
   CVE-2026-126511:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:00.067684574Z
+    checked_at: 2026-12-12T02:10:58.691061933Z
   CVE-2026-126512:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:00.3061336Z
+    checked_at: 2026-12-12T02:10:58.874807619Z
   CVE-2026-126513:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:00.524507696Z
+    checked_at: 2026-12-12T02:10:59.060253576Z
   CVE-2026-126514:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:00.741568502Z
+    checked_at: 2026-12-12T02:10:59.247174973Z
   CVE-2026-126515:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:00.955913179Z
+    checked_at: 2026-12-12T02:10:59.433178779Z
   CVE-2026-126516:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:48:01.145897645Z
+    source: cve_program
+    checked_at: 2026-12-12T02:10:59.616881436Z
   CVE-2026-126517:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:01.44185855Z
+    checked_at: 2026-12-12T02:10:59.800746593Z
   CVE-2026-126520:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:01.644175976Z
+    checked_at: 2026-12-12T02:10:59.985940269Z
   CVE-2026-126521:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:01.860571872Z
+    checked_at: 2026-12-12T02:11:00.171714536Z
   CVE-2026-126522:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:02.05946294Z
+    checked_at: 2026-12-12T02:11:00.358797263Z
   CVE-2026-126523:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:02.270504495Z
+    checked_at: 2026-12-12T02:11:00.5433464Z
   CVE-2026-126524:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:02.470350711Z
+    checked_at: 2026-12-12T02:11:00.728061666Z
   CVE-2026-126527:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:02.677867057Z
+    checked_at: 2026-12-12T02:11:00.912882533Z
   CVE-2026-126528:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:02.881567333Z
+    checked_at: 2026-12-12T02:11:01.098810109Z
   CVE-2026-126529:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:48:03.08882618Z
+    source: nvd
+    checked_at: 2026-12-12T02:11:01.224390847Z
   CVE-2026-126530:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:03.294314256Z
+    checked_at: 2026-12-12T02:11:01.495654402Z
   CVE-2026-126531:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:03.497395333Z
+    checked_at: 2026-12-12T02:11:01.681261749Z
   CVE-2026-126532:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:03.728909769Z
+    checked_at: 2026-12-12T02:11:01.867673416Z
   CVE-2026-127931:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:03.931464335Z
+    checked_at: 2026-12-12T02:11:02.052002623Z
   CVE-2026-127936:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:04.135909011Z
+    checked_at: 2026-12-12T02:11:02.237688989Z
   CVE-2026-127939:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:04.365933897Z
+    checked_at: 2026-12-12T02:11:02.423490386Z
   CVE-2026-127942:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:04.577707814Z
+    checked_at: 2026-12-12T02:11:02.610936813Z
   CVE-2026-127945:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:04.799035409Z
+    checked_at: 2026-12-12T02:11:02.796755519Z
   CVE-2026-127949:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:05.006371755Z
+    checked_at: 2026-12-12T02:11:02.982438426Z
   CVE-2026-127950:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:05.211217012Z
+    checked_at: 2026-12-12T02:11:03.168684363Z
   CVE-2026-127951:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:05.417300338Z
+    checked_at: 2026-12-12T02:11:03.35407877Z
   CVE-2026-127952:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:05.635660534Z
+    checked_at: 2026-12-12T02:11:03.539327946Z
   CVE-2026-127953:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:05.85230539Z
+    checked_at: 2026-12-12T02:11:03.724742963Z
   CVE-2026-127954:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:06.058173566Z
+    checked_at: 2026-12-12T02:11:03.91003058Z
   CVE-2026-127956:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:06.258817383Z
+    checked_at: 2026-12-12T02:11:04.098416716Z
   CVE-2026-127961:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:06.479044699Z
+    checked_at: 2026-12-12T02:11:04.282608733Z
   CVE-2026-127962:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:06.695204455Z
+    checked_at: 2026-12-12T02:11:04.469364129Z
   CVE-2026-127963:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:06.894299271Z
+    checked_at: 2026-12-12T02:11:04.655046366Z
   CVE-2026-127964:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:07.104914717Z
+    checked_at: 2026-12-12T02:11:04.841496372Z
   CVE-2026-127966:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:48:07.272157885Z
+    source: cve_program
+    checked_at: 2026-12-12T02:11:05.027409129Z
   CVE-2026-127967:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:07.565933999Z
+    checked_at: 2026-12-12T02:11:05.213499316Z
   CVE-2026-127968:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:07.766235336Z
+    checked_at: 2026-12-12T02:11:05.399709513Z
   CVE-2026-127969:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:07.969564492Z
+    checked_at: 2026-12-12T02:11:05.58480867Z
   CVE-2026-127971:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:08.171800998Z
+    checked_at: 2026-12-12T02:11:05.770489486Z
   CVE-2026-127972:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:08.383404314Z
+    checked_at: 2026-12-12T02:11:05.956064473Z
   CVE-2026-127973:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:08.590458481Z
+    checked_at: 2026-12-12T02:11:06.141552389Z
   CVE-2026-127976:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:08.797180917Z
+    checked_at: 2026-12-12T02:11:06.325980426Z
   CVE-2026-127980:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:09.002873393Z
+    checked_at: 2026-12-12T02:11:06.513854203Z
   CVE-2026-127983:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:09.233494379Z
+    checked_at: 2026-12-12T02:11:06.699659339Z
   CVE-2026-127984:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:09.445563165Z
+    checked_at: 2026-12-12T02:11:06.885450266Z
   CVE-2026-127986:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:09.652243961Z
+    checked_at: 2026-12-12T02:11:07.071687043Z
   CVE-2026-127989:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:48:09.856898868Z
+    source: nvd
+    checked_at: 2026-12-12T02:11:07.21567357Z
   CVE-2026-127990:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:10.124041023Z
+    checked_at: 2026-12-12T02:11:07.487672396Z
   CVE-2026-127991:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:10.339042099Z
+    checked_at: 2026-12-12T02:11:07.674534592Z
   CVE-2026-127992:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:10.563429585Z
+    checked_at: 2026-12-12T02:11:07.860920389Z
   CVE-2026-127993:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:10.763925662Z
+    checked_at: 2026-12-12T02:11:08.050202096Z
   CVE-2026-127994:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:10.965505838Z
+    checked_at: 2026-12-12T02:11:08.234930002Z
   CVE-2026-127997:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:11.168585684Z
+    checked_at: 2026-12-12T02:11:08.419584799Z
   CVE-2026-128000:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:11.40109609Z
+    checked_at: 2026-12-12T02:11:08.606648256Z
   CVE-2026-128002:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:11.612619866Z
+    checked_at: 2026-12-12T02:11:08.792896762Z
   CVE-2026-128005:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:11.832421712Z
+    checked_at: 2026-12-12T02:11:08.978626449Z
   CVE-2026-128007:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:12.037184639Z
+    checked_at: 2026-12-12T02:11:09.163164036Z
   CVE-2026-128008:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:12.256579015Z
+    checked_at: 2026-12-12T02:11:09.351099213Z
   CVE-2026-128142:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:12.464255581Z
+    checked_at: 2026-12-12T02:11:09.537287629Z
   CVE-2026-128145:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:12.676276777Z
+    checked_at: 2026-12-12T02:11:09.723347696Z
   CVE-2026-128149:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:12.877159914Z
+    checked_at: 2026-12-12T02:11:09.908344633Z
   CVE-2026-128150:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:13.0969642Z
+    checked_at: 2026-12-12T02:11:10.09466559Z
   CVE-2026-128151:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:48:13.367143095Z
+    source: cve_program
+    checked_at: 2026-12-12T02:11:10.281059736Z
   CVE-2026-128153:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:13.662339239Z
+    checked_at: 2026-12-12T02:11:10.465182623Z
   CVE-2026-128155:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:14.081042422Z
+    checked_at: 2026-12-12T02:11:10.64954481Z
   CVE-2026-128157:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:14.281689467Z
+    checked_at: 2026-12-12T02:11:10.833736786Z
   CVE-2026-128158:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:14.485662114Z
+    checked_at: 2026-12-12T02:11:11.018961954Z
   CVE-2026-128160:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:14.688068751Z
+    checked_at: 2026-12-12T02:11:11.2038176Z
   CVE-2026-128163:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:14.899129306Z
+    checked_at: 2026-12-12T02:11:11.391682056Z
   CVE-2026-128164:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:15.100024703Z
+    checked_at: 2026-12-12T02:11:11.579833713Z
   CVE-2026-128167:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:15.314544849Z
+    checked_at: 2026-12-12T02:11:11.76609179Z
   CVE-2026-128168:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:15.516878825Z
+    checked_at: 2026-12-12T02:11:11.952027827Z
   CVE-2026-128170:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:15.723944082Z
+    checked_at: 2026-12-12T02:11:12.138839174Z
   CVE-2026-128171:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:15.928273909Z
+    checked_at: 2026-12-12T02:11:12.32456325Z
   CVE-2026-128173:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:16.135478265Z
+    checked_at: 2026-12-12T02:11:12.511882527Z
   CVE-2026-128174:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:16.343075141Z
+    checked_at: 2026-12-12T02:11:12.696368623Z
   CVE-2026-128175:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:16.557172438Z
+    checked_at: 2026-12-12T02:11:12.88637035Z
   CVE-2026-128177:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:16.758059694Z
+    checked_at: 2026-12-12T02:11:13.078268877Z
   CVE-2026-128179:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:48:16.96296287Z
+    source: nvd
+    checked_at: 2026-12-12T02:11:13.231550414Z
   CVE-2026-128180:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:17.163235996Z
+    checked_at: 2026-12-12T02:11:13.504908039Z
   CVE-2026-128183:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:17.384518692Z
+    checked_at: 2026-12-12T02:11:13.689307886Z
   CVE-2026-128184:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:17.629869558Z
+    checked_at: 2026-12-12T02:11:13.874957172Z
   CVE-2026-128185:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:17.836513994Z
+    checked_at: 2026-12-12T02:11:14.060263299Z
   CVE-2026-128188:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:18.045134011Z
+    checked_at: 2026-12-12T02:11:14.246112806Z
   CVE-2026-128191:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:18.258964047Z
+    checked_at: 2026-12-12T02:11:14.432293283Z
   CVE-2026-128192:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:18.473511203Z
+    checked_at: 2026-12-12T02:11:14.619490279Z
   CVE-2026-128243:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:18.681480209Z
+    checked_at: 2026-12-12T02:11:14.806181526Z
   CVE-2026-128247:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:18.887451425Z
+    checked_at: 2026-12-12T02:11:15.003946642Z
   CVE-2026-128248:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:19.089924091Z
+    checked_at: 2026-12-12T02:11:15.191223899Z
   CVE-2026-128252:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:48:19.257467828Z
+    source: cve_program
+    checked_at: 2026-12-12T02:11:15.377067695Z
   CVE-2026-128253:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:19.564627272Z
+    checked_at: 2026-12-12T02:11:15.563774582Z
   CVE-2026-128254:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:19.769252449Z
+    checked_at: 2026-12-12T02:11:15.750063849Z
   CVE-2026-128255:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:19.973497295Z
+    checked_at: 2026-12-12T02:11:15.937220965Z
   CVE-2026-128256:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:20.183200231Z
+    checked_at: 2026-12-12T02:11:16.123276422Z
   CVE-2026-128258:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:20.393380937Z
+    checked_at: 2026-12-12T02:11:16.308124279Z
   CVE-2026-128260:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:20.601952023Z
+    checked_at: 2026-12-12T02:11:16.498062505Z
   CVE-2026-128267:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:20.816537189Z
+    checked_at: 2026-12-12T02:11:16.682591612Z
   CVE-2026-128268:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:21.024031645Z
+    checked_at: 2026-12-12T02:11:16.869351718Z
   CVE-2026-128271:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:21.228732121Z
+    checked_at: 2026-12-12T02:11:17.057747165Z
   CVE-2026-128272:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:21.435263137Z
+    checked_at: 2026-12-12T02:11:17.243793902Z
   CVE-2026-128276:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:21.640833433Z
+    checked_at: 2026-12-12T02:11:17.429130288Z
   CVE-2026-128279:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:21.85854994Z
+    checked_at: 2026-12-12T02:11:17.613775425Z
   CVE-2026-128280:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:22.060930276Z
+    checked_at: 2026-12-12T02:11:17.800875152Z
   CVE-2026-128282:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:22.265219722Z
+    checked_at: 2026-12-12T02:11:17.986160138Z
   CVE-2026-128283:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:22.596464027Z
+    checked_at: 2026-12-12T02:11:18.171659075Z
   CVE-2026-128284:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:22.799246803Z
+    checked_at: 2026-12-12T02:11:18.365590252Z
   CVE-2026-128287:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:23.00656455Z
+    checked_at: 2026-12-12T02:11:18.552296808Z
   CVE-2026-128288:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:23.215536546Z
+    checked_at: 2026-12-12T02:11:18.738396675Z
   CVE-2026-128289:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:23.425084472Z
+    checked_at: 2026-12-12T02:11:18.922152212Z
   CVE-2026-128290:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:23.639333508Z
+    checked_at: 2026-12-12T02:11:19.108259508Z
   CVE-2026-128291:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:48:23.840178464Z
+    source: nvd
+    checked_at: 2026-12-12T02:11:19.273226435Z
   CVE-2026-128292:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:24.048680861Z
+    checked_at: 2026-12-12T02:11:19.54724195Z
   CVE-2026-128293:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:24.281692946Z
+    checked_at: 2026-12-12T02:11:19.733636707Z
   CVE-2026-128295:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:24.491165522Z
+    checked_at: 2026-12-12T02:11:19.918688174Z
   CVE-2026-128298:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:24.710389388Z
+    checked_at: 2026-12-12T02:11:20.104430711Z
   CVE-2026-128303:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:24.919787005Z
+    checked_at: 2026-12-12T02:11:20.288683557Z
   CVE-2026-128304:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:25.132026561Z
+    checked_at: 2026-12-12T02:11:20.473501424Z
   CVE-2026-128305:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:48:25.305325587Z
+    source: cve_program
+    checked_at: 2026-12-12T02:11:20.660147331Z
   CVE-2026-128306:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:25.594417052Z
+    checked_at: 2026-12-12T02:11:20.846355207Z
   CVE-2026-128307:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:25.806381078Z
+    checked_at: 2026-12-12T02:11:21.029780494Z
   CVE-2026-128309:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:26.018188965Z
+    checked_at: 2026-12-12T02:11:21.21547154Z
   CVE-2026-128311:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:26.229015001Z
+    checked_at: 2026-12-12T02:11:21.399979647Z
   CVE-2026-128314:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:26.438723767Z
+    checked_at: 2026-12-12T02:11:21.584380004Z
   CVE-2026-128315:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:26.646862353Z
+    checked_at: 2026-12-12T02:11:21.770519541Z
   CVE-2026-128316:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:26.854655739Z
+    checked_at: 2026-12-12T02:11:21.954283857Z
   CVE-2026-128317:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:27.063550355Z
+    checked_at: 2026-12-12T02:11:22.143958764Z
   CVE-2026-128318:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:27.283492371Z
+    checked_at: 2026-12-12T02:11:22.332987581Z
   CVE-2026-128319:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:27.496079738Z
+    checked_at: 2026-12-12T02:11:22.516897077Z
   CVE-2026-129191:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:27.719122204Z
+    checked_at: 2026-12-12T02:11:22.702648994Z
   CVE-2026-129193:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:27.95017867Z
+    checked_at: 2026-12-12T02:11:22.888877371Z
   CVE-2026-129194:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:28.155395236Z
+    checked_at: 2026-12-12T02:11:23.076090688Z
   CVE-2026-129195:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:28.372056103Z
+    checked_at: 2026-12-12T02:11:23.261278484Z
   CVE-2026-129196:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:28.579023129Z
+    checked_at: 2026-12-12T02:11:23.447528311Z
   CVE-2026-129197:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:28.782420835Z
+    checked_at: 2026-12-12T02:11:23.634546978Z
   CVE-2026-129198:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:28.993586701Z
+    checked_at: 2026-12-12T02:11:23.819435934Z
   CVE-2026-129199:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:29.200316767Z
+    checked_at: 2026-12-12T02:11:24.006362381Z
   CVE-2026-129200:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:29.410196314Z
+    checked_at: 2026-12-12T02:11:24.191351567Z
   CVE-2026-129201:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:29.62326059Z
+    checked_at: 2026-12-12T02:11:24.376497544Z
   CVE-2026-129202:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:29.822957936Z
+    checked_at: 2026-12-12T02:11:24.561627081Z
   CVE-2026-129203:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:30.023907092Z
+    checked_at: 2026-12-12T02:11:24.746039598Z
   CVE-2026-129204:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:30.235069118Z
+    checked_at: 2026-12-12T02:11:24.931316384Z
   CVE-2026-129205:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:30.450203775Z
+    checked_at: 2026-12-12T02:11:25.117841451Z
   CVE-2026-129206:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:48:30.650997281Z
+    source: nvd
+    checked_at: 2026-12-12T02:11:25.242191709Z
   CVE-2026-129207:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:30.852337437Z
+    checked_at: 2026-12-12T02:11:25.512210634Z
   CVE-2026-129208:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:31.056542593Z
+    checked_at: 2026-12-12T02:11:25.696008591Z
   CVE-2026-129209:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:48:31.287431858Z
+    source: cve_program
+    checked_at: 2026-12-12T02:11:25.882401778Z
   CVE-2026-129210:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:31.577177473Z
+    checked_at: 2026-12-12T02:11:26.066402005Z
   CVE-2026-129211:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:31.799818919Z
+    checked_at: 2026-12-12T02:11:26.252740731Z
   CVE-2026-129212:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:32.010219525Z
+    checked_at: 2026-12-12T02:11:26.439317388Z
   CVE-2026-129213:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:32.244255501Z
+    checked_at: 2026-12-12T02:11:26.624166814Z
   CVE-2026-129214:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:48:32.445183248Z
+    source: cve_program
+    checked_at: 2026-12-12T02:11:26.808266401Z
   CVE-2026-129215:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:32.736098052Z
+    checked_at: 2026-12-12T02:11:26.995392777Z
   CVE-2026-129216:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:32.957167939Z
+    checked_at: 2026-12-12T02:11:27.180751904Z
   CVE-2026-130095:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:33.176291744Z
+    checked_at: 2026-12-12T02:11:27.368751131Z
   CVE-2026-130096:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:33.39267154Z
+    checked_at: 2026-12-12T02:11:27.552772117Z
   CVE-2026-130097:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:33.633098096Z
+    checked_at: 2026-12-12T02:11:27.738463254Z
   CVE-2026-130098:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:33.841893272Z
+    checked_at: 2026-12-12T02:11:27.92286802Z
   CVE-2026-130099:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:34.057781508Z
+    checked_at: 2026-12-12T02:11:28.109094837Z
   CVE-2026-130100:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:34.260930755Z
+    checked_at: 2026-12-12T02:11:28.292975244Z
   CVE-2026-130101:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:34.480665431Z
+    checked_at: 2026-12-12T02:11:28.477988181Z
   CVE-2026-130102:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:34.685981827Z
+    checked_at: 2026-12-12T02:11:28.663425467Z
   CVE-2026-130103:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:34.904330093Z
+    checked_at: 2026-12-12T02:11:28.849680844Z
   CVE-2026-130104:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:35.11716728Z
+    checked_at: 2026-12-12T02:11:29.035114781Z
   CVE-2026-130105:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:35.334229717Z
+    checked_at: 2026-12-12T02:11:29.220045717Z
   CVE-2026-130106:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:35.564253012Z
+    checked_at: 2026-12-12T02:11:29.408741644Z
   CVE-2026-130107:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:35.768229418Z
+    checked_at: 2026-12-12T02:11:29.594844341Z
   CVE-2026-130108:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:35.975361625Z
+    checked_at: 2026-12-12T02:11:29.779477018Z
   CVE-2026-130109:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:36.17773647Z
+    checked_at: 2026-12-12T02:11:29.964000554Z
   CVE-2026-130110:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:36.389753617Z
+    checked_at: 2026-12-12T02:11:30.150386251Z
   CVE-2026-130111:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:36.608501763Z
+    checked_at: 2026-12-12T02:11:30.338786377Z
   CVE-2026-130112:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:36.823451829Z
+    checked_at: 2026-12-12T02:11:30.523334204Z
   CVE-2026-130113:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:37.043220975Z
+    checked_at: 2026-12-12T02:11:30.708177421Z
   CVE-2026-130114:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:37.269038901Z
+    checked_at: 2026-12-12T02:11:30.893761247Z
   CVE-2026-130115:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:48:37.483859056Z
+    source: nvd
+    checked_at: 2026-12-12T02:11:31.020641525Z
   CVE-2026-130116:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:48:37.711161342Z
+    source: nvd
+    checked_at: 2026-12-12T02:11:31.245289231Z
   CVE-2026-130117:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:48:37.957684257Z
+    source: nvd
+    checked_at: 2026-12-12T02:11:31.484791477Z
   CVE-2026-130118:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:48:38.166757284Z
+    source: nvd
+    checked_at: 2026-12-12T02:11:31.702940893Z
   CVE-2026-130119:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:48:38.40498514Z
+    source: cve_program
+    checked_at: 2026-12-12T02:11:31.972880918Z
   CVE-2026-130120:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:38.707532214Z
+    checked_at: 2026-12-12T02:11:32.159121795Z
   CVE-2026-130122:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:38.91682699Z
+    checked_at: 2026-12-12T02:11:32.346333012Z
   CVE-2026-130123:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:39.134362476Z
+    checked_at: 2026-12-12T02:11:32.530858818Z
   CVE-2026-130124:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:39.338918652Z
+    checked_at: 2026-12-12T02:11:32.716550795Z
   CVE-2026-130125:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:39.569010318Z
+    checked_at: 2026-12-12T02:11:32.902897072Z
   CVE-2026-130126:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:39.776783734Z
+    checked_at: 2026-12-12T02:11:33.087503989Z
   CVE-2026-130127:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:39.98639516Z
+    checked_at: 2026-12-12T02:11:33.276783925Z
   CVE-2026-130128:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:48:40.166557187Z
+    source: cve_program
+    checked_at: 2026-12-12T02:11:33.460965582Z
   CVE-2026-130129:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:40.476905882Z
+    checked_at: 2026-12-12T02:11:33.647424259Z
   CVE-2026-130130:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:40.679990718Z
+    checked_at: 2026-12-12T02:11:33.834045675Z
   CVE-2026-130131:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:40.890648944Z
+    checked_at: 2026-12-12T02:11:34.019340452Z
   CVE-2026-130132:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:48:41.06645934Z
+    source: cve_program
+    checked_at: 2026-12-12T02:11:34.206687008Z
   CVE-2026-130133:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:41.364514565Z
+    checked_at: 2026-12-12T02:11:34.390897885Z
   CVE-2026-130134:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:41.577904171Z
+    checked_at: 2026-12-12T02:11:34.576022692Z
   CVE-2026-130135:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:48:41.801677237Z
+    source: nvd
+    checked_at: 2026-12-12T02:11:34.757507809Z
   CVE-2026-130136:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:42.073359263Z
+    checked_at: 2026-12-12T02:11:35.037387224Z
   CVE-2026-130137:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:42.278883009Z
+    checked_at: 2026-12-12T02:11:35.224129811Z
   CVE-2026-130138:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:42.675022922Z
+    checked_at: 2026-12-12T02:11:35.409772607Z
   CVE-2026-130139:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:42.952171687Z
+    checked_at: 2026-12-12T02:11:35.596016544Z
   CVE-2026-130140:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:43.160161424Z
+    checked_at: 2026-12-12T02:11:35.781506791Z
   CVE-2026-130141:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:43.38019167Z
+    checked_at: 2026-12-12T02:11:35.969934048Z
   CVE-2026-130142:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:43.598211386Z
+    checked_at: 2026-12-12T02:11:36.155747814Z
   CVE-2026-130143:
     status: verified
-    source: nvd
-    checked_at: 2026-12-11T12:20:44.980174557Z
+    source: cve_program
+    checked_at: 2026-12-12T02:11:36.348182141Z
   CVE-2026-130144:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:43.811777442Z
+    checked_at: 2026-12-12T02:11:36.533822967Z
   CVE-2026-130145:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:48:44.031803158Z
+    source: nvd
+    checked_at: 2026-12-12T02:11:36.667817865Z
   CVE-2026-130146:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:44.232258954Z
+    checked_at: 2026-12-12T02:11:36.939422321Z
   CVE-2026-130147:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:44.45742527Z
+    checked_at: 2026-12-12T02:11:37.125266817Z
   CVE-2026-130180:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:48:44.656782707Z
+    source: nvd
+    checked_at: 2026-12-12T02:11:37.278106034Z
   CVE-2026-130181:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:44.977543051Z
+    checked_at: 2026-12-12T02:11:37.552629689Z
   CVE-2026-130182:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:45.188565607Z
+    checked_at: 2026-12-12T02:11:37.738380456Z
   CVE-2026-130183:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:45.389546364Z
+    checked_at: 2026-12-12T02:11:37.923050862Z
   CVE-2026-130184:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:45.735617628Z
+    checked_at: 2026-12-12T02:11:38.11023283Z
   CVE-2026-130185:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:45.939915714Z
+    checked_at: 2026-12-12T02:11:38.297243706Z
   CVE-2026-130186:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:46.1525559Z
+    checked_at: 2026-12-12T02:11:38.484062393Z
   CVE-2026-130187:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:46.357283296Z
+    checked_at: 2026-12-12T02:11:38.66958371Z
   CVE-2026-130188:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:46.565013843Z
+    checked_at: 2026-12-12T02:11:38.868734846Z
   CVE-2026-130189:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:46.767773469Z
+    checked_at: 2026-12-12T02:11:39.055226083Z
   CVE-2026-130190:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:46.969843145Z
+    checked_at: 2026-12-12T02:11:39.24128101Z
   CVE-2026-130191:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:47.172681491Z
+    checked_at: 2026-12-12T02:11:39.426255286Z
   CVE-2026-130192:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:47.374687778Z
+    checked_at: 2026-12-12T02:11:39.611364053Z
   CVE-2026-130193:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:47.588840544Z
+    checked_at: 2026-12-12T02:11:39.902106278Z
   CVE-2026-130194:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:47.80690463Z
+    checked_at: 2026-12-12T02:11:40.276070891Z
   CVE-2026-130195:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:48.016809826Z
+    checked_at: 2026-12-12T02:11:40.506487187Z
   CVE-2026-130196:
     status: verified
-    source: nvd
-    checked_at: 2026-12-11T16:33:21.988657932Z
+    source: cve_program
+    checked_at: 2026-12-12T02:11:40.692054673Z
   CVE-2026-130197:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:48.221889823Z
+    checked_at: 2026-12-12T02:11:40.87728136Z
   CVE-2026-130198:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:48.434065489Z
+    checked_at: 2026-12-12T02:11:41.063453297Z
   CVE-2026-130199:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:48.649414995Z
+    checked_at: 2026-12-12T02:11:41.249724634Z
   CVE-2026-130200:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:48.871689421Z
+    checked_at: 2026-12-12T02:11:41.435810681Z
   CVE-2026-130201:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:49.074259867Z
+    checked_at: 2026-12-12T02:11:41.621965548Z
   CVE-2026-130202:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:49.278037724Z
+    checked_at: 2026-12-12T02:11:41.806119604Z
   CVE-2026-130203:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:49.49396135Z
+    checked_at: 2026-12-12T02:11:41.992494561Z
   CVE-2026-130204:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:49.699362776Z
+    checked_at: 2026-12-12T02:11:42.178807887Z
   CVE-2026-130205:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:49.899137343Z
+    checked_at: 2026-12-12T02:11:42.367266524Z
   CVE-2026-130207:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:50.10230225Z
+    checked_at: 2026-12-12T02:11:42.553730481Z
   CVE-2026-130208:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:50.311316595Z
+    checked_at: 2026-12-12T02:11:42.862521146Z
   CVE-2026-130209:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:50.508813002Z
+    checked_at: 2026-12-12T02:11:43.048971662Z
   CVE-2026-130210:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:48:50.711859108Z
+    source: nvd
+    checked_at: 2026-12-12T02:11:43.18431257Z
   CVE-2026-130211:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:50.916986464Z
+    checked_at: 2026-12-12T02:11:43.455916955Z
   CVE-2026-130212:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:51.11894667Z
+    checked_at: 2026-12-12T02:11:43.640339722Z
   CVE-2026-130213:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:51.325808567Z
+    checked_at: 2026-12-12T02:11:43.830423488Z
   CVE-2026-130214:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:51.532931963Z
+    checked_at: 2026-12-12T02:11:44.015733715Z
   CVE-2026-130215:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:51.740716229Z
+    checked_at: 2026-12-12T02:11:44.201619971Z
   CVE-2026-130216:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:51.952267115Z
+    checked_at: 2026-12-12T02:11:44.388366378Z
   CVE-2026-130217:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:48:52.155300732Z
+    source: nvd
+    checked_at: 2026-12-12T02:11:44.546424175Z
   CVE-2026-130218:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:52.356495017Z
+    checked_at: 2026-12-12T02:11:44.81617499Z
   CVE-2026-130219:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:52.559691964Z
+    checked_at: 2026-12-12T02:11:44.999589677Z
   CVE-2026-130220:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:52.76862941Z
+    checked_at: 2026-12-12T02:11:45.186129653Z
   CVE-2026-130221:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:52.967414357Z
+    checked_at: 2026-12-12T02:11:45.37327936Z
   CVE-2026-130222:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:53.208745842Z
+    checked_at: 2026-12-12T02:11:45.559388407Z
   CVE-2026-130223:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:53.416368289Z
+    checked_at: 2026-12-12T02:11:45.745430194Z
   CVE-2026-130224:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:53.619635525Z
+    checked_at: 2026-12-12T02:11:45.93545927Z
   CVE-2026-130225:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:53.824483182Z
+    checked_at: 2026-12-12T02:11:46.121228857Z
   CVE-2026-130226:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:54.021410318Z
+    checked_at: 2026-12-12T02:11:46.309802023Z
   CVE-2026-130227:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:54.221561744Z
+    checked_at: 2026-12-12T02:11:46.49783858Z
   CVE-2026-130228:
     status: verified
-    source: nvd
-    checked_at: 2026-12-11T12:20:45.274944402Z
+    source: cve_program
+    checked_at: 2026-12-12T02:11:46.682703517Z
   CVE-2026-130229:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:54.427258401Z
+    checked_at: 2026-12-12T02:11:46.869544783Z
   CVE-2026-130230:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:54.629516548Z
+    checked_at: 2026-12-12T02:11:47.05668595Z
   CVE-2026-130231:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:54.828354973Z
+    checked_at: 2026-12-12T02:11:47.242690177Z
   CVE-2026-130232:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:55.02528349Z
+    checked_at: 2026-12-12T02:11:47.429565043Z
   CVE-2026-130237:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:55.230873957Z
+    checked_at: 2026-12-12T02:11:47.61475789Z
   CVE-2026-130238:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:55.432417743Z
+    checked_at: 2026-12-12T02:11:47.802393217Z
   CVE-2026-130239:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:55.669726548Z
+    checked_at: 2026-12-12T02:11:47.989361353Z
   CVE-2026-130240:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:55.872482255Z
+    checked_at: 2026-12-12T02:11:48.175222809Z
   CVE-2026-130241:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:56.078256381Z
+    checked_at: 2026-12-12T02:11:48.362060586Z
   CVE-2026-130242:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:56.274108027Z
+    checked_at: 2026-12-12T02:11:48.549221903Z
   CVE-2026-130243:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:56.482107433Z
+    checked_at: 2026-12-12T02:11:48.737343149Z
   CVE-2026-130244:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:56.68525314Z
+    checked_at: 2026-12-12T02:11:48.922686536Z
   CVE-2026-130245:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:56.894738216Z
+    checked_at: 2026-12-12T02:11:49.108740433Z
   CVE-2026-130246:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:57.091497012Z
+    checked_at: 2026-12-12T02:11:49.296500479Z
   CVE-2026-130247:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:57.300069009Z
+    checked_at: 2026-12-12T02:11:49.483976046Z
   CVE-2026-130248:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:57.507093445Z
+    checked_at: 2026-12-12T02:11:49.668208263Z
   CVE-2026-130249:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:57.708954931Z
+    checked_at: 2026-12-12T02:11:49.854221039Z
   CVE-2026-130250:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:57.915040627Z
+    checked_at: 2026-12-12T02:11:50.039789786Z
   CVE-2026-130251:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:58.119798084Z
+    checked_at: 2026-12-12T02:11:50.225001803Z
   CVE-2026-130252:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:58.31996273Z
+    checked_at: 2026-12-12T02:11:50.41213851Z
   CVE-2026-130253:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:58.534857716Z
+    checked_at: 2026-12-12T02:11:50.609330736Z
   CVE-2026-130254:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:58.740488253Z
+    checked_at: 2026-12-12T02:11:50.794279723Z
   CVE-2026-130255:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:58.951770359Z
+    checked_at: 2026-12-12T02:11:50.978710989Z
   CVE-2026-130256:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:59.153525455Z
+    checked_at: 2026-12-12T02:11:51.165298926Z
   CVE-2026-130257:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:59.359193122Z
+    checked_at: 2026-12-12T02:11:51.351801103Z
   CVE-2026-130258:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:59.564249088Z
+    checked_at: 2026-12-12T02:11:51.53476435Z
   CVE-2026-130259:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:48:59.793095504Z
+    checked_at: 2026-12-12T02:11:51.724186816Z
   CVE-2026-130260:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:00.00641782Z
+    checked_at: 2026-12-12T02:11:51.912125123Z
   CVE-2026-130261:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:00.204941496Z
+    checked_at: 2026-12-12T02:11:52.097043329Z
   CVE-2026-130262:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:00.408621423Z
+    checked_at: 2026-12-12T02:11:52.286046446Z
   CVE-2026-130264:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:00.608913129Z
+    checked_at: 2026-12-12T02:11:52.470219713Z
   CVE-2026-130265:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:00.821291396Z
+    checked_at: 2026-12-12T02:11:52.656095209Z
   CVE-2026-130266:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:01.027495762Z
+    checked_at: 2026-12-12T02:11:52.842212915Z
   CVE-2026-130267:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:49:01.65870126Z
+    source: cve_program
+    checked_at: 2026-12-12T02:11:53.030212092Z
   CVE-2026-130268:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:01.948730995Z
+    checked_at: 2026-12-12T02:11:53.217432969Z
   CVE-2026-130269:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:02.154446801Z
+    checked_at: 2026-12-12T02:11:53.401766036Z
   CVE-2026-130270:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:02.363117957Z
+    checked_at: 2026-12-12T02:11:53.586613212Z
   CVE-2026-130271:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:02.576822773Z
+    checked_at: 2026-12-12T02:11:53.772768829Z
   CVE-2026-130272:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:02.79166296Z
+    checked_at: 2026-12-12T02:11:53.959002086Z
   CVE-2026-130273:
     status: verified
-    source: nvd
-    checked_at: 2026-12-11T12:20:45.484274388Z
+    source: cve_program
+    checked_at: 2026-12-12T02:11:54.147041222Z
   CVE-2026-130274:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:03.016728405Z
+    checked_at: 2026-12-12T02:11:54.332785359Z
   CVE-2026-130275:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:03.217415282Z
+    checked_at: 2026-12-12T02:11:54.518077785Z
   CVE-2026-130276:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:03.422445888Z
+    checked_at: 2026-12-12T02:11:54.702533082Z
   CVE-2026-130277:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:03.632457894Z
+    checked_at: 2026-12-12T02:11:54.898029079Z
   CVE-2026-130278:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:03.838502411Z
+    checked_at: 2026-12-12T02:11:55.140081485Z
   CVE-2026-130279:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:49:04.042015447Z
+    source: nvd
+    checked_at: 2026-12-12T02:11:55.274231292Z
   CVE-2026-130280:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:04.247861253Z
+    checked_at: 2026-12-12T02:11:55.556573387Z
   CVE-2026-130281:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:04.46928351Z
+    checked_at: 2026-12-12T02:11:55.742831524Z
   CVE-2026-130282:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:04.679268106Z
+    checked_at: 2026-12-12T02:11:55.928725661Z
   CVE-2026-130283:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:04.891322602Z
+    checked_at: 2026-12-12T02:11:56.113069708Z
   CVE-2026-130284:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:05.116263628Z
+    checked_at: 2026-12-12T02:11:56.299659724Z
   CVE-2026-130285:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:05.354820534Z
+    checked_at: 2026-12-12T02:11:56.484282121Z
   CVE-2026-130286:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:05.5625865Z
+    checked_at: 2026-12-12T02:11:56.670064718Z
   CVE-2026-130287:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:05.779057646Z
+    checked_at: 2026-12-12T02:11:56.855588174Z
   CVE-2026-130288:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:06.005524951Z
+    checked_at: 2026-12-12T02:11:57.12448456Z
   CVE-2026-130289:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:06.223121788Z
+    checked_at: 2026-12-12T02:11:57.310395996Z
   CVE-2026-130291:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:06.507850782Z
+    checked_at: 2026-12-12T02:11:57.496758663Z
   CVE-2026-130292:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:06.727200959Z
+    checked_at: 2026-12-12T02:11:57.68395356Z
   CVE-2026-130293:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:06.944713726Z
+    checked_at: 2026-12-12T02:11:57.867362246Z
   CVE-2026-130294:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:49:07.933492208Z
+    source: cve_program
+    checked_at: 2026-12-12T02:11:58.052217553Z
   CVE-2026-130295:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:08.218638043Z
+    checked_at: 2026-12-12T02:11:58.23582313Z
   CVE-2026-130296:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:08.442336699Z
+    checked_at: 2026-12-12T02:11:58.419718357Z
   CVE-2026-130297:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:08.845092322Z
+    checked_at: 2026-12-12T02:11:58.604703813Z
   CVE-2026-130298:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:09.048121827Z
+    checked_at: 2026-12-12T02:11:58.78984082Z
   CVE-2026-130314:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:09.252747804Z
+    checked_at: 2026-12-12T02:11:58.975245137Z
   CVE-2026-130316:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:09.470531949Z
+    checked_at: 2026-12-12T02:11:59.160885103Z
   CVE-2026-131659:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:09.697904765Z
+    checked_at: 2026-12-12T02:11:59.34870893Z
   CVE-2026-131660:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:09.92896282Z
+    checked_at: 2026-12-12T02:11:59.532125746Z
   CVE-2026-131661:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:10.148763396Z
+    checked_at: 2026-12-12T02:11:59.717228853Z
   CVE-2026-131662:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:10.355232372Z
+    checked_at: 2026-12-12T02:11:59.90617123Z
   CVE-2026-131664:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:10.573729909Z
+    checked_at: 2026-12-12T02:12:00.092543066Z
   CVE-2026-131669:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:10.774082775Z
+    checked_at: 2026-12-12T02:12:00.281933703Z
   CVE-2026-131670:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:11.015229451Z
+    checked_at: 2026-12-12T02:12:00.46716985Z
   CVE-2026-131672:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:11.223961517Z
+    checked_at: 2026-12-12T02:12:00.652157276Z
   CVE-2026-131673:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:11.429923554Z
+    checked_at: 2026-12-12T02:12:00.837483623Z
   CVE-2026-131674:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:11.661653121Z
+    checked_at: 2026-12-12T02:12:01.02183254Z
   CVE-2026-131675:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:49:11.868932387Z
+    source: nvd
+    checked_at: 2026-12-12T02:12:01.164155087Z
   CVE-2026-131676:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:12.087853183Z
+    checked_at: 2026-12-12T02:12:01.435434522Z
   CVE-2026-131677:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:12.30149463Z
+    checked_at: 2026-12-12T02:12:01.621739969Z
   CVE-2026-131679:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:12.518951916Z
+    checked_at: 2026-12-12T02:12:01.807355306Z
   CVE-2026-131681:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:12.750879932Z
+    checked_at: 2026-12-12T02:12:01.993900292Z
   CVE-2026-131682:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:12.958647819Z
+    checked_at: 2026-12-12T02:12:02.181376419Z
   CVE-2026-131683:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:49:13.186206024Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:02.367571736Z
   CVE-2026-132563:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:13.474628869Z
+    checked_at: 2026-12-12T02:12:02.553437082Z
   CVE-2026-132564:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:13.680736326Z
+    checked_at: 2026-12-12T02:12:02.741240829Z
   CVE-2026-132565:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:13.896554423Z
+    checked_at: 2026-12-12T02:12:02.927096376Z
   CVE-2026-132566:
     status: verified
-    source: nvd
-    checked_at: 2026-12-11T16:33:22.224196088Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:03.113592042Z
   CVE-2026-132567:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:14.112545769Z
+    checked_at: 2026-12-12T02:12:03.299520689Z
   CVE-2026-132569:
     status: verified
-    source: nvd
-    checked_at: 2026-12-11T16:33:22.446696363Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:03.484826056Z
   CVE-2026-132570:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:14.342404704Z
+    checked_at: 2026-12-12T02:12:03.670804772Z
   CVE-2026-132571:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:14.554719921Z
+    checked_at: 2026-12-12T02:12:03.853865039Z
   CVE-2026-132572:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:14.758457167Z
+    checked_at: 2026-12-12T02:12:04.039938986Z
   CVE-2026-132573:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:14.969051413Z
+    checked_at: 2026-12-12T02:12:04.225396512Z
   CVE-2026-132575:
     status: verified
-    source: nvd
-    checked_at: 2026-12-11T16:33:22.683063079Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:04.411298889Z
   CVE-2026-132576:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:15.170072319Z
+    checked_at: 2026-12-12T02:12:04.595811586Z
   CVE-2026-132577:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:15.380681336Z
+    checked_at: 2026-12-12T02:12:04.785008922Z
   CVE-2026-132578:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:15.583225722Z
+    checked_at: 2026-12-12T02:12:04.969161809Z
   CVE-2026-132583:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:15.793059339Z
+    checked_at: 2026-12-12T02:12:05.156173786Z
   CVE-2026-132584:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:16.015837235Z
+    checked_at: 2026-12-12T02:12:05.341205992Z
   CVE-2026-132585:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:16.223535191Z
+    checked_at: 2026-12-12T02:12:05.529498249Z
   CVE-2026-132586:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:16.429070177Z
+    checked_at: 2026-12-12T02:12:05.714116226Z
   CVE-2026-132587:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:16.635801503Z
+    checked_at: 2026-12-12T02:12:05.900125383Z
   CVE-2026-133277:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:16.917373088Z
+    checked_at: 2026-12-12T02:12:06.08624865Z
   CVE-2026-133278:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:17.127474045Z
+    checked_at: 2026-12-12T02:12:06.270504617Z
   CVE-2026-133279:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:17.348921881Z
+    checked_at: 2026-12-12T02:12:06.456943994Z
   CVE-2026-133280:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:17.572537457Z
+    checked_at: 2026-12-12T02:12:06.64316661Z
   CVE-2026-133283:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:17.787444203Z
+    checked_at: 2026-12-12T02:12:06.828491686Z
   CVE-2026-133284:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:17.998092719Z
+    checked_at: 2026-12-12T02:12:07.013963833Z
   CVE-2026-133285:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:49:18.212544566Z
+    source: nvd
+    checked_at: 2026-12-12T02:12:07.222577619Z
   CVE-2026-133286:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:18.468093621Z
+    checked_at: 2026-12-12T02:12:07.494043174Z
   CVE-2026-133287:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:18.670855647Z
+    checked_at: 2026-12-12T02:12:07.679823651Z
   CVE-2026-133288:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:18.877131344Z
+    checked_at: 2026-12-12T02:12:07.864455108Z
   CVE-2026-133289:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:19.08775972Z
+    checked_at: 2026-12-12T02:12:08.050999395Z
   CVE-2026-133290:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:49:19.265709726Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:08.236524522Z
   CVE-2026-133291:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:19.673845759Z
+    checked_at: 2026-12-12T02:12:08.420791918Z
   CVE-2026-133292:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:19.899186815Z
+    checked_at: 2026-12-12T02:12:08.605314975Z
   CVE-2026-133293:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:20.104124711Z
+    checked_at: 2026-12-12T02:12:08.789797692Z
   CVE-2026-133295:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:20.319338468Z
+    checked_at: 2026-12-12T02:12:08.975487779Z
   CVE-2026-133296:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:20.532812064Z
+    checked_at: 2026-12-12T02:12:09.162275025Z
   CVE-2026-133297:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:20.74097887Z
+    checked_at: 2026-12-12T02:12:09.347986522Z
   CVE-2026-133298:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:20.949248786Z
+    checked_at: 2026-12-12T02:12:09.538849369Z
   CVE-2026-133299:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:21.158855412Z
+    checked_at: 2026-12-12T02:12:09.725188255Z
   CVE-2026-133300:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:21.384297238Z
+    checked_at: 2026-12-12T02:12:09.909638632Z
   CVE-2026-133301:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:21.597258434Z
+    checked_at: 2026-12-12T02:12:10.103191469Z
   CVE-2026-133302:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:21.808432341Z
+    checked_at: 2026-12-12T02:12:10.289912206Z
   CVE-2026-133372:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:22.013902727Z
+    checked_at: 2026-12-12T02:12:10.474380222Z
   CVE-2026-133373:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:22.243525242Z
+    checked_at: 2026-12-12T02:12:10.658658179Z
   CVE-2026-133374:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:22.455309259Z
+    checked_at: 2026-12-12T02:12:10.844534066Z
   CVE-2026-133375:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:22.675538315Z
+    checked_at: 2026-12-12T02:12:11.030309912Z
   CVE-2026-133377:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:22.90150861Z
+    checked_at: 2026-12-12T02:12:11.215194099Z
   CVE-2026-133378:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:23.109852037Z
+    checked_at: 2026-12-12T02:12:11.402125246Z
   CVE-2026-133379:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:23.321176933Z
+    checked_at: 2026-12-12T02:12:11.587272702Z
   CVE-2026-133380:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:23.534679619Z
+    checked_at: 2026-12-12T02:12:11.773116569Z
   CVE-2026-133381:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:23.746645426Z
+    checked_at: 2026-12-12T02:12:11.958364266Z
   CVE-2026-133382:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:23.951340073Z
+    checked_at: 2026-12-12T02:12:12.144298712Z
   CVE-2026-133383:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:24.156310649Z
+    checked_at: 2026-12-12T02:12:12.328402889Z
   CVE-2026-133384:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:24.360101345Z
+    checked_at: 2026-12-12T02:12:12.515005636Z
   CVE-2026-133385:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:24.566119712Z
+    checked_at: 2026-12-12T02:12:12.699833163Z
   CVE-2026-133386:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:24.803944968Z
+    checked_at: 2026-12-12T02:12:12.885006449Z
   CVE-2026-133387:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:25.034289903Z
+    checked_at: 2026-12-12T02:12:13.070319336Z
   CVE-2026-133388:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:49:35.119887823Z
+    source: nvd
+    checked_at: 2026-12-12T02:12:13.223715093Z
   CVE-2026-133389:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:49:35.34506109Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:13.495274219Z
   CVE-2026-133390:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:35.638494744Z
+    checked_at: 2026-12-12T02:12:13.679886356Z
   CVE-2026-133391:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:35.85247667Z
+    checked_at: 2026-12-12T02:12:13.866393772Z
   CVE-2026-133392:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:36.077796657Z
+    checked_at: 2026-12-12T02:12:14.051023209Z
   CVE-2026-133393:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:36.334661332Z
+    checked_at: 2026-12-12T02:12:14.235926496Z
   CVE-2026-133394:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:36.554128907Z
+    checked_at: 2026-12-12T02:12:14.419827443Z
   CVE-2026-133395:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:36.759098414Z
+    checked_at: 2026-12-12T02:12:14.607514449Z
   CVE-2026-134071:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:36.98934605Z
+    checked_at: 2026-12-12T02:12:14.793232786Z
   CVE-2026-134072:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:49:37.156729907Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:14.979801223Z
   CVE-2026-134073:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:37.444293492Z
+    checked_at: 2026-12-12T02:12:15.1638364Z
   CVE-2026-134074:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:37.663038708Z
+    checked_at: 2026-12-12T02:12:15.354109286Z
   CVE-2026-134075:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:37.879560604Z
+    checked_at: 2026-12-12T02:12:15.540030763Z
   CVE-2026-134076:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:38.09424362Z
+    checked_at: 2026-12-12T02:12:15.72476616Z
   CVE-2026-134077:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:38.298832746Z
+    checked_at: 2026-12-12T02:12:15.911878737Z
   CVE-2026-134078:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:38.506926952Z
+    checked_at: 2026-12-12T02:12:16.098486803Z
   CVE-2026-134079:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:38.719627509Z
+    checked_at: 2026-12-12T02:12:16.28418258Z
   CVE-2026-134080:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:38.926520436Z
+    checked_at: 2026-12-12T02:12:16.470001576Z
   CVE-2026-134081:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:39.129405442Z
+    checked_at: 2026-12-12T02:12:16.654849264Z
   CVE-2026-134082:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:39.358705318Z
+    checked_at: 2026-12-12T02:12:16.84134769Z
   CVE-2026-134083:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:39.572040624Z
+    checked_at: 2026-12-12T02:12:17.026828677Z
   CVE-2026-134084:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:39.787798191Z
+    checked_at: 2026-12-12T02:12:17.211470434Z
   CVE-2026-134085:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:40.099411545Z
+    checked_at: 2026-12-12T02:12:17.40131399Z
   CVE-2026-134087:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:40.322686131Z
+    checked_at: 2026-12-12T02:12:17.588390157Z
   CVE-2026-134088:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:40.539346967Z
+    checked_at: 2026-12-12T02:12:17.774876464Z
   CVE-2026-134089:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:40.763992323Z
+    checked_at: 2026-12-12T02:12:17.96254179Z
   CVE-2026-134090:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:40.975807969Z
+    checked_at: 2026-12-12T02:12:18.148241237Z
   CVE-2026-134091:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:41.184557785Z
+    checked_at: 2026-12-12T02:12:18.337564124Z
   CVE-2026-134092:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:41.408898202Z
+    checked_at: 2026-12-12T02:12:18.52465773Z
   CVE-2026-134093:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:41.658677587Z
+    checked_at: 2026-12-12T02:12:18.713383777Z
   CVE-2026-134095:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:41.876910053Z
+    checked_at: 2026-12-12T02:12:18.898878004Z
   CVE-2026-134096:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:42.625285519Z
+    checked_at: 2026-12-12T02:12:19.083587541Z
   CVE-2026-134097:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:49:42.880372895Z
+    source: nvd
+    checked_at: 2026-12-12T02:12:19.245521158Z
   CVE-2026-134098:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:43.097853571Z
+    checked_at: 2026-12-12T02:12:19.518672533Z
   CVE-2026-134099:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:49:43.325985337Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:19.704832489Z
   CVE-2026-134100:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:43.640303761Z
+    checked_at: 2026-12-12T02:12:19.891464566Z
   CVE-2026-134101:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:43.841766058Z
+    checked_at: 2026-12-12T02:12:20.074911163Z
   CVE-2026-134102:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:44.092901813Z
+    checked_at: 2026-12-12T02:12:20.26165796Z
   CVE-2026-134103:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:44.326883239Z
+    checked_at: 2026-12-12T02:12:20.449253886Z
   CVE-2026-134104:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:44.529900434Z
+    checked_at: 2026-12-12T02:12:20.635438123Z
   CVE-2026-134105:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:44.742586891Z
+    checked_at: 2026-12-12T02:12:20.820354909Z
   CVE-2026-134107:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:44.951131617Z
+    checked_at: 2026-12-12T02:12:21.006208576Z
   CVE-2026-134108:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:45.154053143Z
+    checked_at: 2026-12-12T02:12:21.189801553Z
   CVE-2026-134109:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:45.365324519Z
+    checked_at: 2026-12-12T02:12:21.374914229Z
   CVE-2026-134110:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:45.589716575Z
+    checked_at: 2026-12-12T02:12:21.561390076Z
   CVE-2026-134111:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:45.814419441Z
+    checked_at: 2026-12-12T02:12:21.747427423Z
   CVE-2026-134112:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:46.015772318Z
+    checked_at: 2026-12-12T02:12:21.935339459Z
   CVE-2026-134113:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:46.220900993Z
+    checked_at: 2026-12-12T02:12:22.122461696Z
   CVE-2026-134114:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:46.460805489Z
+    checked_at: 2026-12-12T02:12:22.308574803Z
   CVE-2026-134115:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:46.695540335Z
+    checked_at: 2026-12-12T02:12:22.49197753Z
   CVE-2026-134116:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:46.92978769Z
+    checked_at: 2026-12-12T02:12:22.678168566Z
   CVE-2026-134117:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:47.143329017Z
+    checked_at: 2026-12-12T02:12:22.864385283Z
   CVE-2026-134118:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:47.361293032Z
+    checked_at: 2026-12-12T02:12:23.05012449Z
   CVE-2026-134119:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:47.575486708Z
+    checked_at: 2026-12-12T02:12:23.235850377Z
   CVE-2026-134120:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:47.806504394Z
+    checked_at: 2026-12-12T02:12:23.424218033Z
   CVE-2026-134121:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:48.026431549Z
+    checked_at: 2026-12-12T02:12:23.60885162Z
   CVE-2026-134137:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:48.233993485Z
+    checked_at: 2026-12-12T02:12:23.795336537Z
   CVE-2026-134139:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:48.460129461Z
+    checked_at: 2026-12-12T02:12:23.982418884Z
   CVE-2026-134140:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:48.692273557Z
+    checked_at: 2026-12-12T02:12:24.16907283Z
   CVE-2026-134141:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:48.948582252Z
+    checked_at: 2026-12-12T02:12:24.356693077Z
   CVE-2026-134143:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:49:49.190566947Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:24.541664794Z
   CVE-2026-134144:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:49.52825936Z
+    checked_at: 2026-12-12T02:12:24.73103795Z
   CVE-2026-134145:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:49.777717416Z
+    checked_at: 2026-12-12T02:12:24.916774997Z
   CVE-2026-134146:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:50.020574631Z
+    checked_at: 2026-12-12T02:12:25.100909874Z
   CVE-2026-134147:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:49:50.257742987Z
+    source: nvd
+    checked_at: 2026-12-12T02:12:25.232408051Z
   CVE-2026-134149:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:50.464527932Z
+    checked_at: 2026-12-12T02:12:25.507352036Z
   CVE-2026-134150:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:50.681010578Z
+    checked_at: 2026-12-12T02:12:25.697261403Z
   CVE-2026-134151:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:50.883825344Z
+    checked_at: 2026-12-12T02:12:25.88249074Z
   CVE-2026-134152:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:51.08753019Z
+    checked_at: 2026-12-12T02:12:26.067404837Z
   CVE-2026-134153:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:51.294236815Z
+    checked_at: 2026-12-12T02:12:26.254457033Z
   CVE-2026-134154:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:51.54715598Z
+    checked_at: 2026-12-12T02:12:26.4397187Z
   CVE-2026-134155:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:51.758943646Z
+    checked_at: 2026-12-12T02:12:26.627356136Z
   CVE-2026-134156:
     status: verified
-    source: nvd
-    checked_at: 2026-12-11T16:33:22.909484255Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:26.812183714Z
   CVE-2026-134157:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:51.980429622Z
+    checked_at: 2026-12-12T02:12:26.99947117Z
   CVE-2026-134158:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:52.199699358Z
+    checked_at: 2026-12-12T02:12:27.185370467Z
   CVE-2026-134160:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:52.408418964Z
+    checked_at: 2026-12-12T02:12:27.370427684Z
   CVE-2026-134161:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:52.62716194Z
+    checked_at: 2026-12-12T02:12:27.55733899Z
   CVE-2026-134162:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:52.856816695Z
+    checked_at: 2026-12-12T02:12:27.745071217Z
   CVE-2026-135302:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:53.065407251Z
+    checked_at: 2026-12-12T02:12:27.933353854Z
   CVE-2026-135303:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:53.292633427Z
+    checked_at: 2026-12-12T02:12:28.119837561Z
   CVE-2026-135304:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:53.504275473Z
+    checked_at: 2026-12-12T02:12:28.304157077Z
   CVE-2026-135305:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:53.725999239Z
+    checked_at: 2026-12-12T02:12:28.490179234Z
   CVE-2026-135306:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:53.939487885Z
+    checked_at: 2026-12-12T02:12:28.67729493Z
   CVE-2026-135307:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:54.143069791Z
+    checked_at: 2026-12-12T02:12:28.863766717Z
   CVE-2026-135308:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:54.371570367Z
+    checked_at: 2026-12-12T02:12:29.050014864Z
   CVE-2026-135309:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:54.585742063Z
+    checked_at: 2026-12-12T02:12:29.23708707Z
   CVE-2026-135312:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:54.790636199Z
+    checked_at: 2026-12-12T02:12:29.422299487Z
   CVE-2026-135313:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:55.007023925Z
+    checked_at: 2026-12-12T02:12:29.607928324Z
   CVE-2026-135314:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:49:55.294877119Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:29.79491129Z
   CVE-2026-135315:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:55.602492663Z
+    checked_at: 2026-12-12T02:12:29.980289057Z
   CVE-2026-135317:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:55.817323839Z
+    checked_at: 2026-12-12T02:12:30.168059274Z
   CVE-2026-135318:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:56.032769995Z
+    checked_at: 2026-12-12T02:12:30.35379717Z
   CVE-2026-135319:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:56.255929121Z
+    checked_at: 2026-12-12T02:12:30.540186767Z
   CVE-2026-135321:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:56.461217627Z
+    checked_at: 2026-12-12T02:12:30.725208164Z
   CVE-2026-135322:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:56.674852143Z
+    checked_at: 2026-12-12T02:12:30.910450201Z
   CVE-2026-135323:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:56.885022448Z
+    checked_at: 2026-12-12T02:12:31.098974358Z
   CVE-2026-135324:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:49:57.101638475Z
+    source: nvd
+    checked_at: 2026-12-12T02:12:31.234548366Z
   CVE-2026-135325:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:57.313316191Z
+    checked_at: 2026-12-12T02:12:31.5130013Z
   CVE-2026-135326:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:57.529278627Z
+    checked_at: 2026-12-12T02:12:31.698133987Z
   CVE-2026-135327:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:57.736833572Z
+    checked_at: 2026-12-12T02:12:31.884617294Z
   CVE-2026-135332:
     status: verified
-    source: nvd
-    checked_at: 2026-12-11T16:33:23.131460671Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:32.069945851Z
   CVE-2026-135333:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:57.984698807Z
+    checked_at: 2026-12-12T02:12:32.255933217Z
   CVE-2026-135334:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:58.249379313Z
+    checked_at: 2026-12-12T02:12:32.443037504Z
   CVE-2026-135335:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:58.474141548Z
+    checked_at: 2026-12-12T02:12:32.628942201Z
   CVE-2026-135336:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:58.693290613Z
+    checked_at: 2026-12-12T02:12:32.814236947Z
   CVE-2026-135337:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:58.923103819Z
+    checked_at: 2026-12-12T02:12:32.998473094Z
   CVE-2026-135338:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:59.131584215Z
+    checked_at: 2026-12-12T02:12:33.184225901Z
   CVE-2026-135339:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:59.346961221Z
+    checked_at: 2026-12-12T02:12:33.369497408Z
   CVE-2026-135340:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:59.553731027Z
+    checked_at: 2026-12-12T02:12:33.554476275Z
   CVE-2026-135341:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:59.779858422Z
+    checked_at: 2026-12-12T02:12:33.740718941Z
   CVE-2026-135342:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:49:59.984917668Z
+    checked_at: 2026-12-12T02:12:33.925380838Z
   CVE-2026-135343:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:00.195457224Z
+    checked_at: 2026-12-12T02:12:34.111497945Z
   CVE-2026-135344:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:00.4243139Z
+    checked_at: 2026-12-12T02:12:34.297774722Z
   CVE-2026-135346:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:00.645528635Z
+    checked_at: 2026-12-12T02:12:34.483163258Z
   CVE-2026-135347:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:00.867401462Z
+    checked_at: 2026-12-12T02:12:34.668756305Z
   CVE-2026-135349:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:50:01.074031318Z
+    source: nvd
+    checked_at: 2026-12-12T02:12:34.878743792Z
   CVE-2026-135350:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:50:01.257563064Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:35.150301367Z
   CVE-2026-135351:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:01.551972948Z
+    checked_at: 2026-12-12T02:12:35.336978784Z
   CVE-2026-135352:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:01.770552494Z
+    checked_at: 2026-12-12T02:12:35.523447031Z
   CVE-2026-135353:
     status: verified
-    source: nvd
-    checked_at: 2026-12-11T16:33:23.358320807Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:35.709214357Z
   CVE-2026-135354:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:01.98217079Z
+    checked_at: 2026-12-12T02:12:35.894992174Z
   CVE-2026-136557:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:02.224193735Z
+    checked_at: 2026-12-12T02:12:36.07931439Z
   CVE-2026-136558:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:02.45648112Z
+    checked_at: 2026-12-12T02:12:36.263931807Z
   CVE-2026-136561:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:02.683964276Z
+    checked_at: 2026-12-12T02:12:36.449559494Z
   CVE-2026-136562:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-11T16:33:23.628978191Z
+    source: nvd
+    checked_at: 2026-12-12T02:12:36.574719792Z
   CVE-2026-136563:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:02.966192561Z
+    checked_at: 2026-12-12T02:12:36.844507587Z
   CVE-2026-136564:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:03.210960956Z
+    checked_at: 2026-12-12T02:12:37.028276824Z
   CVE-2026-136565:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:03.457473931Z
+    checked_at: 2026-12-12T02:12:37.210994901Z
   CVE-2026-136566:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:50:03.670132307Z
+    source: nvd
+    checked_at: 2026-12-12T02:12:37.332440058Z
   CVE-2026-136567:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:03.886899612Z
+    checked_at: 2026-12-12T02:12:37.605041904Z
   CVE-2026-136568:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:04.100514359Z
+    checked_at: 2026-12-12T02:12:37.79053078Z
   CVE-2026-136569:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:04.334878444Z
+    checked_at: 2026-12-12T02:12:37.975188527Z
   CVE-2026-136570:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:04.54075811Z
+    checked_at: 2026-12-12T02:12:38.159004544Z
   CVE-2026-136571:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:04.758300196Z
+    checked_at: 2026-12-12T02:12:38.34442866Z
   CVE-2026-136572:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:04.971822802Z
+    checked_at: 2026-12-12T02:12:38.530706687Z
   CVE-2026-136573:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:05.193867308Z
+    checked_at: 2026-12-12T02:12:38.718230803Z
   CVE-2026-136574:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:05.449299582Z
+    checked_at: 2026-12-12T02:12:38.91907339Z
   CVE-2026-136575:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:05.652859439Z
+    checked_at: 2026-12-12T02:12:39.106723556Z
   CVE-2026-136576:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:05.864779385Z
+    checked_at: 2026-12-12T02:12:39.293444033Z
   CVE-2026-136577:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:06.072159931Z
+    checked_at: 2026-12-12T02:12:39.48041602Z
   CVE-2026-136578:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:06.276116547Z
+    checked_at: 2026-12-12T02:12:39.666395707Z
   CVE-2026-136579:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:06.492282923Z
+    checked_at: 2026-12-12T02:12:39.854243504Z
   CVE-2026-136580:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:06.718543039Z
+    checked_at: 2026-12-12T02:12:40.413715574Z
   CVE-2026-136581:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:06.940962505Z
+    checked_at: 2026-12-12T02:12:40.59926453Z
   CVE-2026-136582:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:50:07.1727685Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:40.785712287Z
   CVE-2026-137204:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:07.481532443Z
+    checked_at: 2026-12-12T02:12:40.971218444Z
   CVE-2026-137205:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:07.705794479Z
+    checked_at: 2026-12-12T02:12:41.157134601Z
   CVE-2026-137206:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:07.981692034Z
+    checked_at: 2026-12-12T02:12:41.342011058Z
   CVE-2026-137207:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:08.209002429Z
+    checked_at: 2026-12-12T02:12:41.528619824Z
   CVE-2026-137208:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:08.422641095Z
+    checked_at: 2026-12-12T02:12:41.715576071Z
   CVE-2026-137209:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:08.66766475Z
+    checked_at: 2026-12-12T02:12:41.900735048Z
   CVE-2026-137210:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:08.875710006Z
+    checked_at: 2026-12-12T02:12:42.086816995Z
   CVE-2026-137211:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:09.141493501Z
+    checked_at: 2026-12-12T02:12:42.270865932Z
   CVE-2026-137212:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:09.357256977Z
+    checked_at: 2026-12-12T02:12:42.456717229Z
   CVE-2026-137213:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:09.572800243Z
+    checked_at: 2026-12-12T02:12:42.643837375Z
   CVE-2026-137214:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:09.775932999Z
+    checked_at: 2026-12-12T02:12:42.829491162Z
   CVE-2026-137215:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:10.014465044Z
+    checked_at: 2026-12-12T02:12:43.014750829Z
   CVE-2026-137216:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:10.23071437Z
+    checked_at: 2026-12-12T02:12:43.200270926Z
   CVE-2026-137217:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:10.449727696Z
+    checked_at: 2026-12-12T02:12:43.384655942Z
   CVE-2026-137219:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:10.668312262Z
+    checked_at: 2026-12-12T02:12:43.570700089Z
   CVE-2026-137220:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:10.894757417Z
+    checked_at: 2026-12-12T02:12:43.756836355Z
   CVE-2026-137222:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:11.141816063Z
+    checked_at: 2026-12-12T02:12:43.941232322Z
   CVE-2026-137223:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:11.397531258Z
+    checked_at: 2026-12-12T02:12:44.127730789Z
   CVE-2026-137225:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:11.628940193Z
+    checked_at: 2026-12-12T02:12:44.312469496Z
   CVE-2026-137226:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:11.841313659Z
+    checked_at: 2026-12-12T02:12:44.496399013Z
   CVE-2026-137227:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:12.061034445Z
+    checked_at: 2026-12-12T02:12:44.68193525Z
   CVE-2026-137228:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:12.26981729Z
+    checked_at: 2026-12-12T02:12:44.865543856Z
   CVE-2026-137229:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:12.492283646Z
+    checked_at: 2026-12-12T02:12:45.057274743Z
   CVE-2026-139913:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:12.735140691Z
+    checked_at: 2026-12-12T02:12:45.242737619Z
   CVE-2026-139914:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:12.965949897Z
+    checked_at: 2026-12-12T02:12:45.430162776Z
   CVE-2026-139915:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:50:13.32011935Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:45.614379522Z
   CVE-2026-139916:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:13.696242303Z
+    checked_at: 2026-12-12T02:12:45.80102623Z
   CVE-2026-139917:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:13.945850768Z
+    checked_at: 2026-12-12T02:12:45.985627106Z
   CVE-2026-139918:
     status: verified
-    source: nvd
-    checked_at: 2026-12-11T00:06:03.885911067Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:46.171397133Z
   CVE-2026-139920:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:14.153941004Z
+    checked_at: 2026-12-12T02:12:46.35993616Z
   CVE-2026-139921:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:14.37193837Z
+    checked_at: 2026-12-12T02:12:46.547386096Z
   CVE-2026-139922:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:14.592696036Z
+    checked_at: 2026-12-12T02:12:46.733294743Z
   CVE-2026-139923:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:14.816439841Z
+    checked_at: 2026-12-12T02:12:46.91879301Z
   CVE-2026-139924:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:15.035744637Z
+    checked_at: 2026-12-12T02:12:47.109097887Z
   CVE-2026-139925:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:15.259574633Z
+    checked_at: 2026-12-12T02:12:47.294731333Z
   CVE-2026-139926:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:15.480987638Z
+    checked_at: 2026-12-12T02:12:47.47958417Z
   CVE-2026-139927:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:15.702142694Z
+    checked_at: 2026-12-12T02:12:47.663260846Z
   CVE-2026-139929:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:15.917179839Z
+    checked_at: 2026-12-12T02:12:47.847342373Z
   CVE-2026-139930:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:16.134388206Z
+    checked_at: 2026-12-12T02:12:48.0376757Z
   CVE-2026-139931:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:16.379676241Z
+    checked_at: 2026-12-12T02:12:48.223394547Z
   CVE-2026-139932:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:16.607475077Z
+    checked_at: 2026-12-12T02:12:48.409219564Z
   CVE-2026-139933:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T23:35:40.825068844Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:48.59499354Z
   CVE-2026-139934:
     status: verified
-    source: nvd
-    checked_at: 2026-12-11T12:20:45.700076514Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:48.778698487Z
   CVE-2026-141565:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:16.840251462Z
+    checked_at: 2026-12-12T02:12:48.963982274Z
   CVE-2026-141566:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:17.047700248Z
+    checked_at: 2026-12-12T02:12:49.15110274Z
   CVE-2026-141567:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:17.295510314Z
+    checked_at: 2026-12-12T02:12:49.338241167Z
   CVE-2026-141568:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:17.537231808Z
+    checked_at: 2026-12-12T02:12:49.523906054Z
   CVE-2026-141569:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:17.750587514Z
+    checked_at: 2026-12-12T02:12:49.71018032Z
   CVE-2026-141570:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:17.96075204Z
+    checked_at: 2026-12-12T02:12:49.898347907Z
   CVE-2026-141571:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:18.174870896Z
+    checked_at: 2026-12-12T02:12:50.084866633Z
   CVE-2026-141572:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:18.387985462Z
+    checked_at: 2026-12-12T02:12:50.2710008Z
   CVE-2026-141573:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:18.602321138Z
+    checked_at: 2026-12-12T02:12:50.456773057Z
   CVE-2026-141574:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:18.813397674Z
+    checked_at: 2026-12-12T02:12:50.643194013Z
   CVE-2026-141575:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:19.038937629Z
+    checked_at: 2026-12-12T02:12:50.82843093Z
   CVE-2026-141576:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:50:19.307097694Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:51.016852217Z
   CVE-2026-141577:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:19.611374119Z
+    checked_at: 2026-12-12T02:12:51.203432974Z
   CVE-2026-141578:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:19.831018535Z
+    checked_at: 2026-12-12T02:12:51.38813208Z
   CVE-2026-141579:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:20.05702489Z
+    checked_at: 2026-12-12T02:12:51.573556517Z
   CVE-2026-141580:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:20.280365616Z
+    checked_at: 2026-12-12T02:12:51.761914484Z
   CVE-2026-141581:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:20.55949003Z
+    checked_at: 2026-12-12T02:12:51.94706649Z
   CVE-2026-141582:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:20.774300625Z
+    checked_at: 2026-12-12T02:12:52.131401107Z
   CVE-2026-141583:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:20.975494092Z
+    checked_at: 2026-12-12T02:12:52.316933304Z
   CVE-2026-141584:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:21.181974138Z
+    checked_at: 2026-12-12T02:12:52.50137095Z
   CVE-2026-141586:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:21.411291153Z
+    checked_at: 2026-12-12T02:12:52.687185297Z
   CVE-2026-141649:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:21.622197769Z
+    checked_at: 2026-12-12T02:12:52.875459954Z
   CVE-2026-141650:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:21.856855865Z
+    checked_at: 2026-12-12T02:12:53.064157901Z
   CVE-2026-141651:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:22.090863051Z
+    checked_at: 2026-12-12T02:12:53.249698487Z
   CVE-2026-141652:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:22.325868816Z
+    checked_at: 2026-12-12T02:12:53.438437064Z
   CVE-2026-141653:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:22.544049682Z
+    checked_at: 2026-12-12T02:12:53.624941371Z
   CVE-2026-141654:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:22.763727797Z
+    checked_at: 2026-12-12T02:12:53.810722798Z
   CVE-2026-141655:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:23.088842151Z
+    checked_at: 2026-12-12T02:12:53.996432854Z
   CVE-2026-141656:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:23.314472876Z
+    checked_at: 2026-12-12T02:12:54.182225521Z
   CVE-2026-141657:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:50:23.515397532Z
+    source: nvd
+    checked_at: 2026-12-12T02:12:54.374386567Z
   CVE-2026-141658:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:23.744169058Z
+    checked_at: 2026-12-12T02:12:54.665956982Z
   CVE-2026-141659:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:23.966035033Z
+    checked_at: 2026-12-12T02:12:54.851577869Z
   CVE-2026-141660:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:24.177705529Z
+    checked_at: 2026-12-12T02:12:55.039187886Z
   CVE-2026-141661:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:24.750210308Z
+    checked_at: 2026-12-12T02:12:55.226184462Z
   CVE-2026-141662:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:24.965222304Z
+    checked_at: 2026-12-12T02:12:55.415915169Z
   CVE-2026-141664:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:50:25.247989958Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:55.601586376Z
   CVE-2026-141665:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:25.543740842Z
+    checked_at: 2026-12-12T02:12:55.788111123Z
   CVE-2026-141666:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:25.750612298Z
+    checked_at: 2026-12-12T02:12:55.974463459Z
   CVE-2026-141667:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:25.969428353Z
+    checked_at: 2026-12-12T02:12:56.160945496Z
   CVE-2026-141668:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:26.178911799Z
+    checked_at: 2026-12-12T02:12:56.345083593Z
   CVE-2026-141669:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:26.393179295Z
+    checked_at: 2026-12-12T02:12:56.53342004Z
   CVE-2026-141670:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:26.603889942Z
+    checked_at: 2026-12-12T02:12:56.717339857Z
   CVE-2026-141671:
     status: verified
-    source: nvd
-    checked_at: 2026-12-11T12:20:45.9080718Z
+    source: cve_program
+    checked_at: 2026-12-12T02:12:56.903417183Z
   CVE-2026-141672:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:26.822386627Z
+    checked_at: 2026-12-12T02:12:57.08850542Z
   CVE-2026-141673:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:27.100660352Z
+    checked_at: 2026-12-12T02:12:57.273331247Z
   CVE-2026-141674:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:27.502278834Z
+    checked_at: 2026-12-12T02:12:57.460083024Z
   CVE-2026-142657:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:27.72319065Z
+    checked_at: 2026-12-12T02:12:57.644451841Z
   CVE-2026-142658:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:27.951949196Z
+    checked_at: 2026-12-12T02:12:57.830167647Z
   CVE-2026-142659:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:28.162571581Z
+    checked_at: 2026-12-12T02:12:58.015821044Z
   CVE-2026-142661:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:28.391487007Z
+    checked_at: 2026-12-12T02:12:58.201290511Z
   CVE-2026-142662:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:28.602068563Z
+    checked_at: 2026-12-12T02:12:58.386443067Z
   CVE-2026-142663:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:28.819280639Z
+    checked_at: 2026-12-12T02:12:58.571859844Z
   CVE-2026-142664:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:29.036889374Z
+    checked_at: 2026-12-12T02:12:58.756404621Z
   CVE-2026-142665:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:29.28024263Z
+    checked_at: 2026-12-12T02:12:58.942803958Z
   CVE-2026-142666:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:29.502842695Z
+    checked_at: 2026-12-12T02:12:59.130357074Z
   CVE-2026-142667:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:29.731885901Z
+    checked_at: 2026-12-12T02:12:59.317812571Z
   CVE-2026-142668:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:29.934659267Z
+    checked_at: 2026-12-12T02:12:59.504406618Z
   CVE-2026-142669:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:30.143773833Z
+    checked_at: 2026-12-12T02:12:59.688568885Z
   CVE-2026-142670:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:30.348940459Z
+    checked_at: 2026-12-12T02:12:59.873106121Z
   CVE-2026-142671:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:30.564440265Z
+    checked_at: 2026-12-12T02:13:00.064066608Z
   CVE-2026-142672:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:30.784197701Z
+    checked_at: 2026-12-12T02:13:00.247853864Z
   CVE-2026-142673:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:30.994248766Z
+    checked_at: 2026-12-12T02:13:00.435168981Z
   CVE-2026-142674:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:50:31.228493272Z
+    source: cve_program
+    checked_at: 2026-12-12T02:13:00.627399488Z
   CVE-2026-142675:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:31.528992886Z
+    checked_at: 2026-12-12T02:13:00.811423174Z
   CVE-2026-142676:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:31.739186482Z
+    checked_at: 2026-12-12T02:13:00.997972461Z
   CVE-2026-142677:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:50:31.949529418Z
+    source: nvd
+    checked_at: 2026-12-12T02:13:01.132848498Z
   CVE-2026-142678:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:32.151897963Z
+    checked_at: 2026-12-12T02:13:01.408342454Z
   CVE-2026-142679:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:32.375969189Z
+    checked_at: 2026-12-12T02:13:01.59431121Z
   CVE-2026-142680:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:32.585584395Z
+    checked_at: 2026-12-12T02:13:01.779904717Z
   CVE-2026-142681:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:32.800452721Z
+    checked_at: 2026-12-12T02:13:01.963885344Z
   CVE-2026-142682:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:33.025018297Z
+    checked_at: 2026-12-12T02:13:02.1477783Z
   CVE-2026-142712:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:33.229741553Z
+    checked_at: 2026-12-12T02:13:02.342111367Z
   CVE-2026-142713:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:33.435334549Z
+    checked_at: 2026-12-12T02:13:02.527106474Z
   CVE-2026-142714:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:33.643893575Z
+    checked_at: 2026-12-12T02:13:02.7124067Z
   CVE-2026-142715:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:33.859941941Z
+    checked_at: 2026-12-12T02:13:02.898178397Z
   CVE-2026-142716:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:34.064848797Z
+    checked_at: 2026-12-12T02:13:03.084889204Z
   CVE-2026-142717:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:34.286015953Z
+    checked_at: 2026-12-12T02:13:03.27082856Z
   CVE-2026-142718:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:34.502536198Z
+    checked_at: 2026-12-12T02:13:03.456552227Z
   CVE-2026-142719:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:34.710941644Z
+    checked_at: 2026-12-12T02:13:03.640683904Z
   CVE-2026-142720:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:34.93017002Z
+    checked_at: 2026-12-12T02:13:03.827851871Z
   CVE-2026-142721:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:35.145132866Z
+    checked_at: 2026-12-12T02:13:04.014212757Z
   CVE-2026-142722:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:35.358452481Z
+    checked_at: 2026-12-12T02:13:04.199994544Z
   CVE-2026-142723:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:35.581968957Z
+    checked_at: 2026-12-12T02:13:04.386953901Z
   CVE-2026-142724:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:35.800850443Z
+    checked_at: 2026-12-12T02:13:04.570925397Z
   CVE-2026-142725:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:36.012914299Z
+    checked_at: 2026-12-12T02:13:04.755759674Z
   CVE-2026-142726:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:36.222876165Z
+    checked_at: 2026-12-12T02:13:04.942334421Z
   CVE-2026-142727:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:36.45743096Z
+    checked_at: 2026-12-12T02:13:05.127931758Z
   CVE-2026-142728:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:36.667787656Z
+    checked_at: 2026-12-12T02:13:05.315303234Z
   CVE-2026-142729:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:36.889143352Z
+    checked_at: 2026-12-12T02:13:05.503368761Z
   CVE-2026-142730:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:37.099379188Z
+    checked_at: 2026-12-12T02:13:05.687811178Z
   CVE-2026-142731:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:50:37.293066834Z
+    source: cve_program
+    checked_at: 2026-12-12T02:13:05.875526154Z
   CVE-2026-142732:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:37.594906008Z
+    checked_at: 2026-12-12T02:13:06.061511571Z
   CVE-2026-142733:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:37.805138314Z
+    checked_at: 2026-12-12T02:13:06.248334158Z
   CVE-2026-142739:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:38.01304292Z
+    checked_at: 2026-12-12T02:13:06.434308185Z
   CVE-2026-142740:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:38.224222996Z
+    checked_at: 2026-12-12T02:13:06.619852141Z
   CVE-2026-142741:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:38.474279982Z
+    checked_at: 2026-12-12T02:13:06.805028978Z
   CVE-2026-142743:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:38.695967527Z
+    checked_at: 2026-12-12T02:13:06.991906695Z
   CVE-2026-142744:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:50:38.910716133Z
+    source: nvd
+    checked_at: 2026-12-12T02:13:07.116306083Z
   CVE-2026-142745:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:39.125502249Z
+    checked_at: 2026-12-12T02:13:07.390013748Z
   CVE-2026-142746:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:39.339940555Z
+    checked_at: 2026-12-12T02:13:07.576929164Z
   CVE-2026-142747:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:39.543540011Z
+    checked_at: 2026-12-12T02:13:07.762807451Z
   CVE-2026-142748:
     status: verified
-    source: nvd
-    checked_at: 2026-12-11T16:33:23.819174818Z
+    source: cve_program
+    checked_at: 2026-12-12T02:13:07.947728658Z
   CVE-2026-142749:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:39.747979367Z
+    checked_at: 2026-12-12T02:13:08.132907384Z
   CVE-2026-142750:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:39.949958063Z
+    checked_at: 2026-12-12T02:13:08.317975061Z
   CVE-2026-142751:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:40.159403239Z
+    checked_at: 2026-12-12T02:13:08.501866138Z
   CVE-2026-142752:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:40.370532725Z
+    checked_at: 2026-12-12T02:13:08.688394034Z
   CVE-2026-142753:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:50:40.569549091Z
+    source: cve_program
+    checked_at: 2026-12-12T02:13:08.873351781Z
   CVE-2026-142754:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:40.859040336Z
+    checked_at: 2026-12-12T02:13:09.059768818Z
   CVE-2026-142755:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:50:41.046151982Z
+    source: cve_program
+    checked_at: 2026-12-12T02:13:09.245739065Z
   CVE-2026-142756:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:41.337842777Z
+    checked_at: 2026-12-12T02:13:09.434488211Z
   CVE-2026-142757:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:41.546933483Z
+    checked_at: 2026-12-12T02:13:09.619822978Z
   CVE-2026-142758:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:50:41.725223739Z
+    source: cve_program
+    checked_at: 2026-12-12T02:13:09.805021825Z
   CVE-2026-142759:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:42.018117674Z
+    checked_at: 2026-12-12T02:13:09.991001851Z
   CVE-2026-142760:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:42.23291131Z
+    checked_at: 2026-12-12T02:13:10.175980178Z
   CVE-2026-142761:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:50:42.447900996Z
+    source: cve_program
+    checked_at: 2026-12-12T02:13:10.361269896Z
   CVE-2026-142762:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:50:43.343127508Z
+    source: cve_program
+    checked_at: 2026-12-12T02:13:10.544764702Z
   CVE-2026-142763:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:43.639855473Z
+    checked_at: 2026-12-12T02:13:10.730099519Z
   CVE-2026-142764:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:43.866645198Z
+    checked_at: 2026-12-12T02:13:10.916943395Z
   CVE-2026-144354:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:44.082680544Z
+    checked_at: 2026-12-12T02:13:11.102405803Z
   CVE-2026-144355:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:50:44.357662449Z
+    source: cve_program
+    checked_at: 2026-12-12T02:13:11.287949469Z
   CVE-2026-144356:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:44.648950313Z
+    checked_at: 2026-12-12T02:13:11.474068265Z
   CVE-2026-144357:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:44.861414639Z
+    checked_at: 2026-12-12T02:13:11.658510522Z
   CVE-2026-144358:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:45.085960155Z
+    checked_at: 2026-12-12T02:13:11.844663469Z
   CVE-2026-144359:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:45.289145841Z
+    checked_at: 2026-12-12T02:13:12.030552146Z
   CVE-2026-144360:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:50:45.470111058Z
+    source: cve_program
+    checked_at: 2026-12-12T02:13:12.216385603Z
   CVE-2026-144361:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:45.773072632Z
+    checked_at: 2026-12-12T02:13:12.404933629Z
   CVE-2026-144362:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:50:45.943532158Z
+    source: cve_program
+    checked_at: 2026-12-12T02:13:12.590506786Z
   CVE-2026-144363:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:46.254622163Z
+    checked_at: 2026-12-12T02:13:12.774697563Z
   CVE-2026-144364:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:50:46.433526639Z
+    source: cve_program
+    checked_at: 2026-12-12T02:13:12.96015425Z
   CVE-2026-144365:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:50:46.731847403Z
+    source: nvd
+    checked_at: 2026-12-12T02:13:13.086027908Z
   CVE-2026-144366:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:46.960629709Z
+    checked_at: 2026-12-12T02:13:13.355861273Z
   CVE-2026-144367:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:47.182050795Z
+    checked_at: 2026-12-12T02:13:13.54210306Z
   CVE-2026-144368:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:47.388825861Z
+    checked_at: 2026-12-12T02:13:13.727416697Z
   CVE-2026-144369:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:47.606636837Z
+    checked_at: 2026-12-12T02:13:13.913016113Z
   CVE-2026-144370:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:47.820150263Z
+    checked_at: 2026-12-12T02:13:14.097197Z
   CVE-2026-144371:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:48.033626849Z
+    checked_at: 2026-12-12T02:13:14.281071847Z
   CVE-2026-144372:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:48.241953585Z
+    checked_at: 2026-12-12T02:13:14.467992633Z
   CVE-2026-144373:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:48.445566251Z
+    checked_at: 2026-12-12T02:13:14.65604736Z
   CVE-2026-144374:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:48.652446567Z
+    checked_at: 2026-12-12T02:13:14.841354487Z
   CVE-2026-144375:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:48.861990143Z
+    checked_at: 2026-12-12T02:13:15.027760694Z
   CVE-2026-144376:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:49.067079429Z
+    checked_at: 2026-12-12T02:13:15.21416718Z
   CVE-2026-144377:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:50:49.254408006Z
+    source: cve_program
+    checked_at: 2026-12-12T02:13:15.401253497Z
   CVE-2026-144378:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:49.577741769Z
+    checked_at: 2026-12-12T02:13:15.585253274Z
   CVE-2026-144379:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:49.799983246Z
+    checked_at: 2026-12-12T02:13:15.771757441Z
   CVE-2026-145261:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:50.010982331Z
+    checked_at: 2026-12-12T02:13:15.957542317Z
   CVE-2026-145262:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:50.234616067Z
+    checked_at: 2026-12-12T02:13:16.141234815Z
   CVE-2026-145263:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:50.445962793Z
+    checked_at: 2026-12-12T02:13:16.334839311Z
   CVE-2026-145264:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:50:50.650342769Z
+    source: cve_program
+    checked_at: 2026-12-12T02:13:16.520231808Z
   CVE-2026-145265:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:50.947512314Z
+    checked_at: 2026-12-12T02:13:16.705742135Z
   CVE-2026-145266:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:51.158330179Z
+    checked_at: 2026-12-12T02:13:16.890225151Z
   CVE-2026-145267:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:51.363968375Z
+    checked_at: 2026-12-12T02:13:17.077306188Z
   CVE-2026-145268:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:51.584732931Z
+    checked_at: 2026-12-12T02:13:17.261285815Z
   CVE-2026-145269:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:51.842063347Z
+    checked_at: 2026-12-12T02:13:17.448857162Z
   CVE-2026-145270:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:52.059209763Z
+    checked_at: 2026-12-12T02:13:17.637069668Z
   CVE-2026-145271:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:52.273675538Z
+    checked_at: 2026-12-12T02:13:17.823263976Z
   CVE-2026-145272:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:52.519611554Z
+    checked_at: 2026-12-12T02:13:18.009215772Z
   CVE-2026-145273:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:52.74414018Z
+    checked_at: 2026-12-12T02:13:18.195317779Z
   CVE-2026-145274:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:52.960305525Z
+    checked_at: 2026-12-12T02:13:18.379462256Z
   CVE-2026-145275:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:53.183667521Z
+    checked_at: 2026-12-12T02:13:18.564071982Z
   CVE-2026-145276:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:53.397315058Z
+    checked_at: 2026-12-12T02:13:18.761743599Z
   CVE-2026-145277:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:53.610214853Z
+    checked_at: 2026-12-12T02:13:18.947455755Z
   CVE-2026-145278:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:50:53.82442974Z
+    source: nvd
+    checked_at: 2026-12-12T02:13:19.075062653Z
   CVE-2026-145279:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:54.041984556Z
+    checked_at: 2026-12-12T02:13:19.350506218Z
   CVE-2026-145280:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:54.252324462Z
+    checked_at: 2026-12-12T02:13:19.545185845Z
   CVE-2026-145281:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:54.538911966Z
+    checked_at: 2026-12-12T02:13:19.734725641Z
   CVE-2026-145282:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:54.774120782Z
+    checked_at: 2026-12-12T02:13:19.921135008Z
   CVE-2026-145283:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:54.990657058Z
+    checked_at: 2026-12-12T02:13:20.105783785Z
   CVE-2026-145284:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:50:55.154389204Z
+    source: cve_program
+    checked_at: 2026-12-12T02:13:20.291696272Z
   CVE-2026-145285:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:55.451445659Z
+    checked_at: 2026-12-12T02:13:20.475876159Z
   CVE-2026-145286:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:55.672305395Z
+    checked_at: 2026-12-12T02:13:20.662172235Z
   CVE-2026-145287:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:55.90911573Z
+    checked_at: 2026-12-12T02:13:20.848817792Z
   CVE-2026-145288:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:56.128659596Z
+    checked_at: 2026-12-12T02:13:21.034560109Z
   CVE-2026-145289:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:56.368114272Z
+    checked_at: 2026-12-12T02:13:21.221406415Z
   CVE-2026-145290:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:56.571710208Z
+    checked_at: 2026-12-12T02:13:21.408216512Z
   CVE-2026-145291:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:56.784790374Z
+    checked_at: 2026-12-12T02:13:21.593826279Z
   CVE-2026-145292:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:56.98507196Z
+    checked_at: 2026-12-12T02:13:21.779099975Z
   CVE-2026-145293:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:57.191383196Z
+    checked_at: 2026-12-12T02:13:21.962979742Z
   CVE-2026-145294:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:57.393936112Z
+    checked_at: 2026-12-12T02:13:22.148668269Z
   CVE-2026-145296:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:57.594772858Z
+    checked_at: 2026-12-12T02:13:22.334660936Z
   CVE-2026-145297:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:57.802927234Z
+    checked_at: 2026-12-12T02:13:22.521160082Z
   CVE-2026-145298:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:58.024431949Z
+    checked_at: 2026-12-12T02:13:22.706034599Z
   CVE-2026-145299:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:58.266613515Z
+    checked_at: 2026-12-12T02:13:22.891772986Z
   CVE-2026-145300:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:58.470838571Z
+    checked_at: 2026-12-12T02:13:23.081908372Z
   CVE-2026-145303:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:58.671658737Z
+    checked_at: 2026-12-12T02:13:23.268557129Z
   CVE-2026-145304:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:58.877751263Z
+    checked_at: 2026-12-12T02:13:23.454359186Z
   CVE-2026-145305:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:59.07870712Z
+    checked_at: 2026-12-12T02:13:23.645495372Z
   CVE-2026-145306:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:59.292281985Z
+    checked_at: 2026-12-12T02:13:23.830385739Z
   CVE-2026-145307:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:59.495078261Z
+    checked_at: 2026-12-12T02:13:24.016730806Z
   CVE-2026-145308:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:59.698191108Z
+    checked_at: 2026-12-12T02:13:24.203049952Z
   CVE-2026-145309:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:50:59.905299503Z
+    checked_at: 2026-12-12T02:13:24.391213969Z
   CVE-2026-145310:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:00.109896909Z
+    checked_at: 2026-12-12T02:13:24.574916146Z
   CVE-2026-145311:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:00.316820625Z
+    checked_at: 2026-12-12T02:13:24.759082843Z
   CVE-2026-145312:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:00.529644241Z
+    checked_at: 2026-12-12T02:13:24.946024989Z
   CVE-2026-145317:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:51:00.753797556Z
+    source: nvd
+    checked_at: 2026-12-12T02:13:25.098857777Z
   CVE-2026-145318:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:00.959326913Z
+    checked_at: 2026-12-12T02:13:25.371919652Z
   CVE-2026-145319:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:51:01.134128Z
+    source: cve_program
+    checked_at: 2026-12-12T02:13:25.558095738Z
   CVE-2026-145320:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:01.423942714Z
+    checked_at: 2026-12-12T02:13:25.743904535Z
   CVE-2026-145321:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:01.63611843Z
+    checked_at: 2026-12-12T02:13:25.929500412Z
   CVE-2026-145322:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:01.860010515Z
+    checked_at: 2026-12-12T02:13:26.117296809Z
   CVE-2026-145323:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:02.066298702Z
+    checked_at: 2026-12-12T02:13:26.303355685Z
   CVE-2026-145324:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:02.283950887Z
+    checked_at: 2026-12-12T02:13:26.488534292Z
   CVE-2026-145325:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:02.498626373Z
+    checked_at: 2026-12-12T02:13:26.674001119Z
   CVE-2026-145326:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:02.712750119Z
+    checked_at: 2026-12-12T02:13:26.858419935Z
   CVE-2026-145327:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:02.946880994Z
+    checked_at: 2026-12-12T02:13:27.050680622Z
   CVE-2026-145328:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:03.147255411Z
+    checked_at: 2026-12-12T02:13:27.235366499Z
   CVE-2026-145329:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:03.359525097Z
+    checked_at: 2026-12-12T02:13:27.421462296Z
   CVE-2026-145330:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:03.569193923Z
+    checked_at: 2026-12-12T02:13:27.607004222Z
   CVE-2026-145331:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:03.777156659Z
+    checked_at: 2026-12-12T02:13:27.792684809Z
   CVE-2026-145332:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:04.000436605Z
+    checked_at: 2026-12-12T02:13:27.977851975Z
   CVE-2026-145335:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:04.223986291Z
+    checked_at: 2026-12-12T02:13:28.164167052Z
   CVE-2026-145336:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:04.440540637Z
+    checked_at: 2026-12-12T02:13:28.350273359Z
   CVE-2026-145337:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:04.660146453Z
+    checked_at: 2026-12-12T02:13:28.538588475Z
   CVE-2026-145338:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:04.876158758Z
+    checked_at: 2026-12-12T02:13:28.721838632Z
   CVE-2026-145339:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:05.077587425Z
+    checked_at: 2026-12-12T02:13:28.905737279Z
   CVE-2026-145340:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:05.31162783Z
+    checked_at: 2026-12-12T02:13:29.090866076Z
   CVE-2026-145341:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:05.530704136Z
+    checked_at: 2026-12-12T02:13:29.277240603Z
   CVE-2026-145342:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:05.748130622Z
+    checked_at: 2026-12-12T02:13:29.461767099Z
   CVE-2026-145691:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:05.965451928Z
+    checked_at: 2026-12-12T02:13:29.645749746Z
   CVE-2026-145692:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:06.168894984Z
+    checked_at: 2026-12-12T02:13:29.831489543Z
   CVE-2026-145694:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:06.377333629Z
+    checked_at: 2026-12-12T02:13:30.01636347Z
   CVE-2026-145696:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:06.581185776Z
+    checked_at: 2026-12-12T02:13:30.202800036Z
   CVE-2026-145697:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:06.800302401Z
+    checked_at: 2026-12-12T02:13:30.390215923Z
   CVE-2026-145698:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:07.024670917Z
+    checked_at: 2026-12-12T02:13:30.575135359Z
   CVE-2026-145700:
     status: verified
-    source: nvd
-    checked_at: 2026-12-10T19:51:07.245681913Z
+    source: cve_program
+    checked_at: 2026-12-12T02:13:30.760431456Z
   CVE-2026-145701:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:07.538060057Z
+    checked_at: 2026-12-12T02:13:30.945845903Z
   CVE-2026-145702:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-10T19:51:07.744026774Z
+    source: nvd
+    checked_at: 2026-12-12T02:13:31.079156871Z
   CVE-2026-145703:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:07.967280939Z
+    checked_at: 2026-12-12T02:13:31.349490936Z
   CVE-2026-145704:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:08.171033095Z
+    checked_at: 2026-12-12T02:13:31.535774253Z
   CVE-2026-145705:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:08.376587251Z
+    checked_at: 2026-12-12T02:13:31.720401289Z
   CVE-2026-145706:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:08.581348437Z
+    checked_at: 2026-12-12T02:13:31.906081786Z
   CVE-2026-145707:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:08.801502063Z
+    checked_at: 2026-12-12T02:13:32.091063693Z
   CVE-2026-145708:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:09.009514099Z
+    checked_at: 2026-12-12T02:13:32.27751162Z
   CVE-2026-145709:
     status: verified
     source: cve_program
-    checked_at: 2026-12-10T19:51:09.222875905Z
+    checked_at: 2026-12-12T02:13:32.462859557Z
   CVE-2026-145711:
     status: unavailable
     source: cve_program
-    checked_at: 2026-12-11T16:33:24.095226962Z
+    checked_at: 2026-12-12T10:28:40.327179847Z
   CVE-2026-145712:
     status: unavailable
     source: cve_program
-    checked_at: 2026-12-11T16:33:24.282006498Z
+    checked_at: 2026-12-12T10:28:50.412559312Z
   CVE-2026-145713:
-    status: unavailable
+    status: not_found
     source: cve_program
-    checked_at: 2026-12-11T16:33:24.476409715Z
+    checked_at: 2026-12-12T10:28:50.635888688Z
 cves:
   - id: CVE-2023-35373
     product: Mono
@@ -7968,6 +7985,8 @@ cves:
     kev_status: "false"
   - id: CVE-2026-77910
     product: Exchange Server (2016 CU23)
+    cvss: 8.8
+    epss: 0.00849
     kev_status: "false"
   - id: CVE-2019-1301
     product: .NET Core (2.1, 2.2)
@@ -8207,6 +8226,7 @@ cves:
   - id: CVE-2026-122284
     product: Windows Update Stack
     cvss: 7.8
+    epss: 0.00341
     kev_status: "false"
   - id: CVE-2026-122294
     product: Encrypting File System
@@ -8348,6 +8368,7 @@ cves:
   - id: CVE-2026-122589
     product: Windows
     cvss: 7.8
+    epss: 0.00341
     kev_status: "false"
   - id: CVE-2026-122590
     product: Winlogon
@@ -8519,6 +8540,8 @@ cves:
     kev_status: "false"
   - id: CVE-2026-122743
     product: Windows
+    cvss: 7
+    epss: 0.0027
     kev_status: "false"
   - id: CVE-2026-122744
     product: Windows AppX Deployment Service
@@ -8583,10 +8606,12 @@ cves:
   - id: CVE-2026-122789
     product: Visual Studio Code
     cvss: 8.8
+    epss: 0.00796
     kev_status: "false"
   - id: CVE-2026-122791
     product: Windows Biometric Service
     cvss: 7.8
+    epss: 0.00341
     kev_status: "false"
   - id: CVE-2026-122793
     product: Windows DNS
@@ -8673,6 +8698,7 @@ cves:
   - id: CVE-2026-122849
     product: Windows Kernel
     cvss: 7.8
+    epss: 0.00341
     kev_status: "false"
   - id: CVE-2026-122853
     product: Windows
@@ -8730,10 +8756,13 @@ cves:
     kev_status: "false"
   - id: CVE-2026-122906
     product: Windows
+    cvss: 7.5
+    epss: 0.00621
     kev_status: "false"
   - id: CVE-2026-122907
     product: Windows
     cvss: 8.8
+    epss: 0.00837
     kev_status: "false"
   - id: CVE-2026-122908
     product: Windows
@@ -8810,6 +8839,8 @@ cves:
     kev_status: "false"
   - id: CVE-2026-122973
     product: Windows AppX Deployment Service
+    cvss: 7
+    epss: 0.00295
     kev_status: "false"
   - id: CVE-2026-122975
     product: Windows DNS
@@ -8817,6 +8848,8 @@ cves:
     kev_status: "false"
   - id: CVE-2026-122978
     product: Hyper-V
+    cvss: 7.2
+    epss: 0.00331
     kev_status: "false"
   - id: CVE-2026-122981
     product: SharePoint
@@ -8889,6 +8922,8 @@ cves:
     kev_status: "false"
   - id: CVE-2026-124119
     product: Windows Search Component
+    cvss: 7.8
+    epss: 0.00341
     kev_status: "false"
   - id: CVE-2026-124120
     product: Windows Event Logging Service
@@ -8943,6 +8978,7 @@ cves:
   - id: CVE-2026-124202
     product: Windows Fast FAT Driver
     cvss: 7.8
+    epss: 0.00341
     kev_status: "false"
   - id: CVE-2026-124203
     product: Windows Management Instrumentation
@@ -8951,6 +8987,7 @@ cves:
   - id: CVE-2026-124208
     product: Office Excel
     cvss: 8.8
+    epss: 0.01495
     kev_status: "false"
   - id: CVE-2026-124232
     product: Office SharePoint
@@ -9013,6 +9050,7 @@ cves:
   - id: CVE-2026-125464
     product: Windows Performance Counters
     cvss: 7.5
+    epss: 0.00621
     kev_status: "false"
   - id: CVE-2026-125471
     product: Windows Management Instrumentation
@@ -9136,6 +9174,7 @@ cves:
   - id: CVE-2026-125554
     product: Windows
     cvss: 8.1
+    epss: 0.00723
     kev_status: "false"
   - id: CVE-2026-125555
     product: Office Excel
@@ -9183,6 +9222,7 @@ cves:
   - id: CVE-2026-125587
     product: Windows Connected User Experiences and Telemetry
     cvss: 7
+    epss: 0.0027
     kev_status: "false"
   - id: CVE-2026-125590
     product: Azure CLI
@@ -9205,6 +9245,8 @@ cves:
     kev_status: "false"
   - id: CVE-2026-125600
     product: Windows TCP/IP
+    cvss: 7.5
+    epss: 0.00508
     kev_status: "false"
   - id: CVE-2026-125601
     product: Hyper-V
@@ -9424,6 +9466,7 @@ cves:
   - id: CVE-2026-128163
     product: Encrypting File System
     cvss: 7
+    epss: 0.00207
     kev_status: "false"
   - id: CVE-2026-128164
     product: Windows Remote Assistance
@@ -9481,6 +9524,7 @@ cves:
   - id: CVE-2026-128276
     product: Servicing Stack Updates
     cvss: 7.8
+    epss: 0.00341
     kev_status: "false"
   - id: CVE-2026-128280
     product: Hyper-V
@@ -9547,6 +9591,7 @@ cves:
   - id: CVE-2026-129194
     product: Windows Mobile Broadband
     cvss: 7
+    epss: 0.0027
     kev_status: "false"
   - id: CVE-2026-129197
     product: Hyper-V
@@ -9633,6 +9678,7 @@ cves:
   - id: CVE-2026-130104
     product: OneNote
     cvss: 7.5
+    epss: 0.00621
     kev_status: "false"
   - id: CVE-2026-130105
     product: Office Word
@@ -9668,10 +9714,12 @@ cves:
   - id: CVE-2026-130116
     product: Excel
     cvss: 8.8
+    epss: 0.00819
     kev_status: "false"
   - id: CVE-2026-130117
     product: Office Word
     cvss: 8.8
+    epss: 0.00819
     kev_status: "false"
   - id: CVE-2026-130119
     product: Office Excel
@@ -9720,6 +9768,7 @@ cves:
   - id: CVE-2026-130135
     product: Office
     cvss: 8.8
+    epss: 0.00837
     kev_status: "false"
   - id: CVE-2026-130136
     product: Office Word
@@ -9728,6 +9777,7 @@ cves:
   - id: CVE-2026-130137
     product: Office Excel
     cvss: 8.8
+    epss: 0.00819
     kev_status: "false"
   - id: CVE-2026-130140
     product: Office
@@ -9749,6 +9799,7 @@ cves:
   - id: CVE-2026-130145
     product: Office Word
     cvss: 8.8
+    epss: 0.00819
     kev_status: "false"
   - id: CVE-2026-130146
     product: Excel
@@ -9820,6 +9871,8 @@ cves:
     kev_status: "false"
   - id: CVE-2026-130202
     product: Office Word
+    cvss: 8.8
+    epss: 0.00819
     kev_status: "false"
   - id: CVE-2026-130204
     product: Office Excel
@@ -9839,6 +9892,7 @@ cves:
   - id: CVE-2026-130210
     product: Microsoft Office Excel
     cvss: 7.5
+    epss: 0.00621
     kev_status: "false"
   - id: CVE-2026-130213
     product: Office Excel
@@ -9858,6 +9912,7 @@ cves:
   - id: CVE-2026-130217
     product: Office Excel
     cvss: 7.8
+    epss: 0.00479
     kev_status: "false"
   - id: CVE-2026-130218
     product: Office Visio
@@ -9923,6 +9978,7 @@ cves:
   - id: CVE-2026-130239
     product: Office Excel
     cvss: 8.8
+    epss: 0.00837
     kev_status: "false"
   - id: CVE-2026-130240
     product: Office Word
@@ -10034,6 +10090,7 @@ cves:
   - id: CVE-2026-130272
     product: Office Excel
     cvss: 8.8
+    epss: 0.00837
     kev_status: "false"
   - id: CVE-2026-130273
     product: Office Outlook
@@ -10059,6 +10116,7 @@ cves:
   - id: CVE-2026-130279
     product: Office Word
     cvss: 8.8
+    epss: 0.00819
     kev_status: "false"
   - id: CVE-2026-130280
     product: Excel
@@ -10123,6 +10181,7 @@ cves:
   - id: CVE-2026-131660
     product: Office Publisher
     cvss: 7.8
+    epss: 0.00477
     kev_status: "false"
   - id: CVE-2026-131661
     product: Excel
@@ -10213,6 +10272,7 @@ cves:
   - id: CVE-2026-132587
     product: Skype for Business
     cvss: 7.4
+    epss: 0.00406
     kev_status: "false"
   - id: CVE-2026-133277
     product: Skype for Business
@@ -10266,6 +10326,7 @@ cves:
   - id: CVE-2026-133380
     product: SQL Server
     cvss: 8.8
+    epss: 0.01398
     kev_status: "false"
   - id: CVE-2026-133381
     product: SQL Server
@@ -10447,6 +10508,7 @@ cves:
   - id: CVE-2026-135309
     product: Windows Fax and Scan Service
     cvss: 7.5
+    epss: 0.012
     kev_status: "false"
   - id: CVE-2026-135313
     product: Windows Message Queuing
@@ -10505,10 +10567,12 @@ cves:
   - id: CVE-2026-135349
     product: Windows Server
     cvss: 7
+    epss: 0.0054
     kev_status: "false"
   - id: CVE-2026-135351
     product: Windows
     cvss: 7.5
+    epss: 0.00423
     kev_status: "false"
   - id: CVE-2026-135352
     product: Microsoft QUIC
@@ -10538,6 +10602,7 @@ cves:
   - id: CVE-2026-136562
     product: SharePoint
     cvss: 9.8
+    epss: 0.05414
     kev_status: "false"
   - id: CVE-2026-136563
     product: Visual Studio
@@ -10618,6 +10683,7 @@ cves:
   - id: CVE-2026-137210
     product: Quality Windows Audio/Video Experience
     cvss: 7
+    epss: 0.00503
     kev_status: "false"
   - id: CVE-2026-137211
     product: Windows Work Folder Service
@@ -10804,6 +10870,7 @@ cves:
   - id: CVE-2026-141655
     product: Outlook
     cvss: 7.5
+    epss: 0.00704
     kev_status: "false"
   - id: CVE-2026-141656
     product: Office Outlook
@@ -10812,6 +10879,7 @@ cves:
   - id: CVE-2026-141657
     product: Outlook
     cvss: 8.8
+    epss: 0.00948
     kev_status: "false"
   - id: CVE-2026-141659
     product: Office PowerPoint
@@ -10898,6 +10966,7 @@ cves:
   - id: CVE-2026-142671
     product: Windows
     cvss: 7.8
+    epss: 0.00333
     kev_status: "false"
   - id: CVE-2026-142672
     product: Windows
@@ -10975,6 +11044,7 @@ cves:
   - id: CVE-2026-142732
     product: SQL Server
     cvss: 8.8
+    epss: 0.00925
     kev_status: "false"
   - id: CVE-2026-142740
     product: Windows Management Instrumentation
@@ -10987,6 +11057,7 @@ cves:
   - id: CVE-2026-142744
     product: SQL Server ODBC Driver
     cvss: 8.8
+    epss: 0.00607
     kev_status: "false"
   - id: CVE-2026-142747
     product: Windows DNS
@@ -11066,6 +11137,7 @@ cves:
   - id: CVE-2026-144359
     product: Visual Studio
     cvss: 8.2
+    epss: 0.0076
     kev_status: "false"
   - id: CVE-2026-144360
     product: Visual Studio
@@ -11148,6 +11220,7 @@ cves:
   - id: CVE-2026-145304
     product: Windows Smart Card
     cvss: 7.8
+    epss: 0.00319
     kev_status: "false"
   - id: CVE-2026-145305
     product: Windows Fax and Scan Service
@@ -11224,6 +11297,7 @@ cves:
   - id: CVE-2026-145702
     product: Windows Storage
     cvss: 7
+    epss: 0.00156
     kev_status: "false"
   - id: CVE-2026-145704
     product: Windows
@@ -11232,7 +11306,8 @@ cves:
   - id: CVE-2026-145705
     product: HTTP.sys
     cvss: 7.5
-    kev_status: "false"
+    kev: true
+    kev_status: "true"
   - id: CVE-2026-145706
     product: Office Excel
     cvss: 8.8
@@ -11376,6 +11451,7 @@ cves:
   - id: CVE-2026-134147
     product: Windows
     cvss: 6.6
+    epss: 0.004
     kev_status: "false"
   - id: CVE-2026-134150
     product: Local Security Authority Server
@@ -11432,6 +11508,7 @@ cves:
   - id: CVE-2026-136566
     product: Visual Studio
     cvss: 5.5
+    epss: 0.0036
     kev_status: "false"
   - id: CVE-2026-137220
     product: Routing and Remote Access Service
@@ -11592,6 +11669,7 @@ cves:
   - id: CVE-2026-142677
     product: Windows Portable Device MTP Driver
     cvss: 5.5
+    epss: 0.00404
     kev_status: "false"
   - id: CVE-2026-142680
     product: Windows Private Character Editor
@@ -11707,6 +11785,7 @@ cves:
   - id: CVE-2026-145272
     product: Windows Portable Device MTP Driver
     cvss: 6.3
+    epss: 0.00297
     kev_status: "false"
   - id: CVE-2026-145273
     product: Windows Portable Device MTP Driver
@@ -11727,6 +11806,7 @@ cves:
   - id: CVE-2026-145278
     product: Windows Point of Service
     cvss: 2.1
+    epss: 0.00288
     kev_status: "false"
   - id: CVE-2026-145279
     product: Windows Point of Service
@@ -11804,6 +11884,7 @@ cves:
   - id: CVE-2026-145317
     product: Windows Kernel
     cvss: 6.4
+    epss: 0.00254
     kev_status: "false"
   - id: CVE-2026-145319
     product: Windows
@@ -11873,10 +11954,12 @@ cves:
   - id: CVE-2026-144365
     product: Hyper-V
     cvss: 6.3
+    epss: 0.00588
     kev_status: "false"
   - id: CVE-2026-124112
     product: Azure Functions
     cvss: 5.9
+    epss: 0.00622
     kev_status: "false"
   - id: CVE-2026-145694
     product: Visual Studio Code
@@ -12002,6 +12085,7 @@ cves:
   - id: CVE-2026-125459
     product: Windows
     cvss: 5.4
+    epss: 0.00483
     kev_status: "false"
   - id: CVE-2026-125465
     product: Windows
@@ -12042,6 +12126,7 @@ cves:
   - id: CVE-2026-125528
     product: Active Directory
     cvss: 6.5
+    epss: 0.01288
     kev_status: "false"
   - id: CVE-2026-125537
     product: Windows HTTP.sys
@@ -12079,10 +12164,12 @@ cves:
   - id: CVE-2026-126529
     product: Windows Web Threat Defense User Service
     cvss: 5.5
+    epss: 0.00309
     kev_status: "false"
   - id: CVE-2026-126531
     product: Windows Projected File System
     cvss: 5.5
+    epss: 0.00309
     kev_status: "false"
   - id: CVE-2026-127931
     product: Windows MIDI Service Module
@@ -12094,6 +12181,8 @@ cves:
     kev_status: "false"
   - id: CVE-2026-127952
     product: Windows Connected User Experiences and Telemetry
+    cvss: 4.7
+    epss: 0.00275
     kev_status: "false"
   - id: CVE-2026-127964
     product: Windows Private Character Editor
@@ -12111,6 +12200,7 @@ cves:
   - id: CVE-2026-127989
     product: Windows
     cvss: 6.3
+    epss: 0.00318
     kev_status: "false"
   - id: CVE-2026-127994
     product: Windows Event Logging Service
@@ -12127,6 +12217,7 @@ cves:
   - id: CVE-2026-128142
     product: Internet Information Services
     cvss: 8.1
+    epss: 0.00723
     kev_status: "false"
   - id: CVE-2026-128150
     product: Windows Storage Spaces Controller
@@ -12151,6 +12242,7 @@ cves:
   - id: CVE-2026-128179
     product: Windows
     cvss: 6.5
+    epss: 0.00414
     kev_status: "false"
   - id: CVE-2026-128191
     product: Windows Overlay Filter
@@ -12192,6 +12284,7 @@ cves:
   - id: CVE-2026-128291
     product: Windows
     cvss: 5.3
+    epss: 0.00828
     kev_status: "false"
   - id: CVE-2026-128293
     product: Windows Console Driver
@@ -12268,6 +12361,7 @@ cves:
   - id: CVE-2026-129206
     product: SharePoint
     cvss: 5.4
+    epss: 0.00391
     kev_status: "false"
   - id: CVE-2026-129211
     product: Office Excel
@@ -12292,10 +12386,12 @@ cves:
   - id: CVE-2026-130115
     product: Office
     cvss: 6.5
+    epss: 0.00922
     kev_status: "false"
   - id: CVE-2026-130118
     product: Excel
     cvss: 6.5
+    epss: 0.00922
     kev_status: "false"
   - id: CVE-2026-130126
     product: Office
@@ -12406,6 +12502,7 @@ cves:
   - id: CVE-2026-131675
     product: Windows
     cvss: 6.6
+    epss: 0.00307
     kev_status: "false"
   - id: CVE-2026-131677
     product: Windows WLAN AutoConfig Service
@@ -12484,6 +12581,7 @@ cves:
   - id: CVE-2026-134087
     product: SQL Server
     cvss: 5.3
+    epss: 0.00713
     kev_status: "false"
   - id: CVE-2026-134088
     product: SQL Server
@@ -12504,6 +12602,7 @@ cves:
   - id: CVE-2026-134097
     product: SQL Server
     cvss: 5.9
+    epss: 0.00726
     kev_status: "false"
   - id: CVE-2026-134099
     product: SQL Server
@@ -12541,6 +12640,7 @@ cves:
   - id: CVE-2026-134118
     product: SQL Server
     cvss: 5.9
+    epss: 0.00972
     kev_status: "false"
   - id: CVE-2026-134119
     product: Azure SQL Database
@@ -12565,6 +12665,7 @@ cves:
   - id: CVE-2026-122287
     product: Windows
     cvss: 5.3
+    epss: 0.00461
     kev_status: "false"
   - id: CVE-2026-122289
     product: Windows
@@ -12626,6 +12727,7 @@ cves:
   - id: CVE-2026-122620
     product: Windows DHCP Server
     cvss: 6.5
+    epss: 0.00594
     kev_status: "false"
   - id: CVE-2026-122625
     product: Windows DNS Server
@@ -12820,6 +12922,7 @@ cves:
   - id: CVE-2026-67649
     product: SQL Server
     cvss: 4.9
+    epss: 0.01004
     kev_status: "false"
   - id: CVE-2026-123397
     product: Windows User Profile Service
@@ -12963,6 +13066,7 @@ cves:
   - id: CVE-2026-139930
     product: Visual Studio Code
     cvss: 7
+    epss: 0.00582
     kev_status: "false"
   - id: CVE-2026-142661
     product: Visual Studio
@@ -12994,6 +13098,7 @@ cves:
   - id: CVE-2026-145342
     product: Visual Studio
     cvss: 5.5
+    epss: 0.00734
     kev_status: "false"
   - id: CVE-2026-145692
     product: Visual Studio
@@ -13039,6 +13144,7 @@ cves:
   - id: CVE-2026-133285
     product: .NET
     cvss: 7.5
+    epss: 0.012
     kev_status: "false"
   - id: CVE-2026-125151
     product: Windows DNS Server
@@ -13047,6 +13153,7 @@ cves:
   - id: CVE-2026-125509
     product: Windows
     cvss: 6.6
+    epss: 0.00466
     kev_status: "false"
   - id: CVE-2026-125519
     product: Windows
@@ -13092,6 +13199,7 @@ cves:
   - id: CVE-2026-130180
     product: SharePoint
     cvss: 6.5
+    epss: 0.01126
     kev_status: "false"
   - id: CVE-2026-130282
     product: Office Word
@@ -13104,6 +13212,7 @@ cves:
   - id: CVE-2026-133388
     product: SQL Server
     cvss: 6.6
+    epss: 0.01216
     kev_status: "false"
   - id: CVE-2026-133283
     product: SQL Server
@@ -13172,6 +13281,7 @@ cves:
   - id: CVE-2026-135324
     product: Windows SMB Client
     cvss: 4.7
+    epss: 0.00318
     kev_status: "false"
   - id: CVE-2026-137205
     product: Windows Client for NFS
@@ -13220,7 +13330,7 @@ cves:
   - id: CVE-2026-96231
     product: Visual Studio 2022
     cvss: 7.8
-    epss: 0.00411
+    epss: 0.00401
     kev_status: "false"
   - id: CVE-2026-96232
     product: Visual Studio 2022
@@ -13275,12 +13385,12 @@ cves:
   - id: CVE-2018-0986
     product: Exchange Server
     cvss: 8.8
-    epss: 0.63268
+    epss: 0.56407
     kev_status: "false"
   - id: CVE-2019-1161
     product: Windows Defender Engine
     cvss: 7.1
-    epss: 0.00951
+    epss: 0.00896
     kev_status: "false"
   - id: CVE-2019-1255
     product: Windows Defender Engine
@@ -13362,7 +13472,7 @@ cves:
     kev_status: "false"
   - id: CVE-2023-38155
     cvss: 7
-    epss: 0.01318
+    epss: 0.01507
     kev_status: "false"
   - id: CVE-2023-36561
     product: Azure DevOps Server
@@ -13398,15 +13508,8 @@ cves:
     epss: 0.00688
     kev_status: "false"
 references:
-  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134156
+  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130224
 updates:
-  - at: "2026-12-11T00:32:45Z"
-    level: L3
-    summary: KEV CVE-2026-105519
-    sources:
-      - cisa-kev
-    source_urls:
-      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
   - at: "2026-12-11T00:56:54Z"
     level: L2
     summary: added CVE-2026-145713
@@ -13429,6 +13532,13 @@ updates:
       - msrc
     source_urls:
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134156
+  - at: "2026-12-17T03:01:18Z"
+    level: L3
+    summary: KEV CVE-2026-145705
+    sources:
+      - cisa-kev
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 ---
 
 ## Overview

@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-10-apache-http-server-vulnerabilities
 event_id: brief-2026-12-10-apache-http-server-vulnerabilities
-revision: 2
-activity_at: "2026-12-15T11:13:20Z"
+revision: 3
+activity_at: "2026-12-17T03:02:14Z"
 revision_history:
   - revision: 2
     at: "2026-12-15T11:13:20Z"
@@ -17,18 +17,33 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2024-38474
+  - revision: 3
+    at: "2026-12-17T03:02:14Z"
+    checksum: sha256:fed098bca25d6d4ae10ad05b92625bb369eb7ea7d9781361ccfd44cfefc928bd
+    summary: exploited:true; KEV CVE-2024-38474
+    changed_fields:
+      - cves
+      - exploitation_evidence
+      - lastmod
+      - updates
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 title: 'Apache HTTP Server: Multiple vulnerabilities'
 slug: 2026-12-apache-http-server-vulnerabilities
 description: The Apache HTTP Server is affected by multiple vulnerabilities that may allow a remote attacker to bypass security measures, manipulate or delete files, cause a denial-of-service, or execute arbitrary code.
 date: "2026-12-10T12:35:31Z"
-lastmod: "2026-12-11T17:57:57Z"
-type: advisory
+lastmod: "2026-12-17T03:01:18Z"
+type: threat
 types:
-  - advisory
+  - threat
 severities:
   - high
+exploited: true
 exploitation_evidence:
-  status: unknown
+  status: confirmed_active
+  source_url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  observed_at: "2026-12-16T00:00:00Z"
+  confidence: high
 source_assessment:
   reliability: A
   credibility: "1"
@@ -53,7 +68,8 @@ cves:
   - id: CVE-2024-38474
     cvss: 9.8
     epss: 0.02456
-    kev_status: "false"
+    kev: true
+    kev_status: "true"
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5165
   - https://nvd.nist.gov/vuln/detail/CVE-2024-38474
@@ -76,6 +92,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2024-38474
+  - at: "2026-12-17T03:01:18Z"
+    level: L3
+    summary: exploited:true; KEV CVE-2024-38474
+    sources:
+      - cisa-kev
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 ---
 
 ## Overview
