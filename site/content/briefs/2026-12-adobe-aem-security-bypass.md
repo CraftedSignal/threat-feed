@@ -1,19 +1,40 @@
 ---
 brief_id: brief-2026-12-17-adobe-aem-security-bypass
 event_id: brief-2026-12-17-adobe-aem-security-bypass
-revision: 1
-activity_at: "2026-12-17T15:40:07Z"
+revision: 2
+activity_at: "2026-12-17T18:44:34Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-17T18:44:34Z"
+    checksum: sha256:a00510e4f2ea6412c0dc71fe3b9bdca051d184286555aefc68441f35e151e7e6
+    summary: exploited:true; KEV CVE-2025-54249; added CVE-2025-54249; experience manager version <= 6.5.23.0
+    changed_fields:
+      - affected_products
+      - cpes
+      - cve_verification
+      - cves
+      - exploitation_evidence
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://www.cve.org/CVERecord?id=CVE-2025-54249
 title: 'Adobe Experience Manager: Security bypass and information disclosure'
 slug: 2026-12-adobe-aem-security-bypass
 description: Adobe Experience Manager contains multiple vulnerabilities that can be exploited by a remote, authenticated attacker to bypass security measures and disclose sensitive information.
 date: "2026-12-17T15:40:07Z"
-type: advisory
+lastmod: "2026-12-17T18:36:18Z"
+type: threat
 types:
-  - advisory
+  - threat
 severities:
   - high
+exploited: true
 exploitation_evidence:
-  status: unknown
+  status: confirmed_active
+  source_url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  observed_at: "2026-12-17T15:40:07Z"
+  confidence: high
 source_assessment:
   reliability: A
   credibility: "1"
@@ -22,18 +43,46 @@ source_assessment:
 qa_status:
   verdict: pass
   validation_status: no_atomic_mapping
+cpes:
+  - cpe:2.3:a:adobe:experience_manager:*:*:*:*:-:*:*:*
+  - cpe:2.3:a:adobe:experience_manager:*:*:*:*:aem_cloud_service:*:*:*
+  - cpe:2.3:a:adobe:experience_manager:6.5:-:*:*:lts:*:*:*
+  - cpe:2.3:a:adobe:experience_manager:6.5:sp1:*:*:lts:*:*:*
 vendors:
   - Adobe
 products:
   - Experience Manager
+product_versions:
+  - product: Experience Manager
+    range: <= 6.5.23.0
+cve_verification:
+  CVE-2025-54249:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-17T18:36:17.738463365Z
+cves:
+  - id: CVE-2025-54249
+    cvss: 6.5
+    epss: 0.24631
+    kev: true
+    kev_status: "true"
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2011
+  - https://www.cve.org/CVERecord?id=CVE-2025-54249
 action_plan:
   priority: elevated
   mitigation_plan:
     - priority: immediate
       action: Review the official Adobe security advisory and apply vendor-recommended patches for all affected Adobe Experience Manager instances.
       evidence: An authenticated, remote attacker can exploit these vulnerabilities to bypass security restrictions, resulting in the unauthorized disclosure of sensitive information.
+updates:
+  - at: "2026-12-17T18:36:18Z"
+    level: L3
+    summary: exploited:true; KEV CVE-2025-54249; added CVE-2025-54249; experience manager version <= 6.5.23.0
+    sources:
+      - cisa-kev
+    source_urls:
+      - https://www.cve.org/CVERecord?id=CVE-2025-54249
 ---
 
 ## Overview
