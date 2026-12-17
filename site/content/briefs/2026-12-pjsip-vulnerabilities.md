@@ -1,12 +1,26 @@
 ---
 brief_id: brief-2026-12-16-pjsip-vulnerabilities
 event_id: brief-2026-12-16-pjsip-vulnerabilities
-revision: 1
-activity_at: "2026-12-16T17:56:08Z"
+revision: 2
+activity_at: "2026-12-17T15:45:14Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-17T15:45:14Z"
+    checksum: sha256:7b28774c0c0d9350c3708d85073647daa6b7c9a326d4bbf6d551f3e68e01239a
+    summary: added coverage for PJSIP
+    changed_fields:
+      - action_plan
+      - lastmod
+      - references
+      - ttps
+      - updates
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5372
 title: 'PJSIP: Denial of service and security bypass vulnerabilities'
 slug: 2026-12-pjsip-vulnerabilities
 description: PJSIP contains multiple vulnerabilities that can be exploited by a remote, unauthenticated attacker to cause a denial-of-service condition or to bypass security measures.
 date: "2026-12-16T17:56:08Z"
+lastmod: "2026-12-17T15:44:24Z"
 type: advisory
 types:
   - advisory
@@ -32,8 +46,14 @@ mitre_ttps:
     technique_name: Network Denial of Service
     evidence: Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in PJSIP ausnutzen, um einen Denial of Service Angriff durchzuführen oder Sicherheitsmaßnahmen zu umgehen.
     confidence_band: high
+  - tactic_id: TA0040
+    tactic_name: Impact
+    technique_id: T1499
+    technique_name: Endpoint Denial of Service
+    evidence: Ein entfernter Angreifer kann mehrere Schwachstellen in PJSIP ausnutzen, um einen Denial of Service Angriff durchzuführen.
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5341
+  - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5372
 action_plan:
   priority: elevated
   immediate_actions:
@@ -48,6 +68,20 @@ action_plan:
       confidence: medium
       disposition: hunt_now
       evidence: Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in PJSIP ausnutzen.
+    - lead: Monitor for anomalous SIP traffic volume or malformed SIP packets that may correlate with service instability in PJSIP-based applications.
+      technique_id: T1499
+      priority: medium
+      confidence: medium
+      disposition: close_gap_first
+      evidence: Ein entfernter Angreifer kann mehrere Schwachstellen in PJSIP ausnutzen, um einen Denial of Service Angriff durchzuführen.
+updates:
+  - at: "2026-12-17T15:44:24Z"
+    level: L1
+    summary: added coverage for PJSIP
+    sources:
+      - bsi
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5372
 ---
 
 ## Overview
