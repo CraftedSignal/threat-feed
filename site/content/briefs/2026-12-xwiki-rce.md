@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-04-xwiki-rce
 event_id: brief-2026-12-04-xwiki-rce
-revision: 2
-activity_at: "2026-12-10T18:48:53Z"
+revision: 3
+activity_at: "2026-12-17T15:49:27Z"
 revision_history:
   - revision: 2
     at: "2026-12-10T18:48:53Z"
@@ -15,11 +15,22 @@ revision_history:
       - updates
     source_urls:
       - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5184
+  - revision: 3
+    at: "2026-12-17T15:49:27Z"
+    checksum: sha256:b928a3d409625f42b3a914b0f8f112f728af948be7096855e8a2b215e8e665b4
+    summary: added coverage for XWiki
+    changed_fields:
+      - action_plan
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5364
 title: 'XWiki: Remote code execution vulnerability'
 slug: 2026-12-xwiki-rce
 description: A vulnerability in XWiki allows a remote, authenticated attacker to execute arbitrary program code.
 date: "2026-12-04T14:00:52Z"
-lastmod: "2026-12-10T18:48:19Z"
+lastmod: "2026-12-17T15:46:21Z"
 type: advisory
 types:
   - advisory
@@ -49,6 +60,7 @@ mitre_ttps:
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4999
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5184
+  - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5364
 action_plan:
   priority: elevated
   owners:
@@ -86,12 +98,25 @@ action_plan:
       confidence: medium
       disposition: hunt_now
       evidence: The advisory indicates an RCE vulnerability exists in XWiki.
+    - lead: Monitor XWiki application logs for unusual administrative activity or successful authentication followed by unexpected server-side process execution.
+      technique_id: T1059
+      data_needed:
+        - XWiki access logs
+        - XWiki application server logs
+        - System process execution logs
+      priority: medium
+      confidence: medium
+      disposition: hunt_now
+      evidence: Ein entfernter, authentisierter Angreifer kann mehrere Schwachstellen in xwiki ausnutzen, um beliebigen Programmcode auszuführen.
   mitigation_plan:
     - priority: short_term
       action: Patch XWiki to recommended secure version once released by vendor
       owner: IT Operations
       addresses: XWiki code execution vulnerability
       evidence: Vendor security advisory
+    - priority: immediate
+      action: Inventory all XWiki instances and restrict administrative access to trusted personnel.
+      evidence: The advisory indicates that exploitation requires authentication.
 updates:
   - at: "2026-12-10T18:48:19Z"
     level: L1
@@ -100,6 +125,13 @@ updates:
       - bsi
     source_urls:
       - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5184
+  - at: "2026-12-17T15:46:21Z"
+    level: L1
+    summary: added coverage for XWiki
+    sources:
+      - bsi
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5364
 ---
 
 ## Overview
