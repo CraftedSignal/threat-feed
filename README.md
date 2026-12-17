@@ -64,6 +64,18 @@ The footer links to a shared deployment-details page, which works without JavaSc
 
 The main branch requires `Static Site Contracts`, Site Deploy `validate`, `Analyze Website`, `Dependency Review` and `Secret Scanning`. These replace the old feed Go checks; Go tests, lint, formatting, module hygiene and vulnerability checks belong to ti-bot. Keep repository rules aligned with these workflow job names when changing CI.
 
+### Held briefs
+
+The production Site Deploy validates every brief changed since the last successful production run. A brief that fails is **held back** instead of stopping the deploy: the site is built without its failing version (the deployed version stays when there was one, otherwise the brief is not published), everything else deploys, and the run stays green. `.github/scripts/hold-invalid-briefs.py` does this; the `validate` job for pull requests is unchanged and still rejects any failing brief.
+
+- **State.** The last job of a production run publishes the artifact `held-briefs` (`held-briefs.json`, `held-briefs.md`, kept 90 days), and only when every other job of that run succeeded. The next run reads the list of the newest such run, revalidates every held brief on its own against the base it was first held at, and releases it as soon as it validates (the bot amended it, or the validator pin changed). A list that does not describe the commit being built on is refused, because a brief held since then would be deployed.
+- **Alert.** One issue labelled `held-brief` shows the held briefs and the validator's message. Its text is the current list; a comment is added when the list changes, and the issue is closed when nothing is held. The issue is updated before subscribers are told about the batch.
+- **Guards.** More than 3 briefs newly failing in one run, or more than 10 held in total, fails the run as before: that points to a validator or pin problem, not a bad brief. A STIX failure always fails the run; STIX files are never held. A held path outside `site/content/briefs/*.md`, an unreadable state, or a validator that exits with anything other than 0 or 1 also fails the run. So does a failing brief whose file name has characters other than letters, digits, `.`, `_` and `-`, a rename of a held brief, a new brief at the old path of a held rename, and a held brief whose base commit is no longer in the repository: in these cases the deployed version cannot be kept safely.
+- **Missing or stale state.** If the previous run used the gate but its list is missing, expired or refused, the run fails rather than guess. After confirming that nothing is held, run Site Deploy by hand with `assume_no_held_briefs` set; that run starts from an empty list.
+- **Known limit.** Only brief files are held. A held brief's STIX objects, `output/*` files and release assets may already be published.
+
+Operator steps: read the issue, then either have the bot amend the brief through its normal path, or fix the validator pin in `.github/tooling/feedcheck.json`. The next production run releases the brief and comments on the issue.
+
 Build `feedgen` and `feedcheck` from a reviewed ti-bot checkout, then run them **from this feed checkout**:
 
 ```bash
