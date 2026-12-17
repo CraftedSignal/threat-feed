@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-17-php-security-update
 event_id: brief-2026-12-17-php-security-update
-revision: 2
-activity_at: "2026-12-17T20:28:14Z"
+revision: 3
+activity_at: "2026-12-17T22:57:08Z"
 revision_history:
   - revision: 2
     at: "2026-12-17T20:28:14Z"
@@ -18,11 +18,23 @@ revision_history:
       - updates
     source_urls:
       - https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/
+  - revision: 3
+    at: "2026-12-17T22:57:08Z"
+    checksum: sha256:077c6412fa7bb575380467a4dd39a4aa94c41e5d13ac9a9883979f384571a840
+    summary: new product
+    changed_fields:
+      - affected_products
+      - cve_verification
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-php-could-allow-for-remote-code-execution_2026-161
 title: 'PHP: Multiple security vulnerabilities'
 slug: 2026-12-php-security-update
 description: The Canadian Centre for Cyber Security has issued an advisory regarding security vulnerabilities affecting multiple versions of the PHP programming language.
 date: "2026-12-17T17:02:55Z"
-lastmod: "2026-12-17T20:18:56Z"
+lastmod: "2026-12-17T22:51:39Z"
 type: advisory
 types:
   - advisory
@@ -44,6 +56,7 @@ vendors:
   - PHP
 products:
   - PHP
+  - PHP (8.2 < 8.2.37, 8.3 < 8.3.38, 8.4 < 8.4.29, 8.5 < 8.5.14, 8.6 < 8.6.1)
 product_versions:
   - product: PHP
     range: 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1
@@ -61,23 +74,23 @@ cve_verification:
   CVE-2026-128988:
     status: verified
     source: nvd
-    checked_at: 2026-12-17T20:05:19.590191614Z
+    checked_at: 2026-12-17T22:51:38.086670583Z
   CVE-2026-150630:
     status: verified
     source: nvd
-    checked_at: 2026-12-17T20:05:20.107821505Z
+    checked_at: 2026-12-17T22:51:38.628982634Z
   CVE-2026-150691:
     status: verified
     source: nvd
-    checked_at: 2026-12-17T20:05:17.730112599Z
+    checked_at: 2026-12-17T22:51:38.87233829Z
   CVE-2026-151070:
     status: verified
     source: nvd
-    checked_at: 2026-12-17T20:05:18.703684581Z
+    checked_at: 2026-12-17T22:51:39.090417716Z
   CVE-2026-151113:
     status: verified
     source: nvd
-    checked_at: 2026-12-17T20:05:19.055265054Z
+    checked_at: 2026-12-17T22:51:39.302440093Z
 cves:
   - id: CVE-2026-151113
     kev_status: "false"
@@ -94,6 +107,7 @@ references:
   - https://github.com/php/php-src/security/advisories
   - https://www.php.net/
   - https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/
+  - https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-php-could-allow-for-remote-code-execution_2026-161
 action_plan:
   priority: elevated
   owners:
@@ -117,6 +131,13 @@ updates:
       - securityweek
     source_urls:
       - https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/
+  - at: "2026-12-17T22:51:39Z"
+    level: L1
+    summary: new product
+    sources:
+      - ms-isac
+    source_urls:
+      - https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-php-could-allow-for-remote-code-execution_2026-161
 ---
 
 ## Overview
