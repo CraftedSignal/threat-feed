@@ -36,6 +36,7 @@ on:
       - ".github/workflows/site.yml"
       - ".github/scripts/install-hugo.sh"
       - ".github/scripts/install-feedcheck.py"
+      - ".github/scripts/hold-invalid-briefs.py"
       - ".github/scripts/materialize-feed.py"
       - ".github/scripts/materialize-stix.py"
       - ".github/scripts/site-inventory.py"
@@ -48,6 +49,14 @@ on:
     # Offset from the top of the hour to avoid GitHub Actions' busiest cron window.
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
+    inputs:
+      assume_no_held_briefs:
+        description: >-
+          Start with an empty held-brief list and ignore the previous run's
+          list, for when it is missing, expired or refused as stale. Only set
+          after confirming that no brief is currently held back.
+        type: boolean
+        default: false
   pull_request:
     branches: ["main"]
     # Required validation must report a result on every PR, including docs.
@@ -78,6 +87,7 @@ jobs:
       site_changed: ${{ steps.diff.outputs.site_changed }}
       previous_sha: ${{ steps.previous.outputs.sha }}
       previous_comparable: ${{ steps.previous.outputs.comparable }}
+      previous_run_id: ${{ steps.previous.outputs.run_id }}
     steps:
       - name: Find previous successful production run
         id: previous
@@ -110,6 +120,30 @@ jobs:
           fi
           echo "sha=$previous_sha" >> "$GITHUB_OUTPUT"
           echo "comparable=$comparable" >> "$GITHUB_OUTPUT"
+
+          # The held-brief list is the artifact that the newest fully
+          # successful production run published as its last step. Runs that
+          # found nothing to deploy publish none, so look for the artifact
+          # itself, newest run first. A lookup error fails this step: falling
+          # back to an older list could deploy a brief that is held.
+          run_id=""
+          candidates="$(
+            gh api -X GET "repos/${GITHUB_REPOSITORY}/actions/artifacts" \
+              -f name=held-briefs -f per_page=30 \
+              --jq '[.artifacts[] | select(.expired | not) | select(.workflow_run.head_branch == "main") | .workflow_run.id] | unique | reverse | .[]'
+          )"
+          for candidate in $candidates; do
+            [[ "$candidate" =~ ^[0-9]+$ ]] || continue
+            outcome="$(gh api -X GET "repos/${GITHUB_REPOSITORY}/actions/runs/${candidate}" \
+              --jq '[.conclusion, .event] | join(" ")')"
+            case "$outcome" in
+              "success push"|"success schedule"|"success workflow_dispatch")
+                run_id="$candidate"
+                break
+                ;;
+            esac
+          done
+          echo "run_id=$run_id" >> "$GITHUB_OUTPUT"
 
       - name: Checkout current deployment tree
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
@@ -153,7 +187,7 @@ jobs:
           elif git diff --quiet "$PREVIOUS_SHA" "$CURRENT_SHA" -- \
             site/ .github/workflows/site.yml \
             .github/scripts/install-hugo.sh .github/scripts/install-feedcheck.py \
-            .github/scripts/check_taxonomy_links.py .github/scripts/validate-and-index.sh \
+            .github/scripts/hold-invalid-briefs.py .github/scripts/check_taxonomy_links.py .github/scripts/validate-and-index.sh \
             .github/scripts/materialize-feed.py .github/scripts/materialize-stix.py \
             .github/scripts/site-inventory.py .github/tooling/feedcheck.json; then
             echo "No undeployed site changes"
@@ -290,8 +324,12 @@ jobs:
     needs: changes
     if: github.ref == 'refs/heads/main' && needs.changes.outputs.site_changed == 'true'
     permissions:
+      actions: read
       contents: read
       id-token: write
+    outputs:
+      held_count: ${{ steps.gate.outputs.held_count }}
+      held_changed: ${{ steps.gate.outputs.held_changed }}
     runs-on: ubuntu-latest
     # Hugo + Pagefind on the full feed normally runs in 2-4 minutes. Fail fast
     # on a stuck worker so a later scheduled snapshot can take over.
@@ -330,63 +368,73 @@ jobs:
           python3 .github/scripts/install-feedcheck.py --output "$RUNNER_TEMP/feedcheck"
           echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
 
+      # A brief that fails validation is held back instead of failing the
+      # run: the tree keeps its deployed version (or has no file when it was
+      # never deployed) and every other brief deploys. The held list is
+      # passed to the later jobs of this run; the last job publishes it for
+      # the next run. STIX failures still fail.
+      - name: Download previous held-brief state
+        id: held-in
+        shell: bash
+        working-directory: .
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREVIOUS_RUN_ID: ${{ needs.changes.outputs.previous_run_id }}
+          PREVIOUS_SHA: ${{ needs.changes.outputs.previous_sha }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/held-in"
+          if [[ "$PREVIOUS_RUN_ID" =~ ^[0-9]+$ ]]; then
+            gh run download "$PREVIOUS_RUN_ID" --repo "$GITHUB_REPOSITORY" \
+              --name held-briefs --dir "$RUNNER_TEMP/held-in" \
+              || echo "No held-brief state could be downloaded from run $PREVIOUS_RUN_ID"
+          fi
+          had_gate=false
+          if [[ "$PREVIOUS_SHA" =~ ^[0-9a-f]{40}$ ]] \
+            && git cat-file -e "${PREVIOUS_SHA}:.github/scripts/hold-invalid-briefs.py" 2>/dev/null; then
+            had_gate=true
+          fi
+          echo "had_gate=$had_gate" >> "$GITHUB_OUTPUT"
+
       - name: Validate changed public artifacts
+        id: gate
         shell: bash
         working-directory: .
         env:
           BASE_SHA: ${{ needs.changes.outputs.previous_sha }}
           CURRENT_SHA: ${{ github.sha }}
+          HAD_GATE: ${{ steps.held-in.outputs.had_gate }}
+          ASSUME_NO_HELD: ${{ inputs.assume_no_held_briefs && 'true' || 'false' }}
         run: |
-          base="$BASE_SHA"
-          if [ -z "$base" ] || ! git cat-file -e "${base}^{commit}" || ! git merge-base --is-ancestor "$base" "$CURRENT_SHA"; then
-            base="$(git rev-parse --verify "${CURRENT_SHA}^" 2>/dev/null || git hash-object -t tree /dev/null)"
+          set -euo pipefail
+          out="$RUNNER_TEMP/held-briefs"
+          mkdir -p "$out"
+          args=()
+          if [ -f "$RUNNER_TEMP/held-in/held-briefs.json" ]; then
+            args+=(--held-in "$RUNNER_TEMP/held-in/held-briefs.json")
           fi
-
-          diff_file="$(mktemp)"
-          trap 'rm -f "$diff_file"' EXIT
-          git diff --find-renames --name-status -z --diff-filter=AMRD "$base" "$CURRENT_SHA" -- \
-            'site/content/briefs/*.md' ':(exclude)site/content/briefs/_index.md' \
-            'site/static/stix.json' 'site/static/stix/**' > "$diff_file"
-
-          changed=()
-          previous_args=()
-          stix_changed=false
-          index_present=false
-          while IFS= read -r -d '' status; do
-            IFS= read -r -d '' path
-            if [[ "$status" == D* ]]; then
-              if [[ "$path" == site/static/stix.json || "$path" == site/static/stix/* ]]; then
-                stix_changed=true
-              fi
-              continue
-            fi
-            if [[ "$status" == R* ]]; then
-              previous="$path"
-              IFS= read -r -d '' path
-              previous_args+=(--previous-path "$path=$previous")
-            fi
-            changed+=("$path")
-            if [[ "$path" == site/static/stix.json || "$path" == site/static/stix/* ]]; then
-              stix_changed=true
-            fi
-            if [[ "$path" == site/static/stix/index.json ]]; then
-              index_present=true
-            fi
-          done < "$diff_file"
-
-          if $stix_changed && ! $index_present; then
-            changed+=("site/static/stix/index.json")
+          if [ "$ASSUME_NO_HELD" = "true" ]; then
+            args+=(--assume-no-held)
           fi
+          python3 .github/scripts/hold-invalid-briefs.py gate \
+            --base "$BASE_SHA" --head "$CURRENT_SHA" \
+            --previous-had-gate "$HAD_GATE" --feedcheck feedcheck \
+            --state-out "$out/held-briefs.json" --summary-out "$out/held-briefs.md" \
+            "${args[@]}" --apply
+          {
+            echo "held_count=$(jq '.held | length' "$out/held-briefs.json")"
+            echo "held_changed=$(jq '.changed' "$out/held-briefs.json")"
+          } >> "$GITHUB_OUTPUT"
 
-          if [ "${#changed[@]}" -eq 0 ]; then
-            echo "No changed public brief or STIX artifacts"
-          else
-            if git cat-file -e "${base}^{commit}" 2>/dev/null; then
-              feedcheck --base-ref "$base" "${previous_args[@]}" "${changed[@]}"
-            else
-              feedcheck "${changed[@]}"
-            fi
-          fi
+      - name: Upload held-brief state
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: held-briefs-run
+          path: |
+            ${{ runner.temp }}/held-briefs/held-briefs.json
+            ${{ runner.temp }}/held-briefs/held-briefs.md
+          if-no-files-found: error
+          retention-days: 1
 
       - name: Install pinned Hugo
         working-directory: .
@@ -520,8 +568,13 @@ jobs:
     # Notify only after the matching batch is live. The diff starts at the
     # previous successful production deployment, so a failed/cancelled batch
     # is retried by the next successful run without losing new briefs.
-    needs: [changes, deploy]
-    if: github.ref == 'refs/heads/main' && needs.deploy.result == 'success'
+    # The held-brief report comes first: it can be repeated without effect,
+    # an announcement cannot, so nothing that may fail runs after this job
+    # except publishing the held list.
+    needs: [changes, deploy, report-held-briefs]
+    if: >-
+      !cancelled() && github.ref == 'refs/heads/main' && needs.deploy.result == 'success' &&
+      (needs.report-held-briefs.result == 'success' || needs.report-held-briefs.result == 'skipped')
     permissions:
       contents: read
     runs-on: ubuntu-latest
@@ -536,8 +589,17 @@ jobs:
           fetch-depth: 1
           sparse-checkout: |
             .github/scripts/build-dispatch-payload.py
+            .github/scripts/hold-invalid-briefs.py
             site/content/briefs
           sparse-checkout-cone-mode: false
+
+      # Held briefs are neither announced nor served; a brief released this
+      # run that never reached the site before is announced now.
+      - name: Download held-brief state
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: held-briefs-run
+          path: ${{ runner.temp }}/held-briefs
 
       - name: Fetch previous production commit
         if: needs.changes.outputs.previous_sha != ''
@@ -570,6 +632,11 @@ jobs:
               "$PREVIOUS_SHA" "$CURRENT_SHA" -- \
               'site/content/briefs/*.md' > /tmp/changed.txt
           fi
+
+          python3 .github/scripts/hold-invalid-briefs.py notify-set \
+            --state "$RUNNER_TEMP/held-briefs/held-briefs.json" \
+            < /tmp/changed.txt > /tmp/notify.txt
+          mv /tmp/notify.txt /tmp/changed.txt
 
           count="$(wc -l < /tmp/changed.txt | tr -d ' ')"
           echo "count=$count" >> "$GITHUB_OUTPUT"
@@ -605,3 +672,99 @@ jobs:
             --header "Authorization: Bearer $NOTIFIER_DISPATCH_TOKEN" \
             --header "Content-Type: application/json" \
             --data @/tmp/payload.json
+
+  report-held-briefs:
+    # One tracking issue lists the briefs held back. Its text is the current
+    # list, so a run that repeats an earlier one changes nothing; a comment is
+    # added only when the list changed, and the issue closes once it is empty.
+    # It runs while anything is held and whenever the list changed, which
+    # includes a held brief that was deleted from the repository.
+    needs: [build, deploy]
+    if: >-
+      github.ref == 'refs/heads/main' && needs.deploy.result == 'success' &&
+      (needs.build.outputs.held_count != '0' || needs.build.outputs.held_changed == 'true')
+    permissions:
+      issues: write
+      actions: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: .
+    steps:
+      - name: Download held-brief state
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: held-briefs-run
+          path: ${{ runner.temp }}/held-briefs
+
+      - name: Open, update or close the tracking issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          HELD_COUNT: ${{ needs.build.outputs.held_count }}
+          LABEL: held-brief
+        run: |
+          set -euo pipefail
+          dir="$RUNNER_TEMP/held-briefs"
+          existing="$(gh issue list --repo "$REPO" --state open --label "$LABEL" --limit 1 --json number --jq '.[0].number // empty')"
+          {
+            cat "$dir/held-briefs.md"
+            if [ "$HELD_COUNT" != "0" ]; then
+              cat <<'TEXT'
+
+          The site was built without the failing version of each brief above. Nothing else is blocked.
+
+          To release a brief, have the bot amend it so it validates, or update the validator pin in `.github/tooling/feedcheck.json`. Release is automatic on the next deployment run that validates it, and this issue closes itself when nothing is held.
+
+          Known limit: the STIX objects of a held brief may already be published.
+          TEXT
+            else
+              printf '\nNo brief is held back any more.\n'
+            fi
+          } > "$RUNNER_TEMP/issue-body.md"
+          if [ -n "$existing" ]; then
+            current="$(gh issue view "$existing" --repo "$REPO" --json body --jq '.body')"
+            if [ "$current" != "$(cat "$RUNNER_TEMP/issue-body.md")" ]; then
+              gh issue edit "$existing" --repo "$REPO" --body-file "$RUNNER_TEMP/issue-body.md"
+              gh issue comment "$existing" --repo "$REPO" --body "The list of held briefs changed in $RUN_URL."
+            fi
+            if [ "$HELD_COUNT" = "0" ]; then
+              gh issue close "$existing" --repo "$REPO"
+            fi
+          elif [ "$HELD_COUNT" != "0" ]; then
+            gh label create "$LABEL" --repo "$REPO" --color D93F0B --description "Briefs held back from the site by the validation gate" 2>/dev/null || true
+            gh issue create --repo "$REPO" --title "Briefs held back from the site" \
+              --label "$LABEL" --body-file "$RUNNER_TEMP/issue-body.md"
+          fi
+
+  record-held-briefs:
+    # The held-brief list becomes the next run's starting point only here,
+    # after every other job succeeded. A run that fails anywhere publishes
+    # none, so the next run starts again from the last list that was fully
+    # deployed, announced and reported, together with that run's commit.
+    needs: [build, deploy, notify-subscribers, report-held-briefs]
+    if: >-
+      !cancelled() && github.ref == 'refs/heads/main' &&
+      needs.deploy.result == 'success' && needs.notify-subscribers.result == 'success' &&
+      (needs.report-held-briefs.result == 'success' || needs.report-held-briefs.result == 'skipped')
+    permissions: {}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Download this run's held-brief state
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: held-briefs-run
+          path: ${{ runner.temp }}/held-briefs
+
+      - name: Publish the held-brief state for the next run
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: held-briefs
+          path: |
+            ${{ runner.temp }}/held-briefs/held-briefs.json
+            ${{ runner.temp }}/held-briefs/held-briefs.md
+          if-no-files-found: error
+          retention-days: 90
