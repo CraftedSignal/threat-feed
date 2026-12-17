@@ -13,7 +13,7 @@ SPEC.loader.exec_module(installer)
 class FeedcheckInstallContracts(unittest.TestCase):
     def manifest(self, payload):
         source = '49d06e1f8c413fc762d755f190e2787081ca351e'
-        return {'schema_version': 1, 'source_repository': 'CraftedSignal/ti-bot', 'source_sha': source,
+        return {'schema_version': 1, 'source_repository': 'CraftedSignal/threat-bot', 'source_sha': source,
                 'platform': 'linux/amd64', 'url': 'https://github.com/CraftedSignal/threat-feed/releases/download/feedcheck-' + source + '/feedcheck-linux-amd64',
                 'sha256': hashlib.sha256(payload).hexdigest(), 'size_bytes': len(payload)}
 

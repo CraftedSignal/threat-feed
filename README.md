@@ -76,7 +76,7 @@ The production Site Deploy validates every brief changed since the last successf
 
 Operator steps: read the issue, then either have the bot amend the brief through its normal path, or fix the validator pin in `.github/tooling/feedcheck.json`. The next production run releases the brief and comments on the issue.
 
-Build `feedgen` and `feedcheck` from a reviewed ti-bot checkout, then run them **from this feed checkout**:
+Build `feedgen` from a reviewed ti-bot checkout and `feedcheck` from a released [threat-bot](https://github.com/CraftedSignal/threat-bot) commit, then run them **from this feed checkout**:
 
 ```bash
 /path/to/feedgen -public-key <ed25519-hex> -briefs ./briefs -out ./output/bundle.json
@@ -84,7 +84,9 @@ Build `feedgen` and `feedcheck` from a reviewed ti-bot checkout, then run them *
 /path/to/feedcheck --generated-site site/public
 ```
 
-The release workflow and platform download URLs remain in this repository. See [ti-bot's tooling instructions](https://github.com/CraftedSignal/ti-bot/blob/main/docs/feed-tooling.md) for binary and notifier image builds.
+The release workflow and platform download URLs remain in this repository. See [ti-bot's tooling instructions](https://github.com/CraftedSignal/ti-bot/blob/main/docs/feed-tooling.md) for the `feedgen` binary and notifier image builds.
+
+The validator `feedcheck` is built from threat-bot, the service that writes the briefs, so the bot and this repository's gate share one copy of the feed rules. `.github/tooling/feedcheck.json` pins the binary by source commit and digest; it is a verbatim copy of the manifest that threat-bot's release script generates. [threat-bot's release notes](https://github.com/CraftedSignal/threat-bot/blob/main/docs/releases.md#feed-validator-release) describe how to publish a validator and update the pin. After a bot release that changes the feed rules, publish the validator from the same commit and update the pin; until then a brief the older validator rejects is held back (see "Held briefs").
 
 Options:
 
