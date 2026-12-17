@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-adobe-security-updates
 event_id: brief-2026-12-adobe-security-updates
-revision: 17
-activity_at: "2026-12-17T19:33:34Z"
+revision: 18
+activity_at: "2026-12-17T20:03:54Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:29:15Z"
@@ -199,6 +199,14 @@ revision_history:
       - priority_signals
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-123266
+  - revision: 18
+    at: "2026-12-17T20:03:54Z"
+    checksum: sha256:dda3445f079d51344caeb590347af6a027d7fbc1be34ac8911dc53d07f95c534
+    summary: added CVE-2026-123266
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-123266
 title: Adobe Security Updates - December 2026
@@ -478,7 +486,7 @@ updates:
 
 ## Overview
 
-This roundup covers 18 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 10.0. None are reported as actively exploited at the time of release. The issues affect Adobe Acrobat, Adobe Experience Manager Forms, After Effects, Campaign Classic, ColdFusion, Connect, Dreamweaver, Experience Manager, Illustrator, InCopy, InDesign.
+This roundup covers 19 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 10.0. None are reported as actively exploited at the time of release. The issues affect Adobe Acrobat, Adobe Experience Manager Forms, After Effects, Campaign Classic, ColdFusion, Connect, Dreamweaver, Experience Manager, Illustrator, InCopy, InDesign.
 
 ## Summary
 
@@ -496,12 +504,13 @@ This roundup covers 18 Adobe security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-125716](#cve-2026-125716) | Campaign Classic (<= 7.4.5:9420) | Critical | 9.3 | 1.15% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125716) (authoritative) |
 | [CVE-2026-141500](#cve-2026-141500) | Experience Manager (<= 2026.10.29023) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141500) (authoritative) |
 | [CVE-2026-130532](#cve-2026-130532) | InCopy (<= 22.0) | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130532) (authoritative) |
-| [CVE-2026-121303](#cve-2026-121303) | InDesign (<= 22.0) | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121303) (authoritative) |
+| [CVE-2026-121303](#cve-2026-121303) | InDesign (<= 22.0) | High | 7.8 | 0.22% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121303) (authoritative) |
 | [CVE-2026-130526](#cve-2026-130526) | ColdFusion (2025 <= 2025.14) | Critical | 10.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130526) (authoritative) |
 | [CVE-2026-141165](#cve-2026-141165) | Dreamweaver (<= 21.8.2) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141165) (authoritative) |
-| [CVE-2026-121274](#cve-2026-121274) | Adobe Experience Manager Forms (6.5) | High | 7.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121274) (authoritative) |
+| [CVE-2026-121274](#cve-2026-121274) | Adobe Experience Manager Forms (6.5) | High | 7.4 | 1.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121274) (authoritative) |
 | [CVE-2026-138017](#cve-2026-138017) | Adobe Acrobat (<= 26.003.22182) | High | 8.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-138017) (authoritative) |
-| [CVE-2026-121315](#cve-2026-121315) | Illustrator (<= 31.0) | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121315) (authoritative) |
+| [CVE-2026-121315](#cve-2026-121315) | Illustrator (<= 31.0) | High | 7.8 | 0.35% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121315) (authoritative) |
+| [CVE-2026-123266](#cve-2026-123266) | n/a | Critical | 9.9 | 1.45% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123266) (authoritative) |
 
 
 ## By product
@@ -685,3 +694,9 @@ Affected products:
 - Illustrator (<= 29.8.11)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-121315
+
+## CVE-2026-123266
+
+Adobe Experience Manager is vulnerable to code injection, allowing a low-privileged, unauthenticated attacker to execute arbitrary code within the context of the current user without requiring user interaction. The vulnerability has a CVSS 3.1 base score of 9.9 and involves a change in security scope.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-123266
