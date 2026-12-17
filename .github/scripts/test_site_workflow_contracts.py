@@ -477,16 +477,136 @@ class SiteWorkflowContracts(unittest.TestCase):
         publishers = [name for name, job in self.jobs.items() for step in steps(job)
                       if 'actions/upload-artifact' in step.get('uses', '') and step['with']['name'] == 'held-briefs']
         self.assertEqual(publishers, ['record-held-briefs'])
-        # The lookup takes the newest run first and never hides a lookup error.
-        find_previous = next(s['run'] for s in steps(self.jobs['changes']) if s.get('id') == 'previous')
-        lookup = find_previous[find_previous.index('name=held-briefs'):]
-        self.assertIn('unique | reverse', lookup)
-        self.assertNotIn('|| true', lookup)
         # Every action stays pinned to a SHA.
         for job in self.jobs.values():
             for step in steps(job):
                 if 'uses' in step:
                     self.assertRegex(step['uses'], r'@[0-9a-f]{40}$')
+
+    def test_previous_deployment_agrees_with_the_newest_held_brief_list(self):
+        # Ways this lookup can go wrong, written down before the code:
+        # 1. Right after a run finishes, the run listing can still miss it for a
+        #    few seconds while its held-brief list is already published. The
+        #    listed commit is then older than the list's commit: the gate would
+        #    refuse the list, and the previous run's briefs would be announced
+        #    a second time. The list's commit is the previous deployment.
+        # 2. Runs that found nothing to deploy follow the run that published the
+        #    list. The listed commit is then the newer one and stays the base.
+        # 3. No list was published yet: the listed commit stands alone.
+        # 4. The two commits cannot be compared, or their histories diverged:
+        #    nothing is guessed, the gate decides on the unchanged values.
+        # 5. A list published by a pull request run is never used.
+        # 6. A failed lookup of the list, or of the run that published it, fails
+        #    the step instead of falling back to an older list or to none.
+        script = next(s['run'] for s in steps(self.jobs['changes'])
+                      if s.get('name') == 'Find previous successful production run')
+        older, newer, head = 'a' * 40, 'b' * 40, 'c' * 40
+        fake_gh = r"""#!/usr/bin/env python3
+import json, os, subprocess, sys
+args, path, query, i = sys.argv[1:], None, None, 1
+assert args[0] == 'api', args
+while i < len(args):
+    if args[i] in ('-X', '-f'):
+        i += 2
+    elif args[i] == '--jq':
+        query, i = args[i + 1], i + 2
+    else:
+        path, i = args[i], i + 1
+answers = json.load(open(os.environ['FAKE_GH_ANSWERS']))
+key = next((k for k in answers if path.endswith(k)), None)
+if key is None or answers[key] is None:
+    sys.stderr.write('gh: Not Found (HTTP 404)\n')
+    sys.exit(1)
+body = json.dumps(answers[key])
+if query is None:
+    sys.stdout.write(body)
+    sys.exit(0)
+sys.exit(subprocess.run(['jq', '-r', query], input=body, text=True).returncode)
+"""
+
+        def listed(sha):
+            return {'workflow_runs': [{'event': 'pull_request', 'head_sha': 'f' * 40},
+                                      {'event': 'push', 'head_sha': sha}]}
+
+        def lists(*run_ids):
+            return {'artifacts': [{'expired': False, 'workflow_run': {'id': run_id, 'head_branch': 'main'}}
+                                  for run_id in run_ids]}
+
+        def run(event, sha):
+            return {'conclusion': 'success', 'event': event, 'head_sha': sha}
+
+        def relation(status):
+            return {'status': status}
+
+        cases = {
+            'run listing lags behind the list': (
+                {'site.yml/runs': listed(older), 'actions/artifacts': lists(111, 222),
+                 'actions/runs/222': run('push', newer), 'actions/runs/111': run('push', older),
+                 f'compare/{older}...{newer}': relation('ahead'),
+                 f'compare/{newer}...{head}': relation('ahead'),
+                 f'compare/{older}...{head}': relation('ahead')},
+                {'sha': newer, 'comparable': 'true', 'run_id': '222'}),
+            'quiet runs follow the list': (
+                {'site.yml/runs': listed(newer), 'actions/artifacts': lists(111),
+                 'actions/runs/111': run('schedule', older),
+                 f'compare/{newer}...{older}': relation('behind'),
+                 f'compare/{newer}...{head}': relation('ahead')},
+                {'sha': newer, 'comparable': 'true', 'run_id': '111'}),
+            'list and listing agree': (
+                {'site.yml/runs': listed(older), 'actions/artifacts': lists(111),
+                 'actions/runs/111': run('workflow_dispatch', older),
+                 f'compare/{older}...{head}': relation('identical')},
+                {'sha': older, 'comparable': 'true', 'run_id': '111'}),
+            'no list yet': (
+                {'site.yml/runs': listed(older), 'actions/artifacts': lists(),
+                 f'compare/{older}...{head}': relation('ahead')},
+                {'sha': older, 'comparable': 'true', 'run_id': ''}),
+            'commits cannot be compared': (
+                {'site.yml/runs': listed(older), 'actions/artifacts': lists(222),
+                 'actions/runs/222': run('push', newer),
+                 f'compare/{older}...{head}': relation('ahead')},
+                {'sha': older, 'comparable': 'true', 'run_id': '222'}),
+            'histories diverged': (
+                {'site.yml/runs': listed(older), 'actions/artifacts': lists(222),
+                 'actions/runs/222': run('push', newer),
+                 f'compare/{older}...{newer}': relation('diverged'),
+                 f'compare/{older}...{head}': relation('ahead')},
+                {'sha': older, 'comparable': 'true', 'run_id': '222'}),
+            'list from a pull request run': (
+                {'site.yml/runs': listed(older), 'actions/artifacts': lists(111, 222),
+                 'actions/runs/222': run('pull_request', newer), 'actions/runs/111': run('push', older),
+                 f'compare/{older}...{head}': relation('ahead')},
+                {'sha': older, 'comparable': 'true', 'run_id': '111'}),
+            'list lookup fails': (
+                {'site.yml/runs': listed(older), 'actions/artifacts': None,
+                 f'compare/{older}...{head}': relation('ahead')},
+                None),
+            'lookup of the newest list run fails': (
+                {'site.yml/runs': listed(older), 'actions/artifacts': lists(111, 222),
+                 'actions/runs/222': None, 'actions/runs/111': run('push', older),
+                 f'compare/{older}...{head}': relation('ahead')},
+                None),
+        }
+        for name, (answers, expected) in cases.items():
+            with self.subTest(case=name), tempfile.TemporaryDirectory() as directory:
+                root = Path(directory)
+                (root / 'bin').mkdir()
+                (root / 'bin/gh').write_text(fake_gh)
+                (root / 'bin/gh').chmod(0o755)
+                (root / 'answers.json').write_text(json.dumps(answers))
+                output = root / 'output'
+                output.touch()
+                env = dict(os.environ, GITHUB_REPOSITORY='example/feed', GITHUB_SHA=head,
+                           GITHUB_OUTPUT=str(output), FAKE_GH_ANSWERS=str(root / 'answers.json'),
+                           PATH=str(root / 'bin') + os.pathsep + os.environ['PATH'])
+                result = subprocess.run(['bash', '-c', script], cwd=root, env=env,
+                                        capture_output=True, text=True)
+                if expected is None:
+                    self.assertNotEqual(result.returncode, 0, result.stdout + result.stderr)
+                    continue
+                self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+                written = dict(line.split('=', 1) for line in output.read_text().splitlines())
+                self.assertEqual(written, expected, result.stdout + result.stderr)
 
     def test_website_does_not_own_go_source_or_dependencies(self):
         self.assertFalse((ROOT / 'go.mod').exists())
