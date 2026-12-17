@@ -28,7 +28,7 @@ def install(manifest, output, opener=download):
     size = manifest.get('size_bytes', 0)
     url = ('https://github.com/CraftedSignal/threat-feed/releases/download/feedcheck-'
            + source + '/feedcheck-linux-amd64')
-    if (manifest.get('schema_version') != 1 or manifest.get('source_repository') != 'CraftedSignal/ti-bot'
+    if (manifest.get('schema_version') != 1 or manifest.get('source_repository') != 'CraftedSignal/threat-bot'
             or not re.fullmatch(r'[0-9a-f]{40}', source) or manifest.get('platform') != 'linux/amd64'
             or manifest.get('url') != url or not re.fullmatch(r'[0-9a-f]{64}', digest)
             or type(size) is not int or not 0 < size <= 32 * 1024 * 1024):

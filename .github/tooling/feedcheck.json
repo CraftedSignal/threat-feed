@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "source_repository": "CraftedSignal/ti-bot",
-  "source_sha": "29f0a557799f4771124df0fab13faf8d177b64aa",
+  "source_repository": "CraftedSignal/threat-bot",
+  "source_sha": "1f330dfbf304da093b2fff0e1b6645c25658653b",
   "platform": "linux/amd64",
-  "url": "https://github.com/CraftedSignal/threat-feed/releases/download/feedcheck-29f0a557799f4771124df0fab13faf8d177b64aa/feedcheck-linux-amd64",
-  "sha256": "817e55ac4b68055d58dbc5b8aba7fb2bf22b48215455c90e14c77de8eeba320e",
+  "url": "https://github.com/CraftedSignal/threat-feed/releases/download/feedcheck-1f330dfbf304da093b2fff0e1b6645c25658653b/feedcheck-linux-amd64",
+  "sha256": "35b1b9d7030c8df7aed1b93dd9adeb3f1c6e9f8a2928f6791ba3072f20bd7159",
   "size_bytes": 4067488,
-  "go_version": "go1.27.4",
+  "go_version": "go1.27.5",
   "dependencies": [
     {
       "module": "gopkg.in/yaml.v3",
@@ -15,18 +15,23 @@
     }
   ],
   "source_files": {
-    "cmd/feedcheck/main.go": "61a5de140bae25cae77997eb6803d3388382b00356a1b7d38c346dfdcdbe4402",
-    "cmd/feedcheck/main_test.go": "a137b6ce9c77f0655b3b941d0579f38a2651765aabc8c78b416e70ebfd7b868b",
-    "go.mod": "dc66107c4e9ad822fd1380a0c56f859071026cd02877522ea995123783277402",
-    "go.sum": "373c5c05074fb7dcab582dac97c66c5fa16258703459a4aa084d05b276f74027",
+    "cmd/feedcheck/main.go": "8d831ea8162627f860f329100e6e3bce9d0ed3e7ad3070a7cd123cf5359d4b43",
+    "cmd/feedcheck/main_test.go": "483db6aa54d64fa8d2fcd42c600f27a4c365a84d134d7a17585a323103321a73",
+    "go.mod": "ba7e88594b1c9fda33e2ba14b1faad7331fe02c509687aa92ed4c80de1f0cd07",
+    "go.sum": "4b165141dd590ed4be95b872afa1c881d78733ce934a96183bcfa1b7a71f9714",
     "pkg/mitre/attack.go": "0044982775753954300d5e44fe6f18c01dcba1d7677f2dd5aa543a07f8dc6d48",
     "pkg/mitre/attack_test.go": "2223e814815e05d549e2b521cb0884c1b5d34da4bfa0db6bd5df51c6f20daf5f",
-    "pkg/mitre/compiler_contract_test.go": "0bdfec5b527e77ea090e482357d818ac6bcc8cdc20f9357ce0b64da60ab507a7",
-    "pkg/mitre/local_contract_test.go": "fbdaef92209e4674c99a91609b5a8dfc4166a89b8e40c3b33e9041d2fdc5d4bd",
-    "pkg/publicfeed/check.go": "ba7171dbf90d19c572f47361a5b714ea0aef407be853261c69ddb7df5a1f8e78",
-    "pkg/publicfeed/check_test.go": "33902809c78d07ed7ce0feb62e6646eed810781bce04b14b00074b9864c67bb4",
+    "pkg/mitre/generate_tactic_data.py": "e65374cfb5f6b38549e033818d87b46416f7a8df8c25ea918251107ec4b5f23e",
+    "pkg/mitre/technique_tactics.go": "9f41349bb15a68351c9993a3f0b03f832dd3f1efccf01ca3cd95eaa251701e7f",
+    "pkg/mitre/technique_tactics_data.go": "9c8daa7a81860e11ef08bd48350a7fee3d21a598f83aa8d6da86a46238461d04",
+    "pkg/mitre/technique_tactics_test.go": "99d4bda591128b67f0907b63e4beaa0b15750457e277264e860f52e109337d07",
+    "pkg/publicfeed/check.go": "169de1bc1093777f7e310085ed7c57f98133163e0140c065fc1d8ce2ce11fad4",
+    "pkg/publicfeed/check_test.go": "1b665a316eecb0df882f449cf6c69b073e7a589fda40adf5c0a13b2270a28b25",
+    "pkg/publicfeed/object_reference.go": "38bc9c173dedc58c92ef11b7ec90575946b40143ee52cc64deed1f6d7e0b12cc",
     "pkg/publicfeed/quality.go": "a4dec8e8769df3798de840d93d7a93e8c1b3c8d20b2b52dbe0d5a8a05c694c3e",
-    "pkg/publicfeed/quality_test.go": "eb633e03527512112369cd460907e020236ce9e3a8f9e9c3a8c1670ce146d4f0"
+    "pkg/publicfeed/quality_test.go": "a29a2714de1c5775a568c204f880076f611eac850a572edb04c30ae0f5d6c98c",
+    "pkg/publicfeed/site.go": "ce15464aef07d558beeb00db419641f214f53ca0afc1fb9dfd7da2cfb886e5fe",
+    "pkg/publicfeed/site_test.go": "ae23a957cd4dedd2007a94ed4f297055ba3d877f433a0880e91aa67554b1d2ef"
   },
   "build": {
     "cgo_enabled": false,
