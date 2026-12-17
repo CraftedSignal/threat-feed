@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 40
-activity_at: "2026-12-17T21:51:50Z"
+revision: 41
+activity_at: "2026-12-17T22:05:28Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -503,6 +503,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-114976
+  - revision: 41
+    at: "2026-12-17T22:05:28Z"
+    checksum: sha256:a4e3da4f807f60e8bd3db3fb7ba059ebf5c77d8e4d19ede62f310965dad8ef46
+    summary: added CVE-2026-114976
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-114976
 title: Oracle Security Updates - December 2026
@@ -1457,7 +1465,7 @@ updates:
 
 ## Overview
 
-This roundup covers 108 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.6. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
+This roundup covers 109 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.6. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
 
 ## Summary
 
@@ -1571,6 +1579,7 @@ This roundup covers 108 Oracle security vulnerabilities. CVSS base scores range 
 | [CVE-2026-127433](#cve-2026-127433) | n/a | High | 7.9 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127433) (authoritative) |
 | [CVE-2026-127440](#cve-2026-127440) | n/a | High | 8.1 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127440) (authoritative) |
 | [CVE-2026-114822](#cve-2026-114822) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-114822) (authoritative) |
+| [CVE-2026-114976](#cve-2026-114976) | n/a | High | 8.1 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-114976) (authoritative) |
 
 
 ## By product
@@ -2452,3 +2461,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127440
 CVE-2026-114822 is a critical vulnerability in the RDBMS component of Oracle Database Server versions 23.4.0 through 23.26.4. An attacker with low privileges and 'Create Session' access can leverage the Oracle Net protocol to achieve a complete system takeover. The vulnerability supports scope change and carries a CVSS 3.1 base score of 9.9, indicating potential compromise of confidentiality, integrity, and availability.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-114822
+
+## CVE-2026-114976
+
+Oracle Siebel CRM Cloud Gateway (versions 22.3 through 26.9) contains a vulnerability that allows an unauthenticated, remote attacker to gain full control over the Siebel CRM Deployment component. The flaw is accessible over HTTP and carries a CVSS base score of 8.1, indicating high impact to confidentiality, integrity, and availability, though it is noted as being difficult to exploit.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-114976
