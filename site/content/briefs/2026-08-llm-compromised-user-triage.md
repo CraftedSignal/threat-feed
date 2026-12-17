@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-08-llm-compromised-user-triage
 event_id: brief-2026-08-llm-compromised-user-triage
-revision: 2
-activity_at: "2026-12-15T18:12:17Z"
+revision: 3
+activity_at: "2026-12-17T11:03:04Z"
 revision_history:
   - revision: 2
     at: "2026-12-15T18:12:17Z"
@@ -22,11 +22,24 @@ revision_history:
       - updates
     source_urls:
       - https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/multiple_alerts_llm_compromised_user_triage.toml
+  - revision: 3
+    at: "2026-12-17T11:03:04Z"
+    checksum: sha256:cf6f1da615befde8fbca3e7bf8bad41096688dd85f6421eae3b3638909acbf71
+    summary: OS linux; OS macos; OS windows
+    changed_fields:
+      - affected_os
+      - affected_products
+      - lastmod
+      - references
+      - ttps
+      - updates
+    source_urls:
+      - https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/command_and_control_curl_activity_llm_triage.toml
 title: 'Elastic Stack: LLM-based compromised user triage rule'
 slug: 2026-08-llm-compromised-user-triage
 description: Elastic has introduced a higher-order detection rule that uses LLM analysis to correlate multiple security alerts for a single user to identify potential account compromise.
 date: "2026-08-01T01:42:24Z"
-lastmod: "2026-12-15T18:11:50Z"
+lastmod: "2026-12-17T10:57:44Z"
 type: advisory
 types:
   - advisory
@@ -54,12 +67,17 @@ tags:
 vendors:
   - Elastic
 products:
+  - Elastic Defend
   - Elastic Security
   - Elastic Stack
   - Elastic Stack (9.4.0+)
 product_versions:
   - product: Elastic Stack
     range: 9.3.0
+affected_os:
+  - Linux
+  - macOS
+  - Windows
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -79,10 +97,27 @@ mitre_ttps:
     technique_name: Remote Services
     evidence: The rule evaluates alert patterns for multi-host activity suggesting lateral movement.
     confidence_band: high
+  - tactic_id: TA0011
+    tactic_name: Command and Control
+    technique_id: T1105
+    technique_name: Ingress Tool Transfer
+    evidence: The rule triages activity for ingress tool transfers.
+  - tactic_id: TA0010
+    tactic_name: Exfiltration
+    technique_id: T1048
+    technique_name: Exfiltration Over Alternative Protocol
+    evidence: The rule identifies potential data exfiltration to untrusted hosts.
+  - tactic_id: TA0009
+    tactic_name: Collection
+    technique_id: T1005
+    technique_name: Data from Local System
+    evidence: The rule monitors curl processes that may involve uploading local data.
 references:
   - https://www.elastic.co/docs/reference/query-languages/esql/esql-commands#esql-completion
   - https://www.elastic.co/security-labs/elastic-advances-llm-security
   - https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/multiple_alerts_llm_compromised_user_triage.toml
+  - https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/command_and_control_curl_activity_llm_triage.toml
+  - https://www.elastic.co/security-labs/beyond-behaviors-ai-augmented-detection-engineering-with-esql-completion
 action_plan:
   priority: elevated
   owners:
@@ -131,6 +166,13 @@ updates:
       - elastic
     source_urls:
       - https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/multiple_alerts_llm_compromised_user_triage.toml
+  - at: "2026-12-17T10:57:44Z"
+    level: L1
+    summary: OS linux; OS macos; OS windows
+    sources:
+      - elastic
+    source_urls:
+      - https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/command_and_control_curl_activity_llm_triage.toml
 ---
 
 ## Overview
