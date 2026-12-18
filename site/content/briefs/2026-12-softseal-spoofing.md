@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-15-softseal-spoofing
 event_id: brief-2026-12-15-softseal-spoofing
-revision: 2
-activity_at: "2026-12-17T02:19:41Z"
+revision: 3
+activity_at: "2026-12-18T09:55:37Z"
 revision_history:
   - revision: 2
     at: "2026-12-17T02:19:41Z"
@@ -18,18 +18,38 @@ revision_history:
       - updates
     source_urls:
       - https://github.com/elastic/detection-rules/blob/main/rules/integrations/o365/initial_access_entra_id_portal_login_atypical_travel.toml
+  - revision: 3
+    at: "2026-12-18T09:55:37Z"
+    checksum: sha256:9eec8bc8f2b535feeee3f9085420fbfe615b7ea752f326839ae3430d53a3dca8
+    summary: exploited:true
+    changed_fields:
+      - exploitation_evidence
+      - lastmod
+      - priority
+      - priority_score
+      - priority_signals
+      - references
+      - tags
+      - ttps
+      - updates
+    source_urls:
+      - https://www.huntress.com/blog/hostile-harbor-phishing-kit
 title: 'Microsoft 365: SoftSeal email authentication bypass technique'
 slug: 2026-12-softseal-spoofing
 description: Attackers leveraged a chain of legitimate Microsoft 365 features, dubbed SoftSeal, to spoof authentic email addresses from over 100 organizations by bypassing SPF and DMARC checks.
 date: "2026-12-15T22:12:53Z"
-lastmod: "2026-12-17T02:15:09Z"
-type: advisory
+lastmod: "2026-12-18T09:54:49Z"
+type: threat
 types:
-  - advisory
+  - threat
 severities:
   - high
+exploited: true
 exploitation_evidence:
-  status: unknown
+  status: confirmed_active
+  source_url: https://www.huntress.com/blog/hostile-harbor-phishing-kit
+  observed_at: "2026-12-18T09:43:48Z"
+  confidence: medium
 source_assessment:
   reliability: B
   credibility: "2"
@@ -44,6 +64,9 @@ tags:
   - Microsoft 365
   - SaaS
   - Threat Detection
+  - adversary-in-the-middle
+  - account-takeover
+  - mfa-bypass
 vendors:
   - Microsoft
 products:
@@ -65,11 +88,32 @@ mitre_ttps:
     subtechnique_name: Cloud Accounts
     evidence: Adversaries may leverage AiTM phishing kits or brokered credentials to gain unauthorized access.
     confidence_band: high
+  - tactic_id: TA0001
+    tactic_name: Initial Access
+    technique_id: T1566
+    technique_name: Phishing
+    evidence: The lure often comes by email from a trusted contact who has already been compromised.
+  - tactic_id: TA0006
+    tactic_name: Credential Access
+    technique_id: T1557
+    technique_name: Adversary-in-the-Middle
+    evidence: The Huntress ITDR team is tracking a quickly evolving adversary-in-the-middle (AitM) phishing kit.
+  - tactic_id: TA0003
+    tactic_name: Persistence
+    technique_id: T1098
+    technique_name: Account Manipulation
+    evidence: In as little as 18 seconds after the kit's first sign-in, it registers its own authenticator on the victim's account.
+  - tactic_id: TA0009
+    tactic_name: Collection
+    technique_id: T1114
+    technique_name: Email Collection
+    evidence: We've also seen inbox rules named ., .., ... for post-compromise mail hiding.
 references:
   - https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365
   - https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails
   - https://github.com/elastic/detection-rules/blob/main/rules/integrations/o365/initial_access_entra_id_portal_login_atypical_travel.toml
   - https://www.huntress.com/blog/time-travelers-busted-how-to-detect-impossible-travel-
+  - https://www.huntress.com/blog/hostile-harbor-phishing-kit
 action_plan:
   priority: elevated
   owners:
@@ -120,6 +164,13 @@ updates:
       - elastic
     source_urls:
       - https://github.com/elastic/detection-rules/blob/main/rules/integrations/o365/initial_access_entra_id_portal_login_atypical_travel.toml
+  - at: "2026-12-18T09:54:49Z"
+    level: L3
+    summary: exploited:true
+    sources:
+      - huntress
+    source_urls:
+      - https://www.huntress.com/blog/hostile-harbor-phishing-kit
 ---
 
 ## Overview
