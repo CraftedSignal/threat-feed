@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 83
-activity_at: "2026-12-18T03:10:15Z"
+revision: 84
+activity_at: "2026-12-18T07:26:04Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -942,6 +942,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153324
+  - revision: 84
+    at: "2026-12-18T07:26:04Z"
+    checksum: sha256:74c95704af43c4ce1a673af67bf731aa8565195209430e80fbb17e8b0d4596ce
+    summary: added CVE-2026-153324
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153324
 title: Google Security Updates - December 2026
@@ -2213,7 +2221,7 @@ updates:
 
 ## Overview
 
-This roundup covers 145 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 146 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -2364,6 +2372,7 @@ This roundup covers 145 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153277](#cve-2026-153277) | n/a | High | 7.7 | 0.20% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153277) (authoritative) |
 | [CVE-2026-153304](#cve-2026-153304) | n/a | High | 8.1 | 0.35% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153304) (authoritative) |
 | [CVE-2026-153319](#cve-2026-153319) | n/a | High | 8.1 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153319) (authoritative) |
+| [CVE-2026-153324](#cve-2026-153324) | n/a | High | 8.1 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153324) (authoritative) |
 
 
 ## By product
@@ -3522,3 +3531,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153304
 CVE-2026-153319 is a high-severity security vulnerability in Google Chrome's Navigation component. A remote attacker who has already compromised the renderer process can leverage this missing authorization flaw to bypass site isolation protections using a specially crafted HTML page.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153319
+
+## CVE-2026-153324
+
+A type confusion vulnerability exists in the Tint component of Google Chrome for Android prior to version 159.0.8154.107. The flaw allows a remote attacker to read memory outside of the browser's security sandbox by enticing a user to navigate to a specially crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153324
