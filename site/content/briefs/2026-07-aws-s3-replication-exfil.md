@@ -1,13 +1,32 @@
 ---
+brief_id: brief-2026-07-aws-s3-replication-exfil
+event_id: brief-2026-07-aws-s3-replication-exfil
+revision: 2
+activity_at: "2026-12-18T13:32:18Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-18T13:32:18Z"
+    checksum: sha256:4def599234c91a006ccd77ccf480ee51963d5d5803da9cdf91d2f5aa496fd0af
+    summary: new product
+    changed_fields:
+      - affected_products
+      - lastmod
+      - ttps
+      - updates
+    source_urls:
+      - https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/exfiltration_s3_bucket_replicated_to_external_account.toml
 title: AWS S3 Bucket Replicated to External Account for Data Exfiltration
 slug: 2026-07-aws-s3-replication-exfil
 description: Adversaries with write access to an AWS S3 bucket can abuse replication rules via the PutBucketReplication API call to silently exfiltrate large volumes of data to attacker-controlled accounts, bypassing object-level access controls.
 date: "2026-07-15T14:09:01Z"
+lastmod: "2026-12-18T13:09:55Z"
 type: advisory
 types:
   - advisory
 severities:
   - high
+exploitation_evidence:
+  status: unknown
 tags:
   - cloud
   - aws
@@ -17,6 +36,7 @@ tags:
 vendors:
   - Amazon Web Services
 products:
+  - AWS S3
   - S3
 mitre_ttps:
   - tactic_id: TA0010
@@ -29,6 +49,8 @@ mitre_ttps:
     tactic_name: Exfiltration
     technique_id: T1567
     technique_name: Exfiltration Over Web Service
+    subtechnique_id: T1567.002
+    subtechnique_name: Exfiltration to Cloud Storage
     evidence: adversaries with write access to an S3 bucket may abuse replication rules to silently exfiltrate large volumes of data to attacker-controlled accounts.
     confidence_band: high
 references:
@@ -51,7 +73,17 @@ rules:
       - aws
       - cloudtrail
 rules_count: 1
+updates:
+  - at: "2026-12-18T13:09:55Z"
+    level: L1
+    summary: new product
+    sources:
+      - elastic
+    source_urls:
+      - https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/exfiltration_s3_bucket_replicated_to_external_account.toml
 ---
+
+## Overview
 
 Adversaries are known to exploit misconfigurations and compromised credentials within AWS environments to establish covert data exfiltration channels. One such technique involves the abuse of Amazon S3 cross-account replication. An attacker who has gained write access to an S3 bucket can configure a replication rule, using the `PutBucketReplication` API, to automatically copy all new or updated objects from the compromised bucket to another S3 bucket located in a different, external AWS account, which is typically under the attacker's control. This method allows for silent and continuous data exfiltration, effectively bypassing direct object-level access controls that might otherwise prevent data downloads. This tactic is particularly dangerous because once replication is configured, data flows automatically, making detection challenging without specific monitoring for configuration changes. The technique facilitates the theft of sensitive data, intellectual property, or critical logs, posing a significant risk to organizational security and compliance.
 
