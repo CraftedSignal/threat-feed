@@ -1,12 +1,28 @@
 ---
 brief_id: brief-2026-12-18-haproxy-dos
 event_id: brief-2026-12-18-haproxy-dos
-revision: 1
-activity_at: "2026-12-18T14:43:30Z"
+revision: 2
+activity_at: "2026-12-18T18:56:38Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-18T18:56:38Z"
+    checksum: sha256:17f752bd1f0979c02b4582eb114c282848c90423f8a41241d5e60e95a118e9d8
+    summary: added CVE-2026-155440; haproxy version 3.4 < 3.4.10, 3.5 < 3.5.1
+    changed_fields:
+      - affected_products
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-155440
 title: 'HAProxy: Multiple denial of service vulnerabilities'
 slug: 2026-12-haproxy-dos
 description: Multiple denial-of-service vulnerabilities in HAProxy allow remote, anonymous attackers to impact service availability.
 date: "2026-12-18T14:43:30Z"
+lastmod: "2026-12-18T18:55:56Z"
 type: advisory
 types:
   - advisory
@@ -21,18 +37,31 @@ source_assessment:
   likelihood: likely
 qa_status:
   verdict: pass
+cpes:
+  - cpe:2.3:a:haproxy:haproxy:*:*:*:*:*:*:*:*
 vendors:
   - HAProxy
 products:
   - HAProxy
+  - HAProxy (3.4 < 3.4.10, 3.5 < 3.5.1)
 mitre_ttps:
   - tactic_id: TA0040
     tactic_name: Impact
     technique_id: T1499
     technique_name: Endpoint Denial of Service
     evidence: Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in HAProxy ausnutzen, um einen Denial of Service Angriff durchzuführen.
+cve_verification:
+  CVE-2026-155440:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-18T18:55:56.343761791Z
+cves:
+  - id: CVE-2026-155440
+    cvss: 7.5
+    kev_status: "false"
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5409
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-155440
 action_plan:
   priority: elevated
   hunt_leads:
@@ -52,6 +81,14 @@ action_plan:
       evidence: The advisory indicates vulnerabilities exist in HAProxy; inventorying assets is necessary for remediation.
   gaps:
     - Specific version numbers and CVE identifiers are not yet available.
+updates:
+  - at: "2026-12-18T18:55:56Z"
+    level: L2
+    summary: added CVE-2026-155440; haproxy version 3.4 < 3.4.10, 3.5 < 3.5.1
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-155440
 ---
 
 ## Overview
