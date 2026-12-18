@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 84
-activity_at: "2026-12-18T07:26:04Z"
+revision: 85
+activity_at: "2026-12-18T10:33:50Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -952,11 +952,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153324
+  - revision: 85
+    at: "2026-12-18T10:33:50Z"
+    checksum: sha256:853329c057afa0049d5a5b9f5bae8fcd158169a6b0a197ce898f2dc40c1e3694
+    summary: added CVE-2026-141689
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141689
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-18T03:06:09Z"
+lastmod: "2026-12-18T10:33:07Z"
 type: threat
 types:
   - threat
@@ -1114,6 +1126,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-17T22:58:36.937179079Z
+  CVE-2026-141689:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-18T10:33:07.497272961Z
   CVE-2026-141695:
     status: verified
     source: nvd
@@ -2179,16 +2195,13 @@ cves:
     cvss: 8.1
     epss: 0.00367
     kev_status: "false"
+  - id: CVE-2026-141689
+    cvss: 8.3
+    epss: 0.00668
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-153324
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-141689
 updates:
-  - at: "2026-12-18T02:48:40Z"
-    level: L2
-    summary: added CVE-2026-153272
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-153272
   - at: "2026-12-18T02:53:24Z"
     level: L2
     summary: added CVE-2026-153277
@@ -2217,6 +2230,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153324
+  - at: "2026-12-18T10:33:07Z"
+    level: L2
+    summary: added CVE-2026-141689
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141689
 ---
 
 ## Overview
