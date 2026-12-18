@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-siemens-security-updates
 event_id: brief-2026-12-siemens-security-updates
-revision: 6
-activity_at: "2026-12-18T11:05:56Z"
+revision: 7
+activity_at: "2026-12-18T11:31:06Z"
 revision_history:
   - revision: 2
     at: "2026-12-08T14:12:48Z"
@@ -61,6 +61,14 @@ revision_history:
       - priority_signals
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-121878
+  - revision: 7
+    at: "2026-12-18T11:31:06Z"
+    checksum: sha256:737770e3121f73f335558592b92b3e34058019552e532705273078937daadef9
+    summary: added CVE-2026-121878
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-121878
 title: Siemens Security Updates - December 2026
@@ -225,19 +233,20 @@ updates:
 
 ## Overview
 
-This roundup covers 7 Siemens security vulnerabilities. CVSS base scores range from 5.3 to 9.8. None are reported as actively exploited at the time of release. The issues affect Polarion, SCALANCE LPE9403, SICAM FCM Configurator, SIMATIC CFU DIQ firmware, SIMATIC Drive Controller, SIMATIC Drive Controller CPU 1504D TF.
+This roundup covers 8 Siemens security vulnerabilities. CVSS base scores range from 5.3 to 9.8. None are reported as actively exploited at the time of release. The issues affect Polarion, SCALANCE LPE9403, SICAM FCM Configurator, SIMATIC CFU DIQ firmware, SIMATIC Drive Controller, SIMATIC Drive Controller CPU 1504D TF.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
-| [CVE-2026-121879](#cve-2026-121879) | SICAM FCM Configurator (All versions) | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121879) (authoritative) |
-| [CVE-2026-101197](#cve-2026-101197) | SCALANCE LPE9403 (All versions) | High | 7.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101197) (authoritative) |
-| [CVE-2026-103862](#cve-2026-103862) | Polarion (< V2506.2610) | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-103862) (authoritative) |
-| [CVE-2026-136162](#cve-2026-136162) | SIMATIC Drive Controller | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136162) (authoritative) |
+| [CVE-2026-121879](#cve-2026-121879) | SICAM FCM Configurator (All versions) | Critical | 9.8 | 1.03% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121879) (authoritative) |
+| [CVE-2026-101197](#cve-2026-101197) | SCALANCE LPE9403 (All versions) | High | 7.1 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101197) (authoritative) |
+| [CVE-2026-103862](#cve-2026-103862) | Polarion (< V2506.2610) | High | 8.8 | 0.98% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-103862) (authoritative) |
+| [CVE-2026-136162](#cve-2026-136162) | SIMATIC Drive Controller | High | 7.5 | 0.96% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136162) (authoritative) |
 | [CVE-2022-25622](#cve-2022-25622) | SIMATIC CFU DIQ firmware | Medium | 5.3 | 0.90% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2022-25622) (authoritative) |
 | [CVE-2025-40943](#cve-2025-40943) | SIMATIC Drive Controller CPU 1504D TF (< V3.1.6) | Critical | 9.6 | 0.56% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2025-40943) (authoritative) |
-| [CVE-2026-133110](#cve-2026-133110) | SIMATIC Drive Controller | High | 8.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133110) (authoritative) |
+| [CVE-2026-133110](#cve-2026-133110) | SIMATIC Drive Controller | High | 8.5 | 0.74% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133110) (authoritative) |
+| [CVE-2026-121878](#cve-2026-121878) | n/a | Critical | 9.8 | 1.48% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121878) (authoritative) |
 
 
 ## By product
@@ -340,3 +349,9 @@ Affected products:
 - SIMATIC S7-1500
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-133110
+
+## CVE-2026-121878
+
+SICAM FSI Manager versions prior to V1.5.0 contain a vulnerability involving the use of hard-coded credentials. This authentication bypass flaw allows a remote, unauthenticated attacker to bypass security controls and potentially execute arbitrary code on the affected system, representing a significant risk to industrial control environments.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-121878
