@@ -1,12 +1,26 @@
 ---
 brief_id: brief-2026-12-16-jetbrains-advisory
 event_id: brief-2026-12-16-jetbrains-advisory
-revision: 1
-activity_at: "2026-12-16T17:54:42Z"
+revision: 2
+activity_at: "2026-12-18T23:01:49Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-18T23:01:49Z"
+    checksum: sha256:eb75b079235db44bb3382bd1fa1eae76838f8081d6ca659b911dc4c13fecda7b
+    summary: added CVE-2026-151781
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-151781
 title: 'JetBrains: Multiple product security updates'
 slug: 2026-12-jetbrains-advisory
 description: JetBrains has released security updates for the Bazel plugin, Exposed, and Hub products addressing vulnerabilities.
 date: "2026-12-16T17:54:42Z"
+lastmod: "2026-12-18T22:44:54Z"
 type: advisory
 types:
   - advisory
@@ -38,10 +52,21 @@ product_versions:
     range: < 1.6.2
   - product: Hub
     range: < 2026.3.2121
+cve_verification:
+  CVE-2026-151781:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-18T22:44:54.491271097Z
+cves:
+  - id: CVE-2026-151781
+    cvss: 7
+    epss: 0.00262
+    kev_status: "false"
 references:
   - https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1272
   - https://www.jetbrains.com/privacy-security/issues-fixed/
   - https://blog.jetbrains.com/security/tag/security-bulletin/
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-151781
 action_plan:
   priority: elevated
   owners:
@@ -57,6 +82,14 @@ action_plan:
       owner: IT Operations
       addresses: JetBrains Bazel plugin, Exposed, and Hub
       evidence: Source advisory lists these versions as the fix.
+updates:
+  - at: "2026-12-18T22:44:54Z"
+    level: L2
+    summary: added CVE-2026-151781
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-151781
 ---
 
 ## Overview
