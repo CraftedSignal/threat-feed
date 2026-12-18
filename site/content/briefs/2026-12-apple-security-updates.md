@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 7
-activity_at: "2026-12-07T14:44:09Z"
+revision: 8
+activity_at: "2026-12-18T13:48:47Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -77,11 +77,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-113961
+  - revision: 8
+    at: "2026-12-18T13:48:47Z"
+    checksum: sha256:8c822f8db3600a9d6c121390a2de9d29f0a588da092ff5da1adb4c755d119c06
+    summary: added CVE-2026-112461
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112461
 title: Apple Security Updates - December 2026
 slug: 2026-12-apple-security-updates
 description: Roundup of Apple security advisories published in December 2026.
 date: "2026-12-02T20:32:07Z"
-lastmod: "2026-12-07T14:37:15Z"
+lastmod: "2026-12-18T13:38:51Z"
 type: threat
 types:
   - threat
@@ -103,38 +115,42 @@ tags:
 vendors:
   - Apple
 cve_verification:
+  CVE-2026-112461:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-18T13:38:39.488571187Z
   CVE-2026-112465:
     status: verified
     source: nvd
-    checked_at: 2026-12-07T14:37:13.149359605Z
+    checked_at: 2026-12-18T13:38:39.635336605Z
   CVE-2026-112603:
     status: verified
     source: nvd
-    checked_at: 2026-12-07T14:37:13.770978542Z
+    checked_at: 2026-12-18T13:38:39.847216731Z
   CVE-2026-113953:
     status: verified
     source: nvd
-    checked_at: 2026-12-07T14:37:13.973185158Z
+    checked_at: 2026-12-18T13:38:40.058239379Z
   CVE-2026-113954:
     status: verified
-    source: nvd
-    checked_at: 2026-12-07T14:37:14.185160944Z
+    source: cve_program
+    checked_at: 2026-12-18T13:38:50.230812769Z
   CVE-2026-113961:
     status: verified
     source: nvd
-    checked_at: 2026-12-07T14:37:14.423173799Z
+    checked_at: 2026-12-18T13:38:50.356421087Z
   CVE-2026-113969:
     status: verified
     source: nvd
-    checked_at: 2026-12-07T14:37:14.631247324Z
+    checked_at: 2026-12-18T13:38:50.580038223Z
   CVE-2026-113970:
     status: verified
     source: nvd
-    checked_at: 2026-12-07T14:37:14.8487171Z
+    checked_at: 2026-12-18T13:38:50.80388745Z
   CVE-2026-114025:
     status: verified
     source: nvd
-    checked_at: 2026-12-07T14:37:15.062978775Z
+    checked_at: 2026-12-18T13:38:51.023038697Z
 cves:
   - id: CVE-2026-113954
     product: iOS
@@ -174,16 +190,17 @@ cves:
     cvss: 7.5
     epss: 0.00879
     kev_status: "false"
+  - id: CVE-2026-112461
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-113961
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-112461
 updates:
-  - at: "2026-12-03T18:25:44Z"
+  - at: "2026-12-03T18:25:48Z"
     level: L2
-    summary: added CVE-2026-113953, CVE-2026-114025
+    summary: added CVE-2026-114025
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-113953
       - https://nvd.nist.gov/vuln/detail/CVE-2026-114025
   - at: "2026-12-04T16:32:20Z"
     level: L2
@@ -200,6 +217,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-113961
+  - at: "2026-12-18T13:38:51Z"
+    level: L2
+    summary: added CVE-2026-112461
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112461
 ---
 
 ## Overview
