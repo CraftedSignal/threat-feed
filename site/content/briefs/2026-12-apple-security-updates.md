@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 8
-activity_at: "2026-12-18T13:48:47Z"
+revision: 9
+activity_at: "2026-12-18T14:28:50Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -87,6 +87,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112461
+  - revision: 9
+    at: "2026-12-18T14:28:50Z"
+    checksum: sha256:318a1b0c62cbe1de055936572233b93ce7e92098ab15b756bc61406410dd0167
+    summary: added CVE-2026-112461
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-112461
 title: Apple Security Updates - December 2026
@@ -228,7 +236,7 @@ updates:
 
 ## Overview
 
-This roundup covers 8 Apple security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
+This roundup covers 9 Apple security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
 
 ## Summary
 
@@ -242,6 +250,7 @@ This roundup covers 8 Apple security vulnerabilities. CVSS base scores range fro
 | [CVE-2026-113969](#cve-2026-113969) | HomeView Software (< 27.2) | High | 7.5 | 0.89% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113969) (authoritative) |
 | [CVE-2026-113970](#cve-2026-113970) | n/a | High | 8.8 | 0.59% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113970) (authoritative) |
 | [CVE-2026-113961](#cve-2026-113961) | n/a | High | 7.5 | 0.88% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113961) (authoritative) |
+| [CVE-2026-112461](#cve-2026-112461) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112461) (authoritative) |
 
 
 ## By product
@@ -338,3 +347,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-113970
 CVE-2026-113961 is an authorization vulnerability in Apple software, including HomeView, iOS, iPadOS, macOS, visionOS, and watchOS. The vulnerability allows a remote attacker to bypass authorization mechanisms to join an iMessage group chat and intercept sensitive messages.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-113961
+
+## CVE-2026-112461
+
+An out-of-bounds write vulnerability in Apple's 3D model processing logic allows for memory corruption when parsing maliciously crafted files. This could potentially lead to arbitrary code execution or system instability on affected macOS, iOS, iPadOS, and visionOS devices.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112461
