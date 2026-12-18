@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 81
-activity_at: "2026-12-17T23:37:44Z"
+revision: 82
+activity_at: "2026-12-18T02:39:18Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -918,11 +918,24 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-155255
+  - revision: 82
+    at: "2026-12-18T02:39:18Z"
+    checksum: sha256:2712f0441b7a37b423bfe578ae0761ed0e36b14375bebfd3e93ac6e113c0134d
+    summary: added CVE-2026-153135
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153135
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-17T23:36:59Z"
+lastmod: "2026-12-18T02:38:51Z"
 type: threat
 types:
   - threat
@@ -1468,6 +1481,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-17T22:58:55.927368826Z
+  CVE-2026-153135:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-18T02:38:50.923046875Z
   CVE-2026-153275:
     status: verified
     source: cve_program
@@ -2089,16 +2106,13 @@ cves:
   - id: CVE-2026-155255
     cvss: 7.4
     kev_status: "false"
+  - id: CVE-2026-153135
+    cvss: 8.1
+    epss: 0.00238
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-155255
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-153135
 updates:
-  - at: "2026-12-17T23:18:19Z"
-    level: L2
-    summary: added CVE-2026-155248
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-155248
   - at: "2026-12-17T23:23:01Z"
     level: L2
     summary: added CVE-2026-155249
@@ -2127,11 +2141,18 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-155255
+  - at: "2026-12-18T02:38:51Z"
+    level: L2
+    summary: added CVE-2026-153135
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153135
 ---
 
 ## Overview
 
-This roundup covers 138 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 139 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -2275,6 +2296,7 @@ This roundup covers 138 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-155249](#cve-2026-155249) | n/a | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155249) (authoritative) |
 | [CVE-2026-155253](#cve-2026-155253) | n/a | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155253) (authoritative) |
 | [CVE-2026-155254](#cve-2026-155254) | n/a | High | 8.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155254) (authoritative) |
+| [CVE-2026-155255](#cve-2026-155255) | n/a | High | 7.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155255) (authoritative) |
 
 
 ## By product
@@ -3391,3 +3413,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-155253
 A use-after-free vulnerability exists in the Layout component of Google Chrome prior to version 159.0.8154.112. An attacker can exploit this flaw by enticing a user to visit a crafted HTML page, potentially resulting in arbitrary code execution within the browser's sandbox environment.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-155254
+
+## CVE-2026-155255
+
+A vulnerability in the TrustedWebActivities component of Google Chrome on Android allows a local attacker to achieve arbitrary code execution outside of the application sandbox. The attack vector requires a co-installed malicious application to trigger the non-equivalent data transformation, potentially leading to a sandbox escape.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-155255
