@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-siemens-security-updates
 event_id: brief-2026-12-siemens-security-updates
-revision: 5
-activity_at: "2026-12-08T15:07:30Z"
+revision: 6
+activity_at: "2026-12-18T11:05:56Z"
 revision_history:
   - revision: 2
     at: "2026-12-08T14:12:48Z"
@@ -48,11 +48,26 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-133110
+  - revision: 6
+    at: "2026-12-18T11:05:56Z"
+    checksum: sha256:7600ec74e1f51c2515d528fc23073f95ebb0b4421a640ecb5020381b34f42792
+    summary: added CVE-2026-121878
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - priority
+      - priority_score
+      - priority_signals
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-121878
 title: Siemens Security Updates - December 2026
 slug: 2026-12-siemens-security-updates
 description: Roundup of Siemens security advisories published in December 2026.
 date: "2026-12-08T14:05:23Z"
-lastmod: "2026-12-08T14:58:00Z"
+lastmod: "2026-12-18T10:40:46Z"
 type: threat
 types:
   - threat
@@ -81,59 +96,67 @@ cve_verification:
   CVE-2022-25622:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T14:08:15.021407492Z
+    checked_at: 2026-12-18T10:40:43.997448889Z
   CVE-2025-40943:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T14:12:12.580399783Z
+    checked_at: 2026-12-18T10:40:44.723635948Z
   CVE-2026-33859:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T14:05:43.400209556Z
+    checked_at: 2026-12-18T10:40:46.572350549Z
   CVE-2026-33860:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T14:05:43.669385081Z
+    checked_at: 2026-12-18T10:40:46.809526945Z
   CVE-2026-101197:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T14:05:25.844957753Z
+    checked_at: 2026-12-18T10:40:44.953930424Z
   CVE-2026-101198:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T14:05:32.141889996Z
+    checked_at: 2026-12-18T10:40:45.170050551Z
   CVE-2026-103862:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T14:05:32.388210911Z
+    checked_at: 2026-12-18T10:40:45.385923647Z
+  CVE-2026-121878:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-18T10:40:45.618096974Z
   CVE-2026-121879:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T14:05:29.19490247Z
+    checked_at: 2026-12-18T10:40:45.85664725Z
   CVE-2026-133110:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T14:58:00.424434386Z
+    checked_at: 2026-12-18T10:40:46.089417407Z
   CVE-2026-136162:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T14:05:43.052287533Z
+    checked_at: 2026-12-18T10:40:46.347377912Z
 cves:
   - id: CVE-2026-121879
     product: SICAM FCM Configurator (All versions)
     cvss: 9.8
+    epss: 0.01027
     kev_status: "false"
   - id: CVE-2026-101197
     product: SCALANCE LPE9403 (All versions)
     cvss: 7.1
+    epss: 0.00326
     kev_status: "false"
   - id: CVE-2026-103862
     product: Polarion (< V2506.2610)
     cvss: 8.8
+    epss: 0.0098
     kev_status: "false"
   - id: CVE-2026-136162
     product: SIMATIC Drive Controller
     cvss: 7.5
+    epss: 0.00962
     kev_status: "false"
   - id: CVE-2022-25622
     product: SIMATIC CFU DIQ firmware
@@ -148,6 +171,11 @@ cves:
   - id: CVE-2026-133110
     product: SIMATIC Drive Controller
     cvss: 8.5
+    epss: 0.00739
+    kev_status: "false"
+  - id: CVE-2026-121878
+    cvss: 9.8
+    epss: 0.01482
     kev_status: "false"
   - id: CVE-2026-33859
     kev_status: unknown
@@ -156,15 +184,14 @@ cves:
   - id: CVE-2026-101198
     kev_status: unknown
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-133110
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-121878
 updates:
-  - at: "2026-12-08T14:05:32Z"
+  - at: "2026-12-08T14:05:43Z"
     level: L2
-    summary: added CVE-2026-103862, CVE-2026-136162
+    summary: added CVE-2026-136162
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-103862
       - https://nvd.nist.gov/vuln/detail/CVE-2026-136162
   - at: "2026-12-08T14:08:15Z"
     level: L2
@@ -187,6 +214,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-133110
+  - at: "2026-12-18T10:40:46Z"
+    level: L2
+    summary: added CVE-2026-121878
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-121878
 ---
 
 ## Overview
