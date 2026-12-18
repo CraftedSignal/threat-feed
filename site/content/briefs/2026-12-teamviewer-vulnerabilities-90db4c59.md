@@ -1,12 +1,29 @@
 ---
 brief_id: brief-2026-12-17-teamviewer-vulnerabilities-90db4c59
 event_id: brief-2026-12-17-teamviewer-vulnerabilities-90db4c59
-revision: 1
-activity_at: "2026-12-17T15:39:59Z"
+revision: 2
+activity_at: "2026-12-18T23:29:32Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-18T23:29:32Z"
+    checksum: sha256:57143e3e6ed0fe47fec510771ea97b003ab2b00417077c72e0729308701901a9
+    summary: added CVE-2026-146956; teamviewer version < 15.85; OS macos
+    changed_fields:
+      - affected_os
+      - affected_products
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-146956
 title: 'TeamViewer: Multiple vulnerabilities'
 slug: 2026-12-teamviewer-vulnerabilities-90db4c59
 description: The German Federal Office for Information Security (BSI) has reported multiple vulnerabilities in TeamViewer that may allow an attacker to manipulate files or escalate privileges to system-level access.
 date: "2026-12-17T15:39:59Z"
+lastmod: "2026-12-18T23:16:24Z"
 type: advisory
 types:
   - advisory
@@ -21,18 +38,36 @@ source_assessment:
   likelihood: likely
 qa_status:
   verdict: pass
+cpes:
+  - cpe:2.3:a:teamviewer:teamviewer:*:*:*:*:*:*:*:*
 vendors:
   - TeamViewer
 products:
   - TeamViewer
+product_versions:
+  - product: TeamViewer
+    range: < 15.85
+affected_os:
+  - macOS
 mitre_ttps:
   - tactic_id: TA0004
     tactic_name: Privilege Escalation
     technique_id: T1068
     technique_name: Exploitation for Privilege Escalation
     evidence: Ein Angreifer kann mehrere Schwachstellen in TeamViewer ausnutzen, um Dateien zu manipulieren oder möglicherweise seine Privilegien auf Systemrechte zu erhöhen.
+cve_verification:
+  CVE-2026-146956:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-18T23:16:23.782991344Z
+cves:
+  - id: CVE-2026-146956
+    cvss: 7.5
+    epss: 0.00663
+    kev_status: "false"
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5306
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-146956
 action_plan:
   priority: elevated
   hunt_leads:
@@ -52,6 +87,14 @@ action_plan:
     - priority: short_term
       action: Monitor the official TeamViewer security advisory portal for specific update releases.
       owner: Security Team
+updates:
+  - at: "2026-12-18T23:16:24Z"
+    level: L2
+    summary: added CVE-2026-146956; teamviewer version < 15.85; OS macos
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-146956
 ---
 
 ## Overview
