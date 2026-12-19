@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-siemens-security-updates
 event_id: brief-2026-12-siemens-security-updates
-revision: 9
-activity_at: "2026-12-19T01:28:55Z"
+revision: 10
+activity_at: "2026-12-19T08:09:52Z"
 revision_history:
   - revision: 2
     at: "2026-12-08T14:12:48Z"
@@ -91,11 +91,24 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-120576
+  - revision: 10
+    at: "2026-12-19T08:09:52Z"
+    checksum: sha256:188bc2799bff2f1dae2b7bb8f08cc8aa968e74f0567ae1eb4214d84179cb1817
+    summary: added CVE-2022-34821
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2022-34821
 title: Siemens Security Updates - December 2026
 slug: 2026-12-siemens-security-updates
 description: Roundup of Siemens security advisories published in December 2026.
 date: "2026-12-08T14:05:23Z"
-lastmod: "2026-12-18T23:08:11Z"
+lastmod: "2026-12-19T08:09:23Z"
 type: threat
 types:
   - threat
@@ -107,6 +120,14 @@ cpes:
   - cpe:2.3:a:siemens:simit_simulation_platform:*:*:*:*:*:*:*:*
   - cpe:2.3:o:siemens:simatic_cfu_diq_firmware:*:*:*:*:*:*:*:*
   - cpe:2.3:o:siemens:simatic_cfu_pa_firmware:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:siemens:simatic_cp_1242-7_v2_firmware:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:siemens:simatic_cp_1243-1_firmware:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:siemens:simatic_cp_1243-7_lte_eu_firmware:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:siemens:simatic_cp_1243-7_lte_us_firmware:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:siemens:simatic_cp_1243-8_irc_firmware:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:siemens:simatic_cp_1542sp-1_irc_firmware:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:siemens:simatic_cp_1543-1_firmware:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:siemens:simatic_cp_1543sp-1_firmware:*:*:*:*:*:*:*:*
   - cpe:2.3:o:siemens:simatic_s7-1500_cpu_firmware:*:*:*:*:*:*:*:*
   - cpe:2.3:o:siemens:simatic_s7-300_cpu_firmware:*:*:*:*:*:*:*:*
   - cpe:2.3:o:siemens:simatic_s7-400_pn\/dp_v7_firmware:*:*:*:*:*:*:*:*
@@ -116,6 +137,13 @@ cpes:
   - cpe:2.3:o:siemens:simatic_tdc_cp51m1_firmware:*:*:*:*:*:*:*:*
   - cpe:2.3:o:siemens:simatic_tdc_cpu555_firmware:*:*:*:*:*:*:*:*
   - cpe:2.3:o:siemens:simatic_winac_rtx_firmware:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:siemens:siplus_et_200sp_cp_1542sp-1_irc_tx_rail_firmware:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:siemens:siplus_et_200sp_cp_1543sp-1_isec_firmware:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:siemens:siplus_et_200sp_cp_1543sp-1_isec_tx_rail_firmware:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:siemens:siplus_net_cp_1242-7_v2_firmware:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:siemens:siplus_net_cp_1543-1_firmware:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:siemens:siplus_s7-1200_cp_1243-1_firmware:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:siemens:siplus_s7-1200_cp_1243-1_rail_firmware:*:*:*:*:*:*:*:*
 tags:
   - roundup
 vendors:
@@ -125,6 +153,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-18T10:40:43.997448889Z
+  CVE-2022-34821:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-19T08:09:23.344375179Z
   CVE-2025-40943:
     status: verified
     source: nvd
@@ -213,6 +245,10 @@ cves:
     cvss: 7.3
     epss: 0.00242
     kev_status: "false"
+  - id: CVE-2022-34821
+    cvss: 7.6
+    epss: 0.02573
+    kev_status: "false"
   - id: CVE-2026-33859
     kev_status: unknown
   - id: CVE-2026-33860
@@ -220,15 +256,8 @@ cves:
   - id: CVE-2026-101198
     kev_status: unknown
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-120576
+  - https://nvd.nist.gov/vuln/detail/CVE-2022-34821
 updates:
-  - at: "2026-12-08T14:08:15Z"
-    level: L2
-    summary: added CVE-2022-25622
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2022-25622
   - at: "2026-12-08T14:12:12Z"
     level: L2
     summary: added CVE-2025-40943
@@ -257,6 +286,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-120576
+  - at: "2026-12-19T08:09:23Z"
+    level: L2
+    summary: added CVE-2022-34821
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2022-34821
 ---
 
 ## Overview
