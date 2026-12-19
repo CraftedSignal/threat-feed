@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-mozilla-security-updates
 event_id: brief-2026-12-mozilla-security-updates
-revision: 28
-activity_at: "2026-12-19T14:14:49Z"
+revision: 29
+activity_at: "2026-12-19T15:31:03Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:32:23Z"
@@ -320,11 +320,24 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147703
+  - revision: 29
+    at: "2026-12-19T15:31:03Z"
+    checksum: sha256:0f7c02c5e89ae05c576651810248f3de889faa4d94c458d23c819c4fc6f650fd
+    summary: added CVE-2026-147132
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147132
 title: Mozilla Security Updates - December 2026
 slug: 2026-12-mozilla-security-updates
 description: Roundup of Mozilla security advisories published in December 2026.
 date: "2026-12-01T19:27:25Z"
-lastmod: "2026-12-19T13:20:01Z"
+lastmod: "2026-12-19T15:30:19Z"
 type: threat
 types:
   - threat
@@ -597,14 +610,42 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-18T20:18:19.987682439Z
+  CVE-2026-147112:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-19T15:07:48.048473024Z
+  CVE-2026-147113:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-19T15:11:33.217336682Z
   CVE-2026-147116:
     status: verified
     source: cve_program
     checked_at: 2026-12-18T20:18:20.177010706Z
+  CVE-2026-147117:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-19T15:14:37.701341295Z
   CVE-2026-147118:
     status: verified
     source: cve_program
     checked_at: 2026-12-18T20:18:20.369198733Z
+  CVE-2026-147119:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-19T15:18:10.342648133Z
+  CVE-2026-147120:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-19T15:22:12.281850439Z
+  CVE-2026-147129:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-19T15:26:15.824855873Z
+  CVE-2026-147132:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-19T15:30:18.436855489Z
   CVE-2026-147135:
     status: verified
     source: nvd
@@ -905,49 +946,77 @@ cves:
     cvss: 7.5
     epss: 0.00374
     kev_status: "false"
+  - id: CVE-2026-147112
+    cvss: 8.1
+    epss: 0.00359
+    kev_status: "false"
+  - id: CVE-2026-147113
+    cvss: 8.1
+    epss: 0.00342
+    kev_status: "false"
+  - id: CVE-2026-147117
+    cvss: 8.1
+    epss: 0.00318
+    kev_status: "false"
+  - id: CVE-2026-147119
+    cvss: 7.5
+    epss: 0.00762
+    kev_status: "false"
+  - id: CVE-2026-147120
+    cvss: 8.1
+    epss: 0.00549
+    kev_status: "false"
+  - id: CVE-2026-147129
+    cvss: 8.1
+    epss: 0.00549
+    kev_status: "false"
+  - id: CVE-2026-147132
+    cvss: 8.1
+    epss: 0.00577
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-147703
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-147132
 updates:
-  - at: "2026-12-19T12:41:41Z"
+  - at: "2026-12-19T15:14:38Z"
     level: L2
-    summary: added CVE-2026-147052
+    summary: added CVE-2026-147117
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147052
-  - at: "2026-12-19T12:45:56Z"
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147117
+  - at: "2026-12-19T15:18:10Z"
     level: L2
-    summary: added CVE-2026-147057
+    summary: added CVE-2026-147119
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147057
-  - at: "2026-12-19T12:51:40Z"
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147119
+  - at: "2026-12-19T15:22:12Z"
     level: L2
-    summary: added CVE-2026-147059
+    summary: added CVE-2026-147120
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147059
-  - at: "2026-12-19T13:05:03Z"
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147120
+  - at: "2026-12-19T15:26:16Z"
     level: L2
-    summary: added CVE-2026-147135
+    summary: added CVE-2026-147129
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147135
-  - at: "2026-12-19T13:20:01Z"
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147129
+  - at: "2026-12-19T15:30:19Z"
     level: L2
-    summary: added CVE-2026-147703
+    summary: added CVE-2026-147132
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147703
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147132
 ---
 
 ## Overview
 
-This roundup covers 71 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR, Thunderbird.
+This roundup covers 77 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR, Thunderbird.
 
 ## Summary
 
@@ -1024,6 +1093,12 @@ This roundup covers 71 Mozilla security vulnerabilities. CVSS base scores range 
 | [CVE-2026-147059](#cve-2026-147059) | n/a | High | 8.8 | 0.72% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147059) (authoritative) |
 | [CVE-2026-147135](#cve-2026-147135) | n/a | High | 8.1 | 0.55% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147135) (authoritative) |
 | [CVE-2026-147703](#cve-2026-147703) | n/a | High | 7.5 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147703) (authoritative) |
+| [CVE-2026-147112](#cve-2026-147112) | n/a | High | 8.1 | 0.36% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147112) (authoritative) |
+| [CVE-2026-147113](#cve-2026-147113) | n/a | High | 8.1 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147113) (authoritative) |
+| [CVE-2026-147117](#cve-2026-147117) | n/a | High | 8.1 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147117) (authoritative) |
+| [CVE-2026-147119](#cve-2026-147119) | n/a | High | 7.5 | 0.76% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147119) (authoritative) |
+| [CVE-2026-147120](#cve-2026-147120) | n/a | High | 8.1 | 0.55% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147120) (authoritative) |
+| [CVE-2026-147129](#cve-2026-147129) | n/a | High | 8.1 | 0.55% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147129) (authoritative) |
 
 
 ## By product
@@ -1694,3 +1769,39 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147135
 Thunderbird is vulnerable to email header injection via a bare carriage return (CR) character, allowing an attacker to hide a secondary 'From' header. This causes the email client to display and process an attacker-controlled sender address while bypassing SPF, DKIM, and DMARC checks performed on the actual message source. This can be leveraged for email spoofing and phishing.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147703
+
+## CVE-2026-147112
+
+A same-origin policy bypass vulnerability exists in the Networking: HTTP component of Mozilla Firefox and Thunderbird, potentially allowing an attacker to bypass security restrictions between origins.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147112
+
+## CVE-2026-147113
+
+A site isolation vulnerability exists within the WebExtensions component of Mozilla Firefox and Thunderbird. An attacker could potentially exploit this flaw to bypass site isolation protections, leading to cross-site data access or information disclosure within the browser context.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147113
+
+## CVE-2026-147117
+
+A site isolation vulnerability exists in the WebRender component of Mozilla Firefox and Thunderbird, potentially allowing for cross-site data leakage. This issue has been addressed in Firefox version 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147117
+
+## CVE-2026-147119
+
+CVE-2026-147119 is a memory safety vulnerability involving an invalid pointer within the JavaScript Engine of Firefox and Thunderbird, fixed in version 162. Successful exploitation typically leads to memory corruption, potentially allowing for arbitrary code execution or a crash.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147119
+
+## CVE-2026-147120
+
+A frame poisoning vulnerability exists in the Layout: Ruby component of Mozilla Firefox and Thunderbird, potentially allowing an attacker to manipulate frame structures. This issue was addressed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147120
+
+## CVE-2026-147129
+
+CVE-2026-147129 identifies a vulnerability within the Credential Management component of the DOM in Mozilla Firefox and Thunderbird. The issue was addressed in Firefox version 162, Firefox ESR 153.9, and Thunderbird versions 162 and 153.9.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147129
