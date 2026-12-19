@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-mozilla-security-updates
 event_id: brief-2026-12-mozilla-security-updates
-revision: 22
-activity_at: "2026-12-18T21:06:26Z"
+revision: 23
+activity_at: "2026-12-19T06:04:49Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:32:23Z"
@@ -253,11 +253,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147047
+  - revision: 23
+    at: "2026-12-19T06:04:49Z"
+    checksum: sha256:78694ad64bd2a3b3569d65fbaa368f6e9057a867b0e58dc9dfc0e55ab506215c
+    summary: added CVE-2026-147045
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147045
 title: Mozilla Security Updates - December 2026
 slug: 2026-12-mozilla-security-updates
 description: Roundup of Mozilla security advisories published in December 2026.
 date: "2026-12-01T19:27:25Z"
-lastmod: "2026-12-18T20:22:31Z"
+lastmod: "2026-12-19T06:04:06Z"
 type: threat
 types:
   - threat
@@ -350,6 +362,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-18T20:18:12.910441047Z
+  CVE-2026-147045:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-19T06:04:06.632827298Z
   CVE-2026-147046:
     status: verified
     source: cve_program
@@ -766,16 +782,13 @@ cves:
     cvss: 9.6
     epss: 0.00719
     kev_status: "false"
+  - id: CVE-2026-147045
+    cvss: 9.6
+    epss: 0.00719
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-147047
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-147045
 updates:
-  - at: "2026-12-16T07:09:43Z"
-    level: L2
-    summary: added CVE-2026-147088
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147088
   - at: "2026-12-16T07:13:46Z"
     level: L2
     summary: added CVE-2026-147093
@@ -804,6 +817,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147047
+  - at: "2026-12-19T06:04:06Z"
+    level: L2
+    summary: added CVE-2026-147045
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147045
 ---
 
 ## Overview
