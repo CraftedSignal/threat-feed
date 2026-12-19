@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 94
-activity_at: "2026-12-19T15:31:03Z"
+revision: 95
+activity_at: "2026-12-19T16:08:48Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1057,6 +1057,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-0020
+  - revision: 95
+    at: "2026-12-19T16:08:48Z"
+    checksum: sha256:71665ad3dd0673654e5a9b8b0e0a1c10e385a43ec15d76615843ac044d65a740
+    summary: added CVE-2026-0020
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-0020
 title: Google Security Updates - December 2026
@@ -2403,7 +2411,7 @@ updates:
 
 ## Overview
 
-This roundup covers 154 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 155 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -2563,6 +2571,7 @@ This roundup covers 154 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-155252](#cve-2026-155252) | n/a | High | 8.1 | 0.23% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155252) (authoritative) |
 | [CVE-2026-148033](#cve-2026-148033) | n/a | High | 8.8 | 0.45% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148033) (authoritative) |
 | [CVE-2026-141692](#cve-2026-141692) | n/a | Critical | 9.6 | 0.51% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141692) (authoritative) |
+| [CVE-2026-0020](#cve-2026-0020) | n/a | High | 8.4 | 0.11% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-0020) (authoritative) |
 
 
 ## By product
@@ -3775,3 +3784,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-148033
 CVE-2026-141692 is an out-of-bounds write vulnerability in the ANGLE graphics engine component of Google Chrome. A remote attacker can exploit this via a specially crafted HTML page to execute arbitrary code outside the browser's sandbox. Detection engineers should ensure all endpoints are updated to Chrome version 158.0.8127.107 or later to mitigate this and the numerous other vulnerabilities addressed in the same update.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141692
+
+## CVE-2026-0020
+
+CVE-2026-0020 is a vulnerability in ParsedPermissionUtils.java within the Android operating system that allows an attacker to bypass user consent dialogs for permissions. This flaw enables local privilege escalation without requiring user interaction or elevated execution privileges, potentially allowing unauthorized access to sensitive system resources.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-0020

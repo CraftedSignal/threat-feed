@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 10
-activity_at: "2026-12-19T16:05:29Z"
+revision: 11
+activity_at: "2026-12-19T16:08:48Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -107,6 +107,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112583
+  - revision: 11
+    at: "2026-12-19T16:08:48Z"
+    checksum: sha256:f597f157b55411f10416bbb05c7963ebb9387b60b0111dd15728151893c366aa
+    summary: added CVE-2026-112583
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-112583
 title: Apple Security Updates - December 2026
@@ -258,7 +266,7 @@ updates:
 
 ## Overview
 
-This roundup covers 9 Apple security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
+This roundup covers 10 Apple security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
 
 ## Summary
 
@@ -272,7 +280,8 @@ This roundup covers 9 Apple security vulnerabilities. CVSS base scores range fro
 | [CVE-2026-113969](#cve-2026-113969) | HomeView Software (< 27.2) | High | 7.5 | 0.89% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113969) (authoritative) |
 | [CVE-2026-113970](#cve-2026-113970) | n/a | High | 8.8 | 0.59% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113970) (authoritative) |
 | [CVE-2026-113961](#cve-2026-113961) | n/a | High | 7.5 | 0.88% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113961) (authoritative) |
-| [CVE-2026-112461](#cve-2026-112461) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112461) (authoritative) |
+| [CVE-2026-112461](#cve-2026-112461) | n/a | High | 7.8 | 0.21% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112461) (authoritative) |
+| [CVE-2026-112583](#cve-2026-112583) | n/a | High | 7.8 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112583) (authoritative) |
 
 
 ## By product
@@ -375,3 +384,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-113961
 An out-of-bounds write vulnerability in Apple's 3D model processing logic allows for memory corruption when parsing maliciously crafted files. This could potentially lead to arbitrary code execution or system instability on affected macOS, iOS, iPadOS, and visionOS devices.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112461
+
+## CVE-2026-112583
+
+This advisory details a large collection of vulnerabilities patched in macOS, ranging from out-of-bounds memory access issues to sandbox escapes and privilege escalation flaws. Many of these vulnerabilities, particularly those affecting the kernel, APFS, and Apple Neural Engine, allow for system termination or kernel memory corruption. Detection engineers should focus on identifying abnormal application behavior or attempts to leverage file handling, path validation, or memory management logic vulnerabilities to bypass sandbox restrictions or gain elevated system permissions.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112583

@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-mozilla-security-updates
 event_id: brief-2026-12-mozilla-security-updates
-revision: 29
-activity_at: "2026-12-19T15:31:03Z"
+revision: 30
+activity_at: "2026-12-19T16:08:48Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:32:23Z"
@@ -331,6 +331,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147132
+  - revision: 30
+    at: "2026-12-19T16:08:48Z"
+    checksum: sha256:e487aa8ca41bcfd9c9ac9fc4a6aef92961055daa8a70f5469d12edd1121eed9a
+    summary: added CVE-2026-147132
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147132
 title: Mozilla Security Updates - December 2026
@@ -1016,7 +1024,7 @@ updates:
 
 ## Overview
 
-This roundup covers 77 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR, Thunderbird.
+This roundup covers 78 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR, Thunderbird.
 
 ## Summary
 
@@ -1099,6 +1107,7 @@ This roundup covers 77 Mozilla security vulnerabilities. CVSS base scores range 
 | [CVE-2026-147119](#cve-2026-147119) | n/a | High | 7.5 | 0.76% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147119) (authoritative) |
 | [CVE-2026-147120](#cve-2026-147120) | n/a | High | 8.1 | 0.55% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147120) (authoritative) |
 | [CVE-2026-147129](#cve-2026-147129) | n/a | High | 8.1 | 0.55% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147129) (authoritative) |
+| [CVE-2026-147132](#cve-2026-147132) | n/a | High | 8.1 | 0.58% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147132) (authoritative) |
 
 
 ## By product
@@ -1805,3 +1814,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147120
 CVE-2026-147129 identifies a vulnerability within the Credential Management component of the DOM in Mozilla Firefox and Thunderbird. The issue was addressed in Firefox version 162, Firefox ESR 153.9, and Thunderbird versions 162 and 153.9.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147129
+
+## CVE-2026-147132
+
+A mitigation bypass vulnerability exists in the DOM: Networking component of Mozilla Firefox and Thunderbird. Successful exploitation could allow an attacker to bypass security mitigations, potentially facilitating further exploitation. The issue is resolved in Firefox version 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147132
