@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 11
-activity_at: "2026-12-19T16:08:48Z"
+revision: 12
+activity_at: "2026-12-19T16:36:35Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -117,11 +117,24 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-112583
+  - revision: 12
+    at: "2026-12-19T16:36:35Z"
+    checksum: sha256:c9c7856f6aeb65cae1e39880d702bda278baaa9a451a8801307a914472e03dff
+    summary: added CVE-2022-26704
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2022-26704
 title: Apple Security Updates - December 2026
 slug: 2026-12-apple-security-updates
 description: Roundup of Apple security advisories published in December 2026.
 date: "2026-12-02T20:32:07Z"
-lastmod: "2026-12-19T15:35:44Z"
+lastmod: "2026-12-19T16:23:44Z"
 type: threat
 types:
   - threat
@@ -134,6 +147,24 @@ cpes:
   - cpe:2.3:o:apple:homeview_software:*:*:*:*:*:*:*:*
   - cpe:2.3:o:apple:ipados:*:*:*:*:*:*:*:*
   - cpe:2.3:o:apple:iphone_os:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:apple:mac_os_x:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:apple:mac_os_x:10.15.7:-:*:*:*:*:*:*
+  - cpe:2.3:o:apple:mac_os_x:10.15.7:security_update_2020-001:*:*:*:*:*:*
+  - cpe:2.3:o:apple:mac_os_x:10.15.7:security_update_2020-005:*:*:*:*:*:*
+  - cpe:2.3:o:apple:mac_os_x:10.15.7:security_update_2020-007:*:*:*:*:*:*
+  - cpe:2.3:o:apple:mac_os_x:10.15.7:security_update_2020:*:*:*:*:*:*
+  - cpe:2.3:o:apple:mac_os_x:10.15.7:security_update_2021-001:*:*:*:*:*:*
+  - cpe:2.3:o:apple:mac_os_x:10.15.7:security_update_2021-002:*:*:*:*:*:*
+  - cpe:2.3:o:apple:mac_os_x:10.15.7:security_update_2021-003:*:*:*:*:*:*
+  - cpe:2.3:o:apple:mac_os_x:10.15.7:security_update_2021-004:*:*:*:*:*:*
+  - cpe:2.3:o:apple:mac_os_x:10.15.7:security_update_2021-005:*:*:*:*:*:*
+  - cpe:2.3:o:apple:mac_os_x:10.15.7:security_update_2021-006:*:*:*:*:*:*
+  - cpe:2.3:o:apple:mac_os_x:10.15.7:security_update_2021-007:*:*:*:*:*:*
+  - cpe:2.3:o:apple:mac_os_x:10.15.7:security_update_2021-008:*:*:*:*:*:*
+  - cpe:2.3:o:apple:mac_os_x:10.15.7:security_update_2022-001:*:*:*:*:*:*
+  - cpe:2.3:o:apple:mac_os_x:10.15.7:security_update_2022-002:*:*:*:*:*:*
+  - cpe:2.3:o:apple:mac_os_x:10.15.7:security_update_2022-003:*:*:*:*:*:*
+  - cpe:2.3:o:apple:mac_os_x:10.15.7:security_update_2022-004:*:*:*:*:*:*
   - cpe:2.3:o:apple:macos:*:*:*:*:*:*:*:*
   - cpe:2.3:o:apple:tvos:*:*:*:*:*:*:*:*
   - cpe:2.3:o:apple:visionos:*:*:*:*:*:*:*:*
@@ -143,6 +174,10 @@ tags:
 vendors:
   - Apple
 cve_verification:
+  CVE-2022-26704:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-19T16:23:43.507692519Z
   CVE-2026-112461:
     status: verified
     source: nvd
@@ -230,16 +265,19 @@ cves:
     cvss: 7.8
     epss: 0.00173
     kev_status: "false"
+  - id: CVE-2022-26704
+    cvss: 7.8
+    epss: 0.01
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-112583
+  - https://nvd.nist.gov/vuln/detail/CVE-2022-26704
 updates:
-  - at: "2026-12-04T16:32:20Z"
+  - at: "2026-12-04T16:32:25Z"
     level: L2
-    summary: added CVE-2026-113969, CVE-2026-113970
+    summary: added CVE-2026-113970
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-113969
       - https://nvd.nist.gov/vuln/detail/CVE-2026-113970
   - at: "2026-12-07T14:37:15Z"
     level: L2
@@ -262,6 +300,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-112583
+  - at: "2026-12-19T16:23:44Z"
+    level: L2
+    summary: added CVE-2022-26704
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2022-26704
 ---
 
 ## Overview
