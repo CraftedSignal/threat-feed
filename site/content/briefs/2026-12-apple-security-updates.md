@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 12
-activity_at: "2026-12-19T16:36:35Z"
+revision: 13
+activity_at: "2026-12-19T17:02:22Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -128,6 +128,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2022-26704
+  - revision: 13
+    at: "2026-12-19T17:02:22Z"
+    checksum: sha256:df5a6d9c25cf572d6d9cc18e449bd2680d85d4a57ab81c42de5c9a3f49f97fb8
+    summary: added CVE-2022-26704
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2022-26704
 title: Apple Security Updates - December 2026
@@ -311,7 +319,7 @@ updates:
 
 ## Overview
 
-This roundup covers 10 Apple security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
+This roundup covers 11 Apple security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
 
 ## Summary
 
@@ -327,6 +335,7 @@ This roundup covers 10 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-113961](#cve-2026-113961) | n/a | High | 7.5 | 0.88% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113961) (authoritative) |
 | [CVE-2026-112461](#cve-2026-112461) | n/a | High | 7.8 | 0.21% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112461) (authoritative) |
 | [CVE-2026-112583](#cve-2026-112583) | n/a | High | 7.8 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112583) (authoritative) |
+| [CVE-2022-26704](#cve-2022-26704) | n/a | High | 7.8 | 1.00% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2022-26704) (authoritative) |
 
 
 ## By product
@@ -435,3 +444,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112461
 This advisory details a large collection of vulnerabilities patched in macOS, ranging from out-of-bounds memory access issues to sandbox escapes and privilege escalation flaws. Many of these vulnerabilities, particularly those affecting the kernel, APFS, and Apple Neural Engine, allow for system termination or kernel memory corruption. Detection engineers should focus on identifying abnormal application behavior or attempts to leverage file handling, path validation, or memory management logic vulnerabilities to bypass sandbox restrictions or gain elevated system permissions.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112583
+
+## CVE-2022-26704
+
+CVE-2022-26704 is a vulnerability in macOS involving improper validation of symbolic links. A malicious application could leverage this flaw to perform unauthorized actions and potentially achieve privilege escalation. This issue was remediated in macOS Monterey 12.4.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2022-26704
