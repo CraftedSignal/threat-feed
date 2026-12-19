@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 101
-activity_at: "2026-12-19T23:49:18Z"
+revision: 102
+activity_at: "2026-12-19T23:52:44Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1133,6 +1133,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153207
+  - revision: 102
+    at: "2026-12-19T23:52:44Z"
+    checksum: sha256:b5ef7c8cfe5ce5a3ad90fe0547917f4cbbc610ef86e79beea494cc19c86b7b72
+    summary: added CVE-2026-153207
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153207
 title: Google Security Updates - December 2026
@@ -2623,7 +2631,7 @@ updates:
 
 ## Overview
 
-This roundup covers 174 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 175 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -2803,6 +2811,7 @@ This roundup covers 174 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153328](#cve-2026-153328) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153328) (authoritative) |
 | [CVE-2026-153331](#cve-2026-153331) | n/a | High | 8.8 | 0.54% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153331) (authoritative) |
 | [CVE-2026-153134](#cve-2026-153134) | n/a | Critical | 9.6 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153134) (authoritative) |
+| [CVE-2026-153207](#cve-2026-153207) | n/a | Critical | 9.6 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153207) (authoritative) |
 
 
 ## By product
@@ -4135,3 +4144,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153331
 A use-after-free vulnerability in the Tint component of Google Chrome for Android, prior to version 159.0.8154.107, allows a remote attacker to execute arbitrary code outside the browser sandbox via a specially crafted HTML page. The vulnerability is classified as critical, as it enables a sandbox escape through heap corruption.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153134
+
+## CVE-2026-153207
+
+A use-after-free vulnerability exists in the Tint component of Google Chrome for Android prior to version 159.0.8154.107. A remote attacker can exploit this flaw by enticing a user to navigate to a crafted HTML page, potentially leading to arbitrary code execution outside the browser sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153207
