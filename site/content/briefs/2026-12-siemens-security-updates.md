@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-siemens-security-updates
 event_id: brief-2026-12-siemens-security-updates
-revision: 8
-activity_at: "2026-12-18T23:29:32Z"
+revision: 9
+activity_at: "2026-12-19T01:28:55Z"
 revision_history:
   - revision: 2
     at: "2026-12-08T14:12:48Z"
@@ -81,6 +81,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-120576
+  - revision: 9
+    at: "2026-12-19T01:28:55Z"
+    checksum: sha256:b47cbf31db2d623c2b05ab3aff82cb28cacdb185665de087b1af6c1a40b8bba5
+    summary: added CVE-2026-120576
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-120576
 title: Siemens Security Updates - December 2026
@@ -253,7 +261,7 @@ updates:
 
 ## Overview
 
-This roundup covers 8 Siemens security vulnerabilities. CVSS base scores range from 5.3 to 9.8. None are reported as actively exploited at the time of release. The issues affect Polarion, SCALANCE LPE9403, SICAM FCM Configurator, SIMATIC CFU DIQ firmware, SIMATIC Drive Controller, SIMATIC Drive Controller CPU 1504D TF.
+This roundup covers 9 Siemens security vulnerabilities. CVSS base scores range from 5.3 to 9.8. None are reported as actively exploited at the time of release. The issues affect Polarion, SCALANCE LPE9403, SICAM FCM Configurator, SIMATIC CFU DIQ firmware, SIMATIC Drive Controller, SIMATIC Drive Controller CPU 1504D TF.
 
 ## Summary
 
@@ -267,6 +275,7 @@ This roundup covers 8 Siemens security vulnerabilities. CVSS base scores range f
 | [CVE-2025-40943](#cve-2025-40943) | SIMATIC Drive Controller CPU 1504D TF (< V3.1.6) | Critical | 9.6 | 0.56% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2025-40943) (authoritative) |
 | [CVE-2026-133110](#cve-2026-133110) | SIMATIC Drive Controller | High | 8.5 | 0.74% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133110) (authoritative) |
 | [CVE-2026-121878](#cve-2026-121878) | n/a | Critical | 9.8 | 1.48% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121878) (authoritative) |
+| [CVE-2026-120576](#cve-2026-120576) | n/a | High | 7.3 | 0.24% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120576) (authoritative) |
 
 
 ## By product
@@ -375,3 +384,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-133110
 SICAM FSI Manager versions prior to V1.5.0 contain a vulnerability involving the use of hard-coded credentials. This authentication bypass flaw allows a remote, unauthenticated attacker to bypass security controls and potentially execute arbitrary code on the affected system, representing a significant risk to industrial control environments.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-121878
+
+## CVE-2026-120576
+
+Siemens Software Center versions prior to V4.0.9.9 are vulnerable to a DLL search path hijacking attack (CWE-427). An authenticated local attacker can place a malicious DLL in a directory searched by the application, resulting in arbitrary code execution with the privileges of the running application.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-120576
