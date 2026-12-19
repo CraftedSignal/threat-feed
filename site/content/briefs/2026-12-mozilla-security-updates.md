@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-mozilla-security-updates
 event_id: brief-2026-12-mozilla-security-updates
-revision: 27
-activity_at: "2026-12-19T13:36:45Z"
+revision: 28
+activity_at: "2026-12-19T14:14:49Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:32:23Z"
@@ -310,6 +310,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147703
+  - revision: 28
+    at: "2026-12-19T14:14:49Z"
+    checksum: sha256:050bcfe655d32cf7bcffe97b44e583fcaae2e5c6be408c3472374ab310429f8b
+    summary: added CVE-2026-147703
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147703
 title: Mozilla Security Updates - December 2026
@@ -939,7 +947,7 @@ updates:
 
 ## Overview
 
-This roundup covers 70 Mozilla security vulnerabilities. CVSS base scores range from 8.1 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR, Thunderbird.
+This roundup covers 71 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR, Thunderbird.
 
 ## Summary
 
@@ -1015,6 +1023,7 @@ This roundup covers 70 Mozilla security vulnerabilities. CVSS base scores range 
 | [CVE-2026-147057](#cve-2026-147057) | n/a | High | 8.8 | 0.72% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147057) (authoritative) |
 | [CVE-2026-147059](#cve-2026-147059) | n/a | High | 8.8 | 0.72% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147059) (authoritative) |
 | [CVE-2026-147135](#cve-2026-147135) | n/a | High | 8.1 | 0.55% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147135) (authoritative) |
+| [CVE-2026-147703](#cve-2026-147703) | n/a | High | 7.5 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147703) (authoritative) |
 
 
 ## By product
@@ -1679,3 +1688,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147059
 A frame poisoning vulnerability exists within the Layout: Flexbox component of the Mozilla Firefox and Thunderbird applications. This flaw allows for potentially malicious content manipulation due to insecure frame handling, which has been addressed in Firefox version 162, Firefox ESR 153.9, and corresponding Thunderbird versions.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147135
+
+## CVE-2026-147703
+
+Thunderbird is vulnerable to email header injection via a bare carriage return (CR) character, allowing an attacker to hide a secondary 'From' header. This causes the email client to display and process an attacker-controlled sender address while bypassing SPF, DKIM, and DMARC checks performed on the actual message source. This can be leveraged for email spoofing and phishing.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147703

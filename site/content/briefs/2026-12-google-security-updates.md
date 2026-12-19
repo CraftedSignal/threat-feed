@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 92
-activity_at: "2026-12-19T13:09:28Z"
+revision: 93
+activity_at: "2026-12-19T14:14:49Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1036,6 +1036,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-148033
+  - revision: 93
+    at: "2026-12-19T14:14:49Z"
+    checksum: sha256:a117e2a4401564b6cf7f488556ae91ad3083a4073282bbcee7ebc426c4caedcd
+    summary: added CVE-2026-148033
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-148033
 title: Google Security Updates - December 2026
@@ -2366,7 +2374,7 @@ updates:
 
 ## Overview
 
-This roundup covers 152 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 153 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -2524,6 +2532,7 @@ This roundup covers 152 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-141691](#cve-2026-141691) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141691) (authoritative) |
 | [CVE-2026-155245](#cve-2026-155245) | n/a | High | 8.8 | 0.22% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155245) (authoritative) |
 | [CVE-2026-155252](#cve-2026-155252) | n/a | High | 8.1 | 0.23% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155252) (authoritative) |
+| [CVE-2026-148033](#cve-2026-148033) | n/a | High | 8.8 | 0.45% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148033) (authoritative) |
 
 
 ## By product
@@ -3724,3 +3733,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-155245
 An integer overflow vulnerability exists in the Scroll component of Google Chrome versions prior to 159.0.8154.112. This vulnerability allows a remote attacker to bypass the web origin policy (SOP) via a crafted HTML page, potentially leading to unauthorized access to cross-origin data.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-155252
+
+## CVE-2026-148033
+
+CVE-2026-148033 is a type confusion vulnerability in the V8 engine of the Google Chrome browser. The flaw resides in the handling of object types within the V8 engine, which, when triggered by a crafted HTML page, could allow a remote attacker to execute arbitrary code within the browser's sandbox environment.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-148033
