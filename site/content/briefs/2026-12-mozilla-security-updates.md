@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-mozilla-security-updates
 event_id: brief-2026-12-mozilla-security-updates
-revision: 23
-activity_at: "2026-12-19T06:04:49Z"
+revision: 24
+activity_at: "2026-12-19T06:13:55Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:32:23Z"
@@ -263,6 +263,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147045
+  - revision: 24
+    at: "2026-12-19T06:13:55Z"
+    checksum: sha256:87c32a413bdbbc76c462830b45a9faf7df6fc6de01d0f7595617a01e54249795
+    summary: added CVE-2026-147045
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147045
 title: Mozilla Security Updates - December 2026
@@ -828,7 +836,7 @@ updates:
 
 ## Overview
 
-This roundup covers 62 Mozilla security vulnerabilities. CVSS base scores range from 8.1 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR, Thunderbird.
+This roundup covers 63 Mozilla security vulnerabilities. CVSS base scores range from 8.1 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR, Thunderbird.
 
 ## Summary
 
@@ -896,6 +904,7 @@ This roundup covers 62 Mozilla security vulnerabilities. CVSS base scores range 
 | [CVE-2026-147111](#cve-2026-147111) | n/a | High | 8.1 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147111) (authoritative) |
 | [CVE-2026-147041](#cve-2026-147041) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147041) (authoritative) |
 | [CVE-2026-147047](#cve-2026-147047) | n/a | Critical | 9.6 | 0.72% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147047) (authoritative) |
+| [CVE-2026-147045](#cve-2026-147045) | n/a | Critical | 9.6 | 0.72% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147045) (authoritative) |
 
 
 ## By product
@@ -1512,3 +1521,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147041
 CVE-2026-147047 describes a sandbox escape vulnerability in the WebRender component of Mozilla Firefox and Thunderbird due to incorrect boundary conditions. This vulnerability allows an attacker to escape the browser sandbox, potentially leading to arbitrary code execution outside the restricted environment.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147047
+
+## CVE-2026-147045
+
+CVE-2026-147045 is a privilege escalation vulnerability residing in the Graphics: WebRender component of Mozilla Firefox and Thunderbird. This vulnerability allows for unauthorized escalation of privileges within the browser context and was addressed in Firefox 162 and corresponding ESR and Thunderbird updates.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147045

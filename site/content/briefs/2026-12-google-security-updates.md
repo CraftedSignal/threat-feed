@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 90
-activity_at: "2026-12-19T05:14:01Z"
+revision: 91
+activity_at: "2026-12-19T06:13:55Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1016,6 +1016,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-155252
+  - revision: 91
+    at: "2026-12-19T06:13:55Z"
+    checksum: sha256:e52fa2faa9ca8ff9b312b1725bb9a019d70f97ced7c56122264454de41e193b4
+    summary: added CVE-2026-155252
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-155252
 title: Google Security Updates - December 2026
@@ -2338,7 +2346,7 @@ updates:
 
 ## Overview
 
-This roundup covers 151 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 152 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -2495,6 +2503,7 @@ This roundup covers 151 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-147927](#cve-2026-147927) | n/a | High | 8.3 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147927) (authoritative) |
 | [CVE-2026-141691](#cve-2026-141691) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141691) (authoritative) |
 | [CVE-2026-155245](#cve-2026-155245) | n/a | High | 8.8 | 0.22% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155245) (authoritative) |
+| [CVE-2026-155252](#cve-2026-155252) | n/a | High | 8.1 | 0.23% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155252) (authoritative) |
 
 
 ## By product
@@ -3689,3 +3698,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141691
 A use-after-free vulnerability exists in the Paint component of Google Chrome versions prior to 159.0.8154.112. A remote attacker can leverage this flaw by convincing a user to visit a crafted HTML page, potentially allowing unauthorized read access to memory within the browser sandbox.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-155245
+
+## CVE-2026-155252
+
+An integer overflow vulnerability exists in the Scroll component of Google Chrome versions prior to 159.0.8154.112. This vulnerability allows a remote attacker to bypass the web origin policy (SOP) via a crafted HTML page, potentially leading to unauthorized access to cross-origin data.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-155252
