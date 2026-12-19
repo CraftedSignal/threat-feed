@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 99
-activity_at: "2026-12-19T22:11:08Z"
+revision: 100
+activity_at: "2026-12-19T22:51:08Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1112,6 +1112,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153331
+  - revision: 100
+    at: "2026-12-19T22:51:08Z"
+    checksum: sha256:0c87203efb93161a941e74523dd17fb4246edf1a121fe45cbb81dfb85bd37093
+    summary: added CVE-2026-153331
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153331
 title: Google Security Updates - December 2026
@@ -2586,7 +2594,7 @@ updates:
 
 ## Overview
 
-This roundup covers 172 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 173 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -2764,6 +2772,7 @@ This roundup covers 172 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153225](#cve-2026-153225) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153225) (authoritative) |
 | [CVE-2026-153226](#cve-2026-153226) | n/a | Critical | 9.6 | 0.75% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153226) (authoritative) |
 | [CVE-2026-153328](#cve-2026-153328) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153328) (authoritative) |
+| [CVE-2026-153331](#cve-2026-153331) | n/a | High | 8.8 | 0.54% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153331) (authoritative) |
 
 
 ## By product
@@ -4084,3 +4093,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153226
 A use-after-free vulnerability exists in the Omnibox component of Google Chrome prior to version 159.0.8154.107. A remote attacker can leverage social engineering to trick a user into visiting a crafted HTML page, leading to arbitrary code execution outside of the browser sandbox.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153328
+
+## CVE-2026-153331
+
+A high-severity out-of-bounds write vulnerability exists in the V8 JavaScript engine of Google Chrome versions prior to 159.0.8154.107. The flaw allows a remote attacker to execute arbitrary code within the browser's sandbox environment by enticing a user to navigate to a specially crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153331
