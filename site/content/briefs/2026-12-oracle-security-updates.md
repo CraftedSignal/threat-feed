@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 42
-activity_at: "2026-12-19T20:13:02Z"
+revision: 43
+activity_at: "2026-12-19T20:54:34Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -524,6 +524,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127448
+  - revision: 43
+    at: "2026-12-19T20:54:34Z"
+    checksum: sha256:8a43f75b5c624e6cc7d64cfbe8a23a2eda2f37aa57b5f56f2fc3bfda9188642c
+    summary: added CVE-2026-127448
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-127448
 title: Oracle Security Updates - December 2026
@@ -1540,7 +1548,7 @@ updates:
 
 ## Overview
 
-This roundup covers 116 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.8. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
+This roundup covers 117 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.8. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
 
 ## Summary
 
@@ -1662,6 +1670,7 @@ This roundup covers 116 Oracle security vulnerabilities. CVSS base scores range 
 | [CVE-2026-127442](#cve-2026-127442) | n/a | High | 8.8 | 0.29% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127442) (authoritative) |
 | [CVE-2026-127445](#cve-2026-127445) | n/a | High | 8.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127445) (authoritative) |
 | [CVE-2026-127446](#cve-2026-127446) | n/a | High | 8.1 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127446) (authoritative) |
+| [CVE-2026-127448](#cve-2026-127448) | n/a | Critical | 9.8 | 0.81% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127448) (authoritative) |
 
 
 ## By product
@@ -2591,3 +2600,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127445
 Oracle Internet Directory (OID) LDAP Server in Oracle Fusion Middleware is vulnerable to an unauthenticated, network-based attack. Successful exploitation allows a remote attacker to achieve a full takeover of the OID instance. The vulnerability has a high complexity rating but carries a CVSS base score of 8.1, indicating significant potential impact on confidentiality, integrity, and availability.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127446
+
+## CVE-2026-127448
+
+Oracle Internet Directory (OID) LDAP Server, part of Oracle Fusion Middleware, contains a high-severity, unauthenticated remote code execution vulnerability. An attacker with network access to the LDAP service can gain full control of the Oracle Internet Directory component without requiring credentials. The vulnerability is characterized by a CVSS base score of 9.8, indicating significant impact on confidentiality, integrity, and availability.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127448
