@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 98
-activity_at: "2026-12-19T21:30:28Z"
+revision: 99
+activity_at: "2026-12-19T22:11:08Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1101,11 +1101,24 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153226
+  - revision: 99
+    at: "2026-12-19T22:11:08Z"
+    checksum: sha256:d6ac7a8fd2e228d7b046ee41219a567027002482269069ed9fa31ff002215d08
+    summary: added CVE-2026-153331
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153331
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-19T21:29:45Z"
+lastmod: "2026-12-19T21:43:40Z"
 type: threat
 types:
   - threat
@@ -1775,6 +1788,14 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-19T03:24:12.900203623Z
+  CVE-2026-153328:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-19T07:13:49.923319238Z
+  CVE-2026-153331:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-19T07:14:10.255318763Z
   CVE-2026-155242:
     status: verified
     source: cve_program
@@ -2517,23 +2538,15 @@ cves:
     cvss: 9.6
     epss: 0.0075
     kev_status: "false"
+  - id: CVE-2026-153328
+    kev_status: "false"
+  - id: CVE-2026-153331
+    cvss: 8.8
+    epss: 0.00541
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-153226
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-153331
 updates:
-  - at: "2026-12-19T21:13:12Z"
-    level: L2
-    summary: added CVE-2026-153221
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-153221
-  - at: "2026-12-19T21:17:51Z"
-    level: L2
-    summary: added CVE-2026-153222
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-153222
   - at: "2026-12-19T21:22:30Z"
     level: L2
     summary: added CVE-2026-153224
@@ -2555,11 +2568,25 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153226
+  - at: "2026-12-19T21:40:24Z"
+    level: L2
+    summary: added CVE-2026-153328
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153328
+  - at: "2026-12-19T21:43:40Z"
+    level: L2
+    summary: added CVE-2026-153331
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153331
 ---
 
 ## Overview
 
-This roundup covers 170 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 172 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -2735,6 +2762,8 @@ This roundup covers 170 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153222](#cve-2026-153222) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153222) (authoritative) |
 | [CVE-2026-153224](#cve-2026-153224) | n/a | High | 7.5 | 0.42% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153224) (authoritative) |
 | [CVE-2026-153225](#cve-2026-153225) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153225) (authoritative) |
+| [CVE-2026-153226](#cve-2026-153226) | n/a | Critical | 9.6 | 0.75% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153226) (authoritative) |
+| [CVE-2026-153328](#cve-2026-153328) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153328) (authoritative) |
 
 
 ## By product
@@ -4043,3 +4072,15 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153224
 A use-after-free vulnerability exists in the Media component of Google Chrome prior to version 159.0.8154.107. The vulnerability allows a remote attacker to execute arbitrary code outside the browser sandbox by enticing a user to visit a specially crafted HTML page.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153225
+
+## CVE-2026-153226
+
+A critical buffer overflow vulnerability exists in the Dawn component of Google Chrome on Android prior to version 159.0.8154.107. A remote attacker can leverage a crafted HTML page to achieve arbitrary code execution outside the browser sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153226
+
+## CVE-2026-153328
+
+A use-after-free vulnerability exists in the Omnibox component of Google Chrome prior to version 159.0.8154.107. A remote attacker can leverage social engineering to trick a user into visiting a crafted HTML page, leading to arbitrary code execution outside of the browser sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153328
