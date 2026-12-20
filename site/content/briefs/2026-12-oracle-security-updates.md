@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 44
-activity_at: "2026-12-20T03:07:34Z"
+revision: 45
+activity_at: "2026-12-20T03:18:57Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -545,6 +545,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127527
+  - revision: 45
+    at: "2026-12-20T03:18:57Z"
+    checksum: sha256:d4c39440912f9bb86a37362768e1f40658c26194c72bbcff7c82045e29ae21b2
+    summary: added CVE-2026-127527
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-127527
 title: Oracle Security Updates - December 2026
@@ -1623,7 +1631,7 @@ updates:
 
 ## Overview
 
-This roundup covers 124 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.8. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
+This roundup covers 125 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.8. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
 
 ## Summary
 
@@ -1753,6 +1761,7 @@ This roundup covers 124 Oracle security vulnerabilities. CVSS base scores range 
 | [CVE-2026-127459](#cve-2026-127459) | n/a | High | 8.2 | 0.24% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127459) (authoritative) |
 | [CVE-2026-127482](#cve-2026-127482) | n/a | High | 8.2 | 0.43% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127482) (authoritative) |
 | [CVE-2026-127508](#cve-2026-127508) | n/a | High | 7.1 | 0.50% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127508) (authoritative) |
+| [CVE-2026-127527](#cve-2026-127527) | n/a | High | 7.5 | 0.47% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127527) (authoritative) |
 
 
 ## By product
@@ -2730,3 +2739,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127482
 The XML Database component in Oracle Database Server versions 23.4.0 through 23.26.4 is vulnerable to a flaw that allows a low-privileged attacker with Create Session privileges to cause a denial-of-service (hang or crash) and unauthorized access to a subset of data within the XML Database via Oracle Net.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127508
+
+## CVE-2026-127527
+
+Oracle Partner Management in Oracle E-Business Suite versions 12.2.3 through 12.2.15 contains an unauthenticated, network-exploitable vulnerability. The flaw allows an attacker to compromise the product, potentially resulting in unauthorized access to critical data and causing a partial denial of service. The vulnerability is characterized by a high impact on confidentiality and a scope change, allowing impacts to extend beyond the initial component.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127527
