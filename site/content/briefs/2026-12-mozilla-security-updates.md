@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-mozilla-security-updates
 event_id: brief-2026-12-mozilla-security-updates
-revision: 34
-activity_at: "2026-12-20T16:54:07Z"
+revision: 35
+activity_at: "2026-12-20T17:10:58Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:32:23Z"
@@ -386,11 +386,24 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147100
+  - revision: 35
+    at: "2026-12-20T17:10:58Z"
+    checksum: sha256:6c3bb411d10fe2c9bf9286e925347f1ae1267e83a368ef5723213502bbf3b5b3
+    summary: added CVE-2026-147125
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147125
 title: Mozilla Security Updates - December 2026
 slug: 2026-12-mozilla-security-updates
 description: Roundup of Mozilla security advisories published in December 2026.
 date: "2026-12-01T19:27:25Z"
-lastmod: "2026-12-20T16:50:36Z"
+lastmod: "2026-12-20T17:10:21Z"
 type: threat
 types:
   - threat
@@ -675,6 +688,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-20T16:50:34.118578289Z
+  CVE-2026-147108:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-20T16:59:02.485268109Z
   CVE-2026-147109:
     status: verified
     source: cve_program
@@ -711,6 +728,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-20T16:50:35.298348682Z
+  CVE-2026-147125:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-20T17:10:21.290913845Z
   CVE-2026-147129:
     status: verified
     source: cve_program
@@ -1065,23 +1086,17 @@ cves:
     cvss: 8.8
     epss: 0.00688
     kev_status: "false"
+  - id: CVE-2026-147108
+    cvss: 8.8
+    epss: 0.00688
+    kev_status: "false"
+  - id: CVE-2026-147125
+    cvss: 8.8
+    epss: 0.00583
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-147100
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-147125
 updates:
-  - at: "2026-12-20T10:10:43Z"
-    level: L2
-    summary: added CVE-2026-147055
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147055
-  - at: "2026-12-20T10:21:01Z"
-    level: L2
-    summary: added CVE-2026-147073
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147073
   - at: "2026-12-20T10:24:43Z"
     level: L2
     summary: added CVE-2026-147089
@@ -1103,11 +1118,25 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147100
+  - at: "2026-12-20T16:59:02Z"
+    level: L2
+    summary: added CVE-2026-147108
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147108
+  - at: "2026-12-20T17:10:21Z"
+    level: L2
+    summary: added CVE-2026-147125
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147125
 ---
 
 ## Overview
 
-This roundup covers 82 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR, Thunderbird.
+This roundup covers 84 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR, Thunderbird.
 
 ## Summary
 
@@ -1195,6 +1224,8 @@ This roundup covers 82 Mozilla security vulnerabilities. CVSS base scores range 
 | [CVE-2026-147073](#cve-2026-147073) | n/a | Critical | 9.6 | 0.69% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147073) (authoritative) |
 | [CVE-2026-147089](#cve-2026-147089) | n/a | Critical | 9.6 | 0.67% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147089) (authoritative) |
 | [CVE-2026-147099](#cve-2026-147099) | n/a | Critical | 9.6 | 0.69% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147099) (authoritative) |
+| [CVE-2026-147100](#cve-2026-147100) | n/a | High | 8.8 | 0.69% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147100) (authoritative) |
+| [CVE-2026-147108](#cve-2026-147108) | n/a | High | 8.8 | 0.69% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147108) (authoritative) |
 
 
 ## By product
@@ -1931,3 +1962,15 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147089
 CVE-2026-147099 is a sandbox escape vulnerability in the Graphics: CanvasWebGL component of Mozilla products caused by incorrect boundary conditions. An attacker could potentially leverage this vulnerability to bypass the browser sandbox, leading to arbitrary code execution or privilege escalation within the context of the host operating system.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147099
+
+## CVE-2026-147100
+
+CVE-2026-147100 describes an incorrect boundary condition vulnerability within the DOM Editor component of Mozilla Firefox and Thunderbird. This vulnerability could potentially allow an attacker to bypass security boundaries, though specific impacts such as code execution are not detailed. It is addressed in Firefox version 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147100
+
+## CVE-2026-147108
+
+CVE-2026-147108 is a vulnerability involving incorrect boundary conditions within the JIT component of the Mozilla JavaScript engine, which could potentially be leveraged for arbitrary code execution in the context of the browser.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147108
