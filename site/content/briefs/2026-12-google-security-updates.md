@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 108
-activity_at: "2026-12-20T20:43:12Z"
+revision: 109
+activity_at: "2026-12-20T20:46:50Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1207,6 +1207,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153170
+  - revision: 109
+    at: "2026-12-20T20:46:50Z"
+    checksum: sha256:cb627f7cec335481b6d395e5fd7e663d0a0b1576ee0ea3eef00b146cddf33dff
+    summary: added CVE-2026-153170
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153170
 title: Google Security Updates - December 2026
@@ -2793,7 +2801,7 @@ updates:
 
 ## Overview
 
-This roundup covers 184 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 185 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -2983,6 +2991,7 @@ This roundup covers 184 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153125](#cve-2026-153125) | n/a | High | 8.3 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153125) (authoritative) |
 | [CVE-2026-153146](#cve-2026-153146) | n/a | High | 8.3 | 0.59% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153146) (authoritative) |
 | [CVE-2026-153167](#cve-2026-153167) | n/a | High | 8.3 | 0.59% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153167) (authoritative) |
+| [CVE-2026-153170](#cve-2026-153170) | n/a | High | 8.3 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153170) (authoritative) |
 
 
 ## By product
@@ -4375,3 +4384,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153146
 CVE-2026-153167 is a use-after-free vulnerability in the Autofill component of Google Chrome. An attacker who has already achieved code execution within the renderer process can leverage this flaw to escape the sandbox and execute arbitrary code on the host system via a crafted HTML page.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153167
+
+## CVE-2026-153170
+
+A use-after-free vulnerability exists in the Ozone component of Google Chrome prior to version 159.0.8154.107. A remote attacker who has already compromised the renderer process can exploit this vulnerability to achieve arbitrary code execution outside of the browser sandbox by enticing a user to navigate to a crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153170

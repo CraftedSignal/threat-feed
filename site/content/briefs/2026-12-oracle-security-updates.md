@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 49
-activity_at: "2026-12-20T20:43:12Z"
+revision: 50
+activity_at: "2026-12-20T20:46:50Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -605,6 +605,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127506
+  - revision: 50
+    at: "2026-12-20T20:46:50Z"
+    checksum: sha256:767ca8e144a6c75d1c3c9caae6c0024e6da9d33a4bb00ff66ad97fa58de82414
+    summary: added CVE-2026-127506
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-127506
 title: Oracle Security Updates - December 2026
@@ -1801,7 +1809,7 @@ updates:
 
 ## Overview
 
-This roundup covers 139 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.9. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
+This roundup covers 140 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.9. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
 
 ## Summary
 
@@ -1946,6 +1954,7 @@ This roundup covers 139 Oracle security vulnerabilities. CVSS base scores range 
 | [CVE-2026-127495](#cve-2026-127495) | n/a | High | 7.8 | 0.24% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127495) (authoritative) |
 | [CVE-2026-127501](#cve-2026-127501) | n/a | High | 7.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127501) (authoritative) |
 | [CVE-2026-127505](#cve-2026-127505) | n/a | Critical | 9.1 | 0.88% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127505) (authoritative) |
+| [CVE-2026-127506](#cve-2026-127506) | n/a | Critical | 9.9 | 0.79% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127506) (authoritative) |
 
 
 ## By product
@@ -3013,3 +3022,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127501
 CVE-2026-127505 is a high-severity vulnerability in the ADBS Docker Image component of Oracle Autonomous Database Serverless. It allows a high-privileged attacker with network access via Oracle Net to compromise the service. Due to a scope change (S:C), successful exploitation can result in a full takeover of the target instance, impacting confidentiality, integrity, and availability.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127505
+
+## CVE-2026-127506
+
+CVE-2026-127506 is a critical vulnerability in the Oracle Text component of Oracle Database Server. An attacker with low privileges and 'Create Session' access can leverage network connectivity via Oracle Net to achieve full compromise (takeover) of the Oracle Text component. The vulnerability is characterized by a scope change (S:C), allowing for significant impact beyond the immediate component, with a CVSS 3.1 base score of 9.9.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127506
