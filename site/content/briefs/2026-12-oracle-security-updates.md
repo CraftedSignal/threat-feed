@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 50
-activity_at: "2026-12-20T20:46:50Z"
+revision: 51
+activity_at: "2026-12-20T21:20:12Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -615,11 +615,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-127506
+  - revision: 51
+    at: "2026-12-20T21:20:12Z"
+    checksum: sha256:4282319aeaa6b2d8d3766453e384c433462196b9d1c251f01ec91dc90ff2dc3c
+    summary: added CVE-2026-127586
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127586
 title: Oracle Security Updates - December 2026
 slug: 2026-12-oracle-security-updates
 description: Roundup of Oracle security advisories published in December 2026.
 date: "2026-12-01T15:36:25Z"
-lastmod: "2026-12-20T20:42:35Z"
+lastmod: "2026-12-20T21:06:05Z"
 type: threat
 types:
   - threat
@@ -1245,6 +1257,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-20T03:07:05.644003758Z
+  CVE-2026-127586:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-20T21:06:04.983654836Z
 cves:
   - id: CVE-2026-101602
     product: Agile Product Lifecycle Management for Process (6.2.4)
@@ -1767,16 +1783,13 @@ cves:
     cvss: 9.9
     epss: 0.00794
     kev_status: "false"
+  - id: CVE-2026-127586
+    cvss: 8.8
+    epss: 0.00427
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-127506
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-127586
 updates:
-  - at: "2026-12-20T20:24:51Z"
-    level: L2
-    summary: added CVE-2026-127492
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-127492
   - at: "2026-12-20T20:30:01Z"
     level: L2
     summary: added CVE-2026-127495
@@ -1805,6 +1818,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-127506
+  - at: "2026-12-20T21:06:05Z"
+    level: L2
+    summary: added CVE-2026-127586
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127586
 ---
 
 ## Overview
