@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 105
-activity_at: "2026-12-20T15:35:54Z"
+revision: 106
+activity_at: "2026-12-20T16:29:24Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1173,6 +1173,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147952
+  - revision: 106
+    at: "2026-12-20T16:29:24Z"
+    checksum: sha256:6b65153486ce3285b09ad3ec981c4f734cca0982ea1789e0a9b126e849ebc238
+    summary: added CVE-2026-147952
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147952
 title: Google Security Updates - December 2026
@@ -2695,7 +2703,7 @@ updates:
 
 ## Overview
 
-This roundup covers 176 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 177 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -2851,32 +2859,33 @@ This roundup covers 176 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-115487](#cve-2026-115487) | n/a | Critical | 9.1 | 0.70% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-115487) (authoritative) |
 | [CVE-2026-147927](#cve-2026-147927) | n/a | High | 8.3 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147927) (authoritative) |
 | [CVE-2026-141691](#cve-2026-141691) | n/a | Critical | 9.6 | 0.47% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141691) (authoritative) |
-| [CVE-2026-155245](#cve-2026-155245) | n/a | High | 8.8 | 0.22% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155245) (authoritative) |
-| [CVE-2026-155252](#cve-2026-155252) | n/a | High | 8.1 | 0.23% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155252) (authoritative) |
+| [CVE-2026-155245](#cve-2026-155245) | n/a | High | 8.8 | 0.92% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155245) (authoritative) |
+| [CVE-2026-155252](#cve-2026-155252) | n/a | High | 8.1 | 0.84% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155252) (authoritative) |
 | [CVE-2026-148033](#cve-2026-148033) | n/a | High | 8.8 | 0.45% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148033) (authoritative) |
-| [CVE-2026-141692](#cve-2026-141692) | n/a | Critical | 9.6 | 0.51% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141692) (authoritative) |
+| [CVE-2026-141692](#cve-2026-141692) | n/a | Critical | 9.6 | 0.52% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141692) (authoritative) |
 | [CVE-2026-0020](#cve-2026-0020) | n/a | High | 8.4 | 0.11% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-0020) (authoritative) |
 | [CVE-2026-153096](#cve-2026-153096) | n/a | High | 8.8 | 0.69% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153096) (authoritative) |
 | [CVE-2026-153098](#cve-2026-153098) | n/a | High | 8.3 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153098) (authoritative) |
-| [CVE-2026-153099](#cve-2026-153099) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153099) (authoritative) |
+| [CVE-2026-153099](#cve-2026-153099) | n/a | High | 8.8 | 0.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153099) (authoritative) |
 | [CVE-2026-153100](#cve-2026-153100) | n/a | Critical | 9.6 | 0.80% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153100) (authoritative) |
-| [CVE-2026-153101](#cve-2026-153101) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153101) (authoritative) |
+| [CVE-2026-153101](#cve-2026-153101) | n/a | High | 8.8 | 0.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153101) (authoritative) |
 | [CVE-2026-153102](#cve-2026-153102) | n/a | Critical | 9.6 | 0.80% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153102) (authoritative) |
-| [CVE-2026-153103](#cve-2026-153103) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153103) (authoritative) |
+| [CVE-2026-153103](#cve-2026-153103) | n/a | High | 8.8 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153103) (authoritative) |
 | [CVE-2026-153104](#cve-2026-153104) | n/a | High | 8.8 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153104) (authoritative) |
-| [CVE-2026-153217](#cve-2026-153217) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153217) (authoritative) |
+| [CVE-2026-153217](#cve-2026-153217) | n/a | High | 8.8 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153217) (authoritative) |
 | [CVE-2026-153219](#cve-2026-153219) | n/a | High | 8.8 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153219) (authoritative) |
-| [CVE-2026-153220](#cve-2026-153220) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153220) (authoritative) |
+| [CVE-2026-153220](#cve-2026-153220) | n/a | Critical | 9.6 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153220) (authoritative) |
 | [CVE-2026-153221](#cve-2026-153221) | n/a | Critical | 9.6 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153221) (authoritative) |
-| [CVE-2026-153222](#cve-2026-153222) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153222) (authoritative) |
+| [CVE-2026-153222](#cve-2026-153222) | n/a | High | 8.8 | 0.36% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153222) (authoritative) |
 | [CVE-2026-153224](#cve-2026-153224) | n/a | High | 7.5 | 0.42% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153224) (authoritative) |
-| [CVE-2026-153225](#cve-2026-153225) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153225) (authoritative) |
+| [CVE-2026-153225](#cve-2026-153225) | n/a | Critical | 9.6 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153225) (authoritative) |
 | [CVE-2026-153226](#cve-2026-153226) | n/a | Critical | 9.6 | 0.75% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153226) (authoritative) |
-| [CVE-2026-153328](#cve-2026-153328) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153328) (authoritative) |
+| [CVE-2026-153328](#cve-2026-153328) | n/a | Critical | 9.6 | 0.60% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153328) (authoritative) |
 | [CVE-2026-153331](#cve-2026-153331) | n/a | High | 8.8 | 0.54% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153331) (authoritative) |
 | [CVE-2026-153134](#cve-2026-153134) | n/a | Critical | 9.6 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153134) (authoritative) |
 | [CVE-2026-153207](#cve-2026-153207) | n/a | Critical | 9.6 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153207) (authoritative) |
 | [CVE-2026-141757](#cve-2026-141757) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141757) (authoritative) |
+| [CVE-2026-147952](#cve-2026-147952) | n/a | High | 8.8 | 0.44% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147952) (authoritative) |
 
 
 ## By product
@@ -4221,3 +4230,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153207
 Google Chrome versions prior to 158.0.8127.107 contain a use-after-free vulnerability in the Blink rendering engine. A remote attacker can exploit this via a crafted HTML page to achieve arbitrary code execution within the browser's security sandbox.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141757
+
+## CVE-2026-147952
+
+CVE-2026-147952 is a high-severity vulnerability in the V8 JavaScript engine of Google Chrome, resulting from improper state validation. An attacker can leverage this flaw by enticing a user to navigate to a crafted HTML page, which could result in arbitrary code execution within the browser's sandbox environment.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147952
