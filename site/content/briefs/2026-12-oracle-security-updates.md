@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 47
-activity_at: "2026-12-20T20:05:34Z"
+revision: 48
+activity_at: "2026-12-20T20:30:29Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -581,11 +581,24 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-127452
+  - revision: 48
+    at: "2026-12-20T20:30:29Z"
+    checksum: sha256:e174fc75d316dfb1314f990faef50d24540e68ab0875cb38fb6bb7a94262c09d
+    summary: added CVE-2026-127495
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127495
 title: Oracle Security Updates - December 2026
 slug: 2026-12-oracle-security-updates
 description: Roundup of Oracle security advisories published in December 2026.
 date: "2026-12-01T15:36:25Z"
-lastmod: "2026-12-20T20:04:32Z"
+lastmod: "2026-12-20T20:30:01Z"
 type: threat
 types:
   - threat
@@ -1122,11 +1135,11 @@ cve_verification:
   CVE-2026-127446:
     status: verified
     source: nvd
-    checked_at: 2026-12-19T20:08:35.902671787Z
+    checked_at: 2026-12-20T20:10:47.467904377Z
   CVE-2026-127448:
     status: verified
     source: nvd
-    checked_at: 2026-12-19T20:12:09.433186743Z
+    checked_at: 2026-12-20T20:15:27.893534145Z
   CVE-2026-127449:
     status: verified
     source: nvd
@@ -1167,10 +1180,30 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-20T19:51:09.066349911Z
+  CVE-2026-127471:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-20T20:10:47.964129009Z
   CVE-2026-127482:
     status: verified
     source: nvd
     checked_at: 2026-12-20T02:57:53.22743042Z
+  CVE-2026-127484:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-20T20:15:28.382412687Z
+  CVE-2026-127489:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-20T20:19:38.277865587Z
+  CVE-2026-127492:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-20T20:24:51.380726702Z
+  CVE-2026-127495:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-20T20:30:00.886912708Z
   CVE-2026-127508:
     status: verified
     source: nvd
@@ -1669,49 +1702,69 @@ cves:
     cvss: 8.8
     epss: 0.00286
     kev_status: "false"
+  - id: CVE-2026-127471
+    cvss: 8.8
+    epss: 0.00363
+    kev_status: "false"
+  - id: CVE-2026-127484
+    cvss: 8.8
+    epss: 0.00639
+    kev_status: "false"
+  - id: CVE-2026-127489
+    cvss: 7.5
+    epss: 0.00532
+    kev_status: "false"
+  - id: CVE-2026-127492
+    cvss: 8.1
+    epss: 0.00606
+    kev_status: "false"
+  - id: CVE-2026-127495
+    cvss: 7.8
+    epss: 0.00244
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-127452
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-127495
 updates:
-  - at: "2026-12-20T19:42:07Z"
+  - at: "2026-12-20T20:10:48Z"
     level: L2
-    summary: added CVE-2026-127462
+    summary: added CVE-2026-127471
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-127462
-  - at: "2026-12-20T19:47:32Z"
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127471
+  - at: "2026-12-20T20:15:28Z"
     level: L2
-    summary: added CVE-2026-127469
+    summary: added CVE-2026-127484
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-127469
-  - at: "2026-12-20T19:51:09Z"
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127484
+  - at: "2026-12-20T20:19:38Z"
     level: L2
-    summary: added CVE-2026-127470
+    summary: added CVE-2026-127489
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-127470
-  - at: "2026-12-20T20:00:26Z"
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127489
+  - at: "2026-12-20T20:24:51Z"
     level: L2
-    summary: added CVE-2026-127450
+    summary: added CVE-2026-127492
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-127450
-  - at: "2026-12-20T20:04:32Z"
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127492
+  - at: "2026-12-20T20:30:01Z"
     level: L2
-    summary: added CVE-2026-127452
+    summary: added CVE-2026-127495
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-127452
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127495
 ---
 
 ## Overview
 
-This roundup covers 131 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.9. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
+This roundup covers 136 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.9. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
 
 ## Summary
 
@@ -1848,6 +1901,11 @@ This roundup covers 131 Oracle security vulnerabilities. CVSS base scores range 
 | [CVE-2026-127469](#cve-2026-127469) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127469) (authoritative) |
 | [CVE-2026-127470](#cve-2026-127470) | n/a | Critical | 9.9 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127470) (authoritative) |
 | [CVE-2026-127450](#cve-2026-127450) | n/a | High | 8.8 | 0.29% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127450) (authoritative) |
+| [CVE-2026-127452](#cve-2026-127452) | n/a | High | 8.8 | 0.29% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127452) (authoritative) |
+| [CVE-2026-127471](#cve-2026-127471) | n/a | High | 8.8 | 0.36% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127471) (authoritative) |
+| [CVE-2026-127484](#cve-2026-127484) | n/a | High | 8.8 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127484) (authoritative) |
+| [CVE-2026-127489](#cve-2026-127489) | n/a | High | 7.5 | 0.53% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127489) (authoritative) |
+| [CVE-2026-127492](#cve-2026-127492) | n/a | High | 8.1 | 0.61% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127492) (authoritative) |
 
 
 ## By product
@@ -2867,3 +2925,33 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127470
 Oracle Internet Directory (OID) contains a critical vulnerability in its LDAP Server component that allows a low-privileged authenticated attacker with network access to achieve a complete takeover of the service. The vulnerability is characterized by a high CVSS score of 8.8, indicating significant impact on confidentiality, integrity, and availability.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127450
+
+## CVE-2026-127452
+
+CVE-2026-127452 is a vulnerability in the Oracle Internet Directory (OID) component of Oracle Fusion Middleware. A low-privileged attacker with network access via LDAP can exploit this flaw to fully compromise the OID server, resulting in significant impacts on confidentiality, integrity, and availability.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127452
+
+## CVE-2026-127471
+
+Oracle Enterprise Manager for Miscellaneous Plug-ins, specifically the Apache Tomcat Plug-in component in version 24.1.1.0.0, is vulnerable to a network-based attack. A low-privileged attacker can exploit this issue via HTTP to achieve a full system takeover, resulting in significant impacts to confidentiality, integrity, and availability.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127471
+
+## CVE-2026-127484
+
+Oracle Enterprise Manager for Fusion Middleware, specifically the Weblogic Discovery component, contains an easily exploitable vulnerability that allows a low-privileged attacker to compromise the system via HTTPS. Successful exploitation results in a full takeover of the Enterprise Manager for Fusion Middleware application.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127484
+
+## CVE-2026-127489
+
+Oracle Business Intelligence Enterprise Edition version 26.01.0.0.0 contains a vulnerability in the Analytics Server component that allows an unauthenticated, network-adjacent attacker to perform unauthorized access to critical or all accessible data via HTTP. The vulnerability is characterized by a CVSS 3.1 score of 7.5, indicating a high risk of confidentiality impact.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127489
+
+## CVE-2026-127492
+
+A high-severity vulnerability (CVSS 8.1) in the BI Platform Security component of Oracle Business Intelligence Enterprise Edition allows unauthenticated remote attackers to compromise the application via HTTP. The vulnerability is characterized by a high attack complexity, but successful exploitation can lead to a full takeover of the affected product.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127492
