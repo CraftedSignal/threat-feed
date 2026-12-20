@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-mozilla-security-updates
 event_id: brief-2026-12-mozilla-security-updates
-revision: 32
-activity_at: "2026-12-20T10:42:36Z"
+revision: 33
+activity_at: "2026-12-20T11:09:08Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:32:23Z"
@@ -364,6 +364,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147099
+  - revision: 33
+    at: "2026-12-20T11:09:08Z"
+    checksum: sha256:e18462d20d5412c1968686326925938a2aa8a3c7c9db9e3bb9030acbb1435290
+    summary: added CVE-2026-147099
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147099
 title: Mozilla Security Updates - December 2026
@@ -1079,7 +1087,7 @@ updates:
 
 ## Overview
 
-This roundup covers 81 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR, Thunderbird.
+This roundup covers 82 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR, Thunderbird.
 
 ## Summary
 
@@ -1166,6 +1174,7 @@ This roundup covers 81 Mozilla security vulnerabilities. CVSS base scores range 
 | [CVE-2026-147055](#cve-2026-147055) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147055) (authoritative) |
 | [CVE-2026-147073](#cve-2026-147073) | n/a | Critical | 9.6 | 0.69% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147073) (authoritative) |
 | [CVE-2026-147089](#cve-2026-147089) | n/a | Critical | 9.6 | 0.67% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147089) (authoritative) |
+| [CVE-2026-147099](#cve-2026-147099) | n/a | Critical | 9.6 | 0.69% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147099) (authoritative) |
 
 
 ## By product
@@ -1896,3 +1905,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147073
 A sandbox escape vulnerability exists in the DOM: Workers component of Mozilla Firefox and Thunderbird versions prior to 162. Successful exploitation could allow an attacker to escape the browser sandbox and potentially execute code or access restricted areas of the underlying system.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147089
+
+## CVE-2026-147099
+
+CVE-2026-147099 is a sandbox escape vulnerability in the Graphics: CanvasWebGL component of Mozilla products caused by incorrect boundary conditions. An attacker could potentially leverage this vulnerability to bypass the browser sandbox, leading to arbitrary code execution or privilege escalation within the context of the host operating system.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147099
