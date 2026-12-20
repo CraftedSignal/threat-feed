@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 111
-activity_at: "2026-12-20T22:05:10Z"
+revision: 112
+activity_at: "2026-12-20T22:17:32Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1243,11 +1243,24 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153232
+  - revision: 112
+    at: "2026-12-20T22:17:32Z"
+    checksum: sha256:299f650fac2c27fe4aae8d53280eb1d62fa6a838e1b9ccfbbb575d9999c55d67
+    summary: added CVE-2026-153315
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153315
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-20T22:04:14Z"
+lastmod: "2026-12-20T22:12:19Z"
 type: threat
 types:
   - threat
@@ -1989,6 +2002,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-20T04:31:25.985891797Z
+  CVE-2026-153315:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-20T22:12:19.078676568Z
   CVE-2026-153319:
     status: verified
     source: cve_program
@@ -2849,16 +2866,13 @@ cves:
     cvss: 9.6
     epss: 0.00699
     kev_status: "false"
+  - id: CVE-2026-153315
+    cvss: 8.8
+    epss: 0.0052
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-153232
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-153315
 updates:
-  - at: "2026-12-20T21:46:28Z"
-    level: L2
-    summary: added CVE-2026-153227
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-153227
   - at: "2026-12-20T21:49:39Z"
     level: L2
     summary: added CVE-2026-153228
@@ -2887,11 +2901,18 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153232
+  - at: "2026-12-20T22:12:19Z"
+    level: L2
+    summary: added CVE-2026-153315
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153315
 ---
 
 ## Overview
 
-This roundup covers 192 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 193 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -3089,6 +3110,7 @@ This roundup covers 192 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153228](#cve-2026-153228) | n/a | Critical | 9.6 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153228) (authoritative) |
 | [CVE-2026-153229](#cve-2026-153229) | n/a | Critical | 9.6 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153229) (authoritative) |
 | [CVE-2026-153230](#cve-2026-153230) | n/a | High | 8.8 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153230) (authoritative) |
+| [CVE-2026-153232](#cve-2026-153232) | n/a | Critical | 9.6 | 0.70% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153232) (authoritative) |
 
 
 ## By product
@@ -4529,3 +4551,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153229
 A use-after-free vulnerability exists in the Blink rendering engine of Google Chrome, specifically in versions prior to 159.0.8154.107. A remote attacker could exploit this flaw by enticing a user to navigate to a specially crafted HTML page, potentially leading to arbitrary code execution within the browser's sandbox.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153230
+
+## CVE-2026-153232
+
+CVE-2026-153232 is a high-severity buffer overflow vulnerability in the Tint component of Google Chrome versions prior to 159.0.8154.107. A remote attacker could exploit this flaw by enticing a user to navigate to a crafted HTML page, potentially leading to arbitrary code execution outside the browser's sandbox environment.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153232
