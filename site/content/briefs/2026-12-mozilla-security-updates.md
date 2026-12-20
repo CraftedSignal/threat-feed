@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-mozilla-security-updates
 event_id: brief-2026-12-mozilla-security-updates
-revision: 35
-activity_at: "2026-12-20T17:10:58Z"
+revision: 36
+activity_at: "2026-12-20T17:31:38Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:32:23Z"
@@ -397,6 +397,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147125
+  - revision: 36
+    at: "2026-12-20T17:31:38Z"
+    checksum: sha256:f95420f6c789d40e4913acee5edb6f36fd24e03b9aa0763072bbc8ee6e9d2116
+    summary: added CVE-2026-147125
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147125
 title: Mozilla Security Updates - December 2026
@@ -1136,7 +1144,7 @@ updates:
 
 ## Overview
 
-This roundup covers 84 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR, Thunderbird.
+This roundup covers 85 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR, Thunderbird.
 
 ## Summary
 
@@ -1226,6 +1234,7 @@ This roundup covers 84 Mozilla security vulnerabilities. CVSS base scores range 
 | [CVE-2026-147099](#cve-2026-147099) | n/a | Critical | 9.6 | 0.69% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147099) (authoritative) |
 | [CVE-2026-147100](#cve-2026-147100) | n/a | High | 8.8 | 0.69% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147100) (authoritative) |
 | [CVE-2026-147108](#cve-2026-147108) | n/a | High | 8.8 | 0.69% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147108) (authoritative) |
+| [CVE-2026-147125](#cve-2026-147125) | n/a | High | 8.8 | 0.58% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147125) (authoritative) |
 
 
 ## By product
@@ -1974,3 +1983,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147100
 CVE-2026-147108 is a vulnerability involving incorrect boundary conditions within the JIT component of the Mozilla JavaScript engine, which could potentially be leveraged for arbitrary code execution in the context of the browser.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147108
+
+## CVE-2026-147125
+
+CVE-2026-147125 describes a vulnerability in the Web Audio component of Mozilla Firefox and Thunderbird involving incorrect boundary conditions. The issue was addressed in version 162 of both products.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147125
