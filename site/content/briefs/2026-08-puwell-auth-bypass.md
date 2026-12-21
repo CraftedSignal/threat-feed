@@ -1,17 +1,47 @@
 ---
+brief_id: brief-2026-08-puwell-auth-bypass
+event_id: brief-2026-08-puwell-auth-bypass
+revision: 2
+activity_at: "2026-12-21T19:36:30Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T19:36:30Z"
+    checksum: sha256:8d6f6e5002999a772a029156f02cc207d69ca500511433c3e8ce84711a076a1e
+    summary: added CVE-2026-61515; ip camera version firmware 2.x - 4.x
+    changed_fields:
+      - action_plan
+      - content
+      - iocs
+      - lastmod
+      - priority_score
+      - priority_signals
+      - references
+      - ttps
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-61515
 title: Authentication Bypass in Puwell IP Camera Firmware
 slug: 2026-08-puwell-auth-bypass
 description: Puwell IP Camera firmware versions 2.x through 4.x contain an authentication bypass vulnerability (CVE-2026-61514) allowing unauthenticated attackers to control device functions via TCP port 23456.
 date: "2026-08-04T15:43:50Z"
-lastmod: "2026-08-04T15:43:54Z"
+lastmod: "2026-12-21T19:36:01Z"
 type: advisory
 types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: B
+  credibility: "2"
+  rating: B2
+  likelihood: likely
+qa_status:
+  verdict: pass
+  validation_status: Source documentation verified
 vendors:
-  - Puwell Technology Inc.
   - Puwell
+  - Puwell Technology Inc.
 products:
   - IP Camera
   - IP Camera (firmware 2.x - 4.x)
@@ -22,27 +52,21 @@ mitre_ttps:
     technique_name: Exploit Public-Facing Application
     evidence: Puwell IP Camera firmware versions 2.x through 4.x contains an authentication bypass vulnerability that allows unauthenticated attackers to access device functions by sending protocol-conforming packets over TCP port 23456 without credentials.
     confidence_band: high
-  - tactic_id: TA0002
-    tactic_name: Execution
-    technique_id: T1203
-    technique_name: Exploitation for Client Execution
-    evidence: Attackers can exploit the unvalidated Session field in the proprietary control protocol header to access live video streams, control pan and tilt motors, activate audio functions, and remotely restart the device.
-    confidence_band: high
 cves:
   - id: CVE-2026-61514
     cvss: 9.8
+    kev_status: unknown
   - id: CVE-2026-61515
     cvss: 9.8
+    epss: 0.01579
+    kev_status: unknown
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-61514
   - https://www.vulncheck.com/advisories/puwell-ip-camera-2-x-4-x-unauthenticated-access-via-tcp-port-23456
   - https://damiri.fr/fr/cve/CVE-2026-61514
   - https://nvd.nist.gov/vuln/detail/CVE-2026-61515
-iocs:
-  - type: port
-    value: "34567"
-ioc_counts:
-  port: 1
+  - https://www.cve.org/CVERecord?id=CVE-2026-61514
+  - https://www.cve.org/CVERecord?id=CVE-2026-61515
 action_plan:
   priority: elevated
   owners:
@@ -53,6 +77,14 @@ action_plan:
       owner: IT Operations
       due: 24h
       evidence: Vulnerability allows unauthenticated access via TCP port 23456
+  hunt_leads:
+    - lead: Review available firewall or network-flow records for access to the affected camera control services from sources outside the approved management inventory. Investigate unexpected management access with the device owner; a connection or service port alone is not proof of exploitation.
+      technique_id: T1190
+      data_needed:
+        - Camera-destination firewall or network-flow records, if collected
+        - Approved camera and management-source inventory
+      disposition: close_gap_first
+      evidence: The CNA records identify unauthenticated access on TCP 23456 and a separate DebugShell service on TCP 34567.
   mitigation_plan:
     - priority: immediate
       action: Isolate IP cameras into a dedicated, non-routable management network
@@ -68,6 +100,8 @@ updates:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-61515
 ---
+
+## Overview
 
 Puwell IP Camera firmware versions 2.x through 4.x are affected by an authentication bypass vulnerability, identified as CVE-2026-61514. The flaw resides in the proprietary control protocol used by the devices, specifically in how they handle the Session field within the protocol header. An unauthenticated attacker can send crafted, protocol-conforming packets to TCP port 23456 to bypass security checks. Successful exploitation grants an attacker full control over the device, including the ability to view live video streams, manipulate pan and tilt motor functions, toggle audio recording, or force a remote device restart. This vulnerability poses a significant risk to the integrity and privacy of environments deploying these cameras, as it requires no credentials to execute.
 
@@ -87,8 +121,8 @@ Successful exploitation allows unauthenticated remote attackers to gain unauthor
 
 ## Recommendation
 
-Prioritized actions for security and infrastructure teams:
-- Immediately segment Puwell IP Cameras from the internet and place them in a restricted management VLAN.
-- Implement firewall rules to block unsolicited ingress traffic on TCP port 23456 to these devices.
-- Audit network logs for unexpected traffic patterns targeting TCP port 23456.
-- Check with the vendor (Puwell Technology Inc.) for firmware updates addressing CVE-2026-61514.
+Restrict both the TCP 23456 device-control service and TCP 34567 DebugShell service to explicitly authorized management systems, and prevent untrusted or internet ingress. Keep affected firmware 2.x through 4.x cameras in a restricted management network while obtaining vendor-confirmed remediation for each CVE. The cited CNA records do not name a fixed firmware version, so do not claim a particular release is patched. Verify the effective network policy for each exposed service.
+
+## Related device-control scope
+
+CVE-2026-61515 is a separate unauthenticated command-injection issue in the DebugShell interface of the same firmware families. The CNA identifies a separate control service on TCP port 34567. A service port is an exposure characteristic, not an indicator that a remote peer is malicious.
