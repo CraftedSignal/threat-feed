@@ -1,14 +1,43 @@
 ---
+brief_id: brief-2026-10-sap-critical-patches
+event_id: brief-2026-10-sap-critical-patches
+revision: 2
+activity_at: "2026-12-21T20:17:57Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T20:17:57Z"
+    checksum: sha256:f291923c399c9d69d204296c482fd89c5a5411b73dd8dea4851bf487e673c626
+    summary: Updated action_plan, affected_products, content, lastmod, priority, priority_score, priority_signals, references, ttps
+    changed_fields:
+      - action_plan
+      - affected_products
+      - content
+      - lastmod
+      - priority
+      - priority_score
+      - priority_signals
+      - references
+      - ttps
 title: Critical Vulnerabilities in SAP NetWeaver and S/4HANA
 slug: 2026-10-sap-critical-patches
 description: SAP has released security updates addressing four critical-severity vulnerabilities, including SSRF, code injection, and authorization bypasses, across multiple enterprise platforms.
 date: "2026-10-14T06:22:11Z"
+lastmod: "2026-12-21T20:17:28Z"
 type: threat
 types:
   - threat
 severities:
   - high
-exploited: true
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: B
+  credibility: "2"
+  rating: B2
+  likelihood: likely
+qa_status:
+  verdict: pass
+  validation_status: Source confirmed vulnerabilities; patch application required.
 tags:
   - vulnerability
   - enterprise-software
@@ -16,19 +45,11 @@ tags:
 vendors:
   - SAP
 products:
-  - NetWeaver
-  - S/4HANA
-  - Cloud SDK for Python
-  - Manufacturing Integration and Intelligence
-  - Commerce Cloud
-  - ABAP Platform
+  - SAP Cloud SDK for Python
+  - SAP Manufacturing Integration and Intelligence
+  - SAP NetWeaver Visual Composer
+  - SAP S/4HANA
 mitre_ttps:
-  - tactic_id: TA0001
-    tactic_name: Initial Access
-    technique_id: T1190
-    technique_name: Exploit Public-Facing Application
-    evidence: The bugs could allow attackers to invoke internal operations and execute code, completely compromising the system.
-    confidence_band: high
   - tactic_id: TA0004
     tactic_name: Privilege Escalation
     technique_id: T1068
@@ -39,17 +60,29 @@ cves:
   - id: CVE-2026-89111
     cvss: 10
     epss: 0.00274
+    kev_status: unknown
   - id: CVE-2026-89110
     cvss: 9.9
     epss: 0.00312
+    kev_status: unknown
   - id: CVE-2026-89107
     cvss: 9.9
     epss: 0.00374
+    kev_status: unknown
   - id: CVE-2026-89108
     cvss: 9.1
     epss: 0.00301
+    kev_status: unknown
 references:
   - https://www.securityweek.com/sap-patches-critical-netweaver-s-4hana-vulnerabilities/
+  - https://www.cve.org/CVERecord?id=CVE-2026-89111
+  - https://github.com/SAP/cloud-sdk-python/security/advisories/GHSA-4mv3-jxxm-9cx2
+  - https://www.cve.org/CVERecord?id=CVE-2026-89110
+  - https://me.sap.com/notes/3797111
+  - https://www.cve.org/CVERecord?id=CVE-2026-89107
+  - https://me.sap.com/notes/3805589
+  - https://www.cve.org/CVERecord?id=CVE-2026-89108
+  - https://me.sap.com/notes/3798788
 action_plan:
   priority: elevated
   owners:
@@ -60,6 +93,14 @@ action_plan:
       owner: IT Operations
       due: 48h
       evidence: SAP October 2026 Security Patch Day advisory
+  hunt_leads:
+    - lead: With the MII and Java application-server owners, review current elevated accounts and available provisioning or change records against approved administration. Investigate accounts created outside the authorized process; the source does not provide an event ID or a validated automated detector.
+      technique_id: T1068
+      data_needed:
+        - Current Java application-server elevated-account inventory
+        - Approved MII administration and account-provisioning records, if collected
+      disposition: close_gap_first
+      evidence: The SAP CNA for CVE-2026-89108 describes an MII administrator provisioning an elevated account on the underlying Java application server.
   mitigation_plan:
     - priority: immediate
       action: Review and restrict administrative roles within Manufacturing Integration and Intelligence.
@@ -68,17 +109,15 @@ action_plan:
       evidence: Source documentation on missing authorization checks
 ---
 
-SAP released security updates on October 14, 2026, resolving 22 security notes, including four critical-severity vulnerabilities. These flaws impact key infrastructure components, including SAP NetWeaver, S/4HANA, and the Cloud SDK for Python. The identified vulnerabilities range from Server-Side Request Forgery (SSRF) and broken access control to arbitrary code injection and missing authorization checks. 
+## Scope
 
-Specifically, CVE-2026-89111 allows for OAuth2 token exfiltration via SSRF in Cloud SDK for Python, while CVE-2026-89110 and CVE-2026-89107 enable arbitrary code execution and internal operation invocation in NetWeaver and S/4HANA, respectively. Additionally, CVE-2026-89108 allows unauthorized creation of administrative accounts in Manufacturing Integration and Intelligence. While there is no current evidence of exploitation in the wild, the potential for complete system compromise necessitates immediate patching and configuration auditing.
+This advisory covers four distinct SAP subjects, not a complete Patch Day release count. CVE-2026-89107 concerns ABAP code injection in S/4HANA rule-definition functionality. CVE-2026-89110 concerns insufficient authorization for internal operations through NetWeaver Visual Composer. CVE-2026-89108 can let an MII administrator provision elevated accounts on the underlying Java application server. CVE-2026-89111 concerns multi-tenant SAP Cloud SDK for Python: attacker influence over tenant-subdomain selection can redirect OAuth2 token requests and expose client credentials. The exposed secret is not necessarily an OAuth2 token.
 
 ## Impact
 
-Successful exploitation of these vulnerabilities could result in the total compromise of SAP environments, including the exfiltration of sensitive credentials, execution of arbitrary ABAP or system-level code, and the creation of unauthorized administrative accounts. Organizations utilizing SAP NetWeaver, S/4HANA, or SAP BTP applications are at risk of data breaches and persistent unauthorized access if these flaws remain unpatched.
+These issues have different component, privilege and configuration conditions. The primary records establish potential credential disclosure, unauthorized operations, code injection or elevated-account provisioning; they do not establish that every SAP deployment has every outcome or certify exploitation in the wild.
 
 ## Recommendation
 
-* Prioritize patching for the four critical vulnerabilities: CVE-2026-89111, CVE-2026-89110, CVE-2026-89107, and CVE-2026-89108.
-* Audit access controls for Fiori Applications to ensure input validation is enforced for all business roles as a mitigation for CVE-2026-89110.
-* Review administrative account creation logs in SAP Manufacturing Integration and Intelligence to identify unauthorized account provisioning (CVE-2026-89108).
-* Implement egress filtering for SAP Cloud SDK implementations to prevent potential token redirection and credential exfiltration related to CVE-2026-89111.
+
+Apply the product- and release-specific SAP fixes referenced by the CNA: Security Notes 3805589 (S/4HANA, CVE-2026-89107), 3798788 (MII, CVE-2026-89108), and 3797111 (NetWeaver Visual Composer, CVE-2026-89110), following each note's prerequisites and verification instructions. For SAP Cloud SDK for Python, CVE-2026-89111 was fixed in 0.45.2, reintroduced in 0.53.0, and fixed again in 0.55.1; use a maintained release containing the restored validation. Verify each deployed component independently.
