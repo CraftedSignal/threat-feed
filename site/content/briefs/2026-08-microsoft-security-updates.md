@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-08-microsoft-security-updates
 event_id: brief-2026-08-microsoft-security-updates
-revision: 2
-activity_at: "2026-12-21T19:31:52Z"
+revision: 3
+activity_at: "2026-12-21T21:31:28Z"
 revision_history:
   - revision: 2
     at: "2026-12-21T19:31:52Z"
@@ -18,18 +18,32 @@ revision_history:
       - title
     source_urls:
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70309
+  - revision: 3
+    at: "2026-12-21T21:31:28Z"
+    checksum: sha256:868f18b833b84cc6f2378db6bfe0fc4b4707d879234ed3b969634058de7738e6
+    summary: exploited:true
+    changed_fields:
+      - exploitation_evidence
+      - lastmod
+      - updates
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 title: Microsoft August updates and a separate Linux kernel advisory — corrected roundup
 slug: 2026-08-microsoft-security-updates
 description: A corrected account of 28 Microsoft CVEs and one separate Linux kernel CVE, with per-product applicability and remediation.
 date: "2026-08-01T01:41:40Z"
-lastmod: "2026-12-21T19:31:21Z"
+lastmod: "2026-12-21T21:30:43Z"
 type: threat
 types:
   - threat
 severities:
   - high
+exploited: true
 exploitation_evidence:
-  status: unknown
+  status: confirmed_active
+  source_url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  observed_at: "2026-08-11T00:00:00Z"
+  confidence: high
 cpes:
   - cpe:2.3:a:microsoft:365_apps:-:*:*:*:enterprise:*:x64:*
   - cpe:2.3:a:microsoft:365_apps:-:*:*:*:enterprise:*:x86:*
@@ -231,8 +245,6 @@ cves:
     cvss: 9.1
     epss: 0.00472
     kev_status: unknown
-  - id: CVE-2026-66324
-    kev_status: unknown
   - id: CVE-2026-66798
     kev_status: unknown
   - id: CVE-2026-70341
@@ -305,13 +317,6 @@ references:
   - https://www.cve.org/CVERecord?id=CVE-2026-66309
   - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-66309
 updates:
-  - at: "2026-08-28T21:20:25Z"
-    level: L2
-    summary: added CVE-2026-61355 +2
-    sources:
-      - msrc
-    source_urls:
-      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-66324
   - at: "2026-08-28T21:20:39Z"
     level: L2
     summary: added CVE-2026-64901 +1
@@ -340,6 +345,13 @@ updates:
       - msrc
     source_urls:
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70309
+  - at: "2026-12-21T21:30:43Z"
+    level: L3
+    summary: exploited:true
+    sources:
+      - cisa-kev
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 ---
 
 ## Scope correction

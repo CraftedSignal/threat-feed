@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-08-august-patch-tuesday
 event_id: brief-2026-08-august-patch-tuesday
-revision: 2
-activity_at: "2026-12-21T19:23:00Z"
+revision: 3
+activity_at: "2026-12-21T21:31:28Z"
 revision_history:
   - revision: 2
     at: "2026-12-21T19:23:00Z"
@@ -18,18 +18,32 @@ revision_history:
       - summary
     source_urls:
       - https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-august-2026/
+  - revision: 3
+    at: "2026-12-21T21:31:28Z"
+    checksum: sha256:a4f3a7f4affe55f43c3bfc515027a67cd1f71c4cafaea50f24f6f903d674e0e5
+    summary: exploited:true
+    changed_fields:
+      - exploitation_evidence
+      - lastmod
+      - updates
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 title: August 2026 Microsoft Security Update Analysis
 slug: 2026-08-august-patch-tuesday
 description: Five selected Windows vulnerabilities, including CISA-listed CVE-2026-68820 and Microsoft QUIC CVE-2026-62815; remediation is component- and build-specific.
 date: "2026-08-12T05:46:15Z"
-lastmod: "2026-12-21T19:22:31Z"
+lastmod: "2026-12-21T21:30:43Z"
 type: threat
 types:
   - threat
 severities:
   - critical
+exploited: true
 exploitation_evidence:
-  status: unknown
+  status: confirmed_active
+  source_url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  observed_at: "2026-08-11T00:00:00Z"
+  confidence: high
 source_assessment:
   reliability: A
   credibility: "1"
@@ -144,6 +158,13 @@ updates:
       - crowdstrike
     source_urls:
       - https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-august-2026/
+  - at: "2026-12-21T21:30:43Z"
+    level: L3
+    summary: exploited:true
+    sources:
+      - cisa-kev
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 ---
 
 ## Overview
