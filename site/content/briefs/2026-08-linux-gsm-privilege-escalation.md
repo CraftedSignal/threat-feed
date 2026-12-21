@@ -1,15 +1,48 @@
 ---
-title: Exploitation of Linux Kernel GSM 0710 TTY Multiplexor Race Condition
+brief_id: brief-2026-08-linux-gsm-privilege-escalation
+event_id: brief-2026-08-linux-gsm-privilege-escalation
+revision: 2
+activity_at: "2026-12-21T19:29:10Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T19:29:10Z"
+    checksum: sha256:0abcd9fb9f435f29fd6cc580c32dfb6d59f8ff6d3b0775bed0d36549bdfa8e1d
+    summary: added CVE-2026-64571 +2
+    changed_fields:
+      - action_plan
+      - content
+      - cpes
+      - lastmod
+      - priority_score
+      - priority_signals
+      - references
+      - rules
+      - summary
+      - title
+      - ttps
+    source_urls:
+      - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-64572
+title: 'Linux kernel vulnerability roundup: GSM and additional kernel fixes'
 slug: 2026-08-linux-gsm-privilege-escalation
-description: An unprivileged local user can escalate privileges to root by exploiting a race condition in the Linux kernel GSM 0710 tty multiplexor (CVE-2023-6546).
+description: Linux kernel advisories covering CVE-2023-6546 and four additional kernel defects; applicability and fixed builds must be checked separately for each kernel or distribution release.
 date: "2026-08-07T15:16:03Z"
-lastmod: "2026-08-09T15:35:12Z"
+lastmod: "2026-12-21T19:27:11Z"
 type: advisory
 types:
   - advisory
 severities:
   - medium
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: A
+  credibility: "2"
+  rating: A2
+  likelihood: likely
+qa_status:
+  verdict: pass
 cpes:
+  - cpe:2.3:o:fedoraproject:fedora:39:*:*:*:*:*:*:*
   - cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:*
   - cpe:2.3:o:linux:linux_kernel:6.5:rc1:*:*:*:*:*:*
   - cpe:2.3:o:linux:linux_kernel:6.5:rc2:*:*:*:*:*:*
@@ -17,7 +50,6 @@ cpes:
   - cpe:2.3:o:linux:linux_kernel:6.5:rc4:*:*:*:*:*:*
   - cpe:2.3:o:linux:linux_kernel:6.5:rc5:*:*:*:*:*:*
   - cpe:2.3:o:linux:linux_kernel:6.5:rc6:*:*:*:*:*:*
-  - cpe:2.3:o:fedoraproject:fedora:39:*:*:*:*:*:*:*
   - cpe:2.3:o:redhat:enterprise_linux:8.0:*:*:*:*:*:*:*
   - cpe:2.3:o:redhat:enterprise_linux:9.0:*:*:*:*:*:*:*
 tags:
@@ -35,59 +67,54 @@ mitre_ttps:
     tactic_name: Privilege Escalation
     technique_id: T1068
     technique_name: Exploitation for Privilege Escalation
-    evidence: The following analytic detects the commands used in a race condition found in the GSM 0710 tty multiplexor in the Linux kernel.
+    evidence: The primary CNA describes local privilege escalation in the GSM subsystem; no command sequence or withdrawn analytic is certified as a CVE-specific detector.
     confidence_band: high
 cves:
   - id: CVE-2023-6546
     cvss: 7
     epss: 0.00767
+    kev_status: unknown
   - id: CVE-2026-64577
     cvss: 7.5
     epss: 0.0018
+    kev_status: unknown
   - id: CVE-2026-64572
     epss: 0.00186
+    kev_status: unknown
   - id: CVE-2026-64584
     cvss: 7.8
     epss: 0.00156
+    kev_status: unknown
   - id: CVE-2026-64571
     epss: 0.00156
+    kev_status: unknown
 references:
   - https://access.redhat.com/security/cve/cve-2023-6546
   - https://github.com/Nassim-Asrir/ZDI-24-020/
   - https://github.com/splunk/security_content/blob/main/detections/endpoint/linux_possible_system_binary_backdoor.yml
-  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-64577
-  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-64584
-  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-64571
-  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-64572
-rules:
-  - title: Detect CVE-2023-6546 Exploitation - Suspicious GSM Module Manipulation
-    description: Detects command sequences involving the unloading of the n_gsm kernel module followed by shell execution, indicative of CVE-2023-6546 exploitation.
-    platform: sigma
-    severity: high
-    tactics:
-      - privilege_escalation
-    techniques:
-      - T1068
-    data_sources:
-      - process_creation
-      - linux
-rules_count: 1
+  - https://www.cve.org/CVERecord?id=CVE-2023-6546
+  - https://www.cve.org/CVERecord?id=CVE-2026-64577
+  - https://www.cve.org/CVERecord?id=CVE-2026-64572
+  - https://www.cve.org/CVERecord?id=CVE-2026-64584
+  - https://www.cve.org/CVERecord?id=CVE-2026-64571
 action_plan:
   priority: elevated
   owners:
     - SOC
     - Detection Engineering
   immediate_actions:
-    - action: Deploy the Sigma detection rule to identify potential exploitation attempts
-      owner: Detection Engineering
-      due: 48h
-      evidence: Source provides analytic methodology for detection
-  mitigation_plan:
-    - priority: short_term
-      action: Restrict unprivileged user access to modprobe and rmmod binaries
+    - action: Apply the distribution-supported fixed kernel builds for the applicable listed CVEs and verify the running kernel after required maintenance.
       owner: IT Operations
-      addresses: CVE-2023-6546
-      evidence: Uncontrolled access to module commands facilitates the exploit chain
+      due: 48h
+      evidence: Use each CNA and distribution advisory for the installed release; no universal fixed build is asserted.
+  hunt_leads:
+    - lead: On confirmed vulnerable Linux hosts, manually review unexpected root-level process activity against approved administration. Establish the affected kernel and available audit coverage first; this is a broad privilege-escalation lead and does not attribute activity to the GSM flaw or the other kernel defects.
+      technique_id: T1068
+      data_needed:
+        - Linux process identity and privilege-context audit records, if collected
+        - Running kernel package and approved administration records
+      disposition: close_gap_first
+      evidence: CVE-2023-6546 is a local privilege-escalation issue in the GSM subsystem; the additional CVEs have distinct kernel component scope.
 updates:
   - at: "2026-08-07T15:16:26Z"
     level: L1
@@ -112,16 +139,13 @@ updates:
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-64572
 ---
 
-This threat involves a local privilege escalation vulnerability in the Linux kernel, specifically within the GSM 0710 tty multiplexor module (n_gsm). The vulnerability, tracked as CVE-2023-6546, arises from a race condition triggered when two threads execute the GSMIOC_SETCONF ioctl on the same tty file descriptor while the gsm line discipline is active. An unprivileged local attacker can leverage this race condition to gain root privileges. Defense teams should monitor for anomalous kernel module management and shell execution patterns that coincide with the loading or unloading of the n_gsm kernel module.
+## Overview
 
-## Attack Chain
+This threat involves a local privilege escalation vulnerability in the Linux kernel, specifically within the GSM 0710 tty multiplexor module (n_gsm). The vulnerability, tracked as CVE-2023-6546, arises from a race condition triggered when two threads execute the GSMIOC_SETCONF ioctl on the same tty file descriptor while the gsm line discipline is active. An unprivileged local attacker can leverage this race condition to gain root privileges. The primary record does not establish a module-unload or shell-command sequence as a validated detector.
 
-1. Attacker gains initial access to the Linux system as an unprivileged user.
-2. Attacker prepares a local exploit payload targeting the GSM 0710 tty multiplexor.
-3. Attacker initiates multiple threads attempting to trigger the race condition using the GSMIOC_SETCONF ioctl.
-4. Attacker forces the unloading of the `n_gsm` kernel module using `rmmod` to manipulate the module state.
-5. Attacker executes shell commands (e.g., `/bin/bash` or `/bin/sh`) following the successful race condition exploitation.
-6. Attacker confirms privilege escalation to root.
+## Supported threat scope
+
+CVE-2023-6546 supports a local privilege-escalation risk in the GSM subsystem. The cited primary record does not establish unloading n_gsm followed by a shell command as a required or validated detection sequence. Module or process activity alone is insufficient to attribute this CVE.
 
 ## Impact
 
@@ -129,4 +153,8 @@ Successful exploitation results in full local privilege escalation, allowing an 
 
 ## Recommendation
 
-Deploy the provided Sigma rule to detect suspicious process activity associated with GSM module manipulation. Ensure that kernel auditing and Sysmon for Linux are configured to log process creation events. Restrict the ability of unprivileged users to load or unload kernel modules using `rmmod`.
+Apply the distribution-supported kernel security updates for the applicable listed CVEs, using the individual CNA and distribution vendor advisories. For CVE-2023-6546 use the Red Hat or other distribution advisory for the installed release; for the four separate kernel defects follow their own fixed-branch records. After required maintenance, verify that the running kernel and installed package correspond to the vendor-fixed build. The withdrawn process rule is not a validated CVE-specific detector.
+
+## Additional kernel scope
+
+The additional structured subjects are separate Linux kernel defects: CVE-2026-64577 (GTP), CVE-2026-64572 (IPv4 FIB), CVE-2026-64584 (USB MIDI gadget), and CVE-2026-64571 (p54 Wi-Fi). They are not Microsoft vulnerabilities and are not established as variants of the GSM race condition. Linux, Fedora and Red Hat applicability entries must be evaluated against the particular kernel and distribution advisory; a vendor-family label does not mean every listed CVE affects every distribution build.
