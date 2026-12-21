@@ -1,46 +1,73 @@
 ---
+brief_id: brief-2026-08-august-patch-tuesday
+event_id: brief-2026-08-august-patch-tuesday
+revision: 2
+activity_at: "2026-12-21T19:23:00Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T19:23:00Z"
+    checksum: sha256:be9155f9aed3de39c44a9d07f5d0fdc57d3100c8cfd7fba812ab35691901c6de
+    summary: new product
+    changed_fields:
+      - action_plan
+      - affected_products
+      - content
+      - cpes
+      - lastmod
+      - references
+      - summary
+    source_urls:
+      - https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-august-2026/
 title: August 2026 Microsoft Security Update Analysis
 slug: 2026-08-august-patch-tuesday
-description: Microsoft's August 2026 security release addresses 415 vulnerabilities, including a zero-day (CVE-2026-68820) exploited in the wild that enables local privilege escalation in the Windows Ancillary Function Driver for WinSock.
+description: Five selected Windows vulnerabilities, including CISA-listed CVE-2026-68820 and Microsoft QUIC CVE-2026-62815; remediation is component- and build-specific.
 date: "2026-08-12T05:46:15Z"
-lastmod: "2026-08-22T07:14:26Z"
+lastmod: "2026-12-21T19:22:31Z"
 type: threat
 types:
   - threat
 severities:
   - critical
-exploited: true
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: A
+  credibility: "1"
+  rating: A1
+  likelihood: very likely
+qa_status:
+  verdict: pass
 cpes:
   - cpe:2.3:o:microsoft:windows_10_1607:*:*:*:*:*:*:x64:*
   - cpe:2.3:o:microsoft:windows_10_1607:*:*:*:*:*:*:x86:*
   - cpe:2.3:o:microsoft:windows_10_1809:*:*:*:*:*:*:x64:*
   - cpe:2.3:o:microsoft:windows_10_1809:*:*:*:*:*:*:x86:*
   - cpe:2.3:o:microsoft:windows_10_21h2:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:microsoft:windows_10_21h2:*:*:*:*:*:*:arm64:*
+  - cpe:2.3:o:microsoft:windows_10_21h2:*:*:*:*:*:*:x64:*
+  - cpe:2.3:o:microsoft:windows_10_21h2:*:*:*:*:*:*:x86:*
   - cpe:2.3:o:microsoft:windows_10_22h2:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:microsoft:windows_10_22h2:*:*:*:*:*:*:arm64:*
+  - cpe:2.3:o:microsoft:windows_10_22h2:*:*:*:*:*:*:x64:*
+  - cpe:2.3:o:microsoft:windows_10_22h2:*:*:*:*:*:*:x86:*
   - cpe:2.3:o:microsoft:windows_11_23h2:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:microsoft:windows_11_23h2:*:*:*:*:*:*:arm64:*
+  - cpe:2.3:o:microsoft:windows_11_23h2:*:*:*:*:*:*:x64:*
   - cpe:2.3:o:microsoft:windows_11_24h2:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:microsoft:windows_11_24h2:*:*:*:*:*:*:arm64:*
+  - cpe:2.3:o:microsoft:windows_11_24h2:*:*:*:*:*:*:x64:*
   - cpe:2.3:o:microsoft:windows_11_25h2:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:microsoft:windows_11_25h2:*:*:*:*:*:*:arm64:*
+  - cpe:2.3:o:microsoft:windows_11_25h2:*:*:*:*:*:*:x64:*
   - cpe:2.3:o:microsoft:windows_11_26h1:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:microsoft:windows_11_26h1:*:*:*:*:*:*:arm64:*
+  - cpe:2.3:o:microsoft:windows_11_26h1:*:*:*:*:*:*:x64:*
   - cpe:2.3:o:microsoft:windows_server_2012:-:*:*:*:*:*:*:*
   - cpe:2.3:o:microsoft:windows_server_2012:r2:*:*:*:*:*:*:*
   - cpe:2.3:o:microsoft:windows_server_2016:*:*:*:*:*:*:*:*
   - cpe:2.3:o:microsoft:windows_server_2019:*:*:*:*:*:*:*:*
   - cpe:2.3:o:microsoft:windows_server_2022:*:*:*:*:*:*:*:*
   - cpe:2.3:o:microsoft:windows_server_2025:*:*:*:*:*:*:*:*
-  - cpe:2.3:o:microsoft:windows_10_21h2:*:*:*:*:*:*:arm64:*
-  - cpe:2.3:o:microsoft:windows_10_21h2:*:*:*:*:*:*:x64:*
-  - cpe:2.3:o:microsoft:windows_10_21h2:*:*:*:*:*:*:x86:*
-  - cpe:2.3:o:microsoft:windows_10_22h2:*:*:*:*:*:*:arm64:*
-  - cpe:2.3:o:microsoft:windows_10_22h2:*:*:*:*:*:*:x64:*
-  - cpe:2.3:o:microsoft:windows_10_22h2:*:*:*:*:*:*:x86:*
-  - cpe:2.3:o:microsoft:windows_11_23h2:*:*:*:*:*:*:arm64:*
-  - cpe:2.3:o:microsoft:windows_11_23h2:*:*:*:*:*:*:x64:*
-  - cpe:2.3:o:microsoft:windows_11_24h2:*:*:*:*:*:*:arm64:*
-  - cpe:2.3:o:microsoft:windows_11_24h2:*:*:*:*:*:*:x64:*
-  - cpe:2.3:o:microsoft:windows_11_25h2:*:*:*:*:*:*:arm64:*
-  - cpe:2.3:o:microsoft:windows_11_25h2:*:*:*:*:*:*:x64:*
-  - cpe:2.3:o:microsoft:windows_11_26h1:*:*:*:*:*:*:arm64:*
-  - cpe:2.3:o:microsoft:windows_11_26h1:*:*:*:*:*:*:x64:*
 tags:
   - vulnerability-management
   - patch-tuesday
@@ -49,14 +76,12 @@ tags:
 vendors:
   - Microsoft
 products:
+  - Microsoft QUIC
   - Windows
   - Windows Ancillary Function Driver for WinSock
-  - Windows User Profile Service
-  - Windows Kernel
   - Windows Container Isolation FS Filter Driver
-  - Microsoft QUIC
-  - Office
-  - Microsoft Office
+  - Windows Kernel
+  - Windows User Profile Service
 affected_os:
   - Windows
 mitre_ttps:
@@ -69,21 +94,41 @@ mitre_ttps:
 cves:
   - id: CVE-2026-68820
     cvss: 7
-    epss: 0.00332
+    epss: 0.06347
+    kev: true
+    kev_status: "true"
   - id: CVE-2026-62832
     cvss: 7.8
-    epss: 0.02365
+    epss: 0.03375
+    kev_status: "false"
   - id: CVE-2026-62737
     cvss: 7.8
-    epss: 0.00333
+    epss: 0.03514
+    kev_status: "false"
   - id: CVE-2026-72971
     cvss: 5.5
     epss: 0.00357
+    kev_status: unknown
   - id: CVE-2026-62815
     cvss: 9.8
     epss: 0.00916
+    kev_status: unknown
 references:
   - https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-august-2026/
+  - https://www.cve.org/CVERecord?id=CVE-2026-68820
+  - https://www.cve.org/CVERecord?id=CVE-2026-62832
+  - https://www.cve.org/CVERecord?id=CVE-2026-62737
+  - https://www.cve.org/CVERecord?id=CVE-2026-72971
+  - https://www.cve.org/CVERecord?id=CVE-2026-62815
+action_plan:
+  hunt_leads:
+    - lead: On hosts confirmed affected by the WinSock privilege-escalation issue, review collected endpoint process and security-context records for unexpected SYSTEM-level activity and correlate with approved administration. This broad privilege-change triage cannot identify CVE-2026-68820 by itself.
+      technique_id: T1068
+      data_needed:
+        - Endpoint process and security-context telemetry, if collected
+        - Affected Windows build and approved administrative change records
+      disposition: close_gap_first
+      evidence: The Microsoft CNA describes local privilege elevation in the WinSock driver; CISA records CVE-2026-68820 as exploited.
 updates:
   - at: "2026-08-22T01:14:19Z"
     level: L1
@@ -101,9 +146,11 @@ updates:
       - https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-august-2026/
 ---
 
-Microsoft's August 2026 Patch Tuesday release addresses 415 unique vulnerabilities across multiple product families, with a focus on Windows OS and associated services. The most significant threat is the actively exploited zero-day, CVE-2026-68820, a use-after-free vulnerability in the Windows Ancillary Function Driver for WinSock that permits local attackers to escalate privileges to SYSTEM. Defenders should prioritize patching this vulnerability due to documented in-the-wild exploitation.
+## Overview
 
-Additionally, the update includes fixes for three publicly disclosed vulnerabilities, including two elevation of privilege flaws (CVE-2026-62832 and CVE-2026-62737) and one tampering vulnerability in the Windows Container Isolation FS Filter Driver (CVE-2026-72971). A critical RCE vulnerability in the Microsoft QUIC protocol (CVE-2026-62815) also requires immediate attention, as it allows unauthenticated attackers to execute code via crafted network packets with a high CVSS score of 9.8.
+This selected advisory covers five Windows vulnerabilities addressed by Microsoft's August2026 security updates; it does not claim complete release-wide coverage. The most significant threat is CVE-2026-68820, which CISA lists as known exploited,, a use-after-free vulnerability in the Windows Ancillary Function Driver for WinSock that permits local attackers to escalate privileges to SYSTEM. Defenders should prioritize patching this vulnerability due to documented in-the-wild exploitation.
+
+The selected scope also includes two elevation of privilege flaws (CVE-2026-62832 and CVE-2026-62737) and a tampering vulnerability in the Windows Container Isolation FS Filter Driver (CVE-2026-72971). A critical RCE vulnerability in the Microsoft QUIC protocol (CVE-2026-62815) also requires immediate attention, as it allows unauthenticated attackers to execute code via crafted network packets with a high CVSS score of 9.8.
 
 ## Impact
 
@@ -111,7 +158,7 @@ Successful exploitation of the identified vulnerabilities, particularly CVE-2026
 
 ## Recommendation
 
-* Prioritize the deployment of August 2026 security updates across all Windows assets to remediate the actively exploited zero-day CVE-2026-68820 and the critical RCE CVE-2026-62815.
+* Prioritize the deployment of August 2026 security updates across all Windows assets to remediate the CISA-listed known-exploited CVE-2026-68820 and the critical RCE CVE-2026-62815.
 * Apply security patches for CVE-2026-62832 and CVE-2026-62737 on systems where local attack vectors are a primary concern, such as multi-user workstations and servers.
 * Audit container environments for the presence of the Windows Container Isolation FS Filter Driver to assess potential exposure to CVE-2026-72971.
 * Deploy monitoring for anomalous privilege escalation attempts on high-value hosts to identify potential exploitation of elevation of privilege vulnerabilities like CVE-2026-68820.
