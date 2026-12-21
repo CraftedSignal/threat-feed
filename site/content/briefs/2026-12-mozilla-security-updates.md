@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-mozilla-security-updates
 event_id: brief-2026-12-mozilla-security-updates
-revision: 38
-activity_at: "2026-12-20T18:43:08Z"
+revision: 39
+activity_at: "2026-12-21T03:09:55Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:32:23Z"
@@ -428,11 +428,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147131
+  - revision: 39
+    at: "2026-12-21T03:09:55Z"
+    checksum: sha256:099f665438ea17c20ead8e0446def77817329b6fd298e5a5505c4df2dbdce9dc
+    summary: added CVE-2026-124901
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-124901
 title: Mozilla Security Updates - December 2026
 slug: 2026-12-mozilla-security-updates
 description: Roundup of Mozilla security advisories published in December 2026.
 date: "2026-12-01T19:27:25Z"
-lastmod: "2026-12-20T17:49:42Z"
+lastmod: "2026-12-21T02:36:44Z"
 type: threat
 types:
   - threat
@@ -449,6 +461,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-20T10:10:30.164140662Z
+  CVE-2026-124901:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-21T02:36:44.356715344Z
   CVE-2026-135564:
     status: verified
     source: nvd
@@ -1147,16 +1163,13 @@ cves:
     cvss: 9.8
     epss: 0.00788
     kev_status: "false"
+  - id: CVE-2026-124901
+    cvss: 7.5
+    epss: 0.0039
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-147131
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-124901
 updates:
-  - at: "2026-12-20T16:59:02Z"
-    level: L2
-    summary: added CVE-2026-147108
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147108
   - at: "2026-12-20T17:10:21Z"
     level: L2
     summary: added CVE-2026-147125
@@ -1185,6 +1198,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147131
+  - at: "2026-12-21T02:36:44Z"
+    level: L2
+    summary: added CVE-2026-124901
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-124901
 ---
 
 ## Overview
