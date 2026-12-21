@@ -1,21 +1,35 @@
 ---
+brief_id: brief-2024-01-02-lmdeploy-ssrf
+event_id: brief-2024-01-02-lmdeploy-ssrf
+revision: 2
+activity_at: "2026-12-21T09:17:18Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T09:17:18Z"
+    checksum: sha256:e5128020bbd910602b7fc3b7217ce738bfe0b3b4a144bf63d6311ec24347e2f3
+    summary: 'Source chronology corrected: the cited LMDeploy advisory was published on 2026-04-18. The inherited 2024 date is retained for immutable feed history and is not the cited advisory''s publication date.'
+    changed_fields:
+      - lastmod
+      - updates
+    source_urls:
+      - https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/33xxx/CVE-2026-33626.json
+      - https://github.com/InternLM/lmdeploy/security/advisories/GHSA-6w67-hwm5-92mq
 title: LMDeploy Vision-Language Module SSRF Vulnerability
 slug: 2024-01-lmdeploy-ssrf
 description: A server-side request forgery (SSRF) vulnerability exists in LMDeploy's vision-language module, allowing attackers to access cloud metadata services and internal networks by exploiting the lack of URL validation in the `load_image()` function.
 date: "2024-01-02T12:00:00Z"
+lastmod: "2026-12-21T09:16:48Z"
 type: advisory
 types:
   - advisory
 severities:
   - high
+exploitation_evidence:
+  status: unknown
 tags:
   - lmdeploy
   - ssrf
   - vulnerability
-vendors:
-  - LMDeploy
-products:
-  - LMDeploy
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -25,6 +39,7 @@ cves:
   - id: CVE-2026-33626
     cvss: 7.5
     epss: 0.4525
+    kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-6w67-hwm5-92mq
 iocs:
@@ -64,7 +79,18 @@ rules:
       - network_connection
       - linux
 rules_count: 2
+updates:
+  - at: "2026-12-21T09:01:19Z"
+    level: L1
+    summary: 'Source chronology corrected: the cited LMDeploy advisory was published on 2026-04-18. The inherited 2024 date is retained for immutable feed history and is not the cited advisory''s publication date.'
+    sources:
+      - editorial-review
+    source_urls:
+      - https://github.com/InternLM/lmdeploy/security/advisories/GHSA-6w67-hwm5-92mq
+      - https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/33xxx/CVE-2026-33626.json
 ---
+
+## Overview
 
 A Server-Side Request Forgery (SSRF) vulnerability has been identified in the vision-language module of LMDeploy, affecting versions prior to 0.12.3. Specifically, the `load_image()` function in `lmdeploy/vl/utils.py` lacks proper validation of URLs before fetching images. This allows an attacker to craft malicious requests containing URLs pointing to internal resources, cloud metadata endpoints (like AWS's 169.254.169.254), or other sensitive internal network locations. The server, which binds to `0.0.0.0` by default and has API keys disabled, becomes an unwitting proxy, enabling the attacker to potentially steal cloud credentials or access internal services that are not exposed to the internet. This issue was tested against the main branch as of February 4, 2026. Orca Security discovered and reported this vulnerability, designated as CVE-2026-33626.
 
