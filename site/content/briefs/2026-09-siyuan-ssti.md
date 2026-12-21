@@ -1,44 +1,63 @@
 ---
+brief_id: brief-2026-09-siyuan-ssti
+event_id: brief-2026-09-siyuan-ssti
+revision: 2
+activity_at: "2026-12-21T19:45:17Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T19:45:17Z"
+    checksum: sha256:cd11f8e3618e7a1a697ea0da1d89c61eb5993bc7d4b76d2e603d2fd1a366fc4d
+    summary: Updated content, lastmod, references, source_assessment, tags, ttps
+    changed_fields:
+      - content
+      - lastmod
+      - references
+      - source_assessment
+      - tags
+      - ttps
 title: Second-Order SSTI in SiYuan via Attribute-View Template Columns
 slug: 2026-09-siyuan-ssti
 description: SiYuan kernel is vulnerable to a second-order SSTI via the queryBlocks template function, allowing attackers to achieve arbitrary SQL execution upon rendering imported malicious content.
 date: "2026-09-04T00:04:41Z"
+lastmod: "2026-12-21T19:44:48Z"
 type: advisory
 types:
   - advisory
 severities:
   - high
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: A
+  credibility: "1"
+  rating: A1
+  likelihood: likely
+qa_status:
+  verdict: pass
+  validation_status: Source documentation provides clear technical details and CVE mapping.
 cpes:
   - cpe:2.3:a:siyuan_note:siyuan:*:*:*:*:*:*:*:*
 tags:
   - vulnerability
   - ssti
   - sql-injection
-  - rce
 vendors:
   - SiYuan
 products:
-  - kernel (< 0.0.0-20260723035036-0a176345e02a)
-mitre_ttps:
-  - tactic_id: TA0002
-    tactic_name: Execution
-    technique_id: T1059
-    technique_name: Command and Scripting Interpreter
-    evidence: An attacker-controlled template argument becomes arbitrary SQL... runs the embedded SQL on any kernel that imports and renders it.
-    confidence_band: high
-  - tactic_id: TA0001
-    tactic_name: Initial Access
-    technique_id: T1190
-    technique_name: Exploit Public-Facing Application
-    evidence: 'Delivered second-order: a shared/imported document or AV package carrying such a column runs the embedded SQL.'
-    confidence_band: high
+  - kernel
+product_versions:
+  - product: kernel
+    range: < 0.0.0-20260723035036-0a176345e02a
 cves:
   - id: CVE-2026-72807
     cvss: 8
     epss: 0.00199
+    kev_status: unknown
 references:
   - https://github.com/advisories/GHSA-x67c-8pwr-m8g3
   - https://nvd.nist.gov/vuln/detail/CVE-2026-72807
+  - https://www.cve.org/CVERecord?id=CVE-2026-72807
+  - https://github.com/siyuan-note/siyuan/security/advisories/GHSA-x67c-8pwr-m8g3
 action_plan:
   priority: elevated
   owners:
@@ -56,6 +75,8 @@ action_plan:
       addresses: CVE-2026-72807
       evidence: 'Affected Packages: go/github.com/siyuan-note/siyuan/kernel (vulnerable: < 0.0.0-20260723035036-0a176345e02a)'
 ---
+
+## Overview
 
 SiYuan note-taking software is susceptible to a second-order Server-Side Template Injection (SSTI) vulnerability, tracked as CVE-2026-72807. The vulnerability exists within Attribute-View (AV) template columns, which are live-evaluated during rendering. The `queryBlocks` template function, intended for database interaction, fails to use parameterized queries, instead performing raw string substitution into SQL statements. 
 
@@ -77,7 +98,4 @@ Successful exploitation leads to unauthorized access to the victim's local SiYua
 
 ## Recommendation
 
-1. Upgrade the SiYuan kernel to version 0.0.0-20260723035036-0a176345e02a or later to resolve CVE-2026-72807.
-2. Implement strict input validation and sanitization for all imported document content and AV templates.
-3. Replace raw string substitution in the `queryBlocks` function with proper parameterized query bindings.
-4. Review and restrict the set of template functions available within Attribute-View columns to prevent access to dangerous primitives.
+Upgrade the SiYuan application to version 3.7.4 or later. For consumers building the separate Go kernel module, the vendor GHSA identifies pseudo-version 0.0.0-20260723035036-0a176345e02a as the fixed package boundary; application and module versions are different version schemes. Verify the deployed application or built module includes the applicable fix before importing untrusted documents or Attribute-View packages.
