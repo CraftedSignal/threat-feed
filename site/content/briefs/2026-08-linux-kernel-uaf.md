@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-08-linux-kernel-uaf
+event_id: brief-2026-08-linux-kernel-uaf
+revision: 2
+activity_at: "2026-08-03T14:08:00Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:85f38f69297f36a43e6edecd32cd733ec2f9fde03e49f58a521ab1832e89b1cd
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Linux Kernel posix-cpu-timers Use-After-Free Vulnerability
 slug: 2026-08-linux-kernel-uaf
 description: A use-after-free vulnerability in the Linux kernel posix-cpu-timers subsystem, identified as CVE-2026-64560, allows attackers to trigger kernel memory corruption via a race condition during non-leader thread exec() calls.
@@ -9,6 +24,15 @@ types:
   - advisory
 severities:
   - high
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: B
+  credibility: "2"
+  rating: B2
+  likelihood: likely
+qa_status:
+  verdict: pass
 tags:
   - vulnerability
   - linux-kernel
@@ -17,8 +41,8 @@ tags:
 vendors:
   - Linux Foundation
 products:
-  - Linux Kernel
   - Android
+  - Linux Kernel
 affected_os:
   - Linux
   - Android
@@ -32,8 +56,8 @@ mitre_ttps:
 cves:
   - id: CVE-2026-64560
     cvss: 7.8
-    epss: 0.0012
-  - id: CVE-2026-64560
+    epss: 0.0066
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-64560
   - https://github.com/torvalds/linux/commit/920f893f735e92ba3a1cd9256899a186b161928d
@@ -79,6 +103,8 @@ updates:
     source_urls:
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-64560
 ---
+
+## Overview
 
 CVE-2026-64560 is a high-severity use-after-free (UAF) and race condition vulnerability within the Linux kernel's posix-cpu-timers subsystem. Introduced in kernel version 5.7, the flaw affects processes where a non-leader thread initiates an execve() system call, triggering a race condition between thread leader transition and timer deletion. Specifically, the function posix_cpu_timer_del() can incorrectly return early if it observes a null sighand pointer during a process transition, leaving a dangling reference to a k_itimer object within the process timer queue.
 

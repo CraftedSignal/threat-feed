@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-10-apache-http-server-vulnerabilities
 event_id: brief-2026-12-10-apache-http-server-vulnerabilities
-revision: 3
+revision: 4
 activity_at: "2026-12-17T03:02:14Z"
 revision_history:
   - revision: 2
@@ -28,6 +28,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 4
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:09afcc663ac3aef6c18cd0376df5d7eb85d361c2b5bfe0f03131fbe814586a66
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Apache HTTP Server: Multiple vulnerabilities'
 slug: 2026-12-apache-http-server-vulnerabilities
 description: The Apache HTTP Server is affected by multiple vulnerabilities that may allow a remote attacker to bypass security measures, manipulate or delete files, cause a denial-of-service, or execute arbitrary code.
@@ -67,7 +77,7 @@ cve_verification:
 cves:
   - id: CVE-2024-38474
     cvss: 9.8
-    epss: 0.02456
+    epss: 0.04449
     kev: true
     kev_status: "true"
 references:

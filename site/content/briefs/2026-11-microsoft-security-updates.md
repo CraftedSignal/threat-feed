@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-microsoft-security-updates
 event_id: brief-2026-11-microsoft-security-updates
-revision: 6
+revision: 7
 activity_at: "2026-12-03T18:49:46Z"
 revision_history:
   - revision: 2
@@ -90,6 +90,16 @@ revision_history:
       - lastmod
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-111306
+  - revision: 7
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:1be731fedd2eebde208d8ad48a5652aef63130c4e61c8f1518a89084c05e1cc6
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Microsoft Security Updates - November 2026
 slug: 2026-11-microsoft-security-updates
 description: Historical index of CVE records grouped under Microsoft security updates for November 2026. Consult each record and the vendor for current applicability.
@@ -4470,6 +4480,7 @@ cve_verification:
     checked_at: 2026-11-21T20:03:09.505392781Z
 cves:
   - id: CVE-2026-109469
+    epss: 0.01221
     kev_status: "false"
   - id: CVE-2026-109454
     product: Office SharePoint
@@ -4510,12 +4521,15 @@ cves:
   - id: CVE-2026-108447
     kev_status: "false"
   - id: CVE-2026-88236
+    epss: 0.01054
     kev_status: "false"
   - id: CVE-2026-109472
+    epss: 0.0159
     kev_status: "false"
   - id: CVE-2026-109460
     kev_status: "false"
   - id: CVE-2026-105512
+    epss: 0.0133
     kev_status: "false"
   - id: CVE-2026-95896
     kev_status: "false"
@@ -4540,16 +4554,19 @@ cves:
   - id: CVE-2026-96157
     kev_status: "false"
   - id: CVE-2026-112807
+    epss: 0.01231
     kev_status: "false"
   - id: CVE-2026-85839
     kev_status: "false"
   - id: CVE-2026-69901
     kev_status: "false"
   - id: CVE-2026-95882
+    epss: 0.01105
     kev_status: "false"
   - id: CVE-2026-112974
     kev_status: "false"
   - id: CVE-2026-109464
+    epss: 0.0192
     kev_status: "false"
   - id: CVE-2026-112985
     kev_status: "false"
@@ -4568,6 +4585,7 @@ cves:
   - id: CVE-2026-112754
     kev_status: "false"
   - id: CVE-2026-109499
+    epss: 0.01034
     kev_status: "false"
   - id: CVE-2026-112724
     kev_status: "false"
@@ -4582,6 +4600,7 @@ cves:
   - id: CVE-2026-110045
     kev_status: "false"
   - id: CVE-2026-111309
+    epss: 0.01081
     kev_status: "false"
   - id: CVE-2026-122194
     kev_status: "false"
@@ -4611,6 +4630,7 @@ cves:
   - id: CVE-2026-119987
     kev_status: "false"
   - id: CVE-2026-111292
+    epss: 0.01045
     kev_status: "false"
   - id: CVE-2026-110049
     kev_status: "false"
@@ -4619,6 +4639,7 @@ cves:
   - id: CVE-2026-111306
     kev_status: "false"
   - id: CVE-2026-120789
+    epss: 0.01044
     kev_status: "false"
   - id: CVE-2026-123383
     kev_status: "false"
@@ -4627,16 +4648,19 @@ cves:
   - id: CVE-2026-108469
     kev_status: "false"
   - id: CVE-2026-110043
+    epss: 0.01104
     kev_status: "false"
   - id: CVE-2026-110064
     kev_status: "false"
   - id: CVE-2026-112714
     kev_status: "false"
   - id: CVE-2026-118149
+    epss: 0.01119
     kev_status: "false"
   - id: CVE-2026-123376
     kev_status: "false"
   - id: CVE-2026-111285
+    epss: 0.01057
     kev_status: "false"
   - id: CVE-2026-112715
     kev_status: "false"
@@ -4661,18 +4685,21 @@ cves:
   - id: CVE-2026-120785
     kev_status: "false"
   - id: CVE-2026-110067
+    epss: 0.01079
     kev_status: "false"
   - id: CVE-2026-111305
     kev_status: "false"
   - id: CVE-2026-112729
     kev_status: "false"
   - id: CVE-2026-118207
+    epss: 0.01176
     kev_status: "false"
   - id: CVE-2026-123378
     kev_status: "false"
   - id: CVE-2026-112720
     kev_status: "false"
   - id: CVE-2026-124179
+    epss: 0.01045
     kev_status: "false"
   - id: CVE-2026-111296
     kev_status: "false"
@@ -4683,6 +4710,7 @@ cves:
   - id: CVE-2026-111298
     kev_status: "false"
   - id: CVE-2026-110047
+    epss: 0.01079
     kev_status: "false"
   - id: CVE-2026-111287
     kev_status: "false"
@@ -4723,12 +4751,14 @@ cves:
   - id: CVE-2026-119816
     kev_status: "false"
   - id: CVE-2026-110066
+    epss: 0.01045
     kev_status: "false"
   - id: CVE-2026-112738
     kev_status: "false"
   - id: CVE-2026-109498
     kev_status: "false"
   - id: CVE-2026-110068
+    epss: 0.01081
     kev_status: "false"
   - id: CVE-2026-112721
     kev_status: "false"
@@ -4737,10 +4767,12 @@ cves:
   - id: CVE-2026-124185
     kev_status: "false"
   - id: CVE-2026-96067
+    epss: 0.01014
     kev_status: "false"
   - id: CVE-2026-110058
     kev_status: "false"
   - id: CVE-2026-116928
+    epss: 0.08959
     kev_status: "false"
   - id: CVE-2026-119943
     kev_status: "false"
@@ -4753,6 +4785,7 @@ cves:
   - id: CVE-2026-112731
     kev_status: "false"
   - id: CVE-2026-120786
+    epss: 0.01057
     kev_status: "false"
   - id: CVE-2026-121674
     cvss: 6.1
@@ -4801,6 +4834,7 @@ cves:
   - id: CVE-2026-109500
     kev_status: "false"
   - id: CVE-2026-120000
+    epss: 0.01395
     kev_status: "false"
   - id: CVE-2026-118707
     kev_status: "false"
@@ -4885,6 +4919,7 @@ cves:
   - id: CVE-2026-105513
     kev_status: "false"
   - id: CVE-2026-105515
+    epss: 0.01055
     kev_status: "false"
   - id: CVE-2026-105518
     kev_status: "false"
@@ -4955,6 +4990,7 @@ cves:
   - id: CVE-2026-105560
     kev_status: "false"
   - id: CVE-2026-105561
+    epss: 0.01055
     kev_status: "false"
   - id: CVE-2026-105562
     kev_status: "false"
@@ -4995,6 +5031,7 @@ cves:
   - id: CVE-2026-105734
     kev_status: "false"
   - id: CVE-2026-108401
+    epss: 0.01056
     kev_status: "false"
   - id: CVE-2026-108402
     kev_status: "false"
@@ -5029,8 +5066,10 @@ cves:
   - id: CVE-2026-108416
     kev_status: "false"
   - id: CVE-2026-108417
+    epss: 0.01011
     kev_status: "false"
   - id: CVE-2026-108418
+    epss: 0.01011
     kev_status: "false"
   - id: CVE-2026-108419
     kev_status: "false"
@@ -5049,6 +5088,7 @@ cves:
   - id: CVE-2026-109462
     kev_status: "false"
   - id: CVE-2026-109463
+    epss: 0.01115
     kev_status: "false"
   - id: CVE-2026-109467
     kev_status: "false"
@@ -5057,10 +5097,12 @@ cves:
     epss: 0.0027
     kev_status: "false"
   - id: CVE-2026-109475
+    epss: 0.01279
     kev_status: "false"
   - id: CVE-2026-109476
     kev_status: "false"
   - id: CVE-2026-109478
+    epss: 0.01279
     kev_status: "false"
   - id: CVE-2026-109481
     kev_status: "false"
@@ -5073,10 +5115,12 @@ cves:
   - id: CVE-2026-109505
     kev_status: "false"
   - id: CVE-2026-110044
+    epss: 0.0159
     kev_status: "false"
   - id: CVE-2026-110048
     kev_status: "false"
   - id: CVE-2026-110051
+    epss: 0.01045
     kev_status: "false"
   - id: CVE-2026-110055
     kev_status: "false"
@@ -5085,6 +5129,7 @@ cves:
   - id: CVE-2026-110065
     kev_status: "false"
   - id: CVE-2026-111289
+    epss: 0.01057
     kev_status: "false"
   - id: CVE-2026-111290
     kev_status: "false"
@@ -5157,6 +5202,7 @@ cves:
   - id: CVE-2026-112761
     kev_status: "false"
   - id: CVE-2026-112762
+    epss: 0.01064
     kev_status: "false"
   - id: CVE-2026-112763
     kev_status: "false"
@@ -5179,6 +5225,7 @@ cves:
   - id: CVE-2026-112794
     kev_status: "false"
   - id: CVE-2026-112795
+    epss: 0.01289
     kev_status: "false"
   - id: CVE-2026-112796
     kev_status: "false"
@@ -5203,6 +5250,7 @@ cves:
   - id: CVE-2026-112806
     kev_status: "false"
   - id: CVE-2026-112808
+    epss: 0.01127
     kev_status: "false"
   - id: CVE-2026-112809
     kev_status: "false"
@@ -5221,8 +5269,10 @@ cves:
   - id: CVE-2026-112965
     kev_status: "false"
   - id: CVE-2026-112966
+    epss: 0.01101
     kev_status: "false"
   - id: CVE-2026-112967
+    epss: 0.01369
     kev_status: "false"
   - id: CVE-2026-112968
     kev_status: "false"
@@ -5323,6 +5373,7 @@ cves:
   - id: CVE-2026-113817
     kev_status: "false"
   - id: CVE-2026-113818
+    epss: 0.01286
     kev_status: "false"
   - id: CVE-2026-113819
     kev_status: "false"
@@ -5335,6 +5386,7 @@ cves:
   - id: CVE-2026-113822
     kev_status: "false"
   - id: CVE-2026-113823
+    epss: 0.01312
     kev_status: "false"
   - id: CVE-2026-113825
     kev_status: "false"
@@ -5369,16 +5421,20 @@ cves:
   - id: CVE-2026-114146
     kev_status: "false"
   - id: CVE-2026-114147
+    epss: 0.013
     kev_status: "false"
   - id: CVE-2026-114149
+    epss: 0.01279
     kev_status: "false"
   - id: CVE-2026-114150
     kev_status: "false"
   - id: CVE-2026-114151
+    epss: 0.01492
     kev_status: "false"
   - id: CVE-2026-114152
     kev_status: "false"
   - id: CVE-2026-114154
+    epss: 0.013
     kev_status: "false"
   - id: CVE-2026-114155
     kev_status: "false"
@@ -5391,6 +5447,7 @@ cves:
   - id: CVE-2026-114159
     kev_status: "false"
   - id: CVE-2026-114160
+    epss: 0.01146
     kev_status: "false"
   - id: CVE-2026-114161
     cvss: 7.8
@@ -5403,12 +5460,14 @@ cves:
   - id: CVE-2026-114170
     kev_status: "false"
   - id: CVE-2026-114171
+    epss: 0.00837
     kev_status: "false"
   - id: CVE-2026-116697
     kev_status: "false"
   - id: CVE-2026-116698
     kev_status: "false"
   - id: CVE-2026-116699
+    epss: 0.01024
     kev_status: "false"
   - id: CVE-2026-116700
     kev_status: "false"
@@ -5419,6 +5478,7 @@ cves:
   - id: CVE-2026-116710
     kev_status: "false"
   - id: CVE-2026-116714
+    epss: 0.00343
     kev_status: "false"
   - id: CVE-2026-116717
     kev_status: "false"
@@ -5431,6 +5491,7 @@ cves:
   - id: CVE-2026-116923
     kev_status: "false"
   - id: CVE-2026-116926
+    epss: 0.01138
     kev_status: "false"
   - id: CVE-2026-116929
     kev_status: "false"
@@ -5439,6 +5500,7 @@ cves:
   - id: CVE-2026-116931
     kev_status: "false"
   - id: CVE-2026-116932
+    epss: 0.01078
     kev_status: "false"
   - id: CVE-2026-116933
     cvss: 7.2
@@ -5449,6 +5511,7 @@ cves:
   - id: CVE-2026-116935
     kev_status: "false"
   - id: CVE-2026-116936
+    epss: 0.01056
     kev_status: "false"
   - id: CVE-2026-116937
     kev_status: "false"
@@ -5467,8 +5530,10 @@ cves:
   - id: CVE-2026-116944
     kev_status: "false"
   - id: CVE-2026-116945
+    epss: 0.01177
     kev_status: "false"
   - id: CVE-2026-116946
+    epss: 0.01036
     kev_status: "false"
   - id: CVE-2026-116947
     kev_status: "false"
@@ -5485,8 +5550,10 @@ cves:
   - id: CVE-2026-118108
     kev_status: "false"
   - id: CVE-2026-118109
+    epss: 0.01118
     kev_status: "false"
   - id: CVE-2026-118110
+    epss: 0.01118
     kev_status: "false"
   - id: CVE-2026-118111
     kev_status: "false"
@@ -5535,14 +5602,19 @@ cves:
   - id: CVE-2026-118145
     kev_status: "false"
   - id: CVE-2026-118146
+    epss: 0.01023
     kev_status: "false"
   - id: CVE-2026-118148
+    epss: 0.01001
     kev_status: "false"
   - id: CVE-2026-118151
+    epss: 0.01057
     kev_status: "false"
   - id: CVE-2026-118153
+    epss: 0.01272
     kev_status: "false"
   - id: CVE-2026-118154
+    epss: 0.01036
     kev_status: "false"
   - id: CVE-2026-118157
     kev_status: "false"
@@ -5597,12 +5669,14 @@ cves:
   - id: CVE-2026-118288
     kev_status: "false"
   - id: CVE-2026-118292
+    epss: 0.01079
     kev_status: "false"
   - id: CVE-2026-118294
     kev_status: "false"
   - id: CVE-2026-118295
     kev_status: "false"
   - id: CVE-2026-118296
+    epss: 0.01079
     kev_status: "false"
   - id: CVE-2026-118297
     kev_status: "false"
@@ -5617,8 +5691,10 @@ cves:
   - id: CVE-2026-118700
     kev_status: "false"
   - id: CVE-2026-118701
+    epss: 0.01079
     kev_status: "false"
   - id: CVE-2026-118702
+    epss: 0.01079
     kev_status: "false"
   - id: CVE-2026-118703
     kev_status: "false"
@@ -5635,10 +5711,12 @@ cves:
   - id: CVE-2026-118710
     kev_status: "false"
   - id: CVE-2026-118711
+    epss: 0.01057
     kev_status: "false"
   - id: CVE-2026-118712
     kev_status: "false"
   - id: CVE-2026-118713
+    epss: 0.01079
     kev_status: "false"
   - id: CVE-2026-118715
     kev_status: "false"
@@ -5661,12 +5739,14 @@ cves:
   - id: CVE-2026-118726
     kev_status: "false"
   - id: CVE-2026-118727
+    epss: 0.01045
     kev_status: "false"
   - id: CVE-2026-118728
     kev_status: "false"
   - id: CVE-2026-118729
     kev_status: "false"
   - id: CVE-2026-118730
+    epss: 0.01079
     kev_status: "false"
   - id: CVE-2026-118731
     kev_status: "false"
@@ -5691,12 +5771,16 @@ cves:
   - id: CVE-2026-118746
     kev_status: "false"
   - id: CVE-2026-118747
+    epss: 0.013
     kev_status: "false"
   - id: CVE-2026-118748
+    epss: 0.01076
     kev_status: "false"
   - id: CVE-2026-118749
+    epss: 0.01076
     kev_status: "false"
   - id: CVE-2026-118750
+    epss: 0.01076
     kev_status: "false"
   - id: CVE-2026-119382
     kev_status: "false"
@@ -5755,6 +5839,7 @@ cves:
   - id: CVE-2026-119823
     kev_status: "false"
   - id: CVE-2026-119824
+    epss: 0.01047
     kev_status: "false"
   - id: CVE-2026-119825
     kev_status: "false"
@@ -5859,12 +5944,14 @@ cves:
   - id: CVE-2026-119886
     kev_status: "false"
   - id: CVE-2026-119887
+    epss: 0.01045
     kev_status: "false"
   - id: CVE-2026-119888
     kev_status: "false"
   - id: CVE-2026-119889
     kev_status: "false"
   - id: CVE-2026-119890
+    epss: 0.01034
     kev_status: "false"
   - id: CVE-2026-119892
     kev_status: "false"
@@ -5889,6 +5976,7 @@ cves:
   - id: CVE-2026-119904
     kev_status: "false"
   - id: CVE-2026-119905
+    epss: 0.01115
     kev_status: "false"
   - id: CVE-2026-119906
     kev_status: "false"
@@ -5925,6 +6013,7 @@ cves:
   - id: CVE-2026-119931
     kev_status: "false"
   - id: CVE-2026-119932
+    epss: 0.0136
     kev_status: "false"
   - id: CVE-2026-119933
     kev_status: "false"
@@ -5939,6 +6028,7 @@ cves:
   - id: CVE-2026-119939
     kev_status: "false"
   - id: CVE-2026-119940
+    epss: 0.01068
     kev_status: "false"
   - id: CVE-2026-119941
     cvss: 7.8
@@ -5971,6 +6061,7 @@ cves:
   - id: CVE-2026-119957
     kev_status: "false"
   - id: CVE-2026-119958
+    epss: 0.01583
     kev_status: "false"
   - id: CVE-2026-119959
     kev_status: "false"
@@ -6001,6 +6092,7 @@ cves:
   - id: CVE-2026-119974
     kev_status: "false"
   - id: CVE-2026-119975
+    epss: 0.01
     kev_status: "false"
   - id: CVE-2026-119976
     kev_status: "false"
@@ -6011,6 +6103,7 @@ cves:
   - id: CVE-2026-119982
     kev_status: "false"
   - id: CVE-2026-119983
+    epss: 0.00881
     kev_status: "false"
   - id: CVE-2026-119985
     kev_status: "false"
@@ -6019,6 +6112,7 @@ cves:
   - id: CVE-2026-119989
     kev_status: "false"
   - id: CVE-2026-119990
+    epss: 0.01254
     kev_status: "false"
   - id: CVE-2026-119992
     kev_status: "false"
@@ -6047,14 +6141,17 @@ cves:
   - id: CVE-2026-120780
     kev_status: "false"
   - id: CVE-2026-120782
+    epss: 0.00551
     kev_status: "false"
   - id: CVE-2026-120783
     kev_status: "false"
   - id: CVE-2026-120788
+    epss: 0.01079
     kev_status: "false"
   - id: CVE-2026-120792
     kev_status: "false"
   - id: CVE-2026-120796
+    epss: 0.01169
     kev_status: "false"
   - id: CVE-2026-121660
     kev_status: "false"
@@ -6157,6 +6254,7 @@ cves:
   - id: CVE-2026-123389
     kev_status: "false"
   - id: CVE-2026-123390
+    epss: 0.0192
     kev_status: "false"
   - id: CVE-2026-123394
     kev_status: "false"
@@ -6179,6 +6277,7 @@ cves:
   - id: CVE-2026-124226
     kev_status: "false"
   - id: CVE-2026-124229
+    epss: 0.02116
     kev_status: "false"
   - id: CVE-2026-125134
     kev_status: "false"
@@ -6191,6 +6290,7 @@ cves:
   - id: CVE-2026-62903
     kev_status: "false"
   - id: CVE-2026-66801
+    epss: 0.01127
     kev_status: "false"
   - id: CVE-2026-66813
     kev_status: "false"
@@ -6201,8 +6301,10 @@ cves:
   - id: CVE-2026-67375
     kev_status: "false"
   - id: CVE-2026-67382
+    epss: 0.01126
     kev_status: "false"
   - id: CVE-2026-67387
+    epss: 0.01034
     kev_status: "false"
   - id: CVE-2026-67391
     kev_status: "false"
@@ -6213,6 +6315,7 @@ cves:
   - id: CVE-2026-67646
     kev_status: "false"
   - id: CVE-2026-68783
+    epss: 0.01078
     kev_status: "false"
   - id: CVE-2026-69327
     kev_status: "false"
@@ -6221,6 +6324,7 @@ cves:
   - id: CVE-2026-70003
     kev_status: "false"
   - id: CVE-2026-70094
+    epss: 0.00779
     kev_status: "false"
   - id: CVE-2026-70182
     cvss: 7.8
@@ -6229,6 +6333,7 @@ cves:
   - id: CVE-2026-70231
     kev_status: "false"
   - id: CVE-2026-70240
+    epss: 0.01054
     kev_status: "false"
   - id: CVE-2026-72998
     kev_status: "false"
@@ -6247,6 +6352,7 @@ cves:
   - id: CVE-2026-85801
     kev_status: "false"
   - id: CVE-2026-85844
+    epss: 0.01084
     kev_status: "false"
   - id: CVE-2026-85862
     kev_status: "false"
@@ -6275,6 +6381,7 @@ cves:
   - id: CVE-2026-88217
     kev_status: "false"
   - id: CVE-2026-88218
+    epss: 0.01172
     kev_status: "false"
   - id: CVE-2026-88220
     kev_status: "false"
@@ -6313,6 +6420,7 @@ cves:
   - id: CVE-2026-88242
     kev_status: "false"
   - id: CVE-2026-88243
+    epss: 0.01217
     kev_status: "false"
   - id: CVE-2026-88244
     kev_status: "false"
@@ -6495,6 +6603,7 @@ cves:
   - id: CVE-2026-96016
     kev_status: "false"
   - id: CVE-2026-96017
+    epss: 0.01218
     kev_status: "false"
   - id: CVE-2026-96018
     kev_status: "false"
@@ -6575,10 +6684,12 @@ cves:
   - id: CVE-2026-96076
     kev_status: "false"
   - id: CVE-2026-96077
+    epss: 0.01549
     kev_status: "false"
   - id: CVE-2026-96081
     kev_status: "false"
   - id: CVE-2026-96082
+    epss: 0.01021
     kev_status: "false"
   - id: CVE-2026-96084
     kev_status: "false"
@@ -6625,6 +6736,7 @@ cves:
   - id: CVE-2026-96133
     kev_status: "false"
   - id: CVE-2026-96134
+    epss: 0.01055
     kev_status: "false"
   - id: CVE-2026-96137
     kev_status: "false"
@@ -6659,6 +6771,7 @@ cves:
   - id: CVE-2026-96175
     kev_status: "false"
   - id: CVE-2026-96176
+    epss: 0.01055
     kev_status: "false"
   - id: CVE-2026-96177
     kev_status: "false"
@@ -6703,6 +6816,7 @@ cves:
   - id: CVE-2026-96985
     kev_status: "false"
   - id: CVE-2026-96986
+    epss: 0.01066
     kev_status: "false"
   - id: CVE-2026-96987
     kev_status: "false"

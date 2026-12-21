@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-12-08-malcolm-vulnerabilities
 event_id: brief-2026-12-08-malcolm-vulnerabilities
-revision: 1
+revision: 2
 activity_at: "2026-12-08T17:51:26Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:b57d09701fde3525e066b44ff3b25a0345f64701e2a4f6c319bdb282437224fb
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Malcolm: Multiple security vulnerabilities'
 slug: 2026-12-malcolm-vulnerabilities
 description: CISA has released an advisory for multiple vulnerabilities in the Malcolm network traffic analysis tool that could allow attackers to perform unauthorized actions or gain elevated privileges.
@@ -43,6 +54,7 @@ cves:
   - id: CVE-2026-140180
     kev_status: "false"
   - id: CVE-2026-140264
+    epss: 0.01277
     kev_status: "false"
 references:
   - https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-04-16-microsoft-patch-tuesday
 event_id: brief-2026-04-16-microsoft-patch-tuesday
-revision: 2
+revision: 3
 activity_at: "2026-11-20T01:37:27Z"
 revision_history:
   - revision: 2
@@ -18,6 +18,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:a261f09b757b602b12e884a389bfc86f7625bd91c14daa23e0e6df8e00d94c63
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Microsoft April 2026 Patch Tuesday Addresses 163 Vulnerabilities
 slug: 2026-04-microsoft-patch-tuesday
 description: Microsoft's April 2026 Patch Tuesday addresses 163 vulnerabilities, including 8 critical ones, ranging from Tampering to Remote Code Execution and Privilege Escalation, affecting various Microsoft products; it is recommended to apply patches immediately.
@@ -64,13 +74,16 @@ mitre_ttps:
 cves:
   - id: CVE-2026-33826
     cvss: 8
-    kev_status: unknown
+    epss: 0.00587
+    kev_status: "false"
   - id: CVE-2026-33825
     cvss: 7.8
+    epss: 0.06866
     kev: true
     kev_status: "true"
   - id: CVE-2026-33824
     cvss: 9.8
+    epss: 0.77377
     kev: true
     kev_status: "true"
   - id: CVE-2026-33827

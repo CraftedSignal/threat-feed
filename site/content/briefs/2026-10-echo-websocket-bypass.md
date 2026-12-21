@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-23-echo-websocket-bypass
 event_id: brief-2026-10-23-echo-websocket-bypass
-revision: 3
+revision: 4
 activity_at: "2026-10-29T06:15:43Z"
 revision_history:
   - revision: 2
@@ -36,6 +36,16 @@ revision_history:
       - updates
     source_urls:
       - https://github.com/advisories/GHSA-375p-5qhx-8wq4
+  - revision: 4
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:6c1d11376e0e2ed3e2d49ea9df0c4df07a3ea8facbe5b5f497a4f3e3daec4a2e
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Labstack Echo: Proxy middleware WebSocket upgrade bypass'
 slug: 2026-10-echo-websocket-bypass
 description: The Labstack Echo web framework Proxy middleware incorrectly establishes a raw tunnel for WebSocket upgrades before validating upstream responses, allowing subsequent HTTP requests to bypass route-level authentication and authorization.
@@ -70,10 +80,10 @@ tags:
 vendors:
   - Labstack
 products:
-  - Echo (v4 < 4.16.1)
-  - Echo (v5 < 5.4.1)
-  - Echo (v5 < 5.4.0)
   - Echo (v4 < 4.16.0)
+  - Echo (v4 < 4.16.1)
+  - Echo (v5 < 5.4.0)
+  - Echo (v5 < 5.4.1)
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -83,13 +93,14 @@ mitre_ttps:
     confidence_band: high
 cves:
   - id: CVE-2026-118264
+    epss: 0.00448
     kev_status: "false"
   - id: CVE-2026-118650
     cvss: 7.5
     kev_status: "false"
   - id: CVE-2026-55677
     cvss: 7.5
-    epss: 0.00519
+    epss: 0.00669
     kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-cxf3-9h37-7rr8
@@ -164,6 +175,7 @@ updates:
       - https://github.com/advisories/GHSA-375p-5qhx-8wq4
 ---
 
+## Overview
 The Proxy middleware in Labstack Echo (v4 and v5) fails to validate if an upstream server successfully upgrades to a WebSocket connection. When an upstream server rejects a WebSocket upgrade request but keeps the underlying TCP connection open, Echo incorrectly maintains a raw tunnel. This state causes subsequent HTTP requests on that same connection to be forwarded directly to the upstream service, bypassing any Echo-level router logic or middleware (e.g., authentication, authorization).
 
 ## Attack Chain

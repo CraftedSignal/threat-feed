@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-sap-critical-patches
 event_id: brief-2026-10-sap-critical-patches
-revision: 2
+revision: 3
 activity_at: "2026-12-21T20:17:57Z"
 revision_history:
   - revision: 2
@@ -18,6 +18,16 @@ revision_history:
       - priority_signals
       - references
       - ttps
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:a96dc9a284ff89ff3e80c2d8da8d564dd1c155821216cdd790a5c2b1018d62a5
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Critical Vulnerabilities in SAP NetWeaver and S/4HANA
 slug: 2026-10-sap-critical-patches
 description: SAP has released security updates addressing four critical-severity vulnerabilities, including SSRF, code injection, and authorization bypasses, across multiple enterprise platforms.
@@ -59,20 +69,20 @@ mitre_ttps:
 cves:
   - id: CVE-2026-89111
     cvss: 10
-    epss: 0.00274
-    kev_status: unknown
+    epss: 0.00455
+    kev_status: "false"
   - id: CVE-2026-89110
     cvss: 9.9
-    epss: 0.00312
-    kev_status: unknown
+    epss: 0.00401
+    kev_status: "false"
   - id: CVE-2026-89107
     cvss: 9.9
-    epss: 0.00374
-    kev_status: unknown
+    epss: 0.00481
+    kev_status: "false"
   - id: CVE-2026-89108
     cvss: 9.1
-    epss: 0.00301
-    kev_status: unknown
+    epss: 0.00386
+    kev_status: "false"
 references:
   - https://www.securityweek.com/sap-patches-critical-netweaver-s-4hana-vulnerabilities/
   - https://www.cve.org/CVERecord?id=CVE-2026-89111

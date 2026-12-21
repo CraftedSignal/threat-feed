@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-18-oracle-db-vulnerabilities
 event_id: brief-2026-11-18-oracle-db-vulnerabilities
-revision: 2
+revision: 3
 activity_at: "2026-11-19T21:06:27Z"
 revision_history:
   - revision: 2
@@ -17,6 +17,16 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-114822
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:2993919d5722757598a6e67a803bff33f388b44f73e56230768460bcc52f5c6a
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Oracle Database Server: Multiple vulnerabilities'
 slug: 2026-11-oracle-db-vulnerabilities
 description: Multiple vulnerabilities in Oracle Database Server allow remote, anonymous, or authenticated attackers to compromise the confidentiality, integrity, and availability of the database system.
@@ -51,7 +61,7 @@ cve_verification:
 cves:
   - id: CVE-2026-114822
     cvss: 9.9
-    epss: 0.00314
+    epss: 0.00399
     kev_status: "false"
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4612

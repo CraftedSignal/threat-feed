@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2024-01-09-apostrophe-xss
 event_id: brief-2024-01-09-apostrophe-xss
-revision: 2
+revision: 3
 activity_at: "2026-12-21T14:02:40Z"
 revision_history:
   - revision: 2
@@ -23,6 +23,16 @@ revision_history:
     source_urls:
       - https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/35xxx/CVE-2026-35569.json
       - https://github.com/apostrophecms/apostrophe/security/advisories/GHSA-855c-r2vq-c292
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:2257f25abd3ec189231016da14f25b569ff478ccafa1e7d1c6cd0e6993420b5d
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: ApostropheCMS Stored XSS Vulnerability in SEO Fields Leads to Data Exposure
 slug: 2024-01-09-apostrophe-xss
 description: A stored cross-site scripting (XSS) vulnerability exists in SEO-related fields (SEO Title and Meta Description) in ApostropheCMS v4.28.0, allowing injection of arbitrary JavaScript into HTML contexts, performing authenticated API requests, and exfiltrating sensitive data, leading to a compromise of application confidentiality.
@@ -47,8 +57,8 @@ products:
 cves:
   - id: CVE-2026-35569
     cvss: 8.7
-    epss: 0.00032
-    kev_status: unknown
+    epss: 0.00355
+    kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-855c-r2vq-c292
   - https://youtu.be/FZuulua_pa8

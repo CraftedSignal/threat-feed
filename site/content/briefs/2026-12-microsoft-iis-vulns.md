@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-09-microsoft-iis-vulns
 event_id: brief-2026-12-09-microsoft-iis-vulns
-revision: 4
+revision: 5
 activity_at: "2026-12-17T03:02:14Z"
 revision_history:
   - revision: 2
@@ -43,6 +43,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 5
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:a12fa693a58dcd92da11e1bad2851e82a5b32cbc47116b3a65ce1539788ac22a
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Microsoft IIS and .NET Framework: RCE and Information Disclosure (CVE-2026-142748, CVE-2026-145705)'
 slug: 2026-12-microsoft-iis-vulns
 description: Microsoft has addressed a remote code execution vulnerability (NemesIIS) in .NET Framework and an information disclosure flaw (iis2bleed) in HTTP.sys affecting IIS servers, with active in-the-wild exploitation reported for the RCE.
@@ -166,9 +176,11 @@ mitre_ttps:
 cves:
   - id: CVE-2026-142748
     cvss: 9.8
+    epss: 0.9984
     kev: true
     kev_status: "true"
   - id: CVE-2026-145705
+    epss: 0.80786
     kev: true
     kev_status: "true"
 references:

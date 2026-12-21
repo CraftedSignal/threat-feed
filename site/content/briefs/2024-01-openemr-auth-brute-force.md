@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2024-01-03-openemr-auth-brute-force
+event_id: brief-2024-01-03-openemr-auth-brute-force
+revision: 2
+activity_at: "2024-01-03T12:00:00Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:6f0a58b363ba3cbe4ecc5bc14f6c1aeda1addc4607efc03fb6c02c82f6a620a6
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: OpenEMR Authentication Brute Force Vulnerability (CVE-2023-54347)
 slug: 2024-01-openemr-auth-brute-force
 description: OpenEMR version 7.0.1 is vulnerable to an authentication brute force attack where attackers can bypass rate limiting by sending repeated login attempts, leading to potential unauthorized access.
@@ -8,6 +23,8 @@ types:
   - advisory
 severities:
   - medium
+exploitation_evidence:
+  status: unknown
 tags:
   - authentication
   - brute-force
@@ -24,6 +41,8 @@ mitre_ttps:
 cves:
   - id: CVE-2023-54347
     cvss: 7.5
+    epss: 0.01869
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2023-54347
 rules:
@@ -51,6 +70,8 @@ rules:
       - linux
 rules_count: 2
 ---
+
+## Overview
 
 OpenEMR 7.0.1 is susceptible to an authentication brute force vulnerability (CVE-2023-54347) that allows attackers to bypass rate limiting protections. By sending repeated login attempts to the main login endpoint via POST requests, attackers can systematically test username and password combinations without triggering account lockout mechanisms. This vulnerability was reported in October 2023 and poses a significant risk to organizations using OpenEMR for managing sensitive patient data. Successful exploitation could lead to unauthorized access to protected health information (PHI) and other confidential data.
 

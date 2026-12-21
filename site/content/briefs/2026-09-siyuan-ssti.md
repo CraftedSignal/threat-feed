@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-09-siyuan-ssti
 event_id: brief-2026-09-siyuan-ssti
-revision: 2
+revision: 3
 activity_at: "2026-12-21T19:45:17Z"
 revision_history:
   - revision: 2
@@ -15,6 +15,16 @@ revision_history:
       - source_assessment
       - tags
       - ttps
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:cf42357fd209bcb3ce10ad33f494659c7bf46609d94178cbe2f5376b5ae412a7
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Second-Order SSTI in SiYuan via Attribute-View Template Columns
 slug: 2026-09-siyuan-ssti
 description: SiYuan kernel is vulnerable to a second-order SSTI via the queryBlocks template function, allowing attackers to achieve arbitrary SQL execution upon rendering imported malicious content.
@@ -52,7 +62,7 @@ cves:
   - id: CVE-2026-72807
     cvss: 8
     epss: 0.00199
-    kev_status: unknown
+    kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-x67c-8pwr-m8g3
   - https://nvd.nist.gov/vuln/detail/CVE-2026-72807

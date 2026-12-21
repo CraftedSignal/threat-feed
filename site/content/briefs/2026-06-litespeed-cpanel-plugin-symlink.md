@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-06-litespeed-cpanel-plugin-symlink
 event_id: brief-2026-06-litespeed-cpanel-plugin-symlink
-revision: 1
+revision: 2
 activity_at: "2026-06-15T19:07:14Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:3d622b4cf02f88a5554ae5fd299e14aacb1b386ea58a02ae40f43073a757cc96
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: CVE-2026-54420 - LiteSpeed cPanel Plugin Symlink Following Vulnerability
 slug: 2026-06-litespeed-cpanel-plugin-symlink
 description: A critical UNIX symbolic link (Symlink) following vulnerability (CVE-2026-54420) in the LiteSpeed cPanel Plugin allows users with FTP or web shell access on shared CloudLinux/CageFS hosting environments to bypass security controls and potentially gain unauthorized access to sensitive system files.
@@ -44,7 +55,7 @@ affected_os:
 cves:
   - id: CVE-2026-54420
     cvss: 8.5
-    epss: 0.00348
+    epss: 0.01439
     kev: true
     kev_status: "true"
   - id: CVE-2025-46822

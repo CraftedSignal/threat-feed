@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2024-01-29-oauth2-proxy-auth-bypass
+event_id: brief-2024-01-29-oauth2-proxy-auth-bypass
+revision: 2
+activity_at: "2024-01-29T12:00:00Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:160bb3c55f72035ad236b17bc24e7ecf9cff7841045c3e7bdff1e39251ed622d
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: OAuth2 Proxy Authentication Bypass via X-Forwarded-Uri Header Spoofing
 slug: 2024-01-29-oauth2-proxy-auth-bypass
 description: OAuth2 Proxy is vulnerable to an authentication bypass when configured with `--reverse-proxy` and `--skip_auth_routes` or `--skip_auth_regex`; by spoofing the `X-Forwarded-Uri` header, an attacker can bypass authentication and access protected routes without a valid session.
@@ -9,6 +24,8 @@ types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
 cpes:
   - cpe:2.3:a:oauth2_proxy_project:oauth2_proxy:*:*:*:*:*:*:*:*
 tags:
@@ -28,9 +45,11 @@ mitre_ttps:
 cves:
   - id: CVE-2026-40575
     cvss: 9.1
-    epss: 0.00477
+    epss: 0.00548
+    kev_status: "false"
   - id: CVE-2026-76835
     cvss: 9.1
+    kev_status: unknown
 references:
   - https://github.com/advisories/GHSA-7x63-xv5r-3p2x
   - https://nvd.nist.gov/vuln/detail/CVE-2026-76835
@@ -65,6 +84,8 @@ updates:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-76835
 ---
+
+## Overview
 
 OAuth2 Proxy versions before 7.15.2 are susceptible to an authentication bypass vulnerability (CVE-2026-40575) when configured with both the `--reverse-proxy` flag and either `--skip_auth_routes` or `--skip_auth_regex`. This configuration flaw allows an attacker to spoof the `X-Forwarded-Uri` header, tricking OAuth2 Proxy into evaluating authentication and skip-auth rules against an attacker-controlled path rather than the actual request URI. The vulnerability exists because OAuth2 Proxy trusts client-supplied `X-Forwarded-Uri` headers. Version 7.15.2 introduces the `--trusted-proxy-ip` flag to mitigate this issue by allowing administrators to specify trusted reverse proxy IPs. However, upgrading alone is insufficient; the `--trusted-proxy-ip` flag must be configured, and additional mitigation steps are recommended to properly secure deployments.
 

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-18-oracle-siebel-vulnerabilities
 event_id: brief-2026-11-18-oracle-siebel-vulnerabilities
-revision: 2
+revision: 3
 activity_at: "2026-11-19T21:12:35Z"
 revision_history:
   - revision: 2
@@ -18,6 +18,16 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-114976
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:edbf140a429547c8006991e1d416688c8d9f7e325fb91cb8f2fe888d64de86a6
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Oracle Siebel CRM: Multiple Vulnerabilities'
 slug: 2026-11-oracle-siebel-vulnerabilities
 description: The BSI has reported multiple vulnerabilities in Oracle Siebel CRM that allow remote, anonymous, or authenticated attackers to compromise system confidentiality, integrity, and availability.
@@ -53,6 +63,7 @@ cve_verification:
     checked_at: 2026-11-19T21:10:28.480169728Z
 cves:
   - id: CVE-2026-114976
+    epss: 0.00272
     kev_status: "false"
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4629

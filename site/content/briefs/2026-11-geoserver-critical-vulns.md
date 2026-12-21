@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-25-geoserver-critical-vulns
 event_id: brief-2026-11-25-geoserver-critical-vulns
-revision: 3
+revision: 4
 activity_at: "2026-11-27T21:12:10Z"
 revision_history:
   - revision: 2
@@ -26,6 +26,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 4
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:3f4c5eec8f35accc88b13cbff3d5f61ca53323802be0286abe3865c5211f43d8
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: GeoServer Security Advisory (AV26-1207)
 slug: 2026-11-geoserver-critical-vulns
 description: GeoServer versions prior to 2.27.7, 2.28.6, and 3.0.2 are affected by vulnerabilities (CVE-2026-120705 and CVE-2026-129243) currently being exploited in the wild.
@@ -62,9 +72,11 @@ cve_verification:
     checked_at: 2026-11-26T12:52:32.365553535Z
 cves:
   - id: CVE-2026-120705
+    epss: 0.40193
     kev: true
     kev_status: "true"
   - id: CVE-2026-129243
+    epss: 0.39579
     kev: true
     kev_status: "true"
 references:

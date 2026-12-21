@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 116
+revision: 117
 activity_at: "2026-12-21T15:09:42Z"
 revision_history:
   - revision: 2
@@ -1298,6 +1298,16 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153184
+  - revision: 117
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:7a729728b75571768bc941c0cd3c20b135541ec06b90be2ecc88ac1ddd81d93c
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
@@ -2310,7 +2320,7 @@ cves:
   - id: CVE-2026-147870
     product: Chrome (< 159.0.8154.58)
     cvss: 9.6
-    epss: 0.00736
+    epss: 0.00757
     kev_status: "false"
   - id: CVE-2026-147875
     product: Chrome WebView (< 159.0.8154.58)
@@ -2360,6 +2370,7 @@ cves:
   - id: CVE-2026-147913
     product: Chrome (< 159.0.8154.58)
     cvss: 9.6
+    epss: 0.01081
     kev_status: "false"
   - id: CVE-2026-147920
     product: Chrome (< 159.0.8154.58)
@@ -2378,7 +2389,7 @@ cves:
   - id: CVE-2026-147950
     product: Chrome (< 159.0.8154.58)
     cvss: 9.6
-    epss: 0.00845
+    epss: 0.00846
     kev_status: "false"
   - id: CVE-2026-147954
     product: Chrome (< 159.0.8154.58)
@@ -2388,7 +2399,7 @@ cves:
   - id: CVE-2026-147956
     product: Chrome (< 159.0.8154.58)
     cvss: 9.6
-    epss: 0.00828
+    epss: 0.00851
     kev_status: "false"
   - id: CVE-2026-147960
     product: Chrome (< 159.0.8154.58)
@@ -2411,17 +2422,17 @@ cves:
   - id: CVE-2026-147966
     product: Chrome (< 159.0.8154.58)
     cvss: 8.8
-    epss: 0.00406
+    epss: 0.00417
     kev_status: "false"
   - id: CVE-2026-147967
     product: Chrome (< 159.0.8154.58)
     cvss: 8.8
-    epss: 0.00406
+    epss: 0.00417
     kev_status: "false"
   - id: CVE-2026-147982
     product: Chrome (< 159.0.8154.58)
     cvss: 9.6
-    epss: 0.00869
+    epss: 0.0087
     kev_status: "false"
   - id: CVE-2026-147998
     product: Chrome (< 159.0.8154.58)
@@ -2436,7 +2447,7 @@ cves:
   - id: CVE-2026-148005
     product: Chrome (< 159.0.8154.58)
     cvss: 8.8
-    epss: 0.00571
+    epss: 0.00689
     kev_status: "false"
   - id: CVE-2026-148012
     product: Chrome (< 159.0.8154.58)
@@ -2468,7 +2479,7 @@ cves:
   - id: CVE-2026-148047
     product: Chrome (< 159.0.8154.58)
     cvss: 8.8
-    epss: 0.00683
+    epss: 0.00703
     kev_status: "false"
   - id: CVE-2026-148048
     product: Chrome (< 159.0.8154.58)
@@ -2499,15 +2510,16 @@ cves:
   - id: CVE-2026-148079
     product: Chrome (< 159.0.8154.58)
     cvss: 9.6
-    epss: 0.00797
+    epss: 0.0082
     kev_status: "false"
   - id: CVE-2026-148080
     product: Chrome (< 159.0.8154.58)
+    epss: 0.00443
     kev_status: "false"
   - id: CVE-2026-148083
     product: Chrome (< 159.0.8154.58)
     cvss: 9.6
-    epss: 0.00769
+    epss: 0.00843
     kev_status: "false"
   - id: CVE-2026-148085
     product: Chrome (< 159.0.8154.58)
@@ -2548,7 +2560,7 @@ cves:
   - id: CVE-2026-148044
     product: Chrome (< 159.0.8154.58)
     cvss: 9.6
-    epss: 0.00811
+    epss: 0.00834
     kev_status: "false"
   - id: CVE-2026-58940
     product: Android (17.0:qpr2)
@@ -2603,7 +2615,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-148084
     cvss: 8.3
-    epss: 0.00462
+    epss: 0.00463
     kev_status: "false"
   - id: CVE-2026-148124
     cvss: 8.8
@@ -2715,6 +2727,7 @@ cves:
     epss: 0.00734
     kev_status: "false"
   - id: CVE-2026-155242
+    epss: 0.01126
     kev_status: "false"
   - id: CVE-2026-155243
     cvss: 8.8
@@ -2728,6 +2741,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-155249
     cvss: 8.8
+    epss: 0.01089
     kev_status: "false"
   - id: CVE-2026-155253
     cvss: 8.8
@@ -2740,7 +2754,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-153135
     cvss: 8.1
-    epss: 0.00238
+    epss: 0.00306
     kev_status: "false"
   - id: CVE-2026-153155
     cvss: 8.1

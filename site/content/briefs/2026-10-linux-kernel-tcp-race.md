@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-29-linux-kernel-tcp-race
 event_id: brief-2026-10-29-linux-kernel-tcp-race
-revision: 10
+revision: 11
 activity_at: "2026-11-07T06:22:47Z"
 revision_history:
   - revision: 2
@@ -107,6 +107,16 @@ revision_history:
       - updates
     source_urls:
       - https://pwn.watch/i/linux-kernel-ipv4-tcp-uaf-cve-2026-98432
+  - revision: 11
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:b25f78e187482e8af03fcbc5732bf9bb31146ba71e2b04dcc10998878dd2403d
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Linux Kernel: TCP IPv4 race condition memory corruption (CVE-2026-98432)'
 slug: 2026-10-linux-kernel-tcp-race
 description: A race condition in the Linux kernel IPv4 TCP handshake allows remote unauthenticated attackers to trigger a use-after-free, potentially leading to kernel memory corruption or root code execution.
@@ -137,33 +147,41 @@ tags:
   - linux
   - kernel
 vendors:
-  - Canonical
-  - Red Hat
   - Amazon
-  - Oracle
-  - SUSE
+  - Canonical
   - Debian
+  - Oracle
+  - Red Hat
+  - SUSE
 products:
-  - Linux kernel (>= 4.4)
-  - Ubuntu
-  - Red Hat Enterprise Linux
   - Amazon Linux
-  - Oracle Linux
-  - SUSE Linux Enterprise Server
   - Debian
   - Linux kernel
-  - Ubuntu (22.04, 24.04, 26.04, 26.10)
-  - Linux kernel (4.4 and later stable branches)
-  - Debian (12, 13)
-  - Linux kernel (>= 4.4, < 7.3)
-  - Linux kernel (<= 7.2)
-  - Amazon Linux (2, 2023)
-  - SUSE Linux Enterprise
-  - Linux kernel (>= 4.4, < various fixed versions)
-  - Ubuntu (22.04, 24.04, 26.04)
   - Linux kernel (4.4 - <7.3)
-  - Ubuntu (22.04 LTS, 24.04 LTS, 26.04 LTS, 26.10)
   - Linux kernel (4.4 <= version < fixed release)
+  - Linux kernel (4.4 and later stable branches)
+  - Linux kernel (>= 4.4, < various fixed versions)
+  - Oracle Linux
+  - Red Hat Enterprise Linux
+  - SUSE Linux Enterprise
+  - SUSE Linux Enterprise Server
+  - Ubuntu
+  - Ubuntu (22.04 LTS, 24.04 LTS, 26.04 LTS, 26.10)
+product_versions:
+  - product: Amazon Linux
+    range: 2, 2023
+  - product: Debian
+    range: 12, 13
+  - product: Linux kernel
+    range: <= 7.2
+  - product: Linux kernel
+    range: '>= 4.4'
+  - product: Linux kernel
+    range: '>= 4.4, < 7.3'
+  - product: Ubuntu
+    range: 22.04, 24.04, 26.04
+  - product: Ubuntu
+    range: 22.04, 24.04, 26.04, 26.10
 affected_os:
   - Linux
   - RHEL 8
@@ -193,7 +211,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-98432
     cvss: 9.8
-    epss: 0.0076
+    epss: 0.85109
     kev_status: "false"
 references:
   - https://thehackernews.com/2026/10/linux-kernel-tcp-flaw-with-98-cvss.html
@@ -276,6 +294,7 @@ updates:
       - https://pwn.watch/i/linux-kernel-ipv4-tcp-uaf-cve-2026-98432
 ---
 
+## Overview
 CVE-2026-98432 is a use-after-free vulnerability in the Linux kernel's IPv4 TCP connection handling code, introduced in kernel version 4.4. A race condition occurs during the handshake process when IP options are processed; if a socket is destroyed while another CPU is processing IP options for a resent connection request, the kernel accesses freed memory. Anthropic demonstrated a proof-of-concept exploit path that uses this race condition to leak kernel memory (bypassing KASLR) and eventually achieve arbitrary code execution as root. As of October 29, 2026, no in-the-wild exploitation has been observed. Fixes are available for some distributions, while others (notably Ubuntu and RHEL) are still developing or testing patches.
 
 ## Attack Chain

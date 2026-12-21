@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-08-august-patch-tuesday
 event_id: brief-2026-08-august-patch-tuesday
-revision: 3
+revision: 4
 activity_at: "2026-12-21T21:31:28Z"
 revision_history:
   - revision: 2
@@ -28,6 +28,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 4
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:24cd75a59094f5d833921be7a2477335ac63469cb4106aa884840ae49fb921d8
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: August 2026 Microsoft Security Update Analysis
 slug: 2026-08-august-patch-tuesday
 description: Five selected Windows vulnerabilities, including CISA-listed CVE-2026-68820 and Microsoft QUIC CVE-2026-62815; remediation is component- and build-specific.
@@ -121,12 +131,12 @@ cves:
     kev_status: "false"
   - id: CVE-2026-72971
     cvss: 5.5
-    epss: 0.00357
-    kev_status: unknown
+    epss: 0.00475
+    kev_status: "false"
   - id: CVE-2026-62815
     cvss: 9.8
-    epss: 0.00916
-    kev_status: unknown
+    epss: 0.01238
+    kev_status: "false"
 references:
   - https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-august-2026/
   - https://www.cve.org/CVERecord?id=CVE-2026-68820

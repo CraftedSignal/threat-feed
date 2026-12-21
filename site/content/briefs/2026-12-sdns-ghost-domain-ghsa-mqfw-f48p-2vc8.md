@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-12-11-sdns-ghost-domain-ghsa-mqfw-f48p-2vc8
 event_id: brief-2026-12-11-sdns-ghost-domain-ghsa-mqfw-f48p-2vc8
-revision: 1
+revision: 2
 activity_at: "2026-12-11T19:06:17Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:a8e15f7a26bdd32b06ed65f37cd864eccee23d661c8875a3e5b266d5ef9c0168
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'sdns: Ghost-domain attack with prefetch after parent delegation withdrawal (CVE-2026-85997)'
 slug: 2026-12-sdns-ghost-domain-ghsa-mqfw-f48p-2vc8
 description: The sdns recursive DNS resolver fails to re-validate delegation status from parent zones during cache prefetch, allowing potential namespace inconsistency after a delegation has been withdrawn.
@@ -28,6 +39,7 @@ affected_os:
   - linux
 cves:
   - id: CVE-2026-85997
+    epss: 0.01133
     kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-mqfw-f48p-2vc8

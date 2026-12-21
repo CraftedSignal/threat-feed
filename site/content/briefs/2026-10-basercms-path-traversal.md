@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-29-basercms-path-traversal
 event_id: brief-2026-10-29-basercms-path-traversal
-revision: 2
+revision: 3
 activity_at: "2026-12-21T19:53:55Z"
 revision_history:
   - revision: 2
@@ -13,6 +13,16 @@ revision_history:
       - content
       - lastmod
       - references
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:74d2a83e44189368d994ac3580bd3804114de8805dc81575ac8a7fa40024b071
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'baserCMS: BcThemeFile plugin arbitrary file write (CVE-2026-114622)'
 slug: 2026-10-basercms-path-traversal
 description: A path traversal vulnerability exists in the BcThemeFile plugin for baserCMS where percent-encoded traversal sequences bypass validation, allowing an authenticated administrator to write PHP files outside the intended theme directory.
@@ -45,7 +55,7 @@ cves:
     epss: 0.00488
     kev_status: "false"
   - id: CVE-2026-30940
-    epss: 0.01067
+    epss: 0.01193
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-114622

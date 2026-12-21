@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-30-gitlab-security-bypass
 event_id: brief-2026-10-30-gitlab-security-bypass
-revision: 2
+revision: 3
 activity_at: "2026-12-21T19:56:01Z"
 revision_history:
   - revision: 2
@@ -14,6 +14,16 @@ revision_history:
       - references
       - summary
       - title
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:6ed103a1546b0f6eac6966018ded71703834b645bc59c7b650374f2359715894
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'GitLab: certificate trust-store security updates (CVE-2026-111943)'
 slug: 2026-10-gitlab-security-bypass
 description: GitLab security releases remove trust for compromised intermediate CA certificates. Self-hosted Runner and AI Gateway components require separate updates.
@@ -40,7 +50,7 @@ products:
 cves:
   - id: CVE-2026-111943
     cvss: 6.8
-    epss: 0.00299
+    epss: 0.00501
     kev_status: "false"
 references:
   - https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1427/

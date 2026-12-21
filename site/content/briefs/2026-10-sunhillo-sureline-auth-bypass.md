@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-10-28-sunhillo-sureline-auth-bypass
 event_id: brief-2026-10-28-sunhillo-sureline-auth-bypass
-revision: 1
+revision: 2
 activity_at: "2026-10-28T00:13:52Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:7b221128ab01ef750de50c5fc4f27b2519416e8018d1ba91bbefc25039a0df52
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Sunhillo SureLine: Authentication bypass and remote code execution (CVE-2026-112352)'
 slug: 2026-10-sunhillo-sureline-auth-bypass
 description: Sunhillo SureLine versions before 9.1.5 allow unauthenticated attackers to forge session cookies for arbitrary user impersonation and root-level command execution.
@@ -31,7 +42,10 @@ tags:
 vendors:
   - Sunhillo
 products:
-  - SureLine (< 9.1.5)
+  - SureLine
+product_versions:
+  - product: SureLine
+    range: < 9.1.5
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -48,6 +62,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-112352
     cvss: 9.1
+    epss: 0.01717
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-112352
@@ -78,6 +93,8 @@ action_plan:
       addresses: CVE-2026-112352
       evidence: Sunhillo SureLine before 9.1.5 contains an authentication bypass vulnerability
 ---
+
+## Overview
 
 Sunhillo SureLine versions prior to 9.1.5 contain an authentication bypass vulnerability. The application utilizes a weak session management implementation where the session cookie contains only a cleartext username without integrity protection or randomness. An unauthenticated remote attacker can forge this cookie to impersonate any user, including privileged accounts, to bypass the authentication checks located in 'checkLogin' (within 'libwebcmn.so') and 'networkDiag.cgi'. Successful exploitation can lead to root-level command execution.
 

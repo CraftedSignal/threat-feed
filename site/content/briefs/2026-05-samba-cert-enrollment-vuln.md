@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-05-27-samba-cert-enrollment-vuln
+event_id: brief-2026-05-27-samba-cert-enrollment-vuln
+revision: 2
+activity_at: "2026-05-27T11:17:02Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:480c01d7bc9f8b6367694262265b5c9159f7362ae29709e6d4e500a101ab80d4
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Samba Certificate Auto-Enrollment Vulnerability (CVE-2026-3012)
 slug: 2026-05-samba-cert-enrollment-vuln
 description: CVE-2026-3012 describes a vulnerability in Samba's certificate auto-enrollment Group Policy handling, where retrieval of CA certificates over unencrypted HTTP connections without proper verification could allow attackers to supply malicious certificates, leading to interception or spoofing of trusted communications.
@@ -8,6 +23,8 @@ types:
   - advisory
 severities:
   - high
+exploitation_evidence:
+  status: unknown
 tags:
   - samba
   - certificate-enrollment
@@ -23,11 +40,13 @@ mitre_ttps:
 cves:
   - id: CVE-2026-3012
     cvss: 8
+    epss: 0.01552
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-3012
 rules:
-  - title: Detect CVE-2026-3012 Exploitation - Unencrypted HTTP for CA Certificate Retrieval
-    description: Detects CVE-2026-3012 - Monitors network connections for unencrypted HTTP traffic originating from Samba server, specifically targeting CA certificate retrieval.
+  - title: Detect CVE-2026-3012 Exploitation — Unencrypted HTTP for CA Certificate Retrieval
+    description: Detects CVE-2026-3012 — Monitors network connections for unencrypted HTTP traffic originating from Samba server, specifically targeting CA certificate retrieval.
     platform: sigma
     severity: medium
     tactics:
@@ -51,6 +70,8 @@ rules:
       - windows
 rules_count: 2
 ---
+
+## Overview
 
 A vulnerability, identified as CVE-2026-3012, resides within the certificate auto-enrollment Group Policy handling of Samba. When certificate auto-enrollment is active, Samba might retrieve Certificate Authority (CA) certificates via an unencrypted HTTP connection. Crucially, it installs these certificates into the local trust store without conducting adequate verification. This poses a significant security risk because an attacker who can intercept or redirect network traffic can exploit this behavior. The attacker could supply a malicious CA certificate, potentially enabling them to intercept trusted communications or spoof legitimate entities. This vulnerability is particularly relevant for organizations using Samba for file and print services in a Windows Active Directory environment.
 

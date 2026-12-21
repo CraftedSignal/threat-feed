@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2024-01-02-lmdeploy-ssrf
 event_id: brief-2024-01-02-lmdeploy-ssrf
-revision: 2
+revision: 3
 activity_at: "2026-12-21T09:17:18Z"
 revision_history:
   - revision: 2
@@ -14,6 +14,16 @@ revision_history:
     source_urls:
       - https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/33xxx/CVE-2026-33626.json
       - https://github.com/InternLM/lmdeploy/security/advisories/GHSA-6w67-hwm5-92mq
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:7fa9831bc94994dd636632c04df07e683264fc96be7ff4cd06adbf65aed05e60
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: LMDeploy Vision-Language Module SSRF Vulnerability
 slug: 2024-01-lmdeploy-ssrf
 description: A server-side request forgery (SSRF) vulnerability exists in LMDeploy's vision-language module, allowing attackers to access cloud metadata services and internal networks by exploiting the lack of URL validation in the `load_image()` function.
@@ -38,7 +48,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-33626
     cvss: 7.5
-    epss: 0.4525
+    epss: 0.46449
     kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-6w67-hwm5-92mq

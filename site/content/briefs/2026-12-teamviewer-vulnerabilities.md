@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-03-teamviewer-vulnerabilities
 event_id: brief-2026-12-03-teamviewer-vulnerabilities
-revision: 2
+revision: 3
 activity_at: "2026-12-09T13:55:22Z"
 revision_history:
   - revision: 2
@@ -19,6 +19,16 @@ revision_history:
       - updates
     source_urls:
       - https://sploitus.com/exploit?id=4C87A16D-85CB-565B-BBDF-590780416438&utm_source=rss&utm_medium=rss
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:5cad0d09ea4ef5da279c455d9b282de35b7fa4f3ba75435372d18049431c542b
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'TeamViewer: Multiple vulnerabilities'
 slug: 2026-12-teamviewer-vulnerabilities
 description: TeamViewer contains multiple vulnerabilities that could allow an attacker to gain administrator privileges, execute arbitrary code, manipulate files, disclose information, or trigger a denial-of-service condition.
@@ -56,7 +66,7 @@ cve_verification:
 cves:
   - id: CVE-2026-125690
     cvss: 10
-    epss: 0.02527
+    epss: 0.08437
     kev_status: "false"
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4982

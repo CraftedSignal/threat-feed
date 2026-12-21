@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-05-knowledgedeliver-viewstate-deserialization
+event_id: brief-2026-05-knowledgedeliver-viewstate-deserialization
+revision: 2
+activity_at: "2026-05-25T05:10:52Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:48c647b988e5911b7e739170b67f8d2049485311c463e91f4ccf7f2a5f9a3488
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: KnowledgeDeliver ViewState Deserialization Vulnerability Exploitation
 slug: 2026-05-knowledgedeliver-viewstate-deserialization
 description: An unauthenticated remote code execution vulnerability, CVE-2026-5426, in Digital Knowledge's KnowledgeDeliver LMS platform due to shared ASP.NET machine keys allows attackers to inject malicious code, ultimately leading to Cobalt Strike infection of user workstations.
@@ -8,6 +23,8 @@ types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
 tags:
   - knowledgedeliver
   - viewstate-deserialization
@@ -33,7 +50,7 @@ mitre_ttps:
   - tactic_id: TA0004
     tactic_name: Privilege Escalation
     technique_id: T1068
-    technique_name: Local Account
+    technique_name: Exploitation for Privilege Escalation
   - tactic_id: TA0002
     tactic_name: Execution
     technique_id: T1059
@@ -41,7 +58,8 @@ mitre_ttps:
 cves:
   - id: CVE-2026-5426
     cvss: 7.5
-    epss: 0.00071
+    epss: 0.01087
+    kev_status: "false"
 references:
   - https://cloud.google.com/blog/topics/threat-intelligence/knowledgedeliver-viewstate-deserialization-vulnerability/
   - https://www.cve.org/CVERecord?id=CVE-2026-5426
@@ -72,6 +90,8 @@ rules:
       - windows
 rules_count: 2
 ---
+
+## Overview
 
 In late 2025, Mandiant investigated a security incident involving a compromised KnowledgeDeliver web server. KnowledgeDeliver, a Learning Management System (LMS) by Digital Knowledge, was found to be vulnerable to unauthenticated Remote Code Execution (RCE) due to the use of identical pre-shared ASP.NET machine keys across multiple customer deployments before February 24, 2026. This vulnerability, tracked as CVE-2026-5426, allowed an unknown threat actor to inject malicious code into the LMS platform. The attacker's goal was to compromise users visiting the site through web shell deployment, file tampering, and eventual Cobalt Strike BEACON infection of user workstations. This highlights the critical importance of maintaining unique and secure machine keys for ASP.NET applications.
 

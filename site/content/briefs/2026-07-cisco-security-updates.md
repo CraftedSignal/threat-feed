@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-07-cisco-security-updates
 event_id: brief-2026-07-cisco-security-updates
-revision: 2
+revision: 3
 activity_at: "2026-11-19T18:13:06Z"
 revision_history:
   - revision: 2
@@ -24,6 +24,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:e69c603ac5c73732e96d642c90ac96e968157864183fb0f6c1a51137d1405466
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Cisco Security Updates — July 2026
 slug: 2026-07-cisco-security-updates
 description: Roundup of Cisco security advisories published in July 2026.
@@ -69,15 +79,15 @@ vendors:
 cves:
   - id: CVE-2026-20146
     cvss: 5.5
-    epss: 0.0034
-    kev_status: unknown
+    epss: 0.05959
+    kev_status: "false"
   - id: CVE-2026-20150
     cvss: 8.8
     epss: 0.00222
     kev_status: unknown
   - id: CVE-2026-20079
     cvss: 10
-    epss: 0.387
+    epss: 0.88658
     kev: true
     kev_status: "true"
   - id: CVE-2026-20187
@@ -86,6 +96,7 @@ cves:
     kev_status: unknown
   - id: CVE-2026-20316
     cvss: 5.3
+    epss: 0.4253
     kev: true
     kev_status: "true"
   - id: CVE-2026-20156

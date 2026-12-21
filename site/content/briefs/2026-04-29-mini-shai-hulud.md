@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-04-29-mini-shai-hulud
 event_id: brief-2026-04-29-mini-shai-hulud
-revision: 1
+revision: 2
 activity_at: "2026-04-29T16:26:00Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:4d884784d5fe00aa9a17f6a11cd2c0a4f218d6849850dce957ab0b18b4fa7bc0
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Mini Shai-Hulud Supply Chain Attack Targets SAP-Related npm Packages
 slug: 2026-04-29-mini-shai-hulud
 description: The 'mini Shai-Hulud' campaign compromised SAP-related npm packages with credential-stealing malware, exfiltrating sensitive data to public GitHub repositories and propagating through developer workflows.
@@ -113,17 +124,17 @@ mitre_ttps:
 cves:
   - id: CVE-2026-33626
     cvss: 7.5
-    epss: 0.02924
-    kev_status: unknown
+    epss: 0.46449
+    kev_status: "false"
   - id: CVE-2026-32202
     cvss: 4.3
-    epss: 0.07193
+    epss: 0.68629
     kev: true
     kev_status: "true"
   - id: CVE-2026-3854
     cvss: 8.8
-    epss: 0.00303
-    kev_status: unknown
+    epss: 0.51563
+    kev_status: "false"
 references:
   - https://thehackernews.com/2026/04/sap-npm-packages-compromised-by-mini.html
   - https://thehackernews.com/2026/05/one-missed-threat-per-week-what-25m.html

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-05-14-exchange-xss
 event_id: brief-2026-05-14-exchange-xss
-revision: 2
+revision: 3
 activity_at: "2026-11-19T22:16:42Z"
 revision_history:
   - revision: 2
@@ -21,6 +21,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:2ba3106306183cb744275bd352f576aaf7a4132607f7463e2cd2ff53d73ccd9a
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: CVE-2026-42897 Microsoft Exchange Server Cross-Site Scripting Vulnerability
 slug: 2026-05-exchange-xss
 description: CVE-2026-42897 is a cross-site scripting (XSS) vulnerability in Microsoft Exchange Server that allows an attacker to perform spoofing attacks by injecting malicious scripts into web pages.
@@ -94,7 +104,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-42897
     cvss: 8.1
-    epss: 0.70307
+    epss: 0.77892
     kev: true
     kev_status: "true"
 references:

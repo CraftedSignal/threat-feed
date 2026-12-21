@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2024-01-30-kentico-traversal
 event_id: brief-2024-01-30-kentico-traversal
-revision: 2
+revision: 3
 activity_at: "2026-11-20T01:37:27Z"
 revision_history:
   - revision: 2
@@ -18,6 +18,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:88a98c2ac1d77486933580436d778c1a66c161df75a7debfc347004d595be690
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Kentico Xperience Path Traversal Vulnerability (CVE-2025-2749)
 slug: 2024-01-kentico-traversal
 description: Kentico Xperience contains a path traversal vulnerability (CVE-2025-2749) that could allow an authenticated user's Staging Sync Server to upload arbitrary data to path relative locations, potentially leading to remote code execution or data compromise.
@@ -50,7 +60,7 @@ mitre_ttps:
 cves:
   - id: CVE-2025-2749
     cvss: 7.2
-    epss: 0.05051
+    epss: 0.04163
     kev: true
     kev_status: "true"
 references:

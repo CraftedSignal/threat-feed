@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-17-acronis-cpanel-vulnerabilities
 event_id: brief-2026-12-17-acronis-cpanel-vulnerabilities
-revision: 2
+revision: 3
 activity_at: "2026-12-19T01:26:03Z"
 revision_history:
   - revision: 2
@@ -17,6 +17,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:0df55cbc31e536ea2f32974824c8633161b46ead1a956c7a4364d3e7900f2aff
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Acronis Backup plugin for cPanel and WHM: Local privilege escalation (CVE-2026-152070, CVE-2026-152079)'
 slug: 2026-12-acronis-cpanel-vulnerabilities
 description: Acronis has confirmed active exploitation of two local privilege escalation vulnerabilities, CVE-2026-152070 and CVE-2026-152079, affecting the Acronis Backup plugin for cPanel and WHM prior to version 1.9.3.1039.
@@ -75,10 +85,12 @@ cve_verification:
 cves:
   - id: CVE-2026-152070
     cvss: 8.8
+    epss: 0.01124
     kev: true
     kev_status: "true"
   - id: CVE-2026-152079
     cvss: 8.8
+    epss: 0.03502
     kev: true
     kev_status: "true"
 references:

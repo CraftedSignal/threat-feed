@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-09-27-citrix-kev
 event_id: brief-2026-09-27-citrix-kev
-revision: 3
+revision: 4
 activity_at: "2026-11-19T16:15:02Z"
 revision_history:
   - revision: 2
@@ -32,6 +32,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 4
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:3c60563973bc3fd04551afec084fe7fcadc78039d85d498418401c6dea59609a
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Active Exploitation of Citrix NetScaler Vulnerabilities CVE-2026-88771 and CVE-2026-88772
 slug: 2026-09-citrix-kev
 description: CISA has added two Citrix NetScaler vulnerabilities to its Known Exploited Vulnerabilities catalog due to documented evidence of active in-the-wild exploitation.
@@ -79,12 +89,12 @@ product_versions:
 cves:
   - id: CVE-2026-88771
     cvss: 9.8
-    epss: 0.04722
+    epss: 0.84134
     kev: true
     kev_status: "true"
   - id: CVE-2026-88772
     cvss: 8.1
-    epss: 0.05305
+    epss: 0.76566
     kev: true
     kev_status: "true"
 references:

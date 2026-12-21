@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-11-cisco-advance-notice
 event_id: brief-2026-12-11-cisco-advance-notice
-revision: 2
+revision: 3
 activity_at: "2026-12-17T15:29:50Z"
 revision_history:
   - revision: 2
@@ -28,6 +28,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:3d8a562e59eb2997f795ecaa78e6748a74acb3b5ba0a79b3ed63346eefaa9390
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Cisco Secure Firewall ASA and FTD: Remote code execution and denial of service (CVE-2026-131524)'
 slug: 2026-12-cisco-advance-notice
 description: Cisco ASA and FTD devices contain a critical remote code execution and denial of service vulnerability in the Web VPN server, which is currently being exploited in the wild.
@@ -104,6 +114,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-131524
     cvss: 10
+    epss: 0.09849
     kev: true
     kev_status: "true"
 references:

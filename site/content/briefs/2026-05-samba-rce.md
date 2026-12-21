@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-05-28-samba-rce
 event_id: brief-2026-05-28-samba-rce
-revision: 1
+revision: 2
 activity_at: "2026-05-28T09:19:01Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:0a9a7398ffb53a5613f784b11b3a993b3155ae8efcc68284d914ce96a2de3b71
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'CVE-2026-4408: Samba Remote Command Execution via Misconfigured Password Check Script'
 slug: 2026-05-samba-rce
 description: CVE-2026-4408 describes a remote command execution vulnerability in Samba file servers and classic domain controllers where a misconfigured 'check password script' feature, using the %u substitution character without proper escaping, allows attackers to execute arbitrary commands.
@@ -32,8 +43,8 @@ mitre_ttps:
 cves:
   - id: CVE-2026-4408
     cvss: 9
-    epss: 0.02501
-    kev_status: unknown
+    epss: 0.56401
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-4408
 rules:
@@ -63,6 +74,8 @@ rules:
       - linux
 rules_count: 2
 ---
+
+## Overview
 
 CVE-2026-4408 describes a critical vulnerability affecting Samba file servers and classic domain controllers. The vulnerability stems from a misconfiguration in the "check password script" feature. When this script is configured to use the %u substitution character, the username supplied by the client is passed to the script without proper escaping of shell meta-characters. This allows a remote attacker to inject arbitrary commands that are then executed on the affected system. This vulnerability is most likely to be present in non-standard configurations where the "check password script" is used with %u and the samba-dcerpcd service is running as a system service. Defenders should review their Samba configurations to ensure they are not vulnerable.
 

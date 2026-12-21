@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-09-siemens-security-updates
 event_id: brief-2026-09-siemens-security-updates
-revision: 2
+revision: 3
 activity_at: "2026-12-21T19:39:34Z"
 revision_history:
   - revision: 2
@@ -18,6 +18,16 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-62647
       - https://nvd.nist.gov/vuln/detail/CVE-2026-62648
       - https://nvd.nist.gov/vuln/detail/CVE-2026-67367
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:9b3c42b5f75f6cb747eff7ab11e6285252b6b5b5b326fbf8faec21c9c39e27fa
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Siemens Security Updates - September 2026
 slug: 2026-09-siemens-security-updates
 description: Roundup of Siemens security advisories published in September 2026.
@@ -38,7 +48,8 @@ cves:
   - id: CVE-2026-50093
     product: Siveillance Control Pro (< V3.0.12.2173)
     cvss: 9
-    kev_status: unknown
+    epss: 0.00215
+    kev_status: "false"
   - id: CVE-2026-62645
     product: Reyrolle 7SR5 (< V2.70)
     cvss: 9.8
@@ -61,7 +72,8 @@ cves:
     kev_status: unknown
   - id: CVE-2026-62650
     cvss: 8.8
-    kev_status: unknown
+    epss: 0.00319
+    kev_status: "false"
   - id: CVE-2026-62649
     kev_status: unknown
   - id: CVE-2026-67367

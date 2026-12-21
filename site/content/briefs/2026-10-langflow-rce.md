@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-29-langflow-rce
 event_id: brief-2026-10-29-langflow-rce
-revision: 6
+revision: 7
 activity_at: "2026-10-30T17:38:20Z"
 revision_history:
   - revision: 2
@@ -66,6 +66,16 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-18894
+  - revision: 7
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:c4371c0f6319bb5c0d361d1d7c516f4cb04ce8d29076571faf8d74d5a1de5d3a
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'IBM Langflow OSS: Arbitrary code execution via eval/exec (CVE-2026-107328)'
 slug: 2026-10-langflow-rce
 description: IBM Langflow OSS versions 1.0.0 through 1.12.4 are vulnerable to remote code execution due to improper neutralization of code in eval/exec functions by a remote authenticated attacker.
@@ -87,31 +97,39 @@ source_assessment:
 qa_status:
   verdict: pass
 cpes:
-  - cpe:2.3:a:ibm:langflow_oss:*:*:*:*:*:*:*:*
   - cpe:2.3:a:ibm:langflow:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:ibm:langflow_oss:*:*:*:*:*:*:*:*
   - cpe:2.3:a:langflow:langflow:*:*:*:*:*:*:*:*
 vendors:
   - IBM
 products:
-  - Langflow OSS (1.0.0 through 1.12.4)
-  - Langflow OSS (1.0.0 through 1.12.8)
+  - Langflow OSS
   - Langflow OSS (1.0.0 - 1.12.3)
-  - Langflow OSS (1.0.0 through 1.12.3)
+product_versions:
+  - product: Langflow OSS
+    range: 1.0.0 through 1.12.3
+  - product: Langflow OSS
+    range: 1.0.0 through 1.12.4
+  - product: Langflow OSS
+    range: 1.0.0 through 1.12.8
 cves:
   - id: CVE-2026-107328
     cvss: 9.9
+    epss: 0.03161
     kev_status: "false"
   - id: CVE-2026-107327
     cvss: 9.9
     kev_status: "false"
   - id: CVE-2026-110186
     cvss: 9.8
+    epss: 0.0113
     kev_status: "false"
   - id: CVE-2026-101288
     cvss: 8.8
     kev_status: "false"
   - id: CVE-2026-93680
     cvss: 9.8
+    epss: 0.11213
     kev_status: "false"
   - id: CVE-2026-104317
     cvss: 8.1

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-17-nemesiis
 event_id: brief-2026-12-17-nemesiis
-revision: 2
+revision: 3
 activity_at: "2026-12-17T20:00:59Z"
 revision_history:
   - revision: 2
@@ -14,6 +14,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:37881f2391f979f56964b46c444b143d9d68ae500a0490abdafb964e4e976659
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Critical Remote Code Execution Vulnerabilities in Microsoft .NET Framework and IIS (CVE-2026-142748, CVE-2026-105519)
 slug: 2026-12-nemesiis
 description: Microsoft .NET Framework and IIS are affected by two critical remote code execution vulnerabilities which are actively exploited in the wild.
@@ -82,11 +92,12 @@ affected_os:
   - Windows Server 2025
 cves:
   - id: CVE-2026-105519
+    epss: 0.9918
     kev: true
     kev_status: "true"
   - id: CVE-2026-142748
     cvss: 9.8
-    epss: 0.99797
+    epss: 0.9984
     kev: true
     kev_status: "true"
 references:

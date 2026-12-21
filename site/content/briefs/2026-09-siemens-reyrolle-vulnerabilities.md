@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-09-siemens-reyrolle-vulnerabilities
+event_id: brief-2026-09-siemens-reyrolle-vulnerabilities
+revision: 2
+activity_at: "2026-09-15T16:31:59Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:109daeeebf5a775f9e900bada4b1929d7babd66d1a347dacd44f82125a8dee2d
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Multiple Vulnerabilities in Siemens Reyrolle 7SR5 Firmware
 slug: 2026-09-siemens-reyrolle-vulnerabilities
 description: Siemens Reyrolle 7SR5 devices running firmware versions earlier than V2.70 are impacted by multiple vulnerabilities within the embedded Mongoose Web Server, potentially leading to denial of service, information disclosure, or authentication bypass.
@@ -8,6 +23,15 @@ types:
   - advisory
 severities:
   - high
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: A
+  credibility: "1"
+  rating: A1
+  likelihood: likely
+qa_status:
+  verdict: pass
 cpes:
   - cpe:2.3:a:siemens:reyrolle_7sr5:*:*:*:*:*:*:*:*
 tags:
@@ -17,11 +41,41 @@ tags:
 vendors:
   - Siemens
 products:
-  - Reyrolle 7SR5 (< V2.70)
+  - Reyrolle 7SR5
+product_versions:
+  - product: Reyrolle 7SR5
+    range: < V2.70
 cves:
   - id: CVE-2026-62650
     cvss: 8.8
     epss: 0.00319
+    kev_status: "false"
+  - id: CVE-2024-42384
+    kev_status: unknown
+  - id: CVE-2024-42385
+    kev_status: unknown
+  - id: CVE-2024-42386
+    kev_status: unknown
+  - id: CVE-2024-42391
+    kev_status: unknown
+  - id: CVE-2024-42392
+    kev_status: unknown
+  - id: CVE-2026-62645
+    kev_status: unknown
+  - id: CVE-2026-62646
+    kev_status: unknown
+  - id: CVE-2026-62647
+    kev_status: unknown
+  - id: CVE-2026-62648
+    kev_status: unknown
+  - id: CVE-2026-62649
+    kev_status: unknown
+  - id: CVE-2026-62652
+    kev_status: unknown
+  - id: CVE-2026-62653
+    kev_status: unknown
+  - id: CVE-2026-62654
+    kev_status: unknown
 references:
   - https://www.cisa.gov/news-events/ics-advisories/icsa-26-258-05
   - https://support.industry.siemens.com/cs/ww/en/view/109772413/
@@ -42,6 +96,8 @@ action_plan:
       addresses: All CVEs listed in brief
       evidence: Reduction of attack surface for network-accessible vulnerabilities.
 ---
+
+## Overview
 
 Siemens Reyrolle 7SR5 protection devices with firmware versions earlier than V2.70 contain multiple high-severity vulnerabilities derived from the integrated Cesanta Mongoose Web Server (v7.14). The identified security flaws include integer overflows, out-of-bounds pointer usage, improper neutralization of delimiters, and authentication bypass via predictable session identifiers. These issues affect critical energy infrastructure devices deployed globally.
 

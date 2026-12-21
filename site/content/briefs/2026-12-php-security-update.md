@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-17-php-security-update
 event_id: brief-2026-12-17-php-security-update
-revision: 3
+revision: 4
 activity_at: "2026-12-17T22:57:08Z"
 revision_history:
   - revision: 2
@@ -30,6 +30,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-php-could-allow-for-remote-code-execution_2026-161
+  - revision: 4
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:21d262b50b854cb96cbaf3cd9a1d3fddc259316e8506181ec7397cbd301f5ebc
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'PHP: Multiple security vulnerabilities'
 slug: 2026-12-php-security-update
 description: The Canadian Centre for Cyber Security has issued an advisory regarding security vulnerabilities affecting multiple versions of the PHP programming language.
@@ -93,14 +103,19 @@ cve_verification:
     checked_at: 2026-12-17T22:51:39.302440093Z
 cves:
   - id: CVE-2026-151113
+    epss: 0.02592
     kev_status: "false"
   - id: CVE-2026-150630
+    epss: 0.02493
     kev_status: "false"
   - id: CVE-2026-151070
+    epss: 0.01488
     kev_status: "false"
   - id: CVE-2026-128988
+    epss: 0.03726
     kev_status: "false"
   - id: CVE-2026-150691
+    epss: 0.01738
     kev_status: "false"
 references:
   - https://cyber.gc.ca/en/alerts-advisories/php-security-advisory-av26-1278

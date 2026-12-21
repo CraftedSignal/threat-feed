@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-18-draytek-vigor-vulns
 event_id: brief-2026-12-18-draytek-vigor-vulns
-revision: 2
+revision: 3
 activity_at: "2026-12-20T23:30:18Z"
 revision_history:
   - revision: 2
@@ -26,6 +26,16 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-155967
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:9714b7c6b0c9369b2697e0dccf141f96161f90f6331067cab46c21f53c47689b
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: DrayTek Vigor2960 OS command injection (CVE-2026-155967)
 slug: 2026-12-draytek-vigor-vulns
 description: A remote OS command injection vulnerability in the DrayTek Vigor2960 firmware version 1.5.1.6 allows attackers to execute arbitrary commands by manipulating the map_number or previous_number arguments.
@@ -65,6 +75,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-155967
     cvss: 9.1
+    epss: 0.03399
     kev_status: "false"
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5421

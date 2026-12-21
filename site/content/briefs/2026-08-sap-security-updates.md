@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-08-sap-security-updates
 event_id: brief-2026-08-sap-security-updates
-revision: 2
+revision: 3
 activity_at: "2026-12-21T20:27:30Z"
 revision_history:
   - revision: 2
@@ -18,6 +18,16 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58230
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58243
       - https://nvd.nist.gov/vuln/detail/CVE-2026-66763
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:a714835d36338ea10663ef56fae3d5821e94bc6dde2988fe0948eae2fc11b6fb
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: SAP Security Updates - August 2026
 slug: 2026-08-sap-security-updates
 description: Roundup of SAP security advisories published in August 2026.
@@ -44,7 +54,8 @@ products:
 cves:
   - id: CVE-2026-34265
     cvss: 9.8
-    kev_status: unknown
+    epss: 0.00873
+    kev_status: "false"
   - id: CVE-2026-44758
     cvss: 9.1
     kev_status: unknown

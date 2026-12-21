@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-12-15-patch-tuesday
 event_id: brief-2026-12-15-patch-tuesday
-revision: 1
+revision: 2
 activity_at: "2026-12-15T20:55:47Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:0013d3b6f7feabafd156a2f1ee5ffbfe147bf255cbf074db33319777c5831120
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Microsoft December 2026 Security Updates: Vulnerabilities and Zero-Days'
 slug: 2026-12-patch-tuesday
 description: Microsoft's December 2026 security release addresses 1,314 vulnerabilities, including critical zero-days in Azure API Management, Microsoft Exchange Server, and Windows Hyper-V.
@@ -80,27 +91,38 @@ mitre_ttps:
     confidence_band: high
 cves:
   - id: CVE-2026-116709
+    epss: 0.00349
     kev_status: "false"
   - id: CVE-2026-116711
+    epss: 0.00356
     kev_status: "false"
   - id: CVE-2026-116713
+    epss: 0.00361
     kev_status: "false"
   - id: CVE-2026-118158
+    epss: 0.0554
     kev_status: "false"
   - id: CVE-2026-122804
+    epss: 0.00477
     kev_status: "false"
   - id: CVE-2026-130143
+    epss: 0.00677
     kev_status: "false"
   - id: CVE-2026-130228
+    epss: 0.00821
     kev_status: "false"
   - id: CVE-2026-130273
+    epss: 0.00696
     kev_status: "false"
   - id: CVE-2026-139934
+    epss: 0.11676
     kev: true
     kev_status: "true"
   - id: CVE-2026-141671
+    epss: 0.0095
     kev_status: "false"
   - id: CVE-2026-145693
+    epss: 0.30282
     kev: true
     kev_status: "true"
 references:

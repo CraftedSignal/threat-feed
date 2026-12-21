@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-08-puwell-auth-bypass
 event_id: brief-2026-08-puwell-auth-bypass
-revision: 2
+revision: 3
 activity_at: "2026-12-21T19:36:30Z"
 revision_history:
   - revision: 2
@@ -19,6 +19,16 @@ revision_history:
       - ttps
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-61515
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:47c32a2e17eae0fe3dee78295d61d631b281d742a6f4614a5cfc04e037062c14
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Authentication Bypass in Puwell IP Camera Firmware
 slug: 2026-08-puwell-auth-bypass
 description: Puwell IP Camera firmware versions 2.x through 4.x contain an authentication bypass vulnerability (CVE-2026-61514) allowing unauthenticated attackers to control device functions via TCP port 23456.
@@ -58,8 +68,8 @@ cves:
     kev_status: unknown
   - id: CVE-2026-61515
     cvss: 9.8
-    epss: 0.01579
-    kev_status: unknown
+    epss: 0.01617
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-61514
   - https://www.vulncheck.com/advisories/puwell-ip-camera-2-x-4-x-unauthenticated-access-via-tcp-port-23456

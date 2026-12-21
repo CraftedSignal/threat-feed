@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-05-04-contact-form-7-resource-exhaustion
+event_id: brief-2026-05-04-contact-form-7-resource-exhaustion
+revision: 2
+activity_at: "2026-05-04T19:16:02Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:b005117bec5e78a9aea09efa43d7811f6e549c8b4e1ebc0abf59535cbb5f42d8
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Contact Form 7 WordPress Plugin Uncontrolled Resource Consumption Vulnerability
 slug: 2026-05-contact-form-7-resource-exhaustion
 description: The Contact Form 7 WordPress plugin through version 2.6.7 is vulnerable to uncontrolled resource consumption, allowing unauthenticated attackers to exhaust server memory and crash the PHP process by supplying an arbitrarily large integer value to the REST API endpoint, leading to unbounded loop execution.
@@ -8,6 +23,8 @@ types:
   - advisory
 severities:
   - medium
+exploitation_evidence:
+  status: unknown
 tags:
   - wordpress
   - resource-exhaustion
@@ -25,6 +42,8 @@ mitre_ttps:
 cves:
   - id: CVE-2026-25863
     cvss: 7.5
+    epss: 0.00573
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-25863
 rules:
@@ -52,6 +71,8 @@ rules:
       - linux
 rules_count: 2
 ---
+
+## Overview
 
 The Contact Form 7 WordPress plugin, specifically versions up to 2.6.7, contains an uncontrolled resource consumption vulnerability (CVE-2026-25863) within the `Wpcf7cfMailParser` class. The `hide_hidden_mail_fields_regex_callback()` method is susceptible to unbounded loop execution due to reading an iteration count directly from user-supplied POST parameters via the REST API endpoint without proper validation. This allows unauthenticated attackers to send a large integer value, triggering multiple `preg_replace()` operations, leading to server memory exhaustion and crashing the PHP process. This vulnerability enables a denial-of-service condition, potentially impacting all websites using the vulnerable plugin.
 

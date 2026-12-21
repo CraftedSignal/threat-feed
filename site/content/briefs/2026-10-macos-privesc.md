@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-macos-privesc
 event_id: brief-2026-10-macos-privesc
-revision: 4
+revision: 5
 activity_at: "2026-10-29T19:55:25Z"
 revision_history:
   - revision: 2
@@ -47,6 +47,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.ncsc.nl/alerts/kwetsbaarheden-in-apple-macos-update-nu
+  - revision: 5
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:60565348a87114abdc20b45918d50dfa904694b7b369c27744b3f2426f10108d
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: CVE-2023-42931 Privilege Escalation in macOS diskutil
 slug: 2026-10-macos-privesc
 description: A local privilege escalation vulnerability in the macOS diskutil utility allows unprivileged users to gain root access via manipulated filesystem mounting.
@@ -81,13 +91,17 @@ tags:
 vendors:
   - Apple
 products:
+  - macOS
   - macOS (< 12.7.2, 13.6.3, 14.2)
-  - macOS (< 26.6)
-  - macOS (< 27.2)
   - MacOS (< Golden Gate 27.2)
+  - MacOS (< Monterey 12.7.6)
   - MacOS (< Sequoia 15.8.2)
   - MacOS (< Tahoe 26.7.2)
-  - MacOS (< Monterey 12.7.6)
+product_versions:
+  - product: macOS
+    range: < 26.6
+  - product: macOS
+    range: < 27.2
 affected_os:
   - macOS Monterey
   - macOS Ventura
@@ -110,7 +124,8 @@ cves:
     epss: 0.00129
     kev_status: "false"
   - id: CVE-2026-112445
-    kev_status: unknown
+    epss: 0.00333
+    kev_status: "false"
 references:
   - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-D0RB-CVE-2023-42931
   - https://www.alter-solutions.fr/blog/local-privilege-escalating-my-way-to-root-throught-apple-macos-filesystems
@@ -222,6 +237,8 @@ updates:
     source_urls:
       - https://www.ncsc.nl/alerts/kwetsbaarheden-in-apple-macos-update-nu
 ---
+
+## Overview
 
 CVE-2023-42931 is a local privilege escalation vulnerability affecting multiple versions of macOS, including Monterey, Ventura, and Sonoma. The vulnerability resides in the 'diskutil' command-line utility, which fails to properly restrict filesystem mounting options when invoked by unprivileged users. An attacker can leverage this flaw to gain full root control of the host system. The vulnerability was publicly disclosed alongside a functional proof-of-concept exploit that automates the exploitation process. The exploit targets how 'diskutil' manages filesystem permissions, allowing for the deployment and execution of setuid binaries. Given the availability of this exploit code, unpatched systems are at significant risk of unauthorized administrative access.
 

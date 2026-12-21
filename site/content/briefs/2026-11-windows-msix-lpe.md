@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-11-11-windows-msix-lpe
 event_id: brief-2026-11-11-windows-msix-lpe
-revision: 1
+revision: 2
 activity_at: "2026-11-11T00:38:06Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:70522def0d5837caca5086b018152b3ad1abc0f5af4610ae1710ae8c1e48a583
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Microsoft Windows: Local privilege escalation via unsigned MSIX codec (CVE-2026-97799, CVE-2026-116714)'
 slug: 2026-11-windows-msix-lpe
 description: A public proof-of-concept exploit chain allows local privilege escalation to SYSTEM on Windows by leveraging unsigned MSIX codec packages to execute code within the audiodg.exe process.
@@ -41,7 +52,8 @@ mitre_ttps:
     confidence_band: high
 cves:
   - id: CVE-2026-116714
-    kev_status: unknown
+    epss: 0.00343
+    kev_status: "false"
   - id: CVE-2026-97799
     cvss: 7.8
     epss: 0.00325
@@ -78,6 +90,7 @@ action_plan:
       evidence: Source notes that Microsoft update guide carries authoritative detail and affected builds.
 ---
 
+## Overview
 An exploit chain has been published involving CVE-2026-97799 and CVE-2026-116714. The vulnerability allows an attacker with local access to bypass Windows AppX content checks by deploying a specially crafted, unsigned MSIX codec package. The Windows audio engine process (audiodg.exe) subsequently loads an attacker-supplied DLL. Due to insecure DACL configurations in a Microsoft-shipped service, this facilitates escalation from the LOCAL SERVICE context to SYSTEM.
 
 ## Attack Chain

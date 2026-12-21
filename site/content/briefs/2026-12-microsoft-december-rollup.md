@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-17-microsoft-december-rollup
 event_id: brief-2026-12-17-microsoft-december-rollup
-revision: 2
+revision: 3
 activity_at: "2026-12-19T11:35:16Z"
 revision_history:
   - revision: 2
@@ -22,6 +22,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:7b35bb50264bb0cd2f878cf143aae44157dbd736394bedfdab1a13f3a4bba177
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Microsoft IIS: HTTP.sys out-of-bounds read exploitation (CVE-2026-145705)'
 slug: 2026-12-microsoft-december-rollup
 description: Microsoft and CISA report active, in-the-wild exploitation of the IIS2Bleed vulnerability (CVE-2026-145705) in the Windows HTTP.sys driver, which allows remote, unauthenticated attackers to perform out-of-bounds memory reads.
@@ -133,9 +143,11 @@ mitre_ttps:
     confidence_band: high
 cves:
   - id: CVE-2026-142748
+    epss: 0.9984
     kev: true
     kev_status: "true"
   - id: CVE-2026-145705
+    epss: 0.80786
     kev: true
     kev_status: "true"
 references:

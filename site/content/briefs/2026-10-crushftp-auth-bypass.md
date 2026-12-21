@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-24-crushftp-auth-bypass
 event_id: brief-2026-10-24-crushftp-auth-bypass
-revision: 4
+revision: 5
 activity_at: "2026-11-19T16:15:02Z"
 revision_history:
   - revision: 2
@@ -46,6 +46,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 5
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:7234cbc92ba4c055b5e6d2137103284577b7f85130280901c9deede46ca0f9d7
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'CrushFTP: Authentication bypass and administrative account creation (CVE-2025-54309)'
 slug: 2026-10-crushftp-auth-bypass
 description: CVE-2025-54309 is an authentication bypass vulnerability in CrushFTP allowing unauthenticated administrative account creation via manipulation of the AS2-To header.
@@ -114,7 +124,7 @@ mitre_ttps:
 cves:
   - id: CVE-2025-54309
     cvss: 9
-    epss: 0.93473
+    epss: 0.92306
     kev: true
     kev_status: "true"
   - id: CVE-2015-20129

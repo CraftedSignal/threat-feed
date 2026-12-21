@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-12-screenconnect-attacks
 event_id: brief-2026-11-12-screenconnect-attacks
-revision: 4
+revision: 5
 activity_at: "2026-11-14T02:10:03Z"
 revision_history:
   - revision: 2
@@ -45,6 +45,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.huntress.com/blog/fake-crypto-exchange-sessions-screenconnect
+  - revision: 5
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:0d1a8f357767f85eecad923d8aa1b176f1f67c809b9a85859a37ea1f9728e643
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Unauthorized Access and Rogue Client Deployment in ScreenConnect Environments
 slug: 2026-11-screenconnect-attacks
 description: Threat actors are leveraging compromised credentials or hijacked operator sessions to gain access to ScreenConnect panels, where they deploy rogue clients and malicious toolkits for persistent access.
@@ -94,7 +104,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-84869
     cvss: 9.9
-    epss: 0.00924
+    epss: 0.01317
     kev: true
     kev_status: "true"
 references:
@@ -155,6 +165,7 @@ updates:
       - https://www.huntress.com/blog/fake-crypto-exchange-sessions-screenconnect
 ---
 
+## Overview
 ConnectWise is investigating reports of unauthorized access to ScreenConnect environments, affecting at least 288 endpoints across 48 organizations. The activity involves the use of the 'Run Command' feature to deploy rogue ScreenConnect clients. ConnectWise has urged partners to disable five third-party extensions as a precautionary measure while investigations continue.
 
 ## Attack Chain

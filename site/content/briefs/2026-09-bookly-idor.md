@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-09-bookly-idor
+event_id: brief-2026-09-bookly-idor
+revision: 2
+activity_at: "2026-09-25T10:52:00Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:da481a34da16b09adff539da5cff9ecf8015ec2cee30cffe7c48971fd6ab3cec
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: CVE-2026-93399 - IDOR Vulnerability in Bookly WordPress Plugin
 slug: 2026-09-bookly-idor
 description: The Bookly WordPress plugin up to version 28.2 contains multiple IDOR vulnerabilities in AJAX handlers allowing unauthenticated attackers to access customer data and delete arbitrary appointments.
@@ -9,6 +24,16 @@ types:
   - advisory
 severities:
   - high
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: A
+  credibility: "1"
+  rating: A1
+  likelihood: likely
+qa_status:
+  verdict: pass
+  validation_status: Source verified
 cpes:
   - cpe:2.3:a:bookly:bookly:*:*:*:*:*:wordpress:*:*
 has_poc: true
@@ -17,7 +42,10 @@ poc_references:
 vendors:
   - Bookly
 products:
-  - Bookly (<= 28.2)
+  - Bookly
+product_versions:
+  - product: Bookly
+    range: <= 28.2
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -28,13 +56,14 @@ mitre_ttps:
   - tactic_id: TA0010
     tactic_name: Exfiltration
     technique_id: T1592
-    technique_name: Gather Victim Org Information
+    technique_name: Gather Victim Host Information
     evidence: This makes it possible for unauthenticated attackers to enumerate sequential order IDs, disclose other customers' order tokens, retrieve calendar/appointment information.
     confidence_band: high
 cves:
   - id: CVE-2026-93399
     cvss: 9.1
-    epss: 0.0037
+    epss: 0.02074
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-93399
   - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-MURREZ-CVE-2026-93399&utm_source=rss&utm_medium=rss

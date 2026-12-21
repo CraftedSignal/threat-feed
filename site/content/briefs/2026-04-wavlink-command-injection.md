@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-04-17-wavlink-command-injection
+event_id: brief-2026-04-17-wavlink-command-injection
+revision: 2
+activity_at: "2026-04-17T11:16:11Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:442065c34d879e373728a70302036a0449fc58ec961583008e7c218171dcd485
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Wavlink WL-WN530H4 OS Command Injection Vulnerability
 slug: 2026-04-wavlink-command-injection
 description: A remote command injection vulnerability exists in the Wavlink WL-WN530H4 router, specifically in the `strcat/snprintf` function of the `/cgi-bin/internet.cgi` file, allowing attackers to execute arbitrary OS commands.
@@ -8,6 +23,8 @@ types:
   - advisory
 severities:
   - high
+exploitation_evidence:
+  status: unknown
 tags:
   - command-injection
   - router
@@ -20,10 +37,12 @@ mitre_ttps:
   - tactic_id: TA0007
     tactic_name: Discovery
     technique_id: T1068
-    technique_name: Exploitation for Information Discovery
+    technique_name: Exploitation for Privilege Escalation
 cves:
   - id: CVE-2026-6483
     cvss: 7.2
+    epss: 0.1468
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-6483
   - https://vuldb.com/vuln/358021
@@ -54,6 +73,8 @@ rules:
       - linux
 rules_count: 2
 ---
+
+## Overview
 
 A critical OS command injection vulnerability, tracked as CVE-2026-6483, has been identified in Wavlink WL-WN530H4 routers running firmware version 20220721. The flaw resides within the `/cgi-bin/internet.cgi` file, specifically affecting the `strcat/snprintf` function. Successful exploitation enables remote attackers to execute arbitrary OS commands on the affected device.  The vulnerability is triggered by manipulating input to the vulnerable function. A public exploit is available, increasing the risk of widespread exploitation. Users are advised to upgrade to version 2026.04.16 to mitigate the risk. This vulnerability poses a significant threat due to the potential for complete system compromise, potentially leading to data exfiltration, device hijacking, or denial-of-service attacks.
 

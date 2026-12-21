@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-05-22-litellm-privesc
 event_id: brief-2026-05-22-litellm-privesc
-revision: 2
+revision: 3
 activity_at: "2026-05-21T21:18:40Z"
 revision_history:
   - revision: 2
@@ -10,6 +10,16 @@ revision_history:
     summary: Repaired a legacy canonical identity collision
     changed_fields:
       - slug
+    maintenance: true
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:e8ff673c83de90b70631cbc9afde806bdb49b727b305185ed666939088fb92be
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
     maintenance: true
 title: LiteLLM Privilege Escalation via /user/update Endpoint (CVE-2026-47102)
 slug: 2026-05-22-litellm-privesc
@@ -38,7 +48,8 @@ mitre_ttps:
 cves:
   - id: CVE-2026-47102
     cvss: 8.8
-    kev_status: unknown
+    epss: 0.01086
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-47102
 rules:
@@ -64,6 +75,8 @@ rules:
       - webserver
 rules_count: 2
 ---
+
+## Overview
 
 LiteLLM versions prior to 1.83.10 are vulnerable to a privilege escalation via the `/user/update` endpoint (CVE-2026-47102). The vulnerability stems from insufficient access controls on the fields that users can modify within their own account profile. While the endpoint correctly restricts users to only updating their own account, it fails to prevent modification of the `user_role` field. By exploiting this flaw, a standard user can elevate their privileges to `proxy_admin`, gaining unrestricted administrative control over LiteLLM, including all users, teams, keys, models, and prompt history. Users with the `org_admin` role can exploit this vulnerability without chaining any additional flaws, making internal threat actors a significant risk.
 

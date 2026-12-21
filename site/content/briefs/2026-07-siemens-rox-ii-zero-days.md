@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-07-siemens-rox-ii-zero-days
 event_id: brief-2026-07-siemens-rox-ii-zero-days
-revision: 2
+revision: 3
 activity_at: "2026-11-19T18:13:06Z"
 revision_history:
   - revision: 2
@@ -19,6 +19,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:c54be5ef67f0b28034663e406d1df24fbc847db51fd877f32f76cad2f0539a31
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Three Chained Zero-Days in Siemens ROX II OT Switches Lead to Root Access
 slug: 2026-07-siemens-rox-ii-zero-days
 description: Unit 42 and Siemens collaborated to disclose three critical chained zero-day vulnerabilities (CVE-2025-40948, CVE-2025-40947, CVE-2025-40949) in Siemens ROX II operational technology switches, allowing an attacker to achieve arbitrary file disclosure, privilege escalation to root, and persistent root-level code execution.
@@ -104,15 +114,15 @@ mitre_ttps:
 cves:
   - id: CVE-2025-40948
     cvss: 6.8
-    epss: 0.00397
-    kev_status: unknown
+    epss: 0.00413
+    kev_status: "false"
   - id: CVE-2025-40947
     cvss: 7.5
     epss: 0.0054
     kev_status: unknown
   - id: CVE-2025-14847
     cvss: 7.5
-    epss: 0.83007
+    epss: 0.78501
     kev: true
     kev_status: "true"
   - id: CVE-2020-7928

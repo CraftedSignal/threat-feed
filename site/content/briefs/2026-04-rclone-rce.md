@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-04-25-rclone-rce
+event_id: brief-2026-04-25-rclone-rce
+revision: 2
+activity_at: "2026-04-25T12:00:00Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:96917a9941a77160ec7cf4251c6d21600a4531c68d56afdd55abbbb7bbb31aeb
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Rclone Unauthenticated Remote Code Execution Vulnerabilities
 slug: 2026-04-rclone-rce
 description: Rclone versions prior to 1.73.5 are vulnerable to two critical unauthenticated remote code execution vulnerabilities (CVE-2026-41176 and CVE-2026-41179) when the remote control API is enabled without authentication, potentially allowing attackers to execute arbitrary commands and compromise the system.
@@ -8,7 +23,8 @@ types:
   - threat
 severities:
   - critical
-exploited: true
+exploitation_evidence:
+  status: unknown
 tags:
   - vulnerability
   - rce
@@ -28,9 +44,11 @@ mitre_ttps:
     technique_name: Exploitation of Remote Services
 cves:
   - id: CVE-2026-41176
-    epss: 0.063
+    epss: 0.33729
+    kev_status: "false"
   - id: CVE-2026-41179
-    epss: 0.09603
+    epss: 0.08585
+    kev_status: "false"
 references:
   - https://ccb.belgium.be/advisories/warning-two-critical-unauthenticated-code-execution-vulnerabilities-rclone-patch
   - https://github.com/rclone/rclone/security/advisories/GHSA-25qr-6mpr-f7qx
@@ -62,6 +80,8 @@ rules:
       - linux
 rules_count: 2
 ---
+
+## Overview
 
 Two critical unauthenticated remote code execution vulnerabilities, CVE-2026-41176 and CVE-2026-41179, have been discovered in Rclone versions prior to 1.73.5. Rclone is a command-line program used to manage files on cloud storage services. These vulnerabilities can be exploited if the Rclone remote control (RC) API is enabled without proper authentication (e.g., `--rc-user/--rc-pass/--rc-htpasswd`). An attacker with network access to a vulnerable Rclone instance can bypass authentication, execute arbitrary commands, and potentially gain full system compromise. As organizations increasingly rely on cloud storage, vulnerabilities in tools like Rclone can have significant impact by enabling data theft and lateral movement. The vulnerabilities were reported on April 24, 2026, with no known active exploitation as of April 23, 2026.
 

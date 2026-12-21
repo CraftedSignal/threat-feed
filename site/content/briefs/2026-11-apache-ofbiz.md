@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-04-apache-ofbiz
 event_id: brief-2026-11-04-apache-ofbiz
-revision: 3
+revision: 4
 activity_at: "2026-11-05T19:22:51Z"
 revision_history:
   - revision: 2
@@ -28,6 +28,16 @@ revision_history:
       - updates
     source_urls:
       - https://pwn.watch/i/apache-ofbiz-24-09-08-unauthenticated-rce-auth-bypass-nov-2026
+  - revision: 4
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:1f6fb5839c73acf99e5be2015d543aa568e38eefb42042a6018ab61a50532c3d
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Apache OFBiz: Multiple vulnerabilities (CVE-2026-66903, CVE-2026-68524)'
 slug: 2026-11-apache-ofbiz
 description: Apache OFBiz versions prior to 24.09.08 are vulnerable to critical flaws including authenticated path traversal in Catalog Image Management and pre-authentication remote code execution.
@@ -54,7 +64,10 @@ cpes:
 vendors:
   - Apache
 products:
-  - OFBiz (< 24.09.08)
+  - OFBiz
+product_versions:
+  - product: OFBiz
+    range: < 24.09.08
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -72,6 +85,7 @@ cves:
   - id: CVE-2026-66903
     kev_status: "false"
   - id: CVE-2026-68524
+    epss: 0.03994
     kev_status: "false"
   - id: CVE-2026-83542
     kev_status: unknown
@@ -127,6 +141,7 @@ updates:
       - https://pwn.watch/i/apache-ofbiz-24-09-08-unauthenticated-rce-auth-bypass-nov-2026
 ---
 
+## Overview
 The Apache Software Foundation has released security updates for Apache OFBiz to address multiple vulnerabilities, including two identified CVEs. The most severe issue allows for pre-authentication remote code execution, while the second vulnerability enables path traversal within the Catalog Image Management component. These vulnerabilities affect all versions prior to 24.09.08.
 
 ## Impact

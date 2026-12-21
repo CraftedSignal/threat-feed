@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-08-microsoft-security-updates
 event_id: brief-2026-08-microsoft-security-updates
-revision: 3
+revision: 4
 activity_at: "2026-12-21T21:31:28Z"
 revision_history:
   - revision: 2
@@ -28,6 +28,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 4
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:5f5dd728908415bce3af81a0fa6ac4de6a8bb225e83f8bb231c7a45121e8a1c1
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Microsoft August updates and a separate Linux kernel advisory — corrected roundup
 slug: 2026-08-microsoft-security-updates
 description: A corrected account of 28 Microsoft CVEs and one separate Linux kernel CVE, with per-product applicability and remediation.
@@ -162,8 +172,8 @@ cves:
     kev_status: unknown
   - id: CVE-2026-62815
     cvss: 9.8
-    epss: 0.00982
-    kev_status: unknown
+    epss: 0.01238
+    kev_status: "false"
   - id: CVE-2026-63513
     cvss: 7.8
     epss: 0.00352
@@ -191,8 +201,8 @@ cves:
     kev_status: unknown
   - id: CVE-2026-72971
     cvss: 5.5
-    epss: 0.00473
-    kev_status: unknown
+    epss: 0.00475
+    kev_status: "false"
   - id: CVE-2026-61355
     cvss: 7.8
     epss: 0.00311

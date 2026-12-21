@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-10-31-puwell-rce
 event_id: brief-2026-10-31-puwell-rce
-revision: 1
+revision: 2
 activity_at: "2026-10-31T00:04:15Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:42e841f2d49e27eb23d0f706186410843c7160b644824335052c2d1ef27fb7a6
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Puwell IP Camera: Unauthenticated remote code execution via DebugShell (CVE-2026-61515)'
 slug: 2026-10-puwell-rce
 description: Puwell IP cameras (firmware 2.x - 4.x) contain an unauthenticated remote code execution vulnerability in a DebugShell interface on TCP port 34567, which is currently being targeted by botnets.
@@ -49,7 +60,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-61515
     cvss: 9.8
-    epss: 0.02438
+    epss: 0.01617
     kev_status: "false"
 references:
   - https://sploitus.com/exploit?id=56BE1C3D-0D94-5265-90F2-AE170EDCDB82
@@ -94,6 +105,8 @@ action_plan:
   gaps:
     - Visibility into internal process execution on camera devices.
 ---
+
+## Overview
 
 Puwell IP cameras running firmware versions 2.x through 4.x expose an undocumented 'DebugShell' interface on TCP port 34567. This interface processes JSON-formatted commands without requiring authentication and executes them directly via the system shell with root-level privileges. A functional proof-of-concept exploit is publicly available. The vulnerability has been identified as a vector in real-world botnet campaigns targeting IoT infrastructure.
 

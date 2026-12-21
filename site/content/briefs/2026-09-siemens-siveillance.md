@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-09-siemens-siveillance
 event_id: brief-2026-09-siemens-siveillance
-revision: 2
+revision: 3
 activity_at: "2026-12-21T19:42:26Z"
 revision_history:
   - revision: 2
@@ -14,6 +14,16 @@ revision_history:
       - lastmod
       - summary
       - ttps
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:0e674f16dfbae85515a1980558351219c39051f72cb3fc786e2bac266a810778
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Arbitrary File Upload Vulnerability in Siemens Siveillance Control
 slug: 2026-09-siemens-siveillance
 description: The Siemens OIS file-upload vulnerability requires adjacent-network access and low privileges and could permit root compromise; apply the fixed release for the matching Control/Control Pro branch.
@@ -54,8 +64,8 @@ mitre_ttps:
 cves:
   - id: CVE-2026-50093
     cvss: 9
-    epss: 0.00191
-    kev_status: unknown
+    epss: 0.00215
+    kev_status: "false"
 references:
   - https://www.cisa.gov/news-events/ics-advisories/icsa-26-265-03
   - https://cert-portal.siemens.com/productcert/html/ssa-254516.html

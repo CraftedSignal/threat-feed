@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-11-18-wordpress-plugin-vulnerabilities
 event_id: brief-2026-11-18-wordpress-plugin-vulnerabilities
-revision: 1
+revision: 2
 activity_at: "2026-11-18T12:47:55Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:e54ba71d56cba7b0f2639423b8a216173fb062189b0cffaa732721fb329720b9
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'WordPress Plugins: Multiple vulnerabilities identified by ARK WP Scanner'
 slug: 2026-11-wordpress-plugin-vulnerabilities
 description: Three vulnerabilities, including authentication bypass, CSRF, and resource exhaustion, were identified and patched in the WordPress plugins ElementsKit Elementor Addons, Aruba HiSpeed Cache, and Conditional Fields for Contact Form 7.
@@ -51,13 +62,14 @@ mitre_ttps:
     confidence_band: high
 cves:
   - id: CVE-2026-23693
-    kev_status: unknown
+    epss: 0.01252
+    kev_status: "false"
   - id: CVE-2026-23694
     epss: 0.00254
     kev_status: "false"
   - id: CVE-2026-25863
     cvss: 7.5
-    epss: 0.00451
+    epss: 0.00573
     kev_status: "false"
 references:
   - https://cveawg.mitre.org/api/cve/CVE-2026-23693

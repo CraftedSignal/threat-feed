@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-13-fleet-vulnerabilities
 event_id: brief-2026-11-13-fleet-vulnerabilities
-revision: 3
+revision: 4
 activity_at: "2026-11-19T17:20:31Z"
 revision_history:
   - revision: 2
@@ -30,6 +30,16 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-130758
+  - revision: 4
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:221a6af284177b72dae3b507f5701bc03e7afa54b9dd8b9cf495147e34a2e1b0
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Fleet: Multiple vulnerabilities'
 slug: 2026-11-fleet-vulnerabilities
 description: Fleet contains multiple vulnerabilities that enable a remote, authenticated attacker to perform a denial-of-service attack or escalate privileges to administrator.
@@ -67,7 +77,7 @@ cve_verification:
 cves:
   - id: CVE-2026-130758
     cvss: 7.2
-    epss: 0.0049
+    epss: 0.00355
     kev_status: "false"
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4559

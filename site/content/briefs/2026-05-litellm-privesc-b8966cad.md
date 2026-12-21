@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-05-litellm-privesc
 event_id: brief-2026-05-litellm-privesc
-revision: 3
+revision: 4
 activity_at: "2026-11-19T22:16:42Z"
 revision_history:
   - revision: 2
@@ -29,6 +29,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 4
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:14c01b9d6061540818b280dccffce6c7c9e5c489e9a895c028881c59daa7c0a0
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: LiteLLM Privilege Escalation via API Key Creation (CVE-2026-47101)
 slug: 2026-05-litellm-privesc-b8966cad
 description: LiteLLM versions prior to 1.83.14 allow an authenticated internal user to create API keys that bypass role-based access controls, potentially leading to full privilege escalation to proxy_admin due to a lack of verification of specified routes within the user's own permissions (CVE-2026-47101).
@@ -76,16 +86,16 @@ cves:
     kev_status: unknown
   - id: CVE-2026-47102
     cvss: 8.8
-    epss: 0.00378
-    kev_status: unknown
+    epss: 0.01086
+    kev_status: "false"
   - id: CVE-2026-40217
     cvss: 8.8
-    epss: 0.00709
+    epss: 0.83124
     kev: true
     kev_status: "true"
   - id: CVE-2026-42271
     cvss: 8.8
-    epss: 0.53701
+    epss: 0.94499
     kev: true
     kev_status: "true"
 references:

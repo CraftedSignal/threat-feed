@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2024-01-02-oauth2-proxy-bypass
 event_id: brief-2024-01-02-oauth2-proxy-bypass
-revision: 2
+revision: 3
 activity_at: "2026-12-21T19:05:51Z"
 revision_history:
   - revision: 2
@@ -20,6 +20,16 @@ revision_history:
       - references
       - rules
       - summary
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:afd87aec98d704931248c7cb8e0cec9d5b9a84a846b0e095d71833c72ee4d50a
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: OAuth2 Proxy Authentication Bypass via X-Forwarded-Uri Spoofing
 slug: 2024-01-oauth2-proxy-bypass
 description: OAuth2 Proxy authentication can be bypassed in affected reverse-proxy and skip-auth configurations. Remediation requires both the patched release and correctly configured trusted proxy boundaries.
@@ -52,7 +62,8 @@ mitre_ttps:
 cves:
   - id: CVE-2026-40575
     cvss: 9.1
-    kev_status: unknown
+    epss: 0.00548
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-40575
   - https://www.cve.org/CVERecord?id=CVE-2026-40575

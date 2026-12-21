@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-17-adobe-aem-security-bypass
 event_id: brief-2026-12-17-adobe-aem-security-bypass
-revision: 2
+revision: 3
 activity_at: "2026-12-17T18:44:34Z"
 revision_history:
   - revision: 2
@@ -19,6 +19,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cve.org/CVERecord?id=CVE-2025-54249
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:65e51504c8e14fad26314a6da4aa5864efed8319ceaacc4c79624d46311557e4
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Adobe Experience Manager: Security bypass and information disclosure'
 slug: 2026-12-adobe-aem-security-bypass
 description: Adobe Experience Manager contains multiple vulnerabilities that can be exploited by a remote, authenticated attacker to bypass security measures and disclose sensitive information.
@@ -63,7 +73,7 @@ cve_verification:
 cves:
   - id: CVE-2025-54249
     cvss: 6.5
-    epss: 0.24631
+    epss: 0.25785
     kev: true
     kev_status: "true"
 references:

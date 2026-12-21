@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-07-ta488-zimbra-half-click
 event_id: brief-2026-07-ta488-zimbra-half-click
-revision: 3
+revision: 4
 activity_at: "2026-11-28T12:37:06Z"
 revision_history:
   - revision: 2
@@ -38,6 +38,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 4
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:c66200ba4af49ec2f2707b6b1ee7d834ee95720c05b973e0bd7335a234fa5fb7
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Roundcube Webmail: Remote code execution via PHP object deserialization (CVE-2025-49113)'
 slug: 2026-07-ta488-zimbra-half-click
 description: Roundcube Webmail versions prior to 1.5.10 and 1.6.11 contain a deserialization vulnerability in upload.php that enables remote code execution by authenticated users.
@@ -182,16 +192,16 @@ mitre_ttps:
 cves:
   - id: CVE-2025-66376
     cvss: 7.2
-    epss: 0.12009
+    epss: 0.20227
     kev: true
     kev_status: "true"
   - id: CVE-2026-8496
     cvss: 6.1
-    epss: 0.00283
-    kev_status: unknown
+    epss: 0.00448
+    kev_status: "false"
   - id: CVE-2025-49113
     cvss: 9.9
-    epss: 0.94741
+    epss: 0.99604
     kev: true
     kev_status: "true"
 references:

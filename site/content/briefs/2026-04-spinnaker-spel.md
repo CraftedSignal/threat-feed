@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-04-20-spinnaker-spel
 event_id: brief-2026-04-20-spinnaker-spel
-revision: 1
+revision: 2
 activity_at: "2026-04-20T21:19:10Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:57097525e38f30164ad8a0e6e75ba97a0b4416d71c23b4cb5682d0a8509a2424
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Spinnaker Echo Service Vulnerable to Spring Expression Language Injection
 slug: 2026-04-spinnaker-spel
 description: Unrestricted access to the JVM via Spring Expression Language (SPeL) in Spinnaker's Echo service allows for arbitrary code execution, enabling attackers to invoke commands and access files.
@@ -26,7 +37,8 @@ mitre_ttps:
 cves:
   - id: CVE-2026-32613
     cvss: 9.9
-    kev_status: unknown
+    epss: 0.0061
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-32613
 rules:
@@ -54,6 +66,8 @@ rules:
       - linux
 rules_count: 2
 ---
+
+## Overview
 
 Spinnaker is an open-source, multi-cloud continuous delivery platform. The Echo service, like other services within Spinnaker, utilizes Spring Expression Language (SPeL) for processing information, specifically concerning expected artifacts. However, versions prior to 2026.1.0, 2026.0.1, 2025.4.2, and 2025.3.2 did not restrict the context of SPeL to a set of trusted classes, granting full JVM access, unlike Orca. This unrestricted access enables a user to leverage arbitrary Java classes, facilitating deep system access. This vulnerability allows attackers to execute arbitrary commands, access sensitive files, and potentially compromise the entire Spinnaker environment. Defenders should upgrade to patched versions or disable the Echo service as a workaround to mitigate this critical risk.
 

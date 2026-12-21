@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-05-frostyneighbor-ukraine
 event_id: brief-2026-05-frostyneighbor-ukraine
-revision: 2
+revision: 3
 activity_at: "2026-11-19T22:16:42Z"
 revision_history:
   - revision: 2
@@ -20,6 +20,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:9952d5106ae75dbab2dfdab2ac58f4664a6c5d2ff5fb44e67f886f5002033b67
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: FrostyNeighbor Targets Ukraine with Updated PicassoLoader Chain
 slug: 2026-05-frostyneighbor-ukraine
 description: The FrostyNeighbor threat actor is targeting Ukrainian governmental organizations with spearphishing emails containing malicious PDFs that deliver a JavaScript dropper (PicassoLoader) and ultimately a Cobalt Strike beacon.
@@ -120,13 +130,13 @@ mitre_ttps:
 cves:
   - id: CVE-2023-43770
     cvss: 6.1
-    epss: 0.58483
+    epss: 0.6366
     kev: true
     kev_status: "true"
   - id: CVE-2026-8496
     cvss: 6.1
-    epss: 0.00431
-    kev_status: unknown
+    epss: 0.00448
+    kev_status: "false"
   - id: CVE-2024-42009
     cvss: 9.3
     epss: 0.81537
@@ -138,7 +148,7 @@ cves:
     kev_status: unknown
   - id: CVE-2025-49113
     cvss: 9.9
-    epss: 0.99032
+    epss: 0.99604
     kev: true
     kev_status: "true"
 references:

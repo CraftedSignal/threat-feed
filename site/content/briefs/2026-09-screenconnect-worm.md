@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-09-screenconnect-worm
 event_id: brief-2026-09-screenconnect-worm
-revision: 2
+revision: 3
 activity_at: "2026-11-19T18:13:06Z"
 revision_history:
   - revision: 2
@@ -19,6 +19,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:62ce77b29f090307a885aaf1a84d336830474d30bdf43b641e1540db9f6741ee
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Worm-like Campaign Leveraging Modified ScreenConnect Clients
 slug: 2026-09-screenconnect-worm
 description: Threat actors are using social engineering to deploy modified, backdoored ScreenConnect clients that automate multi-stage payload execution and self-propagation across connected remote hosts.
@@ -83,7 +93,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-84869
     cvss: 9.9
-    epss: 0.00382
+    epss: 0.01317
     kev: true
     kev_status: "true"
 references:

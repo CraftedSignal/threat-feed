@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-04-18-dolibarr-rce
+event_id: brief-2026-04-18-dolibarr-rce
+revision: 2
+activity_at: "2026-04-18T12:00:00Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:6d3be109406abdcf6db17602dfc4e207caac3684b578e20356d7cce04f242039
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Dolibarr OS Command Injection via MAIN_ODT_AS_PDF Configuration
 slug: 2026-04-dolibarr-rce
 description: Dolibarr versions 22.0.4 and earlier are vulnerable to OS Command Injection via the MAIN_ODT_AS_PDF configuration, allowing an authenticated administrator to inject a malicious payload, leading to arbitrary operating system command execution.
@@ -8,6 +23,8 @@ types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
 tags:
   - command-injection
   - rce
@@ -19,6 +36,8 @@ mitre_ttps:
     technique_name: Command and Scripting Interpreter
 cves:
   - id: CVE-2026-23500
+    epss: 0.01017
+    kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-w5j3-8fcr-h87w
 rules:
@@ -46,6 +65,8 @@ rules:
       - linux
 rules_count: 2
 ---
+
+## Overview
 
 Dolibarr, a popular open-source ERP and CRM system, is susceptible to OS Command Injection (RCE) in versions up to 22.0.4. This vulnerability, identified as CVE-2026-23500, stems from insufficient validation of the `MAIN_ODT_AS_PDF` configuration setting. An attacker with administrative privileges can inject malicious commands into this setting, which are then executed by the server during ODT to PDF conversion processes. The vulnerability resides in `htdocs/includes/odtphp/odf.php`, where the application constructs a shell command using the unfiltered `MAIN_ODT_AS_PDF` value. Successful exploitation enables arbitrary command execution on the server, potentially leading to complete system compromise.
 

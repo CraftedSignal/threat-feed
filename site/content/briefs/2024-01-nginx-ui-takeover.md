@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2024-01-09-nginx-ui-takeover
 event_id: brief-2024-01-09-nginx-ui-takeover
-revision: 2
+revision: 3
 activity_at: "2026-11-20T03:11:01Z"
 revision_history:
   - revision: 2
@@ -22,6 +22,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:5a7c09739f039622e5a8205fd1f6ffa04a93b89a9d6c5ac2503bce7aa4e23d72
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Unauthenticated Remote Takeover of Nginx-UI via MCP Endpoint
 slug: 2024-01-nginx-ui-takeover
 description: Nginx-UI is vulnerable to unauthenticated remote takeover due to a missing authentication check on the `/mcp_message` endpoint, allowing attackers to invoke MCP tools without authentication, leading to arbitrary nginx configuration modification, traffic interception, service disruption, configuration exfiltration, and credential harvesting; the default empty IP whitelist allows access from any network attacker.
@@ -149,27 +159,27 @@ mitre_ttps:
 cves:
   - id: CVE-2024-1708
     cvss: 8.4
-    epss: 0.85271
+    epss: 0.95436
     kev: true
     kev_status: "true"
   - id: CVE-2025-2749
     cvss: 7.2
-    epss: 0.04902
+    epss: 0.04163
     kev: true
     kev_status: "true"
   - id: CVE-2026-20133
     cvss: 6.5
-    epss: 0.01356
+    epss: 0.34857
     kev: true
     kev_status: "true"
   - id: CVE-2026-32202
     cvss: 4.3
-    epss: 0.07193
+    epss: 0.68629
     kev: true
     kev_status: "true"
   - id: CVE-2026-34621
     cvss: 8.6
-    epss: 0.12155
+    epss: 0.0734
     kev: true
     kev_status: "true"
   - id: CVE-2026-33032

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-11-microsoft-patch-tuesday-f6a83d66
 event_id: brief-2026-11-11-microsoft-patch-tuesday-f6a83d66
-revision: 4
+revision: 5
 activity_at: "2026-11-14T08:15:29Z"
 revision_history:
   - revision: 2
@@ -39,6 +39,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-november-2026/
+  - revision: 5
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:3e7edfd8c8524acf4aae03e55fbef6aa2c012c3c64a3188af9d9f360989c53c2
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Microsoft: November 2026 Patch Tuesday Security Updates'
 slug: 2026-11-microsoft-patch-tuesday-f6a83d66
 description: Microsoft released 1,252 patches for November 2026, including 68 critical vulnerabilities and one actively exploited zero-day (CVE-2026-124194) involving silent NTLMv2 credential harvesting in Outlook.
@@ -104,11 +114,11 @@ mitre_ttps:
 cves:
   - id: CVE-2026-116928
     cvss: 9.8
-    epss: 0.01161
+    epss: 0.08959
     kev_status: "false"
   - id: CVE-2026-124194
     cvss: 6.5
-    epss: 0.0162
+    epss: 0.24894
     kev: true
     kev_status: "true"
   - id: CVE-2026-113753
@@ -189,6 +199,8 @@ updates:
     source_urls:
       - https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-november-2026/
 ---
+
+## Overview
 
 The November 2026 security release addresses 1,252 vulnerabilities, with a specific focus on remote code execution (RCE) in identity services (LDAP, AD DS) and preview-pane triggered vulnerabilities in Microsoft Office. A notable zero-day, CVE-2026-124194, is actively exploited in the wild, allowing unprompted NTLMv2 hash disclosure. Critical RCE vulnerabilities (CVE-2026-112967, CVE-2026-116928) present significant risk to Windows network services.
 

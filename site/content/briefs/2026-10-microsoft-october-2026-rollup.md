@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-microsoft-october-2026-rollup
 event_id: brief-2026-10-microsoft-october-2026-rollup
-revision: 2
+revision: 3
 activity_at: "2026-11-19T16:15:02Z"
 revision_history:
   - revision: 2
@@ -18,6 +18,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:f1b6720079ea6bca4c9d1549ca77f475318027e86d2c9f14a1c702b9d9a1c875
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Microsoft October 2026 Monthly Security Updates
 slug: 2026-10-microsoft-october-2026-rollup
 description: Microsoft's October 2026 security rollup addresses multiple vulnerabilities across its product ecosystem, including CVE-2026-96951 which is confirmed as actively exploited in the wild.
@@ -79,20 +89,24 @@ affected_os:
 cves:
   - id: CVE-2026-96951
     cvss: 8.8
+    epss: 0.13093
     kev: true
     kev_status: "true"
   - id: CVE-2026-84008
     cvss: 7.5
-    kev_status: unknown
+    epss: 0.00969
+    kev_status: "false"
   - id: CVE-2026-96957
     cvss: 8.8
     kev_status: unknown
   - id: CVE-2026-96959
     cvss: 7.5
-    kev_status: unknown
+    epss: 0.01174
+    kev_status: "false"
   - id: CVE-2026-96958
     cvss: 7.5
-    kev_status: unknown
+    epss: 0.01203
+    kev_status: "false"
   - id: CVE-2026-66822
     cvss: 5.9
     kev_status: unknown

@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-12-08-sap-patches
 event_id: brief-2026-12-08-sap-patches
-revision: 1
+revision: 2
 activity_at: "2026-12-08T15:53:50Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:2af08f9017ac5f89e7055f9145aaee91c5170d5ce24ebbd645bff72c427a1d48
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'SAP: Multiple Critical Vulnerabilities in December 2026 Patch Day'
 slug: 2026-12-sap-patches
 description: SAP released 38 security notes addressing 61 vulnerabilities, including multiple critical-severity flaws across Commerce Cloud, Kyma Runtime, S4CRM, HANA, and the Cloud SDK for JavaScript.
@@ -59,6 +70,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-120164
     cvss: 10
+    epss: 0.01243
     kev_status: "false"
   - id: CVE-2026-120166
     cvss: 9.6
@@ -68,11 +80,14 @@ cves:
     kev_status: "false"
   - id: CVE-2026-120172
     cvss: 9.1
+    epss: 0.0108
     kev_status: "false"
   - id: CVE-2026-40477
-    kev_status: unknown
+    epss: 0.00885
+    kev_status: "false"
   - id: CVE-2026-91403
-    kev_status: unknown
+    epss: 0.00422
+    kev_status: "false"
 references:
   - https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/
 action_plan:

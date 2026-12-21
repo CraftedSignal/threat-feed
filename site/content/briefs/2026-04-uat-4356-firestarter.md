@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-04-25-uat-4356-firestarter
 event_id: brief-2026-04-25-uat-4356-firestarter
-revision: 2
+revision: 3
 activity_at: "2026-11-20T01:37:27Z"
 revision_history:
   - revision: 2
@@ -21,6 +21,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:5f6990e99d00f0edb1e5c5922a28b54cebb9d640a4effcbc40f7f6076b14e22b
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: UAT-4356 FIRESTARTER Backdoor Targeting Cisco Firepower Devices
 slug: 2026-04-uat-4356-firestarter
 description: UAT-4356 is actively targeting Cisco Firepower devices running FXOS, exploiting CVE-2025-20333 and CVE-2025-20362 to deploy the FIRESTARTER backdoor which allows remote access and control by injecting malicious shellcode into the LINA process.
@@ -77,18 +87,18 @@ mitre_ttps:
 cves:
   - id: CVE-2025-20333
     cvss: 9.9
-    epss: 0.25141
+    epss: 0.72116
     kev: true
     kev_status: "true"
   - id: CVE-2025-20362
     cvss: 6.5
-    epss: 0.44084
+    epss: 0.86863
     kev: true
     kev_status: "true"
   - id: CVE-2025-20363
     cvss: 9
-    epss: 0.0529
-    kev_status: unknown
+    epss: 0.07304
+    kev_status: "false"
 references:
   - https://blog.talosintelligence.com/uat-4356-firestarter/
   - https://cyber.gc.ca/en/alerts-advisories/al25-012-vulnerabilities-impacting-cisco-asa-ftd-devices-cve-2025-20333-cve-2025-20362-cve-2025-20363

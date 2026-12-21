@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-05-06-redis-rce
 event_id: brief-2026-05-06-redis-rce
-revision: 2
+revision: 3
 activity_at: "2026-10-26T20:05:14Z"
 revision_history:
   - revision: 2
@@ -23,6 +23,16 @@ revision_history:
       - updates
     source_urls:
       - https://sploitus.com/exploit?id=KS:EXPLOITS-LINUX-REDIS-VALKEY_CVE_2026_25243_RCE&utm_source=rss&utm_medium=rss
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:60619409b04e7232871c7a2287cbb5f6dd38d03e3ec47e91882ce4d6964783ca
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Multiple Vulnerabilities in Redis Allow Remote Code Execution
 slug: 2026-05-redis-rce
 description: Multiple vulnerabilities in Redis could allow an attacker to execute arbitrary code remotely, potentially leading to complete system compromise.
@@ -42,24 +52,29 @@ tags:
   - rce
   - vulnerability
 vendors:
-  - Redis
   - Cisco
   - Microsoft
+  - Redis
 products:
-  - Redis (< 8.6.3)
-  - Cisco Unified Communications Manager
-  - Cisco Unified Communications Manager Session Management Edition
-  - Microsoft Edge Stable Channel (< 149.0.4022.62)
-  - Cisco Unified Communications Manager Release 14 < 14SU6
-  - Cisco Unified Communications Manager Release 15 < 15SU5
-  - Cisco Unified Communications Manager Session Management Edition Release 14 < 14SU6
-  - Cisco Unified Communications Manager Session Management Edition Release 15 < 15SU5
-  - Unified Communications Manager
-  - Unified Communications Manager Session Management Edition
   - Cisco Unified CM
   - Cisco Unified CM SME
+  - Cisco Unified Communications Manager
+  - Cisco Unified Communications Manager Release 14 < 14SU6
+  - Cisco Unified Communications Manager Release 15 < 15SU5
+  - Cisco Unified Communications Manager Session Management Edition
+  - Cisco Unified Communications Manager Session Management Edition Release 14 < 14SU6
+  - Cisco Unified Communications Manager Session Management Edition Release 15 < 15SU5
+  - Microsoft Edge Stable Channel
+  - Redis
+  - Unified Communications Manager
   - Unified Communications Manager < 14SU6
+  - Unified Communications Manager Session Management Edition
   - Unified Communications Manager Session Management Edition < 14SU6
+product_versions:
+  - product: Microsoft Edge Stable Channel
+    range: < 149.0.4022.62
+  - product: Redis
+    range: < 8.6.3
 affected_os:
   - Linux
   - macOS
@@ -71,15 +86,15 @@ mitre_ttps:
 cves:
   - id: CVE-2026-23479
     cvss: 8.8
-    epss: 0.01659
+    epss: 0.03134
     kev_status: "false"
   - id: CVE-2026-23631
     cvss: 8.1
-    epss: 0.03088
+    epss: 0.04193
     kev_status: "false"
   - id: CVE-2026-25243
     cvss: 8.8
-    epss: 0.04033
+    epss: 0.05831
     kev_status: "false"
   - id: CVE-2026-20253
     kev_status: unknown
@@ -168,6 +183,8 @@ updates:
     source_urls:
       - https://sploitus.com/exploit?id=KS:EXPLOITS-LINUX-REDIS-VALKEY_CVE_2026_25243_RCE&utm_source=rss&utm_medium=rss
 ---
+
+## Overview
 
 On May 6, 2026, CERT-FR published an advisory regarding multiple vulnerabilities discovered in Redis, a popular in-memory data structure store. These vulnerabilities, detailed in Redis security bulletins GHSA-8ghh-qpmp-7826, GHSA-93m2-935m-8rj3, and GHSA-c8h9-259x-jff4, could allow a remote attacker to execute arbitrary code on a vulnerable system. The vulnerabilities impact all versions of Redis. Successful exploitation could lead to a complete compromise of the Redis server and any data it holds. Defenders should apply patches or workarounds as soon as possible to mitigate the risk.
 

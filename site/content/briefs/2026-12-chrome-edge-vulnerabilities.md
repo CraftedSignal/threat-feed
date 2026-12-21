@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-08-chrome-edge-vulnerabilities
 event_id: brief-2026-12-08-chrome-edge-vulnerabilities
-revision: 2
+revision: 3
 activity_at: "2026-12-09T04:28:29Z"
 revision_history:
   - revision: 2
@@ -17,6 +17,16 @@ revision_history:
       - updates
     source_urls:
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141684
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:1c7c46b15ec93f2813a240b26de53ce54e6fdc5f463209758c52b9533990726b
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Google Chrome and Microsoft Edge: Multiple vulnerabilities'
 slug: 2026-12-chrome-edge-vulnerabilities
 description: Multiple unspecified vulnerabilities in Google Chrome and Microsoft Edge may allow attackers to execute arbitrary code, bypass security controls, cause denial-of-service, or manipulate/disclose data.
@@ -52,6 +62,7 @@ cve_verification:
     checked_at: 2026-12-09T04:26:20.09780517Z
 cves:
   - id: CVE-2026-141684
+    epss: 0.00566
     kev_status: "false"
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1130

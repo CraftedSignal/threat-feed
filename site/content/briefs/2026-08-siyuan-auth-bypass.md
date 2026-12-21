@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-08-siyuan-auth-bypass
 event_id: brief-2026-08-siyuan-auth-bypass
-revision: 1
+revision: 2
 activity_at: "2026-08-12T20:54:23Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:fb12590774a9dec16456189e85993710b041d8767bd9ca7467688c337ba9d588
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Authentication Bypass in SiYuan Publish API
 slug: 2026-08-siyuan-auth-bypass
 description: SiYuan versions prior to 3.7.4 contain an authentication bypass vulnerability allowing unauthenticated remote attackers to retrieve decrypted content from encrypted notebooks.
@@ -45,9 +56,14 @@ tags:
 vendors:
   - SiYuan
 products:
-  - SiYuan (< 3.7.4)
-  - SiYuan (<= 3.7.2)
-  - SiYuan (<= 3.7.3)
+  - SiYuan
+product_versions:
+  - product: SiYuan
+    range: < 3.7.4
+  - product: SiYuan
+    range: <= 3.7.2
+  - product: SiYuan
+    range: <= 3.7.3
 affected_os:
   - Windows
   - Linux
@@ -175,7 +191,7 @@ cves:
   - id: CVE-2026-72807
     cvss: 8
     epss: 0.00199
-    kev_status: unknown
+    kev_status: "false"
   - id: CVE-2026-73041
     cvss: 9
     epss: 0.00234
@@ -392,6 +408,8 @@ updates:
     source_urls:
       - https://github.com/advisories/GHSA-v684-q882-jgmq
 ---
+
+## Overview
 
 SiYuan versions before 3.7.4 contain a critical authentication bypass vulnerability (CVE-2026-72789) within the application's publish API. The defect stems from an improper access control validation logic where encrypted notebooks are incorrectly treated as publicly accessible by default. When a user has unlocked an encrypted notebook, the application fails to verify the requestor's authorization, enabling anonymous remote users to enumerate and exfiltrate decrypted document content. This flaw allows attackers to bypass intended security boundaries without possessing the necessary encryption keys. Defenders should prioritize updating to v3.7.4 or later to remediate this improper authorization, which significantly exposes sensitive notebook data to unauthorized disclosure.
 

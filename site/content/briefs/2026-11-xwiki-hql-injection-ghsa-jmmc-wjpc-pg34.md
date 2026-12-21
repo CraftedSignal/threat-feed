@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-20-xwiki-hql-injection-ghsa-jmmc-wjpc-pg34
 event_id: brief-2026-11-20-xwiki-hql-injection-ghsa-jmmc-wjpc-pg34
-revision: 2
+revision: 3
 activity_at: "2026-12-01T18:44:53Z"
 revision_history:
   - revision: 2
@@ -19,6 +19,16 @@ revision_history:
       - updates
     source_urls:
       - https://sploitus.com/exploit?id=4AA896B0-4717-5F8F-86B4-876AEBA842D3&utm_source=rss&utm_medium=rss
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:698f8d341201a3c3ddb3a3814500b91d5e262afe78e5210c55a12eafeabd549c
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'XWiki Platform: REST API HQL injection (CVE-2026-61689)'
 slug: 2026-11-xwiki-hql-injection-ghsa-jmmc-wjpc-pg34
 description: An unauthenticated HQL injection vulnerability in the XWiki Platform REST API allows attackers to perform blind data extraction from the underlying database, including sensitive password hashes.
@@ -75,7 +85,7 @@ cve_verification:
     checked_at: 2026-12-01T18:44:07.605477494Z
 cves:
   - id: CVE-2026-61689
-    epss: 0.00801
+    epss: 0.01868
     kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-jmmc-wjpc-pg34

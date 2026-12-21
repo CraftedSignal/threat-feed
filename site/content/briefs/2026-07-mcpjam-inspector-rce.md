@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-07-mcpjam-inspector-rce
 event_id: brief-2026-07-mcpjam-inspector-rce
-revision: 1
+revision: 2
 activity_at: "2026-07-07T14:47:44Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:e0d9ebbf4ab961e9977e541214022f1d3c34909d4d163711cd2a9426d3c96354
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'MCPJam Inspector: Remote Code Execution (CVE-2026-23744)'
 slug: 2026-07-mcpjam-inspector-rce
 description: A publicly available exploit has been released for CVE-2026-23744, a critical remote code execution vulnerability in MCPJam Inspector affecting versions 1.4.2 and earlier.
@@ -57,7 +68,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-23744
     cvss: 9.8
-    epss: 0.43671
+    epss: 0.69351
     kev_status: "false"
 references:
   - https://sploitus.com/exploit?id=67E7B26C-E88D-57CD-98B5-8C7095D17279

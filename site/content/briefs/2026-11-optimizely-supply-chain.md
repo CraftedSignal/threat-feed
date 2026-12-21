@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-17-optimizely-supply-chain
 event_id: brief-2026-11-17-optimizely-supply-chain
-revision: 6
+revision: 7
 activity_at: "2026-11-24T23:25:33Z"
 revision_history:
   - revision: 2
@@ -83,6 +83,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 7
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:7e9651a1fb707f68f564fd9f2194126573e5a87cce85eb200b76314491f5a004
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Optimizely: Malicious JavaScript injection via supply chain attack'
 slug: 2026-11-optimizely-supply-chain
 description: An unauthorized party exploited a vulnerability in the Optimizely Experimentation platform to inject malicious JavaScript into 178 customer websites, enabling the distribution of a multi-purpose malware kit to visitors.
@@ -158,7 +168,7 @@ cve_verification:
 cves:
   - id: CVE-2026-132224
     cvss: 8.7
-    epss: 0.00426
+    epss: 0.01121
     kev: true
     kev_status: "true"
 references:

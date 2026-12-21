@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-12-10-cirrus-link-mqtt-engine
 event_id: brief-2026-12-10-cirrus-link-mqtt-engine
-revision: 1
+revision: 2
 activity_at: "2026-12-10T19:32:02Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:d32fe5fb34425832580cae8bfbf7dc7bfaf3f71655bfab9f5094d39fc26ec64b
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Cirrus Link Solutions MQTT Engine: Arbitrary Code Execution and Denial of Service (CVE-2026-129747, CVE-2026-134908)'
 slug: 2026-12-cirrus-link-mqtt-engine
 description: The Cirrus Link MQTT Engine module for Inductive Automation Ignition contains two vulnerabilities that allow unauthenticated database access for arbitrary code execution and service disruption via hard-coded or empty credentials.
@@ -56,8 +67,10 @@ mitre_ttps:
     confidence_band: high
 cves:
   - id: CVE-2026-129747
+    epss: 0.01013
     kev_status: "false"
   - id: CVE-2026-134908
+    epss: 0.01175
     kev_status: "false"
 references:
   - https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01

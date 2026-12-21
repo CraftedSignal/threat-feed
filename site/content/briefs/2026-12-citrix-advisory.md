@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-12-11-citrix-advisory
 event_id: brief-2026-12-11-citrix-advisory
-revision: 1
+revision: 2
 activity_at: "2026-12-11T00:45:16Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:b078b2915eb12c60ef3f4571afd65bbfd6a4e13279911438dda48d142c0dea7e
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Citrix: Multiple Product Vulnerabilities (CVE-2026-141122, CVE-2026-141123, CVE-2026-146640, CVE-2026-146641)'
 slug: 2026-12-citrix-advisory
 description: Citrix has released security bulletins addressing multiple vulnerabilities across NetScaler products, SecurAccess Client, and EPA Clients.
@@ -53,6 +64,7 @@ cves:
   - id: CVE-2026-141122
     kev_status: "false"
   - id: CVE-2026-141123
+    epss: 0.01662
     kev_status: "false"
   - id: CVE-2026-146640
     kev_status: "false"

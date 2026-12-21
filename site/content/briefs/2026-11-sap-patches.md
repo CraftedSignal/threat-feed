@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-10-sap-patches
 event_id: brief-2026-11-10-sap-patches
-revision: 4
+revision: 5
 activity_at: "2026-12-17T03:02:14Z"
 revision_history:
   - revision: 2
@@ -39,6 +39,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 5
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:45284d0ef37a7721f4bb563bc0ad1cf8a89bf1d25684847765667119c7966fed
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: SAP NetWeaver, Web Dispatcher, and Gateway Critical Vulnerabilities
 slug: 2026-11-sap-patches
 description: SAP released 42 security notes, including nine critical-severity vulnerabilities such as ICM2SHELL and ProxyGate, which allow unauthenticated remote code execution with <sid>adm privileges.
@@ -95,6 +105,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-109795
     cvss: 9.9
+    epss: 0.00543
     kev_status: "false"
   - id: CVE-2026-109798
     cvss: 9.1
@@ -104,6 +115,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-120017
     cvss: 10
+    epss: 0.01303
     kev: true
     kev_status: "true"
   - id: CVE-2026-76964

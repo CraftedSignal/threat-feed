@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-04-22-spinnaker-rce
 event_id: brief-2026-04-22-spinnaker-rce
-revision: 2
+revision: 3
 activity_at: "2026-12-21T19:13:11Z"
 revision_history:
   - revision: 2
@@ -16,6 +16,16 @@ revision_history:
       - references
       - rules
       - ttps
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:96eba27d5736e4738e134157b55d3ec451d29f2ac43e1a351e97ebf9f2becc4b
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Critical RCE Vulnerabilities in Spinnaker
 slug: 2026-04-spinnaker-rce
 description: Critical vulnerabilities CVE-2026-32613 and CVE-2026-32604 in Spinnaker allow authenticated attackers to execute arbitrary code due to insufficient input validation in expression parsing and gitrepo artifact handling, potentially leading to complete system compromise.
@@ -39,12 +49,12 @@ products:
 cves:
   - id: CVE-2026-32613
     cvss: 9.9
-    epss: 0.00057
-    kev_status: unknown
+    epss: 0.0061
+    kev_status: "false"
   - id: CVE-2026-32604
     cvss: 9.9
-    epss: 0.00082
-    kev_status: unknown
+    epss: 0.00809
+    kev_status: "false"
 references:
   - https://ccb.belgium.be/advisories/warning-critical-cve-2026-32613-cve-2026-32604-spinnaker-patch-immediately
   - https://github.com/spinnaker/spinnaker/security/advisories/GHSA-x3j7-7pgj-h87r

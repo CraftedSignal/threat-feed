@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2024-01-09-apostrophe-cms-xss
 event_id: brief-2024-01-09-apostrophe-cms-xss
-revision: 2
+revision: 3
 activity_at: "2026-12-21T14:01:10Z"
 revision_history:
   - revision: 2
@@ -22,6 +22,16 @@ revision_history:
     source_urls:
       - https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/35xxx/CVE-2026-35569.json
       - https://github.com/apostrophecms/apostrophe/security/advisories/GHSA-855c-r2vq-c292
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:455327ebf05e4ee9f1e7bb6bac0c36f48a084010641106fd9bc89d89f1936947
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: ApostropheCMS Stored XSS Vulnerability in SEO Fields (CVE-2026-35569)
 slug: 2024-01-apostrophe-cms-xss
 description: A stored XSS vulnerability in ApostropheCMS versions 4.28.0 and prior allows attackers to inject arbitrary JavaScript into SEO-related fields, leading to potential data exfiltration and unauthorized actions.
@@ -46,7 +56,8 @@ products:
 cves:
   - id: CVE-2026-35569
     cvss: 8.7
-    kev_status: unknown
+    epss: 0.00355
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-35569
 updates:

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-04-20-everest-forms-rfi-rce
 event_id: brief-2026-04-20-everest-forms-rfi-rce
-revision: 2
+revision: 3
 activity_at: "2026-04-20T12:00:00Z"
 revision_history:
   - revision: 2
@@ -10,6 +10,16 @@ revision_history:
     summary: Repaired a legacy canonical identity collision
     changed_fields:
       - slug
+    maintenance: true
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:3c47d2625c7f9408e88fb104a742a28fad565da6e75a6d67db6614f7797037c0
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
     maintenance: true
 title: Everest Forms Plugin Arbitrary File Read and Deletion Vulnerability
 slug: 2026-04-20-everest-forms-rfi-rce
@@ -44,8 +54,8 @@ mitre_ttps:
 cves:
   - id: CVE-2026-5478
     cvss: 8.1
-    epss: 0.01022
-    kev_status: unknown
+    epss: 0.01092
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-5478
 rules:
@@ -73,6 +83,8 @@ rules:
       - linux
 rules_count: 2
 ---
+
+## Overview
 
 The Everest Forms plugin for WordPress, versions 3.4.4 and earlier, contains an arbitrary file read and deletion vulnerability (CVE-2026-5478). This flaw stems from the plugin's improper handling of the `old_files` parameter within form submissions. Specifically, the plugin trusts attacker-controlled data as legitimate server-side upload state and insecurely converts URLs into local filesystem paths without adequate sanitization. This lack of input validation enables unauthenticated attackers to inject path traversal sequences, leading to the disclosure of sensitive files like `wp-config.php`, which contains database credentials and authentication salts. Furthermore, the flawed path resolution is utilized in a post-email cleanup routine, resulting in arbitrary file deletion via the `unlink()` function, potentially causing a denial-of-service condition. Successful exploitation requires a form with a file-upload or image-upload field and the "store entry information" feature disabled.
 

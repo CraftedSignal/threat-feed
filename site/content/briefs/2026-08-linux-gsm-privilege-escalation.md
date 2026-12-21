@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-08-linux-gsm-privilege-escalation
 event_id: brief-2026-08-linux-gsm-privilege-escalation
-revision: 2
+revision: 3
 activity_at: "2026-12-21T19:29:10Z"
 revision_history:
   - revision: 2
@@ -22,6 +22,16 @@ revision_history:
       - ttps
     source_urls:
       - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-64572
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:51e07f310e2f5d8e4c229ed470675496574be8f6bab01abc86ed2f77e1af3199
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Linux kernel vulnerability roundup: GSM and additional kernel fixes'
 slug: 2026-08-linux-gsm-privilege-escalation
 description: Linux kernel advisories covering CVE-2023-6546 and four additional kernel defects; applicability and fixed builds must be checked separately for each kernel or distribution release.
@@ -76,15 +86,15 @@ cves:
     kev_status: unknown
   - id: CVE-2026-64577
     cvss: 7.5
-    epss: 0.0018
-    kev_status: unknown
+    epss: 0.00576
+    kev_status: "false"
   - id: CVE-2026-64572
-    epss: 0.00186
-    kev_status: unknown
+    epss: 0.00158
+    kev_status: "false"
   - id: CVE-2026-64584
     cvss: 7.8
-    epss: 0.00156
-    kev_status: unknown
+    epss: 0.00117
+    kev_status: "false"
   - id: CVE-2026-64571
     epss: 0.00156
     kev_status: unknown

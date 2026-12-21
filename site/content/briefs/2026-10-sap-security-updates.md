@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-sap-security-updates
 event_id: brief-2026-10-sap-security-updates
-revision: 2
+revision: 3
 activity_at: "2026-12-21T20:20:03Z"
 revision_history:
   - revision: 2
@@ -17,6 +17,16 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-89108
       - https://nvd.nist.gov/vuln/detail/CVE-2026-89110
       - https://nvd.nist.gov/vuln/detail/CVE-2026-89111
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:2382f4c8018edc0ebec29ef29f0b0310c28d13450ce0061061c98e9d9c267f75
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: SAP Security Updates - October 2026
 slug: 2026-10-sap-security-updates
 description: Roundup of SAP security advisories published in October 2026.
@@ -37,19 +47,23 @@ cves:
   - id: CVE-2026-89107
     product: S/4HANA
     cvss: 9.9
-    kev_status: unknown
+    epss: 0.00481
+    kev_status: "false"
   - id: CVE-2026-89108
     product: Manufacturing Integration and Intelligence
     cvss: 9.1
-    kev_status: unknown
+    epss: 0.00386
+    kev_status: "false"
   - id: CVE-2026-89110
     product: NetWeaver Visual Composer
     cvss: 9.9
-    kev_status: unknown
+    epss: 0.00401
+    kev_status: "false"
   - id: CVE-2026-89111
     product: Cloud SDK for Python
     cvss: 10
-    kev_status: unknown
+    epss: 0.00455
+    kev_status: "false"
   - id: CVE-2026-58249
     cvss: 7.5
     kev_status: unknown

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-camel-http-credential-disclosure
 event_id: brief-2026-10-camel-http-credential-disclosure
-revision: 2
+revision: 3
 activity_at: "2026-12-21T20:15:58Z"
 revision_history:
   - revision: 2
@@ -14,6 +14,16 @@ revision_history:
       - references
       - source_assessment
       - ttps
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:a578eedbc2de1b2d3e3e69a27afb3ad9590a8a292652dc4916be1b63f6ae3fb4
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Credential Disclosure in Apache Camel camel-http Component
 slug: 2026-10-camel-http-credential-disclosure
 description: CVE-2026-85251 allows for unauthorized credential exposure when the camel-http component follows HTTP redirects to attacker-controlled hosts.
@@ -50,7 +60,8 @@ product_versions:
 cves:
   - id: CVE-2026-85251
     cvss: 7.5
-    kev_status: unknown
+    epss: 0.0069
+    kev_status: "false"
 references:
   - https://camel.apache.org/security/CVE-2026-85251.html
   - https://issues.apache.org/jira/browse/CAMEL-24452

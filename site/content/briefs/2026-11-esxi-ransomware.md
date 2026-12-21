@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-17-esxi-ransomware
 event_id: brief-2026-11-17-esxi-ransomware
-revision: 2
+revision: 3
 activity_at: "2026-11-19T16:15:02Z"
 revision_history:
   - revision: 2
@@ -16,6 +16,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:e9d1bda831484c81201f5dd7152b416444e6e34f4bc8957887a48da502083313
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'BlackNevas: Destructive attacks on virtualized environments'
 slug: 2026-11-esxi-ransomware
 description: The BlackNevas threat group performed a destructive campaign against a virtualization estate by leveraging legitimate administrative interfaces to compromise ESXi hosts, virtual machines, and backup infrastructure without exploiting hypervisor-layer vulnerabilities.
@@ -76,26 +86,34 @@ mitre_ttps:
     confidence_band: high
 cves:
   - id: CVE-2021-21972
+    epss: 0.99865
     kev: true
     kev_status: "true"
   - id: CVE-2021-21974
+    epss: 0.37901
     kev_status: "false"
   - id: CVE-2021-21985
+    epss: 0.99999
     kev: true
     kev_status: "true"
   - id: CVE-2021-22005
+    epss: 0.99999
     kev: true
     kev_status: "true"
   - id: CVE-2023-34048
+    epss: 0.99234
     kev: true
     kev_status: "true"
   - id: CVE-2024-37085
+    epss: 0.2677
     kev: true
     kev_status: "true"
   - id: CVE-2024-38812
+    epss: 0.54571
     kev: true
     kev_status: "true"
   - id: CVE-2024-40711
+    epss: 0.97834
     kev: true
     kev_status: "true"
 references:

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-23-pillow-vulnerabilities
 event_id: brief-2026-10-23-pillow-vulnerabilities
-revision: 4
+revision: 5
 activity_at: "2026-12-21T19:51:57Z"
 revision_history:
   - revision: 2
@@ -47,6 +47,16 @@ revision_history:
       - summary
     source_urls:
       - https://github.com/advisories/GHSA-mrfp-p49p-3hf2
+  - revision: 5
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:1f123000c859a81b3cf8e0df9ee9e54c240fb138315b027085f440d57385656f
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Pillow: Remote Code Execution and Memory Vulnerabilities'
 slug: 2026-10-pillow-vulnerabilities
 description: Pillow has processing-specific memory corruption and conditional Ghostscript argument-injection risks. The three cited advisories are fixed in 13.0.0.
@@ -88,7 +98,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-112403
     cvss: 9.8
-    epss: 0.00945
+    epss: 0.01711
     kev_status: "false"
   - id: CVE-2026-112900
     cvss: 9.8

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-07-sigstore-oci-credential-confusion
 event_id: brief-2026-07-sigstore-oci-credential-confusion
-revision: 2
+revision: 3
 activity_at: "2026-12-21T19:18:29Z"
 revision_history:
   - revision: 2
@@ -18,6 +18,16 @@ revision_history:
       - ttps
     source_urls:
       - https://sploitus.com/exploit?id=AE2EDBC2-2D20-55B5-9D67-33336915F964&utm_source=rss&utm_medium=rss
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:11e8cd69b7f6efe9bd2002a69bcdf37c5e879e61047eaf9ac3731ec2076a16c2
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Sigstore/OCI Credential Confusion Vulnerability (CVE-2026-59891)
 slug: 2026-07-sigstore-oci-credential-confusion
 description: A critical credential exposure vulnerability (CVE-2026-59891) exists in `@sigstore/oci` versions prior to 0.7.1. The `getRegistryCredentials()` function, used to read credentials from `~/.docker/config.json`, employs a substring match instead of an exact host match when selecting credentials. This flaw allows credentials for a legitimate registry (e.g., `ghcr.io`) to be inadvertently transmitted to an attacker-controlled registry if its hostname is a substring of the legitimate one (e.g., `cr.io`). This impacts consumers of `@sigstore/oci` and related GitHub Actions (`actions/attest`, `actions/attest-build-provenance`, `actions/attest-sbom`) when pushing artifacts to untrusted or attacker-influenced destination registries, potentially leading to the leakage of long-lived registry tokens. The vulnerability is fixed in `@sigstore/oci@0.7.1` by enforcing exact host matching.
@@ -51,8 +61,8 @@ affected_os:
 cves:
   - id: CVE-2026-59891
     cvss: 9.6
-    epss: 0.00317
-    kev_status: unknown
+    epss: 0.00311
+    kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-pf56-329r-95rw
   - https://sploitus.com/exploit?id=AE2EDBC2-2D20-55B5-9D67-33336915F964&utm_source=rss&utm_medium=rss

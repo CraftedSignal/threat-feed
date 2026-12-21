@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-11-05-emudhra-ca-weakness
 event_id: brief-2026-11-05-emudhra-ca-weakness
-revision: 1
+revision: 2
 activity_at: "2026-11-05T03:43:09Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:b43354a12c22dc18e83cf2d4974ceccba4474d0cd2301a82a4ecf9027e650732
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'eMudhra/emSign: Weak Intermediate CA Private Keys (CVE-2026-111943)'
 slug: 2026-11-emudhra-ca-weakness
 description: Eight eMudhra/emSign intermediate CA certificates were generated with weak P-384 ECC private keys, allowing attackers to forge valid TLS and code-signing certificates and perform seamless Man-in-the-Middle attacks.
@@ -22,33 +33,48 @@ source_assessment:
 qa_status:
   verdict: pass
 vendors:
-  - eMudhra
-  - Python
-  - Go
-  - Node.js
-  - Electron
-  - Rust
+  - Alpine
+  - Apple
   - Bun
   - Debian
-  - Ubuntu
-  - Alpine
-  - Oracle
-  - Apple
-  - Microsoft
+  - Electron
+  - eMudhra
+  - Go
   - Google
+  - Microsoft
+  - Node.js
+  - Oracle
+  - Python
+  - Rust
+  - Ubuntu
 products:
-  - certifi (< 2026.10.19)
-  - pip (< 26.2.2)
-  - Go (< 1.27.3 / < 1.26.10)
-  - Node.js (< 26.12.1 / < 24.22.1 / < 22.23.4)
-  - Electron (< 44.9.1 / < 43.8.1 / < 42.11.16)
-  - rustls-webpki (< 0.103.16)
-  - webpki-roots (< 1.0.10)
-  - Bun (< 1.4.4)
-  - sigstore (< 4.5.1)
+  - Bun
   - ca-certificates
-  - NSS (< 3.131.1)
+  - certifi
+  - Electron (< 44.9.1 / < 43.8.1 / < 42.11.16)
+  - Go (< 1.27.3 / < 1.26.10)
   - Java (cacerts)
+  - Node.js (< 26.12.1 / < 24.22.1 / < 22.23.4)
+  - NSS
+  - pip
+  - rustls-webpki
+  - sigstore
+  - webpki-roots
+product_versions:
+  - product: Bun
+    range: < 1.4.4
+  - product: certifi
+    range: < 2026.10.19
+  - product: NSS
+    range: < 3.131.1
+  - product: pip
+    range: < 26.2.2
+  - product: rustls-webpki
+    range: < 0.103.16
+  - product: sigstore
+    range: < 4.5.1
+  - product: webpki-roots
+    range: < 1.0.10
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -65,7 +91,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-111943
     cvss: 6.8
-    epss: 0.00396
+    epss: 0.00501
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-111943
@@ -98,6 +124,8 @@ action_plan:
       addresses: Java vulnerabilities
       evidence: 'For Java: add 16 SHA-256 hashes to $JAVA_HOME/lib/security/blocked.certs'
 ---
+
+## Overview
 
 Eight eMudhra/emSign intermediate CA certificates created in April 2025 utilized P-384 ECC keys with trivially small private scalars (d in {4, 56, 66, 115, 155, 156, 230, 237}). Because these scalars are so small, the private key can be recovered from the public certificate in milliseconds. Six of the compromised intermediates could mint TLS certificates for any hostname, while two functioned as code-signing CAs. While major browsers (Chrome, Firefox, Safari) and OS vendors (Microsoft, Apple) have pushed blocks, non-browser software and environments relying on bundled or outdated CA trust stores remain vulnerable.
 

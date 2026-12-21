@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-31-woocommerce-xss
 event_id: brief-2026-10-31-woocommerce-xss
-revision: 2
+revision: 3
 activity_at: "2026-12-21T20:13:31Z"
 revision_history:
   - revision: 2
@@ -12,6 +12,16 @@ revision_history:
       - content
       - lastmod
       - references
+  - revision: 3
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:b75b957d2097f3bd728975786eff23c4abdf60aa936d9b527f0b75f3c5c7154e
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'PDF Invoices & Packing Slips for WooCommerce: Stored XSS via billing address fields (CVE-2026-107750)'
 slug: 2026-10-woocommerce-xss
 description: The PDF Invoices & Packing Slips for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting due to insufficient input sanitization and output escaping.
@@ -41,7 +51,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-92244
     cvss: 7.2
-    epss: 0.00284
+    epss: 0.003
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-107750

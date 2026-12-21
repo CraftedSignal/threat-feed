@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-20-pillow-heap-overflow
 event_id: brief-2026-10-20-pillow-heap-overflow
-revision: 3
+revision: 4
 activity_at: "2026-12-21T19:49:49Z"
 revision_history:
   - revision: 2
@@ -37,6 +37,16 @@ revision_history:
       - ttps
     source_urls:
       - https://sploitus.com/exploit?id=79817203-79D8-5F7D-8F84-E8EF827B1B5C&utm_source=rss&utm_medium=rss
+  - revision: 4
+    at: "2026-12-21T22:53:12Z"
+    checksum: sha256:b070d239345f77d4b5d96c4af72735a1d67f2191ec35d649409dd6fab3104b15
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Pillow: Heap buffer overflow in ImagingJpegDecode'
 slug: 2026-10-pillow-heap-overflow
 description: A heap-based buffer overflow in Pillow’s ImagingJpegDecode function occurs when processing lossless (SOF3) JPEG files, leading to out-of-bounds memory writes during scanline decompression.
