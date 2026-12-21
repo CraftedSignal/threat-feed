@@ -1,13 +1,27 @@
 ---
 brief_id: brief-2026-12-15-aws-identity-center-config-change
 event_id: brief-2026-12-15-aws-identity-center-config-change
-revision: 1
-activity_at: "2026-12-15T17:32:39Z"
+revision: 2
+activity_at: "2026-12-21T10:23:18Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T10:23:18Z"
+    checksum: sha256:cbe155d1d65d093949d41437782b297501c8ee9b25395ee01d7d6db44dc06554
+    summary: added coverage for AWS IAM Identity Center
+    changed_fields:
+      - action_plan
+      - lastmod
+      - references
+      - tags
+      - ttps
+      - updates
+    source_urls:
+      - https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/privilege_escalation_identitycenter_own_customer_policy_admin_version.toml
 title: AWS Identity Center Identity Source Changed
 slug: 2026-12-aws-identity-center-config-change
 description: This rule detects configuration changes to the external identity provider trust of an AWS IAM Identity Center directory, which could facilitate unauthorized authentication.
 date: "2026-12-15T17:32:39Z"
-lastmod: "2026-12-20T15:08:50Z"
+lastmod: "2026-12-21T10:22:42Z"
 type: advisory
 types:
   - advisory
@@ -42,6 +56,8 @@ tags:
   - Privilege Escalation
   - AWS IAM Identity Center
   - Threat Detection
+  - IAM Identity Center
+  - Defense Evasion
 vendors:
   - Amazon
 products:
@@ -91,6 +107,20 @@ mitre_ttps:
     subtechnique_name: Additional Cloud Credentials
     evidence: Detects an IAM Identity Center user enabling the sso:account:access scope on an application for their own token subject.
     confidence_band: high
+  - tactic_id: TA0004
+    tactic_name: Privilege Escalation
+    technique_id: T1098
+    technique_name: Account Manipulation
+    subtechnique_id: T1098.003
+    subtechnique_name: Additional Cloud Roles
+    evidence: Detects an inline policy containing an explicit Deny statement being removed from an IAM Identity Center permission set by a principal other than the one that set it.
+    confidence_band: high
+  - tactic_id: TA0005
+    tactic_name: Defense Evasion
+    technique_id: T1562
+    technique_name: Impair Defenses
+    evidence: The requirement is what separates removing a guardrail from removing an ordinary Allow policy, which is not an escalation.
+    confidence_band: high
 references:
   - https://docs.aws.amazon.com/service-authorization/latest/reference/list_sso-directory.html
   - https://docs.aws.amazon.com/singlesignon/latest/userguide/manage-your-identity-source-idp.html
@@ -109,6 +139,13 @@ references:
   - https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/privilege_escalation_identitycenter_account_access_scope_self_granted_and_used.toml
   - https://awsteele.com/blog/2026/07/01/apps-can-now-impersonate-human-access-to-aws-via-iam-identity-center.html
   - https://docs.aws.amazon.com/singlesignon/latest/APIReference/API_PutApplicationAccessScope.html
+  - https://docs.aws.amazon.com/singlesignon/latest/APIReference/API_DeleteInlinePolicyFromPermissionSet.html
+  - https://docs.aws.amazon.com/singlesignon/latest/APIReference/API_ProvisionPermissionSet.html
+  - https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/privilege_escalation_identitycenter_deny_policy_removed_by_another_principal.toml
+  - https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/privilege_escalation_identitycenter_own_customer_policy_admin_version.toml
+  - https://docs.aws.amazon.com/IAM/latest/APIReference/API_CreatePolicyVersion.html
+  - https://docs.aws.amazon.com/IAM/latest/APIReference/API_SetDefaultPolicyVersion.html
+  - https://www.cloudquery.io/blog/aws-priv-esc-identity-center
 rules:
   - title: AWS Identity Center Identity Source Changed
     description: 'Detects a change to the external identity provider trust of an IAM Identity Center directory: importing or deleting an identity provider signing certificate, or creating, updating, enabling or disabling the external identity provider configuration itself.'
@@ -168,6 +205,12 @@ action_plan:
     - action: Review existing application access scope assignments to identify any unintended 'sso:account:access' privileges.
       owner: SOC
       due: 72h
+    - action: Implement the ES|QL detection query in the production environment to identify unauthorized guardrail removal.
+      owner: Detection Engineering
+      due: 48h
+      evidence: The provided ES|QL query in the source content.
+    - action: Enable and tune the Elastic detection rule a55b5dfa-5e31-5bb0-839a-cc781869a2f1 to identify unauthorized policy modifications by SSO roles.
+      owner: Detection Engineering
   hunt_leads:
     - lead: Investigate sessions following configuration changes for signs of privilege escalation.
       technique_id: T1098
@@ -186,6 +229,21 @@ action_plan:
       confidence: high
       disposition: hunt_now
       evidence: Scope enablement by a separate administrator during ordinary application onboarding does not match, because the rule requires the subject that receives the token to be the same identity that enabled the scope.
+    - lead: Identify principals frequently modifying inline policies in Identity Center and correlate with unauthorized account access.
+      technique_id: T1098.003
+      data_needed:
+        - 'AWS CloudTrail events: PutInlinePolicyToPermissionSet, DeleteInlinePolicyFromPermissionSet, ProvisionPermissionSet'
+      priority: medium
+      confidence: medium
+      disposition: hunt_now
+      evidence: The rule detects removal of an inline Deny only.
+    - lead: Search CloudTrail logs for SetDefaultPolicyVersion or CreatePolicyVersion events initiated by roles containing 'AWSReservedSSO' in their ARN.
+      technique_id: T1098.003
+      data_needed:
+        - AWS CloudTrail Management Events
+      priority: high
+      confidence: high
+      disposition: hunt_now
   mitigation_plan:
     - priority: immediate
       action: Restrict sso:UpdateInstanceAccessControlAttributeConfiguration to authorized administrators.
@@ -218,6 +276,20 @@ updates:
       - elastic
     source_urls:
       - https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/privilege_escalation_identitycenter_account_access_scope_self_granted_and_used.toml
+  - at: "2026-12-21T10:11:17Z"
+    level: L1
+    summary: added coverage for AWS IAM Identity Center
+    sources:
+      - elastic
+    source_urls:
+      - https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/privilege_escalation_identitycenter_deny_policy_removed_by_another_principal.toml
+  - at: "2026-12-21T10:22:42Z"
+    level: L1
+    summary: added coverage for AWS IAM Identity Center
+    sources:
+      - elastic
+    source_urls:
+      - https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/privilege_escalation_identitycenter_own_customer_policy_admin_version.toml
 ---
 
 ## Overview
