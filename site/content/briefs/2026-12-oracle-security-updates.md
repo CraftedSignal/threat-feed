@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 53
-activity_at: "2026-12-21T03:52:58Z"
+revision: 54
+activity_at: "2026-12-21T04:05:12Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -646,6 +646,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127551
+  - revision: 54
+    at: "2026-12-21T04:05:12Z"
+    checksum: sha256:f354bacf62d1b0a811db782b5feb1eb0cabe8b0d006e9c093635d0c09b64e821
+    summary: added CVE-2026-127551
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-127551
 title: Oracle Security Updates - December 2026
@@ -1906,7 +1914,7 @@ updates:
 
 ## Overview
 
-This roundup covers 147 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.9. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
+This roundup covers 148 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.9. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
 
 ## Summary
 
@@ -2059,6 +2067,7 @@ This roundup covers 147 Oracle security vulnerabilities. CVSS base scores range 
 | [CVE-2026-127532](#cve-2026-127532) | n/a | High | 7.7 | 0.50% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127532) (authoritative) |
 | [CVE-2026-127536](#cve-2026-127536) | n/a | High | 8.5 | 0.39% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127536) (authoritative) |
 | [CVE-2026-127539](#cve-2026-127539) | n/a | High | 7.7 | 0.50% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127539) (authoritative) |
+| [CVE-2026-127551](#cve-2026-127551) | n/a | High | 7.1 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127551) (authoritative) |
 
 
 ## By product
@@ -3174,3 +3183,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127536
 Oracle E-Business Suite is vulnerable to a flaw in the Oracle Application Object Library component, allowing a low-privileged network attacker to perform unauthorized data access. The vulnerability has a scope change (S:C), potentially impacting broader system integrity and confidentiality, and is remotely exploitable via HTTP with low attack complexity.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127539
+
+## CVE-2026-127551
+
+CVE-2026-127551 is a vulnerability in the Ren Server component of Oracle PeopleSoft Enterprise PeopleTools, affecting versions 8.61 through 8.63. The vulnerability allows an unauthenticated attacker to exploit the system over HTTP, provided there is human interaction from an authorized user. Successful exploitation results in a loss of confidentiality, integrity, and availability, including unauthorized data modification or deletion and partial denial of service, with impacts extending to the scope of the affected component.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127551
