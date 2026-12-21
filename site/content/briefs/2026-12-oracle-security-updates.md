@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 55
-activity_at: "2026-12-21T14:39:01Z"
+revision: 56
+activity_at: "2026-12-21T14:47:50Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -667,6 +667,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127460
+  - revision: 56
+    at: "2026-12-21T14:47:50Z"
+    checksum: sha256:bd843c78e3d52baf7f65729700727230514d3f064bc3cbde4ac979dec7342f6b
+    summary: added CVE-2026-127460
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-127460
 title: Oracle Security Updates - December 2026
@@ -1959,7 +1967,7 @@ updates:
 
 ## Overview
 
-This roundup covers 151 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.9. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
+This roundup covers 152 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.9. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
 
 ## Summary
 
@@ -2116,6 +2124,7 @@ This roundup covers 151 Oracle security vulnerabilities. CVSS base scores range 
 | [CVE-2026-127453](#cve-2026-127453) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127453) (authoritative) |
 | [CVE-2026-127455](#cve-2026-127455) | n/a | High | 8.8 | 0.29% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127455) (authoritative) |
 | [CVE-2026-127456](#cve-2026-127456) | n/a | High | 8.8 | 0.29% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127456) (authoritative) |
+| [CVE-2026-127460](#cve-2026-127460) | n/a | High | 8.8 | 0.36% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127460) (authoritative) |
 
 
 ## By product
@@ -3255,3 +3264,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127455
 CVE-2026-127456 is a critical vulnerability in the OID LDAP Server component of Oracle Internet Directory (part of Oracle Fusion Middleware). A low-privileged attacker with network access via LDAP can successfully exploit this issue to take over the directory service, resulting in high impacts to confidentiality, integrity, and availability.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127456
+
+## CVE-2026-127460
+
+CVE-2026-127460 is a high-severity vulnerability in the Oracle Internet Directory (OID) component of Oracle Fusion Middleware. An attacker with low privileges can exploit the OID LDAP Server via network access to achieve a complete takeover of the directory service, impacting confidentiality, integrity, and availability.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127460
