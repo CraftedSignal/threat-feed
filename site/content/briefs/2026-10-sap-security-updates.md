@@ -1,14 +1,34 @@
 ---
+brief_id: brief-2026-10-sap-security-updates
+event_id: brief-2026-10-sap-security-updates
+revision: 2
+activity_at: "2026-12-21T20:20:03Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T20:20:03Z"
+    checksum: sha256:e574a2c795f53edf202e471e1a7b84082856389658ca9c194e342cb1262284a9
+    summary: added CVE-2026-58249 +3
+    changed_fields:
+      - content
+      - lastmod
+      - references
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58249
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-89108
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-89110
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-89111
 title: SAP Security Updates - October 2026
 slug: 2026-10-sap-security-updates
 description: Roundup of SAP security advisories published in October 2026.
 date: "2026-10-13T02:31:31Z"
-lastmod: "2026-10-13T02:31:48Z"
+lastmod: "2026-12-21T20:19:25Z"
 type: threat
 types:
   - threat
 severities:
   - high
+exploitation_evidence:
+  status: unknown
 tags:
   - roundup
 vendors:
@@ -17,19 +37,34 @@ cves:
   - id: CVE-2026-89107
     product: S/4HANA
     cvss: 9.9
+    kev_status: unknown
   - id: CVE-2026-89108
     product: Manufacturing Integration and Intelligence
     cvss: 9.1
+    kev_status: unknown
   - id: CVE-2026-89110
     product: NetWeaver Visual Composer
     cvss: 9.9
+    kev_status: unknown
   - id: CVE-2026-89111
     product: Cloud SDK for Python
     cvss: 10
+    kev_status: unknown
   - id: CVE-2026-58249
     cvss: 7.5
+    kev_status: unknown
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-58249
+  - https://www.cve.org/CVERecord?id=CVE-2026-89107
+  - https://me.sap.com/notes/3805589
+  - https://www.cve.org/CVERecord?id=CVE-2026-89108
+  - https://me.sap.com/notes/3798788
+  - https://www.cve.org/CVERecord?id=CVE-2026-89110
+  - https://me.sap.com/notes/3797111
+  - https://www.cve.org/CVERecord?id=CVE-2026-89111
+  - https://github.com/SAP/cloud-sdk-python/security/advisories/GHSA-4mv3-jxxm-9cx2
+  - https://www.cve.org/CVERecord?id=CVE-2026-58249
+  - https://me.sap.com/notes/3765424
 updates:
   - at: "2026-10-13T02:31:31Z"
     level: L1
@@ -50,17 +85,19 @@ updates:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58249
 ---
 
-This roundup covers 4 SAP security vulnerabilities. CVSS base scores range from 9.1 to 10.0. None are reported as actively exploited at the time of release. The issues affect Cloud SDK for Python, Manufacturing Integration and Intelligence, NetWeaver Visual Composer, S/4HANA.
+## Overview
+
+This selected advisory discusses 5 primary-source subjects. Its unchanged structured risk set tracks 5 CVEs; it is not a complete vendor-release census. Primary disclosure alone does not establish exploitation in the wild; current structured risk and CISA listing metadata are maintained separately.
 
 ## Summary
 
-| CVE | Product | Severity | CVSS | EPSS | KEV | Source |
-|-----|---------|----------|------|------|-----|--------|
-| [CVE-2026-89107](#cve-2026-89107) | S/4HANA | Critical | 9.9 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89107) (authoritative) |
-| [CVE-2026-89108](#cve-2026-89108) | Manufacturing Integration and Intelligence | Critical | 9.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89108) (authoritative) |
-| [CVE-2026-89110](#cve-2026-89110) | NetWeaver Visual Composer | Critical | 9.9 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89110) (authoritative) |
-| [CVE-2026-89111](#cve-2026-89111) | Cloud SDK for Python | Critical | 10.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89111) (authoritative) |
-
+| Subject | Primary product scope | Scope in this owner |
+|---|---|---|
+| CVE-2026-89107 | SAP S/4HANA (Manage Substitution/Validation Rules) | tracked |
+| CVE-2026-89108 | SAP Manufacturing Integration and Intelligence (Configuration Service) | tracked |
+| CVE-2026-89110 | SAP NetWeaver Visual Composer | tracked |
+| CVE-2026-89111 | SAP Cloud | tracked |
+| CVE-2026-58249 | SAP NetWeaver and SAP Web Dispatcher (Internet Communication Manager) | tracked |
 
 ## CVE-2026-89107
 
@@ -97,3 +134,13 @@ Affected products:
 - Cloud SDK for Python
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-89111
+
+## CVE-2026-58249
+
+SAP NetWeaver and Web Dispatcher Internet Communication Manager have a request-validation/memory-handling defect that an unauthenticated attacker could use to crash the affected process. The CNA identifies availability impact, with confidentiality and integrity unaffected. Use SAP Security Note3765424 for the installed component and release.
+
+Primary record: https://www.cve.org/CVERecord?id=CVE-2026-58249
+
+## Recommendation
+
+Consult and apply the SAP Security Note linked by each listed CVE for the installed product and release. Follow that note's prerequisites, patch instructions and required manual steps, then verify the resulting component patch level against the note. Treat each product and CVE separately; no single fixed version is asserted for this multi-product roundup. The CNA records identify these note IDs: 3805589, 3798788, 3797111, 3765424.
