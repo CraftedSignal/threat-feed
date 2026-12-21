@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-11-sap-security-updates
 event_id: brief-2026-11-sap-security-updates
-revision: 3
-activity_at: "2026-11-10T02:09:13Z"
+revision: 4
+activity_at: "2026-12-21T21:52:20Z"
 revision_history:
   - revision: 2
     at: "2026-11-10T02:06:39Z"
@@ -28,13 +28,23 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-76970
+  - revision: 4
+    at: "2026-12-21T21:52:20Z"
+    checksum: sha256:ff55a8f5f600bc88dfa398593329ca7b72f58a09f55862998a4077bc823b255b
+    summary: added CVE-2026-109806 +2
+    changed_fields:
+      - claim_state
+      - content
+      - lastmod
+      - references
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-76970
 title: SAP Security Updates - November 2026
 slug: 2026-11-sap-security-updates
 description: Roundup of SAP security advisories published in November 2026.
 date: "2026-11-10T02:00:57Z"
-lastmod: "2026-11-10T02:08:07Z"
+lastmod: "2026-12-21T21:51:56Z"
 type: threat
-claim_state: <nil>
 types:
   - threat
 severities:
@@ -113,16 +123,63 @@ cves:
   - id: CVE-2026-76970
     cvss: 7.5
     kev_status: "false"
+  - id: CVE-2026-120009
+    kev_status: unknown
   - id: CVE-2026-120010
     kev_status: unknown
   - id: CVE-2026-120015
     kev_status: unknown
   - id: CVE-2026-76966
     kev_status: unknown
-  - id: CVE-2026-120009
-    kev_status: unknown
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-76970
+  - https://www.cve.org/CVERecord?id=CVE-2026-109795
+  - https://me.sap.com/notes/3834842
+  - https://www.cve.org/CVERecord?id=CVE-2026-109798
+  - https://me.sap.com/notes/3799117
+  - https://www.cve.org/CVERecord?id=CVE-2026-109803
+  - https://me.sap.com/notes/3809153
+  - https://www.cve.org/CVERecord?id=CVE-2026-120017
+  - https://me.sap.com/notes/3849308
+  - https://www.cve.org/CVERecord?id=CVE-2026-76964
+  - https://me.sap.com/notes/3778530
+  - https://www.cve.org/CVERecord?id=CVE-2026-76965
+  - https://me.sap.com/notes/3792735
+  - https://www.cve.org/CVERecord?id=CVE-2026-89103
+  - https://me.sap.com/notes/3798345
+  - https://www.cve.org/CVERecord?id=CVE-2026-89119
+  - https://me.sap.com/notes/3804858
+  - https://www.cve.org/CVERecord?id=CVE-2026-89126
+  - https://me.sap.com/notes/3778556
+  - https://www.cve.org/CVERecord?id=CVE-2026-109800
+  - https://me.sap.com/notes/3803832
+  - https://www.cve.org/CVERecord?id=CVE-2026-109794
+  - https://me.sap.com/notes/3805681
+  - https://www.cve.org/CVERecord?id=CVE-2026-109799
+  - https://github.com/SAP/cloud-sdk-python/security/advisories/GHSA-93m8-crj2-v997
+  - https://www.cve.org/CVERecord?id=CVE-2026-109797
+  - https://github.com/SAP/astonish/security/advisories/GHSA-93c9-96j8-4vg9
+  - https://www.cve.org/CVERecord?id=CVE-2026-109804
+  - https://me.sap.com/notes/3808552
+  - https://www.cve.org/CVERecord?id=CVE-2026-109807
+  - https://me.sap.com/notes/3809934
+  - https://www.cve.org/CVERecord?id=CVE-2026-120008
+  - https://me.sap.com/notes/3809953
+  - https://www.cve.org/CVERecord?id=CVE-2026-109793
+  - https://me.sap.com/notes/3808627
+  - https://www.cve.org/CVERecord?id=CVE-2026-109806
+  - https://www.cve.org/CVERecord?id=CVE-2026-120014
+  - https://www.cve.org/CVERecord?id=CVE-2026-76970
+  - https://me.sap.com/notes/3792915
+  - https://www.cve.org/CVERecord?id=CVE-2026-120009
+  - https://me.sap.com/notes/3833364
+  - https://url.sap/sapsecuritypatchday
+  - https://www.cve.org/CVERecord?id=CVE-2026-120010
+  - https://me.sap.com/notes/3805570
+  - https://www.cve.org/CVERecord?id=CVE-2026-120015
+  - https://me.sap.com/notes/3842766
+  - https://www.cve.org/CVERecord?id=CVE-2026-76966
+  - https://me.sap.com/notes/3769130
 updates:
   - at: "2026-11-10T02:07:58Z"
     level: L2
@@ -161,36 +218,38 @@ updates:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-76970
 ---
 
-This roundup covers 23 SAP security vulnerabilities. CVSS base scores range from 7.1 to 10.0. None are reported as actively exploited at the time of release. The issues affect ABAP Developer Tools, BusinessObjects Business Intelligence Platform, Cloud SDK for Python, HANA XSA Web Dispatcher, Host Agent, Message Server, NetWeaver, NetWeaver AS ABAP, NetWeaver Application Server, NetWeaver Application Server ABAP, NetWeaver Knowledge Management, SAP Gateway, SAP NetWeaver, Web Dispatcher, astonish.
+## Overview
+
+This selected advisory discusses 24 primary-source subjects. Its unchanged structured risk set tracks 20 CVEs; it is not a complete vendor-release census. Retained contextual subjects outside that tracked/reconciled risk scope: CVE-2026-120009, CVE-2026-120010, CVE-2026-120015, CVE-2026-76966. Their risk must not be inferred from neighbouring tracked subjects. Primary disclosure alone does not establish exploitation in the wild; current structured risk and CISA listing metadata are maintained separately.
 
 ## Summary
 
-| CVE | Product | Severity | CVSS | EPSS | KEV | Source |
-|-----|---------|----------|------|------|-----|--------|
-| [CVE-2026-109795](#cve-2026-109795) | NetWeaver | Critical | 9.9 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109795) (authoritative) |
-| [CVE-2026-109798](#cve-2026-109798) | BusinessObjects Business Intelligence Platform | Critical | 9.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109798) (authoritative) |
-| [CVE-2026-109803](#cve-2026-109803) | NetWeaver Knowledge Management | Critical | 9.9 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109803) (authoritative) |
-| [CVE-2026-120017](#cve-2026-120017) | NetWeaver AS ABAP | Critical | 10.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120017) (authoritative) |
-| [CVE-2026-76964](#cve-2026-76964) | NetWeaver Application Server ABAP | Critical | 10.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-76964) (authoritative) |
-| [CVE-2026-76965](#cve-2026-76965) | NetWeaver Application Server ABAP | Critical | 9.9 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-76965) (authoritative) |
-| [CVE-2026-89103](#cve-2026-89103) | SAP Gateway | Critical | 10.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89103) (authoritative) |
-| [CVE-2026-89119](#cve-2026-89119) | Web Dispatcher | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89119) (authoritative) |
-| [CVE-2026-89126](#cve-2026-89126) | Web Dispatcher | Critical | 10.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89126) (authoritative) |
-| [CVE-2026-109793](#cve-2026-109793) | NetWeaver Application Server ABAP | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109793) (authoritative) |
-| [CVE-2026-109794](#cve-2026-109794) | NetWeaver Application Server ABAP | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109794) (authoritative) |
-| [CVE-2026-109797](#cve-2026-109797) | astonish | High | 7.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109797) (authoritative) |
-| [CVE-2026-109799](#cve-2026-109799) | Cloud SDK for Python | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109799) (authoritative) |
-| [CVE-2026-109800](#cve-2026-109800) | Web Dispatcher | High | 7.7 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109800) (authoritative) |
-| [CVE-2026-109804](#cve-2026-109804) | Message Server | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109804) (authoritative) |
-| [CVE-2026-109806](#cve-2026-109806) | NetWeaver |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109806) (authoritative) |
-| [CVE-2026-109807](#cve-2026-109807) | NetWeaver | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109807) (authoritative) |
-| [CVE-2026-120008](#cve-2026-120008) | NetWeaver | High | 8.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120008) (authoritative) |
-| [CVE-2026-120009](#cve-2026-120009) | ABAP Developer Tools |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120009) (authoritative) |
-| [CVE-2026-120010](#cve-2026-120010) | NetWeaver Application Server |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120010) (authoritative) |
-| [CVE-2026-120014](#cve-2026-120014) | HANA XSA Web Dispatcher |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120014) (authoritative) |
-| [CVE-2026-120015](#cve-2026-120015) | Host Agent |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120015) (authoritative) |
-| [CVE-2026-76966](#cve-2026-76966) | SAP NetWeaver |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-76966) (authoritative) |
-
+| Subject | Primary product scope | Scope in this owner |
+|---|---|---|
+| CVE-2026-109795 | S4CRM | tracked |
+| CVE-2026-109798 | SAP BusinessObjects Business Intelligence Platform (Web Intelligence) | tracked |
+| CVE-2026-109803 | SAP NetWeaver Knowledge Management (XML Forms) | tracked |
+| CVE-2026-120017 | SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider) | tracked |
+| CVE-2026-76964 | SAP NetWeaver AS ABAP (Internet Communication Manager) | tracked |
+| CVE-2026-76965 | SAP NetWeaver and ABAP Platform | tracked |
+| CVE-2026-89103 | SAP Gateway | tracked |
+| CVE-2026-89119 | SAP Web Dispatcher and Internet Communication Manager | tracked |
+| CVE-2026-89126 | SAP Web Dispatcher | tracked |
+| CVE-2026-109800 | SAP Web Dispatcher | tracked |
+| CVE-2026-109794 | SAP NetWeaver Application Server ABAP, ABAP Platform and SAP Web Dispatcher | tracked |
+| CVE-2026-109799 | SAP Cloud SDK for Python | tracked |
+| CVE-2026-109797 | SAP/astonish | tracked |
+| CVE-2026-109804 | SAP NetWeaver (SAP Message Server) | tracked |
+| CVE-2026-109807 | SAP NetWeaver (Internet Graphics Service) | tracked |
+| CVE-2026-120008 | SAP NetWeaver (Internet Graphics Service) | tracked |
+| CVE-2026-109793 | SAP NetWeaver Application Server ABAP (Internet Communication Manager) and SAP Web Dispatcher | tracked |
+| CVE-2026-109806 | SAP NetWeaver (Internet Graphics Service) | tracked |
+| CVE-2026-120014 | SAP Web Dispatcher and Internet Communication Manager | tracked |
+| CVE-2026-76970 | SAP NetWeaver and ABAP Platform | tracked |
+| CVE-2026-120009 | SAP ABAP Developer Tools (AMDP Data Preview) | context only |
+| CVE-2026-120010 | SAP NetWeaver Application Server (SAP Message Server) | context only |
+| CVE-2026-120015 | SAP Host Agent | context only |
+| CVE-2026-76966 | SAP NetWeaver and ABAP Platform | context only |
 
 ## CVE-2026-109795
 
@@ -230,13 +289,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-109803
 
 ## CVE-2026-120017
 
-SAP NetWeaver AS ABAP and ABAP Platform contain an authentication bypass vulnerability due to insufficient verification of incoming authentication assertions. An unauthenticated attacker can submit specially crafted data to impersonate arbitrary users, including those with high-level privileges, leading to full system compromise and potential lateral movement into connected systems.
+The SAML2 Service Provider in NetWeaver AS ABAP and ABAP Platform insufficiently verifies authentication assertions under certain configurations. An unauthenticated attacker could impersonate users, including privileged accounts. This is the configured SAML2 Service Provider scope, not a claim that every AS ABAP authentication path is affected. Follow SAP Security Note3849308 for applicability and remediation.
 
-Affected products:
-- NetWeaver AS ABAP
-- ABAP Platform
-
-Source: https://nvd.nist.gov/vuln/detail/CVE-2026-120017
+Primary record: https://www.cve.org/CVERecord?id=CVE-2026-120017
 
 ## CVE-2026-76964
 
@@ -297,7 +352,7 @@ Related in this roundup: [CVE-2026-76964](#cve-2026-76964), [CVE-2026-109793](#c
 
 ## CVE-2026-89103
 
-SAP Gateway contains a vulnerability where the default Access Control List (ACL) is configured with excessive privileges. This allows an unauthenticated, network-adjacent attacker to be miscategorized as an internal application server, potentially enabling unauthorized actions that compromise the confidentiality, integrity, and availability of the SAP environment.
+SAP Gateway contains a vulnerability where the default Access Control List (ACL) is configured with excessive privileges. This allows an unauthenticated attacker with network access to be miscategorized as an internal application server, potentially enabling unauthorized actions that compromise the confidentiality, integrity, and availability of the SAP environment.
 
 Affected products:
 - SAP Gateway
@@ -505,21 +560,15 @@ Related in this roundup: [CVE-2026-109795](#cve-2026-109795), [CVE-2026-109806](
 
 ## CVE-2026-120009
 
-SAP ABAP Developer Tools (AMDP Data Preview) is vulnerable to a code injection vulnerability due to insufficient input validation and authorization checks. A high-privileged attacker can leverage this flaw to execute arbitrary code on the underlying system, leading to a full compromise of confidentiality, integrity, and availability.
+ABAP Developer Tools AMDP Data Preview has insufficient input/authorization checks. A highly privileged attacker could obtain code execution and potentially compromise confidentiality, integrity and availability. Apply the specific SAP fix for the affected component/release. This is retained contextual scope outside this owner's structured risk set.
 
-Affected products:
-- ABAP Developer Tools
-
-Source: https://nvd.nist.gov/vuln/detail/CVE-2026-120009
+Primary record: https://www.cve.org/CVERecord?id=CVE-2026-120009
 
 ## CVE-2026-120010
 
-SAP NetWeaver Application Server (SAP Message Server) is vulnerable to a heap buffer overflow due to improper memory allocation sizing when processing specific HTTP requests. An unauthenticated remote attacker can exploit this vulnerability to cause a system crash, leading to a denial-of-service condition affecting system availability. There is no impact on data confidentiality or integrity.
+SAP Message Server in NetWeaver Application Server has an HTTP-request memory-allocation defect. An unauthenticated attacker could cause heap overflow, component abort and unavailability until framework restart. The CNA identifies availability impact, with confidentiality and integrity unaffected. This is contextual scope outside this owner's structured risk set.
 
-Affected products:
-- NetWeaver Application Server
-
-Source: https://nvd.nist.gov/vuln/detail/CVE-2026-120010
+Primary record: https://www.cve.org/CVERecord?id=CVE-2026-120010
 
 ## CVE-2026-120014
 
@@ -532,19 +581,22 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-120014
 
 ## CVE-2026-120015
 
-SAP Host Agent fails to properly validate inputs, allowing a low-privileged local attacker to influence an internal component to load a malicious file with privileged account permissions. This vulnerability can be leveraged to achieve persistent code execution, compromising the confidentiality, integrity, and availability of the affected system.
+SAP Host Agent insufficiently validates inputs. Under the vendor-described conditions, a low-privileged attacker could influence a component to load a file under a privileged account, potentially enabling persistent code execution. This is potential impact, not an observed intrusion, and remains contextual scope outside this owner's structured risk set.
 
-Affected products:
-- Host Agent
-
-Source: https://nvd.nist.gov/vuln/detail/CVE-2026-120015
+Primary record: https://www.cve.org/CVERecord?id=CVE-2026-120015
 
 ## CVE-2026-76966
 
-SAP Kernel used by the Application Server ABAP of SAP NetWeaver and ABAP Platform is vulnerable to memory corruption due to improper RFC protocol validation. An unauthenticated attacker can send a crafted RFC request to exploit logical errors in memory management, impacting confidentiality and integrity.
+RFC protocol-validation errors in the SAP Kernel used by Application Server ABAP could allow unauthenticated requests to cause memory corruption. The CNA identifies high confidentiality/integrity and low availability impact. Follow the applicable SAP component/version note. This remains contextual scope outside this owner's structured risk set.
 
-Affected products:
-- SAP NetWeaver
-- ABAP Platform
+Primary record: https://www.cve.org/CVERecord?id=CVE-2026-76966
 
-Source: https://nvd.nist.gov/vuln/detail/CVE-2026-76966
+## CVE-2026-76970
+
+Application Server ABAP in SAP NetWeaver and ABAP Platform has a parsing-related memory-corruption issue. Unauthenticated requests can cause process crashes/restarts and sustained denial of service; the CNA identifies availability impact, with confidentiality and integrity unaffected. Follow SAP Security Note3792915 for the installed kernel/component release.
+
+Primary record: https://www.cve.org/CVERecord?id=CVE-2026-76970
+
+## Recommendation
+
+Consult and apply the SAP Security Note linked by each listed CVE for the installed product and release. Follow that note's prerequisites, patch instructions and required manual steps, then verify the resulting component patch level against the note. Treat each product and CVE separately; no single fixed version is asserted for this multi-product roundup. The CNA records identify these note IDs: 3834842, 3799117, 3809153, 3849308, 3778530, 3792735, 3798345, 3804858, 3778556, 3803832, 3805681, 3808552, 3809934, 3809953, 3808627, 3792915.
