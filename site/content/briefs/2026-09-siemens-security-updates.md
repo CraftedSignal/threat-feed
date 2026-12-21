@@ -1,14 +1,35 @@
 ---
+brief_id: brief-2026-09-siemens-security-updates
+event_id: brief-2026-09-siemens-security-updates
+revision: 2
+activity_at: "2026-12-21T19:39:34Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T19:39:34Z"
+    checksum: sha256:d5200020f88c51b42be264687bf973c8850cf1611e104ddda07f92797339ed82
+    summary: added CVE-2026-34223 +4
+    changed_fields:
+      - content
+      - lastmod
+      - references
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-34223
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-62646
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-62647
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-62648
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-67367
 title: Siemens Security Updates - September 2026
 slug: 2026-09-siemens-security-updates
 description: Roundup of Siemens security advisories published in September 2026.
 date: "2026-09-08T09:40:10Z"
-lastmod: "2026-09-08T09:40:33Z"
+lastmod: "2026-12-21T19:39:05Z"
 type: threat
 types:
   - threat
 severities:
   - high
+exploitation_evidence:
+  status: unknown
 tags:
   - roundup
 vendors:
@@ -17,25 +38,46 @@ cves:
   - id: CVE-2026-50093
     product: Siveillance Control Pro (< V3.0.12.2173)
     cvss: 9
+    kev_status: unknown
   - id: CVE-2026-62645
     product: Reyrolle 7SR5 (< V2.70)
     cvss: 9.8
+    kev_status: unknown
   - id: CVE-2026-34223
     product: Desigo CC ClickOnce Client
     cvss: 8.2
+    kev_status: unknown
   - id: CVE-2026-62646
     product: Reyrolle 7SR5 (< V2.70)
     cvss: 7.4
+    kev_status: unknown
   - id: CVE-2026-62647
     product: Reyrolle 7SR5 (< V2.70)
     cvss: 7.4
+    kev_status: unknown
   - id: CVE-2026-62648
     product: Reyrolle 7SR5 (< V2.70)
     cvss: 7.5
+    kev_status: unknown
   - id: CVE-2026-62650
     cvss: 8.8
+    kev_status: unknown
+  - id: CVE-2026-62649
+    kev_status: unknown
+  - id: CVE-2026-67367
+    kev_status: unknown
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-67367
+  - https://www.cve.org/CVERecord?id=CVE-2026-50093
+  - https://cert-portal.siemens.com/productcert/html/ssa-254516.html
+  - https://www.cve.org/CVERecord?id=CVE-2026-62645
+  - https://cert-portal.siemens.com/productcert/html/ssa-142885.html
+  - https://www.cve.org/CVERecord?id=CVE-2026-34223
+  - https://cert-portal.siemens.com/productcert/html/ssa-330084.html
+  - https://www.cve.org/CVERecord?id=CVE-2026-62646
+  - https://www.cve.org/CVERecord?id=CVE-2026-62647
+  - https://www.cve.org/CVERecord?id=CVE-2026-62648
+  - https://www.cve.org/CVERecord?id=CVE-2026-62650
+  - https://www.cve.org/CVERecord?id=CVE-2026-62649
 updates:
   - at: "2026-09-08T09:40:16Z"
     level: L2
@@ -50,33 +92,28 @@ updates:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-67367
 ---
 
-This roundup covers 8 Siemens security vulnerabilities. CVSS base scores range from 7.4 to 9.8. None are reported as actively exploited at the time of release. The issues affect Desigo CC ClickOnce Client, Reyrolle 7SR5, Siveillance Control Pro.
+## Overview
+
+This selected advisory discusses 8 primary-source subjects. Its unchanged structured risk set tracks 7 CVEs; it is not a complete vendor-release census. Retained contextual subjects outside that tracked/reconciled risk scope: CVE-2026-62649. Their risk must not be inferred from neighbouring tracked subjects. Primary disclosure alone does not establish exploitation in the wild; current structured risk and CISA listing metadata are maintained separately.
 
 ## Summary
 
-| CVE | Product | Severity | CVSS | EPSS | KEV | Source |
-|-----|---------|----------|------|------|-----|--------|
-| [CVE-2026-50093](#cve-2026-50093) | Siveillance Control Pro (< V3.0.12.2173) | Critical | 9.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-50093) (authoritative) |
-| [CVE-2026-62645](#cve-2026-62645) | Reyrolle 7SR5 (< V2.70) | Critical | 9.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-62645) (authoritative) |
-| [CVE-2026-34223](#cve-2026-34223) | Desigo CC ClickOnce Client | High | 8.2 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-34223) (authoritative) |
-| [CVE-2026-62646](#cve-2026-62646) | Reyrolle 7SR5 (< V2.70) | High | 7.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-62646) (authoritative) |
-| [CVE-2026-62647](#cve-2026-62647) | Reyrolle 7SR5 (< V2.70) | High | 7.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-62647) (authoritative) |
-| [CVE-2026-62648](#cve-2026-62648) | Reyrolle 7SR5 (< V2.70) | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-62648) (authoritative) |
-| [CVE-2026-62649](#cve-2026-62649) | Reyrolle 7SR5 (< V2.70) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-62649) (authoritative) |
-| [CVE-2026-62650](#cve-2026-62650) | Reyrolle 7SR5 (< V2.70) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-62650) (authoritative) |
-
+| Subject | Primary product scope | Scope in this owner |
+|---|---|---|
+| CVE-2026-50093 | Siveillance Control Pro V3.0; Siveillance Control Pro V4.0; Siveillance Control V3.0; Siveillance Control V4.0 | tracked |
+| CVE-2026-62645 | Reyrolle 7SR5 | tracked |
+| CVE-2026-34223 | Desigo CC ClickOnce Client V6; Desigo CC ClickOnce Client V7; Desigo CC Installed Client V6; Desigo CC Installed Client V7 | tracked |
+| CVE-2026-62646 | Reyrolle 7SR5 | tracked |
+| CVE-2026-62647 | Reyrolle 7SR5 | tracked |
+| CVE-2026-62648 | Reyrolle 7SR5 | tracked |
+| CVE-2026-62650 | Reyrolle 7SR5 | tracked |
+| CVE-2026-62649 | Reyrolle 7SR5 | context only |
 
 ## CVE-2026-50093
 
-A vulnerability in the OIS web module of Siemens Siveillance Control and Siveillance Control Pro allows an unauthenticated remote attacker to perform arbitrary file uploads. Exploitation of this flaw can lead to remote code execution and the attainment of root-level privileges on the host system, resulting in a full compromise of the affected environment.
+The OIS web module in Siveillance Control/Control Pro permits arbitrary file upload. The vendor assessment requires adjacent-network access and low privileges. Successful exploitation could enable root access; no completed compromise is established. Use the fixed branch matching the product: Control Pro3.0→3.0.12.2173, Pro4.0→4.0.9.2178, Control3.0→3.0.22.2177, Control4.0→4.0.11.2177.
 
-Affected products:
-- Siveillance Control Pro (< V3.0.12.2173)
-- Siveillance Control Pro (< V4.0.9.2178)
-- Siveillance Control (< V3.0.22.2177)
-- Siveillance Control (< V4.0.11.2177)
-
-Source: https://nvd.nist.gov/vuln/detail/CVE-2026-50093
+Primary record: https://www.cve.org/CVERecord?id=CVE-2026-50093
 
 ## CVE-2026-62645
 
@@ -95,15 +132,9 @@ Related in this roundup: [CVE-2026-62646](#cve-2026-62646), [CVE-2026-62647](#cv
 
 ## CVE-2026-34223
 
-The Desigo CC family of products is vulnerable to arbitrary file write via a Client Code Execution (CCE) flaw triggered by insufficient input validation of scripts embedded in user-defined graphics documents. An attacker can craft a malicious document that, when opened by a privileged user, executes scripts to write arbitrary files to the host filesystem, potentially leading to full system compromise.
+The client-code-execution/file-write issue requires a malicious graphics document to be displayed by a sufficiently privileged user. The CNA's structured affected entries mark ClickOnce ClientV6/V7 and Installed ClientV6/V7 affected. They explicitly mark Desigo CC familyV8/V9 and Flex ClientV6/V7 unaffected, despite the broader enumeration in the description's introductory sentence. Follow the vendor's exact client/version matrix; do not apply the affected label to every Desigo family.
 
-Affected products:
-- Desigo CC ClickOnce Client
-- Desigo CC family
-- Desigo CC Flex Client
-- Desigo CC Installed Client
-
-Source: https://nvd.nist.gov/vuln/detail/CVE-2026-34223
+Primary record: https://www.cve.org/CVERecord?id=CVE-2026-34223
 
 ## CVE-2026-62646
 
@@ -149,15 +180,9 @@ Related in this roundup: [CVE-2026-62645](#cve-2026-62645), [CVE-2026-62646](#cv
 
 ## CVE-2026-62649
 
-A denial-of-service vulnerability exists in the web server component of Siemens Reyrolle 7SR5 devices. An unauthenticated remote attacker can exploit the improper management of system resources during high-volume HTTP request processing to trigger a device crash and reboot.
+Reyrolle7SR5 before2.70 has a web-server resource-management defect under concurrent HTTP requests. An unauthenticated remote attacker could cause device crash/reboot and denial of service. Use the matching Siemens fixed release; this contextual subject has no tracked risk tuple in this owner.
 
-Affected products:
-- Reyrolle 7SR5 (< V2.70)
-
-Source: https://nvd.nist.gov/vuln/detail/CVE-2026-62649
-
-
-Related in this roundup: [CVE-2026-62645](#cve-2026-62645), [CVE-2026-62646](#cve-2026-62646), [CVE-2026-62647](#cve-2026-62647), [CVE-2026-62648](#cve-2026-62648), [CVE-2026-62650](#cve-2026-62650).
+Primary record: https://www.cve.org/CVERecord?id=CVE-2026-62649
 
 ## CVE-2026-62650
 
@@ -169,3 +194,7 @@ Affected products:
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-62650
 
 Related in this roundup: [CVE-2026-62645](#cve-2026-62645), [CVE-2026-62646](#cve-2026-62646), [CVE-2026-62647](#cve-2026-62647), [CVE-2026-62648](#cve-2026-62648), [CVE-2026-62649](#cve-2026-62649).
+
+## Recommendation
+
+Apply the Siemens product-specific remediation in each CNA-linked SSA for the installed product and version, then verify the deployed build against that SSA. For CVE-2026-50093, the fixed branches are Siveillance Control Pro V3.0.12.2173 and V4.0.9.2178, and Siveillance Control V3.0.22.2177 and V4.0.11.2177 (or later within the appropriate product branch). Other Desigo CC and Reyrolle subjects require their own advisories; those four Siveillance versions are not universal fixes. Restrict management reachability while the relevant product update is scheduled.
