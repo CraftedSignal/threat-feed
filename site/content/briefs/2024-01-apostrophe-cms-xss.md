@@ -1,65 +1,72 @@
 ---
+brief_id: brief-2024-01-09-apostrophe-cms-xss
+event_id: brief-2024-01-09-apostrophe-cms-xss
+revision: 2
+activity_at: "2026-12-21T14:01:10Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-21T14:01:10Z"
+    checksum: sha256:2f389ea632c175ba6a0f045a6238580130f78e8aa143d52c913da9567a2bcc8a
+    summary: 'Source chronology and scope corrected: the CVE record was published on 2026-04-15 and the cited GHSA on 2026-04-16. The inherited 2024 date is retained for immutable feed history and is not either source''s publication date. Impact wording is limited to the advisory''s authenticated-browser API/data-exposure scope. Unsupported takeover/escalation claims, mismatched or ungrounded ATT&CK attribution, unvalidated CVE-specific rules, and demonstration/reference entries misclassified as indicators were withdrawn. Browser JavaScript execution remains a supported source fact; no in-the-wild exploitation is asserted.'
+    changed_fields:
+      - affected_products
+      - affected_vendors
+      - content
+      - lastmod
+      - priority
+      - priority_score
+      - priority_signals
+      - rules
+      - ttps
+      - updates
+    source_urls:
+      - https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/35xxx/CVE-2026-35569.json
+      - https://github.com/apostrophecms/apostrophe/security/advisories/GHSA-855c-r2vq-c292
 title: ApostropheCMS Stored XSS Vulnerability in SEO Fields (CVE-2026-35569)
 slug: 2024-01-apostrophe-cms-xss
 description: A stored XSS vulnerability in ApostropheCMS versions 4.28.0 and prior allows attackers to inject arbitrary JavaScript into SEO-related fields, leading to potential data exfiltration and unauthorized actions.
 date: "2024-01-09T18:00:00Z"
-type: advisory
+lastmod: "2026-12-21T14:00:41Z"
+type: threat
 types:
-  - advisory
+  - threat
 severities:
   - high
+exploitation_evidence:
+  status: unknown
 tags:
   - xss
   - apostrophecms
   - cve-2026-35569
   - web-application
 vendors:
-  - ApostropheCMS
+  - apostrophecms
 products:
-  - ApostropheCMS
-mitre_ttps:
-  - tactic_id: TA0001
-    tactic_name: Initial Access
-    technique_id: T1190
-    technique_name: Exploit Public-Facing Application
-  - tactic_id: TA0006
-    tactic_name: Execution
-    technique_id: T1059
-    technique_name: Command and Scripting Interpreter
+  - apostrophe
 cves:
   - id: CVE-2026-35569
     cvss: 8.7
+    kev_status: unknown
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-35569
-rules:
-  - title: Detect ApostropheCMS XSS Payload in HTTP URI
-    description: Detects potential XSS payloads targeting ApostropheCMS in HTTP request URIs, specifically looking for script tags and title tag breaks within the URI.
-    platform: sigma
-    severity: high
-    tactics:
-      - initial_access
-    techniques:
-      - T1190
-    data_sources:
-      - webserver
-      - linux
-  - title: Detect ApostropheCMS XSS in User Agent
-    description: Detects potential XSS attacks targeting ApostropheCMS by looking for suspicious script tags in user agent.
-    platform: sigma
-    severity: high
-    tactics:
-      - initial_access
-    techniques:
-      - T1190
-    data_sources:
-      - webserver
-      - linux
-rules_count: 2
+updates:
+  - at: "2026-12-21T13:37:02Z"
+    level: L1
+    summary: 'Source chronology and scope corrected: the CVE record was published on 2026-04-15 and the cited GHSA on 2026-04-16. The inherited 2024 date is retained for immutable feed history and is not either source''s publication date. Impact wording is limited to the advisory''s authenticated-browser API/data-exposure scope. Unsupported takeover/escalation claims, mismatched or ungrounded ATT&CK attribution, unvalidated CVE-specific rules, and demonstration/reference entries misclassified as indicators were withdrawn. Browser JavaScript execution remains a supported source fact; no in-the-wild exploitation is asserted.'
+    sources:
+      - editorial-review
+    source_urls:
+      - https://github.com/apostrophecms/apostrophe/security/advisories/GHSA-855c-r2vq-c292
+      - https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/35xxx/CVE-2026-35569.json
 ---
 
-ApostropheCMS, a Node.js content management system, is vulnerable to a stored cross-site scripting (XSS) attack. This vulnerability, identified as CVE-2026-35569, affects versions 4.28.0 and earlier. The flaw resides in SEO-related fields, specifically the SEO Title and Meta Description, where user-controlled input is rendered without proper output encoding. An attacker can inject malicious JavaScript code that executes in the browser of any authenticated user viewing the affected page. The vulnerability has been patched in version 4.29.0. Exploitation of this vulnerability can lead to account takeover, sensitive information disclosure, and further malicious activities.
+## Overview
+
+ApostropheCMS, a Node.js content management system, is vulnerable to a stored cross-site scripting (XSS) attack. This vulnerability, identified as CVE-2026-35569, affects versions 4.28.0 and earlier. The flaw resides in SEO-related fields, specifically the SEO Title and Meta Description, where user-controlled input is rendered without proper output encoding. An attacker can inject malicious JavaScript code that executes in the browser of any authenticated user viewing the affected page. The vulnerability has been patched in version 4.29.0. The advisory documents authenticated API requests and exposure of application data through an affected user's browser session; it does not establish a separate privilege-escalation vulnerability or server takeover.
 
 ## Attack Chain
+
+This section summarizes the advisory's authenticated-browser demonstration scenario. It does not assert in-the-wild exploitation or initial compromise; any demonstration endpoint is not an indicator of compromise.
 
 1.  An attacker authenticates to the ApostropheCMS instance with sufficient privileges to modify SEO-related fields.
 2.  The attacker crafts a malicious payload, such as ">&lt;/title>&lt;script>alert(1)&lt;/script>", designed to break out of the intended HTML context.
@@ -72,11 +79,10 @@ ApostropheCMS, a Node.js content management system, is vulnerable to a stored cr
 
 ## Impact
 
-Successful exploitation of the stored XSS vulnerability in ApostropheCMS (CVE-2026-35569) can have significant consequences. Attackers can potentially compromise user accounts, steal sensitive data, and perform unauthorized actions within the CMS. The impact depends on the privileges of the compromised user, but could range from defacing content to gaining full administrative control. The vulnerability affects any ApostropheCMS instance running version 4.28.0 or earlier, potentially impacting organizations across various sectors that rely on this CMS for their web content management needs.
+The advisory documents stored XSS in the browser context of an authenticated user, allowing session-riding API requests and exposure of sensitive application data. This does not establish a separate privilege-escalation vulnerability or server takeover. The advisory lists ApostropheCMS 4.28.0 and earlier as affected and 4.29.0 as fixed.
 
 ## Recommendation
 
 *   Upgrade ApostropheCMS to version 4.29.0 or later to patch the vulnerability (CVE-2026-35569).
 *   Implement input validation and output encoding on all user-supplied data, especially in SEO-related fields, to prevent XSS attacks.
-*   Deploy the Sigma rule "Detect ApostropheCMS XSS Payload in HTTP URI" to identify attempts to exploit the vulnerability by monitoring web server logs for suspicious patterns.
 *   Review and audit existing content for potentially malicious code injected into SEO Title and Meta Description fields.
