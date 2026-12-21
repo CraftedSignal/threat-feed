@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-mozilla-security-updates
 event_id: brief-2026-12-mozilla-security-updates
-revision: 39
-activity_at: "2026-12-21T03:09:55Z"
+revision: 40
+activity_at: "2026-12-21T03:13:08Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:32:23Z"
@@ -438,6 +438,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-124901
+  - revision: 40
+    at: "2026-12-21T03:13:08Z"
+    checksum: sha256:4f2bb869d2949c9f2a1021900c0d896f824544e1e2e671cd10bf5c59ce7fc093
+    summary: added CVE-2026-124901
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-124901
 title: Mozilla Security Updates - December 2026
@@ -1209,7 +1217,7 @@ updates:
 
 ## Overview
 
-This roundup covers 88 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.8. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR, Thunderbird.
+This roundup covers 89 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.8. None are reported as actively exploited at the time of release. The issues affect Firefox, Firefox ESR, Thunderbird.
 
 ## Summary
 
@@ -1303,6 +1311,7 @@ This roundup covers 88 Mozilla security vulnerabilities. CVSS base scores range 
 | [CVE-2026-147123](#cve-2026-147123) | n/a | Critical | 9.8 | 0.79% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147123) (authoritative) |
 | [CVE-2026-147124](#cve-2026-147124) | n/a | Critical | 9.8 | 0.86% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147124) (authoritative) |
 | [CVE-2026-147131](#cve-2026-147131) | n/a | Critical | 9.8 | 0.79% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147131) (authoritative) |
+| [CVE-2026-124901](#cve-2026-124901) | n/a | High | 7.5 | 0.39% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124901) (authoritative) |
 
 
 ## By product
@@ -2075,3 +2084,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147124
 CVE-2026-147131 is a vulnerability involving a mitigation bypass within the DOM Core and HTML components of Mozilla Firefox and Thunderbird, addressed in version 162.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147131
+
+## CVE-2026-124901
+
+A vulnerability identified in the Networking JAR component of Mozilla Firefox and Thunderbird allows for potential exploitation. The issue was addressed in Firefox version 160, Firefox ESR versions 115.45 and 153.7, and Thunderbird versions 160 and 153.7.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124901
