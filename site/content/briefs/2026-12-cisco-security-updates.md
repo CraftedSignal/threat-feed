@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-cisco-security-updates
 event_id: brief-2026-12-cisco-security-updates
-revision: 4
-activity_at: "2026-12-04T20:54:22Z"
+revision: 5
+activity_at: "2026-12-22T00:35:24Z"
 revision_history:
   - revision: 2
     at: "2026-12-04T19:04:31Z"
@@ -37,11 +37,25 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2024-20289
+  - revision: 5
+    at: "2026-12-22T00:35:24Z"
+    checksum: sha256:758ecc95fb230750825a13b65da65bcd0efc5ea22efeaefb3a8c4500f7f79221
+    summary: added CVE-2026-76414
+    changed_fields:
+      - content
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-76414
 title: Cisco Security Updates - December 2026
 slug: 2026-12-cisco-security-updates
 description: Roundup of Cisco security advisories published in December 2026.
 date: "2026-12-04T18:45:51Z"
-lastmod: "2026-12-04T20:36:58Z"
+lastmod: "2026-12-22T00:23:44Z"
 type: threat
 types:
   - threat
@@ -50,6 +64,10 @@ severities:
 exploitation_evidence:
   status: unknown
 cpes:
+  - cpe:2.3:a:cisco:secure_endpoint:*:*:*:*:*:linux:*:*
+  - cpe:2.3:a:cisco:secure_endpoint:*:*:*:*:*:macos:*:*
+  - cpe:2.3:a:cisco:secure_endpoint:*:*:*:*:*:windows:*:*
+  - cpe:2.3:o:cisco:ios_xe:*:*:*:*:*:*:*:*
   - cpe:2.3:o:cisco:nx-os:10.1\(1\):*:*:*:*:*:*:*
   - cpe:2.3:o:cisco:nx-os:10.1\(2\):*:*:*:*:*:*:*
   - cpe:2.3:o:cisco:nx-os:10.1\(2t\):*:*:*:*:*:*:*
@@ -63,6 +81,8 @@ cpes:
   - cpe:2.3:o:cisco:nx-os:10.2\(4\):*:*:*:*:*:*:*
   - cpe:2.3:o:cisco:nx-os:10.2\(5\):*:*:*:*:*:*:*
   - cpe:2.3:o:cisco:nx-os:10.2\(6\):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:10.2\(7\):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:10.2\(8\):*:*:*:*:*:*:*
   - cpe:2.3:o:cisco:nx-os:10.3(3o):*:*:*:*:*:*:*
   - cpe:2.3:o:cisco:nx-os:10.3(3p):*:*:*:*:*:*:*
   - cpe:2.3:o:cisco:nx-os:10.3(3q):*:*:*:*:*:*:*
@@ -70,6 +90,8 @@ cpes:
   - cpe:2.3:o:cisco:nx-os:10.3(3w):*:*:*:*:*:*:*
   - cpe:2.3:o:cisco:nx-os:10.3(3x):*:*:*:*:*:*:*
   - cpe:2.3:o:cisco:nx-os:10.3(4):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:8.2\(11\):*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:nx-os:9.3\(9\):*:*:*:*:*:*:*
 tags:
   - roundup
 vendors:
@@ -78,28 +100,36 @@ cve_verification:
   CVE-2024-20289:
     status: verified
     source: nvd
-    checked_at: 2026-12-04T20:36:58.259303511Z
+    checked_at: 2026-12-22T00:20:08.938542942Z
   CVE-2024-20446:
     status: verified
     source: nvd
-    checked_at: 2026-12-04T18:46:18.527204249Z
+    checked_at: 2026-12-22T00:20:09.523818842Z
   CVE-2025-20111:
     status: verified
     source: nvd
-    checked_at: 2026-12-04T18:46:18.840842463Z
+    checked_at: 2026-12-22T00:20:09.733304129Z
   CVE-2025-20191:
     status: verified
     source: nvd
-    checked_at: 2026-12-04T18:46:20.234352136Z
+    checked_at: 2026-12-22T00:20:10.756896454Z
   CVE-2025-20241:
     status: verified
     source: nvd
-    checked_at: 2026-12-04T18:46:21.600461109Z
+    checked_at: 2026-12-22T00:20:10.99775089Z
+  CVE-2026-76411:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-22T00:20:11.228146686Z
+  CVE-2026-76414:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-22T00:23:44.350257463Z
 cves:
   - id: CVE-2024-20446
     product: NX-OS Software
     cvss: 8.6
-    epss: 0.00784
+    epss: 0.00799
     kev_status: "false"
   - id: CVE-2025-20111
     product: Nexus 3000 Series Switches
@@ -119,25 +149,25 @@ cves:
   - id: CVE-2024-20289
     product: NX-OS
     cvss: 4.4
-    epss: 0.00418
+    epss: 0.0047
+    kev_status: "false"
+  - id: CVE-2026-76411
+    cvss: 7.5
+    epss: 0.00645
+    kev_status: "false"
+  - id: CVE-2026-76414
+    cvss: 7.5
+    epss: 0.00645
     kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2024-20289
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-76414
 updates:
-  - at: "2026-12-04T18:45:51Z"
-    level: L1
-    summary: posted roundup
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2024-20446
-  - at: "2026-12-04T18:46:18Z"
+  - at: "2026-12-04T18:46:20Z"
     level: L2
-    summary: added CVE-2025-20111, CVE-2025-20191, CVE-2025-20241
+    summary: added CVE-2025-20191, CVE-2025-20241
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2025-20111
       - https://nvd.nist.gov/vuln/detail/CVE-2025-20191
       - https://nvd.nist.gov/vuln/detail/CVE-2025-20241
   - at: "2026-12-04T20:36:58Z"
@@ -147,21 +177,36 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2024-20289
+  - at: "2026-12-22T00:20:11Z"
+    level: L2
+    summary: added CVE-2026-76411
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-76411
+  - at: "2026-12-22T00:23:44Z"
+    level: L2
+    summary: added CVE-2026-76414
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-76414
 ---
 
 ## Overview
 
-This roundup covers 5 Cisco security vulnerabilities. CVSS base scores range from 4.4 to 8.6. None are reported as actively exploited at the time of release. The issues affect IOS Software, NX-OS, NX-OS Software, Nexus 3000 Series Switches.
+This roundup covers 6 Cisco security vulnerabilities. CVSS base scores range from 4.4 to 8.6. None are reported as actively exploited at the time of release. The issues affect IOS Software, NX-OS, NX-OS Software, Nexus 3000 Series Switches.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
-| [CVE-2024-20446](#cve-2024-20446) | NX-OS Software | High | 8.6 | 0.78% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2024-20446) (authoritative) |
+| [CVE-2024-20446](#cve-2024-20446) | NX-OS Software | High | 8.6 | 0.80% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2024-20446) (authoritative) |
 | [CVE-2025-20111](#cve-2025-20111) | Nexus 3000 Series Switches | High | 7.4 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2025-20111) (authoritative) |
 | [CVE-2025-20191](#cve-2025-20191) | IOS Software | High | 7.4 | 0.25% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2025-20191) (authoritative) |
 | [CVE-2025-20241](#cve-2025-20241) | Nexus 3000 Series Switches | High | 7.4 | 0.29% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2025-20241) (authoritative) |
-| [CVE-2024-20289](#cve-2024-20289) | NX-OS | Medium | 4.4 | 0.42% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2024-20289) (authoritative) |
+| [CVE-2024-20289](#cve-2024-20289) | NX-OS | Medium | 4.4 | 0.47% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2024-20289) (authoritative) |
+| [CVE-2026-76411](#cve-2026-76411) | n/a | High | 7.5 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-76411) (authoritative) |
 
 
 ## By product
@@ -221,3 +266,9 @@ Affected products:
 - NX-OS
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2024-20289
+
+## CVE-2026-76411
+
+A denial-of-service (DoS) vulnerability exists in the phishcheck functionality of ClamAV integration within Cisco Secure Endpoint. The issue arises from improper memory allocation when processing malicious URLs, allowing an unauthenticated remote attacker to crash the scanning process.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-76411
