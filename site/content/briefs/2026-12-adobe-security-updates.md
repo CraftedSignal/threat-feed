@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-adobe-security-updates
 event_id: brief-2026-12-adobe-security-updates
-revision: 19
-activity_at: "2026-12-17T20:03:54Z"
+revision: 20
+activity_at: "2026-12-22T18:43:01Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:29:15Z"
@@ -219,11 +219,26 @@ revision_history:
       - priority_score
       - priority_signals
     maintenance: true
+  - revision: 20
+    at: "2026-12-22T18:43:01Z"
+    checksum: sha256:c98e1feadec717f36567fdcfdf303a2e5b0a00b1b30ab3065f6e27883a901b9e
+    summary: added CVE-2026-140227
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - priority
+      - priority_score
+      - priority_signals
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-140227
 title: Adobe Security Updates - December 2026
 slug: 2026-12-adobe-security-updates
 description: Roundup of Adobe security advisories published in December 2026.
 date: "2026-12-01T19:27:09Z"
-lastmod: "2026-12-17T19:08:43Z"
+lastmod: "2026-12-22T18:38:55Z"
 type: threat
 types:
   - threat
@@ -257,107 +272,111 @@ cve_verification:
   CVE-2026-113516:
     status: verified
     source: nvd
-    checked_at: 2026-12-17T19:08:37.437417749Z
+    checked_at: 2026-12-22T18:38:50.225116922Z
   CVE-2026-121274:
     status: verified
     source: nvd
-    checked_at: 2026-12-17T19:08:37.714898884Z
+    checked_at: 2026-12-22T18:38:50.487857135Z
   CVE-2026-121303:
     status: verified
     source: nvd
-    checked_at: 2026-12-17T19:08:37.949881131Z
+    checked_at: 2026-12-22T18:38:50.742188368Z
   CVE-2026-121315:
     status: verified
     source: nvd
-    checked_at: 2026-12-17T19:08:38.197020727Z
+    checked_at: 2026-12-22T18:38:50.986858851Z
   CVE-2026-121900:
     status: verified
     source: nvd
-    checked_at: 2026-12-17T19:08:38.472162482Z
+    checked_at: 2026-12-22T18:38:51.231323755Z
   CVE-2026-121913:
     status: verified
-    source: nvd
-    checked_at: 2026-12-17T19:08:38.722111148Z
+    source: cve_program
+    checked_at: 2026-12-22T18:38:51.523033067Z
   CVE-2026-123256:
     status: verified
-    source: nvd
-    checked_at: 2026-12-17T19:08:39.003972404Z
+    source: cve_program
+    checked_at: 2026-12-22T18:38:51.724736461Z
   CVE-2026-123266:
     status: verified
-    source: nvd
-    checked_at: 2026-12-17T19:08:39.26392425Z
+    source: cve_program
+    checked_at: 2026-12-22T18:38:51.927715356Z
   CVE-2026-123722:
     status: verified
-    source: nvd
-    checked_at: 2026-12-17T19:08:39.517401566Z
+    source: cve_program
+    checked_at: 2026-12-22T18:38:52.13251565Z
   CVE-2026-123723:
     status: verified
-    source: nvd
-    checked_at: 2026-12-17T19:08:39.753219502Z
+    source: cve_program
+    checked_at: 2026-12-22T18:38:52.336346395Z
   CVE-2026-123986:
     status: verified
-    source: nvd
-    checked_at: 2026-12-17T19:08:39.993258328Z
+    source: cve_program
+    checked_at: 2026-12-22T18:38:52.538872079Z
   CVE-2026-125675:
     status: verified
-    source: nvd
-    checked_at: 2026-12-17T19:08:40.231363865Z
+    source: cve_program
+    checked_at: 2026-12-22T18:38:52.744658843Z
   CVE-2026-125676:
     status: verified
     source: cve_program
-    checked_at: 2026-12-17T19:08:40.51451927Z
+    checked_at: 2026-12-22T18:38:52.949862978Z
   CVE-2026-125716:
     status: verified
     source: cve_program
-    checked_at: 2026-12-17T19:08:40.716365067Z
+    checked_at: 2026-12-22T18:38:53.151321963Z
   CVE-2026-125726:
     status: verified
     source: cve_program
-    checked_at: 2026-12-17T19:08:40.915309264Z
+    checked_at: 2026-12-22T18:38:53.362400817Z
   CVE-2026-130526:
     status: verified
     source: cve_program
-    checked_at: 2026-12-17T19:08:41.114861671Z
+    checked_at: 2026-12-22T18:38:53.568354851Z
   CVE-2026-130530:
     status: verified
     source: cve_program
-    checked_at: 2026-12-17T19:08:41.314062128Z
+    checked_at: 2026-12-22T18:38:53.772667366Z
   CVE-2026-130532:
     status: verified
     source: cve_program
-    checked_at: 2026-12-17T19:08:41.514068655Z
+    checked_at: 2026-12-22T18:38:53.97842266Z
   CVE-2026-130533:
     status: verified
     source: cve_program
-    checked_at: 2026-12-17T19:08:41.714446591Z
+    checked_at: 2026-12-22T18:38:54.192594664Z
   CVE-2026-130534:
     status: verified
     source: cve_program
-    checked_at: 2026-12-17T19:08:41.912769018Z
+    checked_at: 2026-12-22T18:38:54.393638319Z
   CVE-2026-130535:
     status: verified
     source: cve_program
-    checked_at: 2026-12-17T19:08:42.113827185Z
+    checked_at: 2026-12-22T18:38:54.600184973Z
   CVE-2026-130538:
     status: verified
     source: cve_program
-    checked_at: 2026-12-17T19:08:42.313512492Z
+    checked_at: 2026-12-22T18:38:54.799919168Z
   CVE-2026-138017:
     status: verified
     source: cve_program
-    checked_at: 2026-12-17T19:08:42.513736659Z
+    checked_at: 2026-12-22T18:38:55.002665172Z
+  CVE-2026-140227:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-22T18:38:55.203593207Z
   CVE-2026-141165:
     status: verified
     source: cve_program
-    checked_at: 2026-12-17T19:08:42.711326706Z
+    checked_at: 2026-12-22T18:38:55.409878712Z
   CVE-2026-141500:
     status: verified
     source: cve_program
-    checked_at: 2026-12-17T19:08:42.910076043Z
+    checked_at: 2026-12-22T18:38:55.610921236Z
   CVE-2026-141501:
     status: verified
     source: cve_program
-    checked_at: 2026-12-17T19:08:43.119191899Z
+    checked_at: 2026-12-22T18:38:55.8131156Z
 cves:
   - id: CVE-2026-121900
     product: Connect
@@ -411,7 +430,6 @@ cves:
     kev_status: "false"
   - id: CVE-2026-141500
     product: Experience Manager (<= 2026.10.29023)
-    epss: 0.01304
     kev_status: "false"
   - id: CVE-2026-130532
     product: InCopy (<= 22.0)
@@ -425,11 +443,9 @@ cves:
   - id: CVE-2026-130526
     product: ColdFusion (2025 <= 2025.14)
     cvss: 10
-    epss: 0.02109
     kev_status: "false"
   - id: CVE-2026-141165
     product: Dreamweaver (<= 21.8.2)
-    epss: 0.05164
     kev_status: "false"
   - id: CVE-2026-121274
     product: Adobe Experience Manager Forms (6.5)
@@ -449,6 +465,8 @@ cves:
     cvss: 9.9
     epss: 0.01446
     kev_status: "false"
+  - id: CVE-2026-140227
+    kev_status: "false"
   - id: CVE-2026-125726
     kev_status: unknown
   - id: CVE-2026-130530
@@ -464,15 +482,8 @@ cves:
   - id: CVE-2026-141501
     kev_status: unknown
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-123266
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-140227
 updates:
-  - at: "2026-12-09T14:16:58Z"
-    level: L2
-    summary: added CVE-2026-141165
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-141165
   - at: "2026-12-09T14:31:28Z"
     level: L2
     summary: added CVE-2026-121274, CVE-2026-138017
@@ -495,6 +506,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-123266
+  - at: "2026-12-22T18:38:55Z"
+    level: L2
+    summary: added CVE-2026-140227
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-140227
 ---
 
 ## Overview
