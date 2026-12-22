@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-15-aws-identity-center-config-change
 event_id: brief-2026-12-15-aws-identity-center-config-change
-revision: 2
-activity_at: "2026-12-21T10:23:18Z"
+revision: 3
+activity_at: "2026-12-22T10:36:21Z"
 revision_history:
   - revision: 2
     at: "2026-12-21T10:23:18Z"
@@ -17,11 +17,23 @@ revision_history:
       - updates
     source_urls:
       - https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/privilege_escalation_identitycenter_own_customer_policy_admin_version.toml
+  - revision: 3
+    at: "2026-12-22T10:36:21Z"
+    checksum: sha256:6ec238a925ccba01681912bb91d1276e1d24f4af34d2ed1263f194ba1045908a
+    summary: added coverage for AWS IAM Identity Center
+    changed_fields:
+      - action_plan
+      - lastmod
+      - references
+      - tags
+      - updates
+    source_urls:
+      - https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/privilege_escalation_identitycenter_revoked_user_bypasses_assignment_for_credentials.toml
 title: AWS Identity Center Identity Source Changed
 slug: 2026-12-aws-identity-center-config-change
 description: This rule detects configuration changes to the external identity provider trust of an AWS IAM Identity Center directory, which could facilitate unauthorized authentication.
 date: "2026-12-15T17:32:39Z"
-lastmod: "2026-12-21T10:22:42Z"
+lastmod: "2026-12-22T10:35:53Z"
 type: advisory
 types:
   - advisory
@@ -58,6 +70,7 @@ tags:
   - Threat Detection
   - IAM Identity Center
   - Defense Evasion
+  - identity-center
 vendors:
   - Amazon
 products:
@@ -146,6 +159,12 @@ references:
   - https://docs.aws.amazon.com/IAM/latest/APIReference/API_CreatePolicyVersion.html
   - https://docs.aws.amazon.com/IAM/latest/APIReference/API_SetDefaultPolicyVersion.html
   - https://www.cloudquery.io/blog/aws-priv-esc-identity-center
+  - https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/privilege_escalation_identitycenter_identity_binding_attribute_changed.toml
+  - https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/privilege_escalation_identitycenter_own_inline_admin_policy_provisioned.toml
+  - https://docs.aws.amazon.com/singlesignon/latest/APIReference/API_PutInlinePolicyToPermissionSet.html
+  - https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/privilege_escalation_identitycenter_revoked_user_bypasses_assignment_for_credentials.toml
+  - https://docs.aws.amazon.com/singlesignon/latest/APIReference/API_PutApplicationAssignmentConfiguration.html
+  - https://docs.aws.amazon.com/singlesignon/latest/OIDCAPIReference/API_CreateTokenWithIAM.html
 rules:
   - title: AWS Identity Center Identity Source Changed
     description: 'Detects a change to the external identity provider trust of an IAM Identity Center directory: importing or deleting an identity provider signing certificate, or creating, updating, enabling or disabling the external identity provider configuration itself.'
@@ -211,6 +230,18 @@ action_plan:
       evidence: The provided ES|QL query in the source content.
     - action: Enable and tune the Elastic detection rule a55b5dfa-5e31-5bb0-839a-cc781869a2f1 to identify unauthorized policy modifications by SSO roles.
       owner: Detection Engineering
+    - action: Deploy the ES|QL detection rule for IAM Identity Center privilege escalation to monitor for self-granted admin policies.
+      owner: Detection Engineering
+      due: 48h
+      evidence: Source content provides the full ES|QL rule logic.
+    - action: Review CloudTrail logs for PutInlinePolicyToPermissionSet followed by CreateUser from the same identity session.
+      owner: SOC
+      due: 24h
+      evidence: Source investigation guide highlights this as the primary investigation step.
+    - action: Implement the ES|QL detection rule in the SIEM to identify potential revocation bypasses.
+      owner: Detection Engineering
+      due: 48h
+      evidence: Rule ID 303b9036-68fd-5e42-8fdb-4108a39de607
   hunt_leads:
     - lead: Investigate sessions following configuration changes for signs of privilege escalation.
       technique_id: T1098
@@ -244,6 +275,16 @@ action_plan:
       priority: high
       confidence: high
       disposition: hunt_now
+    - lead: Review CloudTrail logs for GetRoleCredentials events occurring shortly after a DeleteApplicationAssignment event for the same user.
+      technique_id: T1098
+      data_needed:
+        - AWS CloudTrail management events
+        - identitystore:UserId
+        - identitycenter:CredentialId
+      priority: medium
+      confidence: high
+      disposition: convert_to_detection
+      evidence: Rule description documenting the correlation between revocation, token issuance, and credential retrieval.
   mitigation_plan:
     - priority: immediate
       action: Restrict sso:UpdateInstanceAccessControlAttributeConfiguration to authorized administrators.
@@ -254,21 +295,12 @@ action_plan:
       action: Audit and restrict IAM permissions to prevent unauthorized users from modifying ApplicationAccessScopes.
       owner: IT Operations
       addresses: AWS IAM Identity Center
+    - priority: short_term
+      action: Restrict permissions for PutInlinePolicyToPermissionSet in production environments to ensure only authorized service principals can modify permission sets.
+      owner: IT Operations
+      addresses: AWS IAM Identity Center
+      evidence: The threat relies on the capability to modify inline policies on permission sets.
 updates:
-  - at: "2026-12-20T15:08:46Z"
-    level: L1
-    summary: 'added detection rule: AWS Identity Center SCIM Provisioning Token Created'
-    sources:
-      - elastic
-    source_urls:
-      - https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/persistence_identitycenter_scim_provisioning_token_created.toml
-  - at: "2026-12-20T15:08:48Z"
-    level: L1
-    summary: 'added detection rule: Detect AWS Identity Center ABAC Attribute Mapping Changes'
-    sources:
-      - elastic
-    source_urls:
-      - https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/privilege_escalation_identitycenter_access_control_attribute_mapping_changed.toml
   - at: "2026-12-20T15:08:50Z"
     level: L1
     summary: added coverage for AWS IAM Identity Center
@@ -290,6 +322,20 @@ updates:
       - elastic
     source_urls:
       - https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/privilege_escalation_identitycenter_own_customer_policy_admin_version.toml
+  - at: "2026-12-22T10:35:52Z"
+    level: L1
+    summary: added coverage for AWS IAM Identity Center
+    sources:
+      - elastic
+    source_urls:
+      - https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/privilege_escalation_identitycenter_own_inline_admin_policy_provisioned.toml
+  - at: "2026-12-22T10:35:53Z"
+    level: L1
+    summary: added coverage for AWS IAM Identity Center
+    sources:
+      - elastic
+    source_urls:
+      - https://github.com/elastic/detection-rules/blob/main/rules/integrations/aws/privilege_escalation_identitycenter_revoked_user_bypasses_assignment_for_credentials.toml
 ---
 
 ## Overview
