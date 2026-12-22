@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-cisco-security-updates
 event_id: brief-2026-12-cisco-security-updates
-revision: 5
-activity_at: "2026-12-22T00:35:24Z"
+revision: 6
+activity_at: "2026-12-22T02:11:20Z"
 revision_history:
   - revision: 2
     at: "2026-12-04T19:04:31Z"
@@ -49,6 +49,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-76414
+  - revision: 6
+    at: "2026-12-22T02:11:20Z"
+    checksum: sha256:89939016a61c592e8b2709579cb1874bed96ebf62a87c0a2d8cb7417358b3641
+    summary: added CVE-2026-76414
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-76414
 title: Cisco Security Updates - December 2026
@@ -195,7 +203,7 @@ updates:
 
 ## Overview
 
-This roundup covers 6 Cisco security vulnerabilities. CVSS base scores range from 4.4 to 8.6. None are reported as actively exploited at the time of release. The issues affect IOS Software, NX-OS, NX-OS Software, Nexus 3000 Series Switches.
+This roundup covers 7 Cisco security vulnerabilities. CVSS base scores range from 4.4 to 8.6. None are reported as actively exploited at the time of release. The issues affect IOS Software, NX-OS, NX-OS Software, Nexus 3000 Series Switches.
 
 ## Summary
 
@@ -207,6 +215,7 @@ This roundup covers 6 Cisco security vulnerabilities. CVSS base scores range fro
 | [CVE-2025-20241](#cve-2025-20241) | Nexus 3000 Series Switches | High | 7.4 | 0.29% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2025-20241) (authoritative) |
 | [CVE-2024-20289](#cve-2024-20289) | NX-OS | Medium | 4.4 | 0.47% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2024-20289) (authoritative) |
 | [CVE-2026-76411](#cve-2026-76411) | n/a | High | 7.5 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-76411) (authoritative) |
+| [CVE-2026-76414](#cve-2026-76414) | n/a | High | 7.5 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-76414) (authoritative) |
 
 
 ## By product
@@ -272,3 +281,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2024-20289
 A denial-of-service (DoS) vulnerability exists in the phishcheck functionality of ClamAV integration within Cisco Secure Endpoint. The issue arises from improper memory allocation when processing malicious URLs, allowing an unauthenticated remote attacker to crash the scanning process.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-76411
+
+## CVE-2026-76414
+
+A logic error within the ClamAV engine used by Cisco Secure Endpoint during the scanning of Microsoft Compiled HTML Help (CHM) files allows a remote, unauthenticated attacker to trigger an infinite loop. This results in the termination of the ClamAV decode process, leading to a denial-of-service (DoS) condition on the affected device.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-76414
