@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 61
-activity_at: "2026-12-22T05:07:01Z"
+revision: 62
+activity_at: "2026-12-22T07:05:50Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -747,6 +747,14 @@ revision_history:
       - priority_signals
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127465
+  - revision: 62
+    at: "2026-12-22T07:05:50Z"
+    checksum: sha256:90ff73791ac403f598ec80e59881533da6f65d0e2b1656b954da7849edd2b8a9
+    summary: added CVE-2026-127465
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-127465
 title: Oracle Security Updates - December 2026
@@ -2162,7 +2170,7 @@ updates:
 
 ## Overview
 
-This roundup covers 170 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.9. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
+This roundup covers 171 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.9. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
 
 ## Summary
 
@@ -2338,6 +2346,7 @@ This roundup covers 170 Oracle security vulnerabilities. CVSS base scores range 
 | [CVE-2026-127523](#cve-2026-127523) | n/a | High | 8.1 | 0.55% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127523) (authoritative) |
 | [CVE-2026-127525](#cve-2026-127525) | n/a | High | 8.8 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127525) (authoritative) |
 | [CVE-2026-127528](#cve-2026-127528) | n/a | High | 7.2 | 0.71% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127528) (authoritative) |
+| [CVE-2026-127465](#cve-2026-127465) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127465) (authoritative) |
 
 
 ## By product
@@ -3591,3 +3600,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127525
 CVE-2026-127528 is a critical vulnerability in the Internal Operations component of Oracle Lease and Finance Management within Oracle E-Business Suite versions 12.2.3 through 12.2.15. The flaw allows a highly privileged attacker with network access to perform a full system takeover via HTTP. The vulnerability has a CVSS 3.1 base score of 7.2.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127528
+
+## CVE-2026-127465
+
+CVE-2026-127465 is a critical vulnerability affecting OpenGrok version 1.15.0. It allows an unauthenticated attacker with network access to perform an HTTP request to compromise the application, potentially leading to a full takeover of the OpenGrok instance. The vulnerability is rated with a CVSS 3.1 score of 9.8.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127465

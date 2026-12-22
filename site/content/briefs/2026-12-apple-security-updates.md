@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 14
-activity_at: "2026-12-22T06:56:42Z"
+revision: 15
+activity_at: "2026-12-22T07:05:50Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -148,6 +148,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-114015
+  - revision: 15
+    at: "2026-12-22T07:05:50Z"
+    checksum: sha256:7334c43bf29b44431c0e276835c4a95e64653c0cee46338bcda29228d2424155
+    summary: added CVE-2026-114015
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-114015
 title: Apple Security Updates - December 2026
@@ -337,7 +345,7 @@ updates:
 
 ## Overview
 
-This roundup covers 11 Apple security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
+This roundup covers 12 Apple security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
 
 ## Summary
 
@@ -353,7 +361,8 @@ This roundup covers 11 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-113961](#cve-2026-113961) | n/a | High | 7.5 | 0.88% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113961) (authoritative) |
 | [CVE-2026-112461](#cve-2026-112461) | n/a | High | 7.8 | 0.21% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112461) (authoritative) |
 | [CVE-2026-112583](#cve-2026-112583) | n/a | High | 7.8 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112583) (authoritative) |
-| [CVE-2022-26704](#cve-2022-26704) | n/a | High | 7.8 | 1.00% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2022-26704) (authoritative) |
+| [CVE-2022-26704](#cve-2022-26704) | n/a | High | 7.8 | 1.01% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2022-26704) (authoritative) |
+| [CVE-2026-114015](#cve-2026-114015) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-114015) (authoritative) |
 
 
 ## By product
@@ -468,3 +477,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112583
 CVE-2022-26704 is a vulnerability in macOS involving improper validation of symbolic links. A malicious application could leverage this flaw to perform unauthorized actions and potentially achieve privilege escalation. This issue was remediated in macOS Monterey 12.4.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2022-26704
+
+## CVE-2026-114015
+
+CVE-2026-114015 describes an improper certificate validation vulnerability within various Apple operating systems and software. An attacker with a privileged network position can exploit this flaw to intercept network traffic, potentially leading to a man-in-the-middle attack where sensitive data may be exposed or modified.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-114015
