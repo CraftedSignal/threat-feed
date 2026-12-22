@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 129
-activity_at: "2026-12-22T14:18:05Z"
+revision: 130
+activity_at: "2026-12-22T14:21:33Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1459,6 +1459,16 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153126
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153130
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153163
+  - revision: 130
+    at: "2026-12-22T14:21:33Z"
+    checksum: sha256:5fcc1c7a25d1c0fa0ce4d3461522315a40c23711957272bbb5d725643a66da24
+    summary: added CVE-2026-153126, CVE-2026-153130, CVE-2026-153163
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153126
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153130
@@ -3451,7 +3461,7 @@ updates:
 
 ## Overview
 
-This roundup covers 238 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 239 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -3695,6 +3705,7 @@ This roundup covers 238 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153165](#cve-2026-153165) | n/a | High | 7.8 | 0.12% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153165) (authoritative) |
 | [CVE-2026-153126](#cve-2026-153126) | n/a | Critical | 9.6 | 0.70% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153126) (authoritative) |
 | [CVE-2026-153130](#cve-2026-153130) | n/a | High | 8.8 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153130) (authoritative) |
+| [CVE-2026-153163](#cve-2026-153163) | n/a | High | 7.5 | 0.42% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153163) (authoritative) |
 
 
 ## By product
@@ -5411,3 +5422,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153126
 A use-after-free vulnerability exists in the Paint component of Google Chrome prior to version 159.0.8154.107. A remote attacker can exploit this flaw by enticing a user to view a specially crafted HTML page, potentially leading to arbitrary code execution within the browser's sandbox context.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153130
+
+## CVE-2026-153163
+
+A race condition vulnerability in the V8 JavaScript engine of Google Chrome, specifically in versions prior to 159.0.8154.107, allows a remote attacker to achieve arbitrary code execution within the browser sandbox via a specially crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153163

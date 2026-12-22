@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 64
-activity_at: "2026-12-22T14:03:53Z"
+revision: 65
+activity_at: "2026-12-22T14:21:33Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -781,6 +781,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127544
+  - revision: 65
+    at: "2026-12-22T14:21:33Z"
+    checksum: sha256:baba2c01f35e9bb78935ac3013fe4161d12b6620608fab324c1a607c7a6a6412
+    summary: added CVE-2026-127544
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-127544
 title: Oracle Security Updates - December 2026
@@ -2296,7 +2304,7 @@ updates:
 
 ## Overview
 
-This roundup covers 181 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.9. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
+This roundup covers 182 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.9. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
 
 ## Summary
 
@@ -2483,6 +2491,7 @@ This roundup covers 181 Oracle security vulnerabilities. CVSS base scores range 
 | [CVE-2026-127572](#cve-2026-127572) | n/a | High | 7.5 | 0.66% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127572) (authoritative) |
 | [CVE-2026-127582](#cve-2026-127582) | n/a | High | 8.8 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127582) (authoritative) |
 | [CVE-2026-127542](#cve-2026-127542) | n/a | High | 7.2 | 0.76% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127542) (authoritative) |
+| [CVE-2026-127544](#cve-2026-127544) | n/a | High | 7.2 | 0.76% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127544) (authoritative) |
 
 
 ## By product
@@ -3802,3 +3811,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127582
 Oracle E-Business Suite's Web Applications Desktop Integrator component contains a vulnerability in the file download function that allows a high-privileged attacker to compromise the component over HTTP. Successful exploitation can result in a full takeover of the integrator product, impacting confidentiality, integrity, and availability.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127542
+
+## CVE-2026-127544
+
+CVE-2026-127544 is a vulnerability in the Internal Operations component of Oracle Lease and Finance Management within Oracle E-Business Suite versions 12.2.3 through 12.2.15. The vulnerability allows an authenticated attacker with high privileges to compromise the application via network access over HTTP, potentially leading to a full system takeover.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127544
