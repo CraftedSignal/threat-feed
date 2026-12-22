@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-23-clamav-cisco-vulnerabilities
 event_id: brief-2026-11-23-clamav-cisco-vulnerabilities
-revision: 2
+revision: 3
 activity_at: "2026-11-26T11:15:01Z"
 revision_history:
   - revision: 2
@@ -16,6 +16,16 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-76411
+  - revision: 3
+    at: "2026-12-22T02:27:39Z"
+    checksum: sha256:1ac275592a46906db446c891a5d61b120552f81a04bf65aefbf51f85a0c06738
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'ClamAV and Cisco Secure Endpoint Connector: Multiple vulnerabilities'
 slug: 2026-11-clamav-cisco-vulnerabilities
 description: Multiple vulnerabilities in ClamAV and the Cisco Secure Endpoint Connector allow remote anonymous attackers to bypass security measures, manipulate data, and induce a denial-of-service state.
@@ -49,7 +59,7 @@ cve_verification:
 cves:
   - id: CVE-2026-76411
     cvss: 7.5
-    epss: 0.00603
+    epss: 0.00645
     kev_status: "false"
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4662
