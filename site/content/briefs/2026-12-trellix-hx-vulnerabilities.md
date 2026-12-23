@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-22-trellix-hx-vulnerabilities
 event_id: brief-2026-12-22-trellix-hx-vulnerabilities
-revision: 2
+revision: 3
 activity_at: "2026-12-23T07:02:32Z"
 revision_history:
   - revision: 2
@@ -24,6 +24,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/
+  - revision: 3
+    at: "2026-12-23T12:05:10Z"
+    checksum: sha256:c5d0966fdd01b0a8913d361c6afb7346f02cb92833b12a6e20c9ab9f7e07c543
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Trellix HX Console: Multiple Critical Vulnerabilities'
 slug: 2026-12-trellix-hx-vulnerabilities
 description: Trellix HX Console versions 10.0.5 and all prior versions are affected by three critical, remotely exploitable vulnerabilities.
@@ -65,9 +75,11 @@ product_versions:
     range: < 10.0.5
 cves:
   - id: CVE-2026-107101
-    kev_status: unknown
+    epss: 0.00699
+    kev_status: "false"
   - id: CVE-2026-107105
-    kev_status: unknown
+    epss: 0.00702
+    kev_status: "false"
   - id: CVE-2026-13403
     epss: 0.00679
     kev_status: "false"
