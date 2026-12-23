@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 68
-activity_at: "2026-12-23T17:11:09Z"
+revision: 69
+activity_at: "2026-12-23T17:25:03Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -828,6 +828,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127517
+  - revision: 69
+    at: "2026-12-23T17:25:03Z"
+    checksum: sha256:072967dd7849fb480d59a4517b704f4b21346892eb836068487cdba7376ad7db
+    summary: added CVE-2026-127517
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-127517
 title: Oracle Security Updates - December 2026
@@ -2371,7 +2379,7 @@ updates:
 
 ## Overview
 
-This roundup covers 184 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.9. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
+This roundup covers 185 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.9. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
 
 ## Summary
 
@@ -2561,6 +2569,7 @@ This roundup covers 184 Oracle security vulnerabilities. CVSS base scores range 
 | [CVE-2026-127544](#cve-2026-127544) | n/a | High | 7.2 | 0.76% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127544) (authoritative) |
 | [CVE-2026-127451](#cve-2026-127451) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127451) (authoritative) |
 | [CVE-2026-127467](#cve-2026-127467) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127467) (authoritative) |
+| [CVE-2026-127517](#cve-2026-127517) | n/a | High | 7.5 | 0.53% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127517) (authoritative) |
 
 
 ## By product
@@ -3898,3 +3907,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127451
 Oracle Forms Services (part of Oracle Fusion Middleware) contains a vulnerability in versions 12.2.1.19.0 and 14.1.2.0.0 that allows an unauthenticated attacker to gain unauthorized access to critical data via HTTP. The vulnerability is accessible over the network and does not require user interaction, posing a risk of unauthorized information disclosure.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127467
+
+## CVE-2026-127517
+
+Oracle Commerce Guided Search and Oracle Commerce Experience Manager version 11.4.0 are vulnerable to an unauthenticated, network-accessible flaw. Successful exploitation allows an attacker to gain unauthorized access to critical data. The vulnerability is characterized by a high confidentiality impact.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127517

@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 142
-activity_at: "2026-12-23T17:21:31Z"
+revision: 143
+activity_at: "2026-12-23T17:25:03Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1613,6 +1613,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153238
+  - revision: 143
+    at: "2026-12-23T17:25:03Z"
+    checksum: sha256:6d281ca2aa227dffcb17b2ccecd2f250b6eaefb52cf326d086fb96e5d5b180c3
+    summary: added CVE-2026-153238
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153238
 title: Google Security Updates - December 2026
@@ -3764,7 +3772,7 @@ updates:
 
 ## Overview
 
-This roundup covers 256 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 257 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -4026,6 +4034,7 @@ This roundup covers 256 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153166](#cve-2026-153166) | n/a | High | 8.8 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153166) (authoritative) |
 | [CVE-2026-153235](#cve-2026-153235) | n/a | High | 8.8 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153235) (authoritative) |
 | [CVE-2026-153236](#cve-2026-153236) | n/a | Critical | 9.6 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153236) (authoritative) |
+| [CVE-2026-153238](#cve-2026-153238) | n/a | High | 8.8 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153238) (authoritative) |
 
 
 ## By product
@@ -5850,3 +5859,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153235
 A use-after-free vulnerability exists within the Safebrowsing component of Google Chrome prior to version 159.0.8154.107. A remote attacker can leverage social engineering to trick a user into visiting a crafted HTML page, potentially leading to arbitrary code execution outside of the browser sandbox.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153236
+
+## CVE-2026-153238
+
+A use-after-free vulnerability exists in the Paint component of Google Chrome prior to version 159.0.8154.107. A remote attacker can exploit this flaw by enticing a user to navigate to a specially crafted HTML page, potentially leading to arbitrary code execution within the browser sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153238
