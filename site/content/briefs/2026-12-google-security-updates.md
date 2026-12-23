@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 135
-activity_at: "2026-12-23T10:15:18Z"
+revision: 136
+activity_at: "2026-12-23T10:35:38Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1533,11 +1533,24 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153284
+  - revision: 136
+    at: "2026-12-23T10:35:38Z"
+    checksum: sha256:b6667fe8f2f48c170321c3276f805b5c78a4e27e6d9fd6bf7b4fafe777cf6130
+    summary: added CVE-2026-153294
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153294
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-23T10:14:14Z"
+lastmod: "2026-12-23T10:22:11Z"
 type: threat
 types:
   - threat
@@ -2423,6 +2436,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-23T09:46:27.930303257Z
+  CVE-2026-153294:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-23T10:22:10.609681995Z
   CVE-2026-153296:
     status: verified
     source: cve_program
@@ -3548,16 +3565,13 @@ cves:
     cvss: 9.6
     epss: 0.00726
     kev_status: "false"
+  - id: CVE-2026-153294
+    cvss: 8.8
+    epss: 0.0065
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-153284
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-153294
 updates:
-  - at: "2026-12-22T23:47:38Z"
-    level: L2
-    summary: added CVE-2026-141809
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-141809
   - at: "2026-12-23T09:46:39Z"
     level: L2
     summary: added CVE-2026-141887
@@ -3586,11 +3600,18 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153284
+  - at: "2026-12-23T10:22:11Z"
+    level: L2
+    summary: added CVE-2026-153294
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153294
 ---
 
 ## Overview
 
-This roundup covers 244 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 245 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -3840,6 +3861,7 @@ This roundup covers 244 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-141887](#cve-2026-141887) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141887) (authoritative) |
 | [CVE-2026-153279](#cve-2026-153279) | n/a | Critical | 9.6 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153279) (authoritative) |
 | [CVE-2026-153281](#cve-2026-153281) | n/a | Critical | 9.6 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153281) (authoritative) |
+| [CVE-2026-153284](#cve-2026-153284) | n/a | Critical | 9.6 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153284) (authoritative) |
 
 
 ## By product
@@ -5592,3 +5614,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153279
 CVE-2026-153281 is a critical use-after-free vulnerability in the navigation component of the Google Chrome browser. A remote attacker could exploit this by enticing a user to navigate to a crafted HTML page, potentially leading to arbitrary code execution outside the browser's sandbox.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153281
+
+## CVE-2026-153284
+
+CVE-2026-153284 is a critical use-after-free vulnerability in the SiteIsolation component of Google Chrome. A remote attacker could exploit this flaw by convincing a user to visit a specially crafted HTML page, potentially allowing for arbitrary code execution outside the browser's security sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153284
