@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-qualcomm-security-updates
 event_id: brief-2026-12-qualcomm-security-updates
-revision: 3
-activity_at: "2026-12-08T19:05:40Z"
+revision: 4
+activity_at: "2026-12-23T11:50:29Z"
 revision_history:
   - revision: 2
     at: "2026-12-08T18:33:11Z"
@@ -30,11 +30,24 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-79998
       - https://nvd.nist.gov/vuln/detail/CVE-2026-80002
       - https://nvd.nist.gov/vuln/detail/CVE-2026-80004
+  - revision: 4
+    at: "2026-12-23T11:50:29Z"
+    checksum: sha256:901dd60d59264bf17149baecc8e4fc05930761bba0503e3e2eee2b4a73ddefa6
+    summary: added CVE-2022-33246
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2022-33246
 title: Qualcomm Security Updates - December 2026
 slug: 2026-12-qualcomm-security-updates
 description: Roundup of Qualcomm security advisories published in December 2026.
 date: "2026-12-08T18:27:57Z"
-lastmod: "2026-12-08T18:29:52Z"
+lastmod: "2026-12-23T11:48:14Z"
 type: threat
 types:
   - threat
@@ -42,109 +55,147 @@ severities:
   - high
 exploitation_evidence:
   status: unknown
+cpes:
+  - cpe:2.3:o:qualcomm:apq8096au_firmware:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:qualcomm:aqt1000_firmware:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:qualcomm:msm8996au_firmware:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:qualcomm:qca6390_firmware:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:qualcomm:qca6391_firmware:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:qualcomm:qca6420_firmware:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:qualcomm:qca6426_firmware:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:qualcomm:qca6430_firmware:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:qualcomm:qca6436_firmware:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:qualcomm:qca6564a_firmware:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:qualcomm:qca6564au_firmware:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:qualcomm:qca6574a_firmware:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:qualcomm:qca6574au_firmware:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:qualcomm:qca6595au_firmware:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:qualcomm:qca6696_firmware:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:qualcomm:qcn9074_firmware:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:qualcomm:qcs410_firmware:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:qualcomm:qcs610_firmware:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:qualcomm:sa6145p_firmware:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:qualcomm:sa6150p_firmware:-:*:*:*:*:*:*:*
 tags:
   - roundup
 vendors:
   - Qualcomm
 cve_verification:
+  CVE-2022-33246:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-23T11:48:09.757673413Z
   CVE-2026-21377:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-08T18:27:58.525948825Z
+    source: nvd
+    checked_at: 2026-12-23T11:48:10.108758068Z
   CVE-2026-25296:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-08T18:27:58.716543891Z
+    source: nvd
+    checked_at: 2026-12-23T11:48:10.401070844Z
   CVE-2026-66120:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-08T18:28:00.016549768Z
+    source: nvd
+    checked_at: 2026-12-23T11:48:10.65631289Z
   CVE-2026-66121:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T18:28:01.258061155Z
+    checked_at: 2026-12-23T11:48:10.917100076Z
   CVE-2026-66123:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-08T18:28:02.711401399Z
+    source: nvd
+    checked_at: 2026-12-23T11:48:11.258308171Z
   CVE-2026-66124:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-08T18:28:03.892646368Z
+    source: nvd
+    checked_at: 2026-12-23T11:48:11.572455876Z
   CVE-2026-66125:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-08T18:28:05.141296345Z
+    source: nvd
+    checked_at: 2026-12-23T11:48:11.837601352Z
   CVE-2026-66126:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T18:28:06.404982733Z
+    checked_at: 2026-12-23T11:48:12.115568898Z
   CVE-2026-66127:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T18:28:07.514536463Z
+    source: cve_program
+    checked_at: 2026-12-23T11:48:12.309206955Z
   CVE-2026-66128:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T18:28:09.190131443Z
+    checked_at: 2026-12-23T11:48:12.504080672Z
   CVE-2026-66129:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T18:28:10.576729019Z
+    checked_at: 2026-12-23T11:48:12.701940569Z
   CVE-2026-66130:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T18:28:11.896799465Z
+    checked_at: 2026-12-23T11:48:12.892736216Z
   CVE-2026-66131:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T18:28:13.160939102Z
+    source: cve_program
+    checked_at: 2026-12-23T11:48:13.089671023Z
   CVE-2026-66136:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T18:28:14.646045965Z
+    checked_at: 2026-12-23T11:48:13.28052388Z
   CVE-2026-66137:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T18:28:16.157974308Z
+    checked_at: 2026-12-23T11:48:13.473681307Z
   CVE-2026-79997:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T18:28:17.669298011Z
+    checked_at: 2026-12-23T11:48:13.665673484Z
   CVE-2026-79998:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T18:29:49.37076519Z
+    source: cve_program
+    checked_at: 2026-12-23T11:48:13.857609421Z
   CVE-2026-80002:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T18:29:51.176030548Z
+    source: cve_program
+    checked_at: 2026-12-23T11:48:14.052007788Z
   CVE-2026-80004:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T18:29:52.663310281Z
+    source: cve_program
+    checked_at: 2026-12-23T11:48:14.242654815Z
 cves:
   - id: CVE-2026-21377
     product: Qualcomm Trusted Execution Environment
+    cvss: 7.8
+    epss: 0.00274
     kev_status: "false"
   - id: CVE-2026-25296
     product: TrustZone
+    cvss: 7.3
+    epss: 0.00264
     kev_status: "false"
   - id: CVE-2026-66120
     product: Camera Driver
+    cvss: 7.8
+    epss: 0.00274
     kev_status: "false"
   - id: CVE-2026-66121
     product: FastRPC
     cvss: 7.8
+    epss: 0.00274
     kev_status: "false"
   - id: CVE-2026-66123
     product: WiFi beacon
+    cvss: 7.5
+    epss: 0.00632
     kev_status: "false"
   - id: CVE-2026-66124
     product: Wi-Fi chipsets
+    cvss: 7.5
+    epss: 0.00632
     kev_status: "false"
   - id: CVE-2026-66125
     product: Qualcomm products
+    cvss: 7.8
+    epss: 0.00262
     kev_status: "false"
   - id: CVE-2026-66126
     product: Qualcomm DSP Firmware
@@ -187,16 +238,19 @@ cves:
     product: KGSL driver
     cvss: 7.8
     kev_status: "false"
+  - id: CVE-2022-33246
+    cvss: 6.7
+    epss: 0.00125
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-80004
+  - https://nvd.nist.gov/vuln/detail/CVE-2022-33246
 updates:
-  - at: "2026-12-08T18:28:16Z"
+  - at: "2026-12-08T18:28:17Z"
     level: L2
-    summary: added CVE-2026-66137, CVE-2026-79997
+    summary: added CVE-2026-79997
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-66137
       - https://nvd.nist.gov/vuln/detail/CVE-2026-79997
   - at: "2026-12-08T18:29:49Z"
     level: L2
@@ -207,6 +261,13 @@ updates:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-79998
       - https://nvd.nist.gov/vuln/detail/CVE-2026-80002
       - https://nvd.nist.gov/vuln/detail/CVE-2026-80004
+  - at: "2026-12-23T11:48:14Z"
+    level: L2
+    summary: added CVE-2022-33246
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2022-33246
 ---
 
 ## Overview
