@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-12-22-emacs-ace
 event_id: brief-2026-12-22-emacs-ace
-revision: 1
+revision: 2
 activity_at: "2026-12-22T18:32:57Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-23T14:46:43Z"
+    checksum: sha256:8118f34cf602865eb3e0444f464d7a8f01a8f8d0ea78964dd7a85a6b7b8a7c12
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Emacs: SES mode arbitrary code execution (CVE-2026-155801)'
 slug: 2026-12-emacs-ace
 description: A flaw in the Simple Emacs Spreadsheet (SES) mode allows arbitrary code execution when opening a specially crafted spreadsheet file.
@@ -44,7 +55,8 @@ mitre_ttps:
     confidence_band: high
 cves:
   - id: CVE-2026-149590
-    kev_status: unknown
+    epss: 0.00389
+    kev_status: "false"
   - id: CVE-2026-155801
     kev_status: "false"
   - id: CVE-2026-155802

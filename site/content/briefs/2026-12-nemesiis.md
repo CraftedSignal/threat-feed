@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-17-nemesiis
 event_id: brief-2026-12-17-nemesiis
-revision: 3
+revision: 4
 activity_at: "2026-12-17T20:00:59Z"
 revision_history:
   - revision: 2
@@ -17,6 +17,16 @@ revision_history:
   - revision: 3
     at: "2026-12-21T22:53:12Z"
     checksum: sha256:37881f2391f979f56964b46c444b143d9d68ae500a0490abdafb964e4e976659
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 4
+    at: "2026-12-23T14:46:43Z"
+    checksum: sha256:e436dc3e2bf1dc5625c68e79effee8f53ae404fdc5df1eac42ed48f9f16b5179
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves

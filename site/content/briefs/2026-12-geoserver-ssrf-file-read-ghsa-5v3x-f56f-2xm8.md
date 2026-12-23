@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-12-10-geoserver-ssrf-file-read-ghsa-5v3x-f56f-2xm8
 event_id: brief-2026-12-10-geoserver-ssrf-file-read-ghsa-5v3x-f56f-2xm8
-revision: 1
+revision: 2
 activity_at: "2026-12-10T00:40:26Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-23T14:46:43Z"
+    checksum: sha256:f72ccfc9706b946b7527ea7c12c085c66fcf4f6923af0f4cf923a2e0032e1da1
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'GeoServer: Unauthenticated SSRF and Arbitrary File Read via WPS Inline VRT to Native GDAL'
 slug: 2026-12-geoserver-ssrf-file-read-ghsa-5v3x-f56f-2xm8
 description: The GeoServer WPS GeoTIFF input decoder processes inline raster data through native GDAL without adequate URL validation, enabling unauthenticated SSRF and arbitrary local file reads on installations where the GDAL extension and native GDAL are configured.
@@ -32,6 +43,7 @@ mitre_ttps:
     evidence: An unauthenticated attacker could send a WPS Execute request that causes GeoServer to make HTTP requests to other servers (SSRF), and read local files accessible to the GeoServer process.
 cves:
   - id: CVE-2026-120706
+    epss: 0.01373
     kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-5v3x-f56f-2xm8

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-29-glpi-rce
 event_id: brief-2026-10-29-glpi-rce
-revision: 2
+revision: 3
 activity_at: "2026-11-03T18:03:38Z"
 revision_history:
   - revision: 2
@@ -20,6 +20,16 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-121559
+  - revision: 3
+    at: "2026-12-23T14:46:43Z"
+    checksum: sha256:b1584b113dd8ff911b831f310458b4feccad0ea8d38875c627f359b7655f154b
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'GLPI: Remote Code Execution via Local File Inclusion (CVE-2025-24801)'
 slug: 2026-10-glpi-rce
 description: GLPI versions before 10.0.18 are vulnerable to remote code execution through Local File Inclusion, where authenticated users can modify file extension allowlists to execute arbitrary PHP payloads.
@@ -46,12 +56,17 @@ tags:
   - web-application
   - glpi
 vendors:
-  - Glpi-project
   - GLPI Project
+  - Glpi-project
 products:
-  - GLPI (< 10.0.18)
-  - GLPI (< 10.0.28)
-  - GLPI (< 11.0.10)
+  - GLPI
+product_versions:
+  - product: GLPI
+    range: < 10.0.18
+  - product: GLPI
+    range: < 10.0.28
+  - product: GLPI
+    range: < 11.0.10
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -68,7 +83,7 @@ mitre_ttps:
 cves:
   - id: CVE-2025-24801
     cvss: 8.5
-    epss: 0.21148
+    epss: 0.24016
     kev_status: "false"
   - id: CVE-2026-121559
     cvss: 7.2
@@ -141,6 +156,8 @@ updates:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-121559
 ---
+
+## Overview
 
 GLPI versions prior to 10.0.18 contain a vulnerability (CVE-2025-24801) allowing Remote Code Execution (RCE) via Local File Inclusion. An authenticated user can interact with the `front/documenttype.form.php` endpoint and manipulate the `ext` parameter to permit the upload of unauthorized file types, such as PHP scripts. Successful exploitation results in arbitrary command execution on the host server.
 

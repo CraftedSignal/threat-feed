@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-05-06-panos-oob-write
 event_id: brief-2026-05-06-panos-oob-write
-revision: 2
+revision: 3
 activity_at: "2026-11-19T22:16:42Z"
 revision_history:
   - revision: 2
@@ -17,6 +17,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-23T14:46:43Z"
+    checksum: sha256:4bcfe03c0a9ba01454596d20116fd289fa12659857f8d9145d84ac971095d1b9
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Palo Alto Networks PAN-OS Out-of-bounds Write Vulnerability Added to CISA KEV Catalog
 slug: 2026-05-panos-oob-write
 description: CVE-2026-0300, a Palo Alto Networks PAN-OS out-of-bounds write vulnerability, has been added to CISA's Known Exploited Vulnerabilities Catalog due to evidence of active exploitation.
@@ -52,7 +62,7 @@ mitre_ttps:
     technique_name: Exploit Public-Facing Application
 cves:
   - id: CVE-2026-0300
-    epss: 0.14897
+    epss: 0.41528
     kev: true
     kev_status: "true"
 references:

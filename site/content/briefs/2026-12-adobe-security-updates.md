@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-adobe-security-updates
 event_id: brief-2026-12-adobe-security-updates
-revision: 26
+revision: 27
 activity_at: "2026-12-23T05:50:50Z"
 revision_history:
   - revision: 2
@@ -302,6 +302,16 @@ revision_history:
       - priority_score
       - priority_signals
     maintenance: true
+  - revision: 27
+    at: "2026-12-23T14:46:43Z"
+    checksum: sha256:4fe907afa165e785792ac54ec21d4ce81e9012c83869d22ce24cac4cef09cd69
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Adobe Security Updates - December 2026
 slug: 2026-12-adobe-security-updates
 description: Roundup of Adobe security advisories published in December 2026.
@@ -560,9 +570,11 @@ cves:
     kev_status: "false"
   - id: CVE-2026-121278
     cvss: 9.9
+    epss: 0.013
     kev_status: "false"
   - id: CVE-2026-119015
     cvss: 9.9
+    epss: 0.01146
     kev_status: "false"
   - id: CVE-2026-132867
     cvss: 7.7

@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-07-vbulletin-eval-injection
+event_id: brief-2026-07-vbulletin-eval-injection
+revision: 2
+activity_at: "2026-07-27T14:19:04Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-23T14:46:43Z"
+    checksum: sha256:67a197983d7970e732109fa001bf5ffcdc3261f8f60d8da0a8ee2651fc09701c
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Critical Eval Injection Vulnerability in vBulletin Allows Remote Code Execution (CVE-2026-61511)
 slug: 2026-07-vbulletin-eval-injection
 description: An eval injection vulnerability, identified as CVE-2026-61511, exists in vBulletin versions 5.x through 5.7.5 and 6.x through 6.2.1, specifically within the vB5_Template_Runtime::runMaths() method, allowing unauthenticated remote attackers to achieve arbitrary PHP code execution by manipulating the pagenav[pagenumber] parameter through the unauthenticated ajax/render template route with phpfuck-style encoding.
@@ -9,6 +24,8 @@ types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
 cpes:
   - cpe:2.3:a:vbulletin:vbulletin:*:*:*:*:*:*:*:*
   - cpe:2.3:a:vbulletin:vbulletin:6.0.3:*:*:*:*:*:*:*
@@ -22,11 +39,19 @@ tags:
 vendors:
   - vBulletin
 products:
-  - vBulletin 5.x through 5.7.5
-  - vBulletin 6.x through 6.2.1
-  - vBulletin (< 6.2.2)
-  - vBulletin (< 6.1.7)
+  - vBulletin
+  - vBulletin 5.x
+  - vBulletin 6.x
   - vBulletin Cloud
+product_versions:
+  - product: vBulletin
+    range: < 6.1.7
+  - product: vBulletin
+    range: < 6.2.2
+  - product: vBulletin 5.x
+    range: through 5.7.5
+  - product: vBulletin 6.x
+    range: through 6.2.1
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -43,12 +68,16 @@ mitre_ttps:
 cves:
   - id: CVE-2026-61511
     cvss: 9.8
+    epss: 0.73008
+    kev_status: "false"
   - id: CVE-2025-48827
     cvss: 10
-    epss: 0.77681
+    epss: 0.75976
+    kev_status: "false"
   - id: CVE-2025-48828
     cvss: 9
-    epss: 0.60786
+    epss: 0.57862
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-61511
   - https://thehackernews.com/2026/07/public-exploit-released-for-patched.html
@@ -88,6 +117,8 @@ updates:
     source_urls:
       - https://thehackernews.com/2026/07/public-exploit-released-for-patched.html
 ---
+
+## Overview
 
 A critical eval injection vulnerability (CVE-2026-61511) has been discovered in vBulletin versions 5.x up to 5.7.5 and 6.x up to 6.2.1. This flaw resides within the `vB5_Template_Runtime::runMaths()` method of the template runtime engine. Unauthenticated remote attackers can leverage this vulnerability to execute arbitrary PHP code on affected vBulletin instances. The attack vector involves supplying specially crafted input through the `pagenav[pagenumber]` parameter via the unauthenticated `ajax/render` template route. Attackers can bypass existing regex filters designed to sanitize input by utilizing "phpfuck-style" encoding techniques, which use a limited set of characters to construct and execute complex PHP payloads. This vulnerability poses a severe risk as it allows for complete compromise of the vBulletin server without requiring any prior authentication, making it highly attractive to threat actors targeting forums and community platforms.
 
