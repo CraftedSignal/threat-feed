@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 19
-activity_at: "2026-12-23T20:13:25Z"
+revision: 20
+activity_at: "2026-12-23T21:38:27Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -202,6 +202,16 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112527
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112549
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112573
+  - revision: 20
+    at: "2026-12-23T21:38:27Z"
+    checksum: sha256:8c5f1698251cb05f3d27b250fef2f2575ea0060f0578a53e71ba1581de979b68
+    summary: added CVE-2026-112527, CVE-2026-112549, CVE-2026-112573
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-112527
       - https://nvd.nist.gov/vuln/detail/CVE-2026-112549
@@ -435,7 +445,7 @@ updates:
 
 ## Overview
 
-This roundup covers 19 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
+This roundup covers 20 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
 
 ## Summary
 
@@ -460,6 +470,7 @@ This roundup covers 19 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-112463](#cve-2026-112463) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112463) (authoritative) |
 | [CVE-2026-112527](#cve-2026-112527) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112527) (authoritative) |
 | [CVE-2026-112549](#cve-2026-112549) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112549) (authoritative) |
+| [CVE-2026-112573](#cve-2026-112573) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112573) (authoritative) |
 
 
 ## By product
@@ -622,3 +633,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112527
 CVE-2026-112549 is an out-of-bounds write vulnerability in Apple's operating systems that could allow a local application to cause system termination or gain the ability to write to kernel memory. This vulnerability arises from improper bounds checking, and it has been patched in various updates across iOS, iPadOS, macOS, and visionOS.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112549
+
+## CVE-2026-112573
+
+CVE-2026-112573 is a privacy vulnerability in Apple's operating systems that allows a malicious application to bypass sandbox restrictions and identify other applications installed on the device. This information disclosure issue stems from improper handling of user preferences, potentially aiding in device fingerprinting.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112573
