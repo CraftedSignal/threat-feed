@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-18-haproxy-dos
 event_id: brief-2026-12-18-haproxy-dos
-revision: 4
+revision: 5
 activity_at: "2026-12-23T12:23:30Z"
 revision_history:
   - revision: 2
@@ -44,6 +44,16 @@ revision_history:
       - updates
     source_urls:
       - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5510
+  - revision: 5
+    at: "2026-12-23T13:02:01Z"
+    checksum: sha256:f29c54c7900d6caadf1c56012c4e5fa7168375c4c8a5884ceca851c302ca7305
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'HAProxy: Multiple denial of service vulnerabilities'
 slug: 2026-12-haproxy-dos
 description: Multiple denial-of-service vulnerabilities in HAProxy allow remote, anonymous attackers to impact service availability.
@@ -90,6 +100,7 @@ cve_verification:
 cves:
   - id: CVE-2026-155440
     cvss: 7.5
+    epss: 0.0102
     kev_status: "false"
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5409
