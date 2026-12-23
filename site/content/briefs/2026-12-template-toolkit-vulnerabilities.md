@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-12-18-template-toolkit-vulnerabilities
 event_id: brief-2026-12-18-template-toolkit-vulnerabilities
-revision: 1
+revision: 2
 activity_at: "2026-12-18T07:35:39Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-23T05:46:43Z"
+    checksum: sha256:e613d4c1993a2463f58f259a64f8d59976b7347a62f0deec8abb43e00d248b58
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Template-Toolkit: Multiple Vulnerabilities in Perl Modules (CVE-2026-155034, CVE-2026-155035, CVE-2026-155036)'
 slug: 2026-12-template-toolkit-vulnerabilities
 description: Multiple vulnerabilities in Template-Toolkit for Perl, including use-after-free, path traversal, and input validation issues, allow for potential code execution and memory corruption.
@@ -35,8 +46,10 @@ product_versions:
     range: < 3.107
 cves:
   - id: CVE-2026-155034
+    epss: 0.01286
     kev_status: "false"
   - id: CVE-2026-155035
+    epss: 0.01144
     kev_status: "false"
   - id: CVE-2026-155036
     kev_status: "false"

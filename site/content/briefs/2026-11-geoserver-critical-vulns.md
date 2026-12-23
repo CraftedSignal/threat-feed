@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-25-geoserver-critical-vulns
 event_id: brief-2026-11-25-geoserver-critical-vulns
-revision: 4
+revision: 5
 activity_at: "2026-11-27T21:12:10Z"
 revision_history:
   - revision: 2
@@ -29,6 +29,16 @@ revision_history:
   - revision: 4
     at: "2026-12-21T22:53:12Z"
     checksum: sha256:3f4c5eec8f35accc88b13cbff3d5f61ca53323802be0286abe3865c5211f43d8
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 5
+    at: "2026-12-23T05:46:43Z"
+    checksum: sha256:09bb6a4b4a873b081467f11db5876755d5998f7390f3d25f646388d05b4a84ac
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -72,7 +82,7 @@ cve_verification:
     checked_at: 2026-11-26T12:52:32.365553535Z
 cves:
   - id: CVE-2026-120705
-    epss: 0.40193
+    epss: 0.71814
     kev: true
     kev_status: "true"
   - id: CVE-2026-129243

@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-08-linksys-rce
+event_id: brief-2026-08-linksys-rce
+revision: 2
+activity_at: "2026-08-31T13:03:33Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-23T05:46:43Z"
+    checksum: sha256:d2894727ea8128dee98e10982ee9f49dc35fb01eb691d14cf396e79e5e06e4e2
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Unauthenticated OS Command Injection in Linksys E1200
 slug: 2026-08-linksys-rce
 description: Linksys E1200 routers running firmware v2.0.04 and earlier are vulnerable to unauthenticated remote command execution via the tmUnblock.cgi endpoint.
@@ -8,6 +23,16 @@ types:
   - advisory
 severities:
   - high
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: B
+  credibility: "2"
+  rating: B2
+  likelihood: likely
+qa_status:
+  verdict: pass
+  validation_status: Needs environment validation in a lab.
 cpes:
   - cpe:2.3:h:linksys:e1200:*:*:*:*:*:*:*:*
   - cpe:2.3:o:linksys:e1200_firmware:2.0.11.001:*:*:*:*:*:*:*
@@ -18,7 +43,10 @@ tags:
 vendors:
   - Linksys
 products:
-  - E1200 (<= 2.0.04)
+  - E1200
+product_versions:
+  - product: E1200
+    range: <= 2.0.04
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -29,13 +57,14 @@ mitre_ttps:
   - tactic_id: TA0002
     tactic_name: Execution
     technique_id: T1059.004
-    technique_name: 'Command and Scripting Interpreter: Unix Shell'
+    technique_name: Unix Shell
     evidence: The vulnerability allows an attacker to inject shell metacharacters and commands, allowing for arbitrary command execution.
     confidence_band: high
 cves:
   - id: CVE-2025-60689
     cvss: 5.4
-    epss: 0.0819
+    epss: 0.19721
+    kev_status: "false"
 references:
   - https://www.exploit-db.com/exploits/52660
 rules:
@@ -78,6 +107,8 @@ action_plan:
       addresses: CVE-2025-60689
       evidence: Vulnerability allows unauthenticated RCE on the device.
 ---
+
+## Overview
 
 Linksys E1200 routers, specifically those running firmware version 2.0.04 and earlier, are susceptible to an unauthenticated OS command injection vulnerability (CVE-2025-60689). The vulnerability exists within the tmUnblock.cgi script, which fails to properly sanitize input provided to the ttcp_ip parameter during an HTTP POST request. By injecting shell metacharacters and commands into this parameter, an unauthenticated attacker can achieve arbitrary command execution with high privileges on the underlying Linux-based firmware. A proof-of-concept exploit is publicly available, which leverages this flaw to establish a reverse shell connection to an attacker-controlled listener. This vulnerability poses a significant risk to internal networks where these devices are deployed, as they often serve as the perimeter or routing gateway.
 

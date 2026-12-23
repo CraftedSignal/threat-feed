@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-17-php-security-update
 event_id: brief-2026-12-17-php-security-update
-revision: 4
+revision: 5
 activity_at: "2026-12-17T22:57:08Z"
 revision_history:
   - revision: 2
@@ -33,6 +33,16 @@ revision_history:
   - revision: 4
     at: "2026-12-21T22:53:12Z"
     checksum: sha256:21d262b50b854cb96cbaf3cd9a1d3fddc259316e8506181ec7397cbd301f5ebc
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 5
+    at: "2026-12-23T05:46:43Z"
+    checksum: sha256:cc431555c2d34bff60b9520df63eef6a6802b06cf751bbca717b3f5b25c3f4b1
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -103,7 +113,7 @@ cve_verification:
     checked_at: 2026-12-17T22:51:39.302440093Z
 cves:
   - id: CVE-2026-151113
-    epss: 0.02592
+    epss: 0.0436
     kev_status: "false"
   - id: CVE-2026-150630
     epss: 0.02493

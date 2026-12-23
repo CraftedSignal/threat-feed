@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-adobe-security-updates
 event_id: brief-2026-12-adobe-security-updates
-revision: 23
+revision: 24
 activity_at: "2026-12-23T00:34:28Z"
 revision_history:
   - revision: 2
@@ -269,6 +269,16 @@ revision_history:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-119015
       - https://nvd.nist.gov/vuln/detail/CVE-2026-132867
+  - revision: 24
+    at: "2026-12-23T05:46:43Z"
+    checksum: sha256:25e0180dc1bfd1f69aa183ec9791259602e4d805b9a0deb59ec3e9101a81fc95
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Adobe Security Updates - December 2026
 slug: 2026-12-adobe-security-updates
 description: Roundup of Adobe security advisories published in December 2026.
@@ -485,6 +495,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-141500
     product: Experience Manager (<= 2026.10.29023)
+    epss: 0.01304
     kev_status: "false"
   - id: CVE-2026-130532
     product: InCopy (<= 22.0)
@@ -498,9 +509,11 @@ cves:
   - id: CVE-2026-130526
     product: ColdFusion (2025 <= 2025.14)
     cvss: 10
+    epss: 0.02109
     kev_status: "false"
   - id: CVE-2026-141165
     product: Dreamweaver (<= 21.8.2)
+    epss: 0.05164
     kev_status: "false"
   - id: CVE-2026-121274
     product: Adobe Experience Manager Forms (6.5)

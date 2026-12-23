@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 170
+revision: 171
 activity_at: "2026-12-20T04:36:19Z"
 revision_history:
   - revision: 2
@@ -2339,6 +2339,16 @@ revision_history:
   - revision: 170
     at: "2026-12-21T22:53:12Z"
     checksum: sha256:11d92d0c1aae17c159b6554d4516ce23b07ac9d6d1d6e679c3a7dfb202125dd4
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 171
+    at: "2026-12-23T05:46:43Z"
+    checksum: sha256:dbf05b9735bb40f4e3c3b7e194dbc95fc1f5626997d71427d28b5dd9224ad35c
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -10906,7 +10916,7 @@ cves:
   - id: CVE-2026-135321
     product: Windows File Server Resource Management Service
     cvss: 7
-    epss: 0.01652
+    epss: 0.00253
     kev_status: "false"
   - id: CVE-2026-135322
     product: Routing and Remote Access Service

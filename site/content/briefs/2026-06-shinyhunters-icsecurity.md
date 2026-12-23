@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-06-18-shinyhunters-icsecurity
 event_id: brief-2026-06-18-shinyhunters-icsecurity
-revision: 2
+revision: 3
 activity_at: "2026-11-19T18:13:06Z"
 revision_history:
   - revision: 2
@@ -22,6 +22,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-23T05:46:43Z"
+    checksum: sha256:c1e51442b437a5bd84b2a08cab0d4fa144bddc5abe5cd47d36bba56a136843b7
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: ShinyHunters Ransomware Group Claims icsecurity.com Victim, Exfiltrates 2.7M Records
 slug: 2026-06-shinyhunters-icsecurity
 description: The financially motivated ShinyHunters ransomware group, operating its shinysp1d3r RaaS, has claimed icsecurity.com as a new victim, compromising over 2.7 million records via credential stuffing and exploitation of cloud services like Snowflake, with the intent to extort through data leakage.
@@ -121,12 +131,12 @@ mitre_ttps:
 cves:
   - id: CVE-2025-61882
     cvss: 9.8
-    epss: 0.99722
+    epss: 0.9979
     kev: true
     kev_status: "true"
   - id: CVE-2026-20045
     cvss: 8.2
-    epss: 0.04307
+    epss: 0.54877
     kev: true
     kev_status: "true"
 references:
