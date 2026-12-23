@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-cisco-security-updates
 event_id: brief-2026-12-cisco-security-updates
-revision: 6
-activity_at: "2026-12-22T02:11:20Z"
+revision: 7
+activity_at: "2026-12-23T23:34:49Z"
 revision_history:
   - revision: 2
     at: "2026-12-04T19:04:31Z"
@@ -59,11 +59,24 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-76414
+  - revision: 7
+    at: "2026-12-23T23:34:49Z"
+    checksum: sha256:6b45e637b82f1dcc1555e728b24f189d71f1671fe4923b406e123ad284ccc9ad
+    summary: added CVE-2022-20726
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2022-20726
 title: Cisco Security Updates - December 2026
 slug: 2026-12-cisco-security-updates
 description: Roundup of Cisco security advisories published in December 2026.
 date: "2026-12-04T18:45:51Z"
-lastmod: "2026-12-22T00:23:44Z"
+lastmod: "2026-12-23T23:12:10Z"
 type: threat
 types:
   - threat
@@ -72,9 +85,29 @@ severities:
 exploitation_evidence:
   status: unknown
 cpes:
+  - cpe:2.3:a:cisco:cgr1000_compute_module:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:cisco:ic3000_industrial_compute_gateway:*:*:*:*:*:*:*:*
   - cpe:2.3:a:cisco:secure_endpoint:*:*:*:*:*:linux:*:*
   - cpe:2.3:a:cisco:secure_endpoint:*:*:*:*:*:macos:*:*
   - cpe:2.3:a:cisco:secure_endpoint:*:*:*:*:*:windows:*:*
+  - cpe:2.3:o:cisco:ios:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:ios:15.2\(5\)e1:*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:ios:15.2\(5\)e2c:*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:ios:15.2\(6\)e0a:*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:ios:15.2\(6\)e1:*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:ios:15.2\(6\)e2a:*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:ios:15.2\(7\)e0b:*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:ios:15.2\(7\)e0s:*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:ios:15.2\(7\)e:*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:ios:15.6\(1\)t1:*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:ios:15.6\(1\)t2:*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:ios:15.6\(1\)t3:*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:ios:15.6\(2\)t1:*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:ios:15.6\(2\)t2:*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:ios:15.6\(2\)t3:*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:ios:15.6\(2\)t:*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:ios:15.6\(3\)m0a:*:*:*:*:*:*:*
+  - cpe:2.3:o:cisco:ios:15.6\(3\)m1:*:*:*:*:*:*:*
   - cpe:2.3:o:cisco:ios_xe:*:*:*:*:*:*:*:*
   - cpe:2.3:o:cisco:nx-os:10.1\(1\):*:*:*:*:*:*:*
   - cpe:2.3:o:cisco:nx-os:10.1\(2\):*:*:*:*:*:*:*
@@ -105,34 +138,38 @@ tags:
 vendors:
   - Cisco
 cve_verification:
+  CVE-2022-20726:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-23T23:12:08.764211897Z
   CVE-2024-20289:
     status: verified
     source: nvd
-    checked_at: 2026-12-22T00:20:08.938542942Z
+    checked_at: 2026-12-23T23:12:08.972189484Z
   CVE-2024-20446:
     status: verified
     source: nvd
-    checked_at: 2026-12-22T00:20:09.523818842Z
+    checked_at: 2026-12-23T23:12:09.19709121Z
   CVE-2025-20111:
     status: verified
     source: nvd
-    checked_at: 2026-12-22T00:20:09.733304129Z
+    checked_at: 2026-12-23T23:12:09.414283407Z
   CVE-2025-20191:
     status: verified
     source: nvd
-    checked_at: 2026-12-22T00:20:10.756896454Z
+    checked_at: 2026-12-23T23:12:09.685145263Z
   CVE-2025-20241:
     status: verified
     source: nvd
-    checked_at: 2026-12-22T00:20:10.99775089Z
+    checked_at: 2026-12-23T23:12:09.89668598Z
   CVE-2026-76411:
     status: verified
     source: nvd
-    checked_at: 2026-12-22T00:20:11.228146686Z
+    checked_at: 2026-12-23T23:12:10.102767056Z
   CVE-2026-76414:
     status: verified
     source: nvd
-    checked_at: 2026-12-22T00:23:44.350257463Z
+    checked_at: 2026-12-23T23:12:10.314378693Z
 cves:
   - id: CVE-2024-20446
     product: NX-OS Software
@@ -167,16 +204,19 @@ cves:
     cvss: 7.5
     epss: 0.00645
     kev_status: "false"
+  - id: CVE-2022-20726
+    cvss: 5.5
+    epss: 0.01125
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-76414
+  - https://nvd.nist.gov/vuln/detail/CVE-2022-20726
 updates:
-  - at: "2026-12-04T18:46:20Z"
+  - at: "2026-12-04T18:46:21Z"
     level: L2
-    summary: added CVE-2025-20191, CVE-2025-20241
+    summary: added CVE-2025-20241
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2025-20191
       - https://nvd.nist.gov/vuln/detail/CVE-2025-20241
   - at: "2026-12-04T20:36:58Z"
     level: L2
@@ -199,6 +239,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-76414
+  - at: "2026-12-23T23:12:10Z"
+    level: L2
+    summary: added CVE-2022-20726
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2022-20726
 ---
 
 ## Overview
