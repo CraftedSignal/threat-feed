@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-05-02-cpanel-auth-bypass
 event_id: brief-2026-05-02-cpanel-auth-bypass
-revision: 2
+revision: 3
 activity_at: "2026-11-20T01:37:27Z"
 revision_history:
   - revision: 2
@@ -17,6 +17,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-23T22:43:35Z"
+    checksum: sha256:c76e3972e9138fcfbd407ae78b9446322bb9085473199b7ccd947f80d99020a0
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Critical Authentication Bypass Vulnerability in cPanel & WHM (CVE-2026-41940)
 slug: 2026-05-cpanel-auth-bypass
 description: CVE-2026-41940 is a critical authentication bypass vulnerability in cPanel & WHM, allowing unauthenticated remote attackers to gain administrative access by manipulating session data.
@@ -50,6 +60,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-41940
     cvss: 9.8
+    epss: 0.98861
     kev: true
     kev_status: "true"
 references:

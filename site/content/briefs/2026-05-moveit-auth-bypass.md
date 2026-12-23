@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-05-04-moveit-auth-bypass
 event_id: brief-2026-05-04-moveit-auth-bypass
-revision: 2
+revision: 3
 activity_at: "2026-12-23T22:39:27Z"
 revision_history:
   - revision: 2
@@ -22,6 +22,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-23T22:43:35Z"
+    checksum: sha256:cdf92728aacebf501995b139008bfc90ce2e86b79c8df703aa8adf16f1384595
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Critical Authentication Bypass Vulnerability in MOVEit Automation (CVE-2026-4670)
 slug: 2026-05-moveit-auth-bypass
 description: A critical authentication bypass vulnerability (CVE-2026-4670) in Progress MOVEit Automation allows an unauthenticated remote attacker to gain administrative access, potentially leading to full control over the application and sensitive file transfer workflows.
@@ -120,20 +130,20 @@ mitre_ttps:
 cves:
   - id: CVE-2026-4670
     cvss: 9.8
-    epss: 0.00225
-    kev_status: unknown
+    epss: 0.0524
+    kev_status: "false"
   - id: CVE-2026-5174
     cvss: 7.7
-    epss: 0.00099
-    kev_status: unknown
+    epss: 0.03453
+    kev_status: "false"
   - id: CVE-2026-6973
     cvss: 7.2
-    epss: 0.05009
+    epss: 0.34963
     kev: true
     kev_status: "true"
   - id: CVE-2026-0300
     cvss: 9.8
-    epss: 0.05287
+    epss: 0.41528
     kev: true
     kev_status: "true"
 references:

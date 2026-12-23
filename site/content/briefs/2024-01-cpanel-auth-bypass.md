@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2024-01-03-cpanel-auth-bypass
 event_id: brief-2024-01-03-cpanel-auth-bypass
-revision: 2
+revision: 3
 activity_at: "2026-11-20T01:37:27Z"
 revision_history:
   - revision: 2
@@ -17,6 +17,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-23T22:43:35Z"
+    checksum: sha256:8d15b209065fffd6b83121c79d27f1e24b71acbb69ff42b41819f7c46add1aea
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: WebPros cPanel & WHM and WP2 Authentication Bypass Vulnerability (CVE-2026-41940)
 slug: 2024-01-cpanel-auth-bypass
 description: CVE-2026-41940 is an authentication bypass vulnerability in WebPros cPanel & WHM and WP2 (WordPress Squared) that allows unauthenticated remote attackers to gain unauthorized access to the control panel.
@@ -54,6 +64,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-41940
     cvss: 9.8
+    epss: 0.98861
     kev: true
     kev_status: "true"
 references:
