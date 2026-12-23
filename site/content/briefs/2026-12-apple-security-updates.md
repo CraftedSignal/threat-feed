@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 18
-activity_at: "2026-12-23T20:02:04Z"
+revision: 19
+activity_at: "2026-12-23T20:13:25Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -191,11 +191,26 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-112463
+  - revision: 19
+    at: "2026-12-23T20:13:25Z"
+    checksum: sha256:3aaeb6bee823b812462b10410514337e0b228fec708269652414999e975854b6
+    summary: added CVE-2026-112527, CVE-2026-112549, CVE-2026-112573
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112527
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112549
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112573
 title: Apple Security Updates - December 2026
 slug: 2026-12-apple-security-updates
 description: Roundup of Apple security advisories published in December 2026.
 date: "2026-12-02T20:32:07Z"
-lastmod: "2026-12-23T20:01:19Z"
+lastmod: "2026-12-23T20:12:56Z"
 type: threat
 types:
   - threat
@@ -259,6 +274,18 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-23T19:37:40.716343328Z
+  CVE-2026-112527:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-23T20:12:55.672105973Z
+  CVE-2026-112549:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-23T20:12:56.030587097Z
+  CVE-2026-112573:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-23T20:12:56.841290954Z
   CVE-2026-112583:
     status: verified
     source: nvd
@@ -372,30 +399,15 @@ cves:
     kev_status: "false"
   - id: CVE-2026-112463
     kev_status: "false"
+  - id: CVE-2026-112527
+    kev_status: "false"
+  - id: CVE-2026-112549
+    kev_status: "false"
+  - id: CVE-2026-112573
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-112463
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-112573
 updates:
-  - at: "2026-12-23T18:31:45Z"
-    level: L2
-    summary: added CVE-2026-132463
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-132463
-  - at: "2026-12-23T19:37:42Z"
-    level: L2
-    summary: added CVE-2026-112411
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-112411
-  - at: "2026-12-23T19:47:38Z"
-    level: L2
-    summary: added CVE-2026-112610
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-112610
   - at: "2026-12-23T19:56:45Z"
     level: L2
     summary: added CVE-2026-112450
@@ -410,11 +422,20 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-112463
+  - at: "2026-12-23T20:12:55Z"
+    level: L2
+    summary: added CVE-2026-112527, CVE-2026-112549, CVE-2026-112573
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112527
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112549
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112573
 ---
 
 ## Overview
 
-This roundup covers 16 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
+This roundup covers 19 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
 
 ## Summary
 
@@ -436,6 +457,9 @@ This roundup covers 16 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-112411](#cve-2026-112411) | n/a | Critical | 9.8 | 0.68% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112411) (authoritative) |
 | [CVE-2026-112610](#cve-2026-112610) | n/a | Medium | 6.1 | 0.22% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112610) (authoritative) |
 | [CVE-2026-112450](#cve-2026-112450) | n/a | High | 8.8 | 0.53% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112450) (authoritative) |
+| [CVE-2026-112463](#cve-2026-112463) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112463) (authoritative) |
+| [CVE-2026-112527](#cve-2026-112527) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112527) (authoritative) |
+| [CVE-2026-112549](#cve-2026-112549) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112549) (authoritative) |
 
 
 ## By product
@@ -580,3 +604,21 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112610
 CVE-2026-112450 is an out-of-bounds write vulnerability in Apple's graphics processing stack. An attacker can trigger memory corruption by enticing a user to process a maliciously crafted image, which could lead to arbitrary code execution or a denial of service within the affected process memory.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112450
+
+## CVE-2026-112463
+
+CVE-2026-112463 is a memory corruption vulnerability in Apple's image processing stack. An attacker could potentially achieve code execution or denial of service by providing a maliciously crafted image to a vulnerable process, leading to memory corruption. The issue was addressed through improved memory handling practices.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112463
+
+## CVE-2026-112527
+
+CVE-2026-112527 describes an out-of-bounds read vulnerability in various Apple operating systems. A malicious application can exploit this flaw to cause unexpected process termination or disclose sensitive process memory, potentially aiding in further exploitation chains or information gathering.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112527
+
+## CVE-2026-112549
+
+CVE-2026-112549 is an out-of-bounds write vulnerability in Apple's operating systems that could allow a local application to cause system termination or gain the ability to write to kernel memory. This vulnerability arises from improper bounds checking, and it has been patched in various updates across iOS, iPadOS, macOS, and visionOS.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112549
