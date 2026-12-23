@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 136
-activity_at: "2026-12-23T10:35:38Z"
+revision: 137
+activity_at: "2026-12-23T10:38:30Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1544,6 +1544,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153294
+  - revision: 137
+    at: "2026-12-23T10:38:30Z"
+    checksum: sha256:c1ee0e52382cb0197fc1108ef0e3078d41d6df9e875351440f8f3a1f4dbf0184
+    summary: added CVE-2026-153294
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153294
 title: Google Security Updates - December 2026
@@ -3611,7 +3619,7 @@ updates:
 
 ## Overview
 
-This roundup covers 245 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 246 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -3862,6 +3870,7 @@ This roundup covers 245 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153279](#cve-2026-153279) | n/a | Critical | 9.6 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153279) (authoritative) |
 | [CVE-2026-153281](#cve-2026-153281) | n/a | Critical | 9.6 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153281) (authoritative) |
 | [CVE-2026-153284](#cve-2026-153284) | n/a | Critical | 9.6 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153284) (authoritative) |
+| [CVE-2026-153294](#cve-2026-153294) | n/a | High | 8.8 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153294) (authoritative) |
 
 
 ## By product
@@ -5620,3 +5629,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153281
 CVE-2026-153284 is a critical use-after-free vulnerability in the SiteIsolation component of Google Chrome. A remote attacker could exploit this flaw by convincing a user to visit a specially crafted HTML page, potentially allowing for arbitrary code execution outside the browser's security sandbox.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153284
+
+## CVE-2026-153294
+
+A memory corruption vulnerability exists in the ShapeDetection component of Google Chrome prior to version 159.0.8154.107. An attacker can exploit this via a crafted HTML page to trigger remote arbitrary code execution within the browser's sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153294
