@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-adobe-security-updates
 event_id: brief-2026-12-adobe-security-updates
-revision: 22
-activity_at: "2026-12-23T00:09:22Z"
+revision: 23
+activity_at: "2026-12-23T00:34:28Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:29:15Z"
@@ -255,11 +255,25 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-121278
+  - revision: 23
+    at: "2026-12-23T00:34:28Z"
+    checksum: sha256:c41b522c1c2fa9fd1cf75a8e1239c65762cbad0de4da62d63381d8a69a8f0871
+    summary: added CVE-2026-119015, CVE-2026-132867
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-119015
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-132867
 title: Adobe Security Updates - December 2026
 slug: 2026-12-adobe-security-updates
 description: Roundup of Adobe security advisories published in December 2026.
 date: "2026-12-01T19:27:09Z"
-lastmod: "2026-12-22T19:01:37Z"
+lastmod: "2026-12-23T00:28:17Z"
 type: threat
 types:
   - threat
@@ -294,6 +308,14 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-22T18:38:50.225116922Z
+  CVE-2026-119015:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-23T00:28:02.469683077Z
+  CVE-2026-119016:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-23T00:28:17.09364694Z
   CVE-2026-121274:
     status: verified
     source: nvd
@@ -382,6 +404,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-22T18:38:54.799919168Z
+  CVE-2026-132867:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-23T00:28:17.314313887Z
   CVE-2026-138017:
     status: verified
     source: cve_program
@@ -499,6 +525,14 @@ cves:
   - id: CVE-2026-121278
     cvss: 9.9
     kev_status: "false"
+  - id: CVE-2026-119015
+    cvss: 9.9
+    kev_status: "false"
+  - id: CVE-2026-132867
+    cvss: 7.7
+    kev_status: "false"
+  - id: CVE-2026-119016
+    kev_status: unknown
   - id: CVE-2026-125726
     kev_status: unknown
   - id: CVE-2026-130530
@@ -516,22 +550,8 @@ cves:
   - id: CVE-2026-141501
     kev_status: unknown
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-121278
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-132867
 updates:
-  - at: "2026-12-09T14:31:31Z"
-    level: L2
-    summary: added CVE-2026-138017
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-138017
-  - at: "2026-12-09T14:40:11Z"
-    level: L2
-    summary: added CVE-2026-121315
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-121315
   - at: "2026-12-17T19:08:43Z"
     level: L2
     summary: added CVE-2026-123266
@@ -553,11 +573,19 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-121278
+  - at: "2026-12-23T00:28:02Z"
+    level: L2
+    summary: added CVE-2026-119015, CVE-2026-132867
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-119015
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-132867
 ---
 
 ## Overview
 
-This roundup covers 21 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 10.0. None are reported as actively exploited at the time of release. The issues affect Adobe Acrobat, Adobe Experience Manager Forms, After Effects, Campaign Classic, ColdFusion, Connect, Dreamweaver, Experience Manager, Illustrator, InCopy, InDesign.
+This roundup covers 22 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 10.0. None are reported as actively exploited at the time of release. The issues affect Adobe Acrobat, Adobe Experience Manager Forms, After Effects, Campaign Classic, ColdFusion, Connect, Dreamweaver, Experience Manager, Illustrator, InCopy, InDesign.
 
 ## Summary
 
@@ -584,6 +612,7 @@ This roundup covers 21 Adobe security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-123266](#cve-2026-123266) | n/a | Critical | 9.9 | 1.45% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-123266) (authoritative) |
 | [CVE-2026-140227](#cve-2026-140227) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-140227) (authoritative) |
 | [CVE-2026-121278](#cve-2026-121278) | n/a | Critical | 9.9 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121278) (authoritative) |
+| [CVE-2026-119015](#cve-2026-119015) | n/a | Critical | 9.9 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-119015) (authoritative) |
 
 
 ## By product
@@ -785,3 +814,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-140227
 Adobe Experience Manager is vulnerable to a path traversal flaw (CWE-22) that allows a low-privileged attacker to achieve arbitrary code execution. The vulnerability does not require user interaction and impacts the scope of the application.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-121278
+
+## CVE-2026-119015
+
+Adobe Experience Manager (AEM) Forms OSGi is affected by a series of vulnerabilities, including critical code injection (CVE-2026-119015) and deserialization flaws (CVE-2026-119016), as well as numerous XSS and SSRF issues. These vulnerabilities could allow a remote, low-privileged attacker to execute arbitrary code, escalate privileges, or read arbitrary files. Adobe has released security update APSB26-240 to address these issues and recommends immediate patching.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-119015
