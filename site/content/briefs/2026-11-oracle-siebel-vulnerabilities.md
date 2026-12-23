@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-18-oracle-siebel-vulnerabilities
 event_id: brief-2026-11-18-oracle-siebel-vulnerabilities
-revision: 4
+revision: 5
 activity_at: "2026-11-19T21:12:35Z"
 revision_history:
   - revision: 2
@@ -31,6 +31,16 @@ revision_history:
   - revision: 4
     at: "2026-12-23T05:46:43Z"
     checksum: sha256:212617187945512eb7673c928e378e28f68a80945a895c09400f6c7819abb56c
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 5
+    at: "2026-12-23T19:09:34Z"
+    checksum: sha256:9b1334ea85c1fe5de36558d1918c3798b213c2a8f85f4bf29801024cbf69dec1
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
