@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-adobe-security-updates
 event_id: brief-2026-12-adobe-security-updates
-revision: 24
-activity_at: "2026-12-23T00:34:28Z"
+revision: 25
+activity_at: "2026-12-23T05:50:50Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T19:29:15Z"
@@ -279,6 +279,19 @@ revision_history:
       - priority_score
       - priority_signals
     maintenance: true
+  - revision: 25
+    at: "2026-12-23T05:50:50Z"
+    checksum: sha256:47c6157f49ab3a61e13c13a424d5c98b680ee32f21a3fc1e84d004a2cb7c60e6
+    summary: added CVE-2026-119015, CVE-2026-132867
+    changed_fields:
+      - content
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-119015
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-132867
 title: Adobe Security Updates - December 2026
 slug: 2026-12-adobe-security-updates
 description: Roundup of Adobe security advisories published in December 2026.
@@ -495,7 +508,6 @@ cves:
     kev_status: "false"
   - id: CVE-2026-141500
     product: Experience Manager (<= 2026.10.29023)
-    epss: 0.01304
     kev_status: "false"
   - id: CVE-2026-130532
     product: InCopy (<= 22.0)
@@ -509,11 +521,9 @@ cves:
   - id: CVE-2026-130526
     product: ColdFusion (2025 <= 2025.14)
     cvss: 10
-    epss: 0.02109
     kev_status: "false"
   - id: CVE-2026-141165
     product: Dreamweaver (<= 21.8.2)
-    epss: 0.05164
     kev_status: "false"
   - id: CVE-2026-121274
     product: Adobe Experience Manager Forms (6.5)
@@ -598,7 +608,7 @@ updates:
 
 ## Overview
 
-This roundup covers 22 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 10.0. None are reported as actively exploited at the time of release. The issues affect Adobe Acrobat, Adobe Experience Manager Forms, After Effects, Campaign Classic, ColdFusion, Connect, Dreamweaver, Experience Manager, Illustrator, InCopy, InDesign.
+This roundup covers 23 Adobe security vulnerabilities. CVSS base scores range from 7.1 to 10.0. None are reported as actively exploited at the time of release. The issues affect Adobe Acrobat, Adobe Experience Manager Forms, After Effects, Campaign Classic, ColdFusion, Connect, Dreamweaver, Experience Manager, Illustrator, InCopy, InDesign.
 
 ## Summary
 
@@ -626,6 +636,7 @@ This roundup covers 22 Adobe security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-140227](#cve-2026-140227) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-140227) (authoritative) |
 | [CVE-2026-121278](#cve-2026-121278) | n/a | Critical | 9.9 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121278) (authoritative) |
 | [CVE-2026-119015](#cve-2026-119015) | n/a | Critical | 9.9 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-119015) (authoritative) |
+| [CVE-2026-132867](#cve-2026-132867) | n/a | High | 7.7 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132867) (authoritative) |
 
 
 ## By product
@@ -833,3 +844,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-121278
 Adobe Experience Manager (AEM) Forms OSGi is affected by a series of vulnerabilities, including critical code injection (CVE-2026-119015) and deserialization flaws (CVE-2026-119016), as well as numerous XSS and SSRF issues. These vulnerabilities could allow a remote, low-privileged attacker to execute arbitrary code, escalate privileges, or read arbitrary files. Adobe has released security update APSB26-240 to address these issues and recommends immediate patching.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-119015
+
+## CVE-2026-132867
+
+Adobe released security updates for Adobe Experience Manager (AEM) Forms OSGi and AEM Forms Cloud Service to address a collection of critical, high, and medium severity vulnerabilities. These include multiple code injection, deserialization, SSRF, path traversal, and cross-site scripting (XSS) issues. Successful exploitation of these vulnerabilities could lead to arbitrary code execution, sensitive file system access, or privilege escalation. There are no reports of active exploitation in the wild at the time of the bulletin.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132867
