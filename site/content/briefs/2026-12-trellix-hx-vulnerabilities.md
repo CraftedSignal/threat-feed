@@ -1,19 +1,45 @@
 ---
 brief_id: brief-2026-12-22-trellix-hx-vulnerabilities
 event_id: brief-2026-12-22-trellix-hx-vulnerabilities
-revision: 1
-activity_at: "2026-12-22T16:23:06Z"
-title: 'Trellix HX appliances: Multiple vulnerabilities'
+revision: 2
+activity_at: "2026-12-23T07:02:32Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-23T07:02:32Z"
+    checksum: sha256:7a40a980a47a6c1b3ddce1521e465305572716fd37d90168b1ed3b67ffddcd14
+    summary: exploited:true; added CVE-2026-107101 +2
+    changed_fields:
+      - affected_products
+      - content
+      - cpes
+      - cves
+      - exploitation_evidence
+      - lastmod
+      - priority
+      - priority_score
+      - priority_signals
+      - references
+      - summary
+      - title
+      - updates
+    source_urls:
+      - https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/
+title: 'Trellix HX Console: Multiple Critical Vulnerabilities'
 slug: 2026-12-trellix-hx-vulnerabilities
-description: Trellix reported multiple vulnerabilities affecting Trellix HX Primary and HX-DMZ appliances, with confirmed exploitation in the wild.
+description: Trellix HX Console versions 10.0.5 and all prior versions are affected by three critical, remotely exploitable vulnerabilities.
 date: "2026-12-22T16:23:06Z"
+lastmod: "2026-12-23T07:01:59Z"
 type: threat
 types:
   - threat
 severities:
   - critical
+exploited: true
 exploitation_evidence:
-  status: unknown
+  status: confirmed_active
+  source_url: https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/
+  observed_at: "2026-12-05T00:00:00Z"
+  confidence: high
 source_assessment:
   reliability: A
   credibility: "1"
@@ -22,9 +48,12 @@ source_assessment:
 qa_status:
   verdict: pass
   validation_status: Information sourced directly from CCSS and Trellix.
+cpes:
+  - cpe:2.3:a:trellix:hx_console:*:*:*:*:*:*:*:*
 vendors:
   - Trellix
 products:
+  - Trellix HX Console
   - Trellix HX Primary
   - Trellix HX-DMZ
 product_versions:
@@ -34,10 +63,22 @@ product_versions:
     range: < 5.3.3
   - product: Trellix HX-DMZ
     range: < 10.0.5
+cves:
+  - id: CVE-2026-107101
+    kev_status: unknown
+  - id: CVE-2026-107105
+    kev_status: unknown
+  - id: CVE-2026-13403
+    epss: 0.00679
+    kev_status: "false"
 references:
   - https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293
   - https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/
   - https://www.trellix.com/trust/
+  - https://cveawg.mitre.org/api/cve/CVE-2026-107101
+  - https://cveawg.mitre.org/api/cve/CVE-2026-107105
+  - https://cveawg.mitre.org/api/cve/CVE-2026-13403
+  - https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/
 action_plan:
   priority: immediate_escalation
   owners:
@@ -62,16 +103,26 @@ action_plan:
       confidence: high
       disposition: hunt_now
       evidence: Trellix indicates that a vulnerability impacting Trellix HX is exploited in the wild.
+updates:
+  - at: "2026-12-23T07:01:59Z"
+    level: L3
+    summary: exploited:true; added CVE-2026-107101 +2
+    sources:
+      - securityweek
+    source_urls:
+      - https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/
 ---
 
 ## Overview
+Trellix released updates for three critical vulnerabilities in the HX Console. According to the advisory, Trellix confirmed zero-day exploitation on December 5, 2026, targeting HX appliances accessible from the internet. All three flaws affect HX Console 10.0.5 and all prior versions.
 
-On December 14, 2026, Trellix disclosed vulnerabilities impacting Trellix HX Primary and Trellix HX-DMZ appliances. Trellix has confirmed that at least one of these vulnerabilities is currently being exploited in the wild. Affected versions include all releases prior to 10.0.5 for both appliances, and versions prior to 5.3.3 for the Trellix HX Primary appliance.
+## Vulnerability Details
+- **CVE-2026-107101:** An authentication bypass via host header injection allows access to restricted information. CVSS 4.0: CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N (9.2 CRITICAL).
+- **CVE-2026-107105:** An authentication bypass allows unauthenticated remote attackers to bypass authorization controls and upload arbitrary files to the security content update directory. CVSS 4.0: CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N (9.2 CRITICAL).
+- **CVE-2026-13403:** A server-side request forgery (SSRF) vulnerability in the PDF generation endpoint allows unauthenticated remote command execution. CVSS 4.0: CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H (10.0 CRITICAL).
 
 ## Impact
-
-The vendor confirms active in-the-wild exploitation of the vulnerabilities impacting Trellix HX appliances. The specific nature, impact, and technical details of these vulnerabilities remain undisclosed by the vendor and the Cyber Centre.
+Successful exploitation allows unauthenticated remote attackers to bypass authorization, gain restricted information, upload arbitrary files, or execute arbitrary commands on the appliance.
 
 ## Recommendation
-
-Administrators and users must inventory all Trellix HX appliances and update them to version 10.0.5 or later, or 5.3.3 or later for the HX Primary branch, as required. Consult the official Trellix Trust Center for specific patch availability and deployment instructions.
+Remediation for these vulnerabilities is currently unknown; the supplied source does not provide fixed release version numbers.
