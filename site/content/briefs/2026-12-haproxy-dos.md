@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-18-haproxy-dos
 event_id: brief-2026-12-18-haproxy-dos
-revision: 3
-activity_at: "2026-12-18T18:56:38Z"
+revision: 4
+activity_at: "2026-12-23T12:23:30Z"
 revision_history:
   - revision: 2
     at: "2026-12-18T18:56:38Z"
@@ -28,11 +28,27 @@ revision_history:
       - priority_score
       - priority_signals
     maintenance: true
+  - revision: 4
+    at: "2026-12-23T12:23:30Z"
+    checksum: sha256:09c107975c0da0faaf9cd228d492e2cc44ec5c841af04afb0621aa4bb6ce4460
+    summary: added coverage for HAProxy
+    changed_fields:
+      - action_plan
+      - cves
+      - lastmod
+      - priority
+      - priority_score
+      - priority_signals
+      - references
+      - ttps
+      - updates
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5510
 title: 'HAProxy: Multiple denial of service vulnerabilities'
 slug: 2026-12-haproxy-dos
 description: Multiple denial-of-service vulnerabilities in HAProxy allow remote, anonymous attackers to impact service availability.
 date: "2026-12-18T14:43:30Z"
-lastmod: "2026-12-18T18:55:56Z"
+lastmod: "2026-12-23T12:22:59Z"
 type: advisory
 types:
   - advisory
@@ -60,6 +76,12 @@ mitre_ttps:
     technique_id: T1499
     technique_name: Endpoint Denial of Service
     evidence: Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in HAProxy ausnutzen, um einen Denial of Service Angriff durchzuführen.
+  - tactic_id: TA0040
+    tactic_name: Impact
+    technique_id: T1498
+    technique_name: Network Denial of Service
+    evidence: Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in HAProxy ausnutzen, um einen Denial of Service Zustand herbeizuführen.
+    confidence_band: high
 cve_verification:
   CVE-2026-155440:
     status: verified
@@ -68,11 +90,11 @@ cve_verification:
 cves:
   - id: CVE-2026-155440
     cvss: 7.5
-    epss: 0.0102
     kev_status: "false"
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5409
   - https://nvd.nist.gov/vuln/detail/CVE-2026-155440
+  - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5510
 action_plan:
   priority: elevated
   hunt_leads:
@@ -90,16 +112,28 @@ action_plan:
     - priority: short_term
       action: Inventory all internet-facing and internal HAProxy instances to prepare for rapid patching.
       evidence: The advisory indicates vulnerabilities exist in HAProxy; inventorying assets is necessary for remediation.
+    - priority: medium_term
+      action: Monitor vendor security advisories for patches addressing these DoS vulnerabilities.
+      owner: Security Engineering
   gaps:
     - Specific version numbers and CVE identifiers are not yet available.
+    - No CVE identifiers available to facilitate automated inventory checks.
+    - No specific attack patterns provided to develop detection rules.
 updates:
   - at: "2026-12-18T18:55:56Z"
     level: L2
-    summary: added CVE-2026-155440; haproxy version 3.4 < 3.4.10, 3.5 < 3.5.1
+    summary: added CVE-2026-155440;
     sources:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-155440
+  - at: "2026-12-23T12:22:59Z"
+    level: L1
+    summary: added coverage for HAProxy
+    sources:
+      - bsi
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5510
 ---
 
 ## Overview
