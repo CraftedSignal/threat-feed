@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-qualcomm-security-updates
 event_id: brief-2026-12-qualcomm-security-updates
-revision: 4
-activity_at: "2026-12-23T11:50:29Z"
+revision: 5
+activity_at: "2026-12-23T11:52:23Z"
 revision_history:
   - revision: 2
     at: "2026-12-08T18:33:11Z"
@@ -41,6 +41,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2022-33246
+  - revision: 5
+    at: "2026-12-23T11:52:23Z"
+    checksum: sha256:14c82071ede5836f34ecd2522bc84148611a2a4abac646dec22bf2933e124e63
+    summary: added CVE-2022-33246
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2022-33246
 title: Qualcomm Security Updates - December 2026
@@ -272,19 +280,19 @@ updates:
 
 ## Overview
 
-This roundup covers 19 Qualcomm security vulnerabilities. All have a CVSS base score of 7.8. None are reported as actively exploited at the time of release. The issues affect Camera Driver, FastRPC, KGSL driver, LTM configuration, PMIC driver, Powerline communication hardware, Qualcomm DSP Firmware, Qualcomm GPU Driver, Qualcomm Processor, Qualcomm Product, Qualcomm Snapdragon, Qualcomm Trusted Execution Environment, Qualcomm Wireless Chipsets, Qualcomm products, TrustZone, Wi-Fi chips, Wi-Fi chipsets, WiFi beacon.
+This roundup covers 20 Qualcomm security vulnerabilities. CVSS base scores range from 6.7 to 7.8. None are reported as actively exploited at the time of release. The issues affect Camera Driver, FastRPC, KGSL driver, LTM configuration, PMIC driver, Powerline communication hardware, Qualcomm DSP Firmware, Qualcomm GPU Driver, Qualcomm Processor, Qualcomm Product, Qualcomm Snapdragon, Qualcomm Trusted Execution Environment, Qualcomm Wireless Chipsets, Qualcomm products, TrustZone, Wi-Fi chips, Wi-Fi chipsets, WiFi beacon.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
-| [CVE-2026-21377](#cve-2026-21377) | Qualcomm Trusted Execution Environment |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-21377) (authoritative) |
-| [CVE-2026-25296](#cve-2026-25296) | TrustZone |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-25296) (authoritative) |
-| [CVE-2026-66120](#cve-2026-66120) | Camera Driver |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66120) (authoritative) |
-| [CVE-2026-66121](#cve-2026-66121) | FastRPC | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66121) (authoritative) |
-| [CVE-2026-66123](#cve-2026-66123) | WiFi beacon |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66123) (authoritative) |
-| [CVE-2026-66124](#cve-2026-66124) | Wi-Fi chipsets |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66124) (authoritative) |
-| [CVE-2026-66125](#cve-2026-66125) | Qualcomm products |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66125) (authoritative) |
+| [CVE-2026-21377](#cve-2026-21377) | Qualcomm Trusted Execution Environment | High | 7.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-21377) (authoritative) |
+| [CVE-2026-25296](#cve-2026-25296) | TrustZone | High | 7.3 | 0.26% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-25296) (authoritative) |
+| [CVE-2026-66120](#cve-2026-66120) | Camera Driver | High | 7.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66120) (authoritative) |
+| [CVE-2026-66121](#cve-2026-66121) | FastRPC | High | 7.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66121) (authoritative) |
+| [CVE-2026-66123](#cve-2026-66123) | WiFi beacon | High | 7.5 | 0.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66123) (authoritative) |
+| [CVE-2026-66124](#cve-2026-66124) | Wi-Fi chipsets | High | 7.5 | 0.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66124) (authoritative) |
+| [CVE-2026-66125](#cve-2026-66125) | Qualcomm products | High | 7.8 | 0.26% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66125) (authoritative) |
 | [CVE-2026-66126](#cve-2026-66126) | Qualcomm DSP Firmware |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66126) (authoritative) |
 | [CVE-2026-66127](#cve-2026-66127) | LTM configuration | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66127) (authoritative) |
 | [CVE-2026-66128](#cve-2026-66128) | Powerline communication hardware |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66128) (authoritative) |
@@ -297,6 +305,7 @@ This roundup covers 19 Qualcomm security vulnerabilities. All have a CVSS base s
 | [CVE-2026-79998](#cve-2026-79998) | Qualcomm Snapdragon | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-79998) (authoritative) |
 | [CVE-2026-80002](#cve-2026-80002) | Qualcomm GPU Driver | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-80002) (authoritative) |
 | [CVE-2026-80004](#cve-2026-80004) | KGSL driver | High | 7.8 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-80004) (authoritative) |
+| [CVE-2022-33246](#cve-2022-33246) | n/a | Medium | 6.7 | 0.12% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2022-33246) (authoritative) |
 
 
 ## By product
@@ -477,3 +486,9 @@ Affected products:
 - KGSL driver
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-80004
+
+## CVE-2022-33246
+
+CVE-2022-33246 is a memory corruption vulnerability in various Qualcomm audio firmware components. It is caused by the use of an out-of-range pointer offset when initiating a voice call session from user space with an invalid session ID, potentially leading to arbitrary code execution or system instability.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2022-33246
