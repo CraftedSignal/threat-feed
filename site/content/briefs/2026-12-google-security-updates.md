@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 147
-activity_at: "2026-12-24T09:02:14Z"
+revision: 148
+activity_at: "2026-12-24T09:11:41Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1668,6 +1668,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153233
+  - revision: 148
+    at: "2026-12-24T09:11:41Z"
+    checksum: sha256:15cf21bf26a3c98d0437ed886e3ef6166e9fd4c51d432abfab5ceaf84aff8687
+    summary: added CVE-2026-153233
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153233
 title: Google Security Updates - December 2026
@@ -3903,7 +3911,7 @@ updates:
 
 ## Overview
 
-This roundup covers 266 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 267 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -4175,6 +4183,7 @@ This roundup covers 266 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153183](#cve-2026-153183) | n/a | High | 8.8 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153183) (authoritative) |
 | [CVE-2026-153185](#cve-2026-153185) | n/a | High | 8.8 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153185) (authoritative) |
 | [CVE-2026-153192](#cve-2026-153192) | n/a | High | 8.8 | 0.36% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153192) (authoritative) |
+| [CVE-2026-153233](#cve-2026-153233) | n/a | High | 8.8 | 0.58% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153233) (authoritative) |
 
 
 ## By product
@@ -6059,3 +6068,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153185
 A type confusion vulnerability exists within the V8 JavaScript engine of Google Chrome, occurring prior to version 159.0.8154.107. An attacker can exploit this flaw by enticing a user to navigate to a crafted HTML page, potentially leading to arbitrary code execution within the browser's sandbox environment.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153192
+
+## CVE-2026-153233
+
+A use-after-free vulnerability exists in the Canvas component of Google Chrome prior to version 159.0.8154.107. A remote attacker can exploit this flaw by enticing a user to visit a specially crafted HTML page, potentially leading to arbitrary code execution within the browser's sandbox environment.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153233

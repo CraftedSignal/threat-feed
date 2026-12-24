@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 72
-activity_at: "2026-12-24T09:02:14Z"
+revision: 73
+activity_at: "2026-12-24T09:11:41Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -876,6 +876,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127463
+  - revision: 73
+    at: "2026-12-24T09:11:41Z"
+    checksum: sha256:192880cdc8c6a7d0000738dc7eecf139576c0a459067fd4d263f9e0166482140
+    summary: added CVE-2026-127463
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-127463
 title: Oracle Security Updates - December 2026
@@ -2433,7 +2441,7 @@ updates:
 
 ## Overview
 
-This roundup covers 187 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.9. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
+This roundup covers 188 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.9. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
 
 ## Summary
 
@@ -2626,6 +2634,7 @@ This roundup covers 187 Oracle security vulnerabilities. CVSS base scores range 
 | [CVE-2026-127517](#cve-2026-127517) | n/a | High | 7.5 | 0.53% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127517) (authoritative) |
 | [CVE-2026-127454](#cve-2026-127454) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127454) (authoritative) |
 | [CVE-2026-127530](#cve-2026-127530) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127530) (authoritative) |
+| [CVE-2026-127463](#cve-2026-127463) | n/a | Critical | 9.8 | 0.74% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127463) (authoritative) |
 
 
 ## By product
@@ -3981,3 +3990,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127454
 A vulnerability in the Oracle SDP Number Portability component of Oracle E-Business Suite versions 12.2.3 through 12.2.15 allows a low-privileged attacker with network access via HTTP to potentially take over the affected product. The vulnerability carries a CVSS 3.1 base score of 7.5 and affects the confidentiality, integrity, and availability of the system.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127530
+
+## CVE-2026-127463
+
+Oracle Internet Directory (OID) within Oracle Fusion Middleware is vulnerable to an unauthenticated, network-accessible exploit via the LDAP protocol. Successful exploitation allows an attacker to achieve a full takeover of the OID service, resulting in complete compromise of confidentiality, integrity, and availability. The vulnerability is rated with a CVSS 3.1 base score of 9.8.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127463
