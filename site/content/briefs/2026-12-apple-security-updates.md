@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 25
-activity_at: "2026-12-24T19:34:59Z"
+revision: 26
+activity_at: "2026-12-24T20:26:15Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -267,6 +267,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112694
+  - revision: 26
+    at: "2026-12-24T20:26:15Z"
+    checksum: sha256:64b106ce77b2fe6f8608ec0a34092b96f07b5ea5da6b9155ae1d92dc316f7be9
+    summary: added CVE-2026-112694
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-112694
 title: Apple Security Updates - December 2026
@@ -550,7 +558,7 @@ updates:
 
 ## Overview
 
-This roundup covers 23 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
+This roundup covers 24 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
 
 ## Summary
 
@@ -579,6 +587,7 @@ This roundup covers 23 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-132557](#cve-2026-132557) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132557) (authoritative) |
 | [CVE-2026-132304](#cve-2026-132304) | n/a | High | 8.2 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132304) (authoritative) |
 | [CVE-2026-112664](#cve-2026-112664) | n/a | High | 8.8 | 0.52% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112664) (authoritative) |
+| [CVE-2026-112694](#cve-2026-112694) | n/a | High | 7.8 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112694) (authoritative) |
 
 
 ## By product
@@ -765,3 +774,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132304
 CVE-2026-112664 is an out-of-bounds write vulnerability in Apple's operating systems triggered by processing a maliciously crafted image. The vulnerability can lead to memory corruption, potentially allowing an attacker to execute arbitrary code or cause a system crash. Security teams should prioritize patching across the affected Apple ecosystem.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112664
+
+## CVE-2026-112694
+
+CVE-2026-112694 is an out-of-bounds write vulnerability in various Apple operating systems. A malicious application could exploit this flaw to corrupt kernel memory or cause unexpected system termination, potentially facilitating privilege escalation or arbitrary code execution at the kernel level.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112694
