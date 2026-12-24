@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 23
-activity_at: "2026-12-24T16:58:57Z"
+revision: 24
+activity_at: "2026-12-24T17:02:02Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -246,6 +246,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-132304
+  - revision: 24
+    at: "2026-12-24T17:02:02Z"
+    checksum: sha256:e380a1b50796920ec054dc8334c3e657b103e9cb6912fdc1c86e674650f56116
+    summary: added CVE-2026-132304
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-132304
 title: Apple Security Updates - December 2026
@@ -501,7 +509,7 @@ updates:
 
 ## Overview
 
-This roundup covers 21 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
+This roundup covers 22 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
 
 ## Summary
 
@@ -518,7 +526,7 @@ This roundup covers 21 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-112461](#cve-2026-112461) | n/a | High | 7.8 | 0.21% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112461) (authoritative) |
 | [CVE-2026-112583](#cve-2026-112583) | n/a | High | 7.8 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112583) (authoritative) |
 | [CVE-2022-26704](#cve-2022-26704) | n/a | High | 7.8 | 1.01% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2022-26704) (authoritative) |
-| [CVE-2026-114015](#cve-2026-114015) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-114015) (authoritative) |
+| [CVE-2026-114015](#cve-2026-114015) | n/a | High | 8.1 | 0.89% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-114015) (authoritative) |
 | [CVE-2026-132463](#cve-2026-132463) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132463) (authoritative) |
 | [CVE-2026-112411](#cve-2026-112411) | n/a | Critical | 9.8 | 0.68% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112411) (authoritative) |
 | [CVE-2026-112610](#cve-2026-112610) | n/a | Medium | 6.1 | 0.22% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112610) (authoritative) |
@@ -528,6 +536,7 @@ This roundup covers 21 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-112549](#cve-2026-112549) | n/a | High | 8.4 | 0.19% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112549) (authoritative) |
 | [CVE-2026-112573](#cve-2026-112573) | n/a | High | 7.5 | 0.51% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112573) (authoritative) |
 | [CVE-2026-132557](#cve-2026-132557) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132557) (authoritative) |
+| [CVE-2026-132304](#cve-2026-132304) | n/a | High | 8.2 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132304) (authoritative) |
 
 
 ## By product
@@ -702,3 +711,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112573
 An integer overflow vulnerability exists in various Apple operating systems due to improper input validation. A malicious application could exploit this flaw to trigger an unexpected system termination or perform unauthorized reads of kernel memory, potentially leading to information disclosure.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132557
+
+## CVE-2026-132304
+
+Apple released security updates for macOS Golden Gate 27.3, macOS Sequoia 15.8.4, and macOS Tahoe 26.7.4 addressing a wide range of vulnerabilities including sandbox escapes, kernel memory corruption, privilege escalation, and out-of-bounds access issues. These vulnerabilities impact various system components such as the kernel (APFS), App Store, Apple Neural Engine, Bluetooth, and media frameworks. Attackers could potentially leverage these flaws to bypass security boundaries, gain elevated privileges, log keystrokes, or cause system-wide instability.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132304
