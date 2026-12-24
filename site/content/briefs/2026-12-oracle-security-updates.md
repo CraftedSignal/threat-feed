@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 71
-activity_at: "2026-12-24T08:38:28Z"
+revision: 72
+activity_at: "2026-12-24T09:02:14Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -865,11 +865,24 @@ revision_history:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-127454
       - https://nvd.nist.gov/vuln/detail/CVE-2026-127530
+  - revision: 72
+    at: "2026-12-24T09:02:14Z"
+    checksum: sha256:600b251f2e5e6eab594561cb1574bae5c7dbe3d253882eb34d44e732614b652c
+    summary: added CVE-2026-127463
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127463
 title: Oracle Security Updates - December 2026
 slug: 2026-12-oracle-security-updates
 description: Roundup of Oracle security advisories published in December 2026.
 date: "2026-12-01T15:36:25Z"
-lastmod: "2026-12-24T08:37:59Z"
+lastmod: "2026-12-24T08:48:36Z"
 type: threat
 types:
   - threat
@@ -1472,6 +1485,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-24T08:37:35.398742201Z
+  CVE-2026-127463:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-24T08:48:36.276168753Z
   CVE-2026-127465:
     status: verified
     source: cve_program
@@ -2376,16 +2393,13 @@ cves:
     kev_status: "false"
   - id: CVE-2026-127530
     kev_status: "false"
+  - id: CVE-2026-127463
+    cvss: 9.8
+    epss: 0.00739
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-127530
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-127463
 updates:
-  - at: "2026-12-23T16:37:59Z"
-    level: L2
-    summary: added CVE-2026-127451
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-127451
   - at: "2026-12-23T16:38:01Z"
     level: L2
     summary: added CVE-2026-127467
@@ -2408,11 +2422,18 @@ updates:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-127454
       - https://nvd.nist.gov/vuln/detail/CVE-2026-127530
+  - at: "2026-12-24T08:48:36Z"
+    level: L2
+    summary: added CVE-2026-127463
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127463
 ---
 
 ## Overview
 
-This roundup covers 186 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.9. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
+This roundup covers 187 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.9. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
 
 ## Summary
 
@@ -2604,6 +2625,7 @@ This roundup covers 186 Oracle security vulnerabilities. CVSS base scores range 
 | [CVE-2026-127467](#cve-2026-127467) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127467) (authoritative) |
 | [CVE-2026-127517](#cve-2026-127517) | n/a | High | 7.5 | 0.53% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127517) (authoritative) |
 | [CVE-2026-127454](#cve-2026-127454) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127454) (authoritative) |
+| [CVE-2026-127530](#cve-2026-127530) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127530) (authoritative) |
 
 
 ## By product
@@ -3953,3 +3975,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127517
 Oracle Internet Directory (OID) within Oracle Fusion Middleware contains a critical vulnerability in the OID LDAP Server component. The flaw allows an unauthenticated attacker to achieve full takeover of the Oracle Internet Directory through network-based LDAP exploitation. Given the CVSS score of 9.8, this vulnerability poses a severe risk to the confidentiality, integrity, and availability of the directory service.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127454
+
+## CVE-2026-127530
+
+A vulnerability in the Oracle SDP Number Portability component of Oracle E-Business Suite versions 12.2.3 through 12.2.15 allows a low-privileged attacker with network access via HTTP to potentially take over the affected product. The vulnerability carries a CVSS 3.1 base score of 7.5 and affects the confidentiality, integrity, and availability of the system.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127530
