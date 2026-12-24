@@ -1,12 +1,25 @@
 ---
 brief_id: brief-2026-12-24-grub2-vulnerabilities
 event_id: brief-2026-12-24-grub2-vulnerabilities
-revision: 1
-activity_at: "2026-12-24T10:23:26Z"
+revision: 2
+activity_at: "2026-12-24T18:19:23Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-24T18:19:23Z"
+    checksum: sha256:f2ea0f942fc55e94abfa960645f007fe94ec6798f9dff65ff27d96a7b2967c57
+    summary: added coverage for Grub2
+    changed_fields:
+      - action_plan
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-0553
 title: 'GNU Grub2: Multiple vulnerabilities'
 slug: 2026-12-grub2-vulnerabilities
 description: Local attackers can exploit multiple vulnerabilities in the Grub2 bootloader to bypass security controls, manipulate files, or trigger a denial of service condition.
 date: "2026-12-24T10:23:26Z"
+lastmod: "2026-12-24T18:01:39Z"
 type: advisory
 types:
   - advisory
@@ -27,6 +40,7 @@ products:
   - Grub2
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-2058
+  - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-0553
 action_plan:
   priority: elevated
   mitigation_plan:
@@ -34,6 +48,19 @@ action_plan:
       action: Monitor vendor package repositories and apply updates for Grub2
       addresses: Grub2 vulnerabilities
       evidence: Ein lokaler Angreifer kann mehrere Schwachstellen in Grub ausnutzen
+    - priority: medium_term
+      action: Audit systems for Grub2 versioning and prepare for routine patching once updates are released by upstream maintainers
+      evidence: Source identifies vulnerability in Grub2 requiring patch application to mitigate.
+  gaps:
+    - Lack of specific CVE identifiers and affected version ranges prevents precise identification of vulnerable assets.
+updates:
+  - at: "2026-12-24T18:01:39Z"
+    level: L1
+    summary: added coverage for Grub2
+    sources:
+      - bsi
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-0553
 ---
 
 ## Overview
