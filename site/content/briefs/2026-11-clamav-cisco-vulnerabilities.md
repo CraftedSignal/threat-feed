@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-23-clamav-cisco-vulnerabilities
 event_id: brief-2026-11-23-clamav-cisco-vulnerabilities
-revision: 3
+revision: 4
 activity_at: "2026-11-26T11:15:01Z"
 revision_history:
   - revision: 2
@@ -19,6 +19,16 @@ revision_history:
   - revision: 3
     at: "2026-12-22T02:27:39Z"
     checksum: sha256:1ac275592a46906db446c891a5d61b120552f81a04bf65aefbf51f85a0c06738
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 4
+    at: "2026-12-24T10:10:58Z"
+    checksum: sha256:1d9ac83c4098a22e9be54ed6a8856027be3987570d79f1715bff7690da7e3085
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves

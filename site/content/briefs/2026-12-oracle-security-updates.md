@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 73
+revision: 74
 activity_at: "2026-12-24T09:11:41Z"
 revision_history:
   - revision: 2
@@ -886,6 +886,16 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-127463
+  - revision: 74
+    at: "2026-12-24T10:10:58Z"
+    checksum: sha256:0d9cd6b9076b23f7d9a9cf575dddf797ffa631a58e01c188d8fb49abf10dcbc5
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Oracle Security Updates - December 2026
 slug: 2026-12-oracle-security-updates
 description: Roundup of Oracle security advisories published in December 2026.
@@ -2116,6 +2126,7 @@ cves:
     epss: 0.00268
     kev_status: "false"
   - id: CVE-2026-114822
+    epss: 0.00399
     kev_status: "false"
   - id: CVE-2026-114976
     cvss: 8.1
