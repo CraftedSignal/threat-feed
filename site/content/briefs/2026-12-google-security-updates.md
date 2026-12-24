@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 154
-activity_at: "2026-12-24T17:50:36Z"
+revision: 155
+activity_at: "2026-12-24T18:22:45Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1747,6 +1747,14 @@ revision_history:
       - priority_signals
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153193
+  - revision: 155
+    at: "2026-12-24T18:22:45Z"
+    checksum: sha256:10727923597c33034fa605e20bf2e8a08a30c26cd23d4485ee1efb1ba82f8789
+    summary: added CVE-2026-153193
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153193
 title: Google Security Updates - December 2026
@@ -4050,7 +4058,7 @@ updates:
 
 ## Overview
 
-This roundup covers 275 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 276 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -4331,6 +4339,7 @@ This roundup covers 275 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153250](#cve-2026-153250) | n/a | High | 8.8 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153250) (authoritative) |
 | [CVE-2026-153154](#cve-2026-153154) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153154) (authoritative) |
 | [CVE-2026-153158](#cve-2026-153158) | n/a | Critical | 9.6 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153158) (authoritative) |
+| [CVE-2026-153193](#cve-2026-153193) | n/a | Critical | 9.6 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153193) (authoritative) |
 
 
 ## By product
@@ -6269,3 +6278,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153154
 An out-of-bounds write vulnerability exists in the Media component of Google Chrome prior to version 159.0.8154.107. A remote attacker can exploit this via a crafted HTML page to trigger memory corruption, potentially leading to arbitrary code execution outside the browser sandbox.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153158
+
+## CVE-2026-153193
+
+Google Chrome versions prior to 159.0.8154.107 are vulnerable to a use-after-free vulnerability in the Auth component. An attacker can leverage social engineering to trick a user into visiting a crafted HTML page, leading to arbitrary code execution outside of the browser sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153193
