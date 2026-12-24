@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 21
-activity_at: "2026-12-23T23:42:26Z"
+revision: 22
+activity_at: "2026-12-24T00:31:27Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -226,6 +226,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-132557
+  - revision: 22
+    at: "2026-12-24T00:31:27Z"
+    checksum: sha256:270ac3dab47e78ea2fe19362693784af5840f4acca40adbef640a717ecbc13aa
+    summary: added CVE-2026-132557
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-132557
 title: Apple Security Updates - December 2026
@@ -471,7 +479,7 @@ updates:
 
 ## Overview
 
-This roundup covers 20 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
+This roundup covers 21 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
 
 ## Summary
 
@@ -493,10 +501,11 @@ This roundup covers 20 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-112411](#cve-2026-112411) | n/a | Critical | 9.8 | 0.68% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112411) (authoritative) |
 | [CVE-2026-112610](#cve-2026-112610) | n/a | Medium | 6.1 | 0.22% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112610) (authoritative) |
 | [CVE-2026-112450](#cve-2026-112450) | n/a | High | 8.8 | 0.53% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112450) (authoritative) |
-| [CVE-2026-112463](#cve-2026-112463) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112463) (authoritative) |
-| [CVE-2026-112527](#cve-2026-112527) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112527) (authoritative) |
-| [CVE-2026-112549](#cve-2026-112549) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112549) (authoritative) |
-| [CVE-2026-112573](#cve-2026-112573) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112573) (authoritative) |
+| [CVE-2026-112463](#cve-2026-112463) | n/a | High | 8.8 | 0.53% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112463) (authoritative) |
+| [CVE-2026-112527](#cve-2026-112527) | n/a | High | 7.1 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112527) (authoritative) |
+| [CVE-2026-112549](#cve-2026-112549) | n/a | High | 8.4 | 0.19% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112549) (authoritative) |
+| [CVE-2026-112573](#cve-2026-112573) | n/a | High | 7.5 | 0.51% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112573) (authoritative) |
+| [CVE-2026-132557](#cve-2026-132557) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132557) (authoritative) |
 
 
 ## By product
@@ -665,3 +674,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112549
 CVE-2026-112573 is a privacy vulnerability in Apple's operating systems that allows a malicious application to bypass sandbox restrictions and identify other applications installed on the device. This information disclosure issue stems from improper handling of user preferences, potentially aiding in device fingerprinting.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112573
+
+## CVE-2026-132557
+
+An integer overflow vulnerability exists in various Apple operating systems due to improper input validation. A malicious application could exploit this flaw to trigger an unexpected system termination or perform unauthorized reads of kernel memory, potentially leading to information disclosure.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132557
