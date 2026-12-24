@@ -66,6 +66,6 @@ jobs:
         run: git fetch --no-tags --depth=1 origin "$BASE_SHA"
 
       - name: TruffleHog
-        uses: trufflesecurity/trufflehog@4ef51f69ca6347aaa76a5e64a87eac9c0c909f71
+        uses: trufflesecurity/trufflehog@1b6c76a75e7c73c7b84fab503cc15fe4d3b1a821
         with:
           extra_args: --only-verified
