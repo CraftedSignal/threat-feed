@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 24
-activity_at: "2026-12-24T17:02:02Z"
+revision: 25
+activity_at: "2026-12-24T19:34:59Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -256,11 +256,24 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-132304
+  - revision: 25
+    at: "2026-12-24T19:34:59Z"
+    checksum: sha256:613a5069e04213e48d6c3bea10f239dfd7a92badca96d0d8247dfbef2e082c5b
+    summary: added CVE-2026-112694
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112694
 title: Apple Security Updates - December 2026
 slug: 2026-12-apple-security-updates
 description: Roundup of Apple security advisories published in December 2026.
 date: "2026-12-02T20:32:07Z"
-lastmod: "2026-12-24T16:54:12Z"
+lastmod: "2026-12-24T19:18:53Z"
 type: threat
 types:
   - threat
@@ -348,6 +361,14 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-24T16:54:00.472872012Z
+  CVE-2026-112664:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-24T19:14:39.435575941Z
+  CVE-2026-112694:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-24T19:18:53.366713268Z
   CVE-2026-113953:
     status: verified
     source: cve_program
@@ -479,17 +500,23 @@ cves:
     cvss: 8.2
     epss: 0.00168
     kev_status: "false"
+  - id: CVE-2026-112664
+    cvss: 8.8
+    epss: 0.00515
+    kev_status: "false"
+  - id: CVE-2026-112694
+    cvss: 7.8
+    epss: 0.00183
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-132304
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-112694
 updates:
-  - at: "2026-12-23T20:12:55Z"
+  - at: "2026-12-23T20:12:56Z"
     level: L2
-    summary: added CVE-2026-112527, CVE-2026-112549, CVE-2026-112573
+    summary: added CVE-2026-112573
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-112527
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-112549
       - https://nvd.nist.gov/vuln/detail/CVE-2026-112573
   - at: "2026-12-23T23:41:33Z"
     level: L2
@@ -505,11 +532,25 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-132304
+  - at: "2026-12-24T19:14:40Z"
+    level: L2
+    summary: added CVE-2026-112664
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112664
+  - at: "2026-12-24T19:18:53Z"
+    level: L2
+    summary: added CVE-2026-112694
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112694
 ---
 
 ## Overview
 
-This roundup covers 22 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
+This roundup covers 23 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
 
 ## Summary
 
@@ -537,6 +578,7 @@ This roundup covers 22 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-112573](#cve-2026-112573) | n/a | High | 7.5 | 0.51% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112573) (authoritative) |
 | [CVE-2026-132557](#cve-2026-132557) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132557) (authoritative) |
 | [CVE-2026-132304](#cve-2026-132304) | n/a | High | 8.2 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132304) (authoritative) |
+| [CVE-2026-112664](#cve-2026-112664) | n/a | High | 8.8 | 0.52% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112664) (authoritative) |
 
 
 ## By product
@@ -717,3 +759,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132557
 Apple released security updates for macOS Golden Gate 27.3, macOS Sequoia 15.8.4, and macOS Tahoe 26.7.4 addressing a wide range of vulnerabilities including sandbox escapes, kernel memory corruption, privilege escalation, and out-of-bounds access issues. These vulnerabilities impact various system components such as the kernel (APFS), App Store, Apple Neural Engine, Bluetooth, and media frameworks. Attackers could potentially leverage these flaws to bypass security boundaries, gain elevated privileges, log keystrokes, or cause system-wide instability.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132304
+
+## CVE-2026-112664
+
+CVE-2026-112664 is an out-of-bounds write vulnerability in Apple's operating systems triggered by processing a maliciously crafted image. The vulnerability can lead to memory corruption, potentially allowing an attacker to execute arbitrary code or cause a system crash. Security teams should prioritize patching across the affected Apple ecosystem.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112664
