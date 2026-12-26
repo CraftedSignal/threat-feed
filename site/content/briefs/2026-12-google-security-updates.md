@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 166
-activity_at: "2026-12-26T13:16:13Z"
+revision: 167
+activity_at: "2026-12-26T13:19:36Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1874,6 +1874,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141755
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141886
+  - revision: 167
+    at: "2026-12-26T13:19:36Z"
+    checksum: sha256:860a654c3afe6a80fbf78d8de86d709b5144cc82f967fdbaa03c3e2b0af2fc7f
+    summary: added CVE-2026-141755, CVE-2026-141886
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141755
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141886
@@ -4223,7 +4232,7 @@ updates:
 
 ## Overview
 
-This roundup covers 281 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 282 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -4510,6 +4519,7 @@ This roundup covers 281 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-141856](#cve-2026-141856) | n/a | High | 8.3 | 0.47% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141856) (authoritative) |
 | [CVE-2026-141758](#cve-2026-141758) | n/a | High | 8.8 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141758) (authoritative) |
 | [CVE-2026-141755](#cve-2026-141755) | n/a | Critical | 9.6 | 0.52% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141755) (authoritative) |
+| [CVE-2026-141886](#cve-2026-141886) | n/a | High | 8.8 | 0.74% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141886) (authoritative) |
 
 
 ## By product
@@ -6484,3 +6494,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141758
 CVE-2026-141755 is a type confusion vulnerability residing in the ANGLE graphics library component of Google Chrome for Android. A remote attacker can exploit this flaw by enticing a user to navigate to a specially crafted HTML page, potentially leading to arbitrary code execution outside the browser sandbox.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141755
+
+## CVE-2026-141886
+
+A type confusion vulnerability exists in the V8 JavaScript engine of Google Chrome prior to version 158.0.8127.107. A remote attacker can exploit this flaw by enticing a user to navigate to a crafted HTML page, leading to arbitrary code execution within the browser's sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141886
