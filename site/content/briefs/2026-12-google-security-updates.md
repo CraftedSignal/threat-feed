@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 165
-activity_at: "2026-12-26T12:43:28Z"
+revision: 166
+activity_at: "2026-12-26T13:16:13Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1863,11 +1863,25 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141758
+  - revision: 166
+    at: "2026-12-26T13:16:13Z"
+    checksum: sha256:665a50b227d4247c8d3403601542b00dcbe16153c32366afb8fbf0e15c7fb141
+    summary: added CVE-2026-141755, CVE-2026-141886
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141755
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141886
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
 date: "2026-12-01T21:42:38Z"
-lastmod: "2026-12-26T12:40:04Z"
+lastmod: "2026-12-26T13:15:44Z"
 type: threat
 types:
   - threat
@@ -2073,6 +2087,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-26T01:45:14.523279401Z
+  CVE-2026-141755:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-26T13:15:40.492776056Z
   CVE-2026-141757:
     status: verified
     source: cve_program
@@ -2177,6 +2195,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-26T01:45:18.450490751Z
+  CVE-2026-141886:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-26T13:15:43.884135586Z
   CVE-2026-141887:
     status: verified
     source: cve_program
@@ -2604,7 +2626,7 @@ cve_verification:
   CVE-2026-153141:
     status: verified
     source: nvd
-    checked_at: 2026-12-25T12:47:15.773016928Z
+    checked_at: 2026-12-26T13:15:41.044688887Z
   CVE-2026-153142:
     status: verified
     source: cve_program
@@ -4037,7 +4059,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-153141
     cvss: 8.8
-    epss: 0.00359
+    epss: 0.00369
     kev_status: "false"
   - id: CVE-2026-153142
     cvss: 8.8
@@ -4157,23 +4179,17 @@ cves:
     cvss: 8.8
     epss: 0.00734
     kev_status: "false"
+  - id: CVE-2026-141755
+    cvss: 9.6
+    epss: 0.00516
+    kev_status: "false"
+  - id: CVE-2026-141886
+    cvss: 8.8
+    epss: 0.0074
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-141758
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-141886
 updates:
-  - at: "2026-12-24T17:29:02Z"
-    level: L2
-    summary: added CVE-2026-153193
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-153193
-  - at: "2026-12-26T01:45:52Z"
-    level: L2
-    summary: added CVE-2026-141796
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-141796
   - at: "2026-12-26T01:59:45Z"
     level: L2
     summary: added CVE-2026-141716
@@ -4195,11 +4211,19 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141758
+  - at: "2026-12-26T13:15:41Z"
+    level: L2
+    summary: added CVE-2026-141755, CVE-2026-141886
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141755
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141886
 ---
 
 ## Overview
 
-This roundup covers 280 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 281 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -4452,7 +4476,7 @@ This roundup covers 280 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153284](#cve-2026-153284) | n/a | Critical | 9.6 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153284) (authoritative) |
 | [CVE-2026-153294](#cve-2026-153294) | n/a | High | 8.8 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153294) (authoritative) |
 | [CVE-2026-153128](#cve-2026-153128) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153128) (authoritative) |
-| [CVE-2026-153141](#cve-2026-153141) | n/a | High | 8.8 | 0.36% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153141) (authoritative) |
+| [CVE-2026-153141](#cve-2026-153141) | n/a | High | 8.8 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153141) (authoritative) |
 | [CVE-2026-153142](#cve-2026-153142) | n/a | High | 8.8 | 0.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153142) (authoritative) |
 | [CVE-2026-153144](#cve-2026-153144) | n/a | High | 8.8 | 0.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153144) (authoritative) |
 | [CVE-2026-153150](#cve-2026-153150) | n/a | High | 8.8 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153150) (authoritative) |
@@ -4485,6 +4509,7 @@ This roundup covers 280 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-141716](#cve-2026-141716) | n/a | High | 8.8 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141716) (authoritative) |
 | [CVE-2026-141856](#cve-2026-141856) | n/a | High | 8.3 | 0.47% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141856) (authoritative) |
 | [CVE-2026-141758](#cve-2026-141758) | n/a | High | 8.8 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141758) (authoritative) |
+| [CVE-2026-141755](#cve-2026-141755) | n/a | Critical | 9.6 | 0.52% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141755) (authoritative) |
 
 
 ## By product
@@ -6453,3 +6478,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141856
 A use-after-free vulnerability exists in the Blink rendering engine of Google Chrome. A remote attacker could leverage social engineering to trick a user into visiting a crafted HTML page, potentially leading to arbitrary code execution within the browser's sandbox environment.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141758
+
+## CVE-2026-141755
+
+CVE-2026-141755 is a type confusion vulnerability residing in the ANGLE graphics library component of Google Chrome for Android. A remote attacker can exploit this flaw by enticing a user to navigate to a specially crafted HTML page, potentially leading to arbitrary code execution outside the browser sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141755
