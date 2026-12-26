@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-09-ivanti-advisory
 event_id: brief-2026-12-09-ivanti-advisory
-revision: 2
+revision: 3
 activity_at: "2026-12-15T14:39:22Z"
 revision_history:
   - revision: 2
@@ -19,6 +19,16 @@ revision_history:
       - updates
     source_urls:
       - https://sploitus.com/exploit?id=7D17BF49-27C3-501A-83AC-87FE64D1F289&utm_source=rss&utm_medium=rss
+  - revision: 3
+    at: "2026-12-26T03:18:41Z"
+    checksum: sha256:baacb22879885f3482f92ac1a4357e95e4c2883de3db8f493a187869a9943b79
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Ivanti Security Advisory AV26-1242
 slug: 2026-12-ivanti-advisory
 description: Ivanti has reported multiple vulnerabilities affecting its IT Service Management and Virtual Traffic Manager products.
@@ -60,11 +70,11 @@ cve_verification:
 cves:
   - id: CVE-2026-141275
     cvss: 9.8
-    epss: 0.04348
+    epss: 0.167
     kev_status: "false"
   - id: CVE-2026-142393
     cvss: 7.2
-    epss: 0.03348
+    epss: 0.1222
     kev_status: "false"
 references:
   - https://cyber.gc.ca/en/alerts-advisories/ivanti-security-advisory-av26-1242

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-29-apache-tomcat-path-traversal
 event_id: brief-2026-10-29-apache-tomcat-path-traversal
-revision: 2
+revision: 3
 activity_at: "2026-11-01T05:57:03Z"
 revision_history:
   - revision: 2
@@ -20,6 +20,16 @@ revision_history:
       - updates
     source_urls:
       - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-COVEPSENG-CVE-2026-43512-POC&utm_source=rss&utm_medium=rss
+  - revision: 3
+    at: "2026-12-26T03:18:41Z"
+    checksum: sha256:7670a04646f9044d75ff99f84786fa892edde3d3407e3788644d2267c1940e1b
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Apache Tomcat: Path traversal via RewriteValve (CVE-2025-55752)'
 slug: 2026-10-apache-tomcat-path-traversal
 description: A path traversal vulnerability (CVE-2025-55752) in the Apache Tomcat RewriteValve component allows unauthenticated attackers to bypass security constraints and access protected files like /WEB-INF/web.xml by abusing an improper URL normalization-before-decoding processing order.
@@ -51,15 +61,26 @@ tags:
 vendors:
   - Apache
 products:
-  - Tomcat (11.0.0-M1 to 11.0.10)
-  - Tomcat (10.1.0-M1 to 10.1.44)
-  - Tomcat (9.0.0-M11 to 9.0.108)
-  - Tomcat (8.5.6 to 8.5.100)
-  - Tomcat (7.0.0-7.0.109)
-  - Tomcat (8.5.0-8.5.100)
-  - Tomcat (9.0.0.M1-9.0.117)
-  - Tomcat (10.1.0.M1-10.1.54)
-  - Tomcat (11.0.0.M1-11.0.21)
+  - Tomcat
+product_versions:
+  - product: Tomcat
+    range: 10.1.0-M1 to 10.1.44
+  - product: Tomcat
+    range: 10.1.0.M1-10.1.54
+  - product: Tomcat
+    range: 11.0.0-M1 to 11.0.10
+  - product: Tomcat
+    range: 11.0.0.M1-11.0.21
+  - product: Tomcat
+    range: 7.0.0-7.0.109
+  - product: Tomcat
+    range: 8.5.0-8.5.100
+  - product: Tomcat
+    range: 8.5.6 to 8.5.100
+  - product: Tomcat
+    range: 9.0.0-M11 to 9.0.108
+  - product: Tomcat
+    range: 9.0.0.M1-9.0.117
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -78,7 +99,7 @@ mitre_ttps:
 cves:
   - id: CVE-2025-55752
     cvss: 7.5
-    epss: 0.64413
+    epss: 0.54548
     kev_status: "false"
   - id: CVE-2026-43512
     cvss: 9.8
@@ -161,6 +182,8 @@ updates:
     source_urls:
       - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-COVEPSENG-CVE-2026-43512-POC&utm_source=rss&utm_medium=rss
 ---
+
+## Overview
 
 CVE-2025-55752 is a high-severity path traversal vulnerability affecting Apache Tomcat's RewriteValve. The flaw stems from an incorrect processing order where URL normalization occurs prior to URL decoding. Attackers can exploit this by crafting requests containing URL-encoded path traversal sequences, such as '..%2f', which bypass filters that would normally block access to restricted directories like '/WEB-INF/'.
 

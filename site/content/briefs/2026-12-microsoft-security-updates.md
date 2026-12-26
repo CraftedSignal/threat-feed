@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 178
+revision: 179
 activity_at: "2026-12-23T23:10:39Z"
 revision_history:
   - revision: 2
@@ -2436,6 +2436,16 @@ revision_history:
   - revision: 178
     at: "2026-12-24T10:10:58Z"
     checksum: sha256:63a5988b525e22249a74e3b6873d403c6fad79d244b27620f6a4a21fcf05cca4
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 179
+    at: "2026-12-26T03:18:41Z"
+    checksum: sha256:a2642972e36daa648dd2b925587a010b238650c36af0892592b30253c9c8b464
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -10988,7 +10998,7 @@ cves:
   - id: CVE-2026-134105
     product: SQL Server
     cvss: 7
-    epss: 0.03009
+    epss: 0.04925
     kev_status: "false"
   - id: CVE-2026-134107
     product: SQL Server
@@ -12917,6 +12927,7 @@ cves:
   - id: CVE-2026-127973
     product: Internet Information Services
     cvss: 5.9
+    epss: 0.01066
     kev_status: "false"
   - id: CVE-2026-127989
     product: Windows

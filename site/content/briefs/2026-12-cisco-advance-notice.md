@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-11-cisco-advance-notice
 event_id: brief-2026-12-11-cisco-advance-notice
-revision: 3
+revision: 4
 activity_at: "2026-12-17T15:29:50Z"
 revision_history:
   - revision: 2
@@ -31,6 +31,16 @@ revision_history:
   - revision: 3
     at: "2026-12-21T22:53:12Z"
     checksum: sha256:3d8a562e59eb2997f795ecaa78e6748a74acb3b5ba0a79b3ed63346eefaa9390
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 4
+    at: "2026-12-26T03:18:41Z"
+    checksum: sha256:7fdc7d5e6610ad743217293a7ac5a39ff182fcab62914b89211c2f94140f2c89
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -114,7 +124,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-131524
     cvss: 10
-    epss: 0.09849
+    epss: 0.15465
     kev: true
     kev_status: "true"
 references:

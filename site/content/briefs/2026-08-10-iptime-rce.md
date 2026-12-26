@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-08-10-iptime-rce
 event_id: brief-2026-08-10-iptime-rce
-revision: 2
+revision: 3
 activity_at: "2026-08-10T01:50:07Z"
 revision_history:
   - revision: 2
@@ -10,6 +10,16 @@ revision_history:
     summary: Repaired a legacy canonical identity collision
     changed_fields:
       - slug
+    maintenance: true
+  - revision: 3
+    at: "2026-12-26T03:18:41Z"
+    checksum: sha256:6db97644afaa7b854f5ef7b22c17147585f7e3f4b322f8b8fc66c4876b5c8f96
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
     maintenance: true
 title: Remote Command Injection in EFM ipTIME AX8004M
 slug: 2026-08-10-iptime-rce
@@ -32,7 +42,10 @@ qa_status:
 vendors:
   - EFM
 products:
-  - ipTIME AX8004M (15.09.0)
+  - ipTIME AX8004M
+product_versions:
+  - product: ipTIME AX8004M
+    range: 15.09.0
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -49,8 +62,8 @@ mitre_ttps:
 cves:
   - id: CVE-2026-19379
     cvss: 7.3
-    epss: 0.01657
-    kev_status: unknown
+    epss: 0.02746
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-19379
 rules:
@@ -91,6 +104,8 @@ action_plan:
       addresses: CVE-2026-19379
       evidence: No vendor response noted in source material.
 ---
+
+## Overview
 
 The EFM ipTIME AX8004M router (firmware version 15.09.0) contains a critical remote command injection vulnerability, tracked as CVE-2026-19379. The flaw originates in the handling of the 'fname' argument within the 'popen' function of the '/cgi/d.cgi' component. Because this endpoint fails to properly sanitize user-supplied input before passing it to the underlying system shell, an unauthenticated remote attacker can inject and execute arbitrary commands with the privileges of the web server process. This vulnerability is significant due to the device's role as a network gateway, potentially providing attackers with a foothold to intercept traffic, perform lateral movement, or conduct further exploitation within the internal network. Disclosure of this vulnerability has occurred publicly without a corresponding vendor patch, leaving deployed devices exposed to potential exploitation attempts.
 
