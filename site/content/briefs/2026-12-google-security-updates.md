@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 172
-activity_at: "2026-12-26T23:03:24Z"
+revision: 173
+activity_at: "2026-12-26T23:06:16Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1936,6 +1936,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153273
+  - revision: 173
+    at: "2026-12-26T23:06:16Z"
+    checksum: sha256:2789e0c99666d4633e948461419768d96958474e8a0ac33da87199ab5cc0bdc3
+    summary: added CVE-2026-153273
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153273
 title: Google Security Updates - December 2026
@@ -4308,7 +4316,7 @@ updates:
 
 ## Overview
 
-This roundup covers 284 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 285 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -4543,7 +4551,7 @@ This roundup covers 284 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153159](#cve-2026-153159) | n/a | High | 7.8 | 0.10% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153159) (authoritative) |
 | [CVE-2026-153173](#cve-2026-153173) | n/a | High | 7.4 | 0.09% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153173) (authoritative) |
 | [CVE-2026-153237](#cve-2026-153237) | n/a | High | 8.3 | 0.47% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153237) (authoritative) |
-| [CVE-2026-153239](#cve-2026-153239) | n/a | High | 8.3 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153239) (authoritative) |
+| [CVE-2026-153239](#cve-2026-153239) | n/a | High | 8.3 | 0.39% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153239) (authoritative) |
 | [CVE-2026-153251](#cve-2026-153251) | n/a | High | 8.3 | 0.59% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153251) (authoritative) |
 | [CVE-2026-153108](#cve-2026-153108) | n/a | High | 7.5 | 0.28% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153108) (authoritative) |
 | [CVE-2026-153120](#cve-2026-153120) | n/a | Critical | 9.6 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153120) (authoritative) |
@@ -4598,6 +4606,7 @@ This roundup covers 284 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-141886](#cve-2026-141886) | n/a | High | 8.8 | 0.74% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141886) (authoritative) |
 | [CVE-2026-153115](#cve-2026-153115) | n/a | Critical | 9.6 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153115) (authoritative) |
 | [CVE-2026-153303](#cve-2026-153303) | n/a | High | 8.8 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153303) (authoritative) |
+| [CVE-2026-153273](#cve-2026-153273) | n/a | High | 8.8 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153273) (authoritative) |
 
 
 ## By product
@@ -6590,3 +6599,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153115
 A use-after-free vulnerability exists in the MediaStream component of Google Chrome prior to version 159.0.8154.107. A remote attacker can exploit this flaw by enticing a user to visit a crafted HTML page, potentially leading to arbitrary code execution within the browser's sandbox.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153303
+
+## CVE-2026-153273
+
+CVE-2026-153273 is a use-after-free vulnerability in the Selection component of Google Chrome prior to version 159.0.8154.107. A remote attacker could exploit this vulnerability by leveraging social engineering to induce a user to visit a specially crafted HTML page, potentially allowing for arbitrary code execution within the browser's sandbox. Detection engineers should ensure browser fleets are updated to version 159.0.8154.107 or higher.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153273
