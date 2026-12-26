@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 164
-activity_at: "2026-12-26T12:40:34Z"
+revision: 165
+activity_at: "2026-12-26T12:43:28Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1853,6 +1853,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141758
+  - revision: 165
+    at: "2026-12-26T12:43:28Z"
+    checksum: sha256:17bfe8f51fd4f64d1402a5a0f6d6e206e6545a258d3b2124cea33f69f2e13faf
+    summary: added CVE-2026-141758
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141758
 title: Google Security Updates - December 2026
@@ -4191,7 +4199,7 @@ updates:
 
 ## Overview
 
-This roundup covers 279 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 280 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -4476,6 +4484,7 @@ This roundup covers 279 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-141796](#cve-2026-141796) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141796) (authoritative) |
 | [CVE-2026-141716](#cve-2026-141716) | n/a | High | 8.8 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141716) (authoritative) |
 | [CVE-2026-141856](#cve-2026-141856) | n/a | High | 8.3 | 0.47% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141856) (authoritative) |
+| [CVE-2026-141758](#cve-2026-141758) | n/a | High | 8.8 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141758) (authoritative) |
 
 
 ## By product
@@ -6438,3 +6447,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141716
 A use-after-free vulnerability exists in the XR component of Google Chrome on Android. A remote attacker who has already compromised the renderer process can leverage this flaw via a crafted HTML page to achieve arbitrary code execution outside of the browser sandbox.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141856
+
+## CVE-2026-141758
+
+A use-after-free vulnerability exists in the Blink rendering engine of Google Chrome. A remote attacker could leverage social engineering to trick a user into visiting a crafted HTML page, potentially leading to arbitrary code execution within the browser's sandbox environment.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141758
