@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 159
-activity_at: "2026-12-26T02:00:17Z"
+revision: 160
+activity_at: "2026-12-26T02:03:08Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1800,6 +1800,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141716
+  - revision: 160
+    at: "2026-12-26T02:03:08Z"
+    checksum: sha256:0ede78db8c5f66c82840986dcf8ef912b11688877c0c6d17d0347db7d2078761
+    summary: added CVE-2026-141716
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141716
 title: Google Security Updates - December 2026
@@ -4120,7 +4128,7 @@ updates:
 
 ## Overview
 
-This roundup covers 277 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 278 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -4403,6 +4411,7 @@ This roundup covers 277 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153158](#cve-2026-153158) | n/a | Critical | 9.6 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153158) (authoritative) |
 | [CVE-2026-153193](#cve-2026-153193) | n/a | Critical | 9.6 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153193) (authoritative) |
 | [CVE-2026-141796](#cve-2026-141796) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141796) (authoritative) |
+| [CVE-2026-141716](#cve-2026-141716) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141716) (authoritative) |
 
 
 ## By product
@@ -6353,3 +6362,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153193
 A use-after-free vulnerability in the Skia graphics library within Google Chrome for Android, version 158.0.8127.107, allows a remote attacker to execute arbitrary code outside the browser sandbox by enticing a user to visit a specially crafted HTML page. The flaw stems from improper memory management within the Skia component.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141796
+
+## CVE-2026-141716
+
+CVE-2026-141716 is a memory corruption vulnerability within the V8 JavaScript engine of Google Chrome. A remote attacker could exploit this flaw by enticing a user to navigate to a crafted HTML page, potentially resulting in arbitrary code execution within the browser's sandbox environment.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141716
