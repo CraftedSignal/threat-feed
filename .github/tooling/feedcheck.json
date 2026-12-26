@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "source_repository": "CraftedSignal/threat-bot",
-  "source_sha": "daf47fa99f4b57cf1c889345b18b62db2ea26bf4",
+  "source_sha": "b7aecbe63e9ae79a008751c90065d6aaf79b10d7",
   "platform": "linux/amd64",
-  "url": "https://github.com/CraftedSignal/threat-feed/releases/download/feedcheck-daf47fa99f4b57cf1c889345b18b62db2ea26bf4/feedcheck-linux-amd64",
-  "sha256": "87351672bc6a14f88ccf66900bacc400dbec24fd68d8eb40a4985bb292e61d9e",
-  "size_bytes": 4075680,
+  "url": "https://github.com/CraftedSignal/threat-feed/releases/download/feedcheck-b7aecbe63e9ae79a008751c90065d6aaf79b10d7/feedcheck-linux-amd64",
+  "sha256": "d89330465744aa6ae290e63330f5d451af49c89d27f1cf687f422d0fad21c7d1",
+  "size_bytes": 4079776,
   "go_version": "go1.27.5",
   "dependencies": [
     {
@@ -17,8 +17,8 @@
   "source_files": {
     "cmd/feedcheck/main.go": "8d831ea8162627f860f329100e6e3bce9d0ed3e7ad3070a7cd123cf5359d4b43",
     "cmd/feedcheck/main_test.go": "483db6aa54d64fa8d2fcd42c600f27a4c365a84d134d7a17585a323103321a73",
-    "go.mod": "ba7e88594b1c9fda33e2ba14b1faad7331fe02c509687aa92ed4c80de1f0cd07",
-    "go.sum": "4b165141dd590ed4be95b872afa1c881d78733ce934a96183bcfa1b7a71f9714",
+    "go.mod": "ee524d46584e0f05dd2733df773e78b8e597e74454788deba843f765bc04630c",
+    "go.sum": "63c1f7708e528d1da807e7402c456e47d54eb4eb2567d156e3e3c28ff8cb3061",
     "pkg/mitre/attack.go": "0044982775753954300d5e44fe6f18c01dcba1d7677f2dd5aa543a07f8dc6d48",
     "pkg/mitre/attack_test.go": "2223e814815e05d549e2b521cb0884c1b5d34da4bfa0db6bd5df51c6f20daf5f",
     "pkg/mitre/generate_tactic_data.py": "e65374cfb5f6b38549e033818d87b46416f7a8df8c25ea918251107ec4b5f23e",
@@ -28,7 +28,9 @@
     "pkg/publicfeed/check.go": "169de1bc1093777f7e310085ed7c57f98133163e0140c065fc1d8ce2ce11fad4",
     "pkg/publicfeed/check_test.go": "1b665a316eecb0df882f449cf6c69b073e7a589fda40adf5c0a13b2270a28b25",
     "pkg/publicfeed/object_reference.go": "38bc9c173dedc58c92ef11b7ec90575946b40143ee52cc64deed1f6d7e0b12cc",
-    "pkg/publicfeed/quality.go": "c8386f6172c022d9bf3dd15555c2040ae6fccf491e341fa37f5b0736e402a8f3",
+    "pkg/publicfeed/quality.go": "c111744d35180cfef8e8044fd973965670ae8fb50debc742574c2b63f028b8aa",
+    "pkg/publicfeed/quality_descriptive_test.go": "68f8ca19531894794964d32611ea4ffbeced2903fd42d991d90e602a4b6968dc",
+    "pkg/publicfeed/quality_mitigation_effect_test.go": "bda4c454b4dff3f706c7872191a9d828b3bd2a71a429da37288d6d980c367961",
     "pkg/publicfeed/quality_remediation_test.go": "d799515ed0bed30d9d5275e4a6cd7e887d47d9fa4b11f95f9311fcddda02a5a4",
     "pkg/publicfeed/quality_test.go": "a29a2714de1c5775a568c204f880076f611eac850a572edb04c30ae0f5d6c98c",
     "pkg/publicfeed/site.go": "ce15464aef07d558beeb00db419641f214f53ca0afc1fb9dfd7da2cfb886e5fe",
