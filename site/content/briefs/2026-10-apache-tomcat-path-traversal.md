@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-29-apache-tomcat-path-traversal
 event_id: brief-2026-10-29-apache-tomcat-path-traversal
-revision: 3
+revision: 4
 activity_at: "2026-11-01T05:57:03Z"
 revision_history:
   - revision: 2
@@ -23,6 +23,16 @@ revision_history:
   - revision: 3
     at: "2026-12-26T03:18:41Z"
     checksum: sha256:7670a04646f9044d75ff99f84786fa892edde3d3407e3788644d2267c1940e1b
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 4
+    at: "2026-12-27T14:01:13Z"
+    checksum: sha256:f362354f278bc9d855ff7a662ecdf6e4e486b16002cb54047d3dae1986684fcf
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -99,7 +109,7 @@ mitre_ttps:
 cves:
   - id: CVE-2025-55752
     cvss: 7.5
-    epss: 0.54548
+    epss: 0.47167
     kev_status: "false"
   - id: CVE-2026-43512
     cvss: 9.8

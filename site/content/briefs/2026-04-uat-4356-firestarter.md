@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-04-25-uat-4356-firestarter
 event_id: brief-2026-04-25-uat-4356-firestarter
-revision: 3
+revision: 4
 activity_at: "2026-11-20T01:37:27Z"
 revision_history:
   - revision: 2
@@ -24,6 +24,16 @@ revision_history:
   - revision: 3
     at: "2026-12-21T22:53:12Z"
     checksum: sha256:5f6990e99d00f0edb1e5c5922a28b54cebb9d640a4effcbc40f7f6076b14e22b
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 4
+    at: "2026-12-27T14:01:13Z"
+    checksum: sha256:ecb7dd329b24b3d3704076acf74e7c8f00cdcae3853c5797c05d58fc4e708d0e
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -87,17 +97,17 @@ mitre_ttps:
 cves:
   - id: CVE-2025-20333
     cvss: 9.9
-    epss: 0.72116
+    epss: 0.86631
     kev: true
     kev_status: "true"
   - id: CVE-2025-20362
     cvss: 6.5
-    epss: 0.86863
+    epss: 0.94698
     kev: true
     kev_status: "true"
   - id: CVE-2025-20363
     cvss: 9
-    epss: 0.07304
+    epss: 0.11338
     kev_status: "false"
 references:
   - https://blog.talosintelligence.com/uat-4356-firestarter/
