@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 177
-activity_at: "2026-12-27T19:02:40Z"
+revision: 178
+activity_at: "2026-12-27T19:05:41Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1989,6 +1989,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153297
+  - revision: 178
+    at: "2026-12-27T19:05:41Z"
+    checksum: sha256:48b135deee19174b4fa2a9d975c3b683898e40754269982ea3ffbd5afe675be6
+    summary: added CVE-2026-153297
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153297
 title: Google Security Updates - December 2026
@@ -4389,7 +4397,7 @@ updates:
 
 ## Overview
 
-This roundup covers 286 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 287 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -4681,6 +4689,7 @@ This roundup covers 286 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153303](#cve-2026-153303) | n/a | High | 8.8 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153303) (authoritative) |
 | [CVE-2026-153273](#cve-2026-153273) | n/a | High | 8.8 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153273) (authoritative) |
 | [CVE-2026-153291](#cve-2026-153291) | n/a | Critical | 9.6 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153291) (authoritative) |
+| [CVE-2026-153297](#cve-2026-153297) | n/a | Critical | 9.6 | 0.90% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153297) (authoritative) |
 
 
 ## By product
@@ -6685,3 +6694,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153273
 A use-after-free vulnerability exists in the Picture-in-Picture implementation of Google Chrome prior to version 159.0.8154.107. A remote attacker could exploit this flaw by using social engineering to induce a user to visit a crafted HTML page, potentially allowing for arbitrary code execution outside the browser sandbox.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153291
+
+## CVE-2026-153297
+
+CVE-2026-153297 is a buffer overflow vulnerability in the Tint component of Google Chrome. A remote attacker can exploit this via a specially crafted HTML page to achieve arbitrary code execution outside of the browser sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153297
