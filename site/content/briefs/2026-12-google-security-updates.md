@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 175
-activity_at: "2026-12-27T18:57:46Z"
+revision: 176
+activity_at: "2026-12-27T19:00:38Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -1969,6 +1969,14 @@ revision_history:
       - priority_signals
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153291
+  - revision: 176
+    at: "2026-12-27T19:00:38Z"
+    checksum: sha256:d3730120bd721c76d571378515e6653dcb6874e0c1d1660303e34967b1a0bb7c
+    summary: added CVE-2026-153291
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153291
 title: Google Security Updates - December 2026
@@ -4361,7 +4369,7 @@ updates:
 
 ## Overview
 
-This roundup covers 285 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 286 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -4395,7 +4403,7 @@ This roundup covers 285 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-141718](#cve-2026-141718) | n/a | High | 8.3 | 0.43% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141718) (authoritative) |
 | [CVE-2026-141722](#cve-2026-141722) | n/a | Critical | 9.6 | 0.87% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141722) (authoritative) |
 | [CVE-2026-58858](#cve-2026-58858) | Android (17.0.qpr2) | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58858) (authoritative) |
-| [CVE-2026-0021](#cve-2026-0021) | Android | High | 8.4 | 0.11% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-0021) (authoritative) |
+| [CVE-2026-0021](#cve-2026-0021) | Android | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-0021) (authoritative) |
 | [CVE-2026-147855](#cve-2026-147855) | Chrome (< 159.0.8154.58) | High | 8.3 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147855) (authoritative) |
 | [CVE-2026-147857](#cve-2026-147857) | Chrome (< 159.0.8154.58) | High | 7.5 | 0.45% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147857) (authoritative) |
 | [CVE-2026-147862](#cve-2026-147862) | Chrome (< 159.0.8154.58) | High | 8.3 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147862) (authoritative) |
@@ -4492,10 +4500,10 @@ This roundup covers 285 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153114](#cve-2026-153114) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153114) (authoritative) |
 | [CVE-2026-153116](#cve-2026-153116) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153116) (authoritative) |
 | [CVE-2026-153118](#cve-2026-153118) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153118) (authoritative) |
-| [CVE-2026-153122](#cve-2026-153122) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153122) (authoritative) |
+| [CVE-2026-153122](#cve-2026-153122) | n/a | High | 8.8 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153122) (authoritative) |
 | [CVE-2026-153123](#cve-2026-153123) | n/a | High | 8.3 | 0.38% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153123) (authoritative) |
 | [CVE-2026-153124](#cve-2026-153124) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153124) (authoritative) |
-| [CVE-2026-141695](#cve-2026-141695) | n/a | High | 8.8 | 0.78% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141695) (authoritative) |
+| [CVE-2026-141695](#cve-2026-141695) | n/a | High | 8.8 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141695) (authoritative) |
 | [CVE-2026-141702](#cve-2026-141702) | n/a | Critical | 9.6 | 0.74% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141702) (authoritative) |
 | [CVE-2026-141705](#cve-2026-141705) | n/a | High | 8.8 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141705) (authoritative) |
 | [CVE-2026-155242](#cve-2026-155242) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155242) (authoritative) |
@@ -4511,23 +4519,23 @@ This roundup covers 285 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153272](#cve-2026-153272) | n/a | High | 8.1 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153272) (authoritative) |
 | [CVE-2026-153277](#cve-2026-153277) | n/a | High | 7.7 | 0.20% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153277) (authoritative) |
 | [CVE-2026-153304](#cve-2026-153304) | n/a | High | 8.1 | 0.35% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153304) (authoritative) |
-| [CVE-2026-153319](#cve-2026-153319) | n/a | High | 8.1 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153319) (authoritative) |
+| [CVE-2026-153319](#cve-2026-153319) | n/a | High | 8.1 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153319) (authoritative) |
 | [CVE-2026-153324](#cve-2026-153324) | n/a | High | 8.1 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153324) (authoritative) |
 | [CVE-2026-141689](#cve-2026-141689) | n/a | High | 8.3 | 0.67% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141689) (authoritative) |
-| [CVE-2026-115487](#cve-2026-115487) | n/a | Critical | 9.1 | 0.70% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-115487) (authoritative) |
+| [CVE-2026-115487](#cve-2026-115487) | n/a | Critical | 9.1 | 0.83% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-115487) (authoritative) |
 | [CVE-2026-147927](#cve-2026-147927) | n/a | High | 8.3 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147927) (authoritative) |
 | [CVE-2026-141691](#cve-2026-141691) | n/a | Critical | 9.6 | 0.47% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141691) (authoritative) |
 | [CVE-2026-155245](#cve-2026-155245) | n/a | High | 8.8 | 0.92% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155245) (authoritative) |
 | [CVE-2026-155252](#cve-2026-155252) | n/a | High | 8.1 | 0.84% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155252) (authoritative) |
 | [CVE-2026-148033](#cve-2026-148033) | n/a | High | 8.8 | 0.45% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148033) (authoritative) |
 | [CVE-2026-141692](#cve-2026-141692) | n/a | Critical | 9.6 | 0.52% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141692) (authoritative) |
-| [CVE-2026-0020](#cve-2026-0020) | n/a | High | 8.4 | 0.11% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-0020) (authoritative) |
-| [CVE-2026-153096](#cve-2026-153096) | n/a | High | 8.8 | 0.69% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153096) (authoritative) |
-| [CVE-2026-153098](#cve-2026-153098) | n/a | High | 8.3 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153098) (authoritative) |
-| [CVE-2026-153099](#cve-2026-153099) | n/a | High | 8.8 | 0.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153099) (authoritative) |
-| [CVE-2026-153100](#cve-2026-153100) | n/a | Critical | 9.6 | 0.80% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153100) (authoritative) |
-| [CVE-2026-153101](#cve-2026-153101) | n/a | High | 8.8 | 0.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153101) (authoritative) |
-| [CVE-2026-153102](#cve-2026-153102) | n/a | Critical | 9.6 | 0.80% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153102) (authoritative) |
+| [CVE-2026-0020](#cve-2026-0020) | n/a | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-0020) (authoritative) |
+| [CVE-2026-153096](#cve-2026-153096) | n/a | High | 8.8 | 0.71% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153096) (authoritative) |
+| [CVE-2026-153098](#cve-2026-153098) | n/a | High | 8.3 | 0.38% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153098) (authoritative) |
+| [CVE-2026-153099](#cve-2026-153099) | n/a | High | 8.8 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153099) (authoritative) |
+| [CVE-2026-153100](#cve-2026-153100) | n/a | Critical | 9.6 | 0.82% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153100) (authoritative) |
+| [CVE-2026-153101](#cve-2026-153101) | n/a | High | 8.8 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153101) (authoritative) |
+| [CVE-2026-153102](#cve-2026-153102) | n/a | Critical | 9.6 | 0.82% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153102) (authoritative) |
 | [CVE-2026-153103](#cve-2026-153103) | n/a | High | 8.8 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153103) (authoritative) |
 | [CVE-2026-153104](#cve-2026-153104) | n/a | High | 8.8 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153104) (authoritative) |
 | [CVE-2026-153217](#cve-2026-153217) | n/a | High | 8.8 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153217) (authoritative) |
@@ -4544,8 +4552,8 @@ This roundup covers 285 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153207](#cve-2026-153207) | n/a | Critical | 9.6 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153207) (authoritative) |
 | [CVE-2026-141757](#cve-2026-141757) | n/a | High | 8.8 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141757) (authoritative) |
 | [CVE-2026-147952](#cve-2026-147952) | n/a | High | 8.8 | 0.44% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147952) (authoritative) |
-| [CVE-2026-153105](#cve-2026-153105) | n/a | Critical | 9.6 | 0.80% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153105) (authoritative) |
-| [CVE-2026-153107](#cve-2026-153107) | n/a | Critical | 9.6 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153107) (authoritative) |
+| [CVE-2026-153105](#cve-2026-153105) | n/a | Critical | 9.6 | 0.82% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153105) (authoritative) |
+| [CVE-2026-153107](#cve-2026-153107) | n/a | Critical | 9.6 | 0.67% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153107) (authoritative) |
 | [CVE-2026-153110](#cve-2026-153110) | n/a | High | 8.3 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153110) (authoritative) |
 | [CVE-2026-153111](#cve-2026-153111) | n/a | High | 8.3 | 0.29% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153111) (authoritative) |
 | [CVE-2026-153125](#cve-2026-153125) | n/a | High | 8.3 | 0.34% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153125) (authoritative) |
@@ -4577,13 +4585,13 @@ This roundup covers 285 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-141844](#cve-2026-141844) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141844) (authoritative) |
 | [CVE-2026-141893](#cve-2026-141893) | n/a | High | 8.3 | 0.30% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141893) (authoritative) |
 | [CVE-2026-141874](#cve-2026-141874) | n/a | Critical | 9.6 | 0.86% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141874) (authoritative) |
-| [CVE-2026-153286](#cve-2026-153286) | n/a | High | 8.3 | 0.59% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153286) (authoritative) |
-| [CVE-2026-153289](#cve-2026-153289) | n/a | High | 8.8 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153289) (authoritative) |
+| [CVE-2026-153286](#cve-2026-153286) | n/a | High | 8.3 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153286) (authoritative) |
+| [CVE-2026-153289](#cve-2026-153289) | n/a | High | 8.8 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153289) (authoritative) |
 | [CVE-2026-153292](#cve-2026-153292) | n/a | High | 8.8 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153292) (authoritative) |
 | [CVE-2026-153296](#cve-2026-153296) | n/a | High | 8.3 | 0.59% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153296) (authoritative) |
 | [CVE-2026-153300](#cve-2026-153300) | n/a | High | 8.3 | 0.59% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153300) (authoritative) |
-| [CVE-2026-153301](#cve-2026-153301) | n/a | High | 8.8 | 0.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153301) (authoritative) |
-| [CVE-2026-153302](#cve-2026-153302) | n/a | High | 8.3 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153302) (authoritative) |
+| [CVE-2026-153301](#cve-2026-153301) | n/a | High | 8.8 | 0.71% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153301) (authoritative) |
+| [CVE-2026-153302](#cve-2026-153302) | n/a | High | 8.3 | 0.61% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153302) (authoritative) |
 | [CVE-2026-153306](#cve-2026-153306) | n/a | High | 8.8 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153306) (authoritative) |
 | [CVE-2026-155412](#cve-2026-155412) | n/a | High | 8.8 | 0.44% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155412) (authoritative) |
 | [CVE-2026-155413](#cve-2026-155413) | n/a | High | 8.8 | 0.44% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155413) (authoritative) |
@@ -4618,7 +4626,7 @@ This roundup covers 285 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153142](#cve-2026-153142) | n/a | High | 8.8 | 0.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153142) (authoritative) |
 | [CVE-2026-153144](#cve-2026-153144) | n/a | High | 8.8 | 0.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153144) (authoritative) |
 | [CVE-2026-153150](#cve-2026-153150) | n/a | High | 8.8 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153150) (authoritative) |
-| [CVE-2026-153162](#cve-2026-153162) | n/a | High | 8.8 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153162) (authoritative) |
+| [CVE-2026-153162](#cve-2026-153162) | n/a | High | 8.8 | 0.58% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153162) (authoritative) |
 | [CVE-2026-153164](#cve-2026-153164) | n/a | High | 8.8 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153164) (authoritative) |
 | [CVE-2026-153166](#cve-2026-153166) | n/a | High | 8.8 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153166) (authoritative) |
 | [CVE-2026-153235](#cve-2026-153235) | n/a | High | 8.8 | 0.58% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153235) (authoritative) |
@@ -4629,13 +4637,13 @@ This roundup covers 285 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-141820](#cve-2026-141820) | n/a | High | 8.8 | 0.90% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141820) (authoritative) |
 | [CVE-2026-153143](#cve-2026-153143) | n/a | Critical | 9.6 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153143) (authoritative) |
 | [CVE-2026-153168](#cve-2026-153168) | n/a | High | 8.8 | 0.58% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153168) (authoritative) |
-| [CVE-2026-153182](#cve-2026-153182) | n/a | High | 8.8 | 0.36% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153182) (authoritative) |
+| [CVE-2026-153182](#cve-2026-153182) | n/a | High | 8.8 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153182) (authoritative) |
 | [CVE-2026-153183](#cve-2026-153183) | n/a | High | 8.8 | 0.58% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153183) (authoritative) |
 | [CVE-2026-153185](#cve-2026-153185) | n/a | High | 8.8 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153185) (authoritative) |
 | [CVE-2026-153192](#cve-2026-153192) | n/a | High | 8.8 | 0.36% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153192) (authoritative) |
 | [CVE-2026-153233](#cve-2026-153233) | n/a | High | 8.8 | 0.58% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153233) (authoritative) |
-| [CVE-2026-153242](#cve-2026-153242) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153242) (authoritative) |
-| [CVE-2026-153243](#cve-2026-153243) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153243) (authoritative) |
+| [CVE-2026-153242](#cve-2026-153242) | n/a | High | 8.8 | 0.58% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153242) (authoritative) |
+| [CVE-2026-153243](#cve-2026-153243) | n/a | Critical | 9.6 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153243) (authoritative) |
 | [CVE-2026-153244](#cve-2026-153244) | n/a | High | 8.8 | 0.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153244) (authoritative) |
 | [CVE-2026-153248](#cve-2026-153248) | n/a | High | 8.8 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153248) (authoritative) |
 | [CVE-2026-153249](#cve-2026-153249) | n/a | High | 8.8 | 0.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153249) (authoritative) |
@@ -4644,7 +4652,7 @@ This roundup covers 285 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153158](#cve-2026-153158) | n/a | Critical | 9.6 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153158) (authoritative) |
 | [CVE-2026-153193](#cve-2026-153193) | n/a | Critical | 9.6 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153193) (authoritative) |
 | [CVE-2026-141796](#cve-2026-141796) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141796) (authoritative) |
-| [CVE-2026-141716](#cve-2026-141716) | n/a | High | 8.8 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141716) (authoritative) |
+| [CVE-2026-141716](#cve-2026-141716) | n/a | High | 8.8 | 0.38% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141716) (authoritative) |
 | [CVE-2026-141856](#cve-2026-141856) | n/a | High | 8.3 | 0.47% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141856) (authoritative) |
 | [CVE-2026-141758](#cve-2026-141758) | n/a | High | 8.8 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141758) (authoritative) |
 | [CVE-2026-141755](#cve-2026-141755) | n/a | Critical | 9.6 | 0.52% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141755) (authoritative) |
@@ -4652,6 +4660,7 @@ This roundup covers 285 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153115](#cve-2026-153115) | n/a | Critical | 9.6 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153115) (authoritative) |
 | [CVE-2026-153303](#cve-2026-153303) | n/a | High | 8.8 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153303) (authoritative) |
 | [CVE-2026-153273](#cve-2026-153273) | n/a | High | 8.8 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153273) (authoritative) |
+| [CVE-2026-153291](#cve-2026-153291) | n/a | Critical | 9.6 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153291) (authoritative) |
 
 
 ## By product
@@ -6650,3 +6659,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153303
 CVE-2026-153273 is a use-after-free vulnerability in the Selection component of Google Chrome prior to version 159.0.8154.107. A remote attacker could exploit this vulnerability by leveraging social engineering to induce a user to visit a specially crafted HTML page, potentially allowing for arbitrary code execution within the browser's sandbox. Detection engineers should ensure browser fleets are updated to version 159.0.8154.107 or higher.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153273
+
+## CVE-2026-153291
+
+A use-after-free vulnerability exists in the Picture-in-Picture implementation of Google Chrome prior to version 159.0.8154.107. A remote attacker could exploit this flaw by using social engineering to induce a user to visit a crafted HTML page, potentially allowing for arbitrary code execution outside the browser sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153291
