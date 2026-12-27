@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-04-29-litellm-sqli
 event_id: brief-2026-04-29-litellm-sqli
-revision: 1
+revision: 2
 activity_at: "2026-04-29T15:21:58Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:ac863eb4eb51d438d4b5f50523be80bb919310e09865f2fc9d074e79b5e620d5
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: LiteLLM Pre-Auth SQL Injection Vulnerability (CVE-2026-42208)
 slug: 2026-04-litellm-sqli
 description: A critical pre-authentication SQL injection vulnerability (CVE-2026-42208) in LiteLLM allows an unauthenticated remote attacker to extract all stored API keys and provider credentials, potentially leading to a complete compromise of connected AI provider accounts; active exploitation is reported, and the vulnerability is fixed in version v1.83.7.
@@ -40,7 +51,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-42208
     cvss: 9.8
-    epss: 0.37368
+    epss: 0.91269
     kev: true
     kev_status: "true"
 references:

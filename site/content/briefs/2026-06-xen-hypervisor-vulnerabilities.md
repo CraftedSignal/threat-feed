@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-06-xen-hypervisor-vulnerabilities
+event_id: brief-2026-06-xen-hypervisor-vulnerabilities
+revision: 2
+activity_at: "2026-06-14T09:17:03Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:c2229f489424cadea3db0790027dc22ca9e7206e4736d24fdb3057a9196cd40b
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Multiple Xen Hypervisor Vulnerabilities Leading to Privilege Escalation, DoS, and Data Confidentiality Compromise
 slug: 2026-06-xen-hypervisor-vulnerabilities
 description: Multiple vulnerabilities, including CVE-2025-10263, CVE-2026-42487, CVE-2026-42488, CVE-2026-42489, and CVE-2026-42490, have been discovered in Xen, allowing an attacker to achieve privilege escalation, trigger a remote denial of service, and compromise data confidentiality on vulnerable hypervisor instances.
@@ -8,6 +23,8 @@ types:
   - advisory
 severities:
   - high
+exploitation_evidence:
+  status: unknown
 tags:
   - virtualization
   - hypervisor
@@ -28,7 +45,7 @@ mitre_ttps:
   - tactic_id: TA0040
     tactic_name: Impact
     technique_id: T1499
-    technique_name: Denial of Service
+    technique_name: Endpoint Denial of Service
   - tactic_id: TA0010
     tactic_name: Exfiltration
     technique_id: T1041
@@ -36,7 +53,16 @@ mitre_ttps:
 cves:
   - id: CVE-2025-10263
     cvss: 9.1
-    epss: 0.00026
+    epss: 0.01237
+    kev_status: "false"
+  - id: CVE-2026-42487
+    kev_status: unknown
+  - id: CVE-2026-42488
+    kev_status: unknown
+  - id: CVE-2026-42489
+    kev_status: unknown
+  - id: CVE-2026-42490
+    kev_status: unknown
 references:
   - https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-0721/
   - https://xenbits.xen.org/xsa/advisory-491.html
@@ -85,6 +111,8 @@ rules:
       - linux
 rules_count: 3
 ---
+
+## Overview
 
 On June 10, 2026, CERT-FR published an advisory detailing multiple critical vulnerabilities within the Xen hypervisor platform. These flaws, identified as CVE-2025-10263, CVE-2026-42487, CVE-2026-42488, CVE-2026-42489, and CVE-2026-42490, affect all versions of Xen that have not applied the latest security patches released on June 09, 2026. Successful exploitation of these vulnerabilities could grant an attacker significant control over the hypervisor host and its hosted virtual machines. The impacts range from elevation of privileges, allowing an attacker to break out of a guest VM, to remote denial of service, disrupting service availability, and compromise of data confidentiality, enabling unauthorized access to sensitive information across the virtualized environment. These vulnerabilities pose a severe risk to organizations leveraging Xen for virtualization, necessitating immediate patching.
 

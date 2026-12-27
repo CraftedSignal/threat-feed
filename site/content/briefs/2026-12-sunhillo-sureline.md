@@ -1,12 +1,22 @@
 ---
 brief_id: brief-2026-12-10-sunhillo-sureline
 event_id: brief-2026-12-10-sunhillo-sureline
-revision: 2
+revision: 3
 activity_at: "2026-12-10T19:32:37Z"
 revision_history:
   - revision: 2
     at: "2026-12-21T22:53:12Z"
     checksum: sha256:39cc1a1ea248ca9ea06b6a93ca987bd2f1b9b3c0dabc981f86a486643474212f
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 3
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:d7e0ef3ae531ebf5b0ac6645089ee5ed1efa3c7f90194425d5b5b77cd25beb2b
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -65,12 +75,13 @@ cves:
     epss: 0.01197
     kev_status: "false"
   - id: CVE-2026-112351
-    epss: 0.02683
+    epss: 0.01399
     kev_status: "false"
   - id: CVE-2026-112352
     epss: 0.01717
     kev_status: "false"
   - id: CVE-2026-119676
+    epss: 0.01179
     kev_status: "false"
   - id: CVE-2026-91031
     epss: 0.03734

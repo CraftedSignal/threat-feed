@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-13-ivanti-connect-secure-rce
 event_id: brief-2026-10-13-ivanti-connect-secure-rce
-revision: 7
+revision: 8
 activity_at: "2026-11-19T16:15:02Z"
 revision_history:
   - revision: 2
@@ -84,6 +84,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 8
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:cf2735050f79345138f5b5775c9d4e3a9903a40184bf1ff690136e47229e1bf2
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Remote Code Execution Vulnerability in Ivanti Connect Secure
 slug: 2026-10-ivanti-connect-secure-rce
 description: An unauthenticated remote code execution vulnerability (CVE-2026-104935) in Ivanti Connect Secure is being actively exploited in the wild, enabling attackers to gain control over affected systems.
@@ -145,7 +155,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-104935
     cvss: 8.6
-    epss: 0.88936
+    epss: 0.93096
     kev: true
     kev_status: "true"
   - id: CVE-2026-111357
@@ -155,7 +165,7 @@ cves:
     kev_status: "true"
   - id: CVE-2026-118527
     cvss: 4.3
-    epss: 0.00822
+    epss: 0.10031
     kev: true
     kev_status: "true"
 references:

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-05-litellm-cmd-injection
 event_id: brief-2026-05-litellm-cmd-injection
-revision: 2
+revision: 3
 activity_at: "2026-11-19T22:16:42Z"
 revision_history:
   - revision: 2
@@ -23,6 +23,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:bace8db9c26a444c8cd10256ee1e6694d7d0846707cf7d0009a8d01e07856350
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: LiteLLM Authenticated Command Injection via MCP stdio Test Endpoints (CVE-2026-42271)
 slug: 2026-05-litellm-cmd-injection
 description: A command injection vulnerability exists in LiteLLM versions 1.74.2 to < 1.83.7, allowing authenticated users with a valid API key to execute arbitrary OS commands as root via the MCP stdio transport through the `POST /mcp-rest/test/connection` and `POST /mcp-rest/test/tools/list` endpoints, especially in default Docker deployments, and a public exploit is available.
@@ -67,17 +77,17 @@ mitre_ttps:
 cves:
   - id: CVE-2026-42271
     cvss: 8.8
-    epss: 0.60784
+    epss: 0.94499
     kev: true
     kev_status: "true"
   - id: CVE-2026-48710
     cvss: 6.5
-    epss: 0.00353
+    epss: 0.74037
     kev: true
     kev_status: "true"
   - id: CVE-2026-42208
     cvss: 9.8
-    epss: 0.6259
+    epss: 0.91269
     kev: true
     kev_status: "true"
 references:

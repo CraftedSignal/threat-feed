@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 179
+revision: 180
 activity_at: "2026-12-23T23:10:39Z"
 revision_history:
   - revision: 2
@@ -2446,6 +2446,16 @@ revision_history:
   - revision: 179
     at: "2026-12-26T03:18:41Z"
     checksum: sha256:a2642972e36daa648dd2b925587a010b238650c36af0892592b30253c9c8b464
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 180
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:281a1f1270e82c15f2d36e41b02ee2fa290ec555aa5194307c137900f2b578e9
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -8448,11 +8458,12 @@ cves:
   - id: CVE-2026-130095
     product: Office Visio
     cvss: 9.8
-    epss: 0.00974
+    epss: 0.02245
     kev_status: "false"
   - id: CVE-2026-130098
     product: Office Visio
     cvss: 9.8
+    epss: 0.02245
     kev_status: "false"
   - id: CVE-2026-130134
     product: Office Visio
@@ -8466,11 +8477,12 @@ cves:
     kev_status: "false"
   - id: CVE-2026-131664
     product: Exchange Online
+    epss: 0.04164
     kev_status: "false"
   - id: CVE-2026-132566
     product: Windows
     cvss: 9.8
-    epss: 0.00996
+    epss: 0.02957
     kev_status: "false"
   - id: CVE-2026-132573
     product: Exchange Server
@@ -8539,6 +8551,7 @@ cves:
   - id: CVE-2026-122199
     product: Windows Routing and Remote Access Service
     cvss: 8.1
+    epss: 0.01637
     kev_status: "false"
   - id: CVE-2026-122201
     product: Hyper-V
@@ -8562,13 +8575,16 @@ cves:
   - id: CVE-2026-122206
     product: Windows DNS
     cvss: 8.1
+    epss: 0.01602
     kev_status: "false"
   - id: CVE-2026-122207
     product: Windows DNS
     cvss: 8.1
+    epss: 0.01355
     kev_status: "false"
   - id: CVE-2026-122208
     product: Remote Desktop
+    epss: 0.01964
     kev_status: "false"
   - id: CVE-2026-122209
     product: Hyper-V
@@ -8593,21 +8609,26 @@ cves:
     kev_status: "false"
   - id: CVE-2026-122217
     product: Hyper-V
+    epss: 0.01602
     kev_status: "false"
   - id: CVE-2026-122218
     product: Hyper-V
     kev_status: "false"
   - id: CVE-2026-122219
     product: Windows GDI+
+    epss: 0.01378
     kev_status: "false"
   - id: CVE-2026-122273
     product: Windows Remote Desktop
+    epss: 0.01378
     kev_status: "false"
   - id: CVE-2026-122275
     product: Windows Hyper-V
+    epss: 0.01408
     kev_status: "false"
   - id: CVE-2026-122277
     product: Windows Hyper-V
+    epss: 0.01602
     kev_status: "false"
   - id: CVE-2026-122278
     product: Hyper-V
@@ -8620,6 +8641,7 @@ cves:
   - id: CVE-2026-122283
     product: Windows DNS
     cvss: 8.1
+    epss: 0.0119
     kev_status: "false"
   - id: CVE-2026-122284
     product: Windows Update Stack
@@ -9412,10 +9434,12 @@ cves:
   - id: CVE-2026-124157
     product: Windows
     cvss: 8.8
+    epss: 0.01629
     kev_status: "false"
   - id: CVE-2026-124162
     product: Windows HTTP Protocol Stack
     cvss: 7.5
+    epss: 0.01461
     kev_status: "false"
   - id: CVE-2026-124169
     product: Windows Sensor Data Service
@@ -9506,6 +9530,7 @@ cves:
   - id: CVE-2026-125153
     product: Excel
     cvss: 7.5
+    epss: 0.01002
     kev_status: "false"
   - id: CVE-2026-125156
     product: Office Excel
@@ -10012,6 +10037,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-128254
     product: Internet Information Services
+    epss: 0.01056
     kev_status: "false"
   - id: CVE-2026-128256
     product: Windows
@@ -10812,14 +10838,17 @@ cves:
   - id: CVE-2026-132578
     product: Exchange Server
     cvss: 7.4
+    epss: 0.0115
     kev_status: "false"
   - id: CVE-2026-132584
     product: Skype for Business
     cvss: 8.1
+    epss: 0.01201
     kev_status: "false"
   - id: CVE-2026-132585
     product: Skype for Business
     cvss: 7.1
+    epss: 0.01005
     kev_status: "false"
   - id: CVE-2026-132586
     product: Skype for Business
@@ -10834,7 +10863,7 @@ cves:
   - id: CVE-2026-133277
     product: Skype for Business
     cvss: 7.5
-    epss: 0.0111
+    epss: 0.0221
     kev_status: "false"
   - id: CVE-2026-133279
     product: Skype for Business
@@ -10844,7 +10873,7 @@ cves:
   - id: CVE-2026-133280
     product: Skype for Business
     cvss: 7.2
-    epss: 0.01498
+    epss: 0.02979
     kev_status: "false"
   - id: CVE-2026-133289
     product: ASP.NET Core
@@ -10873,10 +10902,12 @@ cves:
   - id: CVE-2026-133373
     product: Office
     cvss: 8.8
+    epss: 0.01085
     kev_status: "false"
   - id: CVE-2026-133375
     product: Excel
     cvss: 8.8
+    epss: 0.01671
     kev_status: "false"
   - id: CVE-2026-133377
     product: SQL Server
@@ -10909,6 +10940,7 @@ cves:
   - id: CVE-2026-133384
     product: SQL Server
     cvss: 8.8
+    epss: 0.01606
     kev_status: "false"
   - id: CVE-2026-133386
     product: SQL Server
@@ -10938,6 +10970,7 @@ cves:
   - id: CVE-2026-134076
     product: SQL Server
     cvss: 8.8
+    epss: 0.01166
     kev_status: "false"
   - id: CVE-2026-134077
     product: SQL Server
@@ -11018,10 +11051,12 @@ cves:
   - id: CVE-2026-134110
     product: SQL Server
     cvss: 7.1
+    epss: 0.01039
     kev_status: "false"
   - id: CVE-2026-134113
     product: SQL Server
     cvss: 7.5
+    epss: 0.0132
     kev_status: "false"
   - id: CVE-2026-134114
     product: SQL Server
@@ -11041,7 +11076,7 @@ cves:
   - id: CVE-2026-134137
     product: SQL Server
     cvss: 7.5
-    epss: 0.012
+    epss: 0.02386
     kev_status: "false"
   - id: CVE-2026-134140
     product: SQL Server
@@ -11051,7 +11086,7 @@ cves:
   - id: CVE-2026-134143
     product: Dynamics 365
     cvss: 8.8
-    epss: 0.01693
+    epss: 0.03134
     kev_status: "false"
   - id: CVE-2026-134144
     product: Dynamics 365
@@ -11154,6 +11189,7 @@ cves:
   - id: CVE-2026-135344
     product: Office Excel
     cvss: 8.8
+    epss: 0.01286
     kev_status: "false"
   - id: CVE-2026-135347
     product: PowerShell
@@ -11290,6 +11326,7 @@ cves:
   - id: CVE-2026-137207
     product: Windows Distributed Transaction Coordinator
     cvss: 8.1
+    epss: 0.01342
     kev_status: "false"
   - id: CVE-2026-137210
     product: Quality Windows Audio/Video Experience
@@ -12190,6 +12227,7 @@ cves:
   - id: CVE-2026-137220
     product: Routing and Remote Access Service
     cvss: 5.9
+    epss: 0.01462
     kev_status: "false"
   - id: CVE-2026-139923
     product: Windows Kernel
@@ -12233,6 +12271,7 @@ cves:
   - id: CVE-2026-128158
     product: Office Excel
     cvss: 6.5
+    epss: 0.0173
     kev_status: "false"
   - id: CVE-2026-135334
     product: Office Excel
@@ -12267,6 +12306,7 @@ cves:
   - id: CVE-2026-135343
     product: Office Word
     cvss: 6.5
+    epss: 0.0173
     kev_status: "false"
   - id: CVE-2026-135346
     product: Windows Storport Miniport Driver
@@ -12298,10 +12338,12 @@ cves:
   - id: CVE-2026-137212
     product: Windows Storage Spaces Controller
     cvss: 4.4
+    epss: 0.01622
     kev_status: "false"
   - id: CVE-2026-137214
     product: Windows Work Folder Service
     cvss: 5.9
+    epss: 0.01257
     kev_status: "false"
   - id: CVE-2026-137215
     product: Windows
@@ -12985,6 +13027,7 @@ cves:
   - id: CVE-2026-128192
     product: Windows Search Component
     cvss: 6.5
+    epss: 0.01127
     kev_status: "false"
   - id: CVE-2026-128252
     product: Windows EAPHost Service
@@ -13112,14 +13155,17 @@ cves:
   - id: CVE-2026-130099
     product: Office Excel
     cvss: 6.5
+    epss: 0.01045
     kev_status: "false"
   - id: CVE-2026-130111
     product: Office Word
     cvss: 6.5
+    epss: 0.01045
     kev_status: "false"
   - id: CVE-2026-130114
     product: Office Word
     cvss: 6.5
+    epss: 0.01045
     kev_status: "false"
   - id: CVE-2026-130115
     product: Office
@@ -13139,6 +13185,7 @@ cves:
   - id: CVE-2026-130131
     product: Office Word
     cvss: 6.5
+    epss: 0.01045
     kev_status: "false"
   - id: CVE-2026-130132
     product: SharePoint
@@ -13190,10 +13237,12 @@ cves:
   - id: CVE-2026-130208
     product: Office Word
     cvss: 6.5
+    epss: 0.01044
     kev_status: "false"
   - id: CVE-2026-130211
     product: Office Excel
     cvss: 6.5
+    epss: 0.01045
     kev_status: "false"
   - id: CVE-2026-130212
     product: Office Access
@@ -13336,6 +13385,7 @@ cves:
   - id: CVE-2026-134084
     product: SQL Server
     cvss: 6.8
+    epss: 0.01179
     kev_status: "false"
   - id: CVE-2026-134085
     product: SQL Server
@@ -13378,6 +13428,7 @@ cves:
   - id: CVE-2026-134100
     product: SQL Server
     cvss: 8.8
+    epss: 0.01818
     kev_status: "false"
   - id: CVE-2026-134101
     product: SQL Server
@@ -13417,6 +13468,7 @@ cves:
   - id: CVE-2026-134119
     product: Azure SQL Database
     cvss: 6.5
+    epss: 0.01979
     kev_status: "false"
   - id: CVE-2026-134120
     product: Azure SQL Database
@@ -13800,6 +13852,7 @@ cves:
   - id: CVE-2026-124160
     product: Windows Mobile Device Management
     cvss: 5.5
+    epss: 0.01638
     kev_status: "false"
   - id: CVE-2026-124161
     product: Windows
@@ -13808,6 +13861,7 @@ cves:
   - id: CVE-2026-124167
     product: Windows
     cvss: 5.5
+    epss: 0.01638
     kev_status: "false"
   - id: CVE-2026-124180
     product: Windows
@@ -13845,6 +13899,7 @@ cves:
   - id: CVE-2026-132571
     product: Exchange Server
     cvss: 5.9
+    epss: 0.01223
     kev_status: "false"
   - id: CVE-2026-132576
     product: Exchange Server
@@ -13854,6 +13909,7 @@ cves:
   - id: CVE-2026-132583
     product: Skype for Business
     cvss: 6.5
+    epss: 0.01465
     kev_status: "false"
   - id: CVE-2026-133278
     product: Skype for Business
@@ -13975,7 +14031,7 @@ cves:
   - id: CVE-2026-125570
     product: OpenSSH for Windows
     cvss: 9.8
-    epss: 0.00996
+    epss: 0.02242
     kev_status: "false"
   - id: CVE-2026-128157
     product: Windows App Client for Windows Desktop
@@ -14114,10 +14170,12 @@ cves:
   - id: CVE-2026-124240
     product: SQL Server
     cvss: 8.8
+    epss: 0.01034
     kev_status: "false"
   - id: CVE-2026-134141
     product: SQL Server
     cvss: 6.5
+    epss: 0.01694
     kev_status: "false"
   - id: CVE-2026-122747
     product: Windows Installer
@@ -14332,6 +14390,7 @@ cves:
     epss: 0.00688
     kev_status: "false"
   - id: CVE-2026-122186
+    epss: 0.01029
     kev_status: "false"
   - id: CVE-2026-124115
     cvss: 8.6
@@ -14344,6 +14403,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-125457
     cvss: 8.1
+    epss: 0.01235
     kev_status: "false"
   - id: CVE-2026-139928
     cvss: 7.5

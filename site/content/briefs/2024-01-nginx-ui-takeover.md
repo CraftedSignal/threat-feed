@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2024-01-09-nginx-ui-takeover
 event_id: brief-2024-01-09-nginx-ui-takeover
-revision: 4
+revision: 5
 activity_at: "2026-11-20T03:11:01Z"
 revision_history:
   - revision: 2
@@ -35,6 +35,16 @@ revision_history:
   - revision: 4
     at: "2026-12-23T22:43:35Z"
     checksum: sha256:8d302910fdbffa74c8177d7479ec3b84c58a9d7912882b23295f85adbb166ded
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 5
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:17744e080bd7abf0ba9dca366e08218312dd47751c0fd7ce942ada085b06ecf1
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -184,7 +194,7 @@ cves:
     kev_status: "true"
   - id: CVE-2026-32202
     cvss: 4.3
-    epss: 0.68629
+    epss: 0.76973
     kev: true
     kev_status: "true"
   - id: CVE-2026-34621

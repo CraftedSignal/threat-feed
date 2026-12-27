@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-05-office-word-type-confusion
+event_id: brief-2026-05-office-word-type-confusion
+revision: 2
+activity_at: "2026-05-12T18:35:37Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:0e67e4fe0e0d74f285c24c1d7cdb62f0a65b7f70460161373c4332769084e173
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'CVE-2026-40364: Microsoft Office Word Type Confusion Vulnerability'
 slug: 2026-05-office-word-type-confusion
 description: Microsoft Office Word is vulnerable to CVE-2026-40364, a type confusion vulnerability that allows an unauthorized attacker to execute code locally.
@@ -8,6 +23,8 @@ types:
   - advisory
 severities:
   - high
+exploitation_evidence:
+  status: unknown
 tags:
   - cve-2026-40364
   - type confusion
@@ -28,12 +45,14 @@ mitre_ttps:
 cves:
   - id: CVE-2026-40364
     cvss: 8.4
+    epss: 0.05855
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-40364
   - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-40364
 rules:
   - title: Detect Suspicious Process Creation from Winword.exe
-    description: Detects CVE-2026-40364 exploitation - Suspicious child processes spawned by Winword.exe may indicate exploitation attempt.
+    description: Detects CVE-2026-40364 exploitation — Suspicious child processes spawned by Winword.exe may indicate exploitation attempt.
     platform: sigma
     severity: high
     tactics:
@@ -44,7 +63,7 @@ rules:
       - process_creation
       - windows
   - title: Detect Winword Opening Uncommon File Types
-    description: Detects CVE-2026-40364 exploitation - Winword opening unusual file types, potentially indicating an exploit attempt.
+    description: Detects CVE-2026-40364 exploitation — Winword opening unusual file types, potentially indicating an exploit attempt.
     platform: sigma
     severity: medium
     tactics:
@@ -56,6 +75,8 @@ rules:
       - windows
 rules_count: 2
 ---
+
+## Overview
 
 CVE-2026-40364 is a type confusion vulnerability in Microsoft Office Word that can lead to arbitrary code execution. An attacker could potentially exploit this vulnerability to execute code locally with the privileges of the current user. The vulnerability arises from improper handling of object types within Word, leading to memory corruption when processing specially crafted documents. While the specifics of exploitation are not detailed in the advisory, the high CVSS score and potential for local code execution make this a significant threat for systems running affected versions of Microsoft Office Word. Defenders should prioritize patching and consider implementing proactive detection measures to identify potential exploitation attempts.
 

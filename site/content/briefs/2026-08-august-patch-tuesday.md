@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-08-august-patch-tuesday
 event_id: brief-2026-08-august-patch-tuesday
-revision: 4
+revision: 5
 activity_at: "2026-12-21T21:31:28Z"
 revision_history:
   - revision: 2
@@ -31,6 +31,16 @@ revision_history:
   - revision: 4
     at: "2026-12-21T22:53:12Z"
     checksum: sha256:24cd75a59094f5d833921be7a2477335ac63469cb4106aa884840ae49fb921d8
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 5
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:57dc8e43edeb357ebc0a658906ab2cd7e6002b7b89a4298ee6337eb7f6e4c44f
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -118,7 +128,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-68820
     cvss: 7
-    epss: 0.06347
+    epss: 0.08567
     kev: true
     kev_status: "true"
   - id: CVE-2026-62832

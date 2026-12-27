@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-03-zyxel-gs1900-24e-oob-write
 event_id: brief-2026-11-03-zyxel-gs1900-24e-oob-write
-revision: 4
+revision: 5
 activity_at: "2026-11-05T08:54:12Z"
 revision_history:
   - revision: 2
@@ -54,6 +54,16 @@ revision_history:
       - updates
     source_urls:
       - https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html
+  - revision: 5
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:a2b78bc1d028e8df3206a881be6d1f13394fabe57b8f1573df2d66bac828d5fd
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Zyxel GS1900 Series: Unauthenticated Remote Command Execution (CVE-2026-107441)'
 slug: 2026-11-zyxel-gs1900-24e-oob-write
 description: Zyxel GS1900 series switches are vulnerable to unauthenticated remote code execution due to an out-of-bounds write in the web management interface that persists in previously patched firmware, facilitating credential theft and configuration harvesting by the Red Heron threat actor.
@@ -91,22 +101,25 @@ tags:
 vendors:
   - Zyxel
 products:
-  - GS1900-24E (through firmware 2.90(AAHK.2)C0)
-  - NWA110AX (<= 7.12)
-  - GS1900 series switches
   - APs
   - FWA7
-  - Security Routers
-  - GS1900-8 (2.90(AAHH.2)C0 and earlier)
-  - GS1900-8HP (2.90(AAHI.2)C0 and earlier)
+  - GS1900 series switches
   - GS1900-10HP (2.90(AAZI.2)C0 and earlier)
   - GS1900-16 (2.90(AAHJ.2)C0 and earlier)
   - GS1900-24 (2.90(AAHL.2)C0 and earlier)
   - GS1900-24E (2.90(AAHK.2)C0 and earlier)
+  - GS1900-24E (through firmware 2.90(AAHK.2)C0)
   - GS1900-24EP (2.90(ABTO.2)C0 and earlier)
   - GS1900-24HPv2 (2.90(ABTP.2)C0 and earlier)
   - GS1900-48 (2.90(AAHN.2)C0 and earlier)
   - GS1900-48HPv2 (2.90(ABTQ.2)C0 and earlier)
+  - GS1900-8 (2.90(AAHH.2)C0 and earlier)
+  - GS1900-8HP (2.90(AAHI.2)C0 and earlier)
+  - NWA110AX
+  - Security Routers
+product_versions:
+  - product: NWA110AX
+    range: <= 7.12
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -129,6 +142,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-107441
     cvss: 8.8
+    epss: 0.0103
     kev_status: "false"
   - id: CVE-2026-76955
     cvss: 8.8
@@ -205,6 +219,8 @@ updates:
     source_urls:
       - https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html
 ---
+
+## Overview
 
 Research by Binarly has identified that Zyxel GS1900 network switches remain vulnerable to unauthenticated remote command execution despite the application of previous security patches (Patch 2). The vulnerability, tracked as CVE-2026-107441, stems from an out-of-bounds write in the switch's web management interface. 
 

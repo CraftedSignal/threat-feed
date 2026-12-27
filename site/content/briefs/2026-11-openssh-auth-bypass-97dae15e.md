@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-05-openssh-auth-bypass-97dae15e
 event_id: brief-2026-11-05-openssh-auth-bypass-97dae15e
-revision: 6
+revision: 7
 activity_at: "2026-11-19T16:15:02Z"
 revision_history:
   - revision: 2
@@ -65,6 +65,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 7
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:79efd7f6b481a818ea1468218739017ac67fcf0cbcd700368931fa1cc55f1016
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'OpenSSH: Password authentication bypass (CVE-2026-123158)'
 slug: 2026-11-openssh-auth-bypass-97dae15e
 description: CVE-2026-123158 is an authentication bypass vulnerability in OpenSSH running on Linux systems using musl libc without PAM, potentially allowing unauthorized access via long password submissions.
@@ -123,6 +133,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-123158
     cvss: 8.1
+    epss: 0.91529
     kev: true
     kev_status: "true"
 references:

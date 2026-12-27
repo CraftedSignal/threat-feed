@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-04-apache-ofbiz
 event_id: brief-2026-11-04-apache-ofbiz
-revision: 4
+revision: 5
 activity_at: "2026-11-05T19:22:51Z"
 revision_history:
   - revision: 2
@@ -31,6 +31,16 @@ revision_history:
   - revision: 4
     at: "2026-12-21T22:53:12Z"
     checksum: sha256:1f6fb5839c73acf99e5be2015d543aa568e38eefb42042a6018ab61a50532c3d
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 5
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:c2afa503e0335026855c1ce0789a93ae702a77356cd3ddca2a1388f41080e6f8
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -85,7 +95,7 @@ cves:
   - id: CVE-2026-66903
     kev_status: "false"
   - id: CVE-2026-68524
-    epss: 0.03994
+    epss: 0.06664
     kev_status: "false"
   - id: CVE-2026-83542
     kev_status: unknown

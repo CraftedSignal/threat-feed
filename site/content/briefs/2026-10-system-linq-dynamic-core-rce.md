@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-10-24-system-linq-dynamic-core-rce
 event_id: brief-2026-10-24-system-linq-dynamic-core-rce
-revision: 1
+revision: 2
 activity_at: "2026-10-24T21:31:16Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:f12f7cbe5ffbb2f8850209acaf1ed6e9de143141f919bc0e0ddcb438949fde25
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'System.Linq.Dynamic.Core: Remote Code Execution (CVE-2023-32571)'
 slug: 2026-10-system-linq-dynamic-core-rce
 description: CVE-2023-32571 is a critical remote code execution vulnerability in System.Linq.Dynamic.Core affecting versions 1.0.7.10 through 1.2.25, triggered by the parsing of untrusted input in LINQ query methods.
@@ -23,8 +34,8 @@ qa_status:
   verdict: pass
   validation_status: Needs environment validation for application inventory
 cpes:
-  - cpe:2.3:a:zzzprojects:system.linq.dynamic.core:*:*:*:*:*:*:*:*
   - cpe:2.3:a:dynamic-linq:linq:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:zzzprojects:system.linq.dynamic.core:*:*:*:*:*:*:*:*
 vendors:
   - zzzprojects
 products:
@@ -49,7 +60,7 @@ mitre_ttps:
 cves:
   - id: CVE-2023-32571
     cvss: 9.8
-    epss: 0.34904
+    epss: 0.33542
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2023-32571
@@ -82,6 +93,8 @@ action_plan:
       addresses: CVE-2023-32571
       evidence: Affected versions are 1.0.7.10 to 1.2.25.
 ---
+
+## Overview
 
 CVE-2023-32571 is a remote code execution vulnerability in the System.Linq.Dynamic.Core library. The flaw exists in the way the library parses untrusted input within specific LINQ methods, including Where, Select, and OrderBy. Successful exploitation allows for arbitrary assembly loading or direct system command execution. A public proof-of-concept exploit is available, demonstrating both assembly injection and direct process spawning.
 

@@ -1,12 +1,22 @@
 ---
 brief_id: brief-2026-04-29-mini-shai-hulud
 event_id: brief-2026-04-29-mini-shai-hulud
-revision: 2
+revision: 3
 activity_at: "2026-04-29T16:26:00Z"
 revision_history:
   - revision: 2
     at: "2026-12-21T22:53:12Z"
     checksum: sha256:4d884784d5fe00aa9a17f6a11cd2c0a4f218d6849850dce957ab0b18b4fa7bc0
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 3
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:37fdb8a3a525b1d2012b8164c6f4a34cb09e51786c5ade34aebc9fa8e917e4ad
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -128,12 +138,12 @@ cves:
     kev_status: "false"
   - id: CVE-2026-32202
     cvss: 4.3
-    epss: 0.68629
+    epss: 0.76973
     kev: true
     kev_status: "true"
   - id: CVE-2026-3854
     cvss: 8.8
-    epss: 0.51563
+    epss: 0.80247
     kev_status: "false"
 references:
   - https://thehackernews.com/2026/04/sap-npm-packages-compromised-by-mini.html

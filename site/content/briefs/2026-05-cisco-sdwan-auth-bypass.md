@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-05-14-cisco-sdwan-auth-bypass
 event_id: brief-2026-05-14-cisco-sdwan-auth-bypass
-revision: 2
+revision: 3
 activity_at: "2026-11-19T22:16:42Z"
 revision_history:
   - revision: 2
@@ -20,6 +20,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:55118b1e917f43acfbb2892550fafbd97abb67c5f2b6658ee6872357bcb62e26
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Cisco Catalyst SD-WAN Controller Authentication Bypass Vulnerability
 slug: 2026-05-cisco-sdwan-auth-bypass
 description: A vulnerability in the peering authentication of Cisco Catalyst SD-WAN Controller and Manager (CVE-2026-20182) could allow a remote, unauthenticated attacker to bypass authentication and obtain administrative privileges by sending crafted requests.
@@ -79,12 +89,12 @@ mitre_ttps:
 cves:
   - id: CVE-2026-20182
     cvss: 10
-    epss: 0.88496
+    epss: 0.92337
     kev: true
     kev_status: "true"
   - id: CVE-2026-20127
     cvss: 10
-    epss: 0.57793
+    epss: 0.91947
     kev: true
     kev_status: "true"
 references:

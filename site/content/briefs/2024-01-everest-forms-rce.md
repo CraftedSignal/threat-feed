@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2024-01-26-everest-forms-rce
 event_id: brief-2024-01-26-everest-forms-rce
-revision: 1
+revision: 2
 activity_at: "2024-01-26T12:00:00Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:fa2c08397d6b658645be6f14ada89fbde9f0cbfaf3e8ff663b9b61ec2c90b7c3
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Everest Forms Pro Plugin Remote Code Execution via PHP Injection
 slug: 2024-01-everest-forms-rce
 description: The Everest Forms Pro plugin for WordPress is vulnerable to remote code execution (RCE) due to a PHP Code Injection vulnerability (CVE-2026-3300) allowing unauthenticated attackers to execute arbitrary PHP code by exploiting insufficient input sanitization in the 'Complex Calculation' feature, affecting versions up to 1.9.12.
@@ -34,7 +45,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-3300
     cvss: 9.8
-    epss: 0.39159
+    epss: 0.46468
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-3300
@@ -72,6 +83,8 @@ updates:
     source_urls:
       - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-ADAMSHAIKHMA-CVE-2026-3300&utm_source=rss&utm_medium=rss
 ---
+
+## Overview
 
 The Everest Forms Pro plugin, a popular WordPress form builder, contains a critical vulnerability (CVE-2026-3300) leading to Remote Code Execution (RCE). Present in versions up to and including 1.9.12, the vulnerability stems from inadequate input sanitization within the Calculation Addon's `process_filter()` function. Specifically, user-submitted form field values are directly concatenated into a PHP code string without proper escaping, which is then processed by the `eval()` function. The `sanitize_text_field()` function does not adequately neutralize single quotes or other characters crucial for preventing code injection. Successful exploitation grants unauthenticated attackers the ability to execute arbitrary PHP code on the server hosting the WordPress instance. This can lead to complete system compromise, data theft, and website defacement.
 

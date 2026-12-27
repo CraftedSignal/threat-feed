@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-29-langflow-rce
 event_id: brief-2026-10-29-langflow-rce
-revision: 7
+revision: 8
 activity_at: "2026-10-30T17:38:20Z"
 revision_history:
   - revision: 2
@@ -76,6 +76,16 @@ revision_history:
       - priority_score
       - priority_signals
     maintenance: true
+  - revision: 8
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:1adb12533c00b11273cb8710586b933da588cf7844f15f407ae9964a37256abd
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'IBM Langflow OSS: Arbitrary code execution via eval/exec (CVE-2026-107328)'
 slug: 2026-10-langflow-rce
 description: IBM Langflow OSS versions 1.0.0 through 1.12.4 are vulnerable to remote code execution due to improper neutralization of code in eval/exec functions by a remote authenticated attacker.
@@ -115,7 +125,7 @@ product_versions:
 cves:
   - id: CVE-2026-107328
     cvss: 9.9
-    epss: 0.03161
+    epss: 0.42475
     kev_status: "false"
   - id: CVE-2026-107327
     cvss: 9.9

@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-06-netapp-vulns
+event_id: brief-2026-06-netapp-vulns
+revision: 2
+activity_at: "2026-06-01T15:30:07Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:045a2cd347c816baf0cdff9d033fdb0d7e272b56272b884e8d672edaea282224
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Multiple Vulnerabilities in NetApp Products
 slug: 2026-06-netapp-vulns
 description: Multiple vulnerabilities in NetApp products, including CVE-2023-0482, CVE-2023-20863, CVE-2024-22257, CVE-2025-23367, CVE-2025-48976, CVE-2025-53816, and CVE-2025-53817, could lead to remote denial of service, data confidentiality breaches, and data integrity breaches.
@@ -8,26 +23,28 @@ types:
   - advisory
 severities:
   - high
+exploitation_evidence:
+  status: unknown
 cpes:
-  - cpe:2.3:a:redhat:resteasy:3.15.4:*:*:*:*:*:*:*
-  - cpe:2.3:a:redhat:resteasy:4.7.7:*:*:*:*:*:*:*
-  - cpe:2.3:a:redhat:resteasy:5.0.5:*:*:*:*:*:*:*
-  - cpe:2.3:a:redhat:resteasy:6.2.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:7-zip:7-zip:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:apache:commons_fileupload:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:apache:commons_fileupload:2.0.0:m1-rc1:*:*:*:*:*:*
+  - cpe:2.3:a:apache:commons_fileupload:2.0.0:m1:*:*:*:*:*:*
+  - cpe:2.3:a:apache:commons_fileupload:2.0.0:m2-rc1:*:*:*:*:*:*
+  - cpe:2.3:a:apache:commons_fileupload:2.0.0:m2:*:*:*:*:*:*
+  - cpe:2.3:a:apache:commons_fileupload:2.0.0:m3-rc1:*:*:*:*:*:*
+  - cpe:2.3:a:apache:commons_fileupload:2.0.0:m3:*:*:*:*:*:*
   - cpe:2.3:a:netapp:active_iq_unified_manager:-:*:*:*:*:linux:*:*
   - cpe:2.3:a:netapp:active_iq_unified_manager:-:*:*:*:*:vsphere:*:*
   - cpe:2.3:a:netapp:active_iq_unified_manager:-:*:*:*:*:windows:*:*
   - cpe:2.3:a:netapp:oncommand_workflow_automation:-:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:jboss_enterprise_application_platform:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:redhat:resteasy:3.15.4:*:*:*:*:*:*:*
+  - cpe:2.3:a:redhat:resteasy:4.7.7:*:*:*:*:*:*:*
+  - cpe:2.3:a:redhat:resteasy:5.0.5:*:*:*:*:*:*:*
+  - cpe:2.3:a:redhat:resteasy:6.2.2:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:wildfly:*:*:*:*:*:*:*:*
   - cpe:2.3:a:redhat:wildfly:28.0.0:beta1:*:*:*:*:*:*
-  - cpe:2.3:a:apache:commons_fileupload:*:*:*:*:*:*:*:*
-  - cpe:2.3:a:apache:commons_fileupload:2.0.0:m1:*:*:*:*:*:*
-  - cpe:2.3:a:apache:commons_fileupload:2.0.0:m1-rc1:*:*:*:*:*:*
-  - cpe:2.3:a:apache:commons_fileupload:2.0.0:m2:*:*:*:*:*:*
-  - cpe:2.3:a:apache:commons_fileupload:2.0.0:m2-rc1:*:*:*:*:*:*
-  - cpe:2.3:a:apache:commons_fileupload:2.0.0:m3:*:*:*:*:*:*
-  - cpe:2.3:a:apache:commons_fileupload:2.0.0:m3-rc1:*:*:*:*:*:*
-  - cpe:2.3:a:7-zip:7-zip:*:*:*:*:*:*:*:*
 tags:
   - vulnerability
   - netapp
@@ -35,10 +52,10 @@ tags:
   - data-breach
   - integrity
 vendors:
-  - NetApp
-  - VMware
   - Brocade
   - Microsoft
+  - NetApp
+  - VMware
 products:
   - Active IQ Unified Manager
   - Brocade SAN Navigator (SANnav)
@@ -49,18 +66,27 @@ cves:
   - id: CVE-2023-0482
     cvss: 5.5
     epss: 0.0005
+    kev_status: unknown
   - id: CVE-2025-23367
     cvss: 6.5
     epss: 0.00199
+    kev_status: unknown
   - id: CVE-2025-48976
     cvss: 7.5
-    epss: 0.01278
+    epss: 0.36559
+    kev_status: "false"
   - id: CVE-2025-53816
     cvss: 7.5
     epss: 0.00459
+    kev_status: unknown
   - id: CVE-2025-53817
     cvss: 7.5
     epss: 0.00368
+    kev_status: unknown
+  - id: CVE-2023-20863
+    kev_status: unknown
+  - id: CVE-2024-22257
+    kev_status: unknown
 references:
   - https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-0671/
   - https://security.netapp.com/advisory/NTAP-20230427-0001
@@ -100,6 +126,8 @@ rules:
       - webserver
 rules_count: 2
 ---
+
+## Overview
 
 On June 1, 2026, CERT-FR published an advisory regarding multiple vulnerabilities discovered in NetApp products. These vulnerabilities, detailed in NetApp security bulletins NTAP-20230427-0001, NTAP-20240419-0005, NTAP-20240524-0015, NTAP-20250829-0002, NTAP-20251107-0004, NTAP-20251128-0012, and NTAP-20260102-0015, can potentially lead to remote denial of service (DoS), data confidentiality breaches, and data integrity breaches. The affected products include Active IQ Unified Manager for Linux, Microsoft Windows, and VMware vSphere, Brocade SAN Navigator (SANnav), and ONTAP tools for VMware vSphere. Successful exploitation of these vulnerabilities could have significant implications for organizations relying on these NetApp products for data storage and management. Defenders should apply the appropriate patches.
 

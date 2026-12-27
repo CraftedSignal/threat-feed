@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-05-unifi-os-vulns
 event_id: brief-2026-05-unifi-os-vulns
-revision: 2
+revision: 3
 activity_at: "2026-11-19T22:16:42Z"
 revision_history:
   - revision: 2
@@ -20,6 +20,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:7cb91093369979ae9d275c57df5533159a5b9d19f67a78ce7b31ed55998fe8ba
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Multiple Critical Vulnerabilities in Ubiquiti UniFi OS
 slug: 2026-05-unifi-os-vulns
 description: Ubiquiti has addressed multiple critical vulnerabilities including CVE-2026-34908, CVE-2026-34909, CVE-2026-34910, and CVE-2026-33000 in UniFi OS, which could allow remote attackers to make unauthorized system changes, access sensitive files, disclose information, or execute arbitrary commands on vulnerable systems.
@@ -88,17 +98,17 @@ mitre_ttps:
 cves:
   - id: CVE-2026-34908
     cvss: 10
-    epss: 0.02452
+    epss: 0.88899
     kev: true
     kev_status: "true"
   - id: CVE-2026-34909
     cvss: 10
-    epss: 0.02269
+    epss: 0.8987
     kev: true
     kev_status: "true"
   - id: CVE-2026-34910
     cvss: 10
-    epss: 0.78555
+    epss: 0.90032
     kev: true
     kev_status: "true"
   - id: CVE-2026-50748

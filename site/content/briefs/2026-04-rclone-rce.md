@@ -1,12 +1,22 @@
 ---
 brief_id: brief-2026-04-25-rclone-rce
 event_id: brief-2026-04-25-rclone-rce
-revision: 2
+revision: 3
 activity_at: "2026-04-25T12:00:00Z"
 revision_history:
   - revision: 2
     at: "2026-12-21T22:53:12Z"
     checksum: sha256:96917a9941a77160ec7cf4251c6d21600a4531c68d56afdd55abbbb7bbb31aeb
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 3
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:26888a63fa57ec48d10654dd5b761fa74e16332880341f0abf29774e0ca81c14
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -44,7 +54,7 @@ mitre_ttps:
     technique_name: Exploitation of Remote Services
 cves:
   - id: CVE-2026-41176
-    epss: 0.33729
+    epss: 0.34732
     kev_status: "false"
   - id: CVE-2026-41179
     epss: 0.08585

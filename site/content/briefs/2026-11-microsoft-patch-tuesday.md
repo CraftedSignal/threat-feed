@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-10-microsoft-patch-tuesday
 event_id: brief-2026-11-10-microsoft-patch-tuesday
-revision: 5
+revision: 6
 activity_at: "2026-11-19T16:15:02Z"
 revision_history:
   - revision: 2
@@ -52,6 +52,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 6
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:2fa500995f345686b9e80c051eafbf3b06182e69205041eeb88f79aa50b3b577
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Microsoft: Critical vulnerabilities affecting multiple product lines (CVE-2026-124194)'
 slug: 2026-11-microsoft-patch-tuesday
 description: Multiple vulnerabilities, including one confirmed to be exploited in the wild (CVE-2026-124194), affect several Microsoft products and may allow for remote code execution.
@@ -124,7 +134,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-124194
     cvss: 6.5
-    epss: 0.0162
+    epss: 0.27802
     kev: true
     kev_status: "true"
 references:

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-11-react-rce
 event_id: brief-2026-11-11-react-rce
-revision: 3
+revision: 4
 activity_at: "2026-11-19T16:15:02Z"
 revision_history:
   - revision: 2
@@ -28,6 +28,16 @@ revision_history:
       - exploitation_evidence
       - lastmod
       - updates
+  - revision: 4
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:fa4d2b186bb157171c03037af2e54c1dc7650ff6050405a2065261b9a3360ad3
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'React: Unauthenticated Remote Code Execution in React Server Components (CVE-2026-126187)'
 slug: 2026-11-react-rce
 description: A critical remote code execution vulnerability in React Server Components packages allows unauthenticated attackers to execute code via crafted responses involving multiple typed arrays.
@@ -58,7 +68,7 @@ products:
   - react-server-dom-webpack
 cves:
   - id: CVE-2026-126187
-    epss: 0.01763
+    epss: 0.06554
     kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-xqc2-xf4c-x3h3

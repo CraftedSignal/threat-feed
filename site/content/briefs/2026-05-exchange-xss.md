@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-05-14-exchange-xss
 event_id: brief-2026-05-14-exchange-xss
-revision: 3
+revision: 4
 activity_at: "2026-11-19T22:16:42Z"
 revision_history:
   - revision: 2
@@ -24,6 +24,16 @@ revision_history:
   - revision: 3
     at: "2026-12-21T22:53:12Z"
     checksum: sha256:2ba3106306183cb744275bd352f576aaf7a4132607f7463e2cd2ff53d73ccd9a
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 4
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:4eacdb809c80d43e748649e8b015b3d4a3c3de440a03da466f9d7b514d288a0d
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -104,7 +114,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-42897
     cvss: 8.1
-    epss: 0.77892
+    epss: 0.8154
     kev: true
     kev_status: "true"
 references:

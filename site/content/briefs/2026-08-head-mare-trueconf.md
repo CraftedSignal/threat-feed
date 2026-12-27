@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-08-head-mare-trueconf
 event_id: brief-2026-08-head-mare-trueconf
-revision: 2
+revision: 3
 activity_at: "2026-11-19T18:13:06Z"
 revision_history:
   - revision: 2
@@ -18,6 +18,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:76d405d5ee1f5c4d514bc07cae37c1ae642bb06b6c1eb99636b920067c02503f
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Head Mare APT Exploiting TrueConf Server Vulnerabilities to Deploy PhantomCore and PhantomGraph
 slug: 2026-08-head-mare-trueconf
 description: The Head Mare APT group is exploiting a chain of vulnerabilities in TrueConf Server to achieve remote code execution as SYSTEM and distribute backdoored installer packages to victims.
@@ -74,10 +84,12 @@ mitre_ttps:
 cves:
   - id: CVE-2026-72529
     cvss: 9.8
+    epss: 0.20712
     kev: true
     kev_status: "true"
   - id: CVE-2026-72530
     cvss: 9
+    epss: 0.30989
     kev: true
     kev_status: "true"
 references:

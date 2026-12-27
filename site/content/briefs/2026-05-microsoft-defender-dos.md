@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-05-20-microsoft-defender-dos
 event_id: brief-2026-05-20-microsoft-defender-dos
-revision: 2
+revision: 3
 activity_at: "2026-11-19T22:16:42Z"
 revision_history:
   - revision: 2
@@ -19,6 +19,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:dcd64cf8e8389a2e3ecdbed5814e505662dd20af6a8b0866f279bc10774f485d
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Microsoft Defender Denial of Service Vulnerability (CVE-2026-45498)
 slug: 2026-05-microsoft-defender-dos
 description: CVE-2026-45498 is a denial-of-service vulnerability in Microsoft Defender that could disrupt endpoint protection capabilities, requiring timely mitigation per vendor instructions.
@@ -53,6 +63,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-45498
     cvss: 4
+    epss: 0.11121
     kev: true
     kev_status: "true"
 references:

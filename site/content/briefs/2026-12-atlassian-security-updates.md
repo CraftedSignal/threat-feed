@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-12-atlassian-security-updates
 event_id: brief-2026-12-atlassian-security-updates
-revision: 1
+revision: 2
 activity_at: "2026-12-16T05:47:05Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:214f96795a151950dec9ca9e09fe15a9f2bbc557119b55c02b102139aa72a8de
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Atlassian Security Updates - December 2026
 slug: 2026-12-atlassian-security-updates
 description: Roundup of Atlassian security advisories published in December 2026.
@@ -22,7 +33,8 @@ vendors:
 cves:
   - id: CVE-2026-152979
     product: mcp-atlassian (>= 0.22.0, < 0.23.1)
-    kev_status: unknown
+    epss: 0.01006
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-152979
 updates:

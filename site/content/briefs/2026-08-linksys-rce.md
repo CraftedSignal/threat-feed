@@ -1,12 +1,22 @@
 ---
 brief_id: brief-2026-08-linksys-rce
 event_id: brief-2026-08-linksys-rce
-revision: 2
+revision: 3
 activity_at: "2026-08-31T13:03:33Z"
 revision_history:
   - revision: 2
     at: "2026-12-23T05:46:43Z"
     checksum: sha256:d2894727ea8128dee98e10982ee9f49dc35fb01eb691d14cf396e79e5e06e4e2
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 3
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:fac4658ea333f65acc984df1a14e20520291de064bc5f56b36236f3e1344d4b7
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -63,7 +73,7 @@ mitre_ttps:
 cves:
   - id: CVE-2025-60689
     cvss: 5.4
-    epss: 0.19721
+    epss: 0.21847
     kev_status: "false"
 references:
   - https://www.exploit-db.com/exploits/52660

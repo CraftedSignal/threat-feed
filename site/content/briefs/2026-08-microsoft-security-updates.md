@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-08-microsoft-security-updates
 event_id: brief-2026-08-microsoft-security-updates
-revision: 4
+revision: 5
 activity_at: "2026-12-21T21:31:28Z"
 revision_history:
   - revision: 2
@@ -31,6 +31,16 @@ revision_history:
   - revision: 4
     at: "2026-12-21T22:53:12Z"
     checksum: sha256:5f5dd728908415bce3af81a0fa6ac4de6a8bb225e83f8bb231c7a45121e8a1c1
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 5
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:9bea1d25f54262c62434513194af31485a48a471725e98d2201c8788ddf04ed1
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -192,7 +202,7 @@ cves:
     kev_status: unknown
   - id: CVE-2026-68820
     cvss: 7
-    epss: 0.06347
+    epss: 0.08567
     kev: true
     kev_status: "true"
   - id: CVE-2026-65783

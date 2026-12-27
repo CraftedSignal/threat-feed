@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-07-rejetto-hfs-session-key
 event_id: brief-2026-07-rejetto-hfs-session-key
-revision: 2
+revision: 3
 activity_at: "2026-12-01T09:20:51Z"
 revision_history:
   - revision: 2
@@ -27,6 +27,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cve.org/CVERecord?id=CVE-2026-61500
+  - revision: 3
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:6db6a2c3472e37baf9df64fbfa3c376efefe113f30b75823ca0ca7df76ba67ef
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Rejetto HTTP File Server (HFS) session-cookie key recovery remote code execution (CVE-2026-61500)
 slug: 2026-07-rejetto-hfs-session-key
 description: Rejetto HFS versions 3.0.0 through 3.2.0 are vulnerable to session-cookie forgery via a weak pseudo-random number generator, allowing unauthenticated remote attackers to gain administrative access and execute arbitrary code.
@@ -100,7 +110,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-61500
     cvss: 9.8
-    epss: 0.00987
+    epss: 0.64275
     kev: true
     kev_status: "true"
 references:

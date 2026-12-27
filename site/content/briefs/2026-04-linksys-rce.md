@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-04-26-linksys-rce
+event_id: brief-2026-04-26-linksys-rce
+revision: 2
+activity_at: "2026-04-26T12:00:00Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:d919c1f1169c848756f777286ce294d3e7bf6d578e73fcb179e2db10d84f8cb5
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Linksys MR9600 Command Injection Vulnerability (CVE-2026-6992)
 slug: 2026-04-linksys-rce
 description: CVE-2026-6992 is a command injection vulnerability in the Linksys MR9600 router that allows remote attackers to execute arbitrary OS commands by manipulating the 'pin' argument in the BTRequestGetSmartConnectStatus function.
@@ -8,6 +23,8 @@ types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
 tags:
   - cve-2026-6992
   - command-injection
@@ -16,7 +33,10 @@ tags:
 vendors:
   - Linksys
 products:
-  - MR9600 (2.0.6.206937)
+  - MR9600
+product_versions:
+  - product: MR9600
+    range: 2.0.6.206937
 mitre_ttps:
   - tactic_id: TA0002
     tactic_name: Execution
@@ -29,6 +49,8 @@ mitre_ttps:
 cves:
   - id: CVE-2026-6992
     cvss: 7.2
+    epss: 0.10358
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-6992
   - https://github.com/utmost3/cve/issues/2
@@ -60,6 +82,8 @@ rules:
       - linux
 rules_count: 2
 ---
+
+## Overview
 
 A command injection vulnerability, CVE-2026-6992, affects the Linksys MR9600 router, specifically version 2.0.6.206937. The vulnerability resides in the JNAP Action Handler component within the `/etc/init.d/run_central2.sh` script. Attackers can remotely exploit this flaw by manipulating the `pin` argument passed to the `BTRequestGetSmartConnectStatus` function. This allows for the execution of arbitrary operating system commands on the affected device. A public exploit is available, increasing the risk of exploitation. The vendor was notified but did not respond.
 

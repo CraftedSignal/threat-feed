@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-06-craft-cms-sqli
 event_id: brief-2026-11-06-craft-cms-sqli
-revision: 4
+revision: 5
 activity_at: "2026-11-07T02:48:39Z"
 revision_history:
   - revision: 2
@@ -39,6 +39,16 @@ revision_history:
       - updates
     source_urls:
       - https://pwn.watch/i/craft-cms-sqli-priv-esc-nov-2026
+  - revision: 5
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:1fba2b9120c53e3f991d52effdfad4fc76b48a48d6e48ab97d059c943f4d38b5
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Craft CMS: Unauthenticated SQL injection (CVE-2026-123488)'
 slug: 2026-11-craft-cms-sqli
 description: Craft CMS versions 4.0.0 through 4.18.8 and 5.0.0 through 5.11.1 contain an unauthenticated SQL injection vulnerability via the element search endpoint that enables remote attackers to perform unauthorized database operations and escalate privileges.
@@ -72,13 +82,19 @@ tags:
 vendors:
   - Craft CMS
 products:
-  - Craft CMS (4.0.0 through 4.18.8)
-  - Craft CMS (5.0.0 through 5.11.1)
-  - Craft CMS (< 4.18.9)
-  - Craft CMS (< 5.11.2)
+  - Craft CMS
+  - Craft CMS (4.0.0 <= 4.18.8, 5.0.0 <= 5.11.1, 5.8.17 <= 5.11.1)
   - Craft CMS (4.0.0 – 4.18.8)
   - Craft CMS (5.0.0 – 5.11.1)
-  - Craft CMS (4.0.0 <= 4.18.8, 5.0.0 <= 5.11.1, 5.8.17 <= 5.11.1)
+product_versions:
+  - product: Craft CMS
+    range: 4.0.0 through 4.18.8
+  - product: Craft CMS
+    range: 5.0.0 through 5.11.1
+  - product: Craft CMS
+    range: < 4.18.9
+  - product: Craft CMS
+    range: < 5.11.2
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -89,6 +105,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-123488
     cvss: 9.8
+    epss: 0.03549
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-123488
@@ -146,6 +163,8 @@ updates:
     source_urls:
       - https://pwn.watch/i/craft-cms-sqli-priv-esc-nov-2026
 ---
+
+## Overview
 
 Craft CMS versions 4.0.0 through 4.18.8 and 5.0.0 through 5.11.1 are vulnerable to an unauthenticated SQL injection flaw in the element search endpoint. The vulnerability exists due to improper sanitization of the 'attribute' parameter in combination with emulated PDO prepares, which permits stacked SQL queries.
 

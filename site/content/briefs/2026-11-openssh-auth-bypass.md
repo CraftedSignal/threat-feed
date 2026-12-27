@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-05-openssh-auth-bypass
 event_id: brief-2026-11-05-openssh-auth-bypass
-revision: 8
+revision: 9
 activity_at: "2026-11-19T16:15:02Z"
 revision_history:
   - revision: 2
@@ -105,6 +105,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 9
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:fb216e53a562a608e9a12f53b9af93c35fd52d56c3ef7f7fadf8af02d430aefb
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'OpenSSH: Authentication bypass on Alpine Linux'
 slug: 2026-11-openssh-auth-bypass
 description: An authentication bypass vulnerability in OpenSSH on Alpine Linux allows remote attackers to log in to passwordless accounts by providing a 257-1,024 byte password when password authentication is enabled.
@@ -183,7 +193,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-123158
     cvss: 8.1
-    epss: 0.01014
+    epss: 0.91529
     kev: true
     kev_status: "true"
 references:

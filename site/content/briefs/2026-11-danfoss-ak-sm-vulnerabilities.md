@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-19-danfoss-ak-sm-vulnerabilities
 event_id: brief-2026-11-19-danfoss-ak-sm-vulnerabilities
-revision: 2
+revision: 3
 activity_at: "2026-11-25T23:01:46Z"
 revision_history:
   - revision: 2
@@ -21,6 +21,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cve.org/CVERecord?id=CVE-2025-41450
+  - revision: 3
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:136bfb998c50859ebf67ce0c8daa74fe9f53fe143e22dd3da1c3d6bc56b6096a
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Multiple Vulnerabilities in Danfoss AK-SM 8xxA Series
 slug: 2026-11-danfoss-ak-sm-vulnerabilities
 description: Danfoss AK-SM 8xxA Series controllers are impacted by authentication, command injection, and denial of service vulnerabilities, with patches available to address these issues.
@@ -69,11 +79,11 @@ cve_verification:
 cves:
   - id: CVE-2025-41450
     cvss: 8.2
-    epss: 0.00513
+    epss: 0.0554
     kev: true
     kev_status: "true"
   - id: CVE-2025-41451
-    epss: 0.01521
+    epss: 0.07324
     kev_status: "false"
   - id: CVE-2025-41452
     epss: 0.00528

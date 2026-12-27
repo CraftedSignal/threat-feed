@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-02-barracuda-advisory
 event_id: brief-2026-11-02-barracuda-advisory
-revision: 4
+revision: 5
 activity_at: "2026-11-19T16:15:02Z"
 revision_history:
   - revision: 2
@@ -46,6 +46,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 5
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:0792109c973bd76f48c1e3d45b52f8110d84f454318eea65ba56af0741f8f2c8
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Barracuda Networks: Pre-authentication Authorization Bypass and Command Injection'
 slug: 2026-11-barracuda-advisory
 description: Multiple Barracuda appliance products are affected by pre-authentication authorization bypass and command injection vulnerabilities that may allow unauthenticated remote attackers to execute arbitrary commands.
@@ -116,11 +126,11 @@ mitre_ttps:
     confidence_band: high
 cves:
   - id: CVE-2026-116606
-    epss: 0.00728
+    epss: 0.73397
     kev: true
     kev_status: "true"
   - id: CVE-2026-111560
-    epss: 0.00471
+    epss: 0.66465
     kev: true
     kev_status: "true"
 references:

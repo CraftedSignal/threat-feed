@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-04-11-litellm-rce
 event_id: brief-2026-04-11-litellm-rce
-revision: 4
+revision: 5
 activity_at: "2026-11-21T18:58:09Z"
 revision_history:
   - revision: 2
@@ -43,6 +43,16 @@ revision_history:
       - cves
       - lastmod
       - updates
+  - revision: 5
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:90ceb19f7079f2859442aa57a353ba1647426d08a67d9b607a112c98aa983445
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: LiteLLM Remote Code Execution via Bytecode Rewriting (CVE-2026-40217)
 slug: 2026-04-litellm-rce
 description: LiteLLM 1.81.8 through versions before 1.83.10 contain a sandbox escape at /guardrails/test_custom_code that allows proxy-admin users to execute code in the proxy process.
@@ -84,7 +94,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-40217
     cvss: 8.8
-    epss: 0.00277
+    epss: 0.96992
     kev: true
     kev_status: "true"
 references:

@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-05-dolibarr-rce
+event_id: brief-2026-05-dolibarr-rce
+revision: 2
+activity_at: "2026-05-26T13:55:52Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:dd0665d6b1c970043292547706e95848e7c8a5e94a905be72bdf3055bf0c4370
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Dolibarr ERP CRM 7.0.3 Remote Code Execution via install/step1.php
 slug: 2026-05-dolibarr-rce
 description: Dolibarr ERP CRM 7.0.3 is vulnerable to remote code evaluation, allowing unauthenticated attackers to execute arbitrary code by injecting PHP code through the db_name parameter, leading to arbitrary command execution.
@@ -8,6 +23,8 @@ types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
 tags:
   - cve-2018-25357
   - rce
@@ -29,7 +46,8 @@ mitre_ttps:
 cves:
   - id: CVE-2018-25357
     cvss: 9.8
-    epss: 0.00156
+    epss: 0.05961
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2018-25357
   - https://dolibarr.org
@@ -37,8 +55,8 @@ references:
   - https://www.exploit-db.com/exploits/44964
   - https://www.vulncheck.com/advisories/dolibarr-erp-crm-remote-code-evaluation-via-install-step1-php
 rules:
-  - title: Detects CVE-2018-25357 Exploitation - Dolibarr ERP CRM Remote Code Execution via install/step1.php
-    description: Detects CVE-2018-25357 exploitation - HTTP POST to /install/step1.php with PHP code injection attempt in the db_name parameter
+  - title: Detects CVE-2018-25357 Exploitation — Dolibarr ERP CRM Remote Code Execution via install/step1.php
+    description: Detects CVE-2018-25357 exploitation — HTTP POST to /install/step1.php with PHP code injection attempt in the db_name parameter
     platform: sigma
     severity: critical
     tactics:
@@ -47,8 +65,8 @@ rules:
       - T1190
     data_sources:
       - webserver
-  - title: Detects CVE-2018-25357 Exploitation - Dolibarr ERP CRM Command Execution via check.php
-    description: Detects CVE-2018-25357 exploitation - HTTP GET request to /check.php with a cmd parameter indicating command injection attempt after successful RCE via install
+  - title: Detects CVE-2018-25357 Exploitation — Dolibarr ERP CRM Command Execution via check.php
+    description: Detects CVE-2018-25357 exploitation — HTTP GET request to /check.php with a cmd parameter indicating command injection attempt after successful RCE via install
     platform: sigma
     severity: high
     tactics:
@@ -59,6 +77,8 @@ rules:
       - webserver
 rules_count: 2
 ---
+
+## Overview
 
 Dolibarr ERP CRM 7.0.3 is susceptible to a remote code evaluation vulnerability that permits unauthenticated attackers to execute arbitrary code. The vulnerability is located in the install/step1.php file and can be exploited by injecting PHP code into the db_name parameter via a POST request. This allows attackers to bypass authentication and execute arbitrary PHP code on the server, potentially leading to complete system compromise. This vulnerability was reported in May 2026 but relates to software version 7.0.3. Successful exploitation grants the attacker the ability to execute system commands, read sensitive data, and modify application configurations.
 

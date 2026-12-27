@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-12-17-cisco-firewall-vulns
 event_id: brief-2026-12-17-cisco-firewall-vulns
-revision: 1
+revision: 2
 activity_at: "2026-12-17T14:43:18Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:b5cc40d7aff3b182e0a6d33042d1ba4579604047e63ab83c03d9edd547c68386
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Cisco Secure Firewall ASA and FTD: Multiple Vulnerabilities'
 slug: 2026-12-cisco-firewall-vulns
 description: Multiple vulnerabilities in Cisco Secure Firewall ASA and FTD software allow remote attackers to cause a denial of service or bypass security policy.
@@ -27,7 +38,7 @@ products:
 cves:
   - id: CVE-2026-131525
     cvss: 7.4
-    epss: 0.01119
+    epss: 0.02463
     kev_status: "false"
   - id: CVE-2026-131526
     cvss: 6.8

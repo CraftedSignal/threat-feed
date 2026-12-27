@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-06-nginx-gateway-fabric-cve-2026-50107
+event_id: brief-2026-06-nginx-gateway-fabric-cve-2026-50107
+revision: 2
+activity_at: "2026-06-17T20:39:52Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:6da3df163046c773f1b8c6f3220a761ce7b5721a5cffac11b455f703e77cf524
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'CVE-2026-50107: NGINX Gateway Fabric Configuration Injection Vulnerability'
 slug: 2026-06-nginx-gateway-fabric-config-injection
 description: An injection vulnerability, CVE-2026-50107, exists in the NGINX configuration generator component of NGINX Gateway Fabric when configured with NGINX Plus or NGINX Open Source as the data plane, allowing authenticated attackers with CRD modification permissions to inject arbitrary NGINX configuration directives via unsanitized user-supplied string values in the access log format setting, leading to control plane compromise and potential defense evasion or system impact.
@@ -9,8 +24,29 @@ types:
   - advisory
 severities:
   - high
+exploitation_evidence:
+  status: unknown
 cpes:
+  - cpe:2.3:a:f5:dos:4.9.0:*:*:*:*:nginx:*:*
+  - cpe:2.3:a:f5:nginx_app_protect_dos:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:f5:nginx_app_protect_waf:*:*:*:*:*:*:*:*
   - cpe:2.3:a:f5:nginx_gateway_fabric:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:f5:nginx_ingress_controller:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:f5:nginx_ingress_controller:4.0.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:f5:nginx_ingress_controller:4.0.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:f5:nginx_instance_manager:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:f5:nginx_open_source:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:f5:nginx_open_source:1.31.0:*:*:*:*:*:*:*
+  - cpe:2.3:a:f5:nginx_open_source:1.31.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:f5:nginx_plus:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:f5:nginx_plus:r30:-:*:*:*:*:*:*
+  - cpe:2.3:a:f5:nginx_plus:r30:p1:*:*:*:*:*:*
+  - cpe:2.3:a:f5:nginx_plus:r30:p2:*:*:*:*:*:*
+  - cpe:2.3:a:f5:nginx_plus:r31:-:*:*:*:*:*:*
+  - cpe:2.3:a:f5:nginx_plus:r31:p1:*:*:*:*:*:*
+  - cpe:2.3:a:f5:nginx_plus:r31:p2:*:*:*:*:*:*
+  - cpe:2.3:a:f5:nginx_plus:r31:p3:*:*:*:*:*:*
+  - cpe:2.3:a:f5:nginx_plus:r32:-:*:*:*:*:*:*
   - cpe:2.3:a:f5:nginx_plus:r33:*:*:*:*:*:*:*
   - cpe:2.3:a:f5:nginx_plus:r33:p1:*:*:*:*:*:*
   - cpe:2.3:a:f5:nginx_plus:r33:p2:*:*:*:*:*:*
@@ -22,26 +58,7 @@ cpes:
   - cpe:2.3:a:f5:nginx_plus:r36:*:*:*:*:*:*:*
   - cpe:2.3:a:f5:nginx_plus:r36:p1:*:*:*:*:*:*
   - cpe:2.3:a:f5:nginx_plus:r36:p2:*:*:*:*:*:*
-  - cpe:2.3:a:f5:nginx_open_source:*:*:*:*:*:*:*:*
-  - cpe:2.3:a:f5:dos:4.9.0:*:*:*:*:nginx:*:*
-  - cpe:2.3:a:f5:nginx_app_protect_dos:*:*:*:*:*:*:*:*
-  - cpe:2.3:a:f5:nginx_app_protect_waf:*:*:*:*:*:*:*:*
-  - cpe:2.3:a:f5:nginx_ingress_controller:*:*:*:*:*:*:*:*
-  - cpe:2.3:a:f5:nginx_ingress_controller:4.0.0:*:*:*:*:*:*:*
-  - cpe:2.3:a:f5:nginx_ingress_controller:4.0.1:*:*:*:*:*:*:*
-  - cpe:2.3:a:f5:nginx_instance_manager:*:*:*:*:*:*:*:*
-  - cpe:2.3:a:f5:nginx_open_source:1.31.1:*:*:*:*:*:*:*
-  - cpe:2.3:a:f5:nginx_plus:*:*:*:*:*:*:*:*
   - cpe:2.3:a:f5:nginx_plus:r3:*:*:*:*:*:*:*
-  - cpe:2.3:a:f5:nginx_plus:r30:-:*:*:*:*:*:*
-  - cpe:2.3:a:f5:nginx_plus:r30:p1:*:*:*:*:*:*
-  - cpe:2.3:a:f5:nginx_plus:r30:p2:*:*:*:*:*:*
-  - cpe:2.3:a:f5:nginx_plus:r31:-:*:*:*:*:*:*
-  - cpe:2.3:a:f5:nginx_plus:r31:p1:*:*:*:*:*:*
-  - cpe:2.3:a:f5:nginx_plus:r31:p2:*:*:*:*:*:*
-  - cpe:2.3:a:f5:nginx_plus:r31:p3:*:*:*:*:*:*
-  - cpe:2.3:a:f5:nginx_plus:r32:-:*:*:*:*:*:*
-  - cpe:2.3:a:f5:nginx_open_source:1.31.0:*:*:*:*:*:*:*
 has_poc: true
 poc_references:
   - https://sploitus.com/exploit?id=B132E072-36D8-5390-949D-A06FA9ADC7B5&utm_source=rss&utm_medium=rss
@@ -54,22 +71,25 @@ tags:
   - web-vulnerability
   - cve
 vendors:
-  - NGINX
-  - F5
-  - NGINX, Inc.
   - Alibaba
+  - F5
+  - NGINX
+  - NGINX, Inc.
 products:
-  - NGINX Plus
-  - NGINX Open Source
-  - NGINX Gateway Fabric
-  - nginx < 1.31.2
-  - XQUIC (<= v1.9.4)
-  - Tengine
   - F5 Nginx_Plus
+  - nginx < 1.31.2
+  - NGINX Gateway Fabric
+  - NGINX Open Source
   - NGINX Open Source < 1.28.3
   - NGINX Open Source < 1.29.7
   - NGINX Open Source < 1.30.4
   - NGINX Open Source < 1.31.3
+  - NGINX Plus
+  - Tengine
+  - XQUIC
+product_versions:
+  - product: XQUIC
+    range: <= v1.9.4
 affected_os:
   - Linux
 mitre_ttps:
@@ -81,18 +101,27 @@ cves:
   - id: CVE-2026-11311
     cvss: 8.1
     epss: 0.00567
+    kev_status: unknown
   - id: CVE-2026-28755
     cvss: 5.4
     epss: 0.00133
+    kev_status: unknown
   - id: CVE-2026-42055
     cvss: 8.1
-    epss: 0.04044
+    epss: 0.05448
+    kev_status: "false"
   - id: CVE-2026-42926
     cvss: 5.8
     epss: 0.00339
+    kev_status: unknown
   - id: CVE-2026-9256
     cvss: 8.1
-    epss: 0.09884
+    epss: 0.11041
+    kev_status: "false"
+  - id: CVE-2026-50107
+    kev_status: unknown
+  - id: CVE-2026-42533
+    kev_status: unknown
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-50107
   - https://www.securityweek.com/f5-patches-critical-high-severity-nginx-vulnerabilities/
@@ -159,6 +188,8 @@ updates:
     source_urls:
       - https://sploitus.com/exploit?id=55A2FAF2-9583-513B-A7DC-8A6DC7AAB473&utm_source=rss&utm_medium=rss
 ---
+
+## Overview
 
 A critical injection vulnerability, identified as CVE-2026-50107, affects NGINX Gateway Fabric when utilizing NGINX Plus or NGINX Open Source as its data plane. This flaw resides within the NGINX configuration generator component, where user-supplied string values provided in the `access log format` setting of `NginxProxy` Custom Resource Definitions (CRDs) are directly rendered into NGINX configuration templates without proper sanitization or escaping. An authenticated attacker, possessing the necessary permissions to create or modify these CRDs, can exploit this vulnerability to craft malicious values, effectively injecting arbitrary NGINX configuration directives. This is fundamentally a control plane issue, meaning the direct trigger occurs at the management layer, enabling unauthorized changes to the NGINX data plane's behavior without direct data plane exposure during the exploitation itself.
 

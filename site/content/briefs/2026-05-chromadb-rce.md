@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-05-chromadb-rce
+event_id: brief-2026-05-chromadb-rce
+revision: 2
+activity_at: "2026-05-19T12:55:45Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:f20061011d1e94aa1c172c6cbe3f39c0372d02f4426034ea98df942fa3f31d33
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Unpatched ChromaDB Vulnerability CVE-2026-45829 Allows Remote Code Execution
 slug: 2026-05-chromadb-rce
 description: An unpatched pre-authentication remote code execution (RCE) vulnerability, tracked as CVE-2026-45829 and referred to as ChromaToast, in ChromaDB versions 1.0.0 and later allows remote, unauthenticated attackers to execute arbitrary code and leak sensitive information, potentially leading to a server takeover.
@@ -8,6 +23,8 @@ types:
   - threat
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
 tags:
   - chromadb
   - rce
@@ -25,12 +42,14 @@ mitre_ttps:
     technique_name: Exploit Public-Facing Application
 cves:
   - id: CVE-2026-45829
+    epss: 0.21939
+    kev_status: "false"
 references:
   - https://www.securityweek.com/unpatched-chromadb-vulnerability-can-lead-to-server-takeover/
   - CVE-2026-45829
 rules:
   - title: Detect CVE-2026-45829 Exploitation Attempt - Suspicious HuggingFace Model Download
-    description: Detects CVE-2026-45829 exploitation attempt - Monitors network connections for ChromaDB servers downloading models from HuggingFace before authentication.
+    description: Detects CVE-2026-45829 exploitation attempt — Monitors network connections for ChromaDB servers downloading models from HuggingFace before authentication.
     platform: sigma
     severity: high
     tactics:
@@ -41,7 +60,7 @@ rules:
       - network_connection
       - windows
   - title: Detect CVE-2026-45829 Exploitation Attempt - Pre-Authentication Connection to HuggingFace
-    description: Detects CVE-2026-45829 exploitation attempt - Identifies ChromaDB processes initiating network connections to HuggingFace infrastructure before user authentication events.
+    description: Detects CVE-2026-45829 exploitation attempt — Identifies ChromaDB processes initiating network connections to HuggingFace infrastructure before user authentication events.
     platform: sigma
     severity: high
     tactics:
@@ -53,6 +72,8 @@ rules:
       - linux
 rules_count: 2
 ---
+
+## Overview
 
 A critical unpatched vulnerability, CVE-2026-45829 (ChromaToast), exists in ChromaDB, an open-source vector database used in AI applications. This pre-authentication remote code execution (RCE) flaw affects versions 1.0.0 and later. The vulnerability stems from the server's trust in client-supplied model identifiers without proper authentication. An attacker can exploit this by providing a malicious HuggingFace model, which the server executes before conducting authentication checks. This allows the attacker to gain full control of the server process and access sensitive information, including API keys, environment variables, mounted secrets, and all files on the disk. Approximately 73% of internet-accessible ChromaDB deployments are estimated to be affected, with high-profile organizations like Mintlify, Factory AI, and Weights & Biases potentially at risk. This flaw was reported as early as November 2025, but remains unpatched as of ChromaDB version 1.5.8.
 

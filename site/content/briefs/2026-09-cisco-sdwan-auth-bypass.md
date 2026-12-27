@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-09-cisco-sdwan-auth-bypass
 event_id: brief-2026-09-cisco-sdwan-auth-bypass
-revision: 2
+revision: 3
 activity_at: "2026-11-19T16:15:02Z"
 revision_history:
   - revision: 2
@@ -20,6 +20,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:454718da85ff0988995a87526f7f00ea25437c983da91c1102a4f96ee64445d6
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Active Exploitation of Cisco Catalyst SD-WAN Manager Authentication Bypass (CVE-2026-76504)
 slug: 2026-09-cisco-sdwan-auth-bypass
 description: Attackers are actively exploiting an unauthenticated API authentication bypass vulnerability (CVE-2026-76504) in Cisco Catalyst SD-WAN Manager to gain administrative control via URL-encoded HTTP requests.
@@ -68,17 +78,17 @@ product_versions:
 cves:
   - id: CVE-2026-76504
     cvss: 9.8
-    epss: 0.01096
+    epss: 0.63987
     kev: true
     kev_status: "true"
   - id: CVE-2026-20127
     cvss: 10
-    epss: 0.88476
+    epss: 0.91947
     kev: true
     kev_status: "true"
   - id: CVE-2026-20182
     cvss: 10
-    epss: 0.91522
+    epss: 0.92337
     kev: true
     kev_status: "true"
 references:

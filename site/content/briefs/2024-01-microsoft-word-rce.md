@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2024-01-03-microsoft-word-rce
+event_id: brief-2024-01-03-microsoft-word-rce
+revision: 2
+activity_at: "2024-01-03T12:00:00Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:7cd0b656e17b80653733d6761a431f9d841aa01edf444365ba166ce54de89dba
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Microsoft Word RTF Heap Overflow Vulnerability (CVE-2023-21716)
 slug: 2024-01-microsoft-word-rce
 description: CVE-2023-21716 is a critical heap-based buffer overflow vulnerability in Microsoft Word 2016's RTF parser, triggered by a malformed RTF file, leading to remote code execution on Windows 7.
@@ -8,6 +23,8 @@ types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
 cpes:
   - cpe:2.3:a:microsoft:office:2019:*:*:*:*:macos:*:*
   - cpe:2.3:a:microsoft:office_long_term_servicing_channel:2021:*:*:*:*:macos:*:*
@@ -40,7 +57,8 @@ mitre_ttps:
 cves:
   - id: CVE-2023-21716
     cvss: 9.8
-    epss: 0.91419
+    epss: 0.85877
+    kev_status: "false"
 references:
   - https://sploitus.com/exploit?id=3548C225-1BF9-5372-B726-948D360BBECC&utm_source=rss&utm_medium=rss
   - https://github.com/JMousqueton/CVE-2023-21716
@@ -70,6 +88,8 @@ rules:
       - windows
 rules_count: 2
 ---
+
+## Overview
 
 CVE-2023-21716 is a heap-based buffer overflow vulnerability found in Microsoft Word 2016's RTF parser (specifically, in `wwlib.dll`). The vulnerability stems from improper bounds checking when parsing the `\fonttbl` tag within an RTF file, particularly when the tag contains an excessive number of font IDs (e.g., `\f###`). A specially crafted RTF file can trigger the overflow, leading to remote code execution (RCE) with the privileges of the victim user. The vulnerability affects Microsoft Word 2016 on Windows 7 and has a CVSS score of 9.8 (Critical). The attack vector involves delivering the malicious RTF file via email or a shared file location. This vulnerability poses a significant threat because it allows attackers to execute arbitrary code on a vulnerable system simply by enticing a user to open a malicious document.
 

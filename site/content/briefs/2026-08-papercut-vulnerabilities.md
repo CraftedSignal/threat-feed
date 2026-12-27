@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-08-papercut-vulnerabilities
 event_id: brief-2026-08-papercut-vulnerabilities
-revision: 2
+revision: 3
 activity_at: "2026-11-19T18:13:06Z"
 revision_history:
   - revision: 2
@@ -20,6 +20,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:96d35cc6faa8edf9a6952cf35248531079243a0ba703eafe0a8b7815c600c6d4
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Active Exploitation of PaperCut MF and NG
 slug: 2026-08-papercut-vulnerabilities
 description: PaperCut MF and NG are impacted by two actively exploited vulnerabilities, CVE-2026-82078 and CVE-2026-81578, which allow unauthenticated remote attackers to achieve arbitrary code execution and full system control.
@@ -71,12 +81,12 @@ mitre_ttps:
 cves:
   - id: CVE-2026-82078
     cvss: 9.1
-    epss: 0.01691
+    epss: 0.61019
     kev: true
     kev_status: "true"
   - id: CVE-2026-81578
     cvss: 9.8
-    epss: 0.01617
+    epss: 0.84289
     kev: true
     kev_status: "true"
 references:

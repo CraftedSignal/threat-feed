@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-29-wordpress-vulnerabilities-827cc6ea
 event_id: brief-2026-10-29-wordpress-vulnerabilities-827cc6ea
-revision: 7
+revision: 8
 activity_at: "2026-11-19T16:15:02Z"
 revision_history:
   - revision: 2
@@ -86,6 +86,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 8
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:ac6260e5b12056033a2511c940756b96515ab31d7dcd4311444d1f3808422fb3
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'WordPress: Multiple vulnerabilities in versions prior to 7.1.4'
 slug: 2026-10-wordpress-vulnerabilities-827cc6ea
 description: Multiple vulnerabilities in WordPress versions prior to 7.1.4 allow remote attackers to execute arbitrary code, conduct denial-of-service, perform unauthorized data access, and bypass security policies.
@@ -149,7 +159,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-119977
     cvss: 8.1
-    epss: 0.01157
+    epss: 0.58236
     kev: true
     kev_status: "true"
 references:

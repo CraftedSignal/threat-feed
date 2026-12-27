@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-11-08-openemr-path-traversal-803ffbda
 event_id: brief-2026-11-08-openemr-path-traversal-803ffbda
-revision: 1
+revision: 2
 activity_at: "2026-11-08T16:50:56Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:1f57d20605c9ead586577e104f23633e481900f649a7b17fa5d2c190ec79d0ac
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'OpenEMR: Arbitrary file read and write vulnerability (CVE-2026-124450)'
 slug: 2026-11-openemr-path-traversal-803ffbda
 description: OpenEMR versions prior to 8.3.0 are vulnerable to path traversal in the fax/sms module, allowing authenticated attackers to read sensitive files and execute arbitrary code via file write.
@@ -31,7 +42,10 @@ tags:
 vendors:
   - OpenEMR
 products:
-  - OpenEMR (< 8.3.0)
+  - OpenEMR
+product_versions:
+  - product: OpenEMR
+    range: < 8.3.0
 mitre_ttps:
   - tactic_id: TA0004
     tactic_name: Privilege Escalation
@@ -42,6 +56,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-124450
     cvss: 9.9
+    epss: 0.05478
     kev_status: "false"
 references:
   - https://github.com/openemr/openemr/security/advisories/GHSA-wf4w-mx2w-j4vv
@@ -73,6 +88,8 @@ action_plan:
       addresses: CVE-2026-124450
       evidence: OpenEMR before 8.3.0 contains a broken access control and path traversal vulnerability
 ---
+
+## Overview
 
 OpenEMR versions prior to 8.3.0 contain a broken access control and path traversal vulnerability in the fax/sms module's 'disposeDocument' action. The vulnerability stems from an unvalidated 'file_path' parameter, which allows authenticated, low-privileged users to perform arbitrary file reads (including the retrieval of database credentials from 'sqlconf.php') and arbitrary file writes as the web service user, ultimately leading to remote code execution.
 

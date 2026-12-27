@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-08-trueconf-vulnerabilities
 event_id: brief-2026-08-trueconf-vulnerabilities
-revision: 2
+revision: 3
 activity_at: "2026-11-19T18:13:06Z"
 revision_history:
   - revision: 2
@@ -18,6 +18,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:a809c9f4cb8a1fbb61185e4fb94bb29f1c50bd32a10eea659eb44a6613fcb458
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Active Exploitation of TrueConf Server Vulnerabilities
 slug: 2026-08-trueconf-vulnerabilities
 description: TrueConf Server versions 5.3.x, 5.4.x, and 5.5.x are vulnerable to CVE-2026-72529 and CVE-2026-72530, which are currently being exploited in the wild according to CISA KEV.
@@ -56,10 +66,12 @@ affected_os:
 cves:
   - id: CVE-2026-72529
     cvss: 9.8
+    epss: 0.20712
     kev: true
     kev_status: "true"
   - id: CVE-2026-72530
     cvss: 9
+    epss: 0.30989
     kev: true
     kev_status: "true"
 references:

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-armory-castle-beyondtrust
 event_id: brief-2026-10-armory-castle-beyondtrust
-revision: 4
+revision: 5
 activity_at: "2026-11-19T16:15:02Z"
 revision_history:
   - revision: 2
@@ -38,6 +38,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 5
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:34bd773b10cc5973536c9ac3699ca9c51b5c00514205e543f88f665a1291f636
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: ARMORY CASTLE Exploitation of BeyondTrust Remote Support
 slug: 2026-10-armory-castle-beyondtrust
 description: The PRC-nexus actor ARMORY CASTLE is exploiting the arbitrary file upload vulnerability CVE-2026-102764 in BeyondTrust Remote Support appliances to deploy web shells, escalate privileges, and harvest credentials.
@@ -102,7 +112,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-102764
     cvss: 9.8
-    epss: 0.77994
+    epss: 0.59409
     kev: true
     kev_status: "true"
 references:

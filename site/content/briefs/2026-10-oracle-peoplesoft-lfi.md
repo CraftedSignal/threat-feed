@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-10-oracle-peoplesoft-lfi
+event_id: brief-2026-10-oracle-peoplesoft-lfi
+revision: 2
+activity_at: "2026-10-19T17:18:55Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:d736747969150494d4fccf474f98a6c7dc738c85c17d87f20bd898ca0d4f0a91
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Unauthenticated Local File Inclusion in Oracle PeopleSoft Enterprise
 slug: 2026-10-oracle-peoplesoft-lfi
 description: CVE-2023-22047 allows unauthenticated attackers to perform arbitrary file reads via the wsrp-url parameter in Oracle PeopleSoft Enterprise PeopleTools.
@@ -8,7 +23,16 @@ types:
   - threat
 severities:
   - critical
-exploited: true
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: C
+  credibility: "3"
+  rating: C3
+  likelihood: likely
+qa_status:
+  verdict: pass
+  validation_status: Needs testing against local PeopleSoft environment
 cpes:
   - cpe:2.3:a:oracle:peoplesoft_enterprise:8.59:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:peoplesoft_enterprise:8.60:*:*:*:*:*:*:*
@@ -20,7 +44,10 @@ tags:
 vendors:
   - Oracle
 products:
-  - PeopleSoft Enterprise PeopleTools (8.59, 8.60)
+  - PeopleSoft Enterprise PeopleTools
+product_versions:
+  - product: PeopleSoft Enterprise PeopleTools
+    range: 8.59, 8.60
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -37,7 +64,8 @@ mitre_ttps:
 cves:
   - id: CVE-2023-22047
     cvss: 7.5
-    epss: 0.7698
+    epss: 0.82988
+    kev_status: "false"
 references:
   - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-0XTERROR-CVE-2023-22047-ORACLE-PEOPLESOFT-LFI
 rules:
@@ -78,6 +106,8 @@ action_plan:
       addresses: CVE-2023-22047
       evidence: Critical vulnerability with public exploit
 ---
+
+## Overview
 
 CVE-2023-22047 is a critical, unauthenticated Local File Inclusion (LFI) vulnerability affecting Oracle PeopleSoft Enterprise PeopleTools versions 8.59 and 8.60. The vulnerability stems from improper input validation within the Updates Environment Management component, specifically the /RP endpoint. An attacker can exploit this via the wsrp-url query parameter to read arbitrary files from the underlying server filesystem. Successful exploitation requires no authentication and enables the theft of sensitive information, including database credentials, WebLogic administrative credentials, system configuration files, environment variables, and password hashes. Public proof-of-concept exploit code is available, heightening the risk of exploitation.
 

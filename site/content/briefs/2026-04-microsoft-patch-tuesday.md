@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-04-16-microsoft-patch-tuesday
 event_id: brief-2026-04-16-microsoft-patch-tuesday
-revision: 3
+revision: 4
 activity_at: "2026-11-20T01:37:27Z"
 revision_history:
   - revision: 2
@@ -21,6 +21,16 @@ revision_history:
   - revision: 3
     at: "2026-12-21T22:53:12Z"
     checksum: sha256:a261f09b757b602b12e884a389bfc86f7625bd91c14daa23e0e6df8e00d94c63
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 4
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:d79d69daabf92739e205c01e37cd685d5bd68f21b60bccf7b0a7812c97584d5b
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -88,13 +98,15 @@ cves:
     kev_status: "true"
   - id: CVE-2026-33827
     cvss: 8.1
-    kev_status: unknown
+    epss: 0.01067
+    kev_status: "false"
   - id: CVE-2026-27913
     cvss: 7.7
     kev_status: unknown
   - id: CVE-2026-26151
     cvss: 7.1
-    kev_status: unknown
+    epss: 0.01056
+    kev_status: "false"
   - id: CVE-2026-32201
     kev_status: unknown
 references:

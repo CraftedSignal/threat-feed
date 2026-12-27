@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-04-27-apache-mina-rce
+event_id: brief-2026-04-27-apache-mina-rce
+revision: 2
+activity_at: "2026-04-27T16:09:56Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:01abd238ee6c6edf5bc7fbcd0e4c5f64ed66275daabac506036abc6b8662580c
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Apache MINA Arbitrary Code Execution Vulnerability
 slug: 2026-04-apache-mina-rce
 description: A critical arbitrary code execution vulnerability (CVE-2026-41635) exists in Apache MINA versions 2.0.0 through 2.0.27, 2.1.0 through 2.1.10, and 2.2.0 through 2.2.5 due to missing class validation in the AbstractIoBuffer.resolveClass() method, potentially allowing attackers to execute arbitrary code on applications using Apache MINA.
@@ -8,6 +23,8 @@ types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
 tags:
   - apache-mina
   - rce
@@ -27,6 +44,8 @@ mitre_ttps:
 cves:
   - id: CVE-2026-41635
     cvss: 9.8
+    epss: 0.01158
+    kev_status: "false"
 references:
   - https://ccb.belgium.be/advisories/warning-critical-arbitrary-code-execution-vulnerability-apache-mina-patch-immediately
   - https://lists.apache.org/thread/1l91w1mqsb3lwfd504fs045ylxntt2tm
@@ -56,6 +75,8 @@ rules:
       - windows
 rules_count: 2
 ---
+
+## Overview
 
 A critical arbitrary code execution vulnerability, CVE-2026-41635, has been identified in Apache MINA, an open-source network application framework. The vulnerability affects versions 2.0.0 through 2.0.27, 2.1.0 through 2.1.10, and 2.2.0 through 2.2.5. The flaw lies within the AbstractIoBuffer.resolveClass() method, where a branch lacks class validation, bypassing the classname allowlist. This allows remote attackers with low privileges to execute arbitrary code on systems using Apache MINA when the IoBuffer.getObject() method is called. Successful exploitation can lead to full system compromise, data exfiltration, and further attacks on interconnected systems. It is imperative that organizations using Apache MINA apply the necessary patches immediately to mitigate this critical risk.
 

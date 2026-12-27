@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-17-adobe-aem-security-bypass
 event_id: brief-2026-12-17-adobe-aem-security-bypass
-revision: 3
+revision: 4
 activity_at: "2026-12-17T18:44:34Z"
 revision_history:
   - revision: 2
@@ -22,6 +22,16 @@ revision_history:
   - revision: 3
     at: "2026-12-21T22:53:12Z"
     checksum: sha256:65e51504c8e14fad26314a6da4aa5864efed8319ceaacc4c79624d46311557e4
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 4
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:dc083be73fd891c36ef7ec1313feded308c1369ac4b7889d803ba495e0ef32a8
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -73,7 +83,7 @@ cve_verification:
 cves:
   - id: CVE-2025-54249
     cvss: 6.5
-    epss: 0.25785
+    epss: 0.28867
     kev: true
     kev_status: "true"
 references:

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-06-18-shinyhunters-icsecurity
 event_id: brief-2026-06-18-shinyhunters-icsecurity
-revision: 3
+revision: 4
 activity_at: "2026-11-19T18:13:06Z"
 revision_history:
   - revision: 2
@@ -25,6 +25,16 @@ revision_history:
   - revision: 3
     at: "2026-12-23T05:46:43Z"
     checksum: sha256:c1e51442b437a5bd84b2a08cab0d4fa144bddc5abe5cd47d36bba56a136843b7
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 4
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:ddcf985aa33133e99eb40f362ab2c4389f69603f7e2a8a122bb69f8d9e4a0d4a
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -136,7 +146,7 @@ cves:
     kev_status: "true"
   - id: CVE-2026-20045
     cvss: 8.2
-    epss: 0.54877
+    epss: 0.56062
     kev: true
     kev_status: "true"
 references:

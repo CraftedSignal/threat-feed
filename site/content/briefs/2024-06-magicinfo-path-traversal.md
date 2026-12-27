@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2024-06-19-magicinfo-path-traversal
 event_id: brief-2024-06-19-magicinfo-path-traversal
-revision: 2
+revision: 3
 activity_at: "2026-11-28T09:37:50Z"
 revision_history:
   - revision: 2
@@ -22,6 +22,16 @@ revision_history:
       - updates
     source_urls:
       - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-DAVIDXBORS-CVE-2024-7399-POC&utm_source=rss&utm_medium=rss
+  - revision: 3
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:b06487c7b85a0e3105538819c9a3e106c6d69437a4d4dfd8d052b9022b92ab97
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Samsung MagicINFO 9 Server Path Traversal Vulnerability (CVE-2024-7399)
 slug: 2024-06-magicinfo-path-traversal
 description: A path traversal vulnerability in Samsung MagicINFO 9 Server could allow an attacker to write arbitrary files with system privileges, potentially leading to code execution or system compromise.
@@ -69,7 +79,7 @@ cve_verification:
 cves:
   - id: CVE-2024-7399
     cvss: 8.8
-    epss: 0.22653
+    epss: 0.98328
     kev: true
     kev_status: "true"
 references:

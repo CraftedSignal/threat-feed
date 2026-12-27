@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-08-n-able-n-central-bypass
 event_id: brief-2026-08-n-able-n-central-bypass
-revision: 2
+revision: 3
 activity_at: "2026-11-19T18:13:06Z"
 revision_history:
   - revision: 2
@@ -19,6 +19,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:f95159e1b2f06f85dee93986a78bf8380f095fb8deeb57f02824c422e4b0aeae
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: N-able N-central Authentication Bypass Exploitation
 slug: 2026-08-n-able-n-central-bypass
 description: Threat actors are actively exploiting a patch bypass vulnerability (CVE-2026-18577) in N-able N-central to gain administrative control and establish persistent remote access via Cloudflare tunnels.
@@ -84,11 +94,11 @@ mitre_ttps:
     confidence_band: high
 cves:
   - id: CVE-2026-18577
-    epss: 0.01477
+    epss: 0.54068
     kev: true
     kev_status: "true"
   - id: CVE-2026-18556
-    epss: 0.0027
+    epss: 0.43884
     kev: true
     kev_status: "true"
 references:

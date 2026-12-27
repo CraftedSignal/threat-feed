@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-10-24-aiohttp-path-traversal
 event_id: brief-2026-10-24-aiohttp-path-traversal
-revision: 1
+revision: 2
 activity_at: "2026-10-24T09:07:36Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:28c44fcc4775cb07177c80fdc7420ae356c09b34357295dcff8965f2b47f6f09
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'aiohttp: Path traversal vulnerability (CVE-2024-23334)'
 slug: 2026-10-aiohttp-path-traversal
 description: CVE-2024-23334 is a path traversal vulnerability in aiohttp versions prior to 3.9.2 that allows attackers to access arbitrary files via malicious file uploads.
@@ -26,7 +37,10 @@ cpes:
   - cpe:2.3:a:aiohttp:aiohttp:*:*:*:*:*:*:*:*
   - cpe:2.3:o:fedoraproject:fedora:39:*:*:*:*:*:*:*
 products:
-  - aiohttp (< 3.9.2)
+  - aiohttp
+product_versions:
+  - product: aiohttp
+    range: < 3.9.2
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -43,7 +57,7 @@ mitre_ttps:
 cves:
   - id: CVE-2024-23334
     cvss: 5.9
-    epss: 0.76875
+    epss: 0.85343
     kev_status: "false"
 references:
   - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-SXYRXYY-AIOHTTP-EXPLOIT-CVE-2024-23334-CERTSTREAM
@@ -75,6 +89,7 @@ action_plan:
       evidence: Affected aiohttp versions < 3.9.2.
 ---
 
+## Overview
 CVE-2024-23334 is a path traversal vulnerability affecting aiohttp versions earlier than 3.9.2. An attacker can exploit this vulnerability by uploading a compressed archive containing a symbolic link that points to sensitive files, such as /etc/shadow. This allows the attacker to read arbitrary files on the system outside of the intended directory. Publicly available exploit scripts are currently circulating, which automate the discovery of vulnerable hosts and attempt exploitation.
 
 ## Impact

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-09-redcap-rce
 event_id: brief-2026-09-redcap-rce
-revision: 2
+revision: 3
 activity_at: "2026-11-19T16:43:11Z"
 revision_history:
   - revision: 2
@@ -21,6 +21,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cve.org/CVERecord?id=CVE-2026-90817
+  - revision: 3
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:4e42bf47107f0b07ec90853158176140845c5f7319ae9c166d9661fcd5de5981
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Critical Remote Code Execution in Vanderbilt REDCap via Survey Passthru
 slug: 2026-09-redcap-rce
 description: A critical unauthenticated RCE vulnerability (CVE-2026-90817) in Vanderbilt REDCap allows attackers to bypass routing restrictions through the '__passthru' parameter, enabling unauthorized access to administrative controllers.
@@ -73,7 +83,7 @@ cve_verification:
 cves:
   - id: CVE-2026-90817
     cvss: 9.8
-    epss: 0.25187
+    epss: 0.52501
     kev: true
     kev_status: "true"
 references:

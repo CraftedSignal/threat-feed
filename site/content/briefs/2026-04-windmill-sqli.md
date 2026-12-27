@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-04-07-windmill-sqli
+event_id: brief-2026-04-07-windmill-sqli
+revision: 2
+activity_at: "2026-04-07T17:16:27Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:c43e7709f8b1862fd54e18cd413b6e6d878267a23372aa11d1a1f71e2706e788
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Windmill CE/EE SQL Injection Vulnerability
 slug: 2026-04-windmill-sqli
 description: Windmill CE/EE versions 1.276.0 through 1.603.2 are vulnerable to SQL injection in the folder ownership management, allowing authenticated attackers to inject SQL through the owner parameter, leading to sensitive data access, token forgery, and arbitrary code execution.
@@ -8,6 +23,8 @@ types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
 tags:
   - sql-injection
   - rce
@@ -28,6 +45,8 @@ mitre_ttps:
 cves:
   - id: CVE-2026-23696
     cvss: 9.9
+    epss: 0.15236
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-23696
   - https://www.vulncheck.com/advisories/windmill-file-ownership-handling-sqli-rce
@@ -59,6 +78,8 @@ rules:
       - linux
 rules_count: 2
 ---
+
+## Overview
 
 Windmill CE and EE, versions 1.276.0 through 1.603.2, are susceptible to an SQL injection vulnerability (CVE-2026-23696) affecting the folder ownership management functionality. An authenticated attacker can exploit this flaw by injecting SQL code via the `owner` parameter. Successful exploitation allows the attacker to read sensitive information, including the JWT signing secret and administrative user identifiers. This access enables them to forge administrative tokens, ultimately leading to arbitrary code execution through the workflow execution endpoints. This vulnerability poses a significant risk to organizations using affected versions of Windmill, potentially leading to data breaches and system compromise.
 

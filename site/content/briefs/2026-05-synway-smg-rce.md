@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-05-01-synway-smg-rce
+event_id: brief-2026-05-01-synway-smg-rce
+revision: 2
+activity_at: "2026-04-30T17:16:25Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:af3e6982a746f7011e303e196c18539e851e175c3e145a3284718ac87f9b3329
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Synway SMG Gateway Management Software Unauthenticated OS Command Injection
 slug: 2026-05-synway-smg-rce
 description: Synway SMG Gateway Management Management Software is vulnerable to unauthenticated OS command injection via crafted POST requests to the RADIUS configuration endpoint, leading to remote code execution.
@@ -8,6 +23,8 @@ types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
 tags:
   - command-injection
   - rce
@@ -24,6 +41,8 @@ mitre_ttps:
 cves:
   - id: CVE-2025-71284
     cvss: 9.8
+    epss: 0.16531
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2025-71284
 rules:
@@ -51,6 +70,8 @@ rules:
       - linux
 rules_count: 2
 ---
+
+## Overview
 
 Synway SMG Gateway Management Software is susceptible to an OS command injection vulnerability (CVE-2025-71284) within the RADIUS configuration endpoint. An unauthenticated remote attacker can exploit this flaw by sending a specially crafted POST request to `/en/9-2radius.php`. The vulnerability lies in the improper sanitization of the `radius_address` POST parameter, which is directly incorporated into a `sed` command. The Shadowserver Foundation observed the first exploitation evidence on 2025-07-11 (UTC). Successful exploitation allows the attacker to execute arbitrary shell commands on the affected system, potentially compromising the entire gateway. This vulnerability poses a significant risk to organizations using the Synway SMG Gateway, as it enables unauthenticated remote code execution.
 

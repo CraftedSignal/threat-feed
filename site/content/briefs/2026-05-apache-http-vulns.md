@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-05-05-apache-http-vulns
+event_id: brief-2026-05-05-apache-http-vulns
+revision: 2
+activity_at: "2026-05-05T00:00:00Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:e12c8c66e07171121832c57de77fce6277064fa48b39b95906fe9dea9214ce98
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Multiple Vulnerabilities in Apache HTTP Server Allow Remote Code Execution, Privilege Escalation, and Denial of Service
 slug: 2026-05-apache-http-vulns
 description: Multiple vulnerabilities in Apache HTTP Server versions prior to 2.4.67 can allow remote attackers to execute arbitrary code, escalate privileges, or cause a denial of service.
@@ -8,6 +23,8 @@ types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
 tags:
   - apache
   - http
@@ -18,7 +35,10 @@ tags:
 vendors:
   - Apache
 products:
-  - HTTP Server ( < 2.4.67 )
+  - HTTP Server
+product_versions:
+  - product: HTTP Server
+    range: < 2.4.67
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -35,11 +55,31 @@ mitre_ttps:
 cves:
   - id: CVE-2026-23918
     cvss: 8.8
+    epss: 0.5138
+    kev_status: "false"
   - id: CVE-2026-24072
+    kev_status: unknown
   - id: CVE-2026-29168
+    epss: 0.01068
+    kev_status: unknown
   - id: CVE-2026-33006
+    kev_status: unknown
   - id: CVE-2026-33007
     cvss: 5.3
+    epss: 0.01202
+    kev_status: unknown
+  - id: CVE-2026-28780
+    kev_status: unknown
+  - id: CVE-2026-29169
+    kev_status: unknown
+  - id: CVE-2026-33523
+    kev_status: unknown
+  - id: CVE-2026-33857
+    kev_status: unknown
+  - id: CVE-2026-34032
+    kev_status: unknown
+  - id: CVE-2026-34059
+    kev_status: unknown
 references:
   - https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-0530/
   - https://downloads.apache.org/httpd/CHANGES_2.4.67
@@ -90,6 +130,8 @@ rules:
       - linux
 rules_count: 3
 ---
+
+## Overview
 
 On May 5, 2026, ANSSI published an advisory regarding multiple vulnerabilities affecting Apache HTTP Server versions prior to 2.4.67. These vulnerabilities, detailed in the Apache HTTP Server CHANGES_2.4.67 security bulletin released on May 4, 2026, pose significant risks, including the potential for remote code execution, privilege escalation, and denial-of-service attacks. Successful exploitation of these vulnerabilities could allow attackers to gain unauthorized access to systems, compromise sensitive data, and disrupt critical services. Given the widespread use of Apache HTTP Server, these vulnerabilities represent a critical threat requiring immediate attention and patching. The vulnerabilities are tracked as CVE-2026-23918, CVE-2026-24072, CVE-2026-28780, CVE-2026-29168, CVE-2026-29169, CVE-2026-33006, CVE-2026-33007, CVE-2026-33523, CVE-2026-33857, CVE-2026-34032, and CVE-2026-34059.
 

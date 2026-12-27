@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-09-09-apache-activemq-dos-data-manipulation
+event_id: brief-2026-09-09-apache-activemq-dos-data-manipulation
+revision: 2
+activity_at: "2026-09-09T12:50:03Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:c36ac269ff46f3f6be5d28961f60e191a1a7b3dd7c392be5331b10d4143eefdd
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Apache ActiveMQ Denial of Service and Data Manipulation Vulnerability
 slug: 2026-09-apache-activemq-dos-data-manipulation
 description: A vulnerability in Apache ActiveMQ allows a remote, authenticated attacker to perform a denial-of-service attack and manipulate data.
@@ -9,6 +24,16 @@ types:
   - advisory
 severities:
   - medium
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: A
+  credibility: "1"
+  rating: A1
+  likelihood: roughly even chance
+qa_status:
+  verdict: pass
+  validation_status: Source verified; no further technical artifacts available for detection.
 cpes:
   - cpe:2.3:a:apache:activemq:*:*:*:*:*:*:*:*
 tags:
@@ -29,6 +54,8 @@ mitre_ttps:
 cves:
   - id: CVE-2026-93560
     cvss: 7.5
+    epss: 0.01049
+    kev_status: "false"
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3262
   - https://nvd.nist.gov/vuln/detail/CVE-2026-93560
@@ -67,6 +94,8 @@ updates:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-93560
 ---
+
+## Overview
 
 The German Federal Office for Information Security (BSI) has reported a vulnerability in Apache ActiveMQ that enables a remote, authenticated attacker to trigger a denial-of-service (DoS) condition and manipulate system data. This flaw impacts the availability and integrity of the messaging platform. Because the vulnerability requires authentication, defenders should focus on monitoring privileged account activity and unusual administrative actions within the ActiveMQ environment. While the vulnerability does not require complex delivery mechanisms, the impact on data consistency and service uptime makes it a priority for organizations utilizing ActiveMQ in critical infrastructure or enterprise messaging architectures.
 

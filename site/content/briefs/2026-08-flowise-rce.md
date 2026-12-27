@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-08-flowise-rce
 event_id: brief-2026-08-flowise-rce
-revision: 1
+revision: 2
 activity_at: "2026-08-04T17:24:33Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:5cb424fd88c746688be08c9ea1a6bc1d668226ba06ac1a4ddbfea6eabe602105
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Flowise Unauthenticated RCE via Environment Variable Bypass
 slug: 2026-08-flowise-rce
 description: Flowise v3.1.2 and earlier are vulnerable to unauthenticated remote code execution because the CVE-2025-8943 patch relies on an incomplete environment variable blocklist, allowing attackers to inject configuration variables that force arbitrary package installation.
@@ -46,13 +57,20 @@ vendors:
   - Flowise
   - FlowiseAI
 products:
-  - Flowise (3.1.2)
-  - Flowise Components (3.1.2)
   - Flowise
-  - Flowise (<= 3.1.2)
+  - Flowise Components
   - flowise-components
-  - Flowise (<= 3.1.4)
-  - Flowise (2.2.4-3.1.4)
+product_versions:
+  - product: Flowise
+    range: 2.2.4-3.1.4
+  - product: Flowise
+    range: 3.1.2
+  - product: Flowise
+    range: <= 3.1.2
+  - product: Flowise
+    range: <= 3.1.4
+  - product: Flowise Components
+    range: 3.1.2
 mitre_ttps:
   - tactic_id: TA0002
     tactic_name: Execution
@@ -140,7 +158,8 @@ cves:
     kev_status: unknown
   - id: CVE-2026-71962
     cvss: 7.5
-    kev_status: unknown
+    epss: 0.0949
+    kev_status: "false"
   - id: CVE-2026-70636
     cvss: 7.5
     epss: 0.00373
@@ -302,6 +321,8 @@ updates:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-71962
 ---
+
+## Overview
 
 Flowise (v3.1.2 and earlier) contains a critical security flaw involving an incomplete environment variable blocklist, identified as CVE-2026-69263. This vulnerability allows an attacker to bypass the intended security controls for the Model Context Protocol (MCP) server configuration, specifically those established in the previous CVE-2025-8943 patch. While the original patch successfully filtered dangerous CLI flags like `-y` for `npx`, it failed to account for `npm` configuration that can be passed via environment variables (e.g., `npm_config_yes`).
 

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-05-litellm-privesc
 event_id: brief-2026-05-litellm-privesc
-revision: 4
+revision: 5
 activity_at: "2026-11-19T22:16:42Z"
 revision_history:
   - revision: 2
@@ -32,6 +32,16 @@ revision_history:
   - revision: 4
     at: "2026-12-21T22:53:12Z"
     checksum: sha256:14c01b9d6061540818b280dccffce6c7c9e5c489e9a895c028881c59daa7c0a0
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 5
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:85ca590deff6d5714e5839416ef1ad32fc5976b517a16a782e6c68e90d01f23a
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -90,7 +100,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-40217
     cvss: 8.8
-    epss: 0.83124
+    epss: 0.96992
     kev: true
     kev_status: "true"
   - id: CVE-2026-42271

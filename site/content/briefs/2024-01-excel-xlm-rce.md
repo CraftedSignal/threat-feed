@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2024-01-03-excel-xlm-rce
 event_id: brief-2024-01-03-excel-xlm-rce
-revision: 2
+revision: 3
 activity_at: "2026-11-19T22:16:42Z"
 revision_history:
   - revision: 2
@@ -23,6 +23,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:8cc1301fe9b213a8d460e120716572eb44fa190a1d8c7ecfd1b5e375da4b69e3
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Microsoft Excel XLM Macro Remote Code Execution on macOS
 slug: 2024-01-excel-xlm-rce
 description: A logic flaw in Microsoft Excel allows remote code execution on macOS via malicious XLM macros in SYLK files, bypassing the 'Disable all macros without notification' setting.
@@ -161,17 +171,17 @@ cves:
     kev_status: "true"
   - id: CVE-2026-32202
     cvss: 4.3
-    epss: 0.64095
+    epss: 0.76973
     kev: true
     kev_status: "true"
   - id: CVE-2026-20122
     cvss: 5.4
-    epss: 0.07016
+    epss: 0.25459
     kev: true
     kev_status: "true"
   - id: CVE-2025-8088
     cvss: 8.8
-    epss: 0.85778
+    epss: 0.94287
     kev: true
     kev_status: "true"
   - id: CVE-2017-0199

@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-12-12-circleci-mcp-server-auth-ghsa-xv5j-cwgj-22r4
 event_id: brief-2026-12-12-circleci-mcp-server-auth-ghsa-xv5j-cwgj-22r4
-revision: 1
+revision: 2
 activity_at: "2026-12-12T01:07:18Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-27T00:02:03Z"
+    checksum: sha256:a3969423cbd91b7e200efe2a50a08f2bbc30a02ce70296ea951ddfd72cac74e9
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'CircleCI MCP Server: Remote transport authentication bypass (CVE-2026-95858)'
 slug: 2026-12-circleci-mcp-server-auth-ghsa-xv5j-cwgj-22r4
 description: An unauthenticated remote code execution vulnerability in CircleCI MCP Server allows network-adjacent attackers to bypass Host and Origin header checks and execute arbitrary pipelines when configured with shared-token access.
@@ -53,7 +64,7 @@ cve_verification:
     checked_at: 2026-12-12T03:26:37.735805642Z
 cves:
   - id: CVE-2026-95858
-    epss: 0.0034
+    epss: 0.01806
     kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-xv5j-cwgj-22r4
