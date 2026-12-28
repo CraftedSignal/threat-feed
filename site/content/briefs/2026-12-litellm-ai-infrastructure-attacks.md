@@ -1,12 +1,25 @@
 ---
 brief_id: brief-2026-12-28-litellm-ai-infrastructure-attacks
 event_id: brief-2026-12-28-litellm-ai-infrastructure-attacks
-revision: 1
-activity_at: "2026-12-28T17:00:58Z"
+revision: 2
+activity_at: "2026-12-28T18:00:06Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-28T18:00:06Z"
+    checksum: sha256:0ca86ebafb97c70aaea4178bc3d35eee65f749aaa7179177363155b6f4d1b5fa
+    summary: KEV CVE-2025-55182
+    changed_fields:
+      - cves
+      - iocs
+      - lastmod
+      - updates
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 title: LiteLLM Proxy Infrastructure Exploitation and Credential Theft
 slug: 2026-12-litellm-ai-infrastructure-attacks
 description: Threat actors are targeting AI gateways and LiteLLM proxy deployments using a combination of web-based vulnerability exploitation and MCP-specific injection to steal credentials and compromise cloud environments.
 date: "2026-12-28T17:00:58Z"
+lastmod: "2026-12-28T17:59:14Z"
 type: threat
 types:
   - threat
@@ -61,7 +74,8 @@ mitre_ttps:
     confidence_band: high
 cves:
   - id: CVE-2025-55182
-    kev_status: unknown
+    kev: true
+    kev_status: "true"
   - id: CVE-2026-42208
     cvss: 9.8
     epss: 0.91269
@@ -114,6 +128,14 @@ action_plan:
       owner: IT Operations
       addresses: CVE-2026-42208, CVE-2026-42271
       evidence: CVE program and vendor disclosures.
+updates:
+  - at: "2026-12-28T17:59:14Z"
+    level: L3
+    summary: KEV CVE-2025-55182
+    sources:
+      - cisa-kev
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 ---
 
 ## Overview
