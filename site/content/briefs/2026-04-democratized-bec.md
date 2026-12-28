@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-04-03-democratized-bec
 event_id: brief-2026-04-03-democratized-bec
-revision: 3
+revision: 4
 activity_at: "2026-11-20T01:37:27Z"
 revision_history:
   - revision: 2
@@ -39,6 +39,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 4
+    at: "2026-12-28T22:27:59Z"
+    checksum: sha256:cd3856482be2a9605d852f1c28f4d2f4fedfea90acb9d17aef6883702559691a
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Democratization of Business Email Compromise (BEC) Attacks
 slug: 2026-04-democratized-bec
 description: Attackers are leveraging AI to rapidly reconnoiter and tailor content for smaller organizations, making it easier to execute business email compromise (BEC) scams and scam smaller sums from many victims, as demonstrated by a recent attack targeting a small community organization.

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-05-litellm-cmd-injection
 event_id: brief-2026-05-litellm-cmd-injection
-revision: 3
+revision: 4
 activity_at: "2026-11-19T22:16:42Z"
 revision_history:
   - revision: 2
@@ -26,6 +26,16 @@ revision_history:
   - revision: 3
     at: "2026-12-27T00:02:03Z"
     checksum: sha256:bace8db9c26a444c8cd10256ee1e6694d7d0846707cf7d0009a8d01e07856350
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 4
+    at: "2026-12-28T22:27:59Z"
+    checksum: sha256:fe39afa3431a9742bc2e7d164aa1aa8055f9a886235cd311d3eeff18da3a62e4
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -77,7 +87,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-42271
     cvss: 8.8
-    epss: 0.94499
+    epss: 0.9519
     kev: true
     kev_status: "true"
   - id: CVE-2026-48710

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-17-nemesiis
 event_id: brief-2026-12-17-nemesiis
-revision: 4
+revision: 5
 activity_at: "2026-12-17T20:00:59Z"
 revision_history:
   - revision: 2
@@ -27,6 +27,16 @@ revision_history:
   - revision: 4
     at: "2026-12-23T14:46:43Z"
     checksum: sha256:e436dc3e2bf1dc5625c68e79effee8f53ae404fdc5df1eac42ed48f9f16b5179
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 5
+    at: "2026-12-28T22:27:59Z"
+    checksum: sha256:0eaa94da658d02c29adff416d2661a6496668dd1ed778c3bad6dbd42626f5528
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -102,7 +112,7 @@ affected_os:
   - Windows Server 2025
 cves:
   - id: CVE-2026-105519
-    epss: 0.9918
+    epss: 0.99906
     kev: true
     kev_status: "true"
   - id: CVE-2026-142748

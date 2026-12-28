@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-28-litellm-ai-infrastructure-attacks
 event_id: brief-2026-12-28-litellm-ai-infrastructure-attacks
-revision: 2
+revision: 3
 activity_at: "2026-12-28T18:00:06Z"
 revision_history:
   - revision: 2
@@ -15,6 +15,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-28T22:27:59Z"
+    checksum: sha256:6f38268ce38d96ca10e333e68d9e2826f5a533a432fb713ab8c52121aa7ea6ae
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: LiteLLM Proxy Infrastructure Exploitation and Credential Theft
 slug: 2026-12-litellm-ai-infrastructure-attacks
 description: Threat actors are targeting AI gateways and LiteLLM proxy deployments using a combination of web-based vulnerability exploitation and MCP-specific injection to steal credentials and compromise cloud environments.
@@ -74,6 +84,7 @@ mitre_ttps:
     confidence_band: high
 cves:
   - id: CVE-2025-55182
+    epss: 0.99731
     kev: true
     kev_status: "true"
   - id: CVE-2026-42208
