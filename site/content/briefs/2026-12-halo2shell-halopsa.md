@@ -1,12 +1,27 @@
 ---
 brief_id: brief-2026-12-28-halo2shell-halopsa
 event_id: brief-2026-12-28-halo2shell-halopsa
-revision: 1
-activity_at: "2026-12-28T08:17:03Z"
+revision: 2
+activity_at: "2026-12-28T23:09:05Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-28T23:09:05Z"
+    checksum: sha256:92e0b1de340c03264b5ebbad133e3956128e41edd856ba68372227c3e61fcd01
+    summary: added CVE-2026-160777
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-160777
 title: 'HaloPSA: Unauthenticated Remote Code Execution via Halo2Shell'
 slug: 2026-12-halo2shell-halopsa
 description: An unauthenticated remote code execution exploit chain dubbed Halo2Shell affects self-hosted HaloPSA servers, allowing attackers to gain SYSTEM-level access.
 date: "2026-12-28T08:17:03Z"
+lastmod: "2026-12-28T23:06:54Z"
 type: advisory
 types:
   - advisory
@@ -18,6 +33,8 @@ source_assessment:
   reliability: A
   credibility: "1"
   likelihood: very likely
+cpes:
+  - cpe:2.3:a:halopsa:halopsa:*:*:*:*:*:*:*:*
 has_poc: true
 vendors:
   - HaloPSA
@@ -36,8 +53,20 @@ mitre_ttps:
     technique_id: T1059
     technique_name: Command and Scripting Interpreter
     evidence: Staged PowerShell script run by the exploit.
+cve_verification:
+  CVE-2026-160777:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-28T23:06:54.290961577Z
+cves:
+  - id: CVE-2026-160777
+    cvss: 9.8
+    kev_status: "false"
 references:
   - https://www.huntress.com/blog/halo2shell-halopsa
+  - https://pwn.watch/i/halopsa-halo2shell-unauth-rce-zero-day-dec-2026
+  - https://status.haloservicesolutions.com/
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-160777
 rules:
   - title: Detect Halo2Shell Exploitation Attempt
     description: Detects potential Halo2Shell exploitation by identifying the process lineage where wkhtmltoimage.exe spawns cmd.exe or powershell.exe.
@@ -47,6 +76,14 @@ rules:
       - process_creation
       - windows
 rules_count: 1
+updates:
+  - at: "2026-12-28T23:06:54Z"
+    level: L2
+    summary: added CVE-2026-160777
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-160777
 ---
 
 ### Overview
