@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-22-ivanti-itsm-breach
 event_id: brief-2026-12-22-ivanti-itsm-breach
-revision: 2
-activity_at: "2026-12-23T13:23:02Z"
+revision: 3
+activity_at: "2026-12-28T17:53:27Z"
 revision_history:
   - revision: 2
     at: "2026-12-23T13:23:02Z"
@@ -15,11 +15,29 @@ revision_history:
       - updates
     source_urls:
       - https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/
-title: Ivanti ITSM Cloud Breach and Storm-3429 Activity
+  - revision: 3
+    at: "2026-12-28T17:53:27Z"
+    checksum: sha256:36ce8613566025a9928ef64656c67a461470a257edf85ffc1f11687bcb926ea1
+    summary: added coverage for IT Service Management (ITSM) +4 products
+    changed_fields:
+      - action_plan
+      - affected_products
+      - content
+      - lastmod
+      - qa_status
+      - references
+      - summary
+      - tags
+      - title
+      - ttps
+      - updates
+    source_urls:
+      - https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/
+title: 'Storm-3429: Ivanti ITSM credential theft leads to Microsoft Entra and Azure tenant compromise'
 slug: 2026-12-ivanti-itsm-breach
-description: Storm-3429 accessed Ivanti's cloud-hosted ITSM platform to obtain customer integration secrets and authenticate to Microsoft 365 tenants.
+description: The threat actor Storm-3429 is using compromised Ivanti IT Service Management (ITSM) credentials to authenticate to customer Microsoft Entra ID tenants, conduct reconnaissance via Microsoft Graph, and exfiltrate data from mailboxes and Azure resources.
 date: "2026-12-22T16:23:17Z"
-lastmod: "2026-12-23T13:18:28Z"
+lastmod: "2026-12-28T17:51:49Z"
 type: threat
 types:
   - threat
@@ -38,6 +56,9 @@ source_assessment:
   credibility: "2"
   rating: B2
   likelihood: likely
+qa_status:
+  verdict: pass
+  validation_status: Content reviewed against Microsoft threat intelligence report.
 tags:
   - cloud
   - saas
@@ -45,18 +66,95 @@ tags:
   - supply-chain
   - cloud-security
   - ai-assisted
+  - identity
+  - reconnaissance
 vendors:
   - Ivanti
   - Microsoft
 products:
+  - Azure Kubernetes Service (AKS)
+  - Exchange Online
+  - IT Service Management (ITSM)
   - Ivanti ITSM
   - Microsoft 365
+  - Microsoft Entra ID
+  - Microsoft Graph
+mitre_ttps:
+  - tactic_id: TA0001
+    tactic_name: Initial Access
+    technique_id: T1078
+    technique_name: Valid Accounts
+    subtechnique_id: T1078.004
+    subtechnique_name: Cloud Accounts
+    evidence: The actor signs in to Microsoft Entra ID as organizations' Ivanti integrations by using their client secrets, from rotating cloud-hosted IP addresses.
+    confidence_band: high
+  - tactic_id: TA0007
+    tactic_name: Discovery
+    technique_id: T1082
+    technique_name: System Information Discovery
+    evidence: Microsoft Graph requests list tenant details, users, groups, directory roles, applications and service principals, and, where the application had Microsoft Intune permissions, managed devices.
+    confidence_band: high
+  - tactic_id: TA0003
+    tactic_name: Persistence
+    technique_id: T1136
+    technique_name: Create Account
+    subtechnique_id: T1136.003
+    subtechnique_name: Cloud Account
+    evidence: The actor adds client secrets and certificates to other applications and service principals, then signs in with them.
+    confidence_band: high
+  - tactic_id: TA0006
+    tactic_name: Credential Access
+    technique_id: T1552
+    technique_name: Unsecured Credentials
+    subtechnique_id: T1552.004
+    subtechnique_name: Private Keys
+    evidence: Where the applications had access to Azure resources, the actor retrieved storage account keys and AKS cluster admin credentials.
+    confidence_band: high
+  - tactic_id: TA0009
+    tactic_name: Collection
+    technique_id: T1114
+    technique_name: Email Collection
+    subtechnique_id: T1114.002
+    subtechnique_name: Remote Email Collection
+    evidence: The actor searches mailboxes for credential terms and retrieves selected messages by ID.
+    confidence_band: high
 references:
   - https://socradar.io/blog/ivanti-itsm-breach-storm-3429-microsoft-365/
   - https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US
   - https://x.com/MsftSecIntel/status/2135135786915807389
   - https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html
   - https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/
+  - https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/
+action_plan:
+  priority: immediate_escalation
+  owners:
+    - SOC
+    - IT Operations
+  immediate_actions:
+    - action: Audit all service principal and application secret activity in Entra ID for suspicious sign-in patterns, particularly for Ivanti-related applications.
+      owner: SOC
+      due: 24h
+      evidence: Microsoft observed Storm-3429 sign in to Entra ID tenants using Ivanti-linked application secrets.
+    - action: Rotate all client secrets and remove unauthorized certificates from service principals and applications identified in the tenant.
+      owner: IT Operations
+      due: 24h
+      evidence: The actor adds client secrets and certificates to other applications and service principals.
+  hunt_leads:
+    - lead: Hunt for anomalous Microsoft Graph API calls from service principals, specifically those mapping users, roles, or storage account keys.
+      technique_id: T1082
+      data_needed:
+        - Entra ID sign-in logs
+        - Microsoft Graph activity logs
+      priority: high
+      confidence: high
+      disposition: hunt_now
+      evidence: The actor used Microsoft Graph requests to list tenant details, users, groups, directory roles, and applications.
+  mitigation_plan:
+    - priority: immediate
+      action: Review and restrict application-level RBAC assignments in Exchange Online and Azure, ensuring least privilege for integration service principals.
+      owner: IT Operations
+      addresses: Unauthorized mailbox and Azure resource access
+      evidence: The threat actor leveraged existing application permissions to access storage account keys and mailboxes.
 updates:
   - at: "2026-12-23T13:18:28Z"
     level: L1
@@ -65,16 +163,28 @@ updates:
       - securityweek
     source_urls:
       - https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/
+  - at: "2026-12-28T17:51:49Z"
+    level: L1
+    summary: added coverage for IT Service Management (ITSM) +4 products
+    sources:
+      - microsoft-threat-intel
+    source_urls:
+      - https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/
 ---
 
 ## Overview
-Ivanti experienced a security incident in its cloud-hosted IT Service Management (ITSM) service where unauthorized actors accessed a database containing customer integration credentials. Microsoft tracks the activity as Storm-3429. Harvested credentials include Exchange OAuth secrets, Microsoft Entra ID client secrets, SAML and ADFS certificates, LDAP bind passwords, and various API keys and integration tokens.
+Since December 18, 2026, the threat actor designated as Storm-3429 has been conducting a campaign targeting Ivanti IT Service Management (ITSM) customers. The campaign follows a confirmed security incident at Ivanti involving unauthorized access to a database that stored credentials shared by customers for their ITSM integrations. Storm-3429 is using these stolen application-level credentials to authenticate into Microsoft Entra ID tenants, automate reconnaissance via Microsoft Graph, and gain access to mailboxes and Azure resources. Microsoft reports the use of an agentic offensive framework (AOF) to automate these post-compromise activities.
 
 ## Attack Chain
-Beginning December 17, 2026, Storm-3429 used stolen secrets to sign in to customer Microsoft 365 tenants as Ivanti-linked Entra applications. This method bypasses password and MFA challenges. The actor conducted reconnaissance, performed mailbox searches, and established persistent access. Microsoft reports the actor used an agentic offensive framework, with Ivanti identifying the use of automated, AI-driven tooling including ARTEX.
-
-## Impact
-Impact is constrained by the existing permissions of the compromised integrations. Integrations with high-privilege permissions, such as Mail.ReadWrite or Directory.Read.All, present the highest risk for data access and unauthorized configuration changes. Microsoft has not disclosed the volume of searched mailboxes or whether messages were exfiltrated.
+1. Credential exposure: Ivanti identified unauthorized access to a database containing customer-shared ITSM credentials.
+2. Initial access: Storm-3429 uses stolen client secrets to authenticate as organization-owned Ivanti integration applications in Entra ID, bypassing interactive sign-in and MFA.
+3. Discovery: The actor leverages Microsoft Graph to enumerate tenants, users, groups, directory roles, applications, service principals, and managed devices.
+4. Persistence: The actor adds new client secrets and certificates to existing applications and service principals to maintain long-term access.
+5. Azure credential access: If the compromised application has sufficient privileges, the actor retrieves Azure storage account keys, AKS cluster admin credentials, and attempts to access Key Vault secrets and keys.
+6. Collection: The actor searches mailboxes for credential-related terms and retrieves targeted email messages.
 
 ## Recommendation
-Ivanti advises customers to treat all credentials shared with the hosted ITSM service as exposed, rotate them, and update the service once it resumes. Prioritize rotation for email, collaboration, and identity management credentials. Defenders should review Entra ID logs for anomalous sign-ins, unauthorized application changes, or Graph activity originating from Ivanti-linked applications. On-premises customers should ensure November 2026 security patches are installed and consider suspending Anonymous User functionality.
+- Identify and remove unauthorized credentials, secrets, and certificates added to applications and service principals within Entra ID.
+- Audit and rotate client secrets for all Ivanti ITSM-related application registrations.
+- Review mailbox access and Role-Based Access Control (RBAC) assignments for applications, specifically focusing on permissions that allow app-only access (e.g., Mail.ReadWrite).
+- Use the Microsoft Defender XDR alerts and hunting guidance provided by Microsoft to detect anomalous sign-in patterns and Graph API activity associated with service principals.
