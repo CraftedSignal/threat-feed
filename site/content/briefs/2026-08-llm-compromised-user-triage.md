@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-08-llm-compromised-user-triage
 event_id: brief-2026-08-llm-compromised-user-triage
-revision: 3
-activity_at: "2026-12-17T11:03:04Z"
+revision: 4
+activity_at: "2026-12-28T18:51:37Z"
 revision_history:
   - revision: 2
     at: "2026-12-15T18:12:17Z"
@@ -35,11 +35,25 @@ revision_history:
       - updates
     source_urls:
       - https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/command_and_control_curl_activity_llm_triage.toml
-title: 'Elastic Stack: LLM-based compromised user triage rule'
+  - revision: 4
+    at: "2026-12-28T18:51:37Z"
+    checksum: sha256:b19c1cbdb1ce5b920050e943c62b8b73ee2e1f7b127b2630f1a79215fca33b0c
+    summary: added coverage for Elastic Stack
+    changed_fields:
+      - action_plan
+      - content
+      - lastmod
+      - summary
+      - tags
+      - title
+      - updates
+    source_urls:
+      - https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/multiple_alerts_llm_compromised_user_triage.toml
+title: 'Elastic Stack: LLM-Based Compromised User Triage Rule'
 slug: 2026-08-llm-compromised-user-triage
-description: Elastic has introduced a higher-order detection rule that uses LLM analysis to correlate multiple security alerts for a single user to identify potential account compromise.
+description: Elastic introduced a higher-order detection rule that uses LLM-based analysis on aggregated security alerts to prioritize potential user account compromises.
 date: "2026-08-01T01:42:24Z"
-lastmod: "2026-12-17T10:57:44Z"
+lastmod: "2026-12-28T18:46:39Z"
 type: advisory
 types:
   - advisory
@@ -64,6 +78,7 @@ tags:
   - Threat Detection
   - LLM
   - Identity and Access Audit
+  - Product News
 vendors:
   - Elastic
 products:
@@ -128,6 +143,9 @@ action_plan:
       owner: Detection Engineering
       due: 7d
       evidence: Rule ID 3dc4e312-346b-4a10-b05f-450e1eeab91c
+    - action: Inventory environment for Elastic Stack version requirements (9.4.0+) and available LLM connectors.
+      owner: Detection Engineering
+      due: 72h
   hunt_leads:
     - lead: Investigate users with alerts spanning multiple hosts, even if they do not meet the 3-alert threshold of the automated rule.
       technique_id: T1021
@@ -144,6 +162,12 @@ action_plan:
       owner: SOC
       addresses: Compromised credential persistence
       evidence: Detection rule investigation guide
+    - action: Implement the LLM-based triage rule to reduce analyst noise and improve incident prioritization.
+      owner: Detection Engineering
+      addresses: User account compromise triage
+      evidence: Rule provides automated assessment of compromised user status.
+  gaps:
+    - Rule logic aggregates alerts where alert count >= 3 and distinct rules >= 2; ensure detection pipelines meet these thresholds.
 updates:
   - at: "2026-09-19T13:16:30Z"
     level: L1
@@ -173,19 +197,32 @@ updates:
       - elastic
     source_urls:
       - https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/command_and_control_curl_activity_llm_triage.toml
+  - at: "2026-12-28T18:46:39Z"
+    level: L1
+    summary: added coverage for Elastic Stack
+    sources:
+      - elastic
+    source_urls:
+      - https://github.com/elastic/detection-rules/blob/main/rules/cross-platform/multiple_alerts_llm_compromised_user_triage.toml
 ---
 
 ## Overview
 
-Elastic has released a new higher-order detection rule (Rule ID 3dc4e312-346b-4a10-b05f-450e1eeab91c) designed to automate the triage of suspicious user behavior. The rule uses ES|QL and the Elastic Inference Service (defaulting to Claude Sonnet 4.6) to analyze correlated alerts for a single user across multiple hosts and data sources. It evaluates indicators such as MITRE ATT&CK tactic progression, geographic anomalies, and multi-host activity to assign a verdict and confidence score, helping SOC teams prioritize potential credential theft or unauthorized access.
+Elastic has released a higher-order ES|QL detection rule (ID: 3dc4e312-346b-4a10-b05f-450e1eeab91c) designed to automate the triage of suspicious user behavior. The rule aggregates security alerts by user and leverages the Elastic Inference Service with Claude Sonnet 4.6 to analyze patterns for indicators of compromise.
 
-## Impact
+## Analysis Capabilities
 
-The rule assists in identifying account compromise by aggregating disparate alerts into a summarized finding. It is designed to flag activity indicative of lateral movement or unauthorized credential use. The rule specifically filters for users with 3 to 50 alerts across at least two distinct rule types.
+The detection logic evaluates several factors to determine account risk, including:
+- Multi-host activity potentially indicating lateral movement.
+- MITRE ATT&CK tactic progression.
+- Geographic anomalies derived from source IP data.
+- Specific alert rule triggers associated with credential access.
+
+The LLM provides a structured output including a verdict (True Positive, False Positive, or Suspicious), a confidence score, and a summary of the assessment.
 
 ## Recommendation
 
-- Deploy this rule in environments running Elastic Stack 9.4.0 or later with appropriate Elastic Inference Service configurations.
-- For high-confidence alerts (>0.9), consider immediate account suspension, password resets, and MFA re-enrollment.
-- Review the `Esql.summary` and `Esql.confidence` fields provided by the LLM output to evaluate the rationale for the flag.
-- Conduct follow-up investigations by correlating alert data with HR systems, directory logs, and recent authentication patterns.
+- Deploy the "LLM-Based Compromised User Triage by User" rule on Elastic Stack version 9.4.0 or later.
+- Configure the required LLM connector (Claude Sonnet 4.6) within the Elastic Inference Service. The `.anthropic-claude-4.6-sonnet-completion` completion command requires Elastic Stack 9.3.0 or later.
+- Monitor the `Esql.summary` and `Esql.confidence` fields in security dashboards for high-risk triage signals.
+- Establish an internal process for reviewing users flagged with a confidence score > 0.9, including potential session token revocation and credential resets.
