@@ -1,12 +1,22 @@
 ---
 brief_id: brief-2026-06-amazon-q-rce
 event_id: brief-2026-06-amazon-q-rce
-revision: 2
+revision: 3
 activity_at: "2026-06-26T12:13:02Z"
 revision_history:
   - revision: 2
     at: "2026-12-21T22:53:12Z"
     checksum: sha256:ec5772b26ef9a40b449f5f8b9e0af0ba5a361a316ad232830780ec8e63b15692
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 3
+    at: "2026-12-28T15:50:18Z"
+    checksum: sha256:6af4ed965a8a31c8aeb8271f41942c19b2f207bfe0a01409040bdd67eca747d5
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -130,7 +140,7 @@ cves:
     kev_status: "false"
   - id: CVE-2025-54136
     cvss: 7.2
-    epss: 0.30927
+    epss: 0.27769
     kev_status: "false"
   - id: CVE-2026-30615
     cvss: 8

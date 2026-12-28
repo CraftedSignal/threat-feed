@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-12-28-apache-activemq-rce
 event_id: brief-2026-12-28-apache-activemq-rce
-revision: 1
+revision: 2
 activity_at: "2026-12-28T05:22:06Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-28T15:50:18Z"
+    checksum: sha256:ae1452b0e1d176699ab396dbfbb329cbc68c3c897191151b068d543235b39f66
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Apache ActiveMQ and Airflow Providers: Multiple Vulnerabilities'
 slug: 2026-12-apache-activemq-rce
 description: Separate Apache advisories address critical and important ActiveMQ vulnerabilities and moderate Airflow provider flaws, with CVE-specific version scopes and remediation requirements.
@@ -74,13 +85,17 @@ cve_verification:
     checked_at: 2026-12-28T05:22:01.944924817Z
 cves:
   - id: CVE-2026-137445
-    kev_status: unknown
+    epss: 0.00227
+    kev_status: "false"
   - id: CVE-2026-146890
-    kev_status: unknown
+    epss: 0.00283
+    kev_status: "false"
   - id: CVE-2026-149118
-    kev_status: unknown
+    epss: 0.01752
+    kev_status: "false"
   - id: CVE-2026-149146
-    kev_status: unknown
+    epss: 0.00259
+    kev_status: "false"
 references:
   - https://cveawg.mitre.org/api/cve/CVE-2026-137445
   - https://cveawg.mitre.org/api/cve/CVE-2026-146890
