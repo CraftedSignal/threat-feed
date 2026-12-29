@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 30
-activity_at: "2026-12-29T00:00:58Z"
+revision: 31
+activity_at: "2026-12-29T01:31:24Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -317,11 +317,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-113973
+  - revision: 31
+    at: "2026-12-29T01:31:24Z"
+    checksum: sha256:e2c77f05c7dcb9c4d8ce69dcba72e9ef93979099a829ab9fe8192acc0b4c86c8
+    summary: added CVE-2026-132439
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-132439
 title: Apple Security Updates - December 2026
 slug: 2026-12-apple-security-updates
 description: Roundup of Apple security advisories published in December 2026.
 date: "2026-12-02T20:32:07Z"
-lastmod: "2026-12-28T23:55:16Z"
+lastmod: "2026-12-29T01:30:55Z"
 type: threat
 types:
   - threat
@@ -363,108 +375,112 @@ vendors:
 cve_verification:
   CVE-2022-26704:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-28T23:55:11.366061008Z
+    source: nvd
+    checked_at: 2026-12-29T01:30:49.517688389Z
   CVE-2026-112411:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-28T23:55:11.557959475Z
+    source: nvd
+    checked_at: 2026-12-29T01:30:49.774015435Z
   CVE-2026-112450:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-28T23:55:11.746399972Z
+    source: nvd
+    checked_at: 2026-12-29T01:30:50.046386371Z
   CVE-2026-112461:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-28T23:55:11.940082009Z
+    source: nvd
+    checked_at: 2026-12-29T01:30:50.314632317Z
   CVE-2026-112463:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-28T23:55:12.133236686Z
+    source: nvd
+    checked_at: 2026-12-29T01:30:50.687927201Z
   CVE-2026-112465:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-28T23:55:12.324744283Z
+    source: nvd
+    checked_at: 2026-12-29T01:30:50.927635657Z
   CVE-2026-112527:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-28T23:55:12.51582788Z
+    source: nvd
+    checked_at: 2026-12-29T01:30:51.168574444Z
   CVE-2026-112549:
     status: verified
-    source: cve_program
-    checked_at: 2026-12-28T23:55:12.704900327Z
+    source: nvd
+    checked_at: 2026-12-29T01:30:51.40641535Z
   CVE-2026-112573:
     status: verified
     source: cve_program
-    checked_at: 2026-12-28T23:55:12.893927584Z
+    checked_at: 2026-12-29T01:30:51.679825875Z
   CVE-2026-112583:
     status: verified
     source: cve_program
-    checked_at: 2026-12-28T23:55:13.081416281Z
+    checked_at: 2026-12-29T01:30:51.873582252Z
   CVE-2026-112603:
     status: verified
     source: cve_program
-    checked_at: 2026-12-28T23:55:13.269308678Z
+    checked_at: 2026-12-29T01:30:52.06196182Z
   CVE-2026-112610:
     status: verified
     source: cve_program
-    checked_at: 2026-12-28T23:55:13.456555495Z
+    checked_at: 2026-12-29T01:30:52.250121077Z
   CVE-2026-112661:
     status: verified
     source: cve_program
-    checked_at: 2026-12-28T23:55:13.648334442Z
+    checked_at: 2026-12-29T01:30:52.439855594Z
   CVE-2026-112664:
     status: verified
     source: cve_program
-    checked_at: 2026-12-28T23:55:13.836561259Z
+    checked_at: 2026-12-29T01:30:52.630564661Z
   CVE-2026-112694:
     status: verified
     source: cve_program
-    checked_at: 2026-12-28T23:55:14.025420746Z
+    checked_at: 2026-12-29T01:30:52.819007038Z
   CVE-2026-113953:
     status: verified
     source: cve_program
-    checked_at: 2026-12-28T23:55:14.214897783Z
+    checked_at: 2026-12-29T01:30:53.005114405Z
   CVE-2026-113954:
     status: verified
     source: cve_program
-    checked_at: 2026-12-28T23:55:14.40982709Z
+    checked_at: 2026-12-29T01:30:53.197359412Z
   CVE-2026-113961:
     status: verified
     source: cve_program
-    checked_at: 2026-12-28T23:55:14.599545727Z
+    checked_at: 2026-12-29T01:30:53.385610119Z
   CVE-2026-113969:
     status: verified
     source: cve_program
-    checked_at: 2026-12-28T23:55:14.789734544Z
+    checked_at: 2026-12-29T01:30:53.574820896Z
   CVE-2026-113970:
     status: verified
     source: cve_program
-    checked_at: 2026-12-28T23:55:14.978200641Z
+    checked_at: 2026-12-29T01:30:53.761746963Z
   CVE-2026-113973:
     status: verified
     source: cve_program
-    checked_at: 2026-12-28T23:55:15.169434998Z
+    checked_at: 2026-12-29T01:30:53.95438682Z
   CVE-2026-114015:
     status: verified
     source: cve_program
-    checked_at: 2026-12-28T23:55:15.358983485Z
+    checked_at: 2026-12-29T01:30:54.144639427Z
   CVE-2026-114025:
     status: verified
     source: cve_program
-    checked_at: 2026-12-28T23:55:15.549054262Z
+    checked_at: 2026-12-29T01:30:54.341611244Z
   CVE-2026-132304:
     status: verified
     source: cve_program
-    checked_at: 2026-12-28T23:55:15.735372999Z
+    checked_at: 2026-12-29T01:30:54.530437271Z
+  CVE-2026-132439:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-29T01:30:54.718447788Z
   CVE-2026-132463:
     status: verified
     source: cve_program
-    checked_at: 2026-12-28T23:55:15.923900226Z
+    checked_at: 2026-12-29T01:30:54.959608455Z
   CVE-2026-132557:
     status: verified
     source: cve_program
-    checked_at: 2026-12-28T23:55:16.110199813Z
+    checked_at: 2026-12-29T01:30:55.146308762Z
 cves:
   - id: CVE-2026-113954
     product: iOS
@@ -506,7 +522,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-112461
     cvss: 7.8
-    epss: 0.00213
+    epss: 0.00219
     kev_status: "false"
   - id: CVE-2026-112583
     cvss: 7.8
@@ -536,15 +552,15 @@ cves:
     kev_status: "false"
   - id: CVE-2026-112463
     cvss: 8.8
-    epss: 0.00527
+    epss: 0.00508
     kev_status: "false"
   - id: CVE-2026-112527
     cvss: 7.1
-    epss: 0.0018
+    epss: 0.00187
     kev_status: "false"
   - id: CVE-2026-112549
     cvss: 8.4
-    epss: 0.00195
+    epss: 0.00203
     kev_status: "false"
   - id: CVE-2026-112573
     cvss: 7.5
@@ -570,16 +586,11 @@ cves:
     kev_status: "false"
   - id: CVE-2026-113973
     kev_status: "false"
+  - id: CVE-2026-132439
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-113973
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-132439
 updates:
-  - at: "2026-12-24T16:54:12Z"
-    level: L2
-    summary: added CVE-2026-132304
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-132304
   - at: "2026-12-24T19:14:40Z"
     level: L2
     summary: added CVE-2026-112664
@@ -608,6 +619,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-113973
+  - at: "2026-12-29T01:30:55Z"
+    level: L2
+    summary: added CVE-2026-132439
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-132439
 ---
 
 ## Overview
