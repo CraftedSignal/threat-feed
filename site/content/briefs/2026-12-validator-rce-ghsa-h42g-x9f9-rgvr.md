@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-12-28-validator-rce-ghsa-h42g-x9f9-rgvr
 event_id: brief-2026-12-28-validator-rce-ghsa-h42g-x9f9-rgvr
-revision: 1
+revision: 2
 activity_at: "2026-12-28T22:58:02Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-29T13:49:47Z"
+    checksum: sha256:8d9fcac09fdafae04cbfe86737229f4c4a449db948bb0dbfd453c149638afba8
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Validator remote code execution via schema parameter (CVE-2026-161211)
 slug: 2026-12-validator-rce-ghsa-h42g-x9f9-rgvr
 description: The Nu Html Checker (vnu) web service is vulnerable to unauthenticated remote code execution and local file disclosure through improper validation of user-supplied schema URLs.
@@ -33,6 +44,7 @@ mitre_ttps:
     evidence: When the checker runs as a web service an unauthenticated request can run arbitrary commands on the server.
 cves:
   - id: CVE-2026-161211
+    epss: 0.02955
     kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-h42g-x9f9-rgvr

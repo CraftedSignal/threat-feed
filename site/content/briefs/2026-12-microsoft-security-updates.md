@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 188
+revision: 189
 activity_at: "2026-12-29T03:36:21Z"
 revision_history:
   - revision: 2
@@ -2565,6 +2565,16 @@ revision_history:
   - revision: 188
     at: "2026-12-29T10:05:18Z"
     checksum: sha256:346b934dce0b2322efa49bc396d09d96b35ff2b73fe20269d78aed1ee3d810f9
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 189
+    at: "2026-12-29T13:49:47Z"
+    checksum: sha256:9e3c2142ee51aac3a8a290e70d73d4a2d5936aa58a60a137ef4f1ce05538786e
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -12537,6 +12547,7 @@ cves:
   - id: CVE-2026-134153
     product: Windows
     cvss: 5.9
+    epss: 0.01066
     kev_status: "false"
   - id: CVE-2026-134157
     product: Windows Image Acquisition
@@ -14779,7 +14790,7 @@ cves:
   - id: CVE-2026-105519
     product: Internet Information Services
     cvss: 8.1
-    epss: 0.99906
+    epss: 0.98558
     kev: true
     kev_status: "true"
   - id: CVE-2026-139933
@@ -14811,6 +14822,7 @@ cves:
     epss: 0.01413
     kev_status: "false"
   - id: CVE-2026-124132
+    epss: 0.01111
     kev_status: "false"
   - id: CVE-2026-116716
     epss: 0.01668

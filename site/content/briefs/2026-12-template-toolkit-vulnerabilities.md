@@ -1,12 +1,22 @@
 ---
 brief_id: brief-2026-12-18-template-toolkit-vulnerabilities
 event_id: brief-2026-12-18-template-toolkit-vulnerabilities
-revision: 2
+revision: 3
 activity_at: "2026-12-18T07:35:39Z"
 revision_history:
   - revision: 2
     at: "2026-12-23T05:46:43Z"
     checksum: sha256:e613d4c1993a2463f58f259a64f8d59976b7347a62f0deec8abb43e00d248b58
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 3
+    at: "2026-12-29T13:49:47Z"
+    checksum: sha256:c1b981cc42bf4fab63aaa941d29cb34c5dea005a0bdfe9634752f04acccdb797
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -52,6 +62,7 @@ cves:
     epss: 0.01144
     kev_status: "false"
   - id: CVE-2026-155036
+    epss: 0.01127
     kev_status: "false"
 references:
   - https://seclists.org/oss-sec/2026/q4/1242

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-24-telerik-rce-chain
 event_id: brief-2026-10-24-telerik-rce-chain
-revision: 2
+revision: 3
 activity_at: "2026-11-19T16:15:02Z"
 revision_history:
   - revision: 2
@@ -18,6 +18,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2026-12-29T13:49:47Z"
+    checksum: sha256:2343a4d212c3c9c1d71ae5782c8d583f2d18efc4aaab82f75cdfe537e0f1aa9c
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Progress Telerik Report Server: Pre-authentication Remote Code Execution (CVE-2024-4358 and CVE-2024-1800)'
 slug: 2026-10-telerik-rce-chain
 description: Progress Telerik Report Server is vulnerable to a pre-authentication remote code execution chain involving authentication bypass (CVE-2024-1800) and insecure deserialization (CVE-2024-4358) via the report management API.
@@ -79,7 +89,7 @@ cves:
     kev_status: "false"
   - id: CVE-2024-4358
     cvss: 9.8
-    epss: 0.97482
+    epss: 0.96046
     kev: true
     kev_status: "true"
 references:

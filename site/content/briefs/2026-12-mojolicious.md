@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-12-29-mojolicious
 event_id: brief-2026-12-29-mojolicious
-revision: 1
+revision: 2
 activity_at: "2026-12-29T02:46:53Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-29T13:49:47Z"
+    checksum: sha256:c3abd1fc3390ea7b4704c62f8432312ade1e8edffc4f762d752071bb1494b587
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Mojolicious for Perl: Multiple Vulnerabilities (CVE-2026-110271, CVE-2026-136273, CVE-2026-146559, et al.)'
 slug: 2026-12-mojolicious
 description: Twelve vulnerabilities identified in the Mojolicious web framework for Perl include cross-site scripting (XSS), denial of service (DoS) via algorithmic complexity, and HTTP response handling inconsistencies.
@@ -30,29 +41,40 @@ products:
   - Mojolicious (versions before 9.51)
 cves:
   - id: CVE-2026-110271
-    kev_status: unknown
+    epss: 0.00342
+    kev_status: "false"
   - id: CVE-2026-110274
     kev_status: "false"
   - id: CVE-2026-110276
-    kev_status: unknown
+    epss: 0.00374
+    kev_status: "false"
   - id: CVE-2026-110277
-    kev_status: unknown
+    epss: 0.00374
+    kev_status: "false"
   - id: CVE-2026-136273
-    kev_status: unknown
+    epss: 0.00378
+    kev_status: "false"
   - id: CVE-2026-146559
-    kev_status: unknown
+    epss: 0.00342
+    kev_status: "false"
   - id: CVE-2026-146560
-    kev_status: unknown
+    epss: 0.00342
+    kev_status: "false"
   - id: CVE-2026-146562
-    kev_status: unknown
+    epss: 0.00342
+    kev_status: "false"
   - id: CVE-2026-146563
-    kev_status: unknown
+    epss: 0.00365
+    kev_status: "false"
   - id: CVE-2026-146564
-    kev_status: unknown
+    epss: 0.00342
+    kev_status: "false"
   - id: CVE-2026-160284
-    kev_status: unknown
+    epss: 0.00342
+    kev_status: "false"
   - id: CVE-2026-160285
-    kev_status: unknown
+    epss: 0.00374
+    kev_status: "false"
 references:
   - https://seclists.org/oss-sec/2026/q4/1378
   - https://metacpan.org/dist/Mojolicious

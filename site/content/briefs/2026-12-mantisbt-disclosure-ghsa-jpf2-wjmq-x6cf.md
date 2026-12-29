@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-12-28-mantisbt-disclosure-ghsa-jpf2-wjmq-x6cf
 event_id: brief-2026-12-28-mantisbt-disclosure-ghsa-jpf2-wjmq-x6cf
-revision: 1
+revision: 2
 activity_at: "2026-12-28T19:07:58Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-29T13:49:47Z"
+    checksum: sha256:a0388bec717875c1d21f5c660e2e002ab4a4bc693e7f917dd050649547470e4a
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'MantisBT: Attachment information disclosure (CVE-2026-161167)'
 slug: 2026-12-mantisbt-disclosure-ghsa-jpf2-wjmq-x6cf
 description: MantisBT versions 2.28.4 and earlier are vulnerable to information disclosure during issue cloning and bulk copying workflows, where private file attachments and metadata are incorrectly exposed in new public issues.
@@ -34,6 +45,7 @@ product_versions:
 cves:
   - id: CVE-2026-161167
     cvss: 7.1
+    epss: 0.01064
     kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-jpf2-wjmq-x6cf
