@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 49
-activity_at: "2026-12-29T17:24:52Z"
+revision: 50
+activity_at: "2026-12-29T17:27:51Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -509,6 +509,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-132323
+  - revision: 50
+    at: "2026-12-29T17:27:51Z"
+    checksum: sha256:545e4840dc165b64c2eb470a9866f76cc79f18180bf7c3b04ede34f67f42afd0
+    summary: added CVE-2026-132323
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-132323
 title: Apple Security Updates - December 2026
 slug: 2026-12-apple-security-updates
 description: Roundup of Apple security advisories published in December 2026.
@@ -880,7 +888,7 @@ updates:
 
 ## Overview
 
-This roundup covers 35 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
+This roundup covers 36 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
 
 ## Summary
 
@@ -895,7 +903,7 @@ This roundup covers 35 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-113970](#cve-2026-113970) | n/a | High | 8.8 | 0.59% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113970) (authoritative) |
 | [CVE-2026-113961](#cve-2026-113961) | n/a | High | 7.5 | 0.88% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113961) (authoritative) |
 | [CVE-2026-112461](#cve-2026-112461) | n/a | High | 7.8 | 0.22% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112461) (authoritative) |
-| [CVE-2026-112583](#cve-2026-112583) | n/a | High | 7.8 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112583) (authoritative) |
+| [CVE-2026-112583](#cve-2026-112583) | n/a | High | 7.8 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112583) (authoritative) |
 | [CVE-2022-26704](#cve-2022-26704) | n/a | High | 7.8 | 1.01% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2022-26704) (authoritative) |
 | [CVE-2026-114015](#cve-2026-114015) | n/a | High | 8.1 | 0.89% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-114015) (authoritative) |
 | [CVE-2026-132463](#cve-2026-132463) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132463) (authoritative) |
@@ -921,6 +929,7 @@ This roundup covers 35 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-145396](#cve-2026-145396) | n/a | High | 7.4 | 0.35% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145396) (authoritative) |
 | [CVE-2026-145402](#cve-2026-145402) | n/a | High | 7.4 | 0.35% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145402) (authoritative) |
 | [CVE-2026-145421](#cve-2026-145421) | n/a | High | 7.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145421) (authoritative) |
+| [CVE-2026-132323](#cve-2026-132323) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132323) (authoritative) |
 
 
 ## By product
@@ -1179,3 +1188,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145402
 CVE-2026-145421 is a privilege escalation vulnerability in Apple's HomeView Software and various operating systems. The issue stems from a permissions flaw that allows a local attacker to gain elevated privileges on the affected system. This vulnerability has been remediated through the implementation of additional access restrictions in the specified software updates.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145421
+
+## CVE-2026-132323
+
+CVE-2026-132323 is an out-of-bounds write vulnerability in various Apple operating systems that can be triggered by processing maliciously crafted web content, potentially leading to memory corruption. Security teams should prioritize patching affected Apple devices to the specified versions or later to mitigate the risk of exploitation.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132323
