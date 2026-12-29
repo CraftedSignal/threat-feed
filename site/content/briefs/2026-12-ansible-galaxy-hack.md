@@ -1,0 +1,81 @@
+---
+brief_id: brief-2026-12-29-ansible-galaxy-hack
+event_id: brief-2026-12-29-ansible-galaxy-hack
+revision: 1
+activity_at: "2026-12-29T14:04:17Z"
+title: 'Red Hat Ansible Galaxy: Zero-Day exploitation and credential exposure'
+slug: 2026-12-ansible-galaxy-hack
+description: Red Hat is investigating a security incident involving a zero-day vulnerability in Ansible Galaxy that allowed arbitrary code execution and the exposure of administrative and third-party credentials in public logs.
+date: "2026-12-29T14:04:17Z"
+type: threat
+types:
+  - threat
+severities:
+  - high
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: B
+  credibility: "2"
+  rating: B2
+  likelihood: likely
+qa_status:
+  verdict: pass
+  validation_status: All facts confirmed against SecurityWeek report.
+tags:
+  - supply-chain
+  - vulnerability
+  - credential-exposure
+vendors:
+  - Red Hat
+products:
+  - Ansible Galaxy
+  - Galaxy NG
+  - Private Automation Hub
+mitre_ttps:
+  - tactic_id: TA0001
+    tactic_name: Initial Access
+    technique_id: T1190
+    technique_name: Exploit Public-Facing Application
+    evidence: The intrusion, involving exploitation of a zero-day vulnerability, was discovered by security firm Lava, which traced it to a December 7 attack on Galaxy’s production systems.
+    confidence_band: high
+references:
+  - https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/
+action_plan:
+  priority: immediate_escalation
+  owners:
+    - SOC
+    - Infrastructure Engineering
+  immediate_actions:
+    - action: Force rotation of all API keys, GitHub tokens, and infrastructure credentials used in automation workflows that interact with Ansible Galaxy.
+      owner: SOC
+      due: 24h
+      evidence: Lava found 31 Galaxy API tokens and 62 GitHub user tokens in the logs.
+  hunt_leads:
+    - lead: Audit logs for unauthorized access or suspicious collection upload activity on internal Private Automation Hub or Galaxy NG instances.
+      data_needed:
+        - Application access logs
+        - Collection upload activity logs
+      priority: high
+      confidence: high
+      disposition: hunt_now
+      evidence: Lava notes that registries that organizations host themselves are also likely at risk because Red Hat’s Private Automation Hub and Galaxy NG rely on the same import component.
+  mitigation_plan:
+    - priority: immediate
+      action: Restrict automated collection imports and enforce manual validation of Ansible content until patches for the import component are confirmed and applied.
+      owner: Infrastructure Engineering
+      addresses: Supply chain integrity of automated workflows
+      evidence: The attacker had obtained Galaxy administrator credentials which could be used to push a malicious update to any collection.
+---
+
+## Overview
+Red Hat is currently investigating a security breach affecting the Ansible Galaxy automation registry. Security firm Lava discovered that an attacker exploited a zero-day vulnerability in the platform's collection import process, specifically during the phase where documentation is gathered from uploaded packages. The incident was traced back to activity on December 7, 2026. The vulnerability resulted in the exposure of 31 Galaxy API tokens, 62 GitHub user tokens, database passwords, and AWS keys in public logs. The attacker successfully obtained administrative credentials for the registry, posing a risk of malicious collection distribution.
+
+## Impact
+Successful exploitation resulted in the exposure of highly sensitive credentials, including administrative access tokens for the platform and third-party service credentials (GitHub, AWS). While the extent of malicious collection tampering remains unconfirmed, both Red Hat and third-party researchers have initiated investigations into the integrity of collections uploaded since December 7. The vulnerability also impacts self-hosted environments using Red Hat Private Automation Hub and Galaxy NG, as they share the same vulnerable import component.
+
+## Recommendation
+- Audit all Ansible collections downloaded from Galaxy or other impacted registries since December 7, 2026.
+- Revoke and rotate all credentials, including GitHub tokens, API keys, and AWS keys, that may have been stored or associated with users of the impacted registry.
+- Organizations hosting Private Automation Hub or Galaxy NG instances should review their platform logs for unauthorized activity and ensure they have applied security guidance provided by Red Hat.
+- Monitor official Red Hat security advisories for patches related to the affected import component.
