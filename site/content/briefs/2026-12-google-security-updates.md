@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 183
+revision: 184
 activity_at: "2026-12-27T19:05:41Z"
 revision_history:
   - revision: 2
@@ -2042,6 +2042,16 @@ revision_history:
   - revision: 183
     at: "2026-12-29T13:49:47Z"
     checksum: sha256:4d93b1165cdd3607c2e909d87c71ee6e81b1c20f49c6e40687e7e101799a8e46
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 184
+    at: "2026-12-29T18:31:59Z"
+    checksum: sha256:ff50064ba401b1d6dde3d9d51f512ba48f176c9818e19eebe1b4dc824d2d4dde
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves

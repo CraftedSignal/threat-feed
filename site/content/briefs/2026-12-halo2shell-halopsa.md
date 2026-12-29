@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-28-halo2shell-halopsa
 event_id: brief-2026-12-28-halo2shell-halopsa
-revision: 2
+revision: 3
 activity_at: "2026-12-28T23:09:05Z"
 revision_history:
   - revision: 2
@@ -17,6 +17,16 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-160777
+  - revision: 3
+    at: "2026-12-29T18:31:59Z"
+    checksum: sha256:f680015ea1ba661d296c6c5f4f3d6fd5d811b1ba7d92267cf73eb48b2f3e1b9c
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'HaloPSA: Unauthenticated Remote Code Execution via Halo2Shell'
 slug: 2026-12-halo2shell-halopsa
 description: An unauthenticated remote code execution exploit chain dubbed Halo2Shell affects self-hosted HaloPSA servers, allowing attackers to gain SYSTEM-level access.
@@ -61,6 +71,7 @@ cve_verification:
 cves:
   - id: CVE-2026-160777
     cvss: 9.8
+    epss: 0.00997
     kev_status: "false"
 references:
   - https://www.huntress.com/blog/halo2shell-halopsa
