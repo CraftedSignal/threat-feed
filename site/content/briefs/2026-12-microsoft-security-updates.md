@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 194
-activity_at: "2026-12-29T21:55:20Z"
+revision: 195
+activity_at: "2026-12-29T22:05:08Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -2646,11 +2646,26 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2018-8529
       - https://nvd.nist.gov/vuln/detail/CVE-2019-0813
       - https://nvd.nist.gov/vuln/detail/CVE-2023-29347
+  - revision: 195
+    at: "2026-12-29T22:05:08Z"
+    checksum: sha256:0ebe91506fe6d9790423048d3445c44cf3376a6d9a4598287273b23dd70f770d
+    summary: added CVE-2018-8522, CVE-2018-8524
+    changed_fields:
+      - content
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2018-8522
+      - https://nvd.nist.gov/vuln/detail/CVE-2018-8524
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-29T21:40:36Z"
+lastmod: "2026-12-29T22:04:20Z"
 type: threat
 types:
   - threat
@@ -2774,6 +2789,7 @@ cpes:
   - cpe:2.3:a:microsoft:microsoft.powershell.archive:1.2.2.0:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:microsoft_365:-:*:*:*:*:macos:*:*
   - cpe:2.3:a:microsoft:mono:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:office:2019:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:office_2016:-:*:*:*:-:*:x64:*
   - cpe:2.3:a:microsoft:office_2016:-:*:*:*:-:*:x86:*
   - cpe:2.3:a:microsoft:office_2019:-:*:*:*:*:*:x64:*
@@ -2784,7 +2800,12 @@ cpes:
   - cpe:2.3:a:microsoft:office_2024:-:*:*:*:ltsc:-:x64:*
   - cpe:2.3:a:microsoft:office_2024:-:*:*:*:ltsc:-:x86:*
   - cpe:2.3:a:microsoft:office_2024:-:*:*:*:ltsc:macos:-:*
+  - cpe:2.3:a:microsoft:office_365_proplus:-:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:office_online_server:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:outlook:2010:sp2:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:outlook:2013:sp1:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:outlook:2016:*:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:outlook_rt:2013:sp1:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:powershell:*:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:powershell:6.0:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:powershell:6.1:*:*:*:*:*:*:*
@@ -2882,7 +2903,11 @@ cpes:
   - cpe:2.3:o:microsoft:windows_11_26h2:*:*:*:*:*:*:x64:*
   - cpe:2.3:o:microsoft:windows_7:-:sp1:*:*:*:*:*:*
   - cpe:2.3:o:microsoft:windows_8.1:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:microsoft:windows_8.1:-:*:*:*:pro_n:*:*:*
   - cpe:2.3:o:microsoft:windows_rt_8.1:-:*:*:*:*:*:*:*
+  - cpe:2.3:o:microsoft:windows_server_2008:-:sp2:*:*:*:*:*:*
+  - cpe:2.3:o:microsoft:windows_server_2008:r2:*:*:*:*:*:x64:*
+  - cpe:2.3:o:microsoft:windows_server_2008:r2:sp1:*:*:*:*:*:*
   - cpe:2.3:o:microsoft:windows_server_2008:r2:sp1:*:*:*:*:itanium:*
   - cpe:2.3:o:microsoft:windows_server_2008:r2:sp1:*:*:*:*:x64:*
   - cpe:2.3:o:microsoft:windows_server_2012:-:*:*:*:*:*:*:*
@@ -2912,6 +2937,26 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-29T21:34:51.430765093Z
+  CVE-2018-8415:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-29T22:01:22.338771902Z
+  CVE-2018-8450:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-29T22:01:35.725781873Z
+  CVE-2018-8476:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-29T22:03:52.447311276Z
+  CVE-2018-8522:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-29T22:04:05.62954107Z
+  CVE-2018-8524:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-29T22:04:18.133712526Z
   CVE-2018-8529:
     status: verified
     source: nvd
@@ -15114,37 +15159,57 @@ cves:
     cvss: 9.8
     epss: 0.13455
     kev_status: "false"
+  - id: CVE-2018-8415
+    cvss: 3.3
+    epss: 0.01185
+    kev_status: "false"
+  - id: CVE-2018-8450
+    cvss: 7.5
+    epss: 0.16079
+    kev_status: "false"
+  - id: CVE-2018-8476
+    cvss: 8.1
+    epss: 0.64828
+    kev_status: "false"
+  - id: CVE-2018-8522
+    cvss: 7.8
+    epss: 0.19059
+    kev_status: "false"
+  - id: CVE-2018-8524
+    cvss: 7.8
+    epss: 0.19059
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2018-8529
+  - https://nvd.nist.gov/vuln/detail/CVE-2018-8524
 updates:
-  - at: "2026-12-29T19:47:11Z"
+  - at: "2026-12-29T22:01:24Z"
     level: L2
-    summary: added CVE-2026-23660
+    summary: added CVE-2018-8415, CVE-2018-8450
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-23660
-  - at: "2026-12-29T21:39:57Z"
+      - https://nvd.nist.gov/vuln/detail/CVE-2018-8415
+      - https://nvd.nist.gov/vuln/detail/CVE-2018-8450
+  - at: "2026-12-29T22:03:55Z"
     level: L2
-    summary: added CVE-2018-8609
+    summary: added CVE-2018-8476
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2018-8609
-  - at: "2026-12-29T21:40:10Z"
+      - https://nvd.nist.gov/vuln/detail/CVE-2018-8476
+  - at: "2026-12-29T22:04:07Z"
     level: L2
-    summary: added CVE-2018-8529, CVE-2019-0813, CVE-2023-29347
+    summary: added CVE-2018-8522, CVE-2018-8524
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2019-0813
-      - https://nvd.nist.gov/vuln/detail/CVE-2023-29347
-      - https://nvd.nist.gov/vuln/detail/CVE-2018-8529
+      - https://nvd.nist.gov/vuln/detail/CVE-2018-8522
+      - https://nvd.nist.gov/vuln/detail/CVE-2018-8524
 ---
 
 ## Overview
 
-This roundup covers 1443 Microsoft security vulnerabilities. CVSS base scores range from 2.1 to 10.0. 4 are listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, .NET Framework, 365 Apps, 365 Copilot, ASP.NET Core, Active Directory, Active Directory Lightweight Directory Services, ActiveX Installer Service, Application Information Services, Application Virtualization, Authenticator, Azure API Management, Azure Arc-enabled SQL Server, Azure CLI, Azure Center for SAP Solutions, Azure CycleCloud, Azure Data Explorer plugin, Azure DevOps CLI, Azure DevOps Server, Azure Functions, Azure Kubernetes Service, Azure Portal, Azure SQL Database, Azure SQL Managed Instance, Azure Storage Library, Background Intelligent Transfer Service, Bluetooth Driver, BranchCache, CNG Key Isolation Service, Client Server Run-Time Subsystem, Color Management, Common Log File System Driver, Configuration Manager, Console Window Host, Content Delivery Manager, Copilot, CoreShell, DHCP Server, DNS Server, DWM Core Library, Defender for Identity, Desktop Window Manager, Diagnostic Policy Service, DirectX, Dynamics 365, Dynamics NAV, EAPHost Service, Encrypting File System, Entra Connect Sync, Excel, Exchange Online, Exchange Server, GitHub Copilot, Graphics Component, HTTP.sys, Host Guardian Service, Hyper-V, Identity Manager, Internet Explorer, Internet Information Services, Internet Messaging API, Intune, Local Security Authority, Local Security Authority Server, M365 Copilot, Microsoft Authentication Library, Microsoft AutoUpdate, Microsoft Defender, Microsoft Graphics Component, Microsoft Management Infrastructure, Microsoft Office Excel, Microsoft QUIC, Mono, NuGet Client, Office, Office Access, Office Click-To-Run, Office Excel, Office Outlook, Office PowerPoint, Office Project, Office Publisher, Office SharePoint, Office Visio, Office Word, OneDrive, OneNote, OpenSSH for Windows, Outlook, PowerPoint, PowerShell, PowerShellGet, Profile Data Roaming Service, Push Message Routing Service, PushToInstall Service, Quality Windows Audio/Video Experience, Remote Desktop, Remote Desktop Client, Remote Desktop Licensing Service, Remote Desktop Services, Routing and Remote Access Service, SQL Server, SQL Server ODBC Driver, Servicing Stack Updates, SharePoint, Skype for Business, SymCrypt, Teams, Teams SDK, Telnet Client, Trace Data Helper, User Experience Virtualization, UxTheme Library, Virtual Hard Disk, Visual Studio, Visual Studio 2022, Visual Studio Code, Windows, Windows 10, Windows Admin Center, Windows App, Windows App Client for Windows Desktop, Windows App Store, Windows AppX Deployment Service, Windows Assigned Access, Windows Audio Service, Windows Autopilot, Windows Bind Filter Driver, Windows Biometric Service, Windows Broadcast DVR User Service, Windows CD-ROM Driver, Windows CNG Key Isolation Service, Windows COM, Windows COM+ Event System Service, Windows Camera Frame Server, Windows Camera Frame Server Monitor, Windows Client for NFS, Windows Client/Server Runtime Subsystem, Windows Cloud Files Mini Filter Driver, Windows CloudStore, Windows Codecs Library, Windows Compatibility Inventory Service, Windows Compressed Folder, Windows Connect Now Service, Windows Connected Devices Platform Service, Windows Connected User Experiences and Telemetry, Windows Console Driver, Windows CoreShell, Windows Credential Manager, Windows Cryptographic Services, Windows DHCP Client, Windows DHCP Server, Windows DIAL Client, Windows DNS, Windows DNS Server, Windows DWM Core Library, Windows Defender Application Control, Windows Defender Engine, Windows Defender Firewall, Windows Defender Firewall Service, Windows Deployment Services, Windows Device Association Service, Windows Device Query Broker, Windows Diagnostic Execution Service, Windows Diagnostic Policy Service, Windows Distributed File System, Windows Distributed Transaction Coordinator, Windows EAPHost Service, Windows Encrypting File System, Windows Error Reporting, Windows Event Collector Service, Windows Event Logging Service, Windows Failover Cluster, Windows Fast FAT Driver, Windows Fax Compose Form, Windows Fax Service, Windows Fax and Scan Service, Windows File Server Resource Management Service, Windows Filtering Platform, Windows Frame Server Network Camera Source, Windows GDI, Windows GDI+, Windows Graphics Kernel, Windows Group Policy, Windows Group Policy Preference Client, Windows HID Telephony Driver, Windows HTTP Protocol Stack, Windows HTTP.sys, Windows Hello, Windows Host Guardian Service, Windows Hyper-V, Windows IP Routing Management Snapin, Windows Image Acquisition, Windows Imaging Component, Windows Input System, Windows Installer, Windows Isolation Session Service, Windows Kernel, Windows Kernel-Mode Drivers, Windows Link Layer Topology Discovery Protocol, Windows Local Security Authority Subsystem Service, Windows MIDI Service Module, Windows Management Instrumentation, Windows Maps, Windows Media, Windows Media Foundation, Windows Message Queuing, Windows Mobile Broadband, Windows Mobile Device Management, Windows Modern Device Management, Windows MultiPoint Services, Windows NFC Class Extension, Windows Narrator, Windows Network Connection Broker, Windows Network Connectivity Assistant Service, Windows Network File System, Windows Network Setup Service, Windows OLE, Windows Overlay Filter, Windows PCI Bus Driver, Windows Performance Counters, Windows Performance Logs and Alerts Service, Windows Point of Service, Windows Portable Device File System Driver, Windows Portable Device MTP Driver, Windows Print Spooler, Windows Print Spooler Components, Windows Private Character Editor, Windows Problem Steps Recorder, Windows Process State Manager, Windows Program Compatibility Assistant Service, Windows Projected File System, Windows Push Notification Core, Windows Push Notifications, Windows Remote Access API, Windows Remote Access Connection Manager, Windows Remote Assistance, Windows Remote Desktop, Windows Remote Desktop Services, Windows Remote POS Driver, Windows Remote Procedure Call, Windows Resource Manager, Windows Routing and Remote Access Service, Windows SMB, Windows SMB Client, Windows SMB Server, Windows SNMP Service, Windows Search Component, Windows Secure Kernel Mode, Windows Security Center, Windows Sensor Data Service, Windows Server, Windows Services and Controller App, Windows Shell, Windows Smart Card, Windows Standards-Based Storage Management Service, Windows Storage, Windows Storage Management Provider, Windows Storage Port Driver, Windows Storage Spaces Controller, Windows Storport Miniport Driver, Windows Subsystem for Linux, Windows TCP/IP, Windows Task Scheduler, Windows Telephony Service, Windows USB Driver, Windows USB Hub Driver, Windows USB Serial Driver, Windows Universal Disk Format File System Driver, Windows Universal Plug and Play, Windows Universal Plug and Play Device Host, Windows Update Stack, Windows User Manager Service, Windows User Profile Service, Windows Virtual Filtering Platform, Windows WLAN AutoConfig Service, Windows Web Platform Storage, Windows Web Threat Defense User Service, Windows Wi-Fi Driver, Windows WinHTTP, Windows Work Folder Service, Windows Work Folders, Windows Workstation Service, Windows iSCSI, Winlogon.
+This roundup covers 1447 Microsoft security vulnerabilities. CVSS base scores range from 2.1 to 10.0. 4 are listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, .NET Framework, 365 Apps, 365 Copilot, ASP.NET Core, Active Directory, Active Directory Lightweight Directory Services, ActiveX Installer Service, Application Information Services, Application Virtualization, Authenticator, Azure API Management, Azure Arc-enabled SQL Server, Azure CLI, Azure Center for SAP Solutions, Azure CycleCloud, Azure Data Explorer plugin, Azure DevOps CLI, Azure DevOps Server, Azure Functions, Azure Kubernetes Service, Azure Portal, Azure SQL Database, Azure SQL Managed Instance, Azure Storage Library, Background Intelligent Transfer Service, Bluetooth Driver, BranchCache, CNG Key Isolation Service, Client Server Run-Time Subsystem, Color Management, Common Log File System Driver, Configuration Manager, Console Window Host, Content Delivery Manager, Copilot, CoreShell, DHCP Server, DNS Server, DWM Core Library, Defender for Identity, Desktop Window Manager, Diagnostic Policy Service, DirectX, Dynamics 365, Dynamics NAV, EAPHost Service, Encrypting File System, Entra Connect Sync, Excel, Exchange Online, Exchange Server, GitHub Copilot, Graphics Component, HTTP.sys, Host Guardian Service, Hyper-V, Identity Manager, Internet Explorer, Internet Information Services, Internet Messaging API, Intune, Local Security Authority, Local Security Authority Server, M365 Copilot, Microsoft Authentication Library, Microsoft AutoUpdate, Microsoft Defender, Microsoft Graphics Component, Microsoft Management Infrastructure, Microsoft Office Excel, Microsoft QUIC, Mono, NuGet Client, Office, Office Access, Office Click-To-Run, Office Excel, Office Outlook, Office PowerPoint, Office Project, Office Publisher, Office SharePoint, Office Visio, Office Word, OneDrive, OneNote, OpenSSH for Windows, Outlook, PowerPoint, PowerShell, PowerShellGet, Profile Data Roaming Service, Push Message Routing Service, PushToInstall Service, Quality Windows Audio/Video Experience, Remote Desktop, Remote Desktop Client, Remote Desktop Licensing Service, Remote Desktop Services, Routing and Remote Access Service, SQL Server, SQL Server ODBC Driver, Servicing Stack Updates, SharePoint, Skype for Business, SymCrypt, Teams, Teams SDK, Telnet Client, Trace Data Helper, User Experience Virtualization, UxTheme Library, Virtual Hard Disk, Visual Studio, Visual Studio 2022, Visual Studio Code, Windows, Windows 10, Windows Admin Center, Windows App, Windows App Client for Windows Desktop, Windows App Store, Windows AppX Deployment Service, Windows Assigned Access, Windows Audio Service, Windows Autopilot, Windows Bind Filter Driver, Windows Biometric Service, Windows Broadcast DVR User Service, Windows CD-ROM Driver, Windows CNG Key Isolation Service, Windows COM, Windows COM+ Event System Service, Windows Camera Frame Server, Windows Camera Frame Server Monitor, Windows Client for NFS, Windows Client/Server Runtime Subsystem, Windows Cloud Files Mini Filter Driver, Windows CloudStore, Windows Codecs Library, Windows Compatibility Inventory Service, Windows Compressed Folder, Windows Connect Now Service, Windows Connected Devices Platform Service, Windows Connected User Experiences and Telemetry, Windows Console Driver, Windows CoreShell, Windows Credential Manager, Windows Cryptographic Services, Windows DHCP Client, Windows DHCP Server, Windows DIAL Client, Windows DNS, Windows DNS Server, Windows DWM Core Library, Windows Defender Application Control, Windows Defender Engine, Windows Defender Firewall, Windows Defender Firewall Service, Windows Deployment Services, Windows Device Association Service, Windows Device Query Broker, Windows Diagnostic Execution Service, Windows Diagnostic Policy Service, Windows Distributed File System, Windows Distributed Transaction Coordinator, Windows EAPHost Service, Windows Encrypting File System, Windows Error Reporting, Windows Event Collector Service, Windows Event Logging Service, Windows Failover Cluster, Windows Fast FAT Driver, Windows Fax Compose Form, Windows Fax Service, Windows Fax and Scan Service, Windows File Server Resource Management Service, Windows Filtering Platform, Windows Frame Server Network Camera Source, Windows GDI, Windows GDI+, Windows Graphics Kernel, Windows Group Policy, Windows Group Policy Preference Client, Windows HID Telephony Driver, Windows HTTP Protocol Stack, Windows HTTP.sys, Windows Hello, Windows Host Guardian Service, Windows Hyper-V, Windows IP Routing Management Snapin, Windows Image Acquisition, Windows Imaging Component, Windows Input System, Windows Installer, Windows Isolation Session Service, Windows Kernel, Windows Kernel-Mode Drivers, Windows Link Layer Topology Discovery Protocol, Windows Local Security Authority Subsystem Service, Windows MIDI Service Module, Windows Management Instrumentation, Windows Maps, Windows Media, Windows Media Foundation, Windows Message Queuing, Windows Mobile Broadband, Windows Mobile Device Management, Windows Modern Device Management, Windows MultiPoint Services, Windows NFC Class Extension, Windows Narrator, Windows Network Connection Broker, Windows Network Connectivity Assistant Service, Windows Network File System, Windows Network Setup Service, Windows OLE, Windows Overlay Filter, Windows PCI Bus Driver, Windows Performance Counters, Windows Performance Logs and Alerts Service, Windows Point of Service, Windows Portable Device File System Driver, Windows Portable Device MTP Driver, Windows Print Spooler, Windows Print Spooler Components, Windows Private Character Editor, Windows Problem Steps Recorder, Windows Process State Manager, Windows Program Compatibility Assistant Service, Windows Projected File System, Windows Push Notification Core, Windows Push Notifications, Windows Remote Access API, Windows Remote Access Connection Manager, Windows Remote Assistance, Windows Remote Desktop, Windows Remote Desktop Services, Windows Remote POS Driver, Windows Remote Procedure Call, Windows Resource Manager, Windows Routing and Remote Access Service, Windows SMB, Windows SMB Client, Windows SMB Server, Windows SNMP Service, Windows Search Component, Windows Secure Kernel Mode, Windows Security Center, Windows Sensor Data Service, Windows Server, Windows Services and Controller App, Windows Shell, Windows Smart Card, Windows Standards-Based Storage Management Service, Windows Storage, Windows Storage Management Provider, Windows Storage Port Driver, Windows Storage Spaces Controller, Windows Storport Miniport Driver, Windows Subsystem for Linux, Windows TCP/IP, Windows Task Scheduler, Windows Telephony Service, Windows USB Driver, Windows USB Hub Driver, Windows USB Serial Driver, Windows Universal Disk Format File System Driver, Windows Universal Plug and Play, Windows Universal Plug and Play Device Host, Windows Update Stack, Windows User Manager Service, Windows User Profile Service, Windows Virtual Filtering Platform, Windows WLAN AutoConfig Service, Windows Web Platform Storage, Windows Web Threat Defense User Service, Windows Wi-Fi Driver, Windows WinHTTP, Windows Work Folder Service, Windows Work Folders, Windows Workstation Service, Windows iSCSI, Winlogon.
 
 ## Summary
 
@@ -16593,6 +16658,10 @@ This roundup covers 1443 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2019-0813](#cve-2019-0813) | n/a | Critical | 9.8 | 3.54% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2019-0813) (authoritative) |
 | [CVE-2023-29347](#cve-2023-29347) | n/a | High | 8.7 | 1.88% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2023-29347) (authoritative) |
 | [CVE-2018-8529](#cve-2018-8529) | n/a | Critical | 9.8 | 13.46% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2018-8529) (authoritative) |
+| [CVE-2018-8415](#cve-2018-8415) | n/a | Low | 3.3 | 1.19% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2018-8415) (authoritative) |
+| [CVE-2018-8450](#cve-2018-8450) | n/a | High | 7.5 | 16.08% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2018-8450) (authoritative) |
+| [CVE-2018-8476](#cve-2018-8476) | n/a | High | 8.1 | 64.83% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2018-8476) (authoritative) |
+| [CVE-2018-8522](#cve-2018-8522) | n/a | High | 7.8 | 19.06% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2018-8522) (authoritative) |
 
 
 ## By product
@@ -29628,3 +29697,27 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2023-29347
 CVE-2018-8529 is a remote code execution vulnerability in Microsoft Team Foundation Server (TFS) caused by missing basic authorization on communication between the TFS and Search services. An unauthenticated attacker can leverage this lack of authorization to execute arbitrary commands within the Search service context.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2018-8529
+
+## CVE-2018-8415
+
+CVE-2018-8415 is a security feature bypass/tampering vulnerability in Microsoft PowerShell. The vulnerability allows an attacker who has already achieved local access to the system to execute code that avoids logging mechanisms by using specially crafted characters, potentially bypassing security auditing and forensic detection capabilities.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2018-8415
+
+## CVE-2018-8450
+
+CVE-2018-8450 is a remote code execution vulnerability in the Windows Search service caused by improper handling of memory objects. An attacker can exploit this by sending specially crafted messages to the service, either locally to elevate privileges or remotely via an SMB connection, allowing for full system control, unauthorized data access, and the ability to modify or delete data.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2018-8450
+
+## CVE-2018-8476
+
+A remote code execution vulnerability exists in the Windows Deployment Services (WDS) TFTP server component due to improper handling of objects in memory. An attacker can exploit this by sending a specially crafted request to the TFTP service, allowing for arbitrary code execution with elevated permissions on the target server.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2018-8476
+
+## CVE-2018-8522
+
+CVE-2018-8522 is a remote code execution vulnerability in Microsoft Outlook triggered by improper memory object handling. Exploitation requires user interaction, specifically opening a specially crafted file delivered via email or web-based social engineering. Successful exploitation allows an attacker to execute code with the permissions of the logged-in user. The vulnerability is not exploitable via the Outlook Preview Pane.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2018-8522
