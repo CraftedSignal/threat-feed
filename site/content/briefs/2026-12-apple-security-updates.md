@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 31
-activity_at: "2026-12-29T01:31:24Z"
+revision: 32
+activity_at: "2026-12-29T01:34:23Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -329,6 +329,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-132439
+  - revision: 32
+    at: "2026-12-29T01:34:23Z"
+    checksum: sha256:32836e30f7a4b7a4f6f5c7011b8d2af316fe7e0a0db17d4f15e2937aa67573b4
+    summary: added CVE-2026-132439
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-132439
 title: Apple Security Updates - December 2026
 slug: 2026-12-apple-security-updates
 description: Roundup of Apple security advisories published in December 2026.
@@ -630,7 +638,7 @@ updates:
 
 ## Overview
 
-This roundup covers 26 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
+This roundup covers 27 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
 
 ## Summary
 
@@ -644,7 +652,7 @@ This roundup covers 26 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-113969](#cve-2026-113969) | HomeView Software (< 27.2) | High | 7.5 | 0.89% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113969) (authoritative) |
 | [CVE-2026-113970](#cve-2026-113970) | n/a | High | 8.8 | 0.59% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113970) (authoritative) |
 | [CVE-2026-113961](#cve-2026-113961) | n/a | High | 7.5 | 0.88% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113961) (authoritative) |
-| [CVE-2026-112461](#cve-2026-112461) | n/a | High | 7.8 | 0.21% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112461) (authoritative) |
+| [CVE-2026-112461](#cve-2026-112461) | n/a | High | 7.8 | 0.22% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112461) (authoritative) |
 | [CVE-2026-112583](#cve-2026-112583) | n/a | High | 7.8 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112583) (authoritative) |
 | [CVE-2022-26704](#cve-2022-26704) | n/a | High | 7.8 | 1.01% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2022-26704) (authoritative) |
 | [CVE-2026-114015](#cve-2026-114015) | n/a | High | 8.1 | 0.89% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-114015) (authoritative) |
@@ -652,9 +660,9 @@ This roundup covers 26 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-112411](#cve-2026-112411) | n/a | Critical | 9.8 | 0.68% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112411) (authoritative) |
 | [CVE-2026-112610](#cve-2026-112610) | n/a | Medium | 6.1 | 0.22% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112610) (authoritative) |
 | [CVE-2026-112450](#cve-2026-112450) | n/a | High | 8.8 | 0.53% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112450) (authoritative) |
-| [CVE-2026-112463](#cve-2026-112463) | n/a | High | 8.8 | 0.53% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112463) (authoritative) |
-| [CVE-2026-112527](#cve-2026-112527) | n/a | High | 7.1 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112527) (authoritative) |
-| [CVE-2026-112549](#cve-2026-112549) | n/a | High | 8.4 | 0.19% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112549) (authoritative) |
+| [CVE-2026-112463](#cve-2026-112463) | n/a | High | 8.8 | 0.51% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112463) (authoritative) |
+| [CVE-2026-112527](#cve-2026-112527) | n/a | High | 7.1 | 0.19% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112527) (authoritative) |
+| [CVE-2026-112549](#cve-2026-112549) | n/a | High | 8.4 | 0.20% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112549) (authoritative) |
 | [CVE-2026-112573](#cve-2026-112573) | n/a | High | 7.5 | 0.51% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112573) (authoritative) |
 | [CVE-2026-132557](#cve-2026-132557) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132557) (authoritative) |
 | [CVE-2026-132304](#cve-2026-132304) | n/a | High | 8.2 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132304) (authoritative) |
@@ -662,6 +670,7 @@ This roundup covers 26 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-112694](#cve-2026-112694) | n/a | High | 7.8 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112694) (authoritative) |
 | [CVE-2026-112661](#cve-2026-112661) | n/a | High | 8.8 | 0.50% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112661) (authoritative) |
 | [CVE-2026-113973](#cve-2026-113973) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113973) (authoritative) |
+| [CVE-2026-132439](#cve-2026-132439) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132439) (authoritative) |
 
 
 ## By product
@@ -866,3 +875,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112661
 CVE-2026-113973 is an out-of-bounds write vulnerability in Apple software, triggered by processing maliciously crafted 3D models. Successful exploitation can lead to memory corruption and potential arbitrary code execution. Detection engineers should monitor for abnormal application behavior or crashes related to 3D rendering processes across the affected Apple ecosystem.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-113973
+
+## CVE-2026-132439
+
+CVE-2026-132439 is a race condition vulnerability in Apple operating systems and HomeView software that could allow an application to cause unexpected system termination or memory corruption at the kernel level. The issue was resolved through improved locking mechanisms in newer software versions.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132439
