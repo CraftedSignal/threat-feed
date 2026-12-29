@@ -1,0 +1,59 @@
+---
+brief_id: brief-2026-12-29-halopsa-vulnerabilities
+event_id: brief-2026-12-29-halopsa-vulnerabilities
+revision: 1
+activity_at: "2026-12-29T16:14:06Z"
+title: 'HaloPSA: Authentication bypass and unauthorized actions (CVE-2026-160777, CVE-2026-160778)'
+slug: 2026-12-halopsa-vulnerabilities
+description: HaloPSA contains critical vulnerabilities that allow unauthenticated attackers to execute arbitrary SQL, reset passwords, delete tickets, or perform privileged actions, with CVE-2026-160777 reported as being actively exploited.
+date: "2026-12-29T16:14:06Z"
+type: threat
+types:
+  - threat
+severities:
+  - critical
+exploited: true
+exploitation_evidence:
+  status: confirmed_active
+  source_url: https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu
+  observed_at: "2026-12-29T16:14:06Z"
+  confidence: high
+source_assessment:
+  reliability: A
+  credibility: "2"
+  rating: A2
+  likelihood: likely
+cpes:
+  - cpe:2.3:a:halopsa:halopsa:*:*:*:*:*:*:*:*
+products:
+  - HaloPSA
+product_versions:
+  - product: HaloPSA
+    range: < 2.250.115
+  - product: HaloPSA
+    range: '>= 2.251.0, < 2.264.9'
+cves:
+  - id: CVE-2026-160777
+    cvss: 9.8
+    epss: 0.00997
+    kev_status: "false"
+  - id: CVE-2026-160778
+    cvss: 8.1
+    epss: 0.00872
+    kev_status: "false"
+references:
+  - https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu
+  - https://cveawg.mitre.org/api/cve/CVE-2026-160777
+  - https://cveawg.mitre.org/api/cve/CVE-2026-160778
+---
+
+## Overview
+Two critical vulnerabilities have been identified in HaloPSA. CVE-2026-160777 (CVSS 9.3/9.8) is an authentication bypass in the /api/Tickets endpoint. By setting Slack import flags _isimport and _importtype to 'slack', an unauthenticated attacker can submit nested actions, including SQL queries, to elevate privileges, reset administrator passwords, and delete tickets. CVE-2026-160778 (CVSS 8.1/9.2) is a missing authorization vulnerability in the /api/kbarticle/vote endpoint that allows an unauthenticated attacker to process privileged actions if the instance has the required feedback configuration and receives negative knowledge base article feedback.
+
+## Impact
+Unauthenticated attackers can exploit these vulnerabilities to gain administrative control over HaloPSA instances, leading to unauthorized data manipulation, credential reset, and deletion of ticketing data.
+
+## Recommendation
+Upgrade HaloPSA instances to the following versions:
+- For stable releases: upgrade to 2.250.115 or later
+- For beta releases: upgrade to 2.264.9 or later
