@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 29
-activity_at: "2026-12-28T23:57:56Z"
+revision: 30
+activity_at: "2026-12-29T00:00:58Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -309,6 +309,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-113973
+  - revision: 30
+    at: "2026-12-29T00:00:58Z"
+    checksum: sha256:04f5dcb6534ed14ccb0f3f4ff4931b8a0e76398b806ad6f7b1d002d4673755b5
+    summary: added CVE-2026-113973
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-113973
 title: Apple Security Updates - December 2026
 slug: 2026-12-apple-security-updates
 description: Roundup of Apple security advisories published in December 2026.
@@ -604,7 +612,7 @@ updates:
 
 ## Overview
 
-This roundup covers 25 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
+This roundup covers 26 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
 
 ## Summary
 
@@ -635,6 +643,7 @@ This roundup covers 25 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-112664](#cve-2026-112664) | n/a | High | 8.8 | 0.52% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112664) (authoritative) |
 | [CVE-2026-112694](#cve-2026-112694) | n/a | High | 7.8 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112694) (authoritative) |
 | [CVE-2026-112661](#cve-2026-112661) | n/a | High | 8.8 | 0.50% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112661) (authoritative) |
+| [CVE-2026-113973](#cve-2026-113973) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113973) (authoritative) |
 
 
 ## By product
@@ -833,3 +842,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112694
 An out-of-bounds write vulnerability exists in Apple products stemming from improper bounds checking during image processing. A successful exploit allows a remote attacker to trigger memory corruption via a maliciously crafted image, potentially leading to arbitrary code execution or application crashes.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112661
+
+## CVE-2026-113973
+
+CVE-2026-113973 is an out-of-bounds write vulnerability in Apple software, triggered by processing maliciously crafted 3D models. Successful exploitation can lead to memory corruption and potential arbitrary code execution. Detection engineers should monitor for abnormal application behavior or crashes related to 3D rendering processes across the affected Apple ecosystem.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-113973
