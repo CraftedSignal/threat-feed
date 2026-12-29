@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 47
-activity_at: "2026-12-29T07:51:09Z"
+revision: 48
+activity_at: "2026-12-29T07:54:14Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -489,6 +489,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-145421
+  - revision: 48
+    at: "2026-12-29T07:54:14Z"
+    checksum: sha256:c9644834e4e5156b7abe51cf60464f35e380cb1796e41b9b84e1232d9c4a1f21
+    summary: added CVE-2026-145421
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-145421
 title: Apple Security Updates - December 2026
 slug: 2026-12-apple-security-updates
 description: Roundup of Apple security advisories published in December 2026.
@@ -854,7 +862,7 @@ updates:
 
 ## Overview
 
-This roundup covers 34 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
+This roundup covers 35 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
 
 ## Summary
 
@@ -894,6 +902,7 @@ This roundup covers 34 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-132552](#cve-2026-132552) | n/a | High | 7.5 | 1.50% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132552) (authoritative) |
 | [CVE-2026-145396](#cve-2026-145396) | n/a | High | 7.4 | 0.35% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145396) (authoritative) |
 | [CVE-2026-145402](#cve-2026-145402) | n/a | High | 7.4 | 0.35% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145402) (authoritative) |
+| [CVE-2026-145421](#cve-2026-145421) | n/a | High | 7.8 | 0.27% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145421) (authoritative) |
 
 
 ## By product
@@ -1146,3 +1155,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145396
 A memory corruption vulnerability in various Apple operating systems and HomeView Software allows an attacker who has already gained kernel-level code execution to bypass kernel memory protections. This issue suggests an escalation of privilege or defense-evasion capability once initial kernel access is achieved.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145402
+
+## CVE-2026-145421
+
+CVE-2026-145421 is a privilege escalation vulnerability in Apple's HomeView Software and various operating systems. The issue stems from a permissions flaw that allows a local attacker to gain elevated privileges on the affected system. This vulnerability has been remediated through the implementation of additional access restrictions in the specified software updates.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145421
