@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 183
-activity_at: "2026-12-29T03:21:23Z"
+revision: 184
+activity_at: "2026-12-29T03:25:52Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -2510,11 +2510,25 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-67625
       - https://nvd.nist.gov/vuln/detail/CVE-2026-85919
       - https://nvd.nist.gov/vuln/detail/CVE-2026-88083
+  - revision: 184
+    at: "2026-12-29T03:25:52Z"
+    checksum: sha256:b4949a0fc87e69c67553c5d027ab63cd8fa7d2e06e9f2252ca47dc45c47add92
+    summary: added CVE-2026-55002
+    changed_fields:
+      - content
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-55002
 title: Microsoft Security Updates - December 2026
 slug: 2026-12-microsoft-security-updates
 description: Roundup of Microsoft security advisories published in December 2026.
 date: "2026-12-01T09:46:13Z"
-lastmod: "2026-12-29T03:20:44Z"
+lastmod: "2026-12-29T03:25:01Z"
 type: threat
 types:
   - threat
@@ -2654,6 +2668,7 @@ cpes:
   - cpe:2.3:a:microsoft:profile_data_roaming_service:-:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:security_essentials:-:*:*:*:*:*:*:*
   - cpe:2.3:a:microsoft:sharepoint_server:*:*:*:*:subscription:*:*:*
+  - cpe:2.3:a:microsoft:sql_server_2016:*:*:*:*:*:*:x64:*
   - cpe:2.3:a:microsoft:sql_server_2017:*:*:*:*:*:*:x64:*
   - cpe:2.3:a:microsoft:sql_server_2019:*:*:*:*:*:*:x64:*
   - cpe:2.3:a:microsoft:sql_server_2022:*:*:*:*:*:*:x64:*
@@ -2896,6 +2911,14 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-29T03:15:51.425197588Z
+  CVE-2026-54117:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-29T03:24:48.090707296Z
+  CVE-2026-55002:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-29T03:25:00.024375069Z
   CVE-2026-58648:
     status: verified
     source: cve_program
@@ -2932,6 +2955,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-29T03:15:52.794500008Z
+  CVE-2026-68883:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-29T03:22:58.775663168Z
   CVE-2026-69370:
     status: verified
     source: cve_program
@@ -2980,6 +3007,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-29T03:15:54.935409926Z
+  CVE-2026-73028:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-29T03:23:11.45818377Z
   CVE-2026-77480:
     status: verified
     source: nvd
@@ -2988,10 +3019,22 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2026-12-29T03:19:08.704091631Z
+  CVE-2026-77483:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-29T03:23:23.563587431Z
   CVE-2026-77484:
     status: verified
     source: nvd
     checked_at: 2026-12-29T03:19:24.476079237Z
+  CVE-2026-77485:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-29T03:23:35.933188647Z
+  CVE-2026-77487:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-29T03:23:48.263059394Z
   CVE-2026-77909:
     status: verified
     source: nvd
@@ -3072,6 +3115,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-29T03:15:58.397412325Z
+  CVE-2026-88082:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-29T03:24:00.339593915Z
   CVE-2026-88083:
     status: verified
     source: nvd
@@ -3084,6 +3131,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-29T03:15:58.585645312Z
+  CVE-2026-94512:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-29T03:24:12.055560581Z
   CVE-2026-95967:
     status: verified
     source: cve_program
@@ -3124,6 +3175,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-29T03:16:00.516913423Z
+  CVE-2026-96956:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-29T03:22:46.55388213Z
   CVE-2026-96995:
     status: verified
     source: cve_program
@@ -14666,31 +14721,77 @@ cves:
     cvss: 7
     epss: 0.00231
     kev_status: "false"
+  - id: CVE-2026-96956
+    cvss: 8
+    epss: 0.00591
+    kev_status: "false"
+  - id: CVE-2026-68883
+    cvss: 8.5
+    epss: 0.00557
+    kev_status: "false"
+  - id: CVE-2026-73028
+    cvss: 8.8
+    epss: 0.0068
+    kev_status: "false"
+  - id: CVE-2026-77483
+    cvss: 8.8
+    epss: 0.0068
+    kev_status: "false"
+  - id: CVE-2026-77485
+    cvss: 7
+    epss: 0.00252
+    kev_status: "false"
+  - id: CVE-2026-77487
+    cvss: 8.8
+    epss: 0.0068
+    kev_status: "false"
+  - id: CVE-2026-88082
+    cvss: 7
+    epss: 0.00231
+    kev_status: "false"
+  - id: CVE-2026-94512
+    cvss: 8.8
+    epss: 0.00701
+    kev_status: "false"
+  - id: CVE-2026-54117
+    cvss: 9.8
+    epss: 0.01503
+    kev_status: "false"
+  - id: CVE-2026-55002
+    cvss: 8.8
+    epss: 0.00798
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-85919
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-55002
 updates:
-  - at: "2026-12-29T03:19:56Z"
+  - at: "2026-12-29T03:23:50Z"
     level: L2
-    summary: added CVE-2026-85886
+    summary: added CVE-2026-77487
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-85886
-  - at: "2026-12-29T03:20:08Z"
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-77487
+  - at: "2026-12-29T03:24:02Z"
     level: L2
-    summary: added CVE-2026-65674 +3
+    summary: added CVE-2026-54117, CVE-2026-88082, CVE-2026-94512
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-88083
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-65674
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-67625
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-85919
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-88082
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-94512
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-54117
+  - at: "2026-12-29T03:25:01Z"
+    level: L2
+    summary: added CVE-2026-55002
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-55002
 ---
 
 ## Overview
 
-This roundup covers 1417 Microsoft security vulnerabilities. CVSS base scores range from 2.1 to 10.0. 4 are listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, .NET Framework, 365 Apps, 365 Copilot, ASP.NET Core, Active Directory, Active Directory Lightweight Directory Services, ActiveX Installer Service, Application Information Services, Application Virtualization, Authenticator, Azure API Management, Azure Arc-enabled SQL Server, Azure CLI, Azure Center for SAP Solutions, Azure CycleCloud, Azure Data Explorer plugin, Azure DevOps CLI, Azure DevOps Server, Azure Functions, Azure Kubernetes Service, Azure Portal, Azure SQL Database, Azure SQL Managed Instance, Azure Storage Library, Background Intelligent Transfer Service, Bluetooth Driver, BranchCache, CNG Key Isolation Service, Client Server Run-Time Subsystem, Color Management, Common Log File System Driver, Configuration Manager, Console Window Host, Content Delivery Manager, Copilot, CoreShell, DHCP Server, DNS Server, DWM Core Library, Defender for Identity, Desktop Window Manager, Diagnostic Policy Service, DirectX, Dynamics 365, Dynamics NAV, EAPHost Service, Encrypting File System, Entra Connect Sync, Excel, Exchange Online, Exchange Server, GitHub Copilot, Graphics Component, HTTP.sys, Host Guardian Service, Hyper-V, Identity Manager, Internet Explorer, Internet Information Services, Internet Messaging API, Intune, Local Security Authority, Local Security Authority Server, M365 Copilot, Microsoft Authentication Library, Microsoft AutoUpdate, Microsoft Defender, Microsoft Graphics Component, Microsoft Management Infrastructure, Microsoft Office Excel, Microsoft QUIC, Mono, NuGet Client, Office, Office Access, Office Click-To-Run, Office Excel, Office Outlook, Office PowerPoint, Office Project, Office Publisher, Office SharePoint, Office Visio, Office Word, OneDrive, OneNote, OpenSSH for Windows, Outlook, PowerPoint, PowerShell, PowerShellGet, Profile Data Roaming Service, Push Message Routing Service, PushToInstall Service, Quality Windows Audio/Video Experience, Remote Desktop, Remote Desktop Client, Remote Desktop Licensing Service, Remote Desktop Services, Routing and Remote Access Service, SQL Server, SQL Server ODBC Driver, Servicing Stack Updates, SharePoint, Skype for Business, SymCrypt, Teams, Teams SDK, Telnet Client, Trace Data Helper, User Experience Virtualization, UxTheme Library, Virtual Hard Disk, Visual Studio, Visual Studio 2022, Visual Studio Code, Windows, Windows 10, Windows Admin Center, Windows App, Windows App Client for Windows Desktop, Windows App Store, Windows AppX Deployment Service, Windows Assigned Access, Windows Audio Service, Windows Autopilot, Windows Bind Filter Driver, Windows Biometric Service, Windows Broadcast DVR User Service, Windows CD-ROM Driver, Windows CNG Key Isolation Service, Windows COM, Windows COM+ Event System Service, Windows Camera Frame Server, Windows Camera Frame Server Monitor, Windows Client for NFS, Windows Client/Server Runtime Subsystem, Windows Cloud Files Mini Filter Driver, Windows CloudStore, Windows Codecs Library, Windows Compatibility Inventory Service, Windows Compressed Folder, Windows Connect Now Service, Windows Connected Devices Platform Service, Windows Connected User Experiences and Telemetry, Windows Console Driver, Windows CoreShell, Windows Credential Manager, Windows Cryptographic Services, Windows DHCP Client, Windows DHCP Server, Windows DIAL Client, Windows DNS, Windows DNS Server, Windows DWM Core Library, Windows Defender Application Control, Windows Defender Engine, Windows Defender Firewall, Windows Defender Firewall Service, Windows Deployment Services, Windows Device Association Service, Windows Device Query Broker, Windows Diagnostic Execution Service, Windows Diagnostic Policy Service, Windows Distributed File System, Windows Distributed Transaction Coordinator, Windows EAPHost Service, Windows Encrypting File System, Windows Error Reporting, Windows Event Collector Service, Windows Event Logging Service, Windows Failover Cluster, Windows Fast FAT Driver, Windows Fax Compose Form, Windows Fax Service, Windows Fax and Scan Service, Windows File Server Resource Management Service, Windows Filtering Platform, Windows Frame Server Network Camera Source, Windows GDI, Windows GDI+, Windows Graphics Kernel, Windows Group Policy, Windows Group Policy Preference Client, Windows HID Telephony Driver, Windows HTTP Protocol Stack, Windows HTTP.sys, Windows Hello, Windows Host Guardian Service, Windows Hyper-V, Windows IP Routing Management Snapin, Windows Image Acquisition, Windows Imaging Component, Windows Input System, Windows Installer, Windows Isolation Session Service, Windows Kernel, Windows Kernel-Mode Drivers, Windows Link Layer Topology Discovery Protocol, Windows Local Security Authority Subsystem Service, Windows MIDI Service Module, Windows Management Instrumentation, Windows Maps, Windows Media, Windows Media Foundation, Windows Message Queuing, Windows Mobile Broadband, Windows Mobile Device Management, Windows Modern Device Management, Windows MultiPoint Services, Windows NFC Class Extension, Windows Narrator, Windows Network Connection Broker, Windows Network Connectivity Assistant Service, Windows Network File System, Windows Network Setup Service, Windows OLE, Windows Overlay Filter, Windows PCI Bus Driver, Windows Performance Counters, Windows Performance Logs and Alerts Service, Windows Point of Service, Windows Portable Device File System Driver, Windows Portable Device MTP Driver, Windows Print Spooler, Windows Print Spooler Components, Windows Private Character Editor, Windows Problem Steps Recorder, Windows Process State Manager, Windows Program Compatibility Assistant Service, Windows Projected File System, Windows Push Notification Core, Windows Push Notifications, Windows Remote Access API, Windows Remote Access Connection Manager, Windows Remote Assistance, Windows Remote Desktop, Windows Remote Desktop Services, Windows Remote POS Driver, Windows Remote Procedure Call, Windows Resource Manager, Windows Routing and Remote Access Service, Windows SMB, Windows SMB Client, Windows SMB Server, Windows SNMP Service, Windows Search Component, Windows Secure Kernel Mode, Windows Security Center, Windows Sensor Data Service, Windows Server, Windows Services and Controller App, Windows Shell, Windows Smart Card, Windows Standards-Based Storage Management Service, Windows Storage, Windows Storage Management Provider, Windows Storage Port Driver, Windows Storage Spaces Controller, Windows Storport Miniport Driver, Windows Subsystem for Linux, Windows TCP/IP, Windows Task Scheduler, Windows Telephony Service, Windows USB Driver, Windows USB Hub Driver, Windows USB Serial Driver, Windows Universal Disk Format File System Driver, Windows Universal Plug and Play, Windows Universal Plug and Play Device Host, Windows Update Stack, Windows User Manager Service, Windows User Profile Service, Windows Virtual Filtering Platform, Windows WLAN AutoConfig Service, Windows Web Platform Storage, Windows Web Threat Defense User Service, Windows Wi-Fi Driver, Windows WinHTTP, Windows Work Folder Service, Windows Work Folders, Windows Workstation Service, Windows iSCSI, Winlogon.
+This roundup covers 1427 Microsoft security vulnerabilities. CVSS base scores range from 2.1 to 10.0. 4 are listed in the CISA Known Exploited Vulnerabilities catalog. The issues affect .NET, .NET Core, .NET Framework, 365 Apps, 365 Copilot, ASP.NET Core, Active Directory, Active Directory Lightweight Directory Services, ActiveX Installer Service, Application Information Services, Application Virtualization, Authenticator, Azure API Management, Azure Arc-enabled SQL Server, Azure CLI, Azure Center for SAP Solutions, Azure CycleCloud, Azure Data Explorer plugin, Azure DevOps CLI, Azure DevOps Server, Azure Functions, Azure Kubernetes Service, Azure Portal, Azure SQL Database, Azure SQL Managed Instance, Azure Storage Library, Background Intelligent Transfer Service, Bluetooth Driver, BranchCache, CNG Key Isolation Service, Client Server Run-Time Subsystem, Color Management, Common Log File System Driver, Configuration Manager, Console Window Host, Content Delivery Manager, Copilot, CoreShell, DHCP Server, DNS Server, DWM Core Library, Defender for Identity, Desktop Window Manager, Diagnostic Policy Service, DirectX, Dynamics 365, Dynamics NAV, EAPHost Service, Encrypting File System, Entra Connect Sync, Excel, Exchange Online, Exchange Server, GitHub Copilot, Graphics Component, HTTP.sys, Host Guardian Service, Hyper-V, Identity Manager, Internet Explorer, Internet Information Services, Internet Messaging API, Intune, Local Security Authority, Local Security Authority Server, M365 Copilot, Microsoft Authentication Library, Microsoft AutoUpdate, Microsoft Defender, Microsoft Graphics Component, Microsoft Management Infrastructure, Microsoft Office Excel, Microsoft QUIC, Mono, NuGet Client, Office, Office Access, Office Click-To-Run, Office Excel, Office Outlook, Office PowerPoint, Office Project, Office Publisher, Office SharePoint, Office Visio, Office Word, OneDrive, OneNote, OpenSSH for Windows, Outlook, PowerPoint, PowerShell, PowerShellGet, Profile Data Roaming Service, Push Message Routing Service, PushToInstall Service, Quality Windows Audio/Video Experience, Remote Desktop, Remote Desktop Client, Remote Desktop Licensing Service, Remote Desktop Services, Routing and Remote Access Service, SQL Server, SQL Server ODBC Driver, Servicing Stack Updates, SharePoint, Skype for Business, SymCrypt, Teams, Teams SDK, Telnet Client, Trace Data Helper, User Experience Virtualization, UxTheme Library, Virtual Hard Disk, Visual Studio, Visual Studio 2022, Visual Studio Code, Windows, Windows 10, Windows Admin Center, Windows App, Windows App Client for Windows Desktop, Windows App Store, Windows AppX Deployment Service, Windows Assigned Access, Windows Audio Service, Windows Autopilot, Windows Bind Filter Driver, Windows Biometric Service, Windows Broadcast DVR User Service, Windows CD-ROM Driver, Windows CNG Key Isolation Service, Windows COM, Windows COM+ Event System Service, Windows Camera Frame Server, Windows Camera Frame Server Monitor, Windows Client for NFS, Windows Client/Server Runtime Subsystem, Windows Cloud Files Mini Filter Driver, Windows CloudStore, Windows Codecs Library, Windows Compatibility Inventory Service, Windows Compressed Folder, Windows Connect Now Service, Windows Connected Devices Platform Service, Windows Connected User Experiences and Telemetry, Windows Console Driver, Windows CoreShell, Windows Credential Manager, Windows Cryptographic Services, Windows DHCP Client, Windows DHCP Server, Windows DIAL Client, Windows DNS, Windows DNS Server, Windows DWM Core Library, Windows Defender Application Control, Windows Defender Engine, Windows Defender Firewall, Windows Defender Firewall Service, Windows Deployment Services, Windows Device Association Service, Windows Device Query Broker, Windows Diagnostic Execution Service, Windows Diagnostic Policy Service, Windows Distributed File System, Windows Distributed Transaction Coordinator, Windows EAPHost Service, Windows Encrypting File System, Windows Error Reporting, Windows Event Collector Service, Windows Event Logging Service, Windows Failover Cluster, Windows Fast FAT Driver, Windows Fax Compose Form, Windows Fax Service, Windows Fax and Scan Service, Windows File Server Resource Management Service, Windows Filtering Platform, Windows Frame Server Network Camera Source, Windows GDI, Windows GDI+, Windows Graphics Kernel, Windows Group Policy, Windows Group Policy Preference Client, Windows HID Telephony Driver, Windows HTTP Protocol Stack, Windows HTTP.sys, Windows Hello, Windows Host Guardian Service, Windows Hyper-V, Windows IP Routing Management Snapin, Windows Image Acquisition, Windows Imaging Component, Windows Input System, Windows Installer, Windows Isolation Session Service, Windows Kernel, Windows Kernel-Mode Drivers, Windows Link Layer Topology Discovery Protocol, Windows Local Security Authority Subsystem Service, Windows MIDI Service Module, Windows Management Instrumentation, Windows Maps, Windows Media, Windows Media Foundation, Windows Message Queuing, Windows Mobile Broadband, Windows Mobile Device Management, Windows Modern Device Management, Windows MultiPoint Services, Windows NFC Class Extension, Windows Narrator, Windows Network Connection Broker, Windows Network Connectivity Assistant Service, Windows Network File System, Windows Network Setup Service, Windows OLE, Windows Overlay Filter, Windows PCI Bus Driver, Windows Performance Counters, Windows Performance Logs and Alerts Service, Windows Point of Service, Windows Portable Device File System Driver, Windows Portable Device MTP Driver, Windows Print Spooler, Windows Print Spooler Components, Windows Private Character Editor, Windows Problem Steps Recorder, Windows Process State Manager, Windows Program Compatibility Assistant Service, Windows Projected File System, Windows Push Notification Core, Windows Push Notifications, Windows Remote Access API, Windows Remote Access Connection Manager, Windows Remote Assistance, Windows Remote Desktop, Windows Remote Desktop Services, Windows Remote POS Driver, Windows Remote Procedure Call, Windows Resource Manager, Windows Routing and Remote Access Service, Windows SMB, Windows SMB Client, Windows SMB Server, Windows SNMP Service, Windows Search Component, Windows Secure Kernel Mode, Windows Security Center, Windows Sensor Data Service, Windows Server, Windows Services and Controller App, Windows Shell, Windows Smart Card, Windows Standards-Based Storage Management Service, Windows Storage, Windows Storage Management Provider, Windows Storage Port Driver, Windows Storage Spaces Controller, Windows Storport Miniport Driver, Windows Subsystem for Linux, Windows TCP/IP, Windows Task Scheduler, Windows Telephony Service, Windows USB Driver, Windows USB Hub Driver, Windows USB Serial Driver, Windows Universal Disk Format File System Driver, Windows Universal Plug and Play, Windows Universal Plug and Play Device Host, Windows Update Stack, Windows User Manager Service, Windows User Profile Service, Windows Virtual Filtering Platform, Windows WLAN AutoConfig Service, Windows Web Platform Storage, Windows Web Threat Defense User Service, Windows Wi-Fi Driver, Windows WinHTTP, Windows Work Folder Service, Windows Work Folders, Windows Workstation Service, Windows iSCSI, Winlogon.
 
 ## Summary
 
@@ -16113,6 +16214,16 @@ This roundup covers 1417 Microsoft security vulnerabilities. CVSS base scores ra
 | [CVE-2026-88083](#cve-2026-88083) | n/a | High | 7.5 | 0.49% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-88083) (authoritative) |
 | [CVE-2026-65674](#cve-2026-65674) | n/a | High | 8.8 | 1.62% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-65674) (authoritative) |
 | [CVE-2026-67625](#cve-2026-67625) | n/a | High | 8.5 | 0.56% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-67625) (authoritative) |
+| [CVE-2026-85919](#cve-2026-85919) | n/a | High | 7.0 | 0.23% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-85919) (authoritative) |
+| [CVE-2026-96956](#cve-2026-96956) | n/a | High | 8.0 | 0.59% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-96956) (authoritative) |
+| [CVE-2026-68883](#cve-2026-68883) | n/a | High | 8.5 | 0.56% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-68883) (authoritative) |
+| [CVE-2026-73028](#cve-2026-73028) | n/a | High | 8.8 | 0.68% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-73028) (authoritative) |
+| [CVE-2026-77483](#cve-2026-77483) | n/a | High | 8.8 | 0.68% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-77483) (authoritative) |
+| [CVE-2026-77485](#cve-2026-77485) | n/a | High | 7.0 | 0.25% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-77485) (authoritative) |
+| [CVE-2026-77487](#cve-2026-77487) | n/a | High | 8.8 | 0.68% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-77487) (authoritative) |
+| [CVE-2026-88082](#cve-2026-88082) | n/a | High | 7.0 | 0.23% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-88082) (authoritative) |
+| [CVE-2026-94512](#cve-2026-94512) | n/a | High | 8.8 | 0.70% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-94512) (authoritative) |
+| [CVE-2026-54117](#cve-2026-54117) | n/a | Critical | 9.8 | 1.50% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-54117) (authoritative) |
 
 
 ## By product
@@ -28992,3 +29103,63 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-65674
 CVE-2026-67625 is a heap-based buffer overflow vulnerability in Microsoft SQL Server that enables an authorized attacker to achieve remote code execution over a network. The vulnerability impacts multiple versions of SQL Server including 2017, 2019, 2022, and 2025.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-67625
+
+## CVE-2026-85919
+
+CVE-2026-85919 is a heap-based buffer overflow vulnerability in Microsoft SQL Server that enables an authorized local attacker to escalate their privileges. Successful exploitation requires existing authorized access to the database environment, allowing the attacker to perform actions with higher privileges than intended.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-85919
+
+## CVE-2026-96956
+
+CVE-2026-96956 is a stack-based buffer overflow vulnerability in Microsoft SQL Server. An authorized attacker can exploit this vulnerability over a network to achieve privilege escalation.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-96956
+
+## CVE-2026-68883
+
+CVE-2026-68883 describes a heap-based buffer overflow vulnerability in Microsoft SQL Server versions 2017, 2019, 2022, and 2025. The vulnerability allows an authenticated attacker to perform privilege escalation over a network.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-68883
+
+## CVE-2026-73028
+
+CVE-2026-73028 is a privilege escalation vulnerability in Microsoft SQL Server caused by improper access control. An attacker who has already achieved authorized access to the database environment can leverage this flaw to elevate their privileges over the network.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-73028
+
+## CVE-2026-77483
+
+CVE-2026-77483 describes a vulnerability involving weak authentication mechanisms within Microsoft SQL Server versions 2017, 2019, 2022, and 2025. This vulnerability allows an already authorized user to elevate their privileges over a network, potentially granting them unauthorized administrative access or escalated permissions beyond their intended scope.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-77483
+
+## CVE-2026-77485
+
+A use-after-free vulnerability exists in Microsoft SQL Server versions 2017, 2019, 2022, and 2025. The flaw allows an authorized local attacker to achieve privilege escalation by exploiting the memory management error during SQL processing.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-77485
+
+## CVE-2026-77487
+
+CVE-2026-77487 describes an improper access control vulnerability in Microsoft SQL Server that allows an authenticated user to perform privilege escalation over the network. Detection should focus on monitoring for unexpected authorization changes or elevation of privileges originating from authorized database accounts.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-77487
+
+## CVE-2026-88082
+
+CVE-2026-88082 is a heap-based buffer overflow vulnerability in Microsoft SQL Server that allows an authorized local attacker to escalate their privileges. Successful exploitation requires the attacker to already have local access to the system.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-88082
+
+## CVE-2026-94512
+
+CVE-2026-94512 is a heap-based buffer overflow vulnerability in Microsoft SQL Server that enables an authorized network-based attacker to execute arbitrary code. The vulnerability affects multiple versions of SQL Server including 2017, 2019, 2022, and 2025.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-94512
+
+## CVE-2026-54117
+
+CVE-2026-54117 is a critical deserialization vulnerability in Microsoft SQL Server that allows an unauthenticated attacker to achieve remote code execution over a network. The vulnerability impacts multiple versions of SQL Server including 2016, 2017, 2019, 2022, and 2025. Detection efforts should focus on monitoring anomalous network traffic and child process creation spawned by the SQL Server service process.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-54117
