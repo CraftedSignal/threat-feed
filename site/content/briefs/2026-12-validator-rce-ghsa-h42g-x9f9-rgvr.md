@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-28-validator-rce-ghsa-h42g-x9f9-rgvr
 event_id: brief-2026-12-28-validator-rce-ghsa-h42g-x9f9-rgvr
-revision: 2
-activity_at: "2026-12-28T22:58:02Z"
+revision: 3
+activity_at: "2026-12-29T18:41:37Z"
 revision_history:
   - revision: 2
     at: "2026-12-29T13:49:47Z"
@@ -14,17 +14,37 @@ revision_history:
       - priority_score
       - priority_signals
     maintenance: true
+  - revision: 3
+    at: "2026-12-29T18:41:37Z"
+    checksum: sha256:74029af56d74cb8aee045e1959fadf5fd4c5e5068801359e9cb05df9a535a833
+    summary: exploited:true; KEV CVE-2026-161211
+    changed_fields:
+      - affected_products
+      - cve_verification
+      - cves
+      - exploitation_evidence
+      - lastmod
+      - priority_score
+      - references
+      - updates
+    source_urls:
+      - https://www.cve.org/CVERecord?id=CVE-2026-161211
 title: Validator remote code execution via schema parameter (CVE-2026-161211)
 slug: 2026-12-validator-rce-ghsa-h42g-x9f9-rgvr
 description: The Nu Html Checker (vnu) web service is vulnerable to unauthenticated remote code execution and local file disclosure through improper validation of user-supplied schema URLs.
 date: "2026-12-28T22:58:02Z"
-type: advisory
+lastmod: "2026-12-29T18:40:38Z"
+type: threat
 types:
-  - advisory
+  - threat
 severities:
   - critical
+exploited: true
 exploitation_evidence:
-  status: unknown
+  status: confirmed_active
+  source_url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  observed_at: "2026-12-28T22:58:02Z"
+  confidence: high
 source_assessment: {}
 cpes:
   - cpe:2.3:a:nu.validator:validator:*:*:*:*:*:*:*:*
@@ -33,6 +53,7 @@ cpes:
 vendors:
   - validator
 products:
+  - Nu.Validator
   - nu.validator:validator
   - validator
   - vnu-jar
@@ -42,13 +63,21 @@ mitre_ttps:
     technique_id: T1190
     technique_name: Exploit Public-Facing Application
     evidence: When the checker runs as a web service an unauthenticated request can run arbitrary commands on the server.
+cve_verification:
+  CVE-2026-161211:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-29T18:40:38.806070109Z
 cves:
   - id: CVE-2026-161211
+    cvss: 9.8
     epss: 0.02955
-    kev_status: "false"
+    kev: true
+    kev_status: "true"
 references:
   - https://github.com/advisories/GHSA-h42g-x9f9-rgvr
   - https://cveawg.mitre.org/api/cve/CVE-2026-161211
+  - https://www.cve.org/CVERecord?id=CVE-2026-161211
 action_plan:
   hunt_leads:
     - lead: Identify requests to the validator web service that contain 'schema' or 'preset' parameters with non-whitelisted URLs or malicious patterns (e.g., 'data:' URLs or local path traversal attempts) in query strings or POST bodies.
@@ -60,6 +89,14 @@ action_plan:
       confidence: high
       disposition: hunt_now
       evidence: When the checker runs as a web service an unauthenticated request can run arbitrary commands on the server via 'schema' and 'preset' parameters that accept arbitrary URLs, including 'data:' URLs.
+updates:
+  - at: "2026-12-29T18:40:38Z"
+    level: L3
+    summary: exploited:true; KEV CVE-2026-161211
+    sources:
+      - cisa-kev
+    source_urls:
+      - https://www.cve.org/CVERecord?id=CVE-2026-161211
 ---
 
 ## Overview
