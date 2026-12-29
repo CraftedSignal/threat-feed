@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 180
+revision: 181
 activity_at: "2026-12-27T19:05:41Z"
 revision_history:
   - revision: 2
@@ -2019,6 +2019,16 @@ revision_history:
       - priority_score
       - priority_signals
     maintenance: true
+  - revision: 181
+    at: "2026-12-29T00:43:44Z"
+    checksum: sha256:1e7b00e93c9a579f2ae426ff4aecb26854b2fbf282f485bbcd88672017272686
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
@@ -3860,7 +3870,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-148033
     cvss: 8.8
-    epss: 0.00452
+    epss: 0.00465
     kev_status: "false"
   - id: CVE-2026-141692
     cvss: 9.6
