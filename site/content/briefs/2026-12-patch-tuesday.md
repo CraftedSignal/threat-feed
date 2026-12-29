@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-15-patch-tuesday
 event_id: brief-2026-12-15-patch-tuesday
-revision: 5
+revision: 6
 activity_at: "2026-12-15T20:55:47Z"
 revision_history:
   - revision: 2
@@ -37,6 +37,16 @@ revision_history:
   - revision: 5
     at: "2026-12-28T22:27:59Z"
     checksum: sha256:5685e2b7c539dfeee604e44ed88a2ee7a885bb0e9b33a137fbe164dab7906d61
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 6
+    at: "2026-12-29T21:22:52Z"
+    checksum: sha256:bf47b0eba4d72c65e5991a5a6284cf7dccc545c8acaef890fd4e3512137ede4b
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves

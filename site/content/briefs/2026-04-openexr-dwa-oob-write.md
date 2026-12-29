@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-04-09-openexr-dwa-oob-write
+event_id: brief-2026-04-09-openexr-dwa-oob-write
+revision: 2
+activity_at: "2026-04-09T12:00:00Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-29T21:22:52Z"
+    checksum: sha256:b158736b45ad80877046898d52305a9f04f15cb08eae9a5152a3bad32d379f7f
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: OpenEXR DWA Lossy Decoder Heap Out-of-Bounds Write Vulnerability
 slug: 2026-04-openexr-dwa-oob-write
 description: A heap out-of-bounds write vulnerability exists in OpenEXR's DWA lossy decoder due to integer overflow during block pointer calculation, triggered via crafted DWAA files, leading to crashes during DCT execution.
@@ -8,6 +23,8 @@ types:
   - advisory
 severities:
   - high
+exploitation_evidence:
+  status: unknown
 tags:
   - openexr
   - heap-overflow
@@ -15,19 +32,19 @@ tags:
   - cve-2026-34589
 mitre_ttps:
   - tactic_id: TA0006
-    tactic_name: Execution
+    tactic_name: Credential Access
     technique_id: T1068
     technique_name: Exploitation for Privilege Escalation
 cves:
   - id: CVE-2026-34589
     cvss: 5
-    epss: 0.00028
+    epss: 0.00478
+    kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-p8xc-w3q4-h64x
 iocs:
   - type: url
     value: https://github.com/user-attachments/files/26318786/dwa_scanline_exrcheck.zip
-    context: Proof-of-concept exploit code
 ioc_counts:
   url: 1
 rules:
@@ -55,6 +72,8 @@ rules:
       - linux
 rules_count: 2
 ---
+
+## Overview
 
 A heap out-of-bounds write vulnerability has been identified in the DWA lossy decoder of OpenEXR versions 3.2.0-3.2.6, 3.3.0-3.3.8, and 3.4.0-3.4.8. The vulnerability stems from an integer overflow in the calculation of per-component block pointers within the `internal_dwa_decoder.h` file. When processing a DWAA compressed image with a large width, the multiplication of `numBlocksX * 64` overflows a signed 32-bit integer, resulting in a wrapped pointer. This wrapped pointer is then used in subsequent decoder operations, leading to out-of-bounds memory access during the lossy DCT execution path. This can be triggered using the `exrcheck` tool, impacting systems where OpenEXR is used to process image files.
 

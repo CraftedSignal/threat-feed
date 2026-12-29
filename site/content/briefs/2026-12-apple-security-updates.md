@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 56
+revision: 57
 activity_at: "2026-12-29T20:34:58Z"
 revision_history:
   - revision: 2
@@ -577,6 +577,16 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-132436
+  - revision: 57
+    at: "2026-12-29T21:22:52Z"
+    checksum: sha256:01d89a41d513260cc78ef22fe2f30b604db586d361f6140efc8a236de01df8c7
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Apple Security Updates - December 2026
 slug: 2026-12-apple-security-updates
 description: Roundup of Apple security advisories published in December 2026.
@@ -923,6 +933,7 @@ cves:
     epss: 0.00381
     kev_status: "false"
   - id: CVE-2026-132526
+    epss: 0.01196
     kev_status: "false"
   - id: CVE-2026-132436
     cvss: 8.8
