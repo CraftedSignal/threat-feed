@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 33
-activity_at: "2026-12-29T01:36:28Z"
+revision: 34
+activity_at: "2026-12-29T01:39:33Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -349,6 +349,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-113977
+  - revision: 34
+    at: "2026-12-29T01:39:33Z"
+    checksum: sha256:47f21b5e426914be25ba0b442c0d2c203a5e3083e26a86c83c29746b4998c186
+    summary: added CVE-2026-113977
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-113977
 title: Apple Security Updates - December 2026
 slug: 2026-12-apple-security-updates
 description: Roundup of Apple security advisories published in December 2026.
@@ -658,7 +666,7 @@ updates:
 
 ## Overview
 
-This roundup covers 27 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
+This roundup covers 28 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
 
 ## Summary
 
@@ -691,6 +699,7 @@ This roundup covers 27 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-112661](#cve-2026-112661) | n/a | High | 8.8 | 0.50% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112661) (authoritative) |
 | [CVE-2026-113973](#cve-2026-113973) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113973) (authoritative) |
 | [CVE-2026-132439](#cve-2026-132439) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132439) (authoritative) |
+| [CVE-2026-113977](#cve-2026-113977) | n/a | High | 8.8 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113977) (authoritative) |
 
 
 ## By product
@@ -901,3 +910,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-113973
 CVE-2026-132439 is a race condition vulnerability in Apple operating systems and HomeView software that could allow an application to cause unexpected system termination or memory corruption at the kernel level. The issue was resolved through improved locking mechanisms in newer software versions.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132439
+
+## CVE-2026-113977
+
+An integer overflow vulnerability in Apple HomeView Software and associated operating systems allows for memory corruption when processing a maliciously crafted 3D model. This vulnerability, which carries a CVSS base score of 8.8, can potentially be leveraged for arbitrary code execution if an attacker successfully convinces a user to open a crafted 3D asset.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-113977
