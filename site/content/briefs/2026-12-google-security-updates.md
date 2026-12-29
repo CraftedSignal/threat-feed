@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 185
-activity_at: "2026-12-29T21:46:07Z"
+revision: 186
+activity_at: "2026-12-29T21:55:20Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -2073,6 +2073,15 @@ revision_history:
       - priority_signals
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-158228
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-158230
+  - revision: 186
+    at: "2026-12-29T21:55:20Z"
+    checksum: sha256:b35f9e76a18f636949b497ecc1c2895725a510bd0c445a44121b05cad8a66970
+    summary: added CVE-2026-158228, CVE-2026-158230
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-158228
       - https://nvd.nist.gov/vuln/detail/CVE-2026-158230
@@ -4480,7 +4489,7 @@ updates:
 
 ## Overview
 
-This roundup covers 288 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 289 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -4774,6 +4783,7 @@ This roundup covers 288 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-153291](#cve-2026-153291) | n/a | Critical | 9.6 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153291) (authoritative) |
 | [CVE-2026-153297](#cve-2026-153297) | n/a | Critical | 9.6 | 0.90% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153297) (authoritative) |
 | [CVE-2026-158228](#cve-2026-158228) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158228) (authoritative) |
+| [CVE-2026-158230](#cve-2026-158230) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158230) (authoritative) |
 
 
 ## By product
@@ -6790,3 +6800,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153297
 Google Agent Mesh versions v0.1.0-rc.9 through v0.2.0 contain a vulnerability in the agentmesh-node sidecar where critical endpoints (/ext_authz, /oauth/token) lack authentication. This allows local processes or in-cluster peers to extract static secrets or minted cloud tokens by presenting a valid Biscuit, enabling the bypass of egress constraints and the retrieval of upstream credentials.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-158228
+
+## CVE-2026-158230
+
+Google Agent Mesh versions v0.1.0-rc.9 through v0.2.0 contain an authentication bypass vulnerability in the control plane POST /sts/token handler. The application improperly handles storage errors during the 'served_by' check and audience lookup, causing the service to 'fail open' and skip security checks when transient storage errors occur. This could allow unauthorized access or egress communication due to improperly validated tokens.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-158230
