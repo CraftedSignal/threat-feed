@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 42
-activity_at: "2026-12-29T05:40:40Z"
+revision: 43
+activity_at: "2026-12-29T06:22:18Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -437,11 +437,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-132552
+  - revision: 43
+    at: "2026-12-29T06:22:18Z"
+    checksum: sha256:9ac63497c7510b0976646c36b191747953711f85f4ffda13f1567fe16649f5f7
+    summary: added CVE-2026-145396
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-145396
 title: Apple Security Updates - December 2026
 slug: 2026-12-apple-security-updates
 description: Roundup of Apple security advisories published in December 2026.
 date: "2026-12-02T20:32:07Z"
-lastmod: "2026-12-29T05:37:07Z"
+lastmod: "2026-12-29T06:21:47Z"
 type: threat
 types:
   - threat
@@ -609,6 +621,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2026-12-29T01:30:55.146308762Z
+  CVE-2026-145396:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-29T06:21:46.735272177Z
 cves:
   - id: CVE-2026-113954
     product: iOS
@@ -736,16 +752,13 @@ cves:
     cvss: 7.5
     epss: 0.01496
     kev_status: "false"
+  - id: CVE-2026-145396
+    cvss: 7.4
+    epss: 0.00354
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-132552
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-145396
 updates:
-  - at: "2026-12-29T01:35:58Z"
-    level: L2
-    summary: added CVE-2026-113977
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-113977
   - at: "2026-12-29T02:29:51Z"
     level: L2
     summary: added CVE-2026-132490
@@ -774,6 +787,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-132552
+  - at: "2026-12-29T06:21:47Z"
+    level: L2
+    summary: added CVE-2026-145396
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-145396
 ---
 
 ## Overview
