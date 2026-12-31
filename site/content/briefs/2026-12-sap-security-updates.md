@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-sap-security-updates
 event_id: brief-2026-12-sap-security-updates
-revision: 5
-activity_at: "2026-12-08T08:29:27Z"
+revision: 6
+activity_at: "2026-12-31T13:06:32Z"
 revision_history:
   - revision: 2
     at: "2026-12-08T04:02:16Z"
@@ -55,11 +55,27 @@ revision_history:
       - cves
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-120164
+  - revision: 6
+    at: "2026-12-31T13:06:32Z"
+    checksum: sha256:7de92e132869c407611f7a6f892beb45aa241b99d1b1f1a0d143c68cf5bd7561
+    summary: added CVE-2021-21480
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - priority
+      - priority_score
+      - priority_signals
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2021-21480
 title: SAP Security Updates - December 2026
 slug: 2026-12-sap-security-updates
 description: Roundup of SAP security advisories published in December 2026.
 date: "2026-12-08T03:58:13Z"
-lastmod: "2026-12-08T08:08:37Z"
+lastmod: "2026-12-31T13:05:58Z"
 type: threat
 types:
   - threat
@@ -67,103 +83,121 @@ severities:
   - high
 exploitation_evidence:
   status: unknown
+cpes:
+  - cpe:2.3:a:sap:manufacturing_integration_and_intelligence:15.1:*:*:*:*:*:*:*
+  - cpe:2.3:a:sap:manufacturing_integration_and_intelligence:15.2:*:*:*:*:*:*:*
+  - cpe:2.3:a:sap:manufacturing_integration_and_intelligence:15.3:*:*:*:*:*:*:*
+  - cpe:2.3:a:sap:manufacturing_integration_and_intelligence:15.4:*:*:*:*:*:*:*
 tags:
   - roundup
 vendors:
   - SAP
 cve_verification:
+  CVE-2021-21480:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-31T13:05:55.070734223Z
   CVE-2026-66769:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T04:01:12.736693194Z
+    source: cve_program
+    checked_at: 2026-12-31T13:05:57.78209208Z
   CVE-2026-89109:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T04:01:14.697300122Z
+    source: cve_program
+    checked_at: 2026-12-31T13:05:57.956741507Z
   CVE-2026-89123:
     status: verified
     source: cve_program
-    checked_at: 2026-12-08T04:01:16.035730108Z
+    checked_at: 2026-12-31T13:05:58.133813814Z
   CVE-2026-89132:
     status: verified
-    source: nvd
-    checked_at: 2026-12-08T04:01:18.158009498Z
+    source: cve_program
+    checked_at: 2026-12-31T13:05:58.311387642Z
   CVE-2026-109792:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T04:01:01.115279405Z
+    checked_at: 2026-12-31T13:05:55.566024125Z
   CVE-2026-120161:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T03:58:15.416233561Z
+    checked_at: 2026-12-31T13:05:55.787681882Z
   CVE-2026-120162:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T04:01:04.369743888Z
+    checked_at: 2026-12-31T13:05:56.001969218Z
   CVE-2026-120164:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T08:08:37.377729095Z
+    checked_at: 2026-12-31T13:05:56.208289175Z
   CVE-2026-120166:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T03:58:16.027957459Z
+    checked_at: 2026-12-31T13:05:56.436878761Z
   CVE-2026-120171:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T03:58:17.42280067Z
+    checked_at: 2026-12-31T13:05:56.655732328Z
   CVE-2026-120172:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T03:58:18.864333739Z
+    checked_at: 2026-12-31T13:05:56.904870884Z
   CVE-2026-120174:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T04:01:06.23703367Z
+    checked_at: 2026-12-31T13:05:57.105011281Z
   CVE-2026-120179:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T04:01:08.58142748Z
+    checked_at: 2026-12-31T13:05:57.323873037Z
   CVE-2026-135833:
     status: verified
     source: nvd
-    checked_at: 2026-12-08T04:01:10.956816831Z
+    checked_at: 2026-12-31T13:05:57.523118414Z
 cves:
   - id: CVE-2026-120161
     product: Web Dispatcher
     cvss: 9
+    epss: 0.00729
     kev_status: "false"
   - id: CVE-2026-120166
     product: SAP Cloud SDK for JavaScript
     cvss: 9.6
+    epss: 0.00951
     kev_status: "false"
   - id: CVE-2026-120171
     product: Commerce Cloud
     cvss: 10
+    epss: 0.00665
     kev_status: "false"
   - id: CVE-2026-120172
     product: HANA
     cvss: 9.1
+    epss: 0.01166
     kev_status: "false"
   - id: CVE-2026-109792
     product: NetWeaver Application Server for ABAP
     cvss: 7.5
+    epss: 0.00562
     kev_status: "false"
   - id: CVE-2026-120162
     product: SAP Gateway
     cvss: 7.5
+    epss: 0.00429
     kev_status: "false"
   - id: CVE-2026-120174
     product: Extended Passport
     cvss: 7.5
+    epss: 0.00439
     kev_status: "false"
   - id: CVE-2026-120179
     product: NetWeaver
     cvss: 7.5
+    epss: 0.00456
     kev_status: "false"
   - id: CVE-2026-135833
     product: NetWeaver Application Server ABAP
     cvss: 7.4
+    epss: 0.00352
     kev_status: "false"
   - id: CVE-2026-66769
     product: CommonCryptoLib
@@ -183,17 +217,21 @@ cves:
   - id: CVE-2026-120164
     product: Kyma
     cvss: 10
+    epss: 0.01245
+    kev_status: "false"
+  - id: CVE-2021-21480
+    cvss: 8.8
+    epss: 0.52101
     kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-120164
+  - https://nvd.nist.gov/vuln/detail/CVE-2021-21480
 updates:
-  - at: "2026-12-08T04:01:12Z"
+  - at: "2026-12-08T04:01:14Z"
     level: L2
-    summary: added CVE-2026-66769 +3
+    summary: added CVE-2026-89109, CVE-2026-89123, CVE-2026-89132
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-66769
       - https://nvd.nist.gov/vuln/detail/CVE-2026-89109
       - https://nvd.nist.gov/vuln/detail/CVE-2026-89123
       - https://nvd.nist.gov/vuln/detail/CVE-2026-89132
@@ -204,6 +242,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-120164
+  - at: "2026-12-31T13:05:58Z"
+    level: L2
+    summary: added CVE-2021-21480
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2021-21480
 ---
 
 ## Overview
