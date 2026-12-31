@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-sap-security-updates
 event_id: brief-2026-12-sap-security-updates
-revision: 6
-activity_at: "2026-12-31T13:06:32Z"
+revision: 7
+activity_at: "2026-12-31T13:49:20Z"
 revision_history:
   - revision: 2
     at: "2026-12-08T04:02:16Z"
@@ -69,6 +69,14 @@ revision_history:
       - priority_signals
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2021-21480
+  - revision: 7
+    at: "2026-12-31T13:49:20Z"
+    checksum: sha256:5341edba9170d51d01e15e3fe299d8a360eadb58f073a9c40f16808c030ff03b
+    summary: added CVE-2021-21480
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2021-21480
 title: SAP Security Updates - December 2026
@@ -253,26 +261,27 @@ updates:
 
 ## Overview
 
-This roundup covers 14 SAP security vulnerabilities. CVSS base scores range from 7.4 to 10.0. None are reported as actively exploited at the time of release. The issues affect Commerce Cloud, CommonCryptoLib, Extended Passport, HANA, Kyma, NetWeaver, NetWeaver Application Server ABAP, NetWeaver Application Server for ABAP, SAP Cloud SDK for JavaScript, SAP Gateway, SNC, Web Dispatcher.
+This roundup covers 15 SAP security vulnerabilities. CVSS base scores range from 7.4 to 10.0. None are reported as actively exploited at the time of release. The issues affect Commerce Cloud, CommonCryptoLib, Extended Passport, HANA, Kyma, NetWeaver, NetWeaver Application Server ABAP, NetWeaver Application Server for ABAP, SAP Cloud SDK for JavaScript, SAP Gateway, SNC, Web Dispatcher.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
-| [CVE-2026-120161](#cve-2026-120161) | Web Dispatcher | Critical | 9.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120161) (authoritative) |
-| [CVE-2026-120166](#cve-2026-120166) | SAP Cloud SDK for JavaScript | Critical | 9.6 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120166) (authoritative) |
-| [CVE-2026-120171](#cve-2026-120171) | Commerce Cloud | Critical | 10.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120171) (authoritative) |
-| [CVE-2026-120172](#cve-2026-120172) | HANA | Critical | 9.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120172) (authoritative) |
-| [CVE-2026-109792](#cve-2026-109792) | NetWeaver Application Server for ABAP | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109792) (authoritative) |
-| [CVE-2026-120162](#cve-2026-120162) | SAP Gateway | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120162) (authoritative) |
-| [CVE-2026-120174](#cve-2026-120174) | Extended Passport | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120174) (authoritative) |
-| [CVE-2026-120179](#cve-2026-120179) | NetWeaver | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120179) (authoritative) |
-| [CVE-2026-135833](#cve-2026-135833) | NetWeaver Application Server ABAP | High | 7.4 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135833) (authoritative) |
+| [CVE-2026-120161](#cve-2026-120161) | Web Dispatcher | Critical | 9.0 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120161) (authoritative) |
+| [CVE-2026-120166](#cve-2026-120166) | SAP Cloud SDK for JavaScript | Critical | 9.6 | 0.95% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120166) (authoritative) |
+| [CVE-2026-120171](#cve-2026-120171) | Commerce Cloud | Critical | 10.0 | 0.66% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120171) (authoritative) |
+| [CVE-2026-120172](#cve-2026-120172) | HANA | Critical | 9.1 | 1.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120172) (authoritative) |
+| [CVE-2026-109792](#cve-2026-109792) | NetWeaver Application Server for ABAP | High | 7.5 | 0.56% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-109792) (authoritative) |
+| [CVE-2026-120162](#cve-2026-120162) | SAP Gateway | High | 7.5 | 0.43% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120162) (authoritative) |
+| [CVE-2026-120174](#cve-2026-120174) | Extended Passport | High | 7.5 | 0.44% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120174) (authoritative) |
+| [CVE-2026-120179](#cve-2026-120179) | NetWeaver | High | 7.5 | 0.46% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120179) (authoritative) |
+| [CVE-2026-135833](#cve-2026-135833) | NetWeaver Application Server ABAP | High | 7.4 | 0.35% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135833) (authoritative) |
 | [CVE-2026-66769](#cve-2026-66769) | CommonCryptoLib | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-66769) (authoritative) |
 | [CVE-2026-89109](#cve-2026-89109) | NetWeaver Application Server ABAP | High | 8.1 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89109) (authoritative) |
 | [CVE-2026-89123](#cve-2026-89123) | NetWeaver Application Server for ABAP |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89123) (authoritative) |
 | [CVE-2026-89132](#cve-2026-89132) | SNC | High | 7.5 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-89132) (authoritative) |
-| [CVE-2026-120164](#cve-2026-120164) | Kyma | Critical | 10.0 |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120164) (authoritative) |
+| [CVE-2026-120164](#cve-2026-120164) | Kyma | Critical | 10.0 | 1.24% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120164) (authoritative) |
+| [CVE-2021-21480](#cve-2021-21480) | n/a | High | 8.8 | 52.10% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2021-21480) (authoritative) |
 
 
 ## By product
@@ -410,3 +419,9 @@ Affected products:
 - Kyma
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-120164
+
+## CVE-2021-21480
+
+SAP Manufacturing Integration and Intelligence (MII) is vulnerable to remote code execution due to improper validation of user-provided JSP content within the Self Service Composition Environment (SSCE). An authenticated attacker with sufficient privileges can inject malicious JSP code into dashboard configurations, which is then executed on the server. This vulnerability allows for privilege escalation and arbitrary OS command execution, potentially leading to full system compromise.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2021-21480
