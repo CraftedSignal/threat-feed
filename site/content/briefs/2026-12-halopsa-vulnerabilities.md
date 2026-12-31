@@ -1,12 +1,30 @@
 ---
 brief_id: brief-2026-12-29-halopsa-vulnerabilities
 event_id: brief-2026-12-29-halopsa-vulnerabilities
-revision: 1
-activity_at: "2026-12-29T16:14:06Z"
+revision: 2
+activity_at: "2026-12-31T19:00:10Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-31T19:00:10Z"
+    checksum: sha256:dea2f6d308bacd95adc55d7c909d2fd21e414f8df3318739254a85ec01832537
+    summary: KEV CVE-2026-160777
+    changed_fields:
+      - affected_products
+      - affected_vendors
+      - cpes
+      - cve_verification
+      - cves
+      - exploitation_evidence
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://www.cve.org/CVERecord?id=CVE-2026-160777
 title: 'HaloPSA: Authentication bypass and unauthorized actions (CVE-2026-160777, CVE-2026-160778)'
 slug: 2026-12-halopsa-vulnerabilities
 description: HaloPSA contains critical vulnerabilities that allow unauthenticated attackers to execute arbitrary SQL, reset passwords, delete tickets, or perform privileged actions, with CVE-2026-160777 reported as being actively exploited.
 date: "2026-12-29T16:14:06Z"
+lastmod: "2026-12-31T18:51:36Z"
 type: threat
 types:
   - threat
@@ -15,7 +33,7 @@ severities:
 exploited: true
 exploitation_evidence:
   status: confirmed_active
-  source_url: https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu
+  source_url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
   observed_at: "2026-12-29T16:14:06Z"
   confidence: high
 source_assessment:
@@ -25,6 +43,9 @@ source_assessment:
   likelihood: likely
 cpes:
   - cpe:2.3:a:halopsa:halopsa:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:usehalo:halopsa:*:*:*:*:*:*:*:*
+vendors:
+  - Halo Service Solutions
 products:
   - HaloPSA
 product_versions:
@@ -32,19 +53,38 @@ product_versions:
     range: < 2.250.115
   - product: HaloPSA
     range: '>= 2.251.0, < 2.264.9'
+cve_verification:
+  CVE-2026-160777:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-31T18:37:16.962433607Z
+  CVE-2026-160778:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-31T18:37:17.196727033Z
 cves:
   - id: CVE-2026-160777
     cvss: 9.8
-    epss: 0.00997
-    kev_status: "false"
+    epss: 0.01446
+    kev: true
+    kev_status: "true"
   - id: CVE-2026-160778
     cvss: 8.1
-    epss: 0.00872
+    epss: 0.01049
     kev_status: "false"
 references:
   - https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu
   - https://cveawg.mitre.org/api/cve/CVE-2026-160777
   - https://cveawg.mitre.org/api/cve/CVE-2026-160778
+  - https://www.cve.org/CVERecord?id=CVE-2026-160777
+updates:
+  - at: "2026-12-31T18:51:36Z"
+    level: L3
+    summary: KEV CVE-2026-160777
+    sources:
+      - cisa-kev
+    source_urls:
+      - https://www.cve.org/CVERecord?id=CVE-2026-160777
 ---
 
 ## Overview
