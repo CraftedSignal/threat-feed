@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-22-trellix-hx-vulnerabilities
 event_id: brief-2026-12-22-trellix-hx-vulnerabilities
-revision: 3
-activity_at: "2026-12-23T07:02:32Z"
+revision: 4
+activity_at: "2026-12-31T12:46:28Z"
 revision_history:
   - revision: 2
     at: "2026-12-23T07:02:32Z"
@@ -34,11 +34,23 @@ revision_history:
       - priority_score
       - priority_signals
     maintenance: true
+  - revision: 4
+    at: "2026-12-31T12:46:28Z"
+    checksum: sha256:9d46756d0de5ca20cff07d51053dfb33a6ee57c99b8c5a706edfab2f087029c5
+    summary: KEV CVE-2026-107101; KEV CVE-2026-107105; KEV CVE-2026-13403
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 title: 'Trellix HX Console: Multiple Critical Vulnerabilities'
 slug: 2026-12-trellix-hx-vulnerabilities
 description: Trellix HX Console versions 10.0.5 and all prior versions are affected by three critical, remotely exploitable vulnerabilities.
 date: "2026-12-22T16:23:06Z"
-lastmod: "2026-12-23T07:01:59Z"
+lastmod: "2026-12-31T12:45:29Z"
 type: threat
 types:
   - threat
@@ -73,16 +85,32 @@ product_versions:
     range: < 5.3.3
   - product: Trellix HX-DMZ
     range: < 10.0.5
+cve_verification:
+  CVE-2026-13403:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-24T12:18:13.288764038Z
+  CVE-2026-107101:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-24T12:18:12.374162442Z
+  CVE-2026-107105:
+    status: verified
+    source: nvd
+    checked_at: 2026-12-24T12:18:13.039377902Z
 cves:
   - id: CVE-2026-107101
     epss: 0.00699
-    kev_status: "false"
+    kev: true
+    kev_status: "true"
   - id: CVE-2026-107105
     epss: 0.00702
-    kev_status: "false"
+    kev: true
+    kev_status: "true"
   - id: CVE-2026-13403
     epss: 0.00679
-    kev_status: "false"
+    kev: true
+    kev_status: "true"
 references:
   - https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293
   - https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/
@@ -91,6 +119,13 @@ references:
   - https://cveawg.mitre.org/api/cve/CVE-2026-107105
   - https://cveawg.mitre.org/api/cve/CVE-2026-13403
   - https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/
+  - https://pwn.watch/i/trellix-hx-zero-day-cves-2026-13403-107105-107101
+  - https://support.trellix.com/s/article/000015975
+  - https://advisories.ncsc.nl/2026/ncsc-2026-0568.html
+  - https://euvd.enisa.europa.eu/enisa/EUVD-2026-155649
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-13403
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-107105
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-107101
 action_plan:
   priority: immediate_escalation
   owners:
@@ -123,6 +158,13 @@ updates:
       - securityweek
     source_urls:
       - https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/
+  - at: "2026-12-31T12:45:29Z"
+    level: L3
+    summary: KEV CVE-2026-107101; KEV CVE-2026-107105; KEV CVE-2026-13403
+    sources:
+      - cisa-kev
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 ---
 
 ## Overview
