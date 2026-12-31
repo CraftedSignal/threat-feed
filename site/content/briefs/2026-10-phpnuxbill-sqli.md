@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-10-phpnuxbill-sqli
+event_id: brief-2026-10-phpnuxbill-sqli
+revision: 2
+activity_at: "2026-10-09T15:28:54Z"
+revision_history:
+  - revision: 2
+    at: "2026-12-31T12:53:03Z"
+    checksum: sha256:9b15669fdc02db93006fe4b9f4b2a68c1676c203e77efc81bcc6930d2a556e9c
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Unauthenticated SQL Injection in PHPNuxBill radius.php
 slug: 2026-10-phpnuxbill-sqli
 description: PHPNuxBill versions through 2025.3.20 are vulnerable to an unauthenticated time-based blind SQL injection in the radius.php FreeRADIUS REST endpoint, allowing credential and data exfiltration.
@@ -9,6 +24,16 @@ types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: A
+  credibility: "5"
+  rating: A5
+  likelihood: likely
+qa_status:
+  verdict: pass
+  validation_status: Source confirmed via NVD; detection rules built on expected injection patterns
 cpes:
   - cpe:2.3:a:phpnuxbill:phpnuxbill:*:*:*:*:*:*:*:*
 tags:
@@ -20,7 +45,10 @@ tags:
 vendors:
   - PHPNuxBill
 products:
-  - PHPNuxBill (<= 2025.3.20)
+  - PHPNuxBill
+product_versions:
+  - product: PHPNuxBill
+    range: <= 2025.3.20
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -43,6 +71,12 @@ mitre_ttps:
 cves:
   - id: CVE-2026-108107
     cvss: 9.8
+    epss: 0.01518
+    kev_status: "false"
+  - id: CVE-2026-108108
+    kev_status: unknown
+  - id: CVE-2026-108109
+    kev_status: unknown
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-108107
   - https://nvd.nist.gov/vuln/detail/CVE-2026-108109
@@ -106,6 +140,8 @@ updates:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-108108
 ---
+
+## Overview
 
 PHPNuxBill versions through 2025.3.20 contain a critical unauthenticated SQL injection vulnerability within the radius.php script. The vulnerability exists in the FreeRADIUS REST endpoint, where user-supplied parameters including username, macAddr, and nasid are passed directly into whereRaw() database queries without adequate sanitization. This flaw permits an unauthenticated attacker to execute arbitrary SQL commands against the backend database. By leveraging time-based blind SQL injection techniques, attackers can systematically infer database contents, including sensitive customer records and authentication credentials. This vulnerability represents a high risk to service providers using PHPNuxBill for RADIUS accounting and authentication, as it provides a direct vector for unauthorized data extraction.
 

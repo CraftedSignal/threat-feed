@@ -1,12 +1,22 @@
 ---
 brief_id: brief-2026-12-28-apache-activemq-rce
 event_id: brief-2026-12-28-apache-activemq-rce
-revision: 2
+revision: 3
 activity_at: "2026-12-28T05:22:06Z"
 revision_history:
   - revision: 2
     at: "2026-12-28T15:50:18Z"
     checksum: sha256:ae1452b0e1d176699ab396dbfbb329cbc68c3c897191151b068d543235b39f66
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 3
+    at: "2026-12-31T12:53:03Z"
+    checksum: sha256:7c36db2a44624b1713dd95a753dd830bda969159cdf1cf2dc740b2d1f17af560
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -91,7 +101,7 @@ cves:
     epss: 0.00283
     kev_status: "false"
   - id: CVE-2026-149118
-    epss: 0.01752
+    epss: 0.29311
     kev_status: "false"
   - id: CVE-2026-149146
     epss: 0.00259

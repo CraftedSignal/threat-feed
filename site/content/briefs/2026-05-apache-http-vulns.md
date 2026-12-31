@@ -1,12 +1,22 @@
 ---
 brief_id: brief-2026-05-05-apache-http-vulns
 event_id: brief-2026-05-05-apache-http-vulns
-revision: 2
+revision: 3
 activity_at: "2026-05-05T00:00:00Z"
 revision_history:
   - revision: 2
     at: "2026-12-27T00:02:03Z"
     checksum: sha256:e12c8c66e07171121832c57de77fce6277064fa48b39b95906fe9dea9214ce98
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 3
+    at: "2026-12-31T12:53:03Z"
+    checksum: sha256:af755e8ef151a40c178c119df02c7b23fa097db21485c7a05732996e0bcb6926
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -55,7 +65,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-23918
     cvss: 8.8
-    epss: 0.5138
+    epss: 0.52775
     kev_status: "false"
   - id: CVE-2026-24072
     kev_status: unknown
