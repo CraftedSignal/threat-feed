@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-oracle-security-updates
 event_id: brief-2026-12-oracle-security-updates
-revision: 75
-activity_at: "2026-12-31T17:32:01Z"
+revision: 76
+activity_at: "2026-12-31T17:36:55Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T15:39:38Z"
@@ -910,6 +910,14 @@ revision_history:
       - priority_signals
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-91337
+  - revision: 76
+    at: "2026-12-31T17:36:55Z"
+    checksum: sha256:b3cb00077654853189aabecc4159d7b962708c19cf89d4e391da5810b86ee338
+    summary: added CVE-2026-91337
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-91337
 title: Oracle Security Updates - December 2026
@@ -2480,7 +2488,7 @@ updates:
 
 ## Overview
 
-This roundup covers 188 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.9. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
+This roundup covers 189 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 9.9. None are reported as actively exploited at the time of release. The issues affect Access Manager, Agile Engineering Data Management, Agile PLM, Agile Product Lifecycle Management for Process, Complex Maintenance, Repair and Overhaul, Contract Lifecycle Management for Public Sector, Database Server, E-Business Suite, General Ledger, GraalVM, GraalVM for JDK, HCM Common Architecture, JDK, Java SE, MySQL Cluster, MySQL Router, Oracle Access Manager, Oracle Communications Cloud Native Core Security Edge Protection Proxy, Oracle E-Business Suite, Oracle Financials for Asia/Pacific, PeopleSoft Enterprise FIN Common Objects Argentina, PeopleSoft Enterprise FIN Engineering Brazil, PeopleSoft Enterprise SCM Strategic Sourcing, VM VirtualBox, ZFS Storage Appliance Kit, iProcurement, iSupport.
 
 ## Summary
 
@@ -2497,7 +2505,7 @@ This roundup covers 188 Oracle security vulnerabilities. CVSS base scores range 
 | [CVE-2026-91550](#cve-2026-91550) | Agile Product Lifecycle Management for Process (6.2.4) | High | 8.8 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91550) (authoritative) |
 | [CVE-2026-91573](#cve-2026-91573) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91573) (authoritative) |
 | [CVE-2026-91623](#cve-2026-91623) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91623) (authoritative) |
-| [CVE-2026-91625](#cve-2026-91625) | Agile Product Lifecycle Management for Process (6.2.4) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91625) (authoritative) |
+| [CVE-2026-91625](#cve-2026-91625) | Agile Product Lifecycle Management for Process (6.2.4) | High | 8.2 | 0.29% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91625) (authoritative) |
 | [CVE-2026-91415](#cve-2026-91415) | Java SE (8u503, 8u503-perf, 11.0.32.1, 17.0.20.1, 21.0.12.1, 25.0.4.1, 27) | High | 7.0 | 0.25% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91415) (authoritative) |
 | [CVE-2026-91579](#cve-2026-91579) | n/a | High | 8.8 | 0.22% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91579) (authoritative) |
 | [CVE-2026-91608](#cve-2026-91608) | n/a | High | 7.5 | 0.44% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91608) (authoritative) |
@@ -2509,7 +2517,7 @@ This roundup covers 188 Oracle security vulnerabilities. CVSS base scores range 
 | [CVE-2026-91568](#cve-2026-91568) | n/a | High | 7.7 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91568) (authoritative) |
 | [CVE-2026-91604](#cve-2026-91604) | Agile Product Lifecycle Management for Process (6.2.4) | High | 7.5 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91604) (authoritative) |
 | [CVE-2026-83357](#cve-2026-83357) | GraalVM for JDK (17: 23.0.13.1) | High | 8.1 | 0.38% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83357) (authoritative) |
-| [CVE-2026-83368](#cve-2026-83368) | GraalVM for JDK (17: 23.0.13.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83368) (authoritative) |
+| [CVE-2026-83368](#cve-2026-83368) | GraalVM for JDK (17: 23.0.13.1) | High | 7.0 | 0.23% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83368) (authoritative) |
 | [CVE-2026-87286](#cve-2026-87286) | GraalVM (25.0.4.1) | High | 8.1 | 0.24% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87286) (authoritative) |
 | [CVE-2026-87287](#cve-2026-87287) | GraalVM (25.0.4.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87287) (authoritative) |
 | [CVE-2026-87288](#cve-2026-87288) | GraalVM (25.0.4.1) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87288) (authoritative) |
@@ -2583,7 +2591,7 @@ This roundup covers 188 Oracle security vulnerabilities. CVSS base scores range 
 | [CVE-2026-87402](#cve-2026-87402) | n/a | High | 7.3 | 0.13% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87402) (authoritative) |
 | [CVE-2026-87403](#cve-2026-87403) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87403) (authoritative) |
 | [CVE-2026-91260](#cve-2026-91260) | n/a | High | 7.2 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91260) (authoritative) |
-| [CVE-2026-91316](#cve-2026-91316) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91316) (authoritative) |
+| [CVE-2026-91316](#cve-2026-91316) | n/a | High | 7.2 | 0.45% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91316) (authoritative) |
 | [CVE-2026-91321](#cve-2026-91321) | iProcurement (12.2.3-12.2.15) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91321) (authoritative) |
 | [CVE-2026-127430](#cve-2026-127430) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127430) (authoritative) |
 | [CVE-2026-127434](#cve-2026-127434) | n/a | Critical | 9.6 | 0.44% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127434) (authoritative) |
@@ -2603,7 +2611,7 @@ This roundup covers 188 Oracle security vulnerabilities. CVSS base scores range 
 | [CVE-2026-127445](#cve-2026-127445) | n/a | High | 8.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127445) (authoritative) |
 | [CVE-2026-127446](#cve-2026-127446) | n/a | High | 8.1 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127446) (authoritative) |
 | [CVE-2026-127448](#cve-2026-127448) | n/a | Critical | 9.8 | 0.81% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127448) (authoritative) |
-| [CVE-2026-127441](#cve-2026-127441) | n/a | High | 7.1 | 0.16% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127441) (authoritative) |
+| [CVE-2026-127441](#cve-2026-127441) | n/a | High | 7.1 | 0.20% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127441) (authoritative) |
 | [CVE-2026-127443](#cve-2026-127443) | n/a | High | 8.5 | 0.21% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127443) (authoritative) |
 | [CVE-2026-127444](#cve-2026-127444) | n/a | High | 7.1 | 0.29% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127444) (authoritative) |
 | [CVE-2026-127449](#cve-2026-127449) | n/a | High | 8.2 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127449) (authoritative) |
@@ -2674,6 +2682,7 @@ This roundup covers 188 Oracle security vulnerabilities. CVSS base scores range 
 | [CVE-2026-127454](#cve-2026-127454) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127454) (authoritative) |
 | [CVE-2026-127530](#cve-2026-127530) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127530) (authoritative) |
 | [CVE-2026-127463](#cve-2026-127463) | n/a | Critical | 9.8 | 0.74% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127463) (authoritative) |
+| [CVE-2026-91337](#cve-2026-91337) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-91337) (authoritative) |
 
 
 ## By product
@@ -4035,3 +4044,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127530
 Oracle Internet Directory (OID) within Oracle Fusion Middleware is vulnerable to an unauthenticated, network-accessible exploit via the LDAP protocol. Successful exploitation allows an attacker to achieve a full takeover of the OID service, resulting in complete compromise of confidentiality, integrity, and availability. The vulnerability is rated with a CVSS 3.1 base score of 9.8.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127463
+
+## CVE-2026-91337
+
+Oracle E-Business Suite iProcurement versions 12.2.3 through 12.2.15 contain a vulnerability in the Internal operations component that allows an unauthenticated, network-adjacent attacker to compromise the application. Successful exploitation could lead to the unauthorized creation, deletion, modification, or access of critical iProcurement data. The vulnerability is characterized by a high confidentiality and integrity impact and requires complex conditions to exploit.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-91337
