@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-siemens-security-updates
 event_id: brief-2026-12-siemens-security-updates
-revision: 13
-activity_at: "2026-12-31T15:17:46Z"
+revision: 14
+activity_at: "2026-12-31T15:26:00Z"
 revision_history:
   - revision: 2
     at: "2026-12-08T14:12:48Z"
@@ -135,6 +135,14 @@ revision_history:
       - priority_signals
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-137675
+  - revision: 14
+    at: "2026-12-31T15:26:00Z"
+    checksum: sha256:7fe29396e1dfba5f7c532e4c8e37deb0fcfca878fe5c86521d219837713cc292
+    summary: added CVE-2026-137675
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-137675
 title: Siemens Security Updates - December 2026
@@ -336,22 +344,23 @@ updates:
 
 ## Overview
 
-This roundup covers 10 Siemens security vulnerabilities. CVSS base scores range from 5.3 to 9.8. None are reported as actively exploited at the time of release. The issues affect Polarion, SCALANCE LPE9403, SICAM FCM Configurator, SIMATIC CFU DIQ firmware, SIMATIC Drive Controller, SIMATIC Drive Controller CPU 1504D TF.
+This roundup covers 11 Siemens security vulnerabilities. CVSS base scores range from 5.3 to 9.8. None are reported as actively exploited at the time of release. The issues affect Polarion, SCALANCE LPE9403, SICAM FCM Configurator, SIMATIC CFU DIQ firmware, SIMATIC Drive Controller, SIMATIC Drive Controller CPU 1504D TF.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
-| [CVE-2026-121879](#cve-2026-121879) | SICAM FCM Configurator (All versions) | Critical | 9.8 | 1.03% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121879) (authoritative) |
-| [CVE-2026-101197](#cve-2026-101197) | SCALANCE LPE9403 (All versions) | High | 7.1 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101197) (authoritative) |
-| [CVE-2026-103862](#cve-2026-103862) | Polarion (< V2506.2610) | High | 8.8 | 0.98% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-103862) (authoritative) |
+| [CVE-2026-121879](#cve-2026-121879) | SICAM FCM Configurator (All versions) | Critical | 9.8 | 1.16% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121879) (authoritative) |
+| [CVE-2026-101197](#cve-2026-101197) | SCALANCE LPE9403 (All versions) | High | 7.1 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101197) (authoritative) |
+| [CVE-2026-103862](#cve-2026-103862) | Polarion (< V2506.2610) | High | 8.8 | 1.11% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-103862) (authoritative) |
 | [CVE-2026-136162](#cve-2026-136162) | SIMATIC Drive Controller | High | 7.5 | 0.96% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136162) (authoritative) |
-| [CVE-2022-25622](#cve-2022-25622) | SIMATIC CFU DIQ firmware | Medium | 5.3 | 0.90% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2022-25622) (authoritative) |
+| [CVE-2022-25622](#cve-2022-25622) | SIMATIC CFU DIQ firmware | Medium | 5.3 | 0.98% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2022-25622) (authoritative) |
 | [CVE-2025-40943](#cve-2025-40943) | SIMATIC Drive Controller CPU 1504D TF (< V3.1.6) | Critical | 9.6 | 0.56% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2025-40943) (authoritative) |
 | [CVE-2026-133110](#cve-2026-133110) | SIMATIC Drive Controller | High | 8.5 | 0.74% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133110) (authoritative) |
 | [CVE-2026-121878](#cve-2026-121878) | n/a | Critical | 9.8 | 1.48% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121878) (authoritative) |
-| [CVE-2026-120576](#cve-2026-120576) | n/a | High | 7.3 | 0.24% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120576) (authoritative) |
+| [CVE-2026-120576](#cve-2026-120576) | n/a | High | 7.3 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-120576) (authoritative) |
 | [CVE-2022-34821](#cve-2022-34821) | n/a | High | 7.6 | 2.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2022-34821) (authoritative) |
+| [CVE-2026-137675](#cve-2026-137675) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137675) (authoritative) |
 
 
 ## By product
@@ -472,3 +481,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-120576
 A vulnerability in Siemens networking devices allows an attacker to inject code into specific OpenVPN configuration options. Successful exploitation of this flaw can result in remote code execution with elevated privileges on the affected industrial networking equipment.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2022-34821
+
+## CVE-2026-137675
+
+A resource management vulnerability exists in various Siemens RUGGEDCOM networking devices where unauthenticated management connections are not properly limited or timed out. This allows a remote attacker to exhaust connection resources, effectively preventing legitimate users from accessing device management interfaces (Denial of Service).
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-137675
