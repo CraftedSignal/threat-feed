@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-apple-security-updates
 event_id: brief-2026-12-apple-security-updates
-revision: 60
-activity_at: "2026-12-31T20:14:05Z"
+revision: 61
+activity_at: "2026-12-31T20:26:46Z"
 revision_history:
   - revision: 2
     at: "2026-12-03T18:26:40Z"
@@ -622,6 +622,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-145426
+  - revision: 61
+    at: "2026-12-31T20:26:46Z"
+    checksum: sha256:e62a961664f18e694e5f7cd97842f71e4f9bec5858811e3f535a3a7a4fd3ed43
+    summary: added CVE-2026-145426
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-145426
 title: Apple Security Updates - December 2026
 slug: 2026-12-apple-security-updates
 description: Roundup of Apple security advisories published in December 2026.
@@ -1029,7 +1037,7 @@ updates:
 
 ## Overview
 
-This roundup covers 40 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
+This roundup covers 41 Apple security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software, Xcode, iOS, iPadOS.
 
 ## Summary
 
@@ -1075,6 +1083,7 @@ This roundup covers 40 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-132526](#cve-2026-132526) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132526) (authoritative) |
 | [CVE-2026-132436](#cve-2026-132436) | n/a | High | 8.8 | 0.89% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132436) (authoritative) |
 | [CVE-2026-132508](#cve-2026-132508) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132508) (authoritative) |
+| [CVE-2026-145426](#cve-2026-145426) | n/a | Critical | 9.8 | 0.96% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145426) (authoritative) |
 
 
 ## By product
@@ -1363,3 +1372,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132436
 CVE-2026-132508 is a race condition vulnerability within Apple's operating systems, including iOS, iPadOS, macOS, and visionOS. The flaw arises from inadequate state handling, which can be exploited by an attacker to trigger unexpected system termination or potentially read sensitive kernel memory.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132508
+
+## CVE-2026-145426
+
+CVE-2026-145426 is an out-of-bounds write vulnerability affecting multiple Apple operating systems and HomeView Software. The flaw arises from improper input validation, potentially allowing a malicious application to cause system crashes or gain the ability to write to kernel memory, which could lead to privilege escalation.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145426
