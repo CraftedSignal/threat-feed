@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-28-halo2shell-halopsa
 event_id: brief-2026-12-28-halo2shell-halopsa
-revision: 3
-activity_at: "2026-12-28T23:09:05Z"
+revision: 4
+activity_at: "2026-12-31T19:40:04Z"
 revision_history:
   - revision: 2
     at: "2026-12-28T23:09:05Z"
@@ -27,18 +27,37 @@ revision_history:
       - priority_score
       - priority_signals
     maintenance: true
+  - revision: 4
+    at: "2026-12-31T19:40:04Z"
+    checksum: sha256:e0a5d035e990c7ee16b61019cbe99979dc2487f48348f3261eb802c110571aa0
+    summary: exploited:true; KEV CVE-2026-160777
+    changed_fields:
+      - cves
+      - exploitation_evidence
+      - lastmod
+      - priority
+      - priority_score
+      - priority_signals
+      - references
+      - updates
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 title: 'HaloPSA: Unauthenticated Remote Code Execution via Halo2Shell'
 slug: 2026-12-halo2shell-halopsa
 description: An unauthenticated remote code execution exploit chain dubbed Halo2Shell affects self-hosted HaloPSA servers, allowing attackers to gain SYSTEM-level access.
 date: "2026-12-28T08:17:03Z"
-lastmod: "2026-12-28T23:06:54Z"
-type: advisory
+lastmod: "2026-12-31T19:39:12Z"
+type: threat
 types:
-  - advisory
+  - threat
 severities:
   - critical
+exploited: true
 exploitation_evidence:
-  status: not_observed
+  status: confirmed_active
+  source_url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  observed_at: "2026-12-31T00:00:00Z"
+  confidence: high
 source_assessment:
   reliability: A
   credibility: "1"
@@ -71,13 +90,14 @@ cve_verification:
 cves:
   - id: CVE-2026-160777
     cvss: 9.8
-    epss: 0.00997
-    kev_status: "false"
+    kev: true
+    kev_status: "true"
 references:
   - https://www.huntress.com/blog/halo2shell-halopsa
   - https://pwn.watch/i/halopsa-halo2shell-unauth-rce-zero-day-dec-2026
   - https://status.haloservicesolutions.com/
   - https://nvd.nist.gov/vuln/detail/CVE-2026-160777
+  - https://www.usehalo.com/checking-for-a-halo2shell-exploit
 rules:
   - title: Detect Halo2Shell Exploitation Attempt
     description: Detects potential Halo2Shell exploitation by identifying the process lineage where wkhtmltoimage.exe spawns cmd.exe or powershell.exe.
@@ -95,6 +115,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-160777
+  - at: "2026-12-31T19:39:12Z"
+    level: L3
+    summary: exploited:true; KEV CVE-2026-160777
+    sources:
+      - cisa-kev
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 ---
 
 ### Overview
