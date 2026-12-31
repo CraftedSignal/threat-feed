@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 191
-activity_at: "2026-12-31T14:07:42Z"
+revision: 192
+activity_at: "2026-12-31T14:25:48Z"
 revision_history:
   - revision: 2
     at: "2026-12-01T23:41:05Z"
@@ -2143,6 +2143,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-158226
+  - revision: 192
+    at: "2026-12-31T14:25:48Z"
+    checksum: sha256:688391c090f5395cd3af3222759fefa1e88d266c6053f06f1741f93d6be4fa94
+    summary: added CVE-2026-158226
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-158226
 title: Google Security Updates - December 2026
@@ -4584,7 +4592,7 @@ updates:
 
 ## Overview
 
-This roundup covers 292 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
+This roundup covers 293 Google security vulnerabilities. CVSS base scores range from 7.4 to 9.6. None are reported as actively exploited at the time of release. The issues affect Android, Chrome, Chrome WebView, TensorFlow.
 
 ## Summary
 
@@ -4882,6 +4890,7 @@ This roundup covers 292 Google security vulnerabilities. CVSS base scores range 
 | [CVE-2026-158188](#cve-2026-158188) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158188) (authoritative) |
 | [CVE-2026-158229](#cve-2026-158229) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158229) (authoritative) |
 | [CVE-2026-158227](#cve-2026-158227) | n/a | High | 7.6 | 0.76% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158227) (authoritative) |
+| [CVE-2026-158226](#cve-2026-158226) | n/a | High | 8.6 | 0.75% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-158226) (authoritative) |
 
 
 ## By product
@@ -6922,3 +6931,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-158229
 Google Agent Mesh versions v0.1.0-rc.9 through v0.2.0 are vulnerable to an interpretation conflict in the InspectJSONRPCMCPBody function. Due to inconsistent JSON parsing behavior between the Go-based policy enforcement point (which handles keys case-insensitively and favors the last duplicate key) and case-sensitive backend MCP servers, an attacker can bypass security policy enforcement. By manipulating key casing or providing duplicate keys in MCP JSON-RPC request bodies, an attacker holding restricted credentials can authorize a session or tool invocation that should otherwise be prohibited by the policy enforcement point.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-158227
+
+## CVE-2026-158226
+
+Google Agent Mesh versions v0.1.0-rc.9 through v0.2.0 are vulnerable to an authentication bypass in the Envoy ext_authz and ext_proc policy enforcement points. The vulnerability allows an attacker to spoof the 'X-Mesh-Mcp-Tool' HTTP header to bypass 'allowed_tools' enforcement, enabling the execution of disallowed tools by providing them in the JSON-RPC body while setting the header to an authorized tool. Additionally, ext_authz checks performed without a request body also fail to enforce tool restrictions.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-158226
