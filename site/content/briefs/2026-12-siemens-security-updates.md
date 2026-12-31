@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-siemens-security-updates
 event_id: brief-2026-12-siemens-security-updates
-revision: 12
-activity_at: "2026-12-19T09:22:52Z"
+revision: 13
+activity_at: "2026-12-31T15:17:46Z"
 revision_history:
   - revision: 2
     at: "2026-12-08T14:12:48Z"
@@ -122,11 +122,26 @@ revision_history:
       - priority_score
       - priority_signals
     maintenance: true
+  - revision: 13
+    at: "2026-12-31T15:17:46Z"
+    checksum: sha256:6b1e228f24271b16f8f264a98c4e21e91478942f3393d774278dfe1b56a23f99
+    summary: added CVE-2026-137675
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - priority
+      - priority_score
+      - priority_signals
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-137675
 title: Siemens Security Updates - December 2026
 slug: 2026-12-siemens-security-updates
 description: Roundup of Siemens security advisories published in December 2026.
 date: "2026-12-08T14:05:23Z"
-lastmod: "2026-12-19T08:09:23Z"
+lastmod: "2026-12-31T15:15:14Z"
 type: threat
 types:
   - threat
@@ -170,80 +185,84 @@ cve_verification:
   CVE-2022-25622:
     status: verified
     source: nvd
-    checked_at: 2026-12-18T10:40:43.997448889Z
+    checked_at: 2026-12-31T15:15:11.647891448Z
   CVE-2022-34821:
     status: verified
     source: nvd
-    checked_at: 2026-12-19T08:09:23.344375179Z
+    checked_at: 2026-12-31T15:15:12.255883139Z
   CVE-2025-40943:
     status: verified
     source: nvd
-    checked_at: 2026-12-18T10:40:44.723635948Z
+    checked_at: 2026-12-31T15:15:12.471382916Z
   CVE-2026-33859:
     status: verified
-    source: nvd
-    checked_at: 2026-12-18T10:40:46.572350549Z
+    source: cve_program
+    checked_at: 2026-12-31T15:15:14.662147223Z
   CVE-2026-33860:
     status: verified
-    source: nvd
-    checked_at: 2026-12-18T10:40:46.809526945Z
+    source: cve_program
+    checked_at: 2026-12-31T15:15:14.83593537Z
   CVE-2026-101197:
     status: verified
     source: nvd
-    checked_at: 2026-12-18T10:40:44.953930424Z
+    checked_at: 2026-12-31T15:15:12.683691113Z
   CVE-2026-101198:
     status: verified
     source: nvd
-    checked_at: 2026-12-18T10:40:45.170050551Z
+    checked_at: 2026-12-31T15:15:12.88504237Z
   CVE-2026-103862:
     status: verified
     source: nvd
-    checked_at: 2026-12-18T10:40:45.385923647Z
+    checked_at: 2026-12-31T15:15:13.114807786Z
   CVE-2026-120576:
     status: verified
     source: nvd
-    checked_at: 2026-12-18T23:08:11.117086874Z
+    checked_at: 2026-12-31T15:15:13.331023943Z
   CVE-2026-121878:
     status: verified
     source: nvd
-    checked_at: 2026-12-18T10:40:45.618096974Z
+    checked_at: 2026-12-31T15:15:13.54693186Z
   CVE-2026-121879:
     status: verified
     source: nvd
-    checked_at: 2026-12-18T10:40:45.85664725Z
+    checked_at: 2026-12-31T15:15:13.756389946Z
   CVE-2026-133110:
     status: verified
     source: nvd
-    checked_at: 2026-12-18T10:40:46.089417407Z
+    checked_at: 2026-12-31T15:15:13.971601173Z
   CVE-2026-136162:
     status: verified
     source: nvd
-    checked_at: 2026-12-18T10:40:46.347377912Z
+    checked_at: 2026-12-31T15:15:14.220244139Z
+  CVE-2026-137675:
+    status: verified
+    source: cve_program
+    checked_at: 2026-12-31T15:15:14.482285736Z
 cves:
   - id: CVE-2026-121879
     product: SICAM FCM Configurator (All versions)
     cvss: 9.8
-    epss: 0.01027
+    epss: 0.01164
     kev_status: "false"
   - id: CVE-2026-101197
     product: SCALANCE LPE9403 (All versions)
     cvss: 7.1
-    epss: 0.00326
+    epss: 0.0037
     kev_status: "false"
   - id: CVE-2026-103862
     product: Polarion (< V2506.2610)
     cvss: 8.8
-    epss: 0.0098
+    epss: 0.01111
     kev_status: "false"
   - id: CVE-2026-136162
     product: SIMATIC Drive Controller
     cvss: 7.5
-    epss: 0.00962
+    epss: 0.00963
     kev_status: "false"
   - id: CVE-2022-25622
     product: SIMATIC CFU DIQ firmware
     cvss: 5.3
-    epss: 0.00901
+    epss: 0.00979
     kev_status: "false"
   - id: CVE-2025-40943
     product: SIMATIC Drive Controller CPU 1504D TF (< V3.1.6)
@@ -253,7 +272,7 @@ cves:
   - id: CVE-2026-133110
     product: SIMATIC Drive Controller
     cvss: 8.5
-    epss: 0.00739
+    epss: 0.0074
     kev_status: "false"
   - id: CVE-2026-121878
     cvss: 9.8
@@ -261,11 +280,13 @@ cves:
     kev_status: "false"
   - id: CVE-2026-120576
     cvss: 7.3
-    epss: 0.00242
+    epss: 0.00309
     kev_status: "false"
   - id: CVE-2022-34821
     cvss: 7.6
     epss: 0.02573
+    kev_status: "false"
+  - id: CVE-2026-137675
     kev_status: "false"
   - id: CVE-2026-33859
     kev_status: unknown
@@ -274,15 +295,8 @@ cves:
   - id: CVE-2026-101198
     kev_status: unknown
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2022-34821
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-137675
 updates:
-  - at: "2026-12-08T14:12:12Z"
-    level: L2
-    summary: added CVE-2025-40943
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2025-40943
   - at: "2026-12-08T14:58:00Z"
     level: L2
     summary: added CVE-2026-133110
@@ -311,6 +325,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2022-34821
+  - at: "2026-12-31T15:15:14Z"
+    level: L2
+    summary: added CVE-2026-137675
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-137675
 ---
 
 ## Overview
