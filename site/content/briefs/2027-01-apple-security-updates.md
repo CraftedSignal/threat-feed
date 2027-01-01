@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-apple-security-updates
 event_id: brief-2027-01-apple-security-updates
-revision: 10
-activity_at: "2027-01-01T04:10:59Z"
+revision: 11
+activity_at: "2027-01-01T04:14:09Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T01:43:13Z"
@@ -96,6 +96,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-132415
+  - revision: 11
+    at: "2027-01-01T04:14:09Z"
+    checksum: sha256:dcca0c87837b4b4746ba8aec84df8b74419016c152692810a1b30e2fb0679aa0
+    summary: added CVE-2026-132415
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-132415
 title: Apple Security Updates - January 2027
@@ -216,7 +224,7 @@ updates:
 
 ## Overview
 
-This roundup covers 5 Apple security vulnerabilities. CVSS base scores range from 7.8 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
+This roundup covers 6 Apple security vulnerabilities. CVSS base scores range from 7.8 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
 
 ## Summary
 
@@ -227,6 +235,7 @@ This roundup covers 5 Apple security vulnerabilities. CVSS base scores range fro
 | [CVE-2026-132409](#cve-2026-132409) | n/a | High | 7.8 | 0.30% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132409) (authoritative) |
 | [CVE-2026-145436](#cve-2026-145436) | n/a | Critical | 9.8 | 0.78% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145436) (authoritative) |
 | [CVE-2026-132520](#cve-2026-132520) | n/a | High | 8.8 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132520) (authoritative) |
+| [CVE-2026-132415](#cve-2026-132415) | n/a | High | 8.8 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132415) (authoritative) |
 
 
 ## Recommendation
@@ -271,3 +280,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145436
 A use-after-free vulnerability exists in Apple's Safari browser and associated operating systems, which could allow a remote attacker to achieve memory corruption via maliciously crafted web content.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132520
+
+## CVE-2026-132415
+
+CVE-2026-132415 is a use-after-free vulnerability in Apple's WebKit-based browser engine used across Safari and multiple OS platforms. An attacker can exploit this via maliciously crafted web content to cause memory corruption, potentially leading to arbitrary code execution or a system crash.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132415
