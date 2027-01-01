@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-apple-security-updates
 event_id: brief-2027-01-apple-security-updates
-revision: 25
-activity_at: "2027-01-01T10:58:14Z"
+revision: 26
+activity_at: "2027-01-01T11:42:48Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T01:43:13Z"
@@ -246,11 +246,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-145404
+  - revision: 26
+    at: "2027-01-01T11:42:48Z"
+    checksum: sha256:08959e0b59db8e6a2d012cabf8fb04c6802bd571eb15c75cfb120b4e71148af7
+    summary: added CVE-2026-145406
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-145406
 title: Apple Security Updates - January 2027
 slug: 2027-01-apple-security-updates
 description: Roundup of Apple security advisories published in January 2027.
 date: "2027-01-01T00:15:04Z"
-lastmod: "2027-01-01T10:54:29Z"
+lastmod: "2027-01-01T11:41:55Z"
 type: threat
 types:
   - threat
@@ -316,6 +328,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2027-01-01T10:54:29.172462396Z
+  CVE-2026-145406:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-01T11:41:55.139232463Z
   CVE-2026-145427:
     status: verified
     source: nvd
@@ -378,16 +394,13 @@ cves:
     cvss: 8.8
     epss: 0.00703
     kev_status: "false"
+  - id: CVE-2026-145406
+    cvss: 8.8
+    epss: 0.00619
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-145404
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-145406
 updates:
-  - at: "2027-01-01T06:48:06Z"
-    level: L2
-    summary: added CVE-2026-132549
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-132549
   - at: "2027-01-01T07:39:36Z"
     level: L2
     summary: added CVE-2026-132555
@@ -416,6 +429,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-145404
+  - at: "2027-01-01T11:41:55Z"
+    level: L2
+    summary: added CVE-2026-145406
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-145406
 ---
 
 ## Overview
