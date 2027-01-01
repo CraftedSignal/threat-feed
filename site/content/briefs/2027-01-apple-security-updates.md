@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-apple-security-updates
 event_id: brief-2027-01-apple-security-updates
-revision: 20
-activity_at: "2027-01-01T08:26:21Z"
+revision: 21
+activity_at: "2027-01-01T08:29:32Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T01:43:13Z"
@@ -198,6 +198,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-145377
+  - revision: 21
+    at: "2027-01-01T08:29:32Z"
+    checksum: sha256:d1ad0b00860fdb48fa3715f064cf003bc343426d8a473ccce8e99c394539a84c
+    summary: added CVE-2026-145377
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-145377
 title: Apple Security Updates - January 2027
 slug: 2027-01-apple-security-updates
 description: Roundup of Apple security advisories published in January 2027.
@@ -356,7 +364,7 @@ updates:
 
 ## Overview
 
-This roundup covers 10 Apple security vulnerabilities. CVSS base scores range from 7.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
+This roundup covers 11 Apple security vulnerabilities. CVSS base scores range from 7.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
 
 ## Summary
 
@@ -372,6 +380,7 @@ This roundup covers 10 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-132519](#cve-2026-132519) | n/a | High | 8.8 | 0.78% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132519) (authoritative) |
 | [CVE-2026-132549](#cve-2026-132549) | n/a | High | 7.1 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132549) (authoritative) |
 | [CVE-2026-132555](#cve-2026-132555) | n/a | Critical | 9.8 | 0.96% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132555) (authoritative) |
+| [CVE-2026-145377](#cve-2026-145377) | n/a | High | 8.8 | 0.60% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145377) (authoritative) |
 
 
 ## Recommendation
@@ -446,3 +455,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132549
 A use-after-free vulnerability exists in multiple Apple operating systems, including iOS, iPadOS, macOS, tvOS, visionOS, and watchOS. The vulnerability, addressed through improved memory management, can be triggered by a malicious application to cause unexpected system termination. Given the base CVSS score of 9.8, this flaw represents a critical risk for availability and potentially code execution.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132555
+
+## CVE-2026-145377
+
+A use-after-free vulnerability exists in Apple's Safari browser and various operating systems that could allow an attacker to trigger memory corruption via maliciously crafted web content. The issue stems from improper memory management and has been addressed in the 27.3 releases.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145377
