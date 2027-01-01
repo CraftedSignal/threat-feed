@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-07-rejetto-hfs-session-key
 event_id: brief-2026-07-rejetto-hfs-session-key
-revision: 3
+revision: 4
 activity_at: "2026-12-01T09:20:51Z"
 revision_history:
   - revision: 2
@@ -30,6 +30,16 @@ revision_history:
   - revision: 3
     at: "2026-12-27T00:02:03Z"
     checksum: sha256:6db6a2c3472e37baf9df64fbfa3c376efefe113f30b75823ca0ca7df76ba67ef
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 4
+    at: "2027-01-01T15:19:52Z"
+    checksum: sha256:94a292bdd921a89c457d50076ca66990580608b965b3468712cb74361b9adf5e
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -110,7 +120,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-61500
     cvss: 9.8
-    epss: 0.64275
+    epss: 0.66288
     kev: true
     kev_status: "true"
 references:

@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2026-05-05-weaver-ecology-rce
+event_id: brief-2026-05-05-weaver-ecology-rce
+revision: 2
+activity_at: "2026-05-05T12:00:00Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-01T15:19:52Z"
+    checksum: sha256:c160d137c4df0a5acfa9fd83b6a56cbc09272cdc71cb38766f25f433f11f449c
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Weaver E-cology Unauthenticated RCE Exploitation
 slug: 2026-05-weaver-ecology-rce
 description: A critical unauthenticated remote code execution vulnerability (CVE-2026-22679) in Weaver E-cology office automation software is being actively exploited to execute system commands and reconnaissance activities on affected servers.
@@ -8,15 +23,16 @@ types:
   - threat
 severities:
   - critical
-exploited: true
+exploitation_evidence:
+  status: unknown
 tags:
   - rce
   - weaver-ecology
   - cve-2026-22679
   - exploitation
 vendors:
-  - Weaver
   - Microsoft
+  - Weaver
 products:
   - E-cology 10.0
   - Windows
@@ -32,7 +48,8 @@ mitre_ttps:
 cves:
   - id: CVE-2026-22679
     cvss: 9.8
-    epss: 0.00181
+    epss: 0.52822
+    kev_status: "false"
 references:
   - https://www.bleepingcomputer.com/news/security/weaver-e-cology-critical-bug-exploited-in-attacks-since-march/
 rules:
@@ -61,6 +78,8 @@ rules:
       - windows
 rules_count: 2
 ---
+
+## Overview
 
 A critical unauthenticated remote code execution vulnerability, tracked as CVE-2026-22679, has been actively exploited in Weaver E-cology office automation software since mid-March 2026. The vulnerability impacts E-cology 10.0 builds prior to March 12, 2026, allowing attackers to execute arbitrary system commands without authentication. Threat actors were observed attempting to download and execute PowerShell-based payloads, as well as performing reconnaissance activities to gather information about the compromised systems. Weaver E-cology is primarily used by Chinese organizations. Defenders should prioritize patching vulnerable systems to prevent potential compromise and data exfiltration.
 

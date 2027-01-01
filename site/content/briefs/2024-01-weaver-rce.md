@@ -1,4 +1,19 @@
 ---
+brief_id: brief-2024-01-26-weaver-rce
+event_id: brief-2024-01-26-weaver-rce
+revision: 2
+activity_at: "2026-04-07T13:16:45Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-01T15:19:52Z"
+    checksum: sha256:63221d7427fb61c54a2df0d14cd7c07f95b93d59dffe51607553c8a320e55373
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Weaver E-cology Unauthenticated RCE via Dubbo API Debug Endpoint
 slug: 2024-01-weaver-rce
 description: Weaver E-cology 10.0 before 20260312 is vulnerable to unauthenticated remote code execution, allowing attackers to execute arbitrary commands by crafting a POST request to the /papi/esearch/data/devops/dubboApi/debug/method endpoint.
@@ -8,6 +23,8 @@ types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
 tags:
   - weaver
   - e-cology
@@ -22,6 +39,8 @@ mitre_ttps:
 cves:
   - id: CVE-2026-22679
     cvss: 9.8
+    epss: 0.52822
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-22679
 rules:
@@ -60,6 +79,8 @@ rules:
       - linux
 rules_count: 3
 ---
+
+## Overview
 
 Weaver (Fanwei) E-cology is susceptible to an unauthenticated remote code execution (RCE) vulnerability affecting version 10.0 prior to 20260312. The vulnerability exists in the `/papi/esearch/data/devops/dubboApi/debug/method` endpoint, stemming from exposed debug functionality. Exploitation allows unauthenticated attackers to execute arbitrary commands on the underlying system. The attack involves crafting malicious POST requests with attacker-controlled `interfaceName` and `methodName` parameters. Shadowserver Foundation observed initial exploitation attempts on 2026-03-31 (UTC). Due to the ease of exploitation and lack of authentication requirement, this vulnerability presents a significant risk.
 

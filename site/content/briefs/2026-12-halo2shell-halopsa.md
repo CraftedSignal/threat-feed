@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-28-halo2shell-halopsa
 event_id: brief-2026-12-28-halo2shell-halopsa
-revision: 5
+revision: 6
 activity_at: "2026-12-31T19:40:04Z"
 revision_history:
   - revision: 2
@@ -45,6 +45,16 @@ revision_history:
   - revision: 5
     at: "2027-01-01T13:02:42Z"
     checksum: sha256:161508b80a5db748835352dd7a8f31b9e3d327fad3618e400efa6cc32b2659da
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 6
+    at: "2027-01-01T15:19:52Z"
+    checksum: sha256:9149a557ff8ce3df7241b6e9b8b6106a27ba2e11b866a28446bd9997b590c22d
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -100,7 +110,7 @@ cve_verification:
 cves:
   - id: CVE-2026-160777
     cvss: 9.8
-    epss: 0.01446
+    epss: 0.08548
     kev: true
     kev_status: "true"
 references:

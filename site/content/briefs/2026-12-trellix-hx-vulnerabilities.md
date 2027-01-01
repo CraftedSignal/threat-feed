@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-22-trellix-hx-vulnerabilities
 event_id: brief-2026-12-22-trellix-hx-vulnerabilities
-revision: 4
+revision: 5
 activity_at: "2026-12-31T12:46:28Z"
 revision_history:
   - revision: 2
@@ -46,6 +46,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 5
+    at: "2027-01-01T15:19:52Z"
+    checksum: sha256:5bc7aa56b528032e424368db2bcc77bed95a29bb5f8f1ed4ddf78debad5dcc5c
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Trellix HX Console: Multiple Critical Vulnerabilities'
 slug: 2026-12-trellix-hx-vulnerabilities
 description: Trellix HX Console versions 10.0.5 and all prior versions are affected by three critical, remotely exploitable vulnerabilities.
@@ -108,7 +118,7 @@ cves:
     kev: true
     kev_status: "true"
   - id: CVE-2026-13403
-    epss: 0.00679
+    epss: 0.03171
     kev: true
     kev_status: "true"
 references:

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-29-halopsa-vulnerabilities
 event_id: brief-2026-12-29-halopsa-vulnerabilities
-revision: 3
+revision: 4
 activity_at: "2026-12-31T19:00:10Z"
 revision_history:
   - revision: 2
@@ -23,6 +23,16 @@ revision_history:
   - revision: 3
     at: "2027-01-01T13:02:42Z"
     checksum: sha256:1b72a08e21dbbfd850e0d27864e10f9169a692660e3bcecebf75dae6f57b5264
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 4
+    at: "2027-01-01T15:19:52Z"
+    checksum: sha256:e2f4069fad92b1910c69e4899b537373bf69a3ab9b2acc512f683453e71e47e2
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -75,7 +85,7 @@ cve_verification:
 cves:
   - id: CVE-2026-160777
     cvss: 9.8
-    epss: 0.01446
+    epss: 0.08548
     kev: true
     kev_status: "true"
   - id: CVE-2026-160778

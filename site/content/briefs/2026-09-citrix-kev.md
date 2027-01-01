@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-09-27-citrix-kev
 event_id: brief-2026-09-27-citrix-kev
-revision: 5
+revision: 6
 activity_at: "2026-11-19T16:15:02Z"
 revision_history:
   - revision: 2
@@ -45,6 +45,16 @@ revision_history:
   - revision: 5
     at: "2026-12-27T00:02:03Z"
     checksum: sha256:887fbc75cb2615ee874bcadb589a7bc1963eaf5a629805a20f91b7a7ba8fec16
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 6
+    at: "2027-01-01T15:19:52Z"
+    checksum: sha256:2874db5a3d1cefee790f736f9ee05813fc3fdf81154bb24e5b4a09c3fc172857
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -99,7 +109,7 @@ product_versions:
 cves:
   - id: CVE-2026-88771
     cvss: 9.8
-    epss: 0.83116
+    epss: 0.84134
     kev: true
     kev_status: "true"
   - id: CVE-2026-88772
