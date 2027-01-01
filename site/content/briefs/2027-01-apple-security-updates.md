@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-apple-security-updates
 event_id: brief-2027-01-apple-security-updates
-revision: 4
-activity_at: "2027-01-01T02:15:13Z"
+revision: 5
+activity_at: "2027-01-01T02:18:24Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T01:43:13Z"
@@ -35,6 +35,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-132409
+  - revision: 5
+    at: "2027-01-01T02:18:24Z"
+    checksum: sha256:ddbeb21b4b12a43de580a7128ce5deb2b1d58d8ec38c098cfd91656afc51aebe
+    summary: added CVE-2026-132409
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-132409
 title: Apple Security Updates - January 2027
@@ -116,7 +124,7 @@ updates:
 
 ## Overview
 
-This roundup covers 2 Apple security vulnerabilities. CVSS base scores range from 7.8 to 8.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
+This roundup covers 3 Apple security vulnerabilities. CVSS base scores range from 7.8 to 8.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
 
 ## Summary
 
@@ -124,6 +132,7 @@ This roundup covers 2 Apple security vulnerabilities. CVSS base scores range fro
 |-----|---------|----------|------|------|-----|--------|
 | [CVE-2026-132369](#cve-2026-132369) | HomeView Software (< 27.3) | High | 7.8 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132369) (authoritative) |
 | [CVE-2026-145427](#cve-2026-145427) | n/a | High | 8.8 | 0.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145427) (authoritative) |
+| [CVE-2026-132409](#cve-2026-132409) | n/a | High | 7.8 | 0.30% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132409) (authoritative) |
 
 
 ## Recommendation
@@ -150,3 +159,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132369
 CVE-2026-145427 is an out-of-bounds write vulnerability in Apple's HomeView Software and various operating systems. The flaw arises from insufficient bounds checking when processing audio files, which can result in memory corruption when a user parses a maliciously crafted file. This could potentially lead to arbitrary code execution or system instability.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145427
+
+## CVE-2026-132409
+
+CVE-2026-132409 is a use-after-free vulnerability across multiple Apple operating systems and HomeView Software. The flaw stems from improper memory management, allowing a malicious application to execute code with root-level privileges on an affected device.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132409
