@@ -1,9 +1,12 @@
 import hashlib
 import importlib.util
+import io
 import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest import mock
+import urllib.error
 
 SPEC = importlib.util.spec_from_file_location('materialize_stix', Path(__file__).with_name('materialize-stix.py'))
 MODULE = importlib.util.module_from_spec(SPEC)
@@ -35,18 +38,33 @@ class MaterializeSTIXTests(unittest.TestCase):
 
     def test_public_loader_derives_archive_url_without_sending_gcs_credentials(self):
         urls = []
-        class Response:
-            def __enter__(self): return self
-            def __exit__(self, *_): pass
-            def read(self, limit): return b'{}'
         def opener(request, timeout):
             urls.append(request.full_url)
             self.assertNotIn('Authorization', request.headers)
-            return Response()
+            return io.BytesIO(b'{}')
         digest = 'a'*64
         data = MODULE.fetch_public_stix('https://storage.googleapis.com/ignored/'+digest+'.json', 2, opener=opener)
         self.assertEqual(data, b'{}')
         self.assertEqual(urls, [f'https://github.com/CraftedSignal/threat-feed/releases/download/stix-objects-aaa/stix-sha256-{digest}.json'])
+
+    def test_archived_object_is_not_read_from_the_private_bucket_again(self):
+        raw = b'{"type":"bundle","id":"bundle--fixture","objects":[]}'
+        digest = hashlib.sha256(raw).hexdigest()
+        ref = dict(type='craftedsignal.feed-object', version=1, sha256=digest, size=len(raw), url=MODULE.FEED.OBJECT_PREFIX + digest + '.json')
+        def archived(url, limit, seconds):
+            return raw
+        def missing(url, limit, seconds):
+            raise urllib.error.HTTPError(url, 404, 'Not Found', {}, None)
+        for name, archive, billed in [('archived', archived, 0), ('new', missing, 1)]:
+            with self.subTest(name), tempfile.TemporaryDirectory() as directory:
+                (Path(directory)/'static').mkdir()
+                (Path(directory)/'static/stix.json').write_text(json.dumps(ref))
+                private = mock.Mock(return_value=raw)
+                with mock.patch('sys.argv', ['materialize-stix.py', '--site', directory]), \
+                        mock.patch.object(MODULE, 'fetch_public_stix', archive), mock.patch.object(MODULE.FEED, 'fetch_object', private):
+                    MODULE.main()
+                self.assertEqual(private.call_count, billed)
+                self.assertEqual((Path(directory)/'static/stix.json').read_bytes(), raw)
 
     def test_rejects_non_bundle_public_object(self):
         with self.assertRaisesRegex(ValueError, 'STIX'):

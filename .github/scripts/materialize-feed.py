@@ -3,21 +3,80 @@
 import argparse
 import base64
 import hashlib
+import http.client
 import json
 import os
 from pathlib import Path, PurePosixPath
 import re
 import shutil
+import time
+import urllib.error
 import urllib.request
 
 MAX_OBJECT_BYTES = 100 * 1024 * 1024
 OBJECT_PREFIX = 'https://storage.googleapis.com/craftedsignal-prod-threat-feed-bundles/objects/sha256/'
+LATEST_RELEASE = 'https://github.com/CraftedSignal/threat-feed/releases/latest/download/'
+PUBLIC_SECONDS = 60  # For all public files of a run; the release job has ten minutes.
 DIGEST = re.compile(r'^[0-9a-f]{64}$')
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, *args, **kwargs):
         raise ValueError('feed object redirects are forbidden')
+
+
+class HTTPSOnlyRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if not newurl.startswith('https://'):
+            raise ValueError('public release redirect must remain HTTPS')
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+def fetch_public(url, limit, opener=None, seconds=None):
+    """Read a file of a public release. WIF, GCS and GitHub credentials are never attached.
+
+    A socket timeout counts for each address and each read; seconds limits the whole file.
+    """
+    request = urllib.request.Request(url, headers={'Accept-Encoding': 'identity'})
+    if opener is None:
+        opener = urllib.request.build_opener(HTTPSOnlyRedirect()).open
+    start, data = time.monotonic(), bytearray()
+    with opener(request, timeout=min(10, seconds) if seconds else 60) as response:
+        while len(data) <= limit and (part := response.read1(65536)):
+            data += part
+            if seconds and time.monotonic() - start > seconds:
+                raise TimeoutError('public release file takes too long')
+    if len(data) > limit:
+        raise ValueError('public release file exceeds declared size')
+    return bytes(data)
+
+
+def published_first(published, private):
+    """Every read from the private bucket is billed; most objects are public already.
+
+    The checksum of the reference decides whether the public bytes are the same.
+    """
+    left = PUBLIC_SECONDS
+
+    def fetch(url, size, address=None):
+        nonlocal left
+        if left > 0:
+            start = time.monotonic()
+            try:
+                data = published(address or url, size, seconds=left)
+                if url == OBJECT_PREFIX + hashlib.sha256(data).hexdigest() + '.json':
+                    return data
+            except urllib.error.HTTPError as error:
+                if error.code != 404:  # New since the last release.
+                    left = 0
+            except ValueError:
+                pass  # The published version is larger.
+            except (OSError, http.client.HTTPException):
+                left = 0  # Wait for an outage once, not for every file.
+            finally:
+                left -= time.monotonic() - start
+        return private(url, size)
+    return fetch
 
 
 def fetch_object(url, limit):
@@ -90,7 +149,7 @@ def asset_path(output, value):
     return source
 
 
-def materialize_release(output, destination, fetch=fetch_object):
+def materialize_release(output, destination, fetch=fetch_object, released=None):
     output, destination = Path(output), Path(destination)
     manifest_path = output / 'manifest.json'
     manifest = json.loads(manifest_path.read_bytes())
@@ -99,6 +158,7 @@ def materialize_release(output, destination, fetch=fetch_object):
         entries.append(manifest['cve_meta'])
     if manifest.get('changelog'):
         entries.append(manifest['changelog'])
+    reuse = published_first(released, fetch) if released else None
     destination.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(manifest_path, destination / 'manifest.json')
     assets = [destination / 'manifest.json']
@@ -109,7 +169,10 @@ def materialize_release(output, destination, fetch=fetch_object):
             raise ValueError('duplicate release asset filename')
         names.add(source.name)
         raw = source.read_bytes()
-        data = raw if source.name == 'changelog.json' else resolve_bytes(raw, fetch)
+        read = fetch
+        if reuse:
+            read = lambda url, size, address=LATEST_RELEASE + source.name: reuse(url, size, address)
+        data = raw if source.name == 'changelog.json' else resolve_bytes(raw, read)
         checksum = entry.get('checksum')
         if checksum and hashlib.sha256(data).hexdigest() != checksum.removeprefix('sha256:'):
             raise ValueError('manifest checksum mismatch: ' + str(source))
@@ -131,7 +194,7 @@ def main():
         return
     if not args.destination:
         parser.error('--destination is required unless --check-output is set')
-    assets = materialize_release(args.output, args.destination)
+    assets = materialize_release(args.output, args.destination, fetch_object, fetch_public)
     print(f'Materialized {len(assets)} verified release assets ({sum(p.stat().st_size for p in assets)} bytes)')
 
 

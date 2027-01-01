@@ -6,7 +6,6 @@ import importlib.util
 import json
 from pathlib import Path
 import re
-import urllib.request
 
 SPEC = importlib.util.spec_from_file_location('feed_objects', Path(__file__).with_name('materialize-feed.py'))
 FEED = importlib.util.module_from_spec(SPEC)
@@ -14,28 +13,13 @@ SPEC.loader.exec_module(FEED)
 ARCHIVE = 'https://github.com/CraftedSignal/threat-feed/releases/download/'
 
 
-class HTTPSOnlyRedirect(urllib.request.HTTPRedirectHandler):
-    def redirect_request(self, req, fp, code, msg, headers, newurl):
-        if not newurl.startswith('https://'):
-            raise ValueError('public STIX archive redirect must remain HTTPS')
-        return super().redirect_request(req, fp, code, msg, headers, newurl)
-
-
-def fetch_public_stix(url, limit, opener=None):
+def fetch_public_stix(url, limit, opener=None, seconds=None):
     # Called only after the private reference passed strict URL/digest checks.
     digest = url.rsplit('/', 1)[-1].removesuffix('.json')
     if not re.fullmatch(r'[0-9a-f]{64}', digest):
         raise ValueError('invalid public STIX digest')
     tag = 'stix-objects-' + digest[:3]
-    request = urllib.request.Request(ARCHIVE + tag + '/stix-sha256-' + digest + '.json', headers={'Accept-Encoding': 'identity'})
-    if opener is None:
-        opener = urllib.request.build_opener(HTTPSOnlyRedirect()).open
-    # Never attach WIF, GCS, or GitHub credentials in the PR path.
-    with opener(request, timeout=60) as response:
-        raw = response.read(limit + 1)
-    if len(raw) > limit:
-        raise ValueError('public STIX archive exceeds declared size')
-    return raw
+    return FEED.fetch_public(ARCHIVE + tag + '/stix-sha256-' + digest + '.json', limit, opener, seconds)
 
 
 def validate_stix(raw):
@@ -84,7 +68,8 @@ def main():
     parser.add_argument('--archive', type=Path)
     parser.add_argument('--public-only', action='store_true')
     args = parser.parse_args()
-    result = materialize_stix(args.site, args.archive, fetch_public_stix if args.public_only else FEED.fetch_object)
+    fetch = fetch_public_stix if args.public_only else FEED.published_first(fetch_public_stix, FEED.fetch_object)
+    result = materialize_stix(args.site, args.archive, fetch)
     print(f"Materialized {result['paths']} public STIX paths from {result['objects']} immutable objects")
 
 
