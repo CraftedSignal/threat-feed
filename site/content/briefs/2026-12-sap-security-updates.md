@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-sap-security-updates
 event_id: brief-2026-12-sap-security-updates
-revision: 7
+revision: 8
 activity_at: "2026-12-31T13:49:20Z"
 revision_history:
   - revision: 2
@@ -79,6 +79,16 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2021-21480
+  - revision: 8
+    at: "2027-01-01T13:02:42Z"
+    checksum: sha256:e921f933d5a7bc84ddae30727c7a94a0dee8796b66b0caeeba62e732680bc092
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: SAP Security Updates - December 2026
 slug: 2026-12-sap-security-updates
 description: Roundup of SAP security advisories published in December 2026.

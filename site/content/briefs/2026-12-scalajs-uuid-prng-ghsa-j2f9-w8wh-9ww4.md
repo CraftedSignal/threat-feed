@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-12-31-scalajs-uuid-prng-ghsa-j2f9-w8wh-9ww4
 event_id: brief-2026-12-31-scalajs-uuid-prng-ghsa-j2f9-w8wh-9ww4
-revision: 1
+revision: 2
 activity_at: "2026-12-31T18:38:14Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-01T13:02:42Z"
+    checksum: sha256:ad8a46279a3c140d40f5aeea8cb567efc1de36994d66bfa05c0808684e0f1352
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Scala.js: Insecure PRNG in java.util.UUID.randomUUID() (CVE-2022-28355)'
 slug: 2026-12-scalajs-uuid-prng-ghsa-j2f9-w8wh-9ww4
 description: Scala.js versions prior to 1.10.0 use an insecure pseudo-random number generator for java.util.UUID.randomUUID(), allowing for prediction of generated UUIDs and potential collisions.
@@ -28,6 +39,7 @@ products:
   - scalajs-library_2.13
 cves:
   - id: CVE-2022-28355
+    epss: 0.01431
     kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-j2f9-w8wh-9ww4

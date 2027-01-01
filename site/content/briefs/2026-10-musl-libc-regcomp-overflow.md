@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-21-musl-libc-regcomp-overflow
 event_id: brief-2026-10-21-musl-libc-regcomp-overflow
-revision: 2
+revision: 3
 activity_at: "2026-12-31T17:32:01Z"
 revision_history:
   - revision: 2
@@ -27,6 +27,16 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-107891
+  - revision: 3
+    at: "2027-01-01T13:02:42Z"
+    checksum: sha256:58547bd6469ef8f1dad0c52e9d7bbf58a716a2e40365121662e265ae28a5cd96
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'musl libc: Integer overflows in regcomp (CVE-2026-107891)'
 slug: 2026-10-musl-libc-regcomp-overflow
 description: musl libc versions before 1.2.7 are affected by multiple integer overflows in the regcomp function when processing untrusted regular expressions, potentially leading to heap-based memory corruption.
@@ -58,6 +68,7 @@ product_versions:
     range: '>= 0.5.0, < 1.2.7'
 cves:
   - id: CVE-2026-107891
+    epss: 0.00549
     kev_status: "false"
 references:
   - https://seclists.org/oss-sec/2026/q4/289

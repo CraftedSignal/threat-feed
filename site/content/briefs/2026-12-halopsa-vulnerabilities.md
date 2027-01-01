@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-29-halopsa-vulnerabilities
 event_id: brief-2026-12-29-halopsa-vulnerabilities
-revision: 2
+revision: 3
 activity_at: "2026-12-31T19:00:10Z"
 revision_history:
   - revision: 2
@@ -20,6 +20,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cve.org/CVERecord?id=CVE-2026-160777
+  - revision: 3
+    at: "2027-01-01T13:02:42Z"
+    checksum: sha256:1b72a08e21dbbfd850e0d27864e10f9169a692660e3bcecebf75dae6f57b5264
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'HaloPSA: Authentication bypass and unauthorized actions (CVE-2026-160777, CVE-2026-160778)'
 slug: 2026-12-halopsa-vulnerabilities
 description: HaloPSA contains critical vulnerabilities that allow unauthenticated attackers to execute arbitrary SQL, reset passwords, delete tickets, or perform privileged actions, with CVE-2026-160777 reported as being actively exploited.

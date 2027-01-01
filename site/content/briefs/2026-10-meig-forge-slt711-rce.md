@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-10-29-meig-forge-slt711-rce
 event_id: brief-2026-10-29-meig-forge-slt711-rce
-revision: 1
+revision: 2
 activity_at: "2026-10-29T18:04:07Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-01T13:02:42Z"
+    checksum: sha256:5ba271362162516731e1d0d01b0efb1e8c6afe5a781e62c4923bc22e718d435b
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'MeiG Smart FORGE_SLT711: Unauthenticated OS command injection (CVE-2026-36356)'
 slug: 2026-10-meig-forge-slt711-rce
 description: An unauthenticated OS command injection vulnerability in the MeiG Smart FORGE_SLT711 router allows remote attackers to execute arbitrary commands as root via the /action/SetRemoteAccessCfg endpoint.
@@ -49,7 +60,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-36356
     cvss: 9.1
-    epss: 0.20348
+    epss: 0.21951
     kev_status: "false"
 references:
   - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-TOTEKUH-CVE-2026-36356
@@ -95,6 +106,7 @@ action_plan:
       evidence: A single unauthenticated POST request executes arbitrary commands as root.
 ---
 
+## Overview
 CVE-2026-36356 is a critical vulnerability in the MeiG Smart FORGE_SLT711 4G LTE CPE router. The custom action handler for the GoAhead web server, specifically the '/action/SetRemoteAccessCfg' endpoint, fails to perform authentication and does not sanitize the 'password' parameter provided in JSON POST requests. This allows an unauthenticated attacker to inject shell commands into a 'system()' call executed with root privileges. Public exploit code is available.
 
 ## Impact

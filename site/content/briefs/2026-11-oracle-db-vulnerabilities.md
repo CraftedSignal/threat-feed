@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-18-oracle-db-vulnerabilities
 event_id: brief-2026-11-18-oracle-db-vulnerabilities
-revision: 5
+revision: 6
 activity_at: "2026-11-19T21:06:27Z"
 revision_history:
   - revision: 2
@@ -40,6 +40,16 @@ revision_history:
   - revision: 5
     at: "2026-12-23T19:09:34Z"
     checksum: sha256:3d7ff98c4ea1f16532f1aaaf6e2bc1adca35de0e18abafeb9cacb5e5b8d7dad1
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 6
+    at: "2027-01-01T13:02:42Z"
+    checksum: sha256:52776f548000dbcf899682c54dd80b489b4c8ad082a4dd86fe5133fa5d0e84b4
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves

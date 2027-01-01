@@ -1,12 +1,22 @@
 ---
 brief_id: brief-2026-12-08-sap-patches
 event_id: brief-2026-12-08-sap-patches
-revision: 2
+revision: 3
 activity_at: "2026-12-08T15:53:50Z"
 revision_history:
   - revision: 2
     at: "2026-12-21T22:53:12Z"
     checksum: sha256:2af08f9017ac5f89e7055f9145aaee91c5170d5ce24ebbd645bff72c427a1d48
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 3
+    at: "2027-01-01T13:02:42Z"
+    checksum: sha256:4985c1f5e05b6a917c5c503cda99723bf5bff81f6c9c551009f81770a46e1055
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -67,20 +77,23 @@ cves:
     kev_status: "false"
   - id: CVE-2026-120161
     cvss: 9
+    epss: 0.00729
     kev_status: "false"
   - id: CVE-2026-120164
     cvss: 10
-    epss: 0.01243
+    epss: 0.01245
     kev_status: "false"
   - id: CVE-2026-120166
     cvss: 9.6
+    epss: 0.00951
     kev_status: "false"
   - id: CVE-2026-120171
     cvss: 10
+    epss: 0.00665
     kev_status: "false"
   - id: CVE-2026-120172
     cvss: 9.1
-    epss: 0.0108
+    epss: 0.01166
     kev_status: "false"
   - id: CVE-2026-40477
     epss: 0.00885

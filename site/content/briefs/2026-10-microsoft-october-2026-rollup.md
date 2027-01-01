@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-microsoft-october-2026-rollup
 event_id: brief-2026-10-microsoft-october-2026-rollup
-revision: 7
+revision: 8
 activity_at: "2026-11-19T16:15:02Z"
 revision_history:
   - revision: 2
@@ -61,6 +61,16 @@ revision_history:
   - revision: 7
     at: "2026-12-31T12:53:03Z"
     checksum: sha256:b715bdec38abeac6311039feb3337b5cfd8ded7709c7db6e6a32ccd5f1587f1e
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 8
+    at: "2027-01-01T13:02:42Z"
+    checksum: sha256:9350fcd5f3a3ff4cdf4a4b9aa385cf02571811f59a8562fe197c7bf95c805786
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves

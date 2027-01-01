@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-08-chrome-edge-vulnerabilities
 event_id: brief-2026-12-08-chrome-edge-vulnerabilities
-revision: 8
+revision: 9
 activity_at: "2026-12-09T04:28:29Z"
 revision_history:
   - revision: 2
@@ -70,6 +70,16 @@ revision_history:
   - revision: 8
     at: "2026-12-31T12:53:03Z"
     checksum: sha256:67248e37a569b689d13786c29a276eb02c9b15fcabda9debd5305f544963669a
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 9
+    at: "2027-01-01T13:02:42Z"
+    checksum: sha256:2c497eeeb510069fcee17165ed71a5376140f8ceb074b7ca7db64e96eb218157
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-siemens-security-updates
 event_id: brief-2026-12-siemens-security-updates
-revision: 14
+revision: 15
 activity_at: "2026-12-31T15:26:00Z"
 revision_history:
   - revision: 2
@@ -145,6 +145,16 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-137675
+  - revision: 15
+    at: "2027-01-01T13:02:42Z"
+    checksum: sha256:3ab1a42fecd8ac07824d023201ab67ded7031cddf99d6b0eb14578e3cbfca835
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Siemens Security Updates - December 2026
 slug: 2026-12-siemens-security-updates
 description: Roundup of Siemens security advisories published in December 2026.

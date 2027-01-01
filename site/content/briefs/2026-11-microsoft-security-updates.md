@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-microsoft-security-updates
 event_id: brief-2026-11-microsoft-security-updates
-revision: 8
+revision: 9
 activity_at: "2026-12-03T18:49:46Z"
 revision_history:
   - revision: 2
@@ -103,6 +103,16 @@ revision_history:
   - revision: 8
     at: "2026-12-27T00:02:03Z"
     checksum: sha256:81f6c66c5be017c87ea49da64855349e4097d7e874b057a120c9af110ab91dcd
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 9
+    at: "2027-01-01T13:02:42Z"
+    checksum: sha256:67c4cd9b41faf65b9cdfc392fa02545eaa033fde5514c23aa4be01062c09665b
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -5473,6 +5483,7 @@ cves:
     epss: 0.00837
     kev_status: "false"
   - id: CVE-2026-116697
+    epss: 0.01115
     kev_status: "false"
   - id: CVE-2026-116698
     kev_status: "false"

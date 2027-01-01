@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-12-31-rocket-software-vulnerabilities
 event_id: brief-2026-12-31-rocket-software-vulnerabilities
-revision: 1
+revision: 2
 activity_at: "2026-12-31T13:46:28Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-01T13:02:42Z"
+    checksum: sha256:7ae4bb776739d1c4356ed36d50864d1f3f48dae0f2da1c7d44b121b74581c4a2
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Rocket Terminal Emulator Web Edition and Web Deployment Manager: Multiple Vulnerabilities'
 slug: 2026-12-rocket-software-vulnerabilities
 description: Rocket Terminal Emulator Web Edition and Rocket Web Deployment Manager contain multiple vulnerabilities that may allow unauthorized access, authentication bypass, or system control.
