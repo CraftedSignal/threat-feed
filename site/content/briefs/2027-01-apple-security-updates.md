@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-apple-security-updates
 event_id: brief-2027-01-apple-security-updates
-revision: 2
-activity_at: "2027-01-01T01:43:13Z"
+revision: 3
+activity_at: "2027-01-01T01:46:22Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T01:43:13Z"
@@ -15,6 +15,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-145427
+  - revision: 3
+    at: "2027-01-01T01:46:22Z"
+    checksum: sha256:c0bb04baa7071b3889ea7f4f61a021d69ffb0e7b8feed81e8eab88ecb0a3545b
+    summary: added CVE-2026-145427
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-145427
 title: Apple Security Updates - January 2027
@@ -81,13 +89,14 @@ updates:
 
 ## Overview
 
-This roundup covers 1 Apple security vulnerabilities. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
+This roundup covers 2 Apple security vulnerabilities. CVSS base scores range from 7.8 to 8.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
-| [CVE-2026-132369](#cve-2026-132369) | HomeView Software (< 27.3) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132369) (authoritative) |
+| [CVE-2026-132369](#cve-2026-132369) | HomeView Software (< 27.3) | High | 7.8 | 0.18% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132369) (authoritative) |
+| [CVE-2026-145427](#cve-2026-145427) | n/a | High | 8.8 | 0.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145427) (authoritative) |
 
 
 ## Recommendation
@@ -108,3 +117,9 @@ Affected products:
 - watchOS (< 27.3)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132369
+
+## CVE-2026-145427
+
+CVE-2026-145427 is an out-of-bounds write vulnerability in Apple's HomeView Software and various operating systems. The flaw arises from insufficient bounds checking when processing audio files, which can result in memory corruption when a user parses a maliciously crafted file. This could potentially lead to arbitrary code execution or system instability.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145427
