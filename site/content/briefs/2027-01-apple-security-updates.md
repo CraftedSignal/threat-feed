@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-apple-security-updates
 event_id: brief-2027-01-apple-security-updates
-revision: 12
-activity_at: "2027-01-01T05:02:59Z"
+revision: 13
+activity_at: "2027-01-01T05:06:10Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T01:43:13Z"
@@ -116,6 +116,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-132512
+  - revision: 13
+    at: "2027-01-01T05:06:10Z"
+    checksum: sha256:35bab1254142772611604b3db609402a9c3928ddf9eabbf08f392153d6953a57
+    summary: added CVE-2026-132512
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-132512
 title: Apple Security Updates - January 2027
@@ -244,7 +252,7 @@ updates:
 
 ## Overview
 
-This roundup covers 6 Apple security vulnerabilities. CVSS base scores range from 7.8 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
+This roundup covers 7 Apple security vulnerabilities. CVSS base scores range from 7.8 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
 
 ## Summary
 
@@ -256,6 +264,7 @@ This roundup covers 6 Apple security vulnerabilities. CVSS base scores range fro
 | [CVE-2026-145436](#cve-2026-145436) | n/a | Critical | 9.8 | 0.78% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145436) (authoritative) |
 | [CVE-2026-132520](#cve-2026-132520) | n/a | High | 8.8 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132520) (authoritative) |
 | [CVE-2026-132415](#cve-2026-132415) | n/a | High | 8.8 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132415) (authoritative) |
+| [CVE-2026-132512](#cve-2026-132512) | n/a | High | 8.8 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132512) (authoritative) |
 
 
 ## Recommendation
@@ -306,3 +315,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132520
 CVE-2026-132415 is a use-after-free vulnerability in Apple's WebKit-based browser engine used across Safari and multiple OS platforms. An attacker can exploit this via maliciously crafted web content to cause memory corruption, potentially leading to arbitrary code execution or a system crash.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132415
+
+## CVE-2026-132512
+
+CVE-2026-132512 is an out-of-bounds write vulnerability in various Apple software products including Safari, iOS, and macOS. The vulnerability arises from insufficient bounds checking during the processing of maliciously crafted web content, which can result in memory corruption. Attackers could potentially leverage this vulnerability by directing users to process malicious web content, leading to arbitrary code execution or system instability.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132512
