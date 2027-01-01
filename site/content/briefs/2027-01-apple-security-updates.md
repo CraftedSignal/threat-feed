@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-apple-security-updates
 event_id: brief-2027-01-apple-security-updates
-revision: 28
-activity_at: "2027-01-01T12:28:21Z"
+revision: 29
+activity_at: "2027-01-01T12:31:30Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T01:43:13Z"
@@ -278,6 +278,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-145409
+  - revision: 29
+    at: "2027-01-01T12:31:30Z"
+    checksum: sha256:3acec76f59549b0d32b93a1b2acc8f7091fdf58627248e3916782973bd723d53
+    summary: added CVE-2026-145409
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-145409
 title: Apple Security Updates - January 2027
 slug: 2027-01-apple-security-updates
 description: Roundup of Apple security advisories published in January 2027.
@@ -468,7 +476,7 @@ updates:
 
 ## Overview
 
-This roundup covers 14 Apple security vulnerabilities. CVSS base scores range from 7.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
+This roundup covers 15 Apple security vulnerabilities. CVSS base scores range from 7.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
 
 ## Summary
 
@@ -488,6 +496,7 @@ This roundup covers 14 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-145397](#cve-2026-145397) | n/a | High | 8.8 | 0.62% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145397) (authoritative) |
 | [CVE-2026-145404](#cve-2026-145404) | n/a | High | 8.8 | 0.70% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145404) (authoritative) |
 | [CVE-2026-145406](#cve-2026-145406) | n/a | High | 8.8 | 0.62% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145406) (authoritative) |
+| [CVE-2026-145409](#cve-2026-145409) | n/a | High | 8.8 | 0.52% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145409) (authoritative) |
 
 
 ## Recommendation
@@ -586,3 +595,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145404
 CVE-2026-145406 is a type confusion vulnerability in Apple's WebKit-based ecosystem. Processing maliciously crafted web content can lead to memory corruption, potentially allowing an attacker to execute arbitrary code within the context of the affected browser or system components.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145406
+
+## CVE-2026-145409
+
+A use-after-free vulnerability exists in Apple's Safari browser and various operating systems, triggered when processing maliciously crafted web content. Successful exploitation can lead to memory corruption, potentially allowing an attacker to execute arbitrary code or cause a crash. The issue is addressed through improved memory management in updated versions of Safari, iOS, iPadOS, macOS, and visionOS.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145409
