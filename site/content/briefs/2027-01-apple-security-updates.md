@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-apple-security-updates
 event_id: brief-2027-01-apple-security-updates
-revision: 18
-activity_at: "2027-01-01T07:40:12Z"
+revision: 19
+activity_at: "2027-01-01T07:43:25Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T01:43:13Z"
@@ -178,6 +178,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-132555
+  - revision: 19
+    at: "2027-01-01T07:43:25Z"
+    checksum: sha256:df44da9473146e5e87320dd58f6419ef464fe76c90e5f61d623a6f57998c4d9c
+    summary: added CVE-2026-132555
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-132555
 title: Apple Security Updates - January 2027
 slug: 2027-01-apple-security-updates
 description: Roundup of Apple security advisories published in January 2027.
@@ -328,7 +336,7 @@ updates:
 
 ## Overview
 
-This roundup covers 9 Apple security vulnerabilities. CVSS base scores range from 7.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
+This roundup covers 10 Apple security vulnerabilities. CVSS base scores range from 7.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
 
 ## Summary
 
@@ -343,6 +351,7 @@ This roundup covers 9 Apple security vulnerabilities. CVSS base scores range fro
 | [CVE-2026-132512](#cve-2026-132512) | n/a | High | 8.8 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132512) (authoritative) |
 | [CVE-2026-132519](#cve-2026-132519) | n/a | High | 8.8 | 0.78% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132519) (authoritative) |
 | [CVE-2026-132549](#cve-2026-132549) | n/a | High | 7.1 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132549) (authoritative) |
+| [CVE-2026-132555](#cve-2026-132555) | n/a | Critical | 9.8 | 0.96% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132555) (authoritative) |
 
 
 ## Recommendation
@@ -411,3 +420,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132519
 CVE-2026-132549 is a path validation vulnerability in Apple's HomeView Software and various operating systems. The flaw allows for the unauthorized modification of file permissions when processing a maliciously crafted archive. Detection should focus on monitoring for anomalous file system modification patterns triggered by archive extraction processes.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132549
+
+## CVE-2026-132555
+
+A use-after-free vulnerability exists in multiple Apple operating systems, including iOS, iPadOS, macOS, tvOS, visionOS, and watchOS. The vulnerability, addressed through improved memory management, can be triggered by a malicious application to cause unexpected system termination. Given the base CVSS score of 9.8, this flaw represents a critical risk for availability and potentially code execution.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132555
