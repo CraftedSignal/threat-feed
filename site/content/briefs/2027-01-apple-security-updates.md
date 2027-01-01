@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-apple-security-updates
 event_id: brief-2027-01-apple-security-updates
-revision: 9
-activity_at: "2027-01-01T04:08:47Z"
+revision: 10
+activity_at: "2027-01-01T04:10:59Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T01:43:13Z"
@@ -86,11 +86,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-132520
+  - revision: 10
+    at: "2027-01-01T04:10:59Z"
+    checksum: sha256:4a0e40ed91935a70ac83d62a03bffc8c687d83ff5d80fc0fab80149caf824981
+    summary: added CVE-2026-132415
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-132415
 title: Apple Security Updates - January 2027
 slug: 2027-01-apple-security-updates
 description: Roundup of Apple security advisories published in January 2027.
 date: "2027-01-01T00:15:04Z"
-lastmod: "2027-01-01T04:05:10Z"
+lastmod: "2027-01-01T04:10:26Z"
 type: threat
 types:
   - threat
@@ -120,6 +132,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2027-01-01T02:14:33.233299723Z
+  CVE-2026-132415:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-01T04:10:26.272647622Z
   CVE-2026-132520:
     status: verified
     source: nvd
@@ -154,16 +170,13 @@ cves:
     cvss: 8.8
     epss: 0.00648
     kev_status: "false"
+  - id: CVE-2026-132415
+    cvss: 8.8
+    epss: 0.00402
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-132520
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-132415
 updates:
-  - at: "2027-01-01T00:15:04Z"
-    level: L1
-    summary: posted roundup
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-132369
   - at: "2027-01-01T01:42:12Z"
     level: L2
     summary: added CVE-2026-145427
@@ -192,6 +205,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-132520
+  - at: "2027-01-01T04:10:26Z"
+    level: L2
+    summary: added CVE-2026-132415
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-132415
 ---
 
 ## Overview
