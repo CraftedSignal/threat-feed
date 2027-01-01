@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-09-microsoft-iis-vulns
 event_id: brief-2026-12-09-microsoft-iis-vulns
-revision: 5
+revision: 6
 activity_at: "2026-12-17T03:02:14Z"
 revision_history:
   - revision: 2
@@ -46,6 +46,16 @@ revision_history:
   - revision: 5
     at: "2026-12-21T22:53:12Z"
     checksum: sha256:a12fa693a58dcd92da11e1bad2851e82a5b32cbc47116b3a65ce1539788ac22a
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 6
+    at: "2027-01-01T21:31:56Z"
+    checksum: sha256:2e2186a00f482d075b349dbd7c2f94a95bdb54343c263e62e2f3b7d16843406b
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
