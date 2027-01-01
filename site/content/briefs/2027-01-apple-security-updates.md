@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-apple-security-updates
 event_id: brief-2027-01-apple-security-updates
-revision: 16
-activity_at: "2027-01-01T06:48:44Z"
+revision: 17
+activity_at: "2027-01-01T06:51:54Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T01:43:13Z"
@@ -158,6 +158,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-132549
+  - revision: 17
+    at: "2027-01-01T06:51:54Z"
+    checksum: sha256:1884831cf49f6a0d5a07249aacb38e44027e51312ef1ca17f8b2dd15b64fdd12
+    summary: added CVE-2026-132549
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-132549
 title: Apple Security Updates - January 2027
 slug: 2027-01-apple-security-updates
 description: Roundup of Apple security advisories published in January 2027.
@@ -300,7 +308,7 @@ updates:
 
 ## Overview
 
-This roundup covers 8 Apple security vulnerabilities. CVSS base scores range from 7.8 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
+This roundup covers 9 Apple security vulnerabilities. CVSS base scores range from 7.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
 
 ## Summary
 
@@ -314,6 +322,7 @@ This roundup covers 8 Apple security vulnerabilities. CVSS base scores range fro
 | [CVE-2026-132415](#cve-2026-132415) | n/a | High | 8.8 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132415) (authoritative) |
 | [CVE-2026-132512](#cve-2026-132512) | n/a | High | 8.8 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132512) (authoritative) |
 | [CVE-2026-132519](#cve-2026-132519) | n/a | High | 8.8 | 0.78% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132519) (authoritative) |
+| [CVE-2026-132549](#cve-2026-132549) | n/a | High | 7.1 | 0.33% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132549) (authoritative) |
 
 
 ## Recommendation
@@ -376,3 +385,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132512
 CVE-2026-132519 is an out-of-bounds write vulnerability in Apple's Safari web browser and multiple operating systems. Processing maliciously crafted web content can lead to memory corruption, potentially enabling arbitrary code execution. The issue was addressed through improved bounds checking in the affected products.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132519
+
+## CVE-2026-132549
+
+CVE-2026-132549 is a path validation vulnerability in Apple's HomeView Software and various operating systems. The flaw allows for the unauthorized modification of file permissions when processing a maliciously crafted archive. Detection should focus on monitoring for anomalous file system modification patterns triggered by archive extraction processes.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132549
