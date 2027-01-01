@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-apple-security-updates
 event_id: brief-2027-01-apple-security-updates
-revision: 8
-activity_at: "2027-01-01T04:05:41Z"
+revision: 9
+activity_at: "2027-01-01T04:08:47Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T01:43:13Z"
@@ -76,6 +76,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-132520
+  - revision: 9
+    at: "2027-01-01T04:08:47Z"
+    checksum: sha256:8aef639abf1da3c655c1cfa6d475d739940efb19e40f6f37f0b0381e2d420988
+    summary: added CVE-2026-132520
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-132520
 title: Apple Security Updates - January 2027
@@ -188,7 +196,7 @@ updates:
 
 ## Overview
 
-This roundup covers 4 Apple security vulnerabilities. CVSS base scores range from 7.8 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
+This roundup covers 5 Apple security vulnerabilities. CVSS base scores range from 7.8 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
 
 ## Summary
 
@@ -198,6 +206,7 @@ This roundup covers 4 Apple security vulnerabilities. CVSS base scores range fro
 | [CVE-2026-145427](#cve-2026-145427) | n/a | High | 8.8 | 0.63% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145427) (authoritative) |
 | [CVE-2026-132409](#cve-2026-132409) | n/a | High | 7.8 | 0.30% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132409) (authoritative) |
 | [CVE-2026-145436](#cve-2026-145436) | n/a | Critical | 9.8 | 0.78% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145436) (authoritative) |
+| [CVE-2026-132520](#cve-2026-132520) | n/a | High | 8.8 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132520) (authoritative) |
 
 
 ## Recommendation
@@ -236,3 +245,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132409
 CVE-2026-145436 describes an authorization vulnerability in Apple's HomeView Software and associated operating systems. Due to improper state management, a malicious application could potentially bypass authorization controls to perform unauthorized screen capture of a user's device, leading to sensitive information disclosure.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145436
+
+## CVE-2026-132520
+
+A use-after-free vulnerability exists in Apple's Safari browser and associated operating systems, which could allow a remote attacker to achieve memory corruption via maliciously crafted web content.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132520
