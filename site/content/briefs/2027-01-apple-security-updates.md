@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-apple-security-updates
 event_id: brief-2027-01-apple-security-updates
-revision: 44
-activity_at: "2027-01-02T14:30:57Z"
+revision: 45
+activity_at: "2027-01-02T14:32:40Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T01:43:13Z"
@@ -438,6 +438,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-132352
+  - revision: 45
+    at: "2027-01-02T14:32:40Z"
+    checksum: sha256:86ded604974dcd0bba93650a0885cdceda31960ee9e7cbc7d3edf3054ebe044b
+    summary: added CVE-2026-132352
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-132352
 title: Apple Security Updates - January 2027
 slug: 2027-01-apple-security-updates
 description: Roundup of Apple security advisories published in January 2027.
@@ -688,7 +696,7 @@ updates:
 
 ## Overview
 
-This roundup covers 22 Apple security vulnerabilities. CVSS base scores range from 7.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
+This roundup covers 23 Apple security vulnerabilities. CVSS base scores range from 7.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
 
 ## Summary
 
@@ -701,7 +709,7 @@ This roundup covers 22 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-132520](#cve-2026-132520) | n/a | High | 8.8 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132520) (authoritative) |
 | [CVE-2026-132415](#cve-2026-132415) | n/a | High | 8.8 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132415) (authoritative) |
 | [CVE-2026-132512](#cve-2026-132512) | n/a | High | 8.8 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132512) (authoritative) |
-| [CVE-2026-132519](#cve-2026-132519) | n/a | High | 8.8 | 0.83% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132519) (authoritative) |
+| [CVE-2026-132519](#cve-2026-132519) | n/a | High | 8.8 | 1.15% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132519) (authoritative) |
 | [CVE-2026-132549](#cve-2026-132549) | n/a | High | 7.1 | 0.35% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132549) (authoritative) |
 | [CVE-2026-132555](#cve-2026-132555) | n/a | Critical | 9.8 | 0.96% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132555) (authoritative) |
 | [CVE-2026-145377](#cve-2026-145377) | n/a | High | 8.8 | 0.60% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145377) (authoritative) |
@@ -715,7 +723,8 @@ This roundup covers 22 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-112489](#cve-2026-112489) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112489) (authoritative) |
 | [CVE-2026-145441](#cve-2026-145441) | n/a | High | 8.8 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145441) (authoritative) |
 | [CVE-2026-145403](#cve-2026-145403) | n/a | High | 7.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145403) (authoritative) |
-| [CVE-2026-113929](#cve-2026-113929) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113929) (authoritative) |
+| [CVE-2026-113929](#cve-2026-113929) | n/a | High | 7.8 | 0.35% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113929) (authoritative) |
+| [CVE-2026-132352](#cve-2026-132352) | n/a | High | 7.8 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132352) (authoritative) |
 
 
 ## Recommendation
@@ -862,3 +871,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145403
 A logic issue exists in Apple macOS related to App Store and privilege handling, allowing an application to potentially gain root privileges due to inadequate checks. This vulnerability is addressed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, and macOS Tahoe 26.7.4.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-113929
+
+## CVE-2026-132352
+
+A logic issue in the Apple Kernel on macOS allows a local attacker or application to elevate privileges or cause unexpected system termination due to a use-after-free vulnerability.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132352
