@@ -1,13 +1,42 @@
 ---
+brief_id: brief-2024-01-24-xerte-rce
+event_id: brief-2024-01-24-xerte-rce
+revision: 2
+activity_at: "2027-01-02T06:40:24Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T06:40:24Z"
+    checksum: sha256:3233cfaeb87438510a7ff05afd4a3c563ee5a790d11d83a960496505d13f8f01
+    summary: poc_available
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - has_poc
+      - lastmod
+      - poc_references
+      - priority_signals
+      - references
+      - updates
+    source_urls:
+      - https://sploitus.com/exploit?id=5246DCE3-6D71-5154-9A05-6BFB4E4E4E0F&utm_source=rss&utm_medium=rss
 title: Xerte Online Toolkits Unauthenticated Remote Code Execution via elFinder Connector
 slug: 2024-01-xerte-rce
 description: Xerte Online Toolkits versions 3.15 and earlier are vulnerable to unauthenticated remote code execution due to a missing authentication check in the elFinder connector, allowing arbitrary file operations that can be chained with other vulnerabilities.
 date: "2024-01-24T12:00:00Z"
+lastmod: "2027-01-02T06:39:52Z"
 type: advisory
 types:
   - advisory
 severities:
   - critical
+exploitation_evidence:
+  status: unknown
+cpes:
+  - cpe:2.3:a:xerte:online_toolkits:*:*:*:*:*:*:*:*
+has_poc: true
+poc_references:
+  - https://sploitus.com/exploit?id=5246DCE3-6D71-5154-9A05-6BFB4E4E4E0F&utm_source=rss&utm_medium=rss
 tags:
   - CVE-2026-34413
   - xerte
@@ -21,11 +50,19 @@ mitre_ttps:
     tactic_name: Initial Access
     technique_id: T1190
     technique_name: Exploit Public-Facing Application
+cve_verification:
+  CVE-2026-34413:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T06:39:52.054161596Z
 cves:
   - id: CVE-2026-34413
     cvss: 8.6
+    epss: 0.03368
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-34413
+  - https://sploitus.com/exploit?id=5246DCE3-6D71-5154-9A05-6BFB4E4E4E0F&utm_source=rss&utm_medium=rss
 rules:
   - title: Detect Unauthenticated elFinder Connector Access
     description: Detects unauthorized access attempts to the elFinder connector in Xerte Online Toolkits, indicating potential exploitation of CVE-2026-34413.
@@ -54,7 +91,17 @@ rules:
       - webserver
       - linux
 rules_count: 2
+updates:
+  - at: "2027-01-02T06:39:52Z"
+    level: L2
+    summary: poc_available
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=5246DCE3-6D71-5154-9A05-6BFB4E4E4E0F&utm_source=rss&utm_medium=rss
 ---
+
+## Overview
 
 Xerte Online Toolkits, a web-based open-source e-learning content creation platform, is vulnerable to a critical remote code execution vulnerability (CVE-2026-34413) affecting versions 3.15 and earlier. The vulnerability lies within the elFinder connector endpoint at `/editor/elfinder/php/connector.php`, which lacks proper authentication. This allows unauthenticated attackers to bypass intended access controls and directly interact with the file management system. Attackers can leverage this flaw to perform unauthorized file operations, including creating, uploading, renaming, duplicating, overwriting, and deleting files within project media directories. This can be chained with path traversal and extension blocklist bypass vulnerabilities to ultimately achieve remote code execution and arbitrary file read on the affected server.
 
