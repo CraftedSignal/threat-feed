@@ -61,9 +61,8 @@ class SiteWorkflowContracts(unittest.TestCase):
                      'site/content/about.md', 'site/content/briefs/_index.md',
                      'site/static/fonts/inter.woff2', 'site/static/favicon.svg',
                      'site/package-lock.json', 'site/Makefile', 'site/tools/hugo/Dockerfile',
-                     'site/tools/cloud-run/main.go', 'site/tools/cloud-run/upload-snapshot.py',
+                     'site/tools/cloud-run/main.go', 'site/tools/cloud-run/wait-ready.py',
                      '.github/scripts/materialize-stix.py', '.github/scripts/materialize-feed.py',
-                     '.github/scripts/site-inventory.py',
                      'site/scripts/stage-current-stix-releases.mjs',
                      '.github/workflows/site.yml', '.github/scripts/install-hugo.sh',
                      '.github/scripts/install-feedcheck.py', '.github/scripts/check_taxonomy_links.py',
@@ -90,7 +89,7 @@ class SiteWorkflowContracts(unittest.TestCase):
         for name in ['build', 'deploy', 'notify-subscribers']:
             self.assertIn('refs/heads/main', self.jobs[name]['if'])
 
-    def test_cloud_run_snapshot_and_permissions_are_bounded(self):
+    def test_cloud_run_deploy_and_permissions_are_bounded(self):
         self.assertEqual(self.site['permissions'], {'contents': 'read'})
         build, deploy = self.jobs['build'], self.jobs['deploy']
         # actions: read lets the gate download the previous run's held-brief list.
@@ -102,8 +101,8 @@ class SiteWorkflowContracts(unittest.TestCase):
         self.assertEqual(upload['with']['compression-level'], 0)
         auth = action(deploy, 'google-github-actions/auth')['with']
         self.assertEqual(auth['service_account'], 'threat-feed-site-publisher@craftedsignal-prod.iam.gserviceaccount.com')
-        deploy_run = next(s['run'] for s in steps(deploy) if s.get('name') == 'Publish immutable snapshot and deploy image')
-        for required in ['upload-snapshot.py', '--commit "$COMMIT_SHA"', 'gcloud run services update feed-site-prod',
+        deploy_run = next(s['run'] for s in steps(deploy) if s.get('name') == 'Build, scan and deploy site image')
+        for required in ['gcloud run services update feed-site-prod',
                          '--image "$image@$digest"', '--async', 'wait-ready.py',
                          'sha256:', 'europe-west1-docker.pkg.dev']:
             self.assertIn(required, deploy_run)
@@ -114,8 +113,11 @@ class SiteWorkflowContracts(unittest.TestCase):
                          "'gcloud','run','services','describe'"]:
             self.assertIn(required, ready)
         self.assertNotIn('operations', ready.split('def main():',1)[1])
-        self.assertNotIn('gcloud storage cp', deploy_run)
-        self.assertLess(deploy_run.index('tar -xzf'), deploy_run.index('upload-snapshot.py'))
+        # The registry keeps the deployed site. A copy of it in a bucket was
+        # 300 MB per publication that nothing read.
+        for second_copy in ['gcloud storage', 'storage.googleapis.com', 'upload-snapshot.py']:
+            self.assertNotIn(second_copy, deploy_run)
+        self.assertNotIn('inventory', str(build) + str(deploy))
         self.assertFalse(any('deploy-pages' in s.get('uses', '') for s in steps(deploy)))
         action(deploy, 'aquasecurity/setup-trivy')
         scan = 'trivy image --scanners vuln --severity HIGH,CRITICAL --ignore-unfixed --exit-code 1'
@@ -125,7 +127,7 @@ class SiteWorkflowContracts(unittest.TestCase):
 
     def test_deploy_resolves_only_the_exact_successfully_pushed_repository_digest(self):
         deploy_run = next(step['run'] for step in steps(self.jobs['deploy'])
-                          if step.get('name') == 'Publish immutable snapshot and deploy image')
+                          if step.get('name') == 'Build, scan and deploy site image')
         self.assertNotIn('gcloud artifacts docker images describe', deploy_run)
         self.assertIn('docker image inspect "$image"', deploy_run)
         start = deploy_run.index('pushed=')
@@ -215,7 +217,7 @@ class SiteWorkflowContracts(unittest.TestCase):
                      '.github/scripts/install-feedcheck.py', '.github/scripts/check_taxonomy_links.py',
                      '.github/scripts/validate-and-index.sh',
                      '.github/scripts/materialize-feed.py', '.github/scripts/materialize-stix.py',
-                     '.github/scripts/site-inventory.py', '.github/tooling/feedcheck.json']:
+                     '.github/tooling/feedcheck.json']:
             self.assertIn(path, comparison)
 
     def test_pinned_hugo_is_shared_and_dependabot_managed(self):
