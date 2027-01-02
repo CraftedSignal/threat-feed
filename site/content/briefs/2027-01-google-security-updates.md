@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 19
-activity_at: "2027-01-02T06:35:37Z"
+revision: 20
+activity_at: "2027-01-02T06:56:13Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -206,11 +206,28 @@ revision_history:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-106396
       - https://nvd.nist.gov/vuln/detail/CVE-2026-125343
+  - revision: 20
+    at: "2027-01-02T06:56:13Z"
+    checksum: sha256:76a19615a9be548bdb766314924c50ccb23fdd49fac18e170c90d57bd7470c37
+    summary: added CVE-2026-56916 +4
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-56916
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-56926
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58722
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58796
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-95405
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
 date: "2027-01-02T02:34:13Z"
-lastmod: "2027-01-02T06:31:46Z"
+lastmod: "2027-01-02T06:55:26Z"
 type: threat
 types:
   - threat
@@ -226,78 +243,106 @@ tags:
 vendors:
   - Google
 cve_verification:
+  CVE-2026-0169:
+    status: verified
+    source: cve_program
+    checked_at: 2027-01-02T06:55:24.541662592Z
   CVE-2026-6305:
     status: verified
     source: cve_program
-    checked_at: 2027-01-02T04:55:18.48692291Z
+    checked_at: 2027-01-02T06:55:24.01270733Z
+  CVE-2026-56916:
+    status: verified
+    source: cve_program
+    checked_at: 2027-01-02T06:55:24.863121078Z
+  CVE-2026-56926:
+    status: verified
+    source: cve_program
+    checked_at: 2027-01-02T06:55:25.737007874Z
+  CVE-2026-58722:
+    status: verified
+    source: cve_program
+    checked_at: 2027-01-02T06:55:25.187521313Z
+  CVE-2026-58796:
+    status: verified
+    source: cve_program
+    checked_at: 2027-01-02T06:55:26.701506551Z
   CVE-2026-58850:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T04:55:18.189472545Z
+    source: cve_program
+    checked_at: 2027-01-02T06:55:23.814331383Z
+  CVE-2026-95405:
+    status: verified
+    source: cve_program
+    checked_at: 2027-01-02T06:55:26.08272298Z
   CVE-2026-95466:
     status: verified
     source: cve_program
-    checked_at: 2027-01-02T04:55:18.685214067Z
+    checked_at: 2027-01-02T06:55:24.210607317Z
   CVE-2026-106396:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T06:31:46.826917196Z
+    source: cve_program
+    checked_at: 2027-01-02T06:55:20.064519029Z
   CVE-2026-121168:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T06:20:31.859050078Z
+    source: cve_program
+    checked_at: 2027-01-02T06:55:20.262432575Z
   CVE-2026-125343:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T06:31:13.565478183Z
+    source: cve_program
+    checked_at: 2027-01-02T06:55:20.459845223Z
   CVE-2026-130999:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T04:55:05.422169659Z
+    source: cve_program
+    checked_at: 2027-01-02T06:55:20.6589838Z
   CVE-2026-131013:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T06:10:53.864771119Z
+    source: cve_program
+    checked_at: 2027-01-02T06:55:20.856518187Z
   CVE-2026-131093:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T06:20:25.66562897Z
+    source: cve_program
+    checked_at: 2027-01-02T06:55:21.055286234Z
   CVE-2026-141708:
     status: verified
     source: nvd
-    checked_at: 2027-01-02T04:55:08.413279675Z
+    checked_at: 2027-01-02T06:55:21.744953344Z
   CVE-2026-141767:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T06:20:32.700295396Z
+    source: cve_program
+    checked_at: 2027-01-02T06:55:22.034905059Z
   CVE-2026-141778:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T04:55:11.152493366Z
+    source: cve_program
+    checked_at: 2027-01-02T06:55:22.232422906Z
   CVE-2026-141840:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T04:55:13.574803481Z
+    source: cve_program
+    checked_at: 2027-01-02T06:55:22.429255574Z
   CVE-2026-147970:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T06:20:31.374170586Z
+    source: cve_program
+    checked_at: 2027-01-02T06:55:22.62670338Z
   CVE-2026-147975:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T04:55:15.784152549Z
+    source: cve_program
+    checked_at: 2027-01-02T06:55:22.824169857Z
   CVE-2026-148060:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T04:55:16.013705746Z
+    source: cve_program
+    checked_at: 2027-01-02T06:55:23.022120305Z
   CVE-2026-148066:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T04:56:48.663234011Z
+    source: cve_program
+    checked_at: 2027-01-02T06:55:23.220378402Z
   CVE-2026-148098:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T06:09:22.799399313Z
+    source: cve_program
+    checked_at: 2027-01-02T06:55:23.417623999Z
+  CVE-2026-153299:
+    status: verified
+    source: cve_program
+    checked_at: 2027-01-02T06:55:23.615294166Z
 cves:
   - id: CVE-2026-148060
     product: Chrome (< 159.0.8154.58)
@@ -370,31 +415,39 @@ cves:
     cvss: 7.3
     epss: 0.00243
     kev_status: "false"
+  - id: CVE-2026-153299
+    kev_status: "false"
+  - id: CVE-2026-0169
+    kev_status: "false"
+  - id: CVE-2026-56916
+    kev_status: "false"
+  - id: CVE-2026-58722
+    kev_status: "false"
+  - id: CVE-2026-56926
+    kev_status: "false"
+  - id: CVE-2026-95405
+    kev_status: "false"
+  - id: CVE-2026-58796
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-106396
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-58796
 updates:
-  - at: "2027-01-02T06:20:31Z"
+  - at: "2027-01-02T06:55:24Z"
     level: L2
-    summary: added CVE-2026-121168, CVE-2026-141767, CVE-2026-147970
+    summary: added CVE-2026-56916 +4
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147970
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-121168
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-141767
-  - at: "2027-01-02T06:31:13Z"
-    level: L2
-    summary: added CVE-2026-106396, CVE-2026-125343
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-125343
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-106396
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-56916
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58722
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-56926
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-95405
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58796
 ---
 
 ## Overview
 
-This roundup covers 18 Google security vulnerabilities. CVSS base scores range from 7.3 to 9.6. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 24 Google security vulnerabilities. CVSS base scores range from 7.3 to 9.6. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -418,6 +471,12 @@ This roundup covers 18 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-141767](#cve-2026-141767) | n/a | High | 8.8 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141767) (authoritative) |
 | [CVE-2026-125343](#cve-2026-125343) | n/a | High | 8.3 | 0.44% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-125343) (authoritative) |
 | [CVE-2026-106396](#cve-2026-106396) | n/a | High | 7.3 | 0.24% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-106396) (authoritative) |
+| [CVE-2026-153299](#cve-2026-153299) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153299) (authoritative) |
+| [CVE-2026-0169](#cve-2026-0169) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-0169) (authoritative) |
+| [CVE-2026-56916](#cve-2026-56916) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-56916) (authoritative) |
+| [CVE-2026-58722](#cve-2026-58722) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58722) (authoritative) |
+| [CVE-2026-56926](#cve-2026-56926) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-56926) (authoritative) |
+| [CVE-2026-95405](#cve-2026-95405) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-95405) (authoritative) |
 
 
 ## Recommendation
@@ -534,3 +593,39 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-125343
 Google Chrome on Android prior to version 155.0.8059.39 contains an improper input validation vulnerability in the Omnibox. This flaw allows a remote attacker, leveraging social engineering via a crafted HTML page, to bypass the web origin policy.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-106396
+
+## CVE-2026-153299
+
+A use-after-free vulnerability exists in the Tint component of Google Chrome on Android prior to version 159.0.8154.107, allowing a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153299
+
+## CVE-2026-0169
+
+CVE-2026-0169 is a local escalation of privilege vulnerability in multiple functions of Android.bp due to test or debugging code allowing binding to a privileged debug overlay service without requiring user interaction or additional execution privileges.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-0169
+
+## CVE-2026-56916
+
+A vulnerability in trusty/kernel/lib/trusty/vqueue.c (_vqueue_get_avail_buf_locked) involving a double-read or TOCTOU race condition allows local escalation of privilege when execution privileges and user interaction are present.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-56916
+
+## CVE-2026-58722
+
+A heap buffer overflow vulnerability exists in chppProcessDiscoverAllResponse within system/chre/chpp/clients/discovery.c due to a logic error. An attacker can exploit this flaw to achieve remote privilege escalation without requiring user interaction or additional execution privileges.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58722
+
+## CVE-2026-56926
+
+CVE-2026-56926 is a vulnerability in PssSubscriptionManager.java involving multiple functions where a confused deputy allows spoofing of subscription switch results and triggers a device reboot. This vulnerability can lead to local privilege escalation without requiring additional execution privileges or user interaction.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-56926
+
+## CVE-2026-95405
+
+A vulnerability in the acquireMemory function of bt_bqr_offload.cc allows local attackers to achieve privilege escalation via an out-of-bounds write caused by a buffer size underflow.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-95405
