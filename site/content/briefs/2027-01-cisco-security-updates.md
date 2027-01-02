@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-cisco-security-updates
 event_id: brief-2027-01-cisco-security-updates
-revision: 2
-activity_at: "2027-01-02T06:12:36Z"
+revision: 3
+activity_at: "2027-01-02T06:16:00Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T06:12:36Z"
@@ -14,6 +14,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-76516
+  - revision: 3
+    at: "2027-01-02T06:16:00Z"
+    checksum: sha256:638386b2b651eea4eb62ae4c26a8433b12355211c80bd2629de98c148b78d999
+    summary: added CVE-2026-76516
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-76516
 title: Cisco Security Updates - January 2027
@@ -72,13 +80,14 @@ updates:
 
 ## Overview
 
-This roundup covers 1 Cisco security vulnerabilities. None are reported as actively exploited at the time of release. The issues affect ClamAV.
+This roundup covers 2 Cisco security vulnerabilities. All have a CVSS base score of 7.5. None are reported as actively exploited at the time of release. The issues affect ClamAV.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
-| [CVE-2026-76415](#cve-2026-76415) | ClamAV |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-76415) (authoritative) |
+| [CVE-2026-76415](#cve-2026-76415) | ClamAV | High | 7.5 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-76415) (authoritative) |
+| [CVE-2026-76516](#cve-2026-76516) | n/a | High | 7.5 | 0.45% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-76516) (authoritative) |
 
 
 ## Recommendation
@@ -93,3 +102,9 @@ Affected products:
 - ClamAV
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-76415
+
+## CVE-2026-76516
+
+A vulnerability exists in the eXtensible ARchive (XAR) GZIP file parser for ClamAV that could allow an unauthenticated, remote attacker to exceed the configured MaxFileSize and cause a denial of service (DoS) condition by sending a crafted XAR GZIP file.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-76516
