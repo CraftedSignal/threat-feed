@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 45
-activity_at: "2027-01-02T09:29:08Z"
+revision: 46
+activity_at: "2027-01-02T09:32:38Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -494,6 +494,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147989
+  - revision: 46
+    at: "2027-01-02T09:32:38Z"
+    checksum: sha256:03720a7ed3ca0c415874a479b932c362f766cd1013a8a32f0716cadcab9d4449
+    summary: added CVE-2026-147989
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147989
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
@@ -884,7 +892,7 @@ updates:
 
 ## Overview
 
-This roundup covers 43 Google security vulnerabilities. CVSS base scores range from 7.0 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 44 Google security vulnerabilities. CVSS base scores range from 7.0 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -933,6 +941,7 @@ This roundup covers 43 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-130938](#cve-2026-130938) | n/a | High | 8.3 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130938) (authoritative) |
 | [CVE-2026-147925](#cve-2026-147925) | n/a | High | 7.5 | 0.44% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147925) (authoritative) |
 | [CVE-2026-58931](#cve-2026-58931) | n/a | High | 8.4 | 0.16% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58931) (authoritative) |
+| [CVE-2026-147989](#cve-2026-147989) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147989) (authoritative) |
 
 
 ## Recommendation
@@ -1199,3 +1208,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147925
 A permission bypass vulnerability caused by a confused deputy exists in the updateInternal function of MmsProvider.java in Android, allowing local attackers to achieve elevation of privilege without requiring additional execution privileges or user interaction.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58931
+
+## CVE-2026-147989
+
+A use of uninitialized variable vulnerability in the Dawn component of Google Chrome on Android prior to version 159.0.8154.58 allows a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147989
