@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-02-windows-ad-short-lived-server-object
 event_id: brief-2027-01-02-windows-ad-short-lived-server-object
-revision: 2
-activity_at: "2027-01-02T09:00:01Z"
+revision: 3
+activity_at: "2027-01-02T09:26:46Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T09:00:01Z"
@@ -19,11 +19,25 @@ revision_history:
       - updates
     source_urls:
       - https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_multiple_disabled_users_failed_to_authenticate_wth_kerberos.yml
+  - revision: 3
+    at: "2027-01-02T09:26:46Z"
+    checksum: sha256:f10e477b155104afc32b0c3c5de512fed22ebd8df26b4b642f6a5eca78027d0e
+    summary: 'added detection rule: Windows AD SID History Attribute Modified'
+    changed_fields:
+      - action_plan
+      - lastmod
+      - references
+      - rules
+      - tags
+      - ttps
+      - updates
+    source_urls:
+      - https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_ad_sid_history_attribute_modified.yml
 title: Windows Active Directory Short Lived Server Object Detection Rule
 slug: 2027-01-windows-ad-short-lived-server-object
 description: This detection analytic identifies the creation and quick deletion of a Domain Controller object within 30 seconds, which is indicative of a potential DCShadow attack.
 date: "2027-01-02T03:00:20Z"
-lastmod: "2027-01-02T08:59:32Z"
+lastmod: "2027-01-02T09:26:15Z"
 type: advisory
 types:
   - advisory
@@ -46,6 +60,9 @@ tags:
   - windows-security-events
   - kerberos
   - password-spraying
+  - persistence
+  - privilege-escalation
+  - windows
 vendors:
   - Microsoft
 products:
@@ -68,6 +85,14 @@ mitre_ttps:
     subtechnique_name: Password Spraying
     evidence: The following analytic detects a single source endpoint failing to authenticate with 30 unique disabled domain users using the Kerberos protocol within 5 minutes.
     confidence_band: high
+  - tactic_id: TA0003
+    tactic_name: Persistence
+    technique_id: T1134
+    technique_name: Access Token Manipulation
+    subtechnique_id: T1134.005
+    subtechnique_name: SID-History Injection
+    evidence: Monitoring this activity is crucial as the SID History attribute can be exploited by adversaries to inherit permissions from other accounts, potentially granting unauthorized access.
+    confidence_band: high
 references:
   - https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_ad_short_lived_server_object.yml
   - https://www.dcshadow.com/
@@ -78,6 +103,11 @@ references:
   - https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-5141
   - https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_multiple_disabled_users_failed_to_authenticate_wth_kerberos.yml
   - https://attack.mitre.org/techniques/T1110/003/
+  - https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_ad_sid_history_attribute_modified.yml
+  - https://adsecurity.org/?p=1772
+  - https://learn.microsoft.com/en-us/windows/win32/adschema/a-sidhistory?redirectedfrom=MSDN
+  - https://learn.microsoft.com/en-us/defender-for-identity/security-assessment-unsecure-sid-history-attribute
+  - https://book.hacktricks.xyz/windows-hardening/active-directory-methodology/sid-history-injection
 rules:
   - title: Windows AD Server Object Creation or Deletion in Configuration Partition
     description: 'Detects the creation or deletion of a server object within the Default-First-Site-Name configuration partition, which is indicative of potential DCShadow activity where a rogue domain controller is registered. Note: Sigma cannot natively express the 30-second window transaction logic of the original analytic.'
@@ -101,7 +131,19 @@ rules:
     data_sources:
       - windows
       - security
-rules_count: 2
+  - title: Windows AD SID History Attribute Modified
+    description: Detects modifications to the SID History attribute in Active Directory by leveraging event code 5136. Monitoring this activity is crucial as the SID History attribute can be exploited by adversaries to inherit permissions from other accounts, potentially granting unauthorized access, persistence, and privilege escalation.
+    platform: sigma
+    severity: medium
+    tactics:
+      - defense_evasion
+      - privilege_escalation
+    techniques:
+      - T1134.005
+    data_sources:
+      - windows
+      - security
+rules_count: 3
 action_plan:
   priority: elevated
   owners:
@@ -116,6 +158,10 @@ action_plan:
       owner: IT Operations
       due: 24h
       evidence: To successfully implement this search, you need to be ingesting Domain Controller and Kerberos events. The Advanced Security Audit policy setting Audit Kerberos Authentication Service within Account Logon needs to be enabled.
+    - action: Enable the Advanced Security Audit policy setting Audit Directory Services Changes within DS Access and create a SACL for AD objects to support Event Code 5136 ingestion.
+      owner: IT Operations
+      due: 7d
+      evidence: To successfully implement this search, you need to be ingesting eventcode 5136. The Advanced Security Audit policy setting Audit Directory Services Changes within DS Access needs to be enabled.
   hunt_leads:
     - lead: Hunt for short-lived Domain Controller server objects created via Event Code 5137 and deleted via Event Code 5141 within a 30-second window inside the configuration naming context.
       technique_id: T1207
@@ -134,6 +180,14 @@ action_plan:
       confidence: high
       disposition: convert_to_detection
       evidence: The following analytic detects a single source endpoint failing to authenticate with 30 unique disabled domain users using the Kerberos protocol within 5 minutes. It leverages Windows Security Event 4768, focusing on failure code 0x12, indicating revoked credentials.
+    - lead: Hunt for Active Directory attribute modifications involving sIDHistory using Windows Security Event Code 5136.
+      technique_id: T1134.005
+      data_needed:
+        - Windows Event Log Security 5136
+      priority: medium
+      confidence: high
+      disposition: convert_to_detection
+      evidence: The following analytic detects modifications to the SID History attribute in Active Directory by leveraging event code 5136.
   mitigation_plan:
     - priority: short_term
       action: Tune environment-specific filters to account for administrative activity that creates and deletes server objects within short timeframes.
@@ -145,9 +199,15 @@ action_plan:
       owner: IT Operations
       addresses: Active Directory
       evidence: The Advanced Security Audit policy setting Audit Kerberos Authentication Service within Account Logon needs to be enabled.
+    - priority: short_term
+      action: Monitor and audit modifications to the sIDHistory attribute to detect unauthorized permission inheritance and persistence attempts.
+      owner: SOC
+      addresses: Active Directory SID History Attribute Modification
+      evidence: Monitoring this activity is crucial as the SID History attribute can be exploited by adversaries to inherit permissions from other accounts
   gaps:
     - Potential for false positives from legitimate automated server provisioning or administrative scripts.
     - Lack of real-time event forwarding for Event 4768 from all Domain Controllers.
+    - Lack of baseline SACL coverage across all domain controllers
 updates:
   - at: "2027-01-02T08:59:32Z"
     level: L1
@@ -156,6 +216,13 @@ updates:
       - splunk-escu
     source_urls:
       - https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_multiple_disabled_users_failed_to_authenticate_wth_kerberos.yml
+  - at: "2027-01-02T09:26:15Z"
+    level: L1
+    summary: 'added detection rule: Windows AD SID History Attribute Modified'
+    sources:
+      - splunk-escu
+    source_urls:
+      - https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_ad_sid_history_attribute_modified.yml
 ---
 
 ## Overview
