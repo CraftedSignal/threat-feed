@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-10-14-cisa-kev-update
 event_id: brief-2026-10-14-cisa-kev-update
-revision: 2
-activity_at: "2027-01-02T08:09:41Z"
+revision: 3
+activity_at: "2027-01-02T08:53:38Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T08:09:41Z"
@@ -30,11 +30,21 @@ revision_history:
       - updates
     source_urls:
       - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-JONATHAN1010-CVE-2026-105134&utm_source=rss&utm_medium=rss
+  - revision: 3
+    at: "2027-01-02T08:53:38Z"
+    checksum: sha256:34286715610443affb916ba110c9593b1c7e813cd89dafa0d340596e558c61e4
+    summary: KEV CVE-2026-0322; KEV CVE-2026-76519; KEV CVE-2026-105133
+    changed_fields:
+      - cves
+      - lastmod
+      - updates
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 title: 'AhsayCBS: Replication Receiver unauthenticated remote code execution (CVE-2026-105134)'
 slug: 2026-10-cisa-kev-update
 description: AhsayCBS is vulnerable to unauthenticated remote code execution via a JSON API authentication bypass combined with a path traversal flaw in the Replication Receiver component that allows writing a JSP webshell, which has been exploited in the wild per the October 2026 Huntress report.
 date: "2026-10-14T20:49:20Z"
-lastmod: "2027-01-02T08:08:01Z"
+lastmod: "2027-01-02T08:52:49Z"
 type: threat
 types:
   - threat
@@ -99,14 +109,17 @@ mitre_ttps:
     confidence_band: high
 cves:
   - id: CVE-2026-0322
-    kev_status: unknown
+    kev: true
+    kev_status: "true"
   - id: CVE-2026-76519
     cvss: 9.8
-    kev_status: unknown
+    kev: true
+    kev_status: "true"
   - id: CVE-2026-105133
     cvss: 7.3
     epss: 0.00383
-    kev_status: unknown
+    kev: true
+    kev_status: "true"
   - id: CVE-2026-105134
     cvss: 10
     epss: 0.01843
@@ -193,6 +206,13 @@ updates:
       - sploitus
     source_urls:
       - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-JONATHAN1010-CVE-2026-105134&utm_source=rss&utm_medium=rss
+  - at: "2027-01-02T08:52:49Z"
+    level: L3
+    summary: KEV CVE-2026-0322; KEV CVE-2026-76519; KEV CVE-2026-105133
+    sources:
+      - cisa-kev
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 ---
 
 ## Overview
