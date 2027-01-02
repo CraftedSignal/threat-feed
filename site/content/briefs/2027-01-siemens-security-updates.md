@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-siemens-security-updates
 event_id: brief-2027-01-siemens-security-updates
-revision: 2
-activity_at: "2027-01-02T08:09:41Z"
+revision: 3
+activity_at: "2027-01-02T08:14:50Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T08:09:41Z"
@@ -14,6 +14,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-68774
+  - revision: 3
+    at: "2027-01-02T08:14:50Z"
+    checksum: sha256:4af17a5fa97927059ff7b2c331b17fc7d02332002d5be85d0059faceb97c2f08
+    summary: added CVE-2026-68774
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-68774
 title: Siemens Security Updates - January 2027
@@ -68,13 +76,14 @@ updates:
 
 ## Overview
 
-This roundup covers 1 Siemens security vulnerabilities. None are reported as actively exploited at the time of release. The issues affect JT Open.
+This roundup covers 2 Siemens security vulnerabilities. None are reported as actively exploited at the time of release. The issues affect JT Open.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
 | [CVE-2023-29053](#cve-2023-29053) | JT Open (< V11.3.2.0) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2023-29053) (authoritative) |
+| [CVE-2026-68774](#cve-2026-68774) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-68774) (authoritative) |
 
 
 ## Recommendation
@@ -90,3 +99,9 @@ Affected products:
 - JT Utilities (< V13.3.0.0)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2023-29053
+
+## CVE-2026-68774
+
+A vulnerability exists in various Siemens RUGGEDCOM network devices running firmware versions prior to V5.10.0 where the TLS implementation fails to properly validate signature algorithms in TLS certificates. An unauthenticated remote attacker can exploit this weakness to accept weak signature algorithms such as MD5, SHA1_RSA, and SHA224_RSA, facilitating man-in-the-middle attacks that compromise communications confidentiality and integrity.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-68774

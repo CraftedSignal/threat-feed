@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-mozilla-security-updates
 event_id: brief-2027-01-mozilla-security-updates
-revision: 15
-activity_at: "2027-01-02T08:09:41Z"
+revision: 16
+activity_at: "2027-01-02T08:14:50Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:43:30Z"
@@ -167,6 +167,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-151049
+  - revision: 16
+    at: "2027-01-02T08:14:50Z"
+    checksum: sha256:96337dddb8c8227571cabdf6640f7ea34e50bac19f0d3f902c3bf50827f7f508
+    summary: added CVE-2026-151049
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-151049
 title: Mozilla Security Updates - January 2027
@@ -358,7 +366,7 @@ updates:
 
 ## Overview
 
-This roundup covers 17 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.8. None are reported as actively exploited at the time of release. The issues affect Firefox.
+This roundup covers 18 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.8. None are reported as actively exploited at the time of release. The issues affect Firefox.
 
 ## Summary
 
@@ -381,6 +389,7 @@ This roundup covers 17 Mozilla security vulnerabilities. CVSS base scores range 
 | [CVE-2026-147064](#cve-2026-147064) | n/a | Critical | 9.6 | 0.39% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147064) (authoritative) |
 | [CVE-2026-147091](#cve-2026-147091) | n/a | Critical | 9.6 | 0.69% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147091) (authoritative) |
 | [CVE-2026-147028](#cve-2026-147028) | n/a | Critical | 9.6 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147028) (authoritative) |
+| [CVE-2026-151049](#cve-2026-151049) | n/a | High | 8.8 | 0.50% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-151049) (authoritative) |
 
 
 ## Recommendation
@@ -495,3 +504,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147091
 A sandbox escape vulnerability exists in the Storage: IndexedDB component of Mozilla Firefox and Thunderbird due to an invalid pointer, fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147028
+
+## CVE-2026-151049
+
+Mozilla Firefox before 162.0.1 contains an invalid pointer vulnerability in the Layout: Generated Content, Lists, and Counters component.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-151049
