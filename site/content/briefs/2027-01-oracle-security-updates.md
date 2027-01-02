@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-oracle-security-updates
 event_id: brief-2027-01-oracle-security-updates
-revision: 17
-activity_at: "2027-01-02T10:43:19Z"
+revision: 18
+activity_at: "2027-01-02T11:08:29Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T03:18:37Z"
@@ -168,11 +168,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101683
+  - revision: 18
+    at: "2027-01-02T11:08:29Z"
+    checksum: sha256:06ec6bea9dc0330ba679c0d4df28f877f654dafef6a0048b4106511bbb66b7fb
+    summary: added CVE-2026-101647
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101647
 title: Oracle Security Updates - January 2027
 slug: 2027-01-oracle-security-updates
 description: Roundup of Oracle security advisories published in January 2027.
 date: "2027-01-02T02:57:03Z"
-lastmod: "2027-01-02T10:39:31Z"
+lastmod: "2027-01-02T11:07:57Z"
 type: threat
 types:
   - threat
@@ -202,6 +214,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2027-01-02T09:34:10.119313149Z
+  CVE-2026-101647:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T11:07:57.338184605Z
   CVE-2026-101660:
     status: verified
     source: nvd
@@ -260,16 +276,13 @@ cves:
     cvss: 7
     epss: 0.00154
     kev_status: "false"
+  - id: CVE-2026-101647
+    cvss: 7.5
+    epss: 0.00372
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-101683
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-101647
 updates:
-  - at: "2027-01-02T07:58:20Z"
-    level: L2
-    summary: added CVE-2026-101682
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-101682
   - at: "2027-01-02T08:27:20Z"
     level: L2
     summary: added CVE-2026-87162
@@ -298,6 +311,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101683
+  - at: "2027-01-02T11:07:57Z"
+    level: L2
+    summary: added CVE-2026-101647
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101647
 ---
 
 ## Overview
