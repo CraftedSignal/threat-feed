@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-oracle-security-updates
 event_id: brief-2027-01-oracle-security-updates
-revision: 13
-activity_at: "2027-01-02T09:39:47Z"
+revision: 14
+activity_at: "2027-01-02T10:03:20Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T03:18:37Z"
@@ -127,11 +127,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101646
+  - revision: 14
+    at: "2027-01-02T10:03:20Z"
+    checksum: sha256:72f81f970aa9f241d4b8b435dd4ac8b651b17c4e8bded52984504955c3ccd82b
+    summary: added CVE-2026-101661
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101661
 title: Oracle Security Updates - January 2027
 slug: 2027-01-oracle-security-updates
 description: Roundup of Oracle security advisories published in January 2027.
 date: "2027-01-02T02:57:03Z"
-lastmod: "2027-01-02T09:34:10Z"
+lastmod: "2027-01-02T10:02:30Z"
 type: threat
 types:
   - threat
@@ -164,6 +176,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2027-01-02T07:58:02.26544237Z
+  CVE-2026-101661:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T10:02:30.263098437Z
   CVE-2026-101682:
     status: verified
     source: cve_program
@@ -202,16 +218,13 @@ cves:
     kev_status: "false"
   - id: CVE-2026-101646
     kev_status: "false"
+  - id: CVE-2026-101661
+    cvss: 7.4
+    epss: 0.00378
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-101646
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-101661
 updates:
-  - at: "2027-01-02T04:56:49Z"
-    level: L2
-    summary: added CVE-2026-127432
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-127432
   - at: "2027-01-02T06:19:53Z"
     level: L2
     summary: added CVE-2026-101660
@@ -240,6 +253,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101646
+  - at: "2027-01-02T10:02:30Z"
+    level: L2
+    summary: added CVE-2026-101661
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101661
 ---
 
 ## Overview
