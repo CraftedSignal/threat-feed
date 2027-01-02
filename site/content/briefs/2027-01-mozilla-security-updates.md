@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-mozilla-security-updates
 event_id: brief-2027-01-mozilla-security-updates
-revision: 14
-activity_at: "2027-01-02T07:54:08Z"
+revision: 15
+activity_at: "2027-01-02T08:09:41Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:43:30Z"
@@ -157,11 +157,23 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147028
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147064
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147091
+  - revision: 15
+    at: "2027-01-02T08:09:41Z"
+    checksum: sha256:7849099fe8a9f2a4b4a553c59be9b7d5b3986aed5131a24b5f32dc6407a74cb1
+    summary: added CVE-2026-151049
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-151049
 title: Mozilla Security Updates - January 2027
 slug: 2027-01-mozilla-security-updates
 description: Roundup of Mozilla security advisories published in January 2027.
 date: "2027-01-02T02:29:34Z"
-lastmod: "2027-01-02T07:46:02Z"
+lastmod: "2027-01-02T08:08:26Z"
 type: threat
 types:
   - threat
@@ -242,6 +254,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2027-01-02T07:43:54.938341514Z
+  CVE-2026-151049:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T08:08:26.618300989Z
 cves:
   - id: CVE-2026-147031
     product: Firefox (< 162)
@@ -308,16 +324,19 @@ cves:
     cvss: 9.6
     epss: 0.00408
     kev_status: "false"
+  - id: CVE-2026-151049
+    cvss: 8.8
+    epss: 0.005
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-147028
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-151049
 updates:
-  - at: "2027-01-02T07:43:54Z"
+  - at: "2027-01-02T07:43:55Z"
     level: L2
-    summary: added CVE-2026-135523, CVE-2026-135550
+    summary: added CVE-2026-135550
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-135523
       - https://nvd.nist.gov/vuln/detail/CVE-2026-135550
   - at: "2027-01-02T07:46:00Z"
     level: L2
@@ -328,6 +347,13 @@ updates:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147064
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147091
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147028
+  - at: "2027-01-02T08:08:26Z"
+    level: L2
+    summary: added CVE-2026-151049
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-151049
 ---
 
 ## Overview

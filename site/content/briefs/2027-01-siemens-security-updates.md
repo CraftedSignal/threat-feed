@@ -1,13 +1,26 @@
 ---
 brief_id: brief-2027-01-siemens-security-updates
 event_id: brief-2027-01-siemens-security-updates
-revision: 1
-activity_at: "2027-01-02T07:08:28Z"
+revision: 2
+activity_at: "2027-01-02T08:09:41Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T08:09:41Z"
+    checksum: sha256:ea4f2df53eb494ce97bf356cd22eaace63f78a2f5c91c4caa67c6839f3905fd1
+    summary: added CVE-2026-68774
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-68774
 title: Siemens Security Updates - January 2027
 slug: 2027-01-siemens-security-updates
 description: Roundup of Siemens security advisories published in January 2027.
 date: "2027-01-02T07:08:28Z"
-lastmod: "2027-01-02T07:08:28Z"
+lastmod: "2027-01-02T08:08:22Z"
 type: threat
 types:
   - threat
@@ -19,12 +32,23 @@ tags:
   - roundup
 vendors:
   - Siemens
+cve_verification:
+  CVE-2023-29053:
+    status: verified
+    source: cve_program
+    checked_at: 2027-01-02T08:08:12.393329464Z
+  CVE-2026-68774:
+    status: verified
+    source: cve_program
+    checked_at: 2027-01-02T08:08:22.477172761Z
 cves:
   - id: CVE-2023-29053
     product: JT Open (< V11.3.2.0)
-    kev_status: unknown
+    kev_status: "false"
+  - id: CVE-2026-68774
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2023-29053
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-68774
 updates:
   - at: "2027-01-02T07:08:28Z"
     level: L1
@@ -33,6 +57,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2023-29053
+  - at: "2027-01-02T08:08:22Z"
+    level: L2
+    summary: added CVE-2026-68774
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-68774
 ---
 
 ## Overview

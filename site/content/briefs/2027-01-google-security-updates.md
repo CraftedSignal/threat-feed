@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 32
-activity_at: "2027-01-02T08:03:39Z"
+revision: 33
+activity_at: "2027-01-02T08:09:41Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -361,11 +361,23 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-148093
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153274
       - https://nvd.nist.gov/vuln/detail/CVE-2026-95413
+  - revision: 33
+    at: "2027-01-02T08:09:41Z"
+    checksum: sha256:7e8e57a63cda021704203001484b12619a0e4c21778be2b2ee20cb788b09f594
+    summary: added CVE-2026-95425
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-95425
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
 date: "2027-01-02T02:34:13Z"
-lastmod: "2027-01-02T07:58:23Z"
+lastmod: "2027-01-02T08:08:26Z"
 type: threat
 types:
   - threat
@@ -417,6 +429,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2027-01-02T07:58:22.080234499Z
+  CVE-2026-95425:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T08:08:26.114282197Z
   CVE-2026-95449:
     status: verified
     source: nvd
@@ -649,16 +665,13 @@ cves:
     cvss: 9.6
     epss: 0.00807
     kev_status: "false"
+  - id: CVE-2026-95425
+    cvss: 9.8
+    epss: 0.00507
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-148093
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-95425
 updates:
-  - at: "2027-01-02T07:36:04Z"
-    level: L2
-    summary: added CVE-2026-95449
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-95449
   - at: "2027-01-02T07:43:52Z"
     level: L2
     summary: added CVE-2026-147914
@@ -675,6 +688,13 @@ updates:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-95413
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153274
       - https://nvd.nist.gov/vuln/detail/CVE-2026-148093
+  - at: "2027-01-02T08:08:26Z"
+    level: L2
+    summary: added CVE-2026-95425
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-95425
 ---
 
 ## Overview
