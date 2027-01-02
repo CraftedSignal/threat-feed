@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 53
-activity_at: "2027-01-02T10:15:46Z"
+revision: 54
+activity_at: "2027-01-02T10:19:05Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -585,6 +585,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-148103
+  - revision: 54
+    at: "2027-01-02T10:19:05Z"
+    checksum: sha256:a68f9c3288c0c1cad8de4f74fe01d297cea4e503ebbdef8178549fd870a14b3c
+    summary: added CVE-2026-148103
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-148103
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
@@ -1031,7 +1039,7 @@ updates:
 
 ## Overview
 
-This roundup covers 51 Google security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 52 Google security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -1088,6 +1096,7 @@ This roundup covers 51 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-148045](#cve-2026-148045) | n/a | Critical | 9.6 | 0.60% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148045) (authoritative) |
 | [CVE-2026-153280](#cve-2026-153280) | n/a | Critical | 9.6 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153280) (authoritative) |
 | [CVE-2026-153282](#cve-2026-153282) | n/a | High | 8.8 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153282) (authoritative) |
+| [CVE-2026-148103](#cve-2026-148103) | n/a | High | 8.3 | 0.39% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148103) (authoritative) |
 
 
 ## Recommendation
@@ -1402,3 +1411,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153280
 Google Chrome prior to version 159.0.8154.107 contains a use-after-free vulnerability in the Media component. A remote attacker can exploit this flaw by tricking a user into opening a crafted HTML page, leading to arbitrary code execution within the browser sandbox.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153282
+
+## CVE-2026-148103
+
+A missing authorization vulnerability in the Core component of Google Chrome on Android prior to version 159.0.8154.58 allows a remote attacker who has compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-148103
