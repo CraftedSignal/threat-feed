@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-apple-security-updates
 event_id: brief-2027-01-apple-security-updates
-revision: 34
-activity_at: "2027-01-02T07:44:40Z"
+revision: 35
+activity_at: "2027-01-02T07:54:08Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T01:43:13Z"
@@ -338,6 +338,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-65388
+  - revision: 35
+    at: "2027-01-02T07:54:08Z"
+    checksum: sha256:cd7d654e72e565cce2272ad7dec4e76cd0fd6ac998ef2195fe484f3fce6645f3
+    summary: added CVE-2026-65388
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-65388
 title: Apple Security Updates - January 2027
 slug: 2027-01-apple-security-updates
 description: Roundup of Apple security advisories published in January 2027.
@@ -550,7 +558,7 @@ updates:
 
 ## Overview
 
-This roundup covers 17 Apple security vulnerabilities. CVSS base scores range from 7.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
+This roundup covers 18 Apple security vulnerabilities. CVSS base scores range from 7.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
 
 ## Summary
 
@@ -573,6 +581,7 @@ This roundup covers 17 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-145409](#cve-2026-145409) | n/a | High | 8.8 | 0.52% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145409) (authoritative) |
 | [CVE-2026-145439](#cve-2026-145439) | n/a | High | 7.5 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145439) (authoritative) |
 | [CVE-2026-114023](#cve-2026-114023) | n/a | High | 8.8 | 0.83% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-114023) (authoritative) |
+| [CVE-2026-65388](#cve-2026-65388) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-65388) (authoritative) |
 
 
 ## Recommendation
@@ -689,3 +698,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145439
 A path handling vulnerability (CVE-2026-114023) in Apple macOS App Store allows a remote attacker to break out of the WebContent sandbox and achieve arbitrary code execution when processing web content due to improved validation issues.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-114023
+
+## CVE-2026-65388
+
+An improper validation vulnerability exists in Apple containerization <= 0.41.0 within RegistryClient, which follows the WWW-Authenticate realm without validating its host or scheme. A remote attacker controlling a container registry can cause a client to send credentials and issue token requests to arbitrary hosts, leading to SSRF, conditional token exfiltration, and cleartext credential exposure.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-65388

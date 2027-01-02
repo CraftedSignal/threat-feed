@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-mozilla-security-updates
 event_id: brief-2027-01-mozilla-security-updates
-revision: 13
-activity_at: "2027-01-02T07:46:59Z"
+revision: 14
+activity_at: "2027-01-02T07:54:08Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:43:30Z"
@@ -143,6 +143,16 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147028
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147064
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147091
+  - revision: 14
+    at: "2027-01-02T07:54:08Z"
+    checksum: sha256:5b230d0747d001dcdbbc0a9a6ce9c03c735a7e21639d7b4efe7488cb76439a95
+    summary: added CVE-2026-147028, CVE-2026-147064, CVE-2026-147091
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147028
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147064
@@ -322,7 +332,7 @@ updates:
 
 ## Overview
 
-This roundup covers 16 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.8. None are reported as actively exploited at the time of release. The issues affect Firefox.
+This roundup covers 17 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.8. None are reported as actively exploited at the time of release. The issues affect Firefox.
 
 ## Summary
 
@@ -344,6 +354,7 @@ This roundup covers 16 Mozilla security vulnerabilities. CVSS base scores range 
 | [CVE-2026-135550](#cve-2026-135550) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135550) (authoritative) |
 | [CVE-2026-147064](#cve-2026-147064) | n/a | Critical | 9.6 | 0.39% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147064) (authoritative) |
 | [CVE-2026-147091](#cve-2026-147091) | n/a | Critical | 9.6 | 0.69% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147091) (authoritative) |
+| [CVE-2026-147028](#cve-2026-147028) | n/a | Critical | 9.6 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147028) (authoritative) |
 
 
 ## Recommendation
@@ -452,3 +463,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147064
 Mozilla Firefox and Thunderbird contain a sandbox escape vulnerability due to incorrect boundary conditions in the DLL Services component, patched in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147091
+
+## CVE-2026-147028
+
+A sandbox escape vulnerability exists in the Storage: IndexedDB component of Mozilla Firefox and Thunderbird due to an invalid pointer, fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147028
