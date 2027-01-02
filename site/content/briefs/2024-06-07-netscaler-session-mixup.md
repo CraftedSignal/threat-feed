@@ -1,32 +1,157 @@
 ---
-title: NetScaler ADC and Gateway Vulnerabilities Lead to Session Mixup
+brief_id: brief-2024-06-07-netscaler-session-mixup
+event_id: brief-2024-06-07-netscaler-session-mixup
+revision: 2
+activity_at: "2027-01-02T07:07:05Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T07:07:05Z"
+    checksum: sha256:b0e2e2a033bf61af902cde9a5c26f559ce41435187ee2f9d84c09d7110b83e7a
+    summary: added coverage for NetScaler ADC (< 14.1-72.61) +5 products
+    changed_fields:
+      - action_plan
+      - affected_products
+      - affected_vendors
+      - content
+      - cpes
+      - cves
+      - exploitation_evidence
+      - has_poc
+      - iocs
+      - lastmod
+      - poc_references
+      - priority
+      - priority_score
+      - priority_signals
+      - qa_status
+      - references
+      - source_assessment
+      - summary
+      - tags
+      - title
+      - updates
+    source_urls:
+      - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-WATCHTOWRLABS-WATCHTOWR-VS-NETSCALER-CVE-2026-8451&utm_source=rss&utm_medium=rss
+title: 'Citrix NetScaler ADC and Gateway: Insufficient input validation memory overread vulnerability (CVE-2026-8451)'
 slug: 2024-06-07-netscaler-session-mixup
-description: A race condition vulnerability in NetScaler ADC and Gateway (CVE-2026-3055 and CVE-2026-4368) could lead to user session mixup, potentially allowing unauthorized access to sensitive information.
+description: A publicly available proof-of-concept and detection artifact generator targets CVE-2026-8451, an insufficient input validation vulnerability leading to memory overread in Citrix NetScaler ADC and NetScaler Gateway when configured as a SAML IDP.
 date: "2024-06-07T10:00:00Z"
+lastmod: "2027-01-02T07:06:05Z"
 type: advisory
 types:
   - advisory
 severities:
   - high
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: B
+  credibility: "2"
+  rating: B2
+  likelihood: likely
+qa_status:
+  verdict: pass
+  validation_status: Checked against supplied primary CVE record and researcher disclosure text.
+cpes:
+  - cpe:2.3:a:citrix:netscaler_application_delivery_controller:*:*:*:*:-:*:*:*
+  - cpe:2.3:a:citrix:netscaler_application_delivery_controller:*:*:*:*:fips:*:*:*
+  - cpe:2.3:a:citrix:netscaler_application_delivery_controller:*:*:*:*:ndcpp:*:*:*
+  - cpe:2.3:a:citrix:netscaler_application_delivery_controller:14.1-66.68:*:*:*:fips:*:*:*
+  - cpe:2.3:a:citrix:netscaler_gateway:*:*:*:*:*:*:*:*
+has_poc: true
+poc_references:
+  - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-WATCHTOWRLABS-WATCHTOWR-VS-NETSCALER-CVE-2026-8451&utm_source=rss&utm_medium=rss
 tags:
   - netscaler
   - citrix
   - session-hijacking
   - vulnerability
+  - memory-overread
+  - cve-2026-8451
+  - saml
 vendors:
   - Citrix
-  - NetScaler
 products:
+  - ADC (NetScaler)
+  - Citrix NetScaler Application Delivery Controller (ADC)
+  - Citrix NetScaler Gateway
   - NetScaler ADC
+  - NetScaler ADC (13.1 < 13.1-63.18)
+  - NetScaler ADC (14.1 < 14.1-72.61)
+  - NetScaler ADC (configured as SAML IDP)
+  - NetScaler ADC 13.1 < 13.1-63.18
+  - NetScaler ADC 13.1-FIPS < 13.1.37.272
+  - NetScaler ADC 13.1-NDcPP < 13.1.37.272
+  - NetScaler ADC 14.1-FIPS < 14.1-72.61 FIPS
+  - NetScaler ADC < 14.1-72.61
+  - NetScaler ADC FIPS
+  - NetScaler ADC FIPS (< 14.1-72.61 FIPS)
+  - NetScaler ADC FIPS and NDcPP
   - NetScaler Gateway
+  - NetScaler Gateway (13.1 < 13.1-63.18)
+  - NetScaler Gateway (14.1 < 14.1-72.61)
+  - NetScaler Gateway (configured as SAML IDP)
+  - NetScaler Gateway 13.1 < 13.1-63.18
+  - NetScaler Gateway < 14.1-72.61
+product_versions:
+  - product: Citrix NetScaler Application Delivery Controller (ADC)
+    range: < 13.1-63.18
+  - product: Citrix NetScaler Application Delivery Controller (ADC)
+    range: < 14.1-72.61
+  - product: Citrix NetScaler Gateway
+    range: < 13.1-63.18
+  - product: Citrix NetScaler Gateway
+    range: < 14.1-72.61
+  - product: NetScaler ADC
+    range: < 13.1-63.18
+  - product: NetScaler ADC
+    range: < 14.1-72.61
+  - product: NetScaler ADC FIPS
+    range: < 14.1-72.61
+  - product: NetScaler ADC FIPS and NDcPP
+    range: < 13.1-37.272
+  - product: NetScaler Gateway
+    range: < 13.1-63.18
+  - product: NetScaler Gateway
+    range: < 14.1-72.61
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
     technique_id: T1190
     technique_name: Exploit Public-Facing Application
+cves:
+  - id: CVE-2026-3055
+    cvss: 9.8
+    epss: 0.83996
+    kev_status: unknown
+  - id: CVE-2026-4368
+    epss: 0.03618
+    kev_status: unknown
+  - id: CVE-2026-8451
+    cvss: 7.5
+    epss: 0.00502
+    kev_status: "false"
+  - id: CVE-2026-10816
+    cvss: 7.5
+    epss: 0.00415
+    kev_status: unknown
 references:
   - https://www.reddit.com/r/blueteamsec/comments/1s26oq2/vulnerabilities_have_been_discovered_in_netscaler/
   - https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX696300&amp;articleURL=NetScaler_ADC_and_NetScaler_Gateway_Security_Bulletin_for_CVE_2026_3055_and_CVE_2026_4368
+  - https://sploitus.com/exploit?id=MSF:AUXILIARY-SCANNER-HTTP-CITRIX_NETSCALER_CVE_2026_3055-&utm_source=rss&utm_medium=rss
+  - https://thehackernews.com/2026/07/citrix-patches-six-netscaler-flaws.html
+  - https://www.securityweek.com/new-citrixbleed-vulnerability-exploited-immediately-after-public-disclosure/
+  - https://cyber.gc.ca/en/alerts-advisories/al26-016-vulnerability-impacting-citrix-netscaler-cve-2026-8451
+  - https://www.darkreading.com/vulnerabilities-threats/citrixbleed-ing-again-netscaler-vulnerability-under-attack
+  - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-WATCHTOWRLABS-WATCHTOWR-VS-NETSCALER-CVE-2026-8451&utm_source=rss&utm_medium=rss
+  - https://cveawg.mitre.org/api/cve/CVE-2026-8451
+  - https://labs.watchtowr.com/
+  - https://x.com/watchtowrcyber
+iocs:
+  - type: ip
+    value: 146.70.139.154
+ioc_counts:
+  ip: 1
 rules:
   - title: NetScaler Unusual Authentication Source IP
     description: Detects authentication attempts from previously unseen source IPs to NetScaler ADC/Gateway
@@ -51,27 +176,85 @@ rules:
       - authentication
       - netscaler
 rules_count: 2
+action_plan:
+  priority: immediate_escalation
+  owners:
+    - SOC
+    - IT Operations
+  immediate_actions:
+    - action: Inventory all NetScaler ADC and NetScaler Gateway instances and verify SAML IDP configuration status.
+      owner: IT Operations
+      due: 24h
+      evidence: CVE-2026-8451 description states the vulnerability requires NetScaler ADC or NetScaler Gateway to be configured as a SAML IDP.
+    - action: Upgrade NetScaler ADC and Gateway 14.1 to 14.1-72.61 or later, 13.1 to 13.1-63.18 or later, NetScaler ADC FIPS to 14.1-72.61 FIPS or later, and NetScaler ADC FIPS and NDcPP to 13.1-37.272 or later.
+      owner: IT Operations
+      due: 48h
+      evidence: Vendor-supplied affected versions and remediation guidelines for CVE-2026-8451.
+  mitigation_plan:
+    - priority: immediate
+      action: Upgrade NetScaler ADC and Gateway 14.1 to 14.1-72.61 or later
+      owner: IT Operations
+      addresses: CVE-2026-8451
+      evidence: NetScaler ADC and NetScaler Gateway 14.1 BEFORE 14.1-72.61
+    - priority: immediate
+      action: Upgrade NetScaler ADC and Gateway 13.1 to 13.1-63.18 or later
+      owner: IT Operations
+      addresses: CVE-2026-8451
+      evidence: NetScaler ADC and NetScaler Gateway 13.1 BEFORE 13.1-63.18
+    - priority: immediate
+      action: Upgrade NetScaler ADC FIPS to 14.1-72.61 FIPS or later
+      owner: IT Operations
+      addresses: CVE-2026-8451
+      evidence: NetScaler ADC FIPS BEFORE 14.1-72.61 FIPS
+    - priority: immediate
+      action: Upgrade NetScaler ADC FIPS and NDcPP to 13.1-37.272 or later
+      owner: IT Operations
+      addresses: CVE-2026-8451
+      evidence: NetScaler ADC FIPS and NDcPP BEFORE 13.1-37.272
+  gaps:
+    - Lack of specific network signature or logging telemetry for memory overread attempts.
+updates:
+  - at: "2026-07-01T04:44:16Z"
+    level: L2
+    summary: added CVE-2026-10816 +2
+    sources:
+      - the-hacker-news
+  - at: "2026-07-02T15:09:05Z"
+    level: L1
+    summary: new IOCs
+    sources:
+      - securityweek
+  - at: "2026-07-02T19:26:39Z"
+    level: L2
+    summary: added CVE-2026-10816 +3
+    sources:
+      - cccs
+  - at: "2026-07-06T21:34:49Z"
+    level: L2
+    summary: poc_available
+    sources:
+      - dark-reading
+  - at: "2027-01-02T07:06:05Z"
+    level: L1
+    summary: added coverage for NetScaler ADC (< 14.1-72.61) +5 products
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-WATCHTOWRLABS-WATCHTOWR-VS-NETSCALER-CVE-2026-8451&utm_source=rss&utm_medium=rss
 ---
 
-NetScaler ADC (formerly Citrix ADC) and NetScaler Gateway (formerly Citrix Gateway) are affected by security vulnerabilities, including a race condition that can result in user session mixup. The vulnerabilities, identified as CVE-2026-3055 and CVE-2026-4368, expose organizations to the risk of unauthorized access to user sessions and data. While the exact method of exploitation isn't detailed in the source, the potential for session hijacking makes timely patching critical. The vulnerability was published on 2026-03-24 according to the source material. Organizations using affected versions of NetScaler ADC and Gateway are urged to apply the necessary patches immediately to mitigate the risk of exploitation.
+## Overview
 
-## Attack Chain
-
-1. An unauthenticated attacker attempts to access a resource protected by NetScaler ADC/Gateway.
-2. The attacker triggers a race condition in the session management code (CVE-2026-3055, CVE-2026-4368).
-3. Due to the race condition, the attacker's session is incorrectly associated with another user's authenticated session.
-4. NetScaler ADC/Gateway grants the attacker access to the resource as if they were the legitimate user.
-5. The attacker gains unauthorized access to the legitimate user's resources and data.
-6. The attacker may perform actions on behalf of the legitimate user, such as accessing sensitive information or modifying settings.
-7. The attacker could potentially escalate privileges within the compromised session, depending on the permissions of the legitimate user.
-8. The attacker maintains unauthorized access until the legitimate user's session expires or is terminated.
+A proof-of-concept tool has been published on Sploitus and GitHub by watchTowr Labs for CVE-2026-8451, which is an insufficient input validation vulnerability in Citrix NetScaler ADC and NetScaler Gateway. The flaw leads to a memory overread when the affected appliance is configured as a SAML IDP. The CVSS v4.0 base score is 8.8 with a vector of CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:H/SC:N/SI:N/SA:N. Affected versions include NetScaler ADC and Gateway 14.1 before 14.1-72.61, 13.1 before 13.1-63.18, NetScaler ADC FIPS before 14.1-72.61 FIPS, and NetScaler ADC FIPS and NDcPP before 13.1-37.272.
 
 ## Impact
 
-Successful exploitation of these vulnerabilities could allow an attacker to hijack user sessions, gaining unauthorized access to sensitive data and resources. The impact could range from data breaches and financial loss to reputational damage and compliance violations. The number of affected organizations is currently unknown, but any organization using vulnerable versions of NetScaler ADC and NetScaler Gateway is at risk.
+Exploitation of CVE-2026-8451 leads to a memory overread on vulnerable NetScaler ADC and Gateway appliances configured as a SAML IDP, potentially exposing sensitive memory contents.
 
 ## Recommendation
 
-*   Immediately patch NetScaler ADC and NetScaler Gateway to the versions specified in Citrix Security Bulletin CTX696300 to address CVE-2026-3055 and CVE-2026-4368.
-*   Monitor NetScaler ADC/Gateway logs for any unusual session activity or authentication anomalies that may indicate exploitation of these vulnerabilities.
-*   Implement multi-factor authentication to add an additional layer of security and reduce the risk of unauthorized access, even if a session is compromised.
+- Audit all NetScaler ADC and NetScaler Gateway deployments to identify instances configured with SAML IDP.
+- Upgrade NetScaler ADC and Gateway 14.1 to version 14.1-72.61 or later.
+- Upgrade NetScaler ADC and Gateway 13.1 to version 13.1-63.18 or later.
+- Upgrade NetScaler ADC FIPS to version 14.1-72.61 FIPS or later.
+- Upgrade NetScaler ADC FIPS and NDcPP to version 13.1-37.272 or later.

@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 21
-activity_at: "2027-01-02T07:02:12Z"
+revision: 22
+activity_at: "2027-01-02T07:07:05Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -235,11 +235,25 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58722
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58796
       - https://nvd.nist.gov/vuln/detail/CVE-2026-95405
+  - revision: 22
+    at: "2027-01-02T07:07:05Z"
+    checksum: sha256:8de2a47f8690c385df505fefba46c575aa854a15c48bb2e9f08befda4e0388bb
+    summary: added CVE-2026-141804, CVE-2026-145571
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141804
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-145571
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
 date: "2027-01-02T02:34:13Z"
-lastmod: "2027-01-02T06:55:26Z"
+lastmod: "2027-01-02T07:06:13Z"
 type: threat
 types:
   - threat
@@ -327,10 +341,18 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2027-01-02T06:55:22.232422906Z
+  CVE-2026-141804:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T07:06:13.256548839Z
   CVE-2026-141840:
     status: verified
     source: cve_program
     checked_at: 2027-01-02T06:55:22.429255574Z
+  CVE-2026-145571:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T07:06:12.885788705Z
   CVE-2026-147970:
     status: verified
     source: cve_program
@@ -441,25 +463,39 @@ cves:
     kev_status: "false"
   - id: CVE-2026-58796
     kev_status: "false"
+  - id: CVE-2026-145571
+    cvss: 7.4
+    epss: 0.00955
+    kev_status: "false"
+  - id: CVE-2026-141804
+    cvss: 8.3
+    epss: 0.00597
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-58796
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-141804
 updates:
-  - at: "2027-01-02T06:55:24Z"
+  - at: "2027-01-02T06:55:25Z"
     level: L2
-    summary: added CVE-2026-56916 +4
+    summary: added CVE-2026-56926, CVE-2026-58796, CVE-2026-95405
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-56916
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-58722
       - https://nvd.nist.gov/vuln/detail/CVE-2026-56926
       - https://nvd.nist.gov/vuln/detail/CVE-2026-95405
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58796
+  - at: "2027-01-02T07:06:12Z"
+    level: L2
+    summary: added CVE-2026-141804, CVE-2026-145571
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-145571
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141804
 ---
 
 ## Overview
 
-This roundup covers 25 Google security vulnerabilities. CVSS base scores range from 7.3 to 9.6. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 26 Google security vulnerabilities. CVSS base scores range from 7.3 to 9.6. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -490,6 +526,7 @@ This roundup covers 25 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-56926](#cve-2026-56926) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-56926) (authoritative) |
 | [CVE-2026-95405](#cve-2026-95405) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-95405) (authoritative) |
 | [CVE-2026-58796](#cve-2026-58796) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58796) (authoritative) |
+| [CVE-2026-145571](#cve-2026-145571) | n/a | High | 7.4 | 0.95% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145571) (authoritative) |
 
 
 ## Recommendation
@@ -648,3 +685,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-95405
 A vulnerability in AndroidManifest.xml allows local attackers to trigger unauthorized firmware updates via exported broadcast receivers due to a missing permission check, leading to local escalation of privilege.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58796
+
+## CVE-2026-145571
+
+Mesop before 1.3.5 contains a class-level attribute pollution vulnerability in the _recursive_update_dataclass_from_json_obj() function. Unauthenticated attackers can send crafted state JSON via /__ui__ UserEvent state walking non-dunder keys into class-level objects to tamper with configuration or role data and break rendering across all sessions.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145571
