@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-02-windows-ad-short-lived-server-object
 event_id: brief-2027-01-02-windows-ad-short-lived-server-object
-revision: 4
-activity_at: "2027-01-02T11:04:44Z"
+revision: 5
+activity_at: "2027-01-02T12:58:29Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T09:00:01Z"
@@ -46,11 +46,24 @@ revision_history:
       - updates
     source_urls:
       - https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_multiple_users_failed_to_authenticate_using_kerberos.yml
+  - revision: 5
+    at: "2027-01-02T12:58:29Z"
+    checksum: sha256:b3859688176d07eea1556e58c185516abf6188c38da285f307a25245c8441e77
+    summary: 'added detection rule: Windows Unusual Count Of Invalid Users Fail To Auth Using Kerberos'
+    changed_fields:
+      - action_plan
+      - lastmod
+      - references
+      - rules
+      - tags
+      - updates
+    source_urls:
+      - https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_unusual_count_of_invalid_users_fail_to_auth_using_kerberos.yml
 title: Windows Active Directory Short Lived Server Object Detection Rule
 slug: 2027-01-windows-ad-short-lived-server-object
 description: This detection analytic identifies the creation and quick deletion of a Domain Controller object within 30 seconds, which is indicative of a potential DCShadow attack.
 date: "2027-01-02T03:00:20Z"
-lastmod: "2027-01-02T11:04:06Z"
+lastmod: "2027-01-02T12:57:58Z"
 type: advisory
 types:
   - advisory
@@ -77,6 +90,7 @@ tags:
   - privilege-escalation
   - windows
   - credential-access
+  - endpoint
 vendors:
   - Microsoft
 products:
@@ -125,6 +139,7 @@ references:
   - https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_multiple_users_failed_to_authenticate_using_kerberos.yml
   - https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/dn319109(v=ws.11)
   - https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4771
+  - https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_unusual_count_of_invalid_users_fail_to_auth_using_kerberos.yml
 rules:
   - title: Windows AD Server Object Creation or Deletion in Configuration Partition
     description: 'Detects the creation or deletion of a server object within the Default-First-Site-Name configuration partition, which is indicative of potential DCShadow activity where a rogue domain controller is registered. Note: Sigma cannot natively express the 30-second window transaction logic of the original analytic.'
@@ -171,7 +186,19 @@ rules:
     data_sources:
       - windows
       - security
-rules_count: 4
+  - title: Windows Unusual Count Of Invalid Users Fail To Auth Using Kerberos
+    description: Detects a source endpoint failing to authenticate with multiple invalid domain users using the Kerberos protocol (Event ID 4768, status 0x6). This behavior may indicate a Password Spraying attack.
+    platform: sigma
+    severity: medium
+    tactics:
+      - credential_access
+    techniques:
+      - T1110.003
+    data_sources:
+      - windows
+      - windows
+      - security
+rules_count: 5
 action_plan:
   priority: elevated
   owners:
@@ -194,6 +221,10 @@ action_plan:
       owner: IT Operations
       due: 24h
       evidence: To successfully implement this search, you need to be ingesting Domain Controller and Kerberos events. The Advanced Security Audit policy setting Audit Kerberos Authentication Service within Account Logon needs to be enabled.
+    - action: Enable Audit Kerberos Authentication Service policy within Account Logon to capture Event ID 4768
+      owner: IT Operations
+      due: 48h
+      evidence: The Advanced Security Audit policy setting Audit Kerberos Authentication Service within Account Logon needs to be enabled.
   hunt_leads:
     - lead: Hunt for short-lived Domain Controller server objects created via Event Code 5137 and deleted via Event Code 5141 within a 30-second window inside the configuration naming context.
       technique_id: T1207
@@ -228,6 +259,14 @@ action_plan:
       confidence: high
       disposition: convert_to_detection
       evidence: The following analytic identifies a single source endpoint failing to authenticate with 30 unique users using the Kerberos protocol.
+    - lead: Hunt for source endpoints generating a high volume of Kerberos authentication failures with status 0x6 across multiple distinct user accounts
+      technique_id: T1110.003
+      data_needed:
+        - Windows Event Log Security 4768
+      priority: medium
+      confidence: high
+      disposition: convert_to_detection
+      evidence: The following analytic identifies a source endpoint failing to authenticate with multiple invalid domain users using the Kerberos protocol.
   mitigation_plan:
     - priority: short_term
       action: Tune environment-specific filters to account for administrative activity that creates and deletes server objects within short timeframes.
@@ -249,11 +288,17 @@ action_plan:
       owner: Detection Engineering
       addresses: Active Directory password spraying behavior
       evidence: Possible false positive scenarios include but are not limited to vulnerability scanners, misconfigured systems and multi-user systems like Citrix farms.
+    - priority: medium_term
+      action: Implement account lockout policies and monitor for anomalous authentication patterns against Active Directory
+      owner: IT Operations
+      addresses: Active Directory
+      evidence: Adversary attempts to gain initial access or elevate privileges via password spraying.
   gaps:
     - Potential for false positives from legitimate automated server provisioning or administrative scripts.
     - Lack of real-time event forwarding for Event 4768 from all Domain Controllers.
     - Lack of baseline SACL coverage across all domain controllers
     - Lack of baseline visibility on normal authentication failure rates per endpoint across the enterprise domain
+    - Absence of audit policy on domain controllers will prevent visibility into Kerberos failure codes
 updates:
   - at: "2027-01-02T08:59:32Z"
     level: L1
@@ -276,6 +321,13 @@ updates:
       - splunk-escu
     source_urls:
       - https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_multiple_users_failed_to_authenticate_using_kerberos.yml
+  - at: "2027-01-02T12:57:58Z"
+    level: L1
+    summary: 'added detection rule: Windows Unusual Count Of Invalid Users Fail To Auth Using Kerberos'
+    sources:
+      - splunk-escu
+    source_urls:
+      - https://github.com/splunk/security_content/blob/main/detections/endpoint/windows_unusual_count_of_invalid_users_fail_to_auth_using_kerberos.yml
 ---
 
 ## Overview
