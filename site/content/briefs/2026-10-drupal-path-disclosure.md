@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-10-drupal-path-disclosure
 event_id: brief-2026-10-drupal-path-disclosure
-revision: 4
-activity_at: "2027-01-02T08:46:03Z"
+revision: 5
+activity_at: "2027-01-02T12:04:59Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T03:08:45Z"
@@ -42,11 +42,22 @@ revision_history:
       - updates
     source_urls:
       - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5107
+  - revision: 5
+    at: "2027-01-02T12:04:59Z"
+    checksum: sha256:e7570216a05a09d3f055f5d828ba6d508cd92c36bf068da94d77c78f21fc2170
+    summary: added coverage for Drupal
+    changed_fields:
+      - action_plan
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5104
 title: Full Path Disclosure Vulnerability in Drupal 11.x-dev
 slug: 2026-10-drupal-path-disclosure
 description: CVE-2024-45440 is a full path disclosure vulnerability in Drupal 11.x-dev allowing unauthenticated attackers to leak server-side filesystem paths via the authorize.php endpoint.
 date: "2026-10-02T16:37:18Z"
-lastmod: "2027-01-02T08:45:32Z"
+lastmod: "2027-01-02T12:04:21Z"
 type: advisory
 types:
   - advisory
@@ -96,6 +107,7 @@ references:
   - https://nvd.nist.gov/vuln/detail/CVE-2024-45440
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5171
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5107
+  - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5104
 action_plan:
   priority: elevated
   owners:
@@ -111,6 +123,8 @@ action_plan:
     - action: Inventory all internal and external Drupal instances to prepare for upcoming patches.
       due: Within 48 hours
       evidence: Source states multiple vulnerabilities exist in Drupal requiring mitigation.
+    - action: Inventory all Drupal instances across the organization to prepare for upcoming vendor patches.
+      evidence: Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Drupal ausnutzen, um Dateien zu manipulieren.
   enrichment_needed:
     - item: Confirmation of patches released by the Drupal community
       owner: CTI
@@ -139,6 +153,9 @@ action_plan:
       action: Apply official Drupal security updates and patches immediately upon release by the vendor.
       addresses: Drupal
       evidence: Source indicates multiple vulnerabilities affecting Drupal.
+    - priority: short_term
+      action: Monitor Drupal advisory channels and apply security updates as soon as Drupal releases fixes for the file manipulation vulnerability.
+      evidence: Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Drupal ausnutzen, um Dateien zu manipulieren.
   gaps:
     - Source lacks specific CVE identifiers and fixed release version strings.
 updates:
@@ -163,6 +180,13 @@ updates:
       - bsi
     source_urls:
       - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5107
+  - at: "2027-01-02T12:04:21Z"
+    level: L1
+    summary: added coverage for Drupal
+    sources:
+      - bsi
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5104
 ---
 
 ## Overview
