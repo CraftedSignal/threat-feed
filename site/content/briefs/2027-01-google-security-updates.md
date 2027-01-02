@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 66
-activity_at: "2027-01-02T11:16:12Z"
+revision: 67
+activity_at: "2027-01-02T11:25:04Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -713,11 +713,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141784
+  - revision: 67
+    at: "2027-01-02T11:25:04Z"
+    checksum: sha256:8c3397f86cd5a04a6cd33dcf3ec5dd266f265e4b58349fcd74b9bf77c1af25e6
+    summary: added CVE-2026-131044
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-131044
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
 date: "2027-01-02T02:34:13Z"
-lastmod: "2027-01-02T11:12:44Z"
+lastmod: "2027-01-02T11:24:32Z"
 type: threat
 types:
   - threat
@@ -841,6 +853,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2027-01-02T10:02:29.669381446Z
+  CVE-2026-131044:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T11:24:32.455532582Z
   CVE-2026-131061:
     status: verified
     source: cve_program
@@ -1171,16 +1187,13 @@ cves:
     cvss: 8.3
     epss: 0.00771
     kev_status: "false"
+  - id: CVE-2026-131044
+    cvss: 8.3
+    epss: 0.00415
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-141784
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-131044
 updates:
-  - at: "2027-01-02T10:39:29Z"
-    level: L2
-    summary: added CVE-2026-147933
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147933
   - at: "2027-01-02T10:44:39Z"
     level: L2
     summary: added CVE-2026-95443
@@ -1209,6 +1222,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141784
+  - at: "2027-01-02T11:24:32Z"
+    level: L2
+    summary: added CVE-2026-131044
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-131044
 ---
 
 ## Overview
