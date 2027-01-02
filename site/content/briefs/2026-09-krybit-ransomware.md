@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-09-krybit-ransomware
 event_id: brief-2026-09-krybit-ransomware
-revision: 4
-activity_at: "2026-11-20T04:57:10Z"
+revision: 5
+activity_at: "2027-01-02T06:22:13Z"
 revision_history:
   - revision: 2
     at: "2026-10-29T23:09:11Z"
@@ -37,11 +37,21 @@ revision_history:
       - updates
     source_urls:
       - https://www.ransomware.live/group/krybit
+  - revision: 5
+    at: "2027-01-02T06:22:13Z"
+    checksum: sha256:f63219d7d0ee4fbcdaf330a00b76fa739adf49a4e50d1e96c81305e2bfdc68ec
+    summary: new IOCs
+    changed_fields:
+      - iocs
+      - lastmod
+      - updates
+    source_urls:
+      - https://www.ransomware.live/group/krybit
 title: Krybit Ransomware-as-a-Service Operations
 slug: 2026-09-krybit-ransomware
 description: Krybit is an emerging RaaS group active since March 2026 that targets diverse sectors globally with encryption payloads for Windows, Linux, and ESXi environments.
 date: "2026-09-13T21:17:50Z"
-lastmod: "2026-11-20T04:56:56Z"
+lastmod: "2027-01-02T06:19:49Z"
 type: threat
 claim_state: verified
 types:
@@ -91,10 +101,12 @@ iocs:
     value: krybivdln3oc3twbin4budgznzq7dmcolldnsx455lspxxe23b56y5qd.onion
   - type: url
     value: http://krybitqsdzwmhnitvwuhvsntfgf2wrhxveyxroxpc44c6gkft2cqldyd.onion/blog/bd1e816c1daef9c7083fda3a81d47fac09f300617ec943247ecbc8c77454da12/
+  - type: url
+    value: http://krybitqsdzwmhnitvwuhvsntfgf2wrhxveyxroxpc44c6gkft2cqldyd.onion/blog/7159bcb51418253e63758ce3bfc6fe27efb04c5123aec9ba64839474d742dffe/
 ioc_counts:
   domain: 5
   hash_md5: 4
-  url: 2
+  url: 3
 action_plan:
   priority: elevated
   owners:
@@ -130,6 +142,13 @@ updates:
     source_urls:
       - https://www.ransomware.live/group/krybit
   - at: "2026-11-20T04:56:56Z"
+    level: L1
+    summary: new IOCs
+    sources:
+      - ransomware-live
+    source_urls:
+      - https://www.ransomware.live/group/krybit
+  - at: "2027-01-02T06:19:49Z"
     level: L1
     summary: new IOCs
     sources:
