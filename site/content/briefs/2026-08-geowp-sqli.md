@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-08-geowp-sqli
 event_id: brief-2026-08-geowp-sqli
-revision: 3
+revision: 4
 activity_at: "2027-01-02T09:44:07Z"
 revision_history:
   - revision: 2
@@ -48,6 +48,16 @@ revision_history:
       - updates
     source_urls:
       - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-686F6C61-POC-GEOLEAK-CVE-2026-52715&utm_source=rss&utm_medium=rss
+  - revision: 4
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:e564b506291a58ff7a6b39dd4c403724da9bc0c2bc0c3f44da499f90f8d3376e
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'GEO my WordPress: Unauthenticated SQL injection in map boundary parameters (CVE-2026-52715)'
 slug: 2026-08-geowp-sqli
 description: CVE-2026-52715 is an unauthenticated SQL injection vulnerability in the GEO my WordPress plugin affecting versions 4.5.5 and earlier, allowing arbitrary database read access via unsanitized map boundary parameters.
@@ -103,7 +113,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-52715
     cvss: 9.3
-    epss: 0.00243
+    epss: 0.0134
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-52715

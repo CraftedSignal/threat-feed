@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-06-dbgate-authenticated-rce
 event_id: brief-2026-06-dbgate-authenticated-rce
-revision: 1
+revision: 2
 activity_at: "2026-06-14T13:43:06Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:9f798f394559e84d42072d37dc302def244cdafa27c18dea0535f86eeb16f495
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'DbGate: Authenticated Remote Code Execution via functionName parameter (CVE-2026-47670)'
 slug: 2026-06-dbgate-authenticated-rce
 description: A public exploit has been published for CVE-2026-47670, an authenticated remote code execution vulnerability in DbGate versions 7.1.8 and prior.
@@ -72,7 +83,8 @@ mitre_ttps:
     subtechnique_name: Local Accounts
 cves:
   - id: CVE-2026-47670
-    kev_status: unknown
+    epss: 0.01714
+    kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-wm5r-5qp3-5vxf
   - https://sploitus.com/exploit?id=B465A130-C879-5825-89F0-6EB7CB8DCEBD&utm_source=rss&utm_medium=rss

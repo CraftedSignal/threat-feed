@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-07-wp2shell-rce-wordpress
 event_id: brief-2026-07-wp2shell-rce-wordpress
-revision: 3
+revision: 4
 activity_at: "2027-01-02T08:53:38Z"
 revision_history:
   - revision: 2
@@ -39,6 +39,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 4
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:c0a274b5cc8e005978d566c7278afd456b389d49c713ebc21853dd5a4efe4117
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'WordPress: SQL injection in WordPress Core (CVE-2026-63030)'
 slug: 2026-07-wp2shell-rce-wordpress
 description: A public proof-of-concept exploit has been published on Sploitus for CVE-2026-63030, a critical SQL injection vulnerability affecting WordPress Core versions 6.9.0 through 6.9.4 and 7.0.0 through 7.0.1.
@@ -98,12 +108,12 @@ mitre_ttps:
 cves:
   - id: CVE-2026-63030
     cvss: 9.8
-    epss: 0.08946
+    epss: 0.97489
     kev: true
     kev_status: "true"
   - id: CVE-2026-60137
     cvss: 5.9
-    epss: 0.04026
+    epss: 0.89557
     kev: true
     kev_status: "true"
 references:

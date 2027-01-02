@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2027-01-02-december-2026-patch-tuesday
 event_id: brief-2027-01-02-december-2026-patch-tuesday
-revision: 4
+revision: 5
 activity_at: "2027-01-02T08:37:48Z"
 revision_history:
   - revision: 2
@@ -40,6 +40,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/
+  - revision: 5
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:306b9648493daaa9175eb1a3132710c81dc79c233d98827da52f57df2e868b59
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Microsoft Security Updates: December 2026 Patch Tuesday Analysis'
 slug: 2027-01-december-2026-patch-tuesday
 description: Microsoft's December 2026 security updates address 1,314 vulnerabilities, including 105 critical issues and four zero-days, with active exploitation confirmed for Azure API Management (CVE-2026-139934) and Microsoft Exchange Server (CVE-2026-145693).
@@ -206,24 +216,32 @@ cves:
     epss: 0.00395
     kev_status: "false"
   - id: CVE-2026-122804
-    kev_status: unknown
+    epss: 0.00543
+    kev_status: "false"
   - id: CVE-2026-132566
-    kev_status: unknown
+    epss: 0.02973
+    kev_status: "false"
   - id: CVE-2026-139934
+    epss: 0.11676
     kev: true
     kev_status: "true"
   - id: CVE-2026-141671
-    kev_status: unknown
+    epss: 0.0093
+    kev_status: "false"
   - id: CVE-2026-142748
+    epss: 0.9984
     kev: true
     kev_status: "true"
   - id: CVE-2026-144371
-    kev_status: unknown
+    epss: 0.01462
+    kev_status: "false"
   - id: CVE-2026-145693
+    epss: 0.37377
     kev: true
     kev_status: "true"
   - id: CVE-2026-20961
-    kev_status: unknown
+    epss: 0.01041
+    kev_status: "false"
 references:
   - https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/
   - https://cveawg.mitre.org/api/cve/CVE-2026-116709

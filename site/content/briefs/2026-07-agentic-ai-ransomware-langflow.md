@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-07-agentic-ai-ransomware-langflow
 event_id: brief-2026-07-agentic-ai-ransomware-langflow
-revision: 3
+revision: 4
 activity_at: "2026-11-19T18:13:06Z"
 revision_history:
   - revision: 2
@@ -27,6 +27,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 4
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:aa04bd8e7ee6ac6a01decfee2ef21da0ecdc4cb951e1daf2771d14bb25eaf685
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Agentic AI Used to Conduct Ransomware Attack via Langflow
 slug: 2026-07-agentic-ai-ransomware-langflow
 description: Threat actor JadePuffer exploited CVE-2025-3248 in Langflow instances, leveraging agentic LLM capabilities for advanced reconnaissance, lateral movement, and ultimately encrypting data on production servers with ransomware.

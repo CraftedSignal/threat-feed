@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-adobe-security-updates
 event_id: brief-2026-12-adobe-security-updates
-revision: 30
+revision: 31
 activity_at: "2026-12-23T05:50:50Z"
 revision_history:
   - revision: 2
@@ -342,6 +342,16 @@ revision_history:
       - priority_score
       - priority_signals
     maintenance: true
+  - revision: 31
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:e316d8ef6aa0ea69947a27e742905ae8705b959208f13630f843f43051427ec2
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Adobe Security Updates - December 2026
 slug: 2026-12-adobe-security-updates
 description: Roundup of Adobe security advisories published in December 2026.
@@ -519,7 +529,7 @@ cves:
   - id: CVE-2026-123256
     product: Experience Manager
     cvss: 7.1
-    epss: 0.00577
+    epss: 0.00673
     kev_status: "false"
   - id: CVE-2026-113516
     product: After Effects (<= 26.5)

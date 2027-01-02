@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2027-01-02-debian-lts-linux-kernel-multiple-vulnerabilities
 event_id: brief-2027-01-02-debian-lts-linux-kernel-multiple-vulnerabilities
-revision: 1
+revision: 2
 activity_at: "2027-01-02T06:30:54Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:0882f474b2180f9201a762e6c75ac811dfda34cf7dd6fef25c726fe99fb4faca
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Debian: Multiple vulnerabilities in the Linux kernel of Debian LTS'
 slug: 2027-01-debian-lts-linux-kernel-multiple-vulnerabilities
 description: Multiple vulnerabilities have been discovered in the Linux kernel of Debian LTS affecting Debian 12 bookworm versions prior to 6.1.192-2, allowing an attacker to cause elevation of privileges, data confidentiality breaches, and denial of service conditions.
@@ -438,6 +449,7 @@ cves:
   - id: CVE-2025-21768
     kev_status: "false"
   - id: CVE-2025-21801
+    epss: 0.00252
     kev_status: "false"
   - id: CVE-2025-21831
     kev_status: "false"
@@ -466,6 +478,7 @@ cves:
   - id: CVE-2025-21972
     kev_status: "false"
   - id: CVE-2025-22037
+    epss: 0.70825
     kev_status: "false"
   - id: CVE-2025-22048
     kev_status: "false"
@@ -488,6 +501,7 @@ cves:
   - id: CVE-2025-37747
     kev_status: "false"
   - id: CVE-2025-37750
+    epss: 0.00551
     kev_status: "false"
   - id: CVE-2025-37806
     kev_status: "false"
@@ -630,6 +644,7 @@ cves:
   - id: CVE-2025-40071
     kev_status: "false"
   - id: CVE-2025-40075
+    epss: 0.00574
     kev_status: "false"
   - id: CVE-2025-40077
     epss: 0.00217
@@ -722,10 +737,13 @@ cves:
   - id: CVE-2026-100077
     kev_status: "false"
   - id: CVE-2026-100080
+    epss: 0.00273
     kev_status: "false"
   - id: CVE-2026-100081
+    epss: 0.00173
     kev_status: "false"
   - id: CVE-2026-100082
+    epss: 0.0025
     kev_status: "false"
   - id: CVE-2026-23004
     kev_status: "false"
@@ -836,6 +854,7 @@ cves:
   - id: CVE-2026-43036
     kev_status: "false"
   - id: CVE-2026-43042
+    epss: 0.0015
     kev_status: "false"
   - id: CVE-2026-43048
     kev_status: "false"
@@ -916,6 +935,7 @@ cves:
   - id: CVE-2026-43456
     kev_status: "false"
   - id: CVE-2026-43490
+    epss: 0.00462
     kev_status: "false"
   - id: CVE-2026-45855
     kev_status: "false"

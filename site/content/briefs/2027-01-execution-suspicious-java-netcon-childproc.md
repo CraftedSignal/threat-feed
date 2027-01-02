@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2027-01-02-execution-suspicious-java-netcon-childproc
 event_id: brief-2027-01-02-execution-suspicious-java-netcon-childproc
-revision: 1
+revision: 2
 activity_at: "2027-01-02T06:19:48Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:b6cf7853f27a6aa5a580545c8554d450129643238110da165433687bd8b66d41
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Elastic Detection Rule: Potential Java Service Exploitation via Suspicious Child Process'
 slug: 2027-01-execution-suspicious-java-netcon-childproc
 description: Elastic detection rule identifying a Java process that accepts an inbound network connection and subsequently spawns a suspicious child process such as a shell or interpreter, indicating potential remote code execution or deserialization exploitation against a Java service.
@@ -57,6 +68,7 @@ mitre_ttps:
     confidence_band: high
 cves:
   - id: CVE-2021-45046
+    epss: 0.99978
     kev: true
     kev_status: "true"
 references:

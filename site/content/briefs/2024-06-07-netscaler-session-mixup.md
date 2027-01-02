@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2024-06-07-netscaler-session-mixup
 event_id: brief-2024-06-07-netscaler-session-mixup
-revision: 3
+revision: 4
 activity_at: "2027-01-02T07:51:17Z"
 revision_history:
   - revision: 2
@@ -43,6 +43,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 4
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:28c9ad96fef6be3060edc083229e385dbb018fa261224196d99d17f3c882c52f
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Citrix NetScaler ADC and Gateway: Insufficient input validation memory overread vulnerability (CVE-2026-8451)'
 slug: 2024-06-07-netscaler-session-mixup
 description: A publicly available proof-of-concept and detection artifact generator targets CVE-2026-8451, an insufficient input validation vulnerability leading to memory overread in Citrix NetScaler ADC and NetScaler Gateway when configured as a SAML IDP.
@@ -137,15 +147,15 @@ mitre_ttps:
 cves:
   - id: CVE-2026-3055
     cvss: 9.8
-    epss: 0.83996
+    epss: 0.87002
     kev: true
     kev_status: "true"
   - id: CVE-2026-4368
-    epss: 0.03618
-    kev_status: unknown
+    epss: 0.03451
+    kev_status: "false"
   - id: CVE-2026-8451
     cvss: 7.5
-    epss: 0.00502
+    epss: 0.1424
     kev_status: "false"
   - id: CVE-2026-10816
     cvss: 7.5

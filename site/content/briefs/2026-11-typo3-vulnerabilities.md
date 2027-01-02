@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-17-typo3-vulnerabilities
 event_id: brief-2026-11-17-typo3-vulnerabilities
-revision: 4
+revision: 5
 activity_at: "2026-12-01T09:20:51Z"
 revision_history:
   - revision: 2
@@ -46,6 +46,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cve.org/CVERecord?id=CVE-2026-125160
+  - revision: 5
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:6f805cf6797262541fd81e2149f5b85c583e059ca1590092740f56785a8a5486
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'TYPO3 CMS: Multiple Remote Code Execution and Data Access Vulnerabilities'
 slug: 2026-11-typo3-vulnerabilities
 description: Multiple vulnerabilities in TYPO3 CMS (versions 10-14) allow for remote code execution, cross-site scripting, and unauthorized information disclosure, with some flaws already seeing active exploitation.
@@ -119,7 +129,7 @@ cves:
     epss: 0.00524
     kev_status: "false"
   - id: CVE-2026-125160
-    epss: 0.00524
+    epss: 0.00912
     kev: true
     kev_status: "true"
 references:

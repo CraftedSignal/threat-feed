@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-06-fortinet-multi-vuln
 event_id: brief-2026-06-fortinet-multi-vuln
-revision: 2
+revision: 3
 activity_at: "2027-01-02T07:37:39Z"
 revision_history:
   - revision: 2
@@ -32,6 +32,16 @@ revision_history:
       - updates
     source_urls:
       - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-ASHRAFZARYOUH-CVE-2026-25089&utm_source=rss&utm_medium=rss
+  - revision: 3
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:836d0e78fb5d960748ff037bbe2893c6670867bb41cd88ffae75afa8c93bd0bb
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Fortinet FortiSandbox: OS Command Injection (CVE-2026-25089)'
 slug: 2026-06-fortinet-multi-vuln
 description: CVE-2026-25089 is a critical OS command injection vulnerability in Fortinet FortiSandbox allowing unauthenticated remote code execution via specially crafted HTTP requests.
@@ -142,7 +152,7 @@ cves:
     kev_status: unknown
   - id: CVE-2026-25089
     cvss: 9.8
-    epss: 0.00898
+    epss: 0.7667
     kev: true
     kev_status: "true"
   - id: CVE-2026-49938

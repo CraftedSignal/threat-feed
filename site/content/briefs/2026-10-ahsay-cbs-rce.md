@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-ahsay-cbs-rce
 event_id: brief-2026-10-ahsay-cbs-rce
-revision: 12
+revision: 13
 activity_at: "2026-11-19T16:15:02Z"
 revision_history:
   - revision: 2
@@ -122,6 +122,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 13
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:da57084c5f7a71781d6de2ec3e7faf028504346055d5a916641af867dec03780
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Unauthenticated Remote Code Execution in Ahsay AhsayCBS
 slug: 2026-10-ahsay-cbs-rce
 description: Ahsay AhsayCBS up to version 10.3.2 is vulnerable to unauthenticated remote OS command injection via the /rps/api/json/UpdateReceivers.do endpoint, enabling full system compromise.
@@ -196,7 +206,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-105134
     cvss: 10
-    epss: 0.81763
+    epss: 0.88124
     kev: true
     kev_status: "true"
   - id: CVE-2026-105133

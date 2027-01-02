@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-14-cisa-kev-update
 event_id: brief-2026-10-14-cisa-kev-update
-revision: 3
+revision: 4
 activity_at: "2027-01-02T08:53:38Z"
 revision_history:
   - revision: 2
@@ -40,6 +40,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 4
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:fea7bad8174eec5f500c142fe796400f7d98950e53276da906707c6f771873a3
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'AhsayCBS: Replication Receiver unauthenticated remote code execution (CVE-2026-105134)'
 slug: 2026-10-cisa-kev-update
 description: AhsayCBS is vulnerable to unauthenticated remote code execution via a JSON API authentication bypass combined with a path traversal flaw in the Replication Receiver component that allows writing a JSP webshell, which has been exploited in the wild per the October 2026 Huntress report.
@@ -109,6 +119,7 @@ mitre_ttps:
     confidence_band: high
 cves:
   - id: CVE-2026-0322
+    epss: 0.02937
     kev: true
     kev_status: "true"
   - id: CVE-2026-76519
@@ -117,12 +128,12 @@ cves:
     kev_status: "true"
   - id: CVE-2026-105133
     cvss: 7.3
-    epss: 0.00383
+    epss: 0.84478
     kev: true
     kev_status: "true"
   - id: CVE-2026-105134
     cvss: 10
-    epss: 0.01843
+    epss: 0.88124
     kev: true
     kev_status: "true"
 references:

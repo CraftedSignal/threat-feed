@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-09-ivanti-advisory
 event_id: brief-2026-12-09-ivanti-advisory
-revision: 4
+revision: 5
 activity_at: "2026-12-15T14:39:22Z"
 revision_history:
   - revision: 2
@@ -32,6 +32,16 @@ revision_history:
   - revision: 4
     at: "2026-12-27T00:02:03Z"
     checksum: sha256:4554c437410859ee232e472c5d41e5cb10bb5ae116dd5e9ebb12a24d4a317794
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 5
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:1a771332445b71d6eea6e0d822f55732c1f8dbe477b943dd67ef9ccf706529bc
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-20-wago-os-linux
 event_id: brief-2026-10-20-wago-os-linux
-revision: 2
+revision: 3
 activity_at: "2027-01-02T07:44:40Z"
 revision_history:
   - revision: 2
@@ -22,6 +22,16 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-88850
+  - revision: 3
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:06ae29dcbfe0db3a7ec3422d8957c1a0aa75bb031943d61a5fbd755f3053661f
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: WAGO Web-Based Management Authorization Bypass (CVE-2026-88850)
 slug: 2026-10-wago-os-linux
 description: A vulnerability in the Web-Based Management authorization model of multiple WAGO devices allows low-privileged remote attackers to modify root-owned PROFIBUS parameters.
@@ -128,8 +138,10 @@ mitre_ttps:
     confidence_band: high
 cves:
   - id: CVE-2026-80466
-    kev_status: unknown
+    epss: 0.01196
+    kev_status: "false"
   - id: CVE-2026-88850
+    epss: 0.01175
     kev_status: "false"
 references:
   - https://www.cisa.gov/news-events/ics-advisories/icsa-26-293-02

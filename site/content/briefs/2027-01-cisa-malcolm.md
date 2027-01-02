@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2027-01-02-cisa-malcolm
 event_id: brief-2027-01-02-cisa-malcolm
-revision: 1
+revision: 2
 activity_at: "2027-01-02T08:49:35Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:e2fb2ddb6015da19647416174a538f10fe8ea706d2b833682a2945ac3d95e11e
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'CISA Malcolm: Multiple vulnerabilities (CVE-2026-140285, CVE-2026-140286, CVE-2026-140287, CVE-2026-140288, CVE-2026-140296, CVE-2026-140305, CVE-2026-140308, CVE-2026-140309, CVE-2026-140310, CVE-2026-140311)'
 slug: 2027-01-cisa-malcolm
 description: Multiple vulnerabilities in CISA Malcolm prior to version 26.10.0 allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition.
@@ -40,9 +51,11 @@ affected_os:
   - Linux
 cves:
   - id: CVE-2026-140285
-    kev_status: unknown
+    epss: 0.00652
+    kev_status: "false"
   - id: CVE-2026-140286
-    kev_status: unknown
+    epss: 0.00476
+    kev_status: "false"
   - id: CVE-2026-140287
     cvss: 2.2
     epss: 0.0056
@@ -52,13 +65,15 @@ cves:
     epss: 0.00371
     kev_status: "false"
   - id: CVE-2026-140296
-    kev_status: unknown
+    epss: 0.00544
+    kev_status: "false"
   - id: CVE-2026-140305
     cvss: 3.3
     epss: 0.00269
     kev_status: "false"
   - id: CVE-2026-140308
-    kev_status: unknown
+    epss: 0.00688
+    kev_status: "false"
   - id: CVE-2026-140309
     cvss: 7.1
     epss: 0.00325
@@ -68,6 +83,7 @@ cves:
     epss: 0.00361
     kev_status: "false"
   - id: CVE-2026-140311
+    epss: 0.00673
     kev_status: "false"
 references:
   - https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01

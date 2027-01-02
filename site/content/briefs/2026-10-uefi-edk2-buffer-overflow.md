@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-27-uefi-edk2-buffer-overflow
 event_id: brief-2026-10-27-uefi-edk2-buffer-overflow
-revision: 4
+revision: 5
 activity_at: "2027-01-02T07:27:17Z"
 revision_history:
   - revision: 2
@@ -43,6 +43,16 @@ revision_history:
       - updates
     source_urls:
       - https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html
+  - revision: 5
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:3ed65b0ae277afa7aeeb2ed73cacd213da3982182b9032a5ee63553f5a2af83b
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'TianoCore EDK II: ICMP-based buffer overflow in PXE Base Code driver (CVE-2026-97631)'
 slug: 2026-10-uefi-edk2-buffer-overflow
 description: A critical 16-year-old memory corruption flaw (CVE-2026-97631) in the EDK II PXE-Base Code driver allows attackers on the local network to execute arbitrary code with Ring 0 privileges during the early boot sequence.
@@ -111,7 +121,7 @@ cve_verification:
     checked_at: 2027-01-02T07:26:22.872895365Z
 cves:
   - id: CVE-2026-97631
-    epss: 0.00432
+    epss: 0.0176
     kev_status: "false"
 references:
   - https://arstechnica.com/security/2026/10/code-execution-flaw-in-uefi-firmware-threatens-most-servers-on-planet-earth/

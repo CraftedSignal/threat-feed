@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-25-adobe-aem-advisory
 event_id: brief-2026-11-25-adobe-aem-advisory
-revision: 3
+revision: 4
 activity_at: "2027-01-02T08:19:10Z"
 revision_history:
   - revision: 2
@@ -29,6 +29,16 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-123253
+  - revision: 4
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:e29395dc10b1fd51b140f01e8d65e68f0e8e4f0f38a16bfe359834e55b5a52ac
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Adobe Experience Manager vulnerabilities (APSB26-104)
 slug: 2026-11-adobe-aem-advisory
 description: Adobe has released a security advisory addressing multiple vulnerabilities affecting Adobe Experience Manager (AEM) Cloud Service, 6.5, and 6.5 LTS, requiring immediate administrator review and patching.
@@ -99,6 +109,7 @@ cves:
     epss: 0.02773
     kev_status: "false"
   - id: CVE-2026-132877
+    epss: 0.02635
     kev_status: "false"
   - id: CVE-2026-123253
     cvss: 8.7

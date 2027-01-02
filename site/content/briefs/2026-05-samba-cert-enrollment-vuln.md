@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-05-27-samba-cert-enrollment-vuln
 event_id: brief-2026-05-27-samba-cert-enrollment-vuln
-revision: 3
+revision: 4
 activity_at: "2027-01-02T07:27:17Z"
 revision_history:
   - revision: 2
@@ -32,6 +32,16 @@ revision_history:
       - updates
     source_urls:
       - https://sploitus.com/exploit?id=708FA19E-5E9C-5E5F-84C5-8B61891B7A51&utm_source=rss&utm_medium=rss
+  - revision: 4
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:b761ec835159ce9cf519fc18b29d08b451917058482f1abefe78a7f1f30c557c
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Samba Certificate Auto-Enrollment Vulnerability (CVE-2026-3012)
 slug: 2026-05-samba-cert-enrollment-vuln
 description: CVE-2026-3012 describes a vulnerability in Samba's certificate auto-enrollment Group Policy handling, where retrieval of CA certificates over unencrypted HTTP connections without proper verification could allow attackers to supply malicious certificates, leading to interception or spoofing of trusted communications.
@@ -73,6 +83,7 @@ cve_verification:
 cves:
   - id: CVE-2026-3012
     cvss: 8
+    epss: 0.02127
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-3012

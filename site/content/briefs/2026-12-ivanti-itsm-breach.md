@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-22-ivanti-itsm-breach
 event_id: brief-2026-12-22-ivanti-itsm-breach
-revision: 4
+revision: 5
 activity_at: "2027-01-02T08:28:44Z"
 revision_history:
   - revision: 2
@@ -51,6 +51,16 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-ivanti-products-could-allow-for-remote-code-execution_2026-148
+  - revision: 5
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:99bd09409ae2bfe0e6ebb463412852390fdbd9e67a27a4310cce8db19a4b0d47
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Storm-3429: Ivanti ITSM credential theft leads to Microsoft Entra and Azure tenant compromise'
 slug: 2026-12-ivanti-itsm-breach
 description: The threat actor Storm-3429 is using compromised Ivanti IT Service Management (ITSM) credentials to authenticate to customer Microsoft Entra ID tenants, conduct reconnaissance via Microsoft Graph, and exfiltrate data from mailboxes and Azure resources.
@@ -176,6 +186,7 @@ cves:
     epss: 0.21934
     kev_status: "false"
   - id: CVE-2026-142393
+    epss: 0.1222
     kev_status: "false"
 references:
   - https://socradar.io/blog/ivanti-itsm-breach-storm-3429-microsoft-365/

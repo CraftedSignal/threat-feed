@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2027-01-02-sap-netweaver-authentication-bypass
 event_id: brief-2027-01-02-sap-netweaver-authentication-bypass
-revision: 1
+revision: 2
 activity_at: "2027-01-02T09:26:03Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:5b31dc4df6b7b51e0911faad1085b80a102c18f4d6b3f6af78563afe5d20a922
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'SAP NetWeaver AS ABAP and ABAP Platform: SAML 2.0 authentication bypass (CVE-2026-120017)'
 slug: 2027-01-sap-netweaver-authentication-bypass
 description: Threat actors are actively exploiting CVE-2026-120017, a maximum-severity authentication bypass flaw in the SAML 2.0 Service Provider of SAP NetWeaver AS ABAP and ABAP Platform, to impersonate privileged accounts.
@@ -53,6 +64,7 @@ cves:
     kev: true
     kev_status: "true"
   - id: CVE-2026-120017
+    epss: 0.01286
     kev: true
     kev_status: "true"
 references:

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-sap-security-updates
 event_id: brief-2026-11-sap-security-updates
-revision: 6
+revision: 7
 activity_at: "2026-12-21T21:52:20Z"
 revision_history:
   - revision: 2
@@ -59,6 +59,16 @@ revision_history:
       - priority_score
       - priority_signals
     maintenance: true
+  - revision: 7
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:8608a6eb092299be5adc77a7cee255370d535abc3370229df457cfcfaf848c89
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: SAP Security Updates - November 2026
 slug: 2026-11-sap-security-updates
 description: Roundup of SAP security advisories published in November 2026.
@@ -92,7 +102,7 @@ cves:
   - id: CVE-2026-120017
     product: NetWeaver AS ABAP
     cvss: 10
-    epss: 0.01303
+    epss: 0.01286
     kev: true
     kev_status: "true"
   - id: CVE-2026-76964

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-08-15-wordpress-profile-builder-bypass
 event_id: brief-2026-08-15-wordpress-profile-builder-bypass
-revision: 2
+revision: 3
 activity_at: "2027-01-02T07:34:32Z"
 revision_history:
   - revision: 2
@@ -29,6 +29,16 @@ revision_history:
       - updates
     source_urls:
       - https://sploitus.com/exploit?id=66B1B4DE-6A42-5D46-B543-E1494868181F&utm_source=rss&utm_medium=rss
+  - revision: 3
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:1a33b6877ee6df08338b8f723a9fd140ce2f3c4a2ce1601c2d36823660148722
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'User Profile Builder Plugin: Authentication bypass via type confusion (CVE-2026-15826)'
 slug: 2026-08-wordpress-profile-builder-bypass
 description: A public exploit has been published for CVE-2026-15826, an authentication bypass vulnerability in the User Profile Builder WordPress plugin affecting versions up to and including 3.16.4.
@@ -79,6 +89,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-15826
     cvss: 9.8
+    epss: 0.03911
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-15826

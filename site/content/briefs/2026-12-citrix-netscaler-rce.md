@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-12-11-citrix-netscaler-rce
 event_id: brief-2026-12-11-citrix-netscaler-rce
-revision: 1
+revision: 2
 activity_at: "2026-12-11T00:44:09Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:d2c15c3d57b0f40a01719b81412ece914ae65ed8dcea79690fd17827577d37ad
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Citrix NetScaler SVM: Authentication bypass (CVE-2026-141110)'
 slug: 2026-12-citrix-netscaler-rce
 description: An authentication bypass vulnerability (CVE-2026-141110) affects the NetScaler SVM management virtual machine on an SDX appliance, allowing unauthenticated attackers with network reachability to bypass authentication and access restricted resources.
@@ -57,6 +68,7 @@ mitre_ttps:
     confidence_band: high
 cves:
   - id: CVE-2026-141110
+    epss: 0.08817
     kev_status: "false"
   - id: CVE-2026-141111
     kev_status: "false"

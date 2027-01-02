@@ -1,12 +1,22 @@
 ---
 brief_id: brief-2026-12-31-rocket-software-vulnerabilities
 event_id: brief-2026-12-31-rocket-software-vulnerabilities
-revision: 2
+revision: 3
 activity_at: "2026-12-31T13:46:28Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T13:02:42Z"
     checksum: sha256:7ae4bb776739d1c4356ed36d50864d1f3f48dae0f2da1c7d44b121b74581c4a2
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 3
+    at: "2027-01-02T11:34:04Z"
+    checksum: sha256:60349ca3f0c53ba5a032f34e2b9ef265b4b4cdeb7d34c3fd1915c6c7b7bc73a1
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
