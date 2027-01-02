@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 42
-activity_at: "2027-01-02T08:56:36Z"
+revision: 43
+activity_at: "2027-01-02T09:02:42Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -462,11 +462,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147925
+  - revision: 43
+    at: "2027-01-02T09:02:42Z"
+    checksum: sha256:bcef86fd654efe45d315a09cfe4c1babf78671b96ae873f0c0a1a26f06b195f7
+    summary: added CVE-2026-58931
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58931
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
 date: "2027-01-02T02:34:13Z"
-lastmod: "2027-01-02T08:49:41Z"
+lastmod: "2027-01-02T09:01:29Z"
 type: threat
 types:
   - threat
@@ -518,6 +530,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2027-01-02T06:55:23.814331383Z
+  CVE-2026-58931:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T09:01:29.334999847Z
   CVE-2026-95405:
     status: verified
     source: cve_program
@@ -796,16 +812,13 @@ cves:
     cvss: 7.5
     epss: 0.00442
     kev_status: "false"
+  - id: CVE-2026-58931
+    cvss: 8.4
+    epss: 0.00161
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-147925
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-58931
 updates:
-  - at: "2027-01-02T08:17:36Z"
-    level: L2
-    summary: added CVE-2026-28654
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-28654
   - at: "2027-01-02T08:18:25Z"
     level: L2
     summary: added CVE-2026-49916
@@ -834,6 +847,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147925
+  - at: "2027-01-02T09:01:29Z"
+    level: L2
+    summary: added CVE-2026-58931
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58931
 ---
 
 ## Overview
