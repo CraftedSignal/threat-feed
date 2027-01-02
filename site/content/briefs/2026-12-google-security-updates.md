@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 194
+revision: 195
 activity_at: "2026-12-31T14:25:48Z"
 revision_history:
   - revision: 2
@@ -2173,6 +2173,16 @@ revision_history:
       - priority_score
       - priority_signals
     maintenance: true
+  - revision: 195
+    at: "2027-01-02T02:25:52Z"
+    checksum: sha256:70d04c80d9bd9d802b8f7d0494c350bcae661b5b0de8d34369a35ae6204243ea
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
@@ -3534,7 +3544,7 @@ cves:
   - id: CVE-2026-147868
     product: Chrome (< 159.0.8154.58)
     cvss: 8.8
-    epss: 0.00607
+    epss: 0.00624
     kev_status: "false"
   - id: CVE-2026-147870
     product: Chrome (< 159.0.8154.58)
@@ -3936,10 +3946,12 @@ cves:
     epss: 0.00327
     kev_status: "false"
   - id: CVE-2026-153114
+    epss: 0.00327
     kev_status: "false"
   - id: CVE-2026-153116
     kev_status: "false"
   - id: CVE-2026-153118
+    epss: 0.00261
     kev_status: "false"
   - id: CVE-2026-153122
     cvss: 8.8
@@ -3950,6 +3962,7 @@ cves:
     epss: 0.00381
     kev_status: "false"
   - id: CVE-2026-153124
+    epss: 0.00327
     kev_status: "false"
   - id: CVE-2026-141695
     cvss: 8.8
@@ -4240,6 +4253,7 @@ cves:
     epss: 0.00531
     kev_status: "false"
   - id: CVE-2026-153117
+    epss: 0.00727
     kev_status: "false"
   - id: CVE-2026-153177
     kev_status: "false"
@@ -4282,7 +4296,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-153296
     cvss: 8.3
-    epss: 0.00593
+    epss: 0.00636
     kev_status: "false"
   - id: CVE-2026-153300
     cvss: 8.3
@@ -4322,11 +4336,11 @@ cves:
     kev_status: "false"
   - id: CVE-2026-153269
     cvss: 8.8
-    epss: 0.0065
+    epss: 0.00651
     kev_status: "false"
   - id: CVE-2026-153270
     cvss: 8.8
-    epss: 0.00575
+    epss: 0.00651
     kev_status: "false"
   - id: CVE-2026-153119
     cvss: 9.6
@@ -4354,7 +4368,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-153108
     cvss: 7.5
-    epss: 0.00284
+    epss: 0.00292
     kev_status: "false"
   - id: CVE-2026-153120
     cvss: 9.6
@@ -4362,7 +4376,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-153129
     cvss: 8.8
-    epss: 0.00689
+    epss: 0.00708
     kev_status: "false"
   - id: CVE-2026-153131
     cvss: 8.1
@@ -4418,7 +4432,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-153142
     cvss: 8.8
-    epss: 0.00626
+    epss: 0.00627
     kev_status: "false"
   - id: CVE-2026-153144
     cvss: 8.8
@@ -4450,7 +4464,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-153238
     cvss: 8.8
-    epss: 0.00575
+    epss: 0.00576
     kev_status: "false"
   - id: CVE-2026-141814
     kev_status: "false"
