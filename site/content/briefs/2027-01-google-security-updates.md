@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 27
-activity_at: "2027-01-02T07:37:39Z"
+revision: 28
+activity_at: "2027-01-02T07:41:35Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -308,6 +308,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-95449
+  - revision: 28
+    at: "2027-01-02T07:41:35Z"
+    checksum: sha256:df529553200d26c159362de0d12d1e737ec961f8661421ab92352624c830f572
+    summary: added CVE-2026-95449
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-95449
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
@@ -596,7 +604,7 @@ updates:
 
 ## Overview
 
-This roundup covers 31 Google security vulnerabilities. CVSS base scores range from 7.3 to 9.6. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 32 Google security vulnerabilities. CVSS base scores range from 7.3 to 9.6. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -633,6 +641,7 @@ This roundup covers 31 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-153271](#cve-2026-153271) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153271) (authoritative) |
 | [CVE-2026-95465](#cve-2026-95465) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-95465) (authoritative) |
 | [CVE-2026-153278](#cve-2026-153278) | n/a | High | 8.8 | 0.82% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153278) (authoritative) |
+| [CVE-2026-95449](#cve-2026-95449) | n/a | High | 8.1 | 0.48% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-95449) (authoritative) |
 
 
 ## Recommendation
@@ -827,3 +836,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-95465
 A use-after-free vulnerability in the WebCodecs component of Google Chrome prior to version 159.0.8154.107 allows a remote attacker to execute arbitrary code within the sandbox via a crafted HTML page.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153278
+
+## CVE-2026-95449
+
+A use-after-free vulnerability exists in NexustalkStream::PullFrameTask within nexustalk_stream.cc of Google Nest connected home devices (specifically affecting Nest Hub 2nd Gen and Nest Hub Max running firmware versions prior to F32.0.2). Triggered via a race condition during stream handling requiring user interaction, this flaw allows remote code execution without additional privileges.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-95449
