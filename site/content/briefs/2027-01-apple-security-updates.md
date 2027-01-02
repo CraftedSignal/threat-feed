@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-apple-security-updates
 event_id: brief-2027-01-apple-security-updates
-revision: 36
-activity_at: "2027-01-02T09:34:42Z"
+revision: 37
+activity_at: "2027-01-02T09:39:47Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T01:43:13Z"
@@ -358,6 +358,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-112489
+  - revision: 37
+    at: "2027-01-02T09:39:47Z"
+    checksum: sha256:52e922545345e43161c72de86fd2f36218ac2b8e327e2fed8cf1349765e5a1fb
+    summary: added CVE-2026-112489
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112489
 title: Apple Security Updates - January 2027
 slug: 2027-01-apple-security-updates
 description: Roundup of Apple security advisories published in January 2027.
@@ -576,7 +584,7 @@ updates:
 
 ## Overview
 
-This roundup covers 18 Apple security vulnerabilities. CVSS base scores range from 7.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
+This roundup covers 19 Apple security vulnerabilities. CVSS base scores range from 7.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
 
 ## Summary
 
@@ -600,6 +608,7 @@ This roundup covers 18 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-145439](#cve-2026-145439) | n/a | High | 7.5 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145439) (authoritative) |
 | [CVE-2026-114023](#cve-2026-114023) | n/a | High | 8.8 | 0.83% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-114023) (authoritative) |
 | [CVE-2026-65388](#cve-2026-65388) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-65388) (authoritative) |
+| [CVE-2026-112489](#cve-2026-112489) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112489) (authoritative) |
 
 
 ## Recommendation
@@ -722,3 +731,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-114023
 An improper validation vulnerability exists in Apple containerization <= 0.41.0 within RegistryClient, which follows the WWW-Authenticate realm without validating its host or scheme. A remote attacker controlling a container registry can cause a client to send credentials and issue token requests to arbitrary hosts, leading to SSRF, conditional token exfiltration, and cleartext credential exposure.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-65388
+
+## CVE-2026-112489
+
+A race condition vulnerability in Apple macOS allows an application to cause unexpected system termination or corrupt kernel memory. This issue is addressed with improved locking in macOS Golden Gate 27.2, macOS Sequoia 15.8.4, and macOS Tahoe 26.7.4.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112489
