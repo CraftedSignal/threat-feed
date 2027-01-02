@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 9
-activity_at: "2027-01-02T03:59:49Z"
+revision: 10
+activity_at: "2027-01-02T04:20:36Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -91,6 +91,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141778
+  - revision: 10
+    at: "2027-01-02T04:20:36Z"
+    checksum: sha256:a81fb2829f6ccc1efd21a6a7a960b09a883793d494c8c63b3d3b699d890d9ae1
+    summary: added CVE-2026-141778
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141778
 title: Google Security Updates - January 2027
@@ -210,7 +218,7 @@ updates:
 
 ## Overview
 
-This roundup covers 7 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 8 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -223,6 +231,7 @@ This roundup covers 7 Google security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-6305](#cve-2026-6305) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-6305) (authoritative) |
 | [CVE-2026-130999](#cve-2026-130999) | n/a | High | 8.3 | 0.38% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130999) (authoritative) |
 | [CVE-2026-95466](#cve-2026-95466) | n/a | High | 8.8 | 0.25% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-95466) (authoritative) |
+| [CVE-2026-141778](#cve-2026-141778) | n/a | Critical | 9.6 | 0.80% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141778) (authoritative) |
 
 
 ## Recommendation
@@ -273,3 +282,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130999
 An authentication bypass vulnerability (CVE-2026-95466) exists in the OpenThread component (src/core/mac/mac.cpp) affecting Google Nest Wifi devices, caused by accepting an insecure default all-zero Key Encryption Key (KEK) for IEEE 802.15.4 KeyIdMode0 frames without verifying if commissioning is active or the KEK is set. An adjacent attacker can leverage this vulnerability to gain privilege escalation onto the Thread mesh without user interaction.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-95466
+
+## CVE-2026-141778
+
+A use-after-free vulnerability in the Skia graphics library in Google Chrome on Android prior to version 158.0.8127.107 allows a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141778
