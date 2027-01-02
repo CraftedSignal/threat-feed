@@ -39,7 +39,6 @@ on:
       - ".github/scripts/hold-invalid-briefs.py"
       - ".github/scripts/materialize-feed.py"
       - ".github/scripts/materialize-stix.py"
-      - ".github/scripts/site-inventory.py"
       - ".github/scripts/check_taxonomy_links.py"
       - ".github/scripts/validate-and-index.sh"
       - ".github/tooling/feedcheck.json"
@@ -210,7 +209,7 @@ jobs:
             .github/scripts/install-hugo.sh .github/scripts/install-feedcheck.py \
             .github/scripts/hold-invalid-briefs.py .github/scripts/check_taxonomy_links.py .github/scripts/validate-and-index.sh \
             .github/scripts/materialize-feed.py .github/scripts/materialize-stix.py \
-            .github/scripts/site-inventory.py .github/tooling/feedcheck.json; then
+            .github/tooling/feedcheck.json; then
             echo "No undeployed site changes"
             echo "site_changed=false" >> "$GITHUB_OUTPUT"
           else
@@ -494,7 +493,6 @@ jobs:
       - name: Package immutable static site
         working-directory: .
         run: |
-          python3 .github/scripts/site-inventory.py site/public --output "$RUNNER_TEMP/site-inventory.json"
           tar -czf "$RUNNER_TEMP/site-cloud-run-context.tar.gz" .dockerignore site/tools/cloud-run site/public
           (cd "$RUNNER_TEMP" && sha256sum site-cloud-run-context.tar.gz > site-context.sha256)
 
@@ -504,7 +502,6 @@ jobs:
           name: static-site
           path: |
             ${{ runner.temp }}/site-cloud-run-context.tar.gz
-            ${{ runner.temp }}/site-inventory.json
             ${{ runner.temp }}/site-context.sha256
           compression-level: 0
           retention-days: 1
@@ -546,7 +543,7 @@ jobs:
           version: v0.77.0
           cache: false
 
-      - name: Publish immutable snapshot and deploy image
+      - name: Build, scan and deploy site image
         env:
           COMMIT_SHA: ${{ github.sha }}
         run: |
@@ -555,9 +552,6 @@ jobs:
           sha256sum --check site-context.sha256
           mkdir "$RUNNER_TEMP/site-context"
           tar -xzf site-cloud-run-context.tar.gz -C "$RUNNER_TEMP/site-context"
-          # Direct media uploads avoid the CLI's unneeded bucket-list probe.
-          python3 "$RUNNER_TEMP/site-context/site/tools/cloud-run/upload-snapshot.py" \
-            --context site-cloud-run-context.tar.gz --inventory site-inventory.json --commit "$COMMIT_SHA"
           image="europe-west1-docker.pkg.dev/craftedsignal-prod/feed-site/feed-site:$COMMIT_SHA"
           gcloud auth configure-docker europe-west1-docker.pkg.dev --quiet
           docker build --platform linux/amd64 -f "$RUNNER_TEMP/site-context/site/tools/cloud-run/Dockerfile" -t "$image" "$RUNNER_TEMP/site-context"
