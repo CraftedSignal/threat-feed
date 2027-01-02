@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-10-drupal-path-disclosure
 event_id: brief-2026-10-drupal-path-disclosure
-revision: 2
-activity_at: "2027-01-02T03:08:45Z"
+revision: 3
+activity_at: "2027-01-02T07:19:51Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T03:08:45Z"
@@ -18,16 +18,29 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2024-45440
+  - revision: 3
+    at: "2027-01-02T07:19:51Z"
+    checksum: sha256:7a4c780324a4d8498e741ad9dba74f8fcea4c0a4d61cdcee827383e5a1493ecc
+    summary: added coverage for Drupal
+    changed_fields:
+      - action_plan
+      - exploitation_evidence
+      - lastmod
+      - references
+      - severity
+      - updates
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5171
 title: Full Path Disclosure Vulnerability in Drupal 11.x-dev
 slug: 2026-10-drupal-path-disclosure
 description: CVE-2024-45440 is a full path disclosure vulnerability in Drupal 11.x-dev allowing unauthenticated attackers to leak server-side filesystem paths via the authorize.php endpoint.
 date: "2026-10-02T16:37:18Z"
-lastmod: "2027-01-02T03:07:14Z"
+lastmod: "2027-01-02T07:18:18Z"
 type: advisory
 types:
   - advisory
 severities:
-  - medium
+  - high
 exploitation_evidence:
   status: unknown
 source_assessment:
@@ -70,6 +83,7 @@ cves:
 references:
   - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-W0R1I0G1HT-CVE-2024-45440
   - https://nvd.nist.gov/vuln/detail/CVE-2024-45440
+  - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5171
 action_plan:
   priority: elevated
   owners:
@@ -80,6 +94,8 @@ action_plan:
       owner: IT Operations
       due: 24h
       evidence: CVE-2024-45440 vulnerability notice
+    - action: Inventory installed Drupal extensions and check for available updates.
+      evidence: Ein Angreifer kann mehrere Schwachstellen in Drupal ausnutzen, um beliebigen Programmcode auszuführen...
   enrichment_needed:
     - item: Confirmation of patches released by the Drupal community
       owner: CTI
@@ -100,6 +116,10 @@ action_plan:
       owner: IT Operations
       addresses: CVE-2024-45440
       evidence: Vulnerability analysis
+    - priority: immediate
+      action: Apply official patches or updates for vulnerable Drupal extensions as soon as released.
+      addresses: Drupal
+      evidence: Ein Angreifer kann mehrere Schwachstellen in Drupal ausnutzen...
 updates:
   - at: "2027-01-02T03:07:14Z"
     level: L1
@@ -108,6 +128,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2024-45440
+  - at: "2027-01-02T07:18:18Z"
+    level: L2
+    summary: added coverage for Drupal
+    sources:
+      - bsi
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5171
 ---
 
 ## Overview
