@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 41
-activity_at: "2027-01-02T08:50:27Z"
+revision: 42
+activity_at: "2027-01-02T08:56:36Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -454,6 +454,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147925
+  - revision: 42
+    at: "2027-01-02T08:56:36Z"
+    checksum: sha256:d9b5b272e142ae6d633024bde1aec4bcf7ba00cb7b5b92fe86371e6112b0a432
+    summary: added CVE-2026-147925
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147925
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
@@ -830,7 +838,7 @@ updates:
 
 ## Overview
 
-This roundup covers 41 Google security vulnerabilities. CVSS base scores range from 7.0 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 42 Google security vulnerabilities. CVSS base scores range from 7.0 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -877,6 +885,7 @@ This roundup covers 41 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-49916](#cve-2026-49916) | n/a | High | 8.4 | 0.23% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-49916) (authoritative) |
 | [CVE-2026-131061](#cve-2026-131061) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-131061) (authoritative) |
 | [CVE-2026-130938](#cve-2026-130938) | n/a | High | 8.3 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130938) (authoritative) |
+| [CVE-2026-147925](#cve-2026-147925) | n/a | High | 7.5 | 0.44% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147925) (authoritative) |
 
 
 ## Recommendation
@@ -1131,3 +1140,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-131061
 A use-after-free vulnerability exists in the Accessibility component of Google Chrome on Windows prior to version 158.0.8127.36. A remote attacker can exploit this flaw by tricking a user into visiting a crafted HTML page, allowing arbitrary code execution outside the browser sandbox.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130938
+
+## CVE-2026-147925
+
+A race condition vulnerability in the Views component of Google Chrome prior to version 159.0.8154.58 allows a remote attacker to obtain sensitive information via a crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147925
