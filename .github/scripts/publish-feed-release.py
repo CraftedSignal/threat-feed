@@ -6,13 +6,10 @@ import hashlib
 import json
 from pathlib import Path
 import re
-import subprocess
+
+from github_release import GitHubError, gh, retrying
 
 REPOSITORY = 'CraftedSignal/threat-feed'
-
-
-def gh(*args, check=True):
-    return subprocess.run(['gh', *args], check=check, capture_output=True, text=True)
 
 
 def publish(assets, repository, target, tag):
@@ -27,7 +24,7 @@ def publish(assets, repository, target, tag):
     release = gh('api', f'repos/{repository}/releases/tags/{tag}', check=False)
     if release.returncode:
         if 'HTTP 404' not in release.stderr:
-            raise RuntimeError(release.stderr)
+            raise GitHubError(release.stderr)
         gh('release', 'create', tag, *(str(p) for p in paths), '--repo', repository,
            '--target', target, '--title', 'Feed ' + tag,
            '--notes', 'Bundle updated from commit ' + target, '--latest')
@@ -63,7 +60,7 @@ def main():
     parser.add_argument('--target', required=True)
     args = parser.parse_args()
     tag = datetime.now(timezone.utc).strftime('v%Y.%m.%d-') + args.target[:7]
-    publish(args.assets, args.repo, args.target, tag)
+    retrying(publish, args.assets, args.repo, args.target, tag)
 
 
 if __name__ == '__main__':
