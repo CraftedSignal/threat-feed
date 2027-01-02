@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 77
-activity_at: "2027-01-02T12:24:44Z"
+revision: 78
+activity_at: "2027-01-02T12:26:21Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -825,11 +825,24 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-131101
+  - revision: 78
+    at: "2027-01-02T12:26:21Z"
+    checksum: sha256:53d101491c62138c72049db4da7dfe00e99fd5022023a2a7a2003b2d04d2913a
+    summary: added CVE-2026-141841
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141841
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
 date: "2027-01-02T02:34:13Z"
-lastmod: "2027-01-02T12:24:13Z"
+lastmod: "2027-01-02T12:25:50Z"
 type: threat
 types:
   - threat
@@ -1009,6 +1022,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2027-01-02T11:46:01.674567896Z
+  CVE-2026-141841:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T12:25:50.199767663Z
   CVE-2026-145571:
     status: verified
     source: cve_program
@@ -1327,16 +1344,13 @@ cves:
     cvss: 8.8
     epss: 0.00404
     kev_status: "false"
+  - id: CVE-2026-141841
+    cvss: 9.6
+    epss: 0.00476
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-131101
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-141841
 updates:
-  - at: "2027-01-02T11:46:29Z"
-    level: L2
-    summary: added CVE-2026-148023
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-148023
   - at: "2027-01-02T11:56:15Z"
     level: L2
     summary: added CVE-2026-131082
@@ -1365,11 +1379,18 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-131101
+  - at: "2027-01-02T12:25:50Z"
+    level: L2
+    summary: added CVE-2026-141841
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141841
 ---
 
 ## Overview
 
-This roundup covers 63 Google security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 64 Google security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -1438,6 +1459,7 @@ This roundup covers 63 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-131082](#cve-2026-131082) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-131082) (authoritative) |
 | [CVE-2026-148064](#cve-2026-148064) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148064) (authoritative) |
 | [CVE-2026-130945](#cve-2026-130945) | n/a | High | 8.3 | 0.47% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130945) (authoritative) |
+| [CVE-2026-131101](#cve-2026-131101) | n/a | High | 8.8 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-131101) (authoritative) |
 
 
 ## Recommendation
@@ -1824,3 +1846,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-148064
 A use-after-free vulnerability exists in the VR component of Google Chrome on Android prior to version 158.0.8127.36. A remote attacker can exploit this flaw by enticing a user to open a crafted HTML page, leading to arbitrary code execution outside the sandbox.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130945
+
+## CVE-2026-131101
+
+An out-of-bounds read vulnerability in the Editing component of Google Chrome prior to 158.0.8127.36 allows a remote attacker to achieve arbitrary code execution inside the browser sandbox via a crafted HTML page combined with social engineering.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-131101
