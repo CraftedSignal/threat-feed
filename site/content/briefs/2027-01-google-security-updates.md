@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 65
-activity_at: "2027-01-02T11:13:17Z"
+revision: 66
+activity_at: "2027-01-02T11:16:12Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -705,6 +705,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141784
+  - revision: 66
+    at: "2027-01-02T11:16:12Z"
+    checksum: sha256:eb579eb77cf3d312af2e7c026e9da2aa71d1cf02e1ca636beebd59e6fc1ff81b
+    summary: added CVE-2026-141784
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141784
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
@@ -1205,7 +1213,7 @@ updates:
 
 ## Overview
 
-This roundup covers 57 Google security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 58 Google security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -1268,6 +1276,7 @@ This roundup covers 57 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-95443](#cve-2026-95443) | n/a | High | 7.8 | 0.16% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-95443) (authoritative) |
 | [CVE-2026-131063](#cve-2026-131063) | n/a | High | 8.3 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-131063) (authoritative) |
 | [CVE-2026-147996](#cve-2026-147996) | n/a | High | 8.3 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147996) (authoritative) |
+| [CVE-2026-141784](#cve-2026-141784) | n/a | High | 8.3 | 0.77% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141784) (authoritative) |
 
 
 ## Recommendation
@@ -1618,3 +1627,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-131063
 An out-of-bounds write vulnerability exists in the GPU component of Google Chrome on Android prior to version 159.0.8154.58. A remote attacker who has compromised the renderer process can potentially execute arbitrary code outside the sandbox via a crafted HTML page.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147996
+
+## CVE-2026-141784
+
+An integer overflow vulnerability exists in the Skia component of Google Chrome on Android prior to version 158.0.8127.107. An attacker who has already compromised the renderer process can leverage this flaw via a crafted HTML page to execute arbitrary code outside the sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141784
