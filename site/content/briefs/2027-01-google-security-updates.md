@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 28
-activity_at: "2027-01-02T07:41:35Z"
+revision: 29
+activity_at: "2027-01-02T07:44:40Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -316,11 +316,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-95449
+  - revision: 29
+    at: "2027-01-02T07:44:40Z"
+    checksum: sha256:9097601283d5cba8a457985be76f02b632e2b943256ed1757c16bea4136e79a6
+    summary: added CVE-2026-147914
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147914
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
 date: "2027-01-02T02:34:13Z"
-lastmod: "2027-01-02T07:36:04Z"
+lastmod: "2027-01-02T07:43:52Z"
 type: threat
 types:
   - threat
@@ -432,6 +444,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2027-01-02T07:06:12.885788705Z
+  CVE-2026-147914:
+    status: verified
+    source: cve_program
+    checked_at: 2027-01-02T07:43:52.206784145Z
   CVE-2026-147970:
     status: verified
     source: cve_program
@@ -574,16 +590,17 @@ cves:
     cvss: 8.1
     epss: 0.00481
     kev_status: "false"
+  - id: CVE-2026-147914
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-95449
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-147914
 updates:
-  - at: "2027-01-02T07:26:13Z"
+  - at: "2027-01-02T07:26:22Z"
     level: L2
-    summary: added CVE-2026-126860, CVE-2026-153271, CVE-2026-95465
+    summary: added CVE-2026-153271, CVE-2026-95465
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-126860
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153271
       - https://nvd.nist.gov/vuln/detail/CVE-2026-95465
   - at: "2027-01-02T07:33:58Z"
@@ -600,6 +617,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-95449
+  - at: "2027-01-02T07:43:52Z"
+    level: L2
+    summary: added CVE-2026-147914
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147914
 ---
 
 ## Overview

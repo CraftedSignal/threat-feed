@@ -1,12 +1,32 @@
 ---
 brief_id: brief-2026-10-20-wago-os-linux
 event_id: brief-2026-10-20-wago-os-linux
-revision: 1
-activity_at: "2026-10-20T17:31:34Z"
-title: 'WAGO OS Linux: Web-Based Management OS command injection (CVE-2026-80466, CVE-2026-88850)'
+revision: 2
+activity_at: "2027-01-02T07:44:40Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T07:44:40Z"
+    checksum: sha256:77de72e265ef666912bbe02c3b08f8aa332b051767f2cad959661a55c69cd1ea
+    summary: added coverage for 0751-9x01 (< 4.10.0) +10 products
+    changed_fields:
+      - action_plan
+      - affected_products
+      - content
+      - cves
+      - lastmod
+      - priority_signals
+      - references
+      - summary
+      - title
+      - ttps
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-88850
+title: WAGO Web-Based Management Authorization Bypass (CVE-2026-88850)
 slug: 2026-10-wago-os-linux
-description: Multiple vulnerabilities in WAGO industrial controller firmware allow an authenticated low-privileged user to achieve root-level OS command injection and bypass configuration authorization checks.
+description: A vulnerability in the Web-Based Management authorization model of multiple WAGO devices allows low-privileged remote attackers to modify root-owned PROFIBUS parameters.
 date: "2026-10-20T17:31:34Z"
+lastmod: "2027-01-02T07:44:06Z"
 type: advisory
 types:
   - advisory
@@ -29,12 +49,58 @@ tags:
 vendors:
   - WAGO
 products:
-  - CC100 (< 4.10.0)
-  - PFC100 G2 (< 4.10.0)
-  - PFC200 G2 (< 4.10.0)
-  - TP600 (< 4.10.0)
-  - Edge Controller (< 4.10.0)
-  - WP400 (< 4.10.0)
+  - 0750-811x-xxxx-xxxx
+  - 0750-821x-xxx-xxx
+  - 0751-9x01
+  - 0752-8303-8000-0002
+  - 0762-340x
+  - 0762-420x-8000-000x
+  - 0762-430x-8000-000x
+  - 0762-520x-8000-000x
+  - 0762-530x-8000-000x
+  - 0762-620x-8000-000x
+  - 0762-630x-8000-000x
+  - CC100
+  - Edge Controller
+  - PFC100 G2
+  - PFC200 G2
+  - TP600
+  - WP400
+product_versions:
+  - product: 0750-811x-xxxx-xxxx
+    range: < 4.10.0
+  - product: 0750-821x-xxx-xxx
+    range: < 4.10.0
+  - product: 0751-9x01
+    range: < 4.10.0
+  - product: 0752-8303-8000-0002
+    range: < 4.10.0
+  - product: 0762-340x
+    range: < 4.10.0
+  - product: 0762-420x-8000-000x
+    range: < 4.10.0
+  - product: 0762-430x-8000-000x
+    range: < 4.10.0
+  - product: 0762-520x-8000-000x
+    range: < 4.10.0
+  - product: 0762-530x-8000-000x
+    range: < 4.10.0
+  - product: 0762-620x-8000-000x
+    range: < 4.10.0
+  - product: 0762-630x-8000-000x
+    range: < 4.10.0
+  - product: CC100
+    range: < 4.10.0
+  - product: Edge Controller
+    range: < 4.10.0
+  - product: PFC100 G2
+    range: < 4.10.0
+  - product: PFC200 G2
+    range: < 4.10.0
+  - product: TP600
+    range: < 4.10.0
+  - product: WP400
+    range: < 4.10.0
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -54,52 +120,79 @@ mitre_ttps:
     technique_name: Exploitation for Privilege Escalation
     evidence: processed by a privileged root helper script.
     confidence_band: high
+  - tactic_id: TA0004
+    tactic_name: Privilege Escalation
+    technique_id: T1190
+    technique_name: Exploit Public-Facing Application
+    evidence: A low-privileged remote attacker can abuse an exposed configuration function to modify root-owned PROFIBUS parameters, including device addressing and SSA settings.
+    confidence_band: high
 cves:
   - id: CVE-2026-80466
     kev_status: unknown
   - id: CVE-2026-88850
-    kev_status: unknown
+    kev_status: "false"
 references:
   - https://www.cisa.gov/news-events/ics-advisories/icsa-26-293-02
   - https://www.wago.com/de/d/15739#versions
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-88850
+  - https://cveawg.mitre.org/api/cve/CVE-2026-88850
 action_plan:
   priority: immediate_escalation
   owners:
     - SOC
     - IT Operations
+    - OT Security Team
+    - Network Administrators
   immediate_actions:
     - action: Upgrade all WAGO controller firmware to version 4.10.0 or higher
       owner: IT Operations
       due: 72h
       evidence: Mitigation recommendation from CISA/WAGO
+    - action: Upgrade affected WAGO products (0751-9x01, 0750-811x-xxxx-xxxx, 0750-821x-xxx-xxx, 0762-420x-8000-000x, 0762-430x-8000-000x, 0762-520x-8000-000x, 0762-530x-8000-000x, 0762-620x-8000-000x, 0762-630x-8000-000x, 0752-8303-8000-0002, 0762-340x) to version 4.10.0 or later.
+      owner: OT Security Team
+      evidence: Fixed release 4.10.0 derived from affected version bounds.
+    - action: Restrict network access to the Web-Based Management interface on vulnerable WAGO controllers to prevent remote exploitation.
+      owner: Network Administrators
+      evidence: Vulnerability allows a low-privileged remote attacker to abuse an exposed configuration function via WBM.
+  hunt_leads:
+    - lead: Hunt for unauthorized or unusual administrative configuration changes made to PROFIBUS parameters and device settings within WAGO Web-Based Management audit logs.
+      technique_id: T1190
+      data_needed:
+        - WBM access logs
+        - Device configuration audit logs
+      priority: medium
+      confidence: medium
+      disposition: hunt_now
+      evidence: A low-privileged remote attacker can abuse an exposed configuration function to modify root-owned PROFIBUS parameters, including device addressing and SSA settings.
   mitigation_plan:
     - priority: immediate
       action: Implement network segmentation and VPN access for WBM interfaces
       owner: IT Operations
       addresses: CVE-2026-80466
       evidence: Security manual recommendations from vendor
+    - priority: immediate
+      action: Upgrade WAGO devices to version 4.10.0 or later to fix CVE-2026-88850.
+      owner: OT Security Team
+      addresses: CVE-2026-88850
+      evidence: Exclusive upper bound indicates version 4.10.0 is the fixed release.
+updates:
+  - at: "2027-01-02T07:44:06Z"
+    level: L1
+    summary: added coverage for 0751-9x01 (< 4.10.0) +10 products
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-88850
 ---
 
-Two security vulnerabilities, CVE-2026-80466 and CVE-2026-88850, affect the Web-Based Management (WBM) interface of multiple WAGO hardware controllers, including the CC100, PFC100 G2, PFC200 G2, TP600, Edge Controller, and WP400 series. These devices, which run WAGO OS Linux, are widely deployed across critical infrastructure sectors such as energy, water and wastewater, and manufacturing. The flaws allow an authenticated, low-privileged remote attacker to bypass intended privilege boundaries. Specifically, insufficient input validation in the routing configuration interface allows for OS command injection, where malicious payloads are written to configuration files and subsequently executed by a root-level helper script. Additionally, a secondary vulnerability impacts the authorization model for PROFIBUS configuration management, allowing unauthorized administrative changes. Organizations using affected firmware versions (1.0.0 through 4.10.0) are at risk of complete device compromise.
+## Overview
 
-## Attack Chain
-
-1. Attacker gains authenticated access to the Web-Based Management (WBM) interface of the WAGO controller using compromised or default credentials.
-2. Attacker navigates to the routing configuration section of the WBM interface.
-3. Attacker crafts a malicious payload containing shell metacharacters injected into a routing parameter field.
-4. The WBM interface fails to sanitize the input and stores the malicious payload into a persistent configuration file on the system.
-5. A privileged root helper script periodically reads the configuration file for system updates or network synchronization.
-6. The root helper script interprets and executes the embedded malicious payload with root-level privileges.
-7. The attacker achieves arbitrary code execution as the root user, facilitating unauthorized system configuration or full control over the industrial controller.
+The Web-Based Management (WBM) authorization model does not properly enforce permissions for all PROFIBUS configuration operations. A low-privileged remote attacker can abuse an exposed configuration function to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. This allows unauthorized changes to fieldbus-related configuration and violates the intended privilege boundaries within the management interface (CVE-2026-88850).
 
 ## Impact
 
-The vulnerabilities represent a significant risk to industrial operations. Successful exploitation allows an authenticated attacker to execute arbitrary commands with root privileges on the device. Given the deployment of these controllers in critical infrastructure sectors - including energy, water, and transportation - this could lead to operational disruption, loss of control over industrial processes, or the manipulation of safety-critical parameters.
+Successful exploitation allows an authenticated, low-privileged remote attacker to modify root-owned PROFIBUS parameters, leading to unauthorized changes to fieldbus-related configurations and integrity impacts on affected WAGO devices.
 
 ## Recommendation
 
-1. Upgrade all affected WAGO controllers to firmware version 4.10.0 (FW32) or higher immediately to address CVE-2026-80466 and CVE-2026-88850.
-2. Restrict network access to the WBM interface to authorized management subnets only via firewall rules or physical network segmentation.
-3. Implement VPN access for remote management to ensure that WBM interfaces are not exposed directly to the internet.
-4. Audit access logs for the WBM interface to detect abnormal authentication patterns or attempts to modify routing and PROFIBUS configurations by non-administrative users.
-5. Review device manuals (specifically Sections 6 and 7 regarding security and VPN recommendations) for further hardening guidance provided by the vendor.
+Apply the vendor patch by upgrading affected WAGO controller and HMI products to version 4.10.0 or later. Restrict network access to the Web-Based Management (WBM) interface to trusted administrative networks only.

@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-mozilla-security-updates
 event_id: brief-2027-01-mozilla-security-updates
-revision: 11
-activity_at: "2027-01-02T06:26:34Z"
+revision: 12
+activity_at: "2027-01-02T07:44:40Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:43:30Z"
@@ -118,11 +118,25 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147139
+  - revision: 12
+    at: "2027-01-02T07:44:40Z"
+    checksum: sha256:2e5baed7243e5b6d720763a0ea17aed7488784c815f7287cc0e0a1c3084a46c3
+    summary: added CVE-2026-135523, CVE-2026-135550
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-135523
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-135550
 title: Mozilla Security Updates - January 2027
 slug: 2027-01-mozilla-security-updates
 description: Roundup of Mozilla security advisories published in January 2027.
 date: "2027-01-02T02:29:34Z"
-lastmod: "2027-01-02T06:20:26Z"
+lastmod: "2027-01-02T07:43:55Z"
 type: threat
 types:
   - threat
@@ -137,52 +151,60 @@ vendors:
 cve_verification:
   CVE-2026-124951:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T05:15:04.803556809Z
+    source: cve_program
+    checked_at: 2027-01-02T07:43:52.57373104Z
+  CVE-2026-135523:
+    status: verified
+    source: cve_program
+    checked_at: 2027-01-02T07:43:52.769263027Z
+  CVE-2026-135550:
+    status: verified
+    source: cve_program
+    checked_at: 2027-01-02T07:43:55.250405619Z
   CVE-2026-147031:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T05:15:07.133343335Z
+    source: cve_program
+    checked_at: 2027-01-02T07:43:52.963992214Z
   CVE-2026-147035:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T05:15:08.945490547Z
+    source: cve_program
+    checked_at: 2027-01-02T07:43:53.159159761Z
   CVE-2026-147084:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T05:15:10.14075105Z
+    source: cve_program
+    checked_at: 2027-01-02T07:43:53.361162398Z
   CVE-2026-147097:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T05:15:13.013027047Z
+    source: cve_program
+    checked_at: 2027-01-02T07:43:53.555077605Z
   CVE-2026-147107:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T05:15:15.806942495Z
+    source: cve_program
+    checked_at: 2027-01-02T07:43:53.758302932Z
   CVE-2026-147133:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T05:15:16.070136011Z
+    source: cve_program
+    checked_at: 2027-01-02T07:43:53.954037759Z
   CVE-2026-147136:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T05:15:18.941703528Z
+    source: cve_program
+    checked_at: 2027-01-02T07:43:54.149062696Z
   CVE-2026-147139:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T06:20:26.092462944Z
+    source: cve_program
+    checked_at: 2027-01-02T07:43:54.350975553Z
   CVE-2026-147704:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T05:15:21.569353219Z
+    source: cve_program
+    checked_at: 2027-01-02T07:43:54.54637754Z
   CVE-2026-147705:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T05:15:21.786280646Z
+    source: cve_program
+    checked_at: 2027-01-02T07:43:54.741965467Z
   CVE-2026-147707:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T05:15:24.18924549Z
+    source: cve_program
+    checked_at: 2027-01-02T07:43:54.938341514Z
 cves:
   - id: CVE-2026-147031
     product: Firefox (< 162)
@@ -233,17 +255,13 @@ cves:
     cvss: 8.8
     epss: 0.00532
     kev_status: "false"
+  - id: CVE-2026-135523
+    kev_status: "false"
+  - id: CVE-2026-135550
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-147139
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-135550
 updates:
-  - at: "2027-01-02T02:50:44Z"
-    level: L2
-    summary: added CVE-2026-147084, CVE-2026-147136
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147084
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147136
   - at: "2027-01-02T03:17:18Z"
     level: L2
     summary: added CVE-2026-147035
@@ -265,11 +283,19 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147139
+  - at: "2027-01-02T07:43:54Z"
+    level: L2
+    summary: added CVE-2026-135523, CVE-2026-135550
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-135523
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-135550
 ---
 
 ## Overview
 
-This roundup covers 12 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.8. None are reported as actively exploited at the time of release. The issues affect Firefox.
+This roundup covers 13 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.8. None are reported as actively exploited at the time of release. The issues affect Firefox.
 
 ## Summary
 
@@ -287,6 +313,7 @@ This roundup covers 12 Mozilla security vulnerabilities. CVSS base scores range 
 | [CVE-2026-147035](#cve-2026-147035) | n/a | High | 8.8 | 0.70% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147035) (authoritative) |
 | [CVE-2026-124951](#cve-2026-124951) | n/a | High | 8.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124951) (authoritative) |
 | [CVE-2026-147139](#cve-2026-147139) | n/a | High | 8.8 | 0.53% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147139) (authoritative) |
+| [CVE-2026-135523](#cve-2026-135523) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135523) (authoritative) |
 
 
 ## Recommendation
@@ -371,3 +398,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124951
 A privilege escalation vulnerability exists in the Machine Learning: General component of Mozilla Firefox ESR and Thunderbird prior to version 153.9, which could allow an attacker to elevate privileges.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147139
+
+## CVE-2026-135523
+
+An invalid pointer vulnerability exists in the Layout: Generated Content, Lists, and Counters component of Mozilla Firefox and Thunderbird prior to version 161.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-135523
