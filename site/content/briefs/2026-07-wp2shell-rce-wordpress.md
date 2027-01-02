@@ -1,24 +1,76 @@
 ---
-title: 'WordPress Core: REST API remote code execution chain (CVE-2026-63030)'
+brief_id: brief-2026-07-wp2shell-rce-wordpress
+event_id: brief-2026-07-wp2shell-rce-wordpress
+revision: 2
+activity_at: "2027-01-02T08:48:03Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T08:48:03Z"
+    checksum: sha256:1fc7084ea0a4f4d89b43fab29792041f2a4085fd4ff589eeba299b2afc577c1c
+    summary: exploited:true; poc_available; KEV CVE-2026-63030; wordpress core version 6.9.0 - 6.9.4, 7.0.0 - 7.0.1
+    changed_fields:
+      - action_plan
+      - affected_products
+      - content
+      - cpes
+      - cves
+      - exploitation_evidence
+      - has_poc
+      - lastmod
+      - poc_references
+      - priority_score
+      - priority_signals
+      - qa_status
+      - references
+      - source_assessment
+      - summary
+      - tags
+      - title
+      - updates
+    source_urls:
+      - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GBRSH-CVE-2026-63030&utm_source=rss&utm_medium=rss
+title: 'WordPress: SQL injection in WordPress Core (CVE-2026-63030)'
 slug: 2026-07-wp2shell-rce-wordpress
-description: WordPress Core versions 6.9.0 through 6.9.4 and 7.0.0 through 7.0.1 are affected by a REST API batch-route flaw that can combine with a related SQL injection issue to enable unauthenticated remote code execution.
+description: A public proof-of-concept exploit has been published on Sploitus for CVE-2026-63030, a critical SQL injection vulnerability affecting WordPress Core versions 6.9.0 through 6.9.4 and 7.0.0 through 7.0.1.
 date: "2026-07-17T22:47:35Z"
-lastmod: "2026-10-20T09:30:40Z"
+lastmod: "2027-01-02T08:47:23Z"
 type: threat
 types:
   - threat
 severities:
   - critical
 exploited: true
+exploitation_evidence:
+  status: confirmed_active
+  source_url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  observed_at: "2027-01-02T08:27:38Z"
+  confidence: high
+source_assessment:
+  reliability: B
+  credibility: "2"
+  rating: B2
+  likelihood: likely
+qa_status:
+  verdict: pass
+  validation_status: Checked against CVE record metadata and Sploitus advisory text.
+cpes:
+  - cpe:2.3:a:wordpress:wordpress:*:*:*:*:*:*:*:*
+has_poc: true
+poc_references:
+  - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GBRSH-CVE-2026-63030&utm_source=rss&utm_medium=rss
 tags:
   - wordpress
   - rce
   - web-vulnerability
   - cve
+  - vulnerability
+  - sql-injection
+  - exploit-published
 vendors:
   - WordPress
 products:
   - WordPress Core
+  - WordPress Core (6.9.0 - 6.9.4, 7.0.0 - 7.0.1)
   - WordPress Core 6.9.0
   - WordPress Core 6.9.1
   - WordPress Core 6.9.2
@@ -37,9 +89,12 @@ cves:
   - id: CVE-2026-63030
     cvss: 9.8
     epss: 0.08946
+    kev: true
+    kev_status: "true"
   - id: CVE-2026-60137
     cvss: 5.9
     epss: 0.04026
+    kev_status: unknown
 references:
   - https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-ff9f-jf42-662q
   - https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-fpp7-x2x2-2mjf
@@ -49,16 +104,57 @@ references:
   - https://www.rapid7.com/blog/post/etr-cve-2026-63030-wp2shell-a-critical-remote-code-execution-vulnerability-in-wordpress-core
   - https://www.securityweek.com/wp2shell-wordpress-vulnerabilities-exploited-in-the-wild/
   - https://nvd.nist.gov/vuln/detail/CVE-2026-63030
+  - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GBRSH-CVE-2026-63030&utm_source=rss&utm_medium=rss
+  - https://cveawg.mitre.org/api/cve/CVE-2026-63030
+action_plan:
+  priority: immediate_escalation
+  owners:
+    - SOC
+    - IT Operations
+    - Detection Engineering
+  immediate_actions:
+    - action: Upgrade WordPress Core to version 6.9.5 or 7.0.2 to address CVE-2026-63030
+      owner: IT Operations
+      due: 24h
+      evidence: Primary CVE metadata defines fixed releases 6.9.5 and 7.0.2 for the respective affected branches.
+  hunt_leads:
+    - lead: Hunt for anomalous or malformed HTTP requests and corresponding database query errors or unusual database activity targeting WordPress instances.
+      technique_id: T1190
+      data_needed:
+        - Web server access logs
+        - Database query logs
+        - Application error logs
+      priority: high
+      confidence: medium
+      disposition: hunt_now
+      evidence: Public PoC exploit for SQL injection in WordPress Core versions 6.9.0-6.9.4 and 7.0.0-7.0.1 is available.
+  mitigation_plan:
+    - priority: immediate
+      action: Upgrade WordPress Core to 6.9.5 or 7.0.2
+      owner: IT Operations
+      addresses: CVE-2026-63030
+      evidence: Release-bound remediation derived from CVE Program affected bounds.
+  gaps:
+    - Detailed packet captures or precise request signatures for the published PoC are not provided.
+updates:
+  - at: "2027-01-02T08:47:23Z"
+    level: L3
+    summary: exploited:true; poc_available; KEV CVE-2026-63030; wordpress core version 6.9.0 - 6.9.4, 7.0.0 - 7.0.1
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GBRSH-CVE-2026-63030&utm_source=rss&utm_medium=rss
 ---
 
-WordPress disclosed CVE-2026-63030 on July 17, 2026. Its REST API batch-route flaw can combine with the related SQL injection issue CVE-2026-60137 to cause unauthenticated remote code execution. The RCE chain affects WordPress Core 6.9.0 through 6.9.4 and 7.0.0 through 7.0.1. The SQL injection issue also affects WordPress 6.8, but the vendor says the RCE issue does not affect that branch.
+## Overview
 
-## Detection and impact
+A public proof-of-concept exploit has been published on Sploitus for CVE-2026-63030, an unauthenticated SQL injection vulnerability affecting WordPress Core. According to CVE Program metadata and primary advisory details, the vulnerability impacts WordPress Core versions 6.9.0 through 6.9.4 and versions 7.0.0 through 7.0.1. The CVSS 3.1 score is 9.8 (Critical) with a vector string of CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H, indicating network attack vector with no privileges or user interaction required.
 
-The exposed REST API batch route is the entry point for the chain. Successful exploitation can compromise the WordPress site and data available to its server process. Review web server and WAF events for attempts against the affected REST API route, and investigate affected installations for signs of compromise.
+## Impact
+
+Successful exploitation could allow an unauthenticated attacker to compromise confidentiality, integrity, and availability of the underlying database and application.
 
 ## Recommendation
 
-* Update affected WordPress 6.9 installations to 6.9.5 or later and affected 7.0 installations to 7.0.2 or later. WordPress 7.1 beta users should install beta 2 or later.
-* Confirm automatic security updates completed on internet-facing sites.
-* If an update cannot be applied immediately, use the vendor or WAF provider's temporary protections and review associated security events.
+- Upgrade WordPress Core to version 6.9.5 or later for deployments on the 6.9.x branch, or to version 7.0.2 or later for deployments on the 7.0.x branch.
+- Monitor web server access logs and database query logs for anomalous SQL statements or exploitation attempts targeting vulnerable WordPress instances.
