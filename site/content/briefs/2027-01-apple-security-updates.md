@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-apple-security-updates
 event_id: brief-2027-01-apple-security-updates
-revision: 43
-activity_at: "2027-01-02T12:15:02Z"
+revision: 44
+activity_at: "2027-01-02T14:30:57Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T01:43:13Z"
@@ -426,11 +426,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-113929
+  - revision: 44
+    at: "2027-01-02T14:30:57Z"
+    checksum: sha256:d5d069396c2326a8d86b575f1ad978830c7441e66f0bbdcaaa6e712b1c4b1fd3
+    summary: added CVE-2026-132352
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-132352
 title: Apple Security Updates - January 2027
 slug: 2027-01-apple-security-updates
 description: Roundup of Apple security advisories published in January 2027.
 date: "2027-01-01T00:15:04Z"
-lastmod: "2027-01-02T12:11:34Z"
+lastmod: "2027-01-02T14:30:52Z"
 type: threat
 types:
   - threat
@@ -455,91 +467,95 @@ cve_verification:
   CVE-2026-65388:
     status: verified
     source: cve_program
-    checked_at: 2027-01-02T12:11:34.272393599Z
+    checked_at: 2027-01-02T14:30:52.012274302Z
   CVE-2026-112489:
     status: verified
     source: cve_program
-    checked_at: 2027-01-02T12:11:29.933103475Z
+    checked_at: 2027-01-02T14:30:19.345600367Z
   CVE-2026-113929:
     status: verified
-    source: cve_program
-    checked_at: 2027-01-02T12:11:30.158957551Z
+    source: nvd
+    checked_at: 2027-01-02T14:30:21.145731128Z
   CVE-2026-114023:
     status: verified
-    source: cve_program
-    checked_at: 2027-01-02T12:11:30.383591498Z
+    source: nvd
+    checked_at: 2027-01-02T14:30:23.042741399Z
+  CVE-2026-132352:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T14:30:25.48046603Z
   CVE-2026-132369:
     status: verified
-    source: cve_program
-    checked_at: 2027-01-02T12:11:30.609531135Z
+    source: nvd
+    checked_at: 2027-01-02T14:30:27.982333071Z
   CVE-2026-132409:
     status: verified
-    source: cve_program
-    checked_at: 2027-01-02T12:11:30.825772561Z
+    source: nvd
+    checked_at: 2027-01-02T14:30:30.839686776Z
   CVE-2026-132415:
     status: verified
-    source: cve_program
-    checked_at: 2027-01-02T12:11:31.053418718Z
+    source: nvd
+    checked_at: 2027-01-02T14:30:34.001023206Z
   CVE-2026-132512:
     status: verified
-    source: cve_program
-    checked_at: 2027-01-02T12:11:31.280818384Z
+    source: nvd
+    checked_at: 2027-01-02T14:30:37.953988084Z
   CVE-2026-132519:
     status: verified
-    source: cve_program
-    checked_at: 2027-01-02T12:11:31.503995271Z
+    source: nvd
+    checked_at: 2027-01-02T14:30:43.226346291Z
   CVE-2026-132520:
     status: verified
-    source: cve_program
-    checked_at: 2027-01-02T12:11:31.727245847Z
+    source: nvd
+    checked_at: 2027-01-02T14:30:49.207974216Z
   CVE-2026-132549:
     status: verified
     source: cve_program
-    checked_at: 2027-01-02T12:11:31.921889404Z
+    checked_at: 2027-01-02T14:30:49.501426932Z
   CVE-2026-132555:
     status: verified
     source: cve_program
-    checked_at: 2027-01-02T12:11:32.119760121Z
+    checked_at: 2027-01-02T14:30:49.710778448Z
   CVE-2026-145377:
     status: verified
     source: cve_program
-    checked_at: 2027-01-02T12:11:32.317419668Z
+    checked_at: 2027-01-02T14:30:49.929030155Z
   CVE-2026-145397:
     status: verified
     source: cve_program
-    checked_at: 2027-01-02T12:11:32.512152805Z
+    checked_at: 2027-01-02T14:30:50.138390502Z
   CVE-2026-145403:
     status: verified
     source: cve_program
-    checked_at: 2027-01-02T12:11:32.712088112Z
+    checked_at: 2027-01-02T14:30:50.345425698Z
   CVE-2026-145404:
     status: verified
     source: cve_program
-    checked_at: 2027-01-02T12:11:32.907974859Z
+    checked_at: 2027-01-02T14:30:50.552041495Z
   CVE-2026-145406:
     status: verified
     source: cve_program
-    checked_at: 2027-01-02T12:11:33.108985056Z
+    checked_at: 2027-01-02T14:30:50.759858392Z
   CVE-2026-145409:
     status: verified
     source: cve_program
-    checked_at: 2027-01-02T12:11:33.302400413Z
+    checked_at: 2027-01-02T14:30:50.967013279Z
   CVE-2026-145427:
     status: verified
     source: cve_program
-    checked_at: 2027-01-02T12:11:33.495617561Z
+    checked_at: 2027-01-02T14:30:51.175871585Z
   CVE-2026-145436:
     status: verified
     source: cve_program
-    checked_at: 2027-01-02T12:11:33.690261647Z
+    checked_at: 2027-01-02T14:30:51.387470362Z
   CVE-2026-145439:
     status: verified
     source: cve_program
-    checked_at: 2027-01-02T12:11:33.884082174Z
+    checked_at: 2027-01-02T14:30:51.595959119Z
   CVE-2026-145441:
     status: verified
     source: cve_program
-    checked_at: 2027-01-02T12:11:34.078271261Z
+    checked_at: 2027-01-02T14:30:51.805968215Z
 cves:
   - id: CVE-2026-132369
     product: HomeView Software (< 27.3)
@@ -572,7 +588,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-132519
     cvss: 8.8
-    epss: 0.00834
+    epss: 0.0115
     kev_status: "false"
   - id: CVE-2026-132549
     cvss: 7.1
@@ -623,17 +639,16 @@ cves:
     epss: 0.00313
     kev_status: "false"
   - id: CVE-2026-113929
+    cvss: 7.8
+    epss: 0.00351
+    kev_status: "false"
+  - id: CVE-2026-132352
+    cvss: 7.8
+    epss: 0.00171
     kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-113929
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-132352
 updates:
-  - at: "2027-01-02T07:44:00Z"
-    level: L2
-    summary: added CVE-2026-65388
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-65388
   - at: "2027-01-02T09:34:01Z"
     level: L2
     summary: added CVE-2026-112489
@@ -662,6 +677,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-113929
+  - at: "2027-01-02T14:30:52Z"
+    level: L2
+    summary: added CVE-2026-132352
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-132352
 ---
 
 ## Overview
