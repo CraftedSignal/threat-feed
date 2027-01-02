@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-oracle-security-updates
 event_id: brief-2027-01-oracle-security-updates
-revision: 10
-activity_at: "2027-01-02T08:28:44Z"
+revision: 11
+activity_at: "2027-01-02T08:34:34Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T03:18:37Z"
@@ -97,6 +97,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-87162
+  - revision: 11
+    at: "2027-01-02T08:34:34Z"
+    checksum: sha256:7cec8195c5a86747cd95fb091ba43e1c9d275822ab63be5cfe3b665b7082e291
+    summary: added CVE-2026-87162
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-87162
 title: Oracle Security Updates - January 2027
@@ -210,7 +218,7 @@ updates:
 
 ## Overview
 
-This roundup covers 5 Oracle security vulnerabilities. CVSS base scores range from 7.5 to 8.6. None are reported as actively exploited at the time of release. The issues affect Hospitality OPERA 5 Property Services.
+This roundup covers 6 Oracle security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Hospitality OPERA 5 Property Services.
 
 ## Summary
 
@@ -221,6 +229,7 @@ This roundup covers 5 Oracle security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-127432](#cve-2026-127432) | n/a | High | 8.6 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127432) (authoritative) |
 | [CVE-2026-101660](#cve-2026-101660) | n/a | High | 7.5 | 0.46% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101660) (authoritative) |
 | [CVE-2026-101682](#cve-2026-101682) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101682) (authoritative) |
+| [CVE-2026-87162](#cve-2026-87162) | n/a | High | 8.8 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-87162) (authoritative) |
 
 
 ## Recommendation
@@ -259,3 +268,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101660
 An easily exploitable vulnerability exists in the AD Utilities component of the Applications DBA product in Oracle E-Business Suite versions 12.2.3 through 12.2.15. The vulnerability allows an unauthenticated attacker with local logon access and requiring human interaction to compromise and take over Applications DBA, impacting confidentiality, integrity, and availability.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101682
+
+## CVE-2026-87162
+
+An easily exploitable vulnerability in Oracle Contract Lifecycle Management for Public Sector of Oracle E-Business Suite allows low-privileged attackers with network access via HTTP to compromise the application and achieve complete confidentiality, integrity, and availability impact.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-87162
