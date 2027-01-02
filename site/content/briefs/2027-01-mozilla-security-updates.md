@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-mozilla-security-updates
 event_id: brief-2027-01-mozilla-security-updates
-revision: 4
-activity_at: "2027-01-02T02:51:16Z"
+revision: 5
+activity_at: "2027-01-02T02:55:33Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:43:30Z"
@@ -40,6 +40,18 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147084
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147097
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147107
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147133
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147136
+  - revision: 5
+    at: "2027-01-02T02:55:33Z"
+    checksum: sha256:a605f5864877ee39cab5882315faa8422387a1cfa656360db8567af8ae6d5a11
+    summary: added CVE-2026-147084 +4
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147084
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147097
@@ -153,7 +165,7 @@ updates:
 
 ## Overview
 
-This roundup covers 8 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.8. None are reported as actively exploited at the time of release. The issues affect Firefox.
+This roundup covers 9 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.8. None are reported as actively exploited at the time of release. The issues affect Firefox.
 
 ## Summary
 
@@ -167,6 +179,7 @@ This roundup covers 8 Mozilla security vulnerabilities. CVSS base scores range f
 | [CVE-2026-147097](#cve-2026-147097) | n/a | High | 8.8 | 0.69% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147097) (authoritative) |
 | [CVE-2026-147133](#cve-2026-147133) | n/a | High | 8.1 | 0.58% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147133) (authoritative) |
 | [CVE-2026-147084](#cve-2026-147084) | n/a | High | 8.8 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147084) (authoritative) |
+| [CVE-2026-147136](#cve-2026-147136) | n/a | High | 8.1 | 0.55% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147136) (authoritative) |
 
 
 ## Recommendation
@@ -227,3 +240,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147133
 Mozilla Firefox before 162, Firefox ESR before 153.9, Thunderbird before 162, and Thunderbird before 153.9 contain an incorrect boundary conditions vulnerability in the Memory Allocator component, which could allow an attacker to impact confidentiality, integrity, and availability with a CVSS base score of 8.8.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147084
+
+## CVE-2026-147136
+
+Mozilla Firefox and Thunderbird contain a frame poisoning vulnerability in the Layout component due to an invalid pointer, which has been patched in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147136

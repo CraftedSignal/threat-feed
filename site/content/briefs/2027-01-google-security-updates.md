@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 2
-activity_at: "2027-01-02T02:51:16Z"
+revision: 3
+activity_at: "2027-01-02T02:55:33Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -15,6 +15,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141708
+  - revision: 3
+    at: "2027-01-02T02:55:33Z"
+    checksum: sha256:f104e3c3c25f7843f76b986dbf14a81b19fadb9efb67fa9bcea5202211e9dd16
+    summary: added CVE-2026-141708
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141708
 title: Google Security Updates - January 2027
@@ -75,13 +83,14 @@ updates:
 
 ## Overview
 
-This roundup covers 1 Google security vulnerabilities. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 2 Google security vulnerabilities. All have a CVSS base score of 8.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
-| [CVE-2026-148060](#cve-2026-148060) | Chrome (< 159.0.8154.58) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148060) (authoritative) |
+| [CVE-2026-148060](#cve-2026-148060) | Chrome (< 159.0.8154.58) | High | 8.8 | 0.75% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148060) (authoritative) |
+| [CVE-2026-141708](#cve-2026-141708) | n/a | High | 8.8 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141708) (authoritative) |
 
 
 ## Recommendation
@@ -96,3 +105,9 @@ Affected products:
 - Chrome (< 159.0.8154.58)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-148060
+
+## CVE-2026-141708
+
+Google Chrome prior to version 158.0.8127.107 contains a use-after-free vulnerability in the Encrypted component. A remote attacker can exploit this flaw by tricking a user into opening a crafted HTML page, leading to arbitrary code execution inside the sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141708
