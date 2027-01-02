@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 39
-activity_at: "2027-01-02T08:37:48Z"
+revision: 40
+activity_at: "2027-01-02T08:44:02Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -434,6 +434,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-130938
+  - revision: 40
+    at: "2027-01-02T08:44:02Z"
+    checksum: sha256:216d0ecd71c0bdfa02c9f437a57987c915a4890d2a2091c260777560c69b3ef5
+    summary: added CVE-2026-130938
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-130938
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
@@ -802,7 +810,7 @@ updates:
 
 ## Overview
 
-This roundup covers 40 Google security vulnerabilities. CVSS base scores range from 7.0 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 41 Google security vulnerabilities. CVSS base scores range from 7.0 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -848,6 +856,7 @@ This roundup covers 40 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-28654](#cve-2026-28654) | n/a | High | 8.4 | 0.26% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28654) (authoritative) |
 | [CVE-2026-49916](#cve-2026-49916) | n/a | High | 8.4 | 0.23% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-49916) (authoritative) |
 | [CVE-2026-131061](#cve-2026-131061) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-131061) (authoritative) |
+| [CVE-2026-130938](#cve-2026-130938) | n/a | High | 8.3 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130938) (authoritative) |
 
 
 ## Recommendation
@@ -1096,3 +1105,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-49916
 A buffer overflow vulnerability exists in the Color component of Google Chrome prior to version 158.0.8127.36, which allows a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-131061
+
+## CVE-2026-130938
+
+A use-after-free vulnerability exists in the Accessibility component of Google Chrome on Windows prior to version 158.0.8127.36. A remote attacker can exploit this flaw by tricking a user into visiting a crafted HTML page, allowing arbitrary code execution outside the browser sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130938
