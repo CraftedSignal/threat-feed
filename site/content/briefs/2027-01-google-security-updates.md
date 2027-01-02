@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 57
-activity_at: "2027-01-02T10:40:04Z"
+revision: 58
+activity_at: "2027-01-02T10:43:19Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -625,6 +625,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147933
+  - revision: 58
+    at: "2027-01-02T10:43:19Z"
+    checksum: sha256:d99124280373b3d1362ab351ac469b035120ee68f75156579d2d12578fff5367
+    summary: added CVE-2026-147933
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147933
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
@@ -1093,7 +1101,7 @@ updates:
 
 ## Overview
 
-This roundup covers 53 Google security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 54 Google security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -1152,6 +1160,7 @@ This roundup covers 53 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-153282](#cve-2026-153282) | n/a | High | 8.8 | 0.65% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153282) (authoritative) |
 | [CVE-2026-148103](#cve-2026-148103) | n/a | High | 8.3 | 0.39% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148103) (authoritative) |
 | [CVE-2026-126890](#cve-2026-126890) | n/a | High | 8.8 | 0.38% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-126890) (authoritative) |
+| [CVE-2026-147933](#cve-2026-147933) | n/a | Critical | 9.6 | 0.54% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147933) (authoritative) |
 
 
 ## Recommendation
@@ -1478,3 +1487,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-148103
 An out-of-bounds read vulnerability exists in the Media component of Google Chrome prior to version 157.0.8103.78. A remote attacker can potentially achieve arbitrary code execution inside the sandbox by exploiting this flaw using a crafted HTML page.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-126890
+
+## CVE-2026-147933
+
+A buffer overflow vulnerability in the ANGLE component of Google Chrome on Android prior to version 159.0.8154.58 allows a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147933
