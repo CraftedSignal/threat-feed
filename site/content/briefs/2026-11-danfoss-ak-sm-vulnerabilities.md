@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-11-19-danfoss-ak-sm-vulnerabilities
 event_id: brief-2026-11-19-danfoss-ak-sm-vulnerabilities
-revision: 3
+revision: 4
 activity_at: "2026-11-25T23:01:46Z"
 revision_history:
   - revision: 2
@@ -24,6 +24,16 @@ revision_history:
   - revision: 3
     at: "2026-12-27T00:02:03Z"
     checksum: sha256:136bfb998c50859ebf67ce0c8daa74fe9f53fe143e22dd3da1c3d6bc56b6096a
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 4
+    at: "2027-01-02T04:33:27Z"
+    checksum: sha256:2065c4609ac8cd7992e0f4997ffc61244bdb61c51632b73575c90707596c5ba0
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves

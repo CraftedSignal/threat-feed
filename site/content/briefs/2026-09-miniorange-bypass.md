@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-09-26-cve-2026-85984
 event_id: brief-2026-09-26-cve-2026-85984
-revision: 2
+revision: 3
 activity_at: "2027-01-02T03:08:45Z"
 revision_history:
   - revision: 2
@@ -30,6 +30,16 @@ revision_history:
       - updates
     source_urls:
       - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-MURREZ-CVE-2026-85984&utm_source=rss&utm_medium=rss
+  - revision: 3
+    at: "2027-01-02T04:33:27Z"
+    checksum: sha256:bf4fc801555d6776eedfe86cc12f4eb7390627a08e4a5f656d32a12c95a42245
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'miniOrange OTP Login, Verification and SMS Notifications: Authentication Bypass (CVE-2026-85984)'
 slug: 2026-09-miniorange-bypass
 description: The miniOrange OTP Login, Verification and SMS Notifications plugin for WordPress versions 5.5.5 and earlier is vulnerable to an unauthenticated authentication bypass via the mo_wp_login_intent parameter, allowing attackers to hijack administrator accounts when specific plugin options are enabled.
@@ -92,6 +102,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-85984
     cvss: 9.8
+    epss: 0.01076
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-85984

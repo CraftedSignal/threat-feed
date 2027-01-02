@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-08-android-patchday
 event_id: brief-2026-12-08-android-patchday
-revision: 3
+revision: 4
 activity_at: "2027-01-02T03:18:37Z"
 revision_history:
   - revision: 2
@@ -33,6 +33,16 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-55260
+  - revision: 4
+    at: "2027-01-02T04:33:27Z"
+    checksum: sha256:88fe952235728ccc53e7a3f7861cf6c08cca416837f4afcaa73e9991d306fe41
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Google Android: December 2026 security updates'
 slug: 2026-12-android-patchday
 description: The Canadian Centre for Cyber Security (CCCS) advises users and administrators to review and apply the December 2026 security updates for Android devices.
@@ -188,8 +198,10 @@ cves:
     epss: 0.00252
     kev_status: "false"
   - id: CVE-2026-58820
+    epss: 0.00074
     kev_status: "false"
   - id: CVE-2026-59062
+    epss: 0.00744
     kev_status: "false"
   - id: CVE-2026-59055
     kev_status: "false"

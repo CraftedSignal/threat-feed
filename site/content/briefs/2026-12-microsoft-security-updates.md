@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 220
+revision: 221
 activity_at: "2026-12-31T22:57:09Z"
 revision_history:
   - revision: 2
@@ -2971,6 +2971,16 @@ revision_history:
   - revision: 220
     at: "2027-01-01T21:31:56Z"
     checksum: sha256:52281f629e0df9a9bac0b22bae0f9af9fadfd76f467d1fbb9a87718fed46001a
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 221
+    at: "2027-01-02T04:33:27Z"
+    checksum: sha256:64c7b4a69a2aafb990e53db50456f2864d81595275035cc2e8420aba25fbee69
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
