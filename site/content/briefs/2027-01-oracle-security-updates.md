@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-oracle-security-updates
 event_id: brief-2027-01-oracle-security-updates
-revision: 19
-activity_at: "2027-01-02T11:11:27Z"
+revision: 20
+activity_at: "2027-01-02T11:51:55Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T03:18:37Z"
@@ -188,11 +188,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101647
+  - revision: 20
+    at: "2027-01-02T11:51:55Z"
+    checksum: sha256:844b8e755d7275764b92a0245751c021ba09365c7a0d6688fa025c364973d127
+    summary: added CVE-2026-101694
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101694
 title: Oracle Security Updates - January 2027
 slug: 2027-01-oracle-security-updates
 description: Roundup of Oracle security advisories published in January 2027.
 date: "2027-01-02T02:57:03Z"
-lastmod: "2027-01-02T11:07:57Z"
+lastmod: "2027-01-02T11:51:22Z"
 type: threat
 types:
   - threat
@@ -213,43 +225,47 @@ cve_verification:
   CVE-2026-87162:
     status: verified
     source: nvd
-    checked_at: 2027-01-02T08:27:20.322313743Z
+    checked_at: 2027-01-02T11:51:22.10844396Z
   CVE-2026-101645:
     status: verified
-    source: cve_program
-    checked_at: 2027-01-02T07:58:02.041043954Z
+    source: nvd
+    checked_at: 2027-01-02T11:51:19.460665791Z
   CVE-2026-101646:
     status: verified
-    source: cve_program
-    checked_at: 2027-01-02T09:34:10.119313149Z
+    source: nvd
+    checked_at: 2027-01-02T11:51:20.062258701Z
   CVE-2026-101647:
     status: verified
     source: nvd
-    checked_at: 2027-01-02T11:07:57.338184605Z
+    checked_at: 2027-01-02T11:51:20.285911858Z
   CVE-2026-101660:
     status: verified
     source: nvd
-    checked_at: 2027-01-02T07:58:02.26544237Z
+    checked_at: 2027-01-02T11:51:20.513383015Z
   CVE-2026-101661:
     status: verified
     source: nvd
-    checked_at: 2027-01-02T10:02:30.263098437Z
+    checked_at: 2027-01-02T11:51:20.751262021Z
   CVE-2026-101682:
     status: verified
-    source: cve_program
-    checked_at: 2027-01-02T07:58:07.747853907Z
+    source: nvd
+    checked_at: 2027-01-02T11:51:20.973776427Z
   CVE-2026-101683:
     status: verified
     source: nvd
-    checked_at: 2027-01-02T10:39:31.68855239Z
+    checked_at: 2027-01-02T11:51:21.197251304Z
+  CVE-2026-101694:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T11:51:21.42394911Z
   CVE-2026-127432:
     status: verified
-    source: cve_program
-    checked_at: 2027-01-02T07:58:13.792645685Z
+    source: nvd
+    checked_at: 2027-01-02T11:51:21.656498017Z
   CVE-2026-127580:
     status: verified
-    source: cve_program
-    checked_at: 2027-01-02T07:58:20.425140734Z
+    source: nvd
+    checked_at: 2027-01-02T11:51:21.880427043Z
 cves:
   - id: CVE-2026-127580
     product: Hospitality OPERA 5 Property Services (5.6.27.0 - 5.6.27.9, 5.6.28.0 - 5.6.28.3)
@@ -269,12 +285,16 @@ cves:
     epss: 0.00461
     kev_status: "false"
   - id: CVE-2026-101682
+    cvss: 7.8
+    epss: 0.00202
     kev_status: "false"
   - id: CVE-2026-87162
     cvss: 8.8
     epss: 0.00324
     kev_status: "false"
   - id: CVE-2026-101646
+    cvss: 7.2
+    epss: 0.0054
     kev_status: "false"
   - id: CVE-2026-101661
     cvss: 7.4
@@ -288,16 +308,13 @@ cves:
     cvss: 7.5
     epss: 0.00372
     kev_status: "false"
+  - id: CVE-2026-101694
+    cvss: 7.2
+    epss: 0.0054
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-101647
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-101694
 updates:
-  - at: "2027-01-02T08:27:20Z"
-    level: L2
-    summary: added CVE-2026-87162
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-87162
   - at: "2027-01-02T09:34:10Z"
     level: L2
     summary: added CVE-2026-101646
@@ -326,6 +343,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101647
+  - at: "2027-01-02T11:51:22Z"
+    level: L2
+    summary: added CVE-2026-101694
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101694
 ---
 
 ## Overview
