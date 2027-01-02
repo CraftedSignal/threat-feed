@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-mozilla-security-updates
 event_id: brief-2027-01-mozilla-security-updates
-revision: 6
-activity_at: "2027-01-02T03:18:37Z"
+revision: 7
+activity_at: "2027-01-02T03:23:11Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:43:30Z"
@@ -68,6 +68,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147035
+  - revision: 7
+    at: "2027-01-02T03:23:11Z"
+    checksum: sha256:d54cf6126e9bcd25352427ce127bd9d4d0fe5fc9218d06a857ae11945cf6e118
+    summary: added CVE-2026-147035
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147035
 title: Mozilla Security Updates - January 2027
@@ -191,7 +199,7 @@ updates:
 
 ## Overview
 
-This roundup covers 9 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.8. None are reported as actively exploited at the time of release. The issues affect Firefox.
+This roundup covers 10 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.8. None are reported as actively exploited at the time of release. The issues affect Firefox.
 
 ## Summary
 
@@ -206,6 +214,7 @@ This roundup covers 9 Mozilla security vulnerabilities. CVSS base scores range f
 | [CVE-2026-147133](#cve-2026-147133) | n/a | High | 8.1 | 0.58% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147133) (authoritative) |
 | [CVE-2026-147084](#cve-2026-147084) | n/a | High | 8.8 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147084) (authoritative) |
 | [CVE-2026-147136](#cve-2026-147136) | n/a | High | 8.1 | 0.55% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147136) (authoritative) |
+| [CVE-2026-147035](#cve-2026-147035) | n/a | High | 8.8 | 0.70% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147035) (authoritative) |
 
 
 ## Recommendation
@@ -272,3 +281,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147084
 Mozilla Firefox and Thunderbird contain a frame poisoning vulnerability in the Layout component due to an invalid pointer, which has been patched in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147136
+
+## CVE-2026-147035
+
+A use-after-free vulnerability exists in the Layout: Block and Inline component of Mozilla Firefox and Thunderbird, which could potentially lead to arbitrary code execution.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147035

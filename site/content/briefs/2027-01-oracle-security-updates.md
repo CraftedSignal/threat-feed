@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-oracle-security-updates
 event_id: brief-2027-01-oracle-security-updates
-revision: 2
-activity_at: "2027-01-02T03:18:37Z"
+revision: 3
+activity_at: "2027-01-02T03:23:11Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T03:18:37Z"
@@ -14,6 +14,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101645
+  - revision: 3
+    at: "2027-01-02T03:23:11Z"
+    checksum: sha256:fbf8baec876c90a49f3785353977140cf6205c49cc4c65e5b8e20f0dda45341d
+    summary: added CVE-2026-101645
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101645
 title: Oracle Security Updates - January 2027
@@ -68,13 +76,14 @@ updates:
 
 ## Overview
 
-This roundup covers 1 Oracle security vulnerabilities. None are reported as actively exploited at the time of release. The issues affect Hospitality OPERA 5 Property Services.
+This roundup covers 2 Oracle security vulnerabilities. None are reported as actively exploited at the time of release. The issues affect Hospitality OPERA 5 Property Services.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
 | [CVE-2026-127580](#cve-2026-127580) | Hospitality OPERA 5 Property Services (5.6.27.0 - 5.6.27.9, 5.6.28.0 - 5.6.28.3) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127580) (authoritative) |
+| [CVE-2026-101645](#cve-2026-101645) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101645) (authoritative) |
 
 
 ## Recommendation
@@ -89,3 +98,9 @@ Affected products:
 - Hospitality OPERA 5 Property Services (5.6.27.0 - 5.6.27.9, 5.6.28.0 - 5.6.28.3)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127580
+
+## CVE-2026-101645
+
+A vulnerability in the Oracle iSetup product of Oracle E-Business Suite (component: General Ledger Update Transform, Reports), specifically affecting versions 12.2.3 through 12.2.15, allows a low-privileged attacker with network access via HTTP to compromise the system and achieve a full takeover.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101645

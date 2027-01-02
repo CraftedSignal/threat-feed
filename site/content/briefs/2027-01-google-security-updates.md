@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 4
-activity_at: "2027-01-02T03:18:37Z"
+revision: 5
+activity_at: "2027-01-02T03:23:11Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -36,6 +36,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147975
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-6305
+  - revision: 5
+    at: "2027-01-02T03:23:11Z"
+    checksum: sha256:95747484b7c6371b62607b9602a1cdaeb6ef09732d454f89fe5df2a0eceb3056
+    summary: added CVE-2026-147975, CVE-2026-6305
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147975
       - https://nvd.nist.gov/vuln/detail/CVE-2026-6305
@@ -132,7 +141,7 @@ updates:
 
 ## Overview
 
-This roundup covers 4 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 5 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -142,6 +151,7 @@ This roundup covers 4 Google security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-141708](#cve-2026-141708) | n/a | High | 8.8 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141708) (authoritative) |
 | [CVE-2026-141840](#cve-2026-141840) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141840) (authoritative) |
 | [CVE-2026-147975](#cve-2026-147975) | n/a | High | 7.5 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147975) (authoritative) |
+| [CVE-2026-6305](#cve-2026-6305) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-6305) (authoritative) |
 
 
 ## Recommendation
@@ -174,3 +184,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141840
 A type confusion vulnerability exists in the Extensions component of Google Chrome prior to version 159.0.8154.58, which allows a remote attacker who has already compromised the renderer process to execute arbitrary code within the sandbox via a crafted HTML page.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147975
+
+## CVE-2026-6305
+
+A heap buffer overflow vulnerability exists in the PDFium component of Google Chrome prior to version 147.0.7727.101, allowing a remote attacker to execute arbitrary code within the sandbox context via a crafted PDF file.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-6305
