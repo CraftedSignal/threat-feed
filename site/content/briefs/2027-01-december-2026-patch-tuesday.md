@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-02-december-2026-patch-tuesday
 event_id: brief-2027-01-02-december-2026-patch-tuesday
-revision: 3
-activity_at: "2027-01-02T06:01:25Z"
+revision: 4
+activity_at: "2027-01-02T08:37:48Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T06:01:25Z"
@@ -25,11 +25,26 @@ revision_history:
       - priority_score
       - priority_signals
     maintenance: true
+  - revision: 4
+    at: "2027-01-02T08:37:48Z"
+    checksum: sha256:684e66e91967e37a9e385b1533df94d9222dec5d74d6c7af08c3e8128dd723e4
+    summary: added coverage for Windows +33 products
+    changed_fields:
+      - action_plan
+      - affected_products
+      - cpes
+      - cves
+      - lastmod
+      - priority_signals
+      - tags
+      - updates
+    source_urls:
+      - https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/
 title: 'Microsoft Security Updates: December 2026 Patch Tuesday Analysis'
 slug: 2027-01-december-2026-patch-tuesday
 description: Microsoft's December 2026 security updates address 1,314 vulnerabilities, including 105 critical issues and four zero-days, with active exploitation confirmed for Azure API Management (CVE-2026-139934) and Microsoft Exchange Server (CVE-2026-145693).
 date: "2027-01-02T04:56:46Z"
-lastmod: "2027-01-02T06:00:34Z"
+lastmod: "2027-01-02T08:36:57Z"
 type: threat
 types:
   - threat
@@ -50,6 +65,26 @@ qa_status:
   verdict: pass
   validation_status: Checked against CrowdStrike blog post and primary CVE data.
 cpes:
+  - cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_10:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_11:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_12:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_13:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_14:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_15:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_16:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_17:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_18:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_19:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_10:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_11:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_12:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_13:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_14:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_15:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_1:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_2:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_3:*:*:*:*:*:*
+  - cpe:2.3:a:microsoft:exchange_server_subscription_edition:*:*:*:*:*:*:*:*
   - cpe:2.3:o:microsoft:windows_10_1607:*:*:*:*:*:*:x64:*
   - cpe:2.3:o:microsoft:windows_10_1607:*:*:*:*:*:*:x86:*
   - cpe:2.3:o:microsoft:windows_10_1809:*:*:*:*:*:*:x64:*
@@ -78,6 +113,9 @@ tags:
   - zero-day
   - remote-code-execution
   - elevation-of-privilege
+  - vulnerability
+  - active-exploitation
+  - microsoft
 vendors:
   - Microsoft
 products:
@@ -95,26 +133,44 @@ products:
   - SharePoint
   - Visio
   - Windows
+  - Windows 10 Version 1607
   - Windows 10 Version 1607 (10.0.14393.0-< 10.0.14393.9782)
+  - Windows 10 Version 1809
   - Windows 10 Version 1809 (10.0.17763.0-< 10.0.17763.9623)
+  - Windows 10 Version 21H2
   - Windows 10 Version 21H2 (10.0.19044.0-< 10.0.19044.7940)
+  - Windows 10 Version 22H2
   - Windows 10 Version 22H2 (10.0.19045.0-< 10.0.19045.7940)
+  - Windows 11 Version 24H2
   - Windows 11 Version 24H2 (10.0.26100.0-< 10.0.26100.10248)
+  - Windows 11 Version 25H2
   - Windows 11 Version 25H2 (10.0.26200.0-< 10.0.26200.10248)
+  - Windows 11 version 26H1
   - Windows 11 version 26H1 (10.0.28000.0-< 10.0.28000.3779)
+  - Windows 11 Version 26H2
   - Windows 11 Version 26H2 (10.0.26300.0-< 10.0.26300.10248)
   - Windows Defender
   - Windows Hyper-V
   - Windows Narrator
   - Windows OLE
+  - Windows Server 2016
   - Windows Server 2016 (10.0.14393.0-< 10.0.14393.9782)
+  - Windows Server 2016 (Server Core installation)
   - Windows Server 2016 (Server Core installation) (10.0.14393.0-< 10.0.14393.9782)
+  - Windows Server 2019
   - Windows Server 2019 (10.0.17763.0-< 10.0.17763.9623)
+  - Windows Server 2019 (Server Core installation)
   - Windows Server 2019 (Server Core installation) (10.0.17763.0-< 10.0.17763.9623)
+  - Windows Server 2022
   - Windows Server 2022 (10.0.20348.0-< 10.0.20348.6016)
+  - Windows Server 2025
   - Windows Server 2025 (10.0.26100.0-< 10.0.26100.34029)
+  - Windows Server 2025 (Server Core installation)
   - Windows Server 2025 (Server Core installation) (10.0.26100.0-< 10.0.26100.34029)
   - Windows Text Shaping
+product_versions:
+  - product: Windows 10 Version 1607
+    range: '>= 10.0.14393.0, < 10.0.14393.9782'
 affected_os:
   - Windows
 mitre_ttps:
@@ -150,32 +206,24 @@ cves:
     epss: 0.00395
     kev_status: "false"
   - id: CVE-2026-122804
-    epss: 0.00543
-    kev_status: "false"
+    kev_status: unknown
   - id: CVE-2026-132566
-    epss: 0.02973
-    kev_status: "false"
+    kev_status: unknown
   - id: CVE-2026-139934
-    epss: 0.11676
     kev: true
     kev_status: "true"
   - id: CVE-2026-141671
-    epss: 0.0093
-    kev_status: "false"
+    kev_status: unknown
   - id: CVE-2026-142748
-    epss: 0.9984
     kev: true
     kev_status: "true"
   - id: CVE-2026-144371
-    epss: 0.01462
-    kev_status: "false"
+    kev_status: unknown
   - id: CVE-2026-145693
-    epss: 0.37377
     kev: true
     kev_status: "true"
   - id: CVE-2026-20961
-    epss: 0.01041
-    kev_status: "false"
+    kev_status: unknown
 references:
   - https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/
   - https://cveawg.mitre.org/api/cve/CVE-2026-116709
@@ -187,6 +235,7 @@ action_plan:
     - SOC
     - IT Operations
     - Detection Engineering
+    - CTI
   immediate_actions:
     - action: Apply emergency mitigations or manual mitigation tools for Exchange Server zero-day CVE-2026-145693.
       owner: IT Operations
@@ -196,11 +245,23 @@ action_plan:
       owner: IT Operations
       due: 24h
       evidence: Microsoft remediated the underlying platform issue on November 19, 2026, but the remediation does not invalidate credentials that may have been exposed prior to the fix.
+    - action: Rotate all credentials and secrets stored in or referenced by Azure API Management instances.
+      owner: IT Operations
+      due: 24h
+      evidence: Microsoft confirms CVE-2026-139934 is actively exploited and requires secret rotation.
+    - action: Apply emergency mitigations or manual tools via the Exchange on-premises Mitigation Tool for Microsoft Exchange Server.
+      owner: IT Operations
+      due: 24h
+      evidence: CVE-2026-145693 is actively exploited in the wild.
   enrichment_needed:
     - item: Detailed telemetry for InvalidHardMatch synchronization errors following Entra Connect patches.
       owner: SOC
       reason: Verify proper resolution of hard-matching logic abuse attempts.
       evidence: Administrators may observe InvalidHardMatch synchronization errors after patching.
+    - item: Detailed telemetry signatures for non-zero-day vulnerabilities in the December 2026 batch
+      owner: CTI
+      reason: To refine internal detection rules as public exploit POCs emerge.
+      evidence: 1,314 CVEs published in the December 2026 Patch Tuesday release.
   hunt_leads:
     - lead: Hunt for anomalous external HTTP/3 or QUIC traffic, abnormal Outlook web sessions originating from external mail drops, and unauthorized modification of synchronized Entra accounts.
       technique_id: T1190
@@ -218,8 +279,14 @@ action_plan:
       owner: IT Operations
       addresses: December 2026 Patch Tuesday CVEs
       evidence: Microsoft addressed 1,314 vulnerabilities in its December 2026 security update release.
+    - priority: immediate
+      action: Apply December 2026 security updates across all supported Windows, Exchange, Hyper-V, and Office environments.
+      owner: IT Operations
+      addresses: CVE-2026-116709, CVE-2026-116711, CVE-2026-116713, CVE-2026-139934, CVE-2026-145693, and related December 2026 vulnerabilities
+      evidence: CrowdStrike December 2026 Patch Tuesday analysis.
   gaps:
     - Missing downloadable patch details for server-side managed cloud services such as Azure API Management.
+    - Comprehensive endpoint telemetry coverage for lower-severity vulnerabilities.
 updates:
   - at: "2027-01-02T06:00:34Z"
     level: L3
@@ -228,6 +295,13 @@ updates:
       - cisa-kev
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - at: "2027-01-02T08:36:57Z"
+    level: L1
+    summary: added coverage for Windows +33 products
+    sources:
+      - crowdstrike
+    source_urls:
+      - https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/
 ---
 
 ## Overview

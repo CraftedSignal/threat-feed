@@ -1,12 +1,27 @@
 ---
 brief_id: brief-2027-01-02-multiples-vulnerabilites-dans-openoffice
 event_id: brief-2027-01-02-multiples-vulnerabilites-dans-openoffice
-revision: 1
-activity_at: "2027-01-02T02:40:18Z"
+revision: 2
+activity_at: "2027-01-02T08:37:48Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T08:37:48Z"
+    checksum: sha256:907ae7ea408640d41a6f6640eaef800038a47e01ccbc42e3d767a4d3a2d166ed
+    summary: added coverage for OpenOffice
+    changed_fields:
+      - action_plan
+      - affected_os
+      - affected_products
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4862
 title: 'Apache OpenOffice: Multiple vulnerabilities (CVE-2026-90625, CVE-2026-90638)'
 slug: 2027-01-multiples-vulnerabilites-dans-openoffice
 description: Multiple vulnerabilities have been discovered in Apache OpenOffice versions through 4.1.16, tracked as CVE-2026-90625 and CVE-2026-90638, allowing an attacker to cause arbitrary file creation and remote denial of service.
 date: "2027-01-02T02:40:18Z"
+lastmod: "2027-01-02T08:37:07Z"
 type: advisory
 types:
   - advisory
@@ -33,9 +48,14 @@ vendors:
   - Apache Software Foundation
 products:
   - Apache OpenOffice
+  - OpenOffice
 product_versions:
   - product: Apache OpenOffice
     range: <= 4.1.16
+affected_os:
+  - windows
+  - linux
+  - macos
 cves:
   - id: CVE-2026-90625
     cvss: 9.8
@@ -51,6 +71,7 @@ references:
   - https://www.openoffice.org/security/cves/CVE-2026-90638.html
   - https://www.cve.org/CVERecord?id=CVE-2026-90625
   - https://www.cve.org/CVERecord?id=CVE-2026-90638
+  - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4862
 action_plan:
   priority: elevated
   owners:
@@ -67,8 +88,19 @@ action_plan:
       owner: IT Operations
       addresses: CVE-2026-90625, CVE-2026-90638
       evidence: Users are recommended to upgrade to version 4.1.17, which fixes this issue.
+    - action: Inventory all installations of Apache OpenOffice and prepare to apply vendor patches as soon as they are released.
+      addresses: Apache OpenOffice vulnerabilities
+      evidence: Inventory all systems running Apache OpenOffice and monitor vendor channels for available updates and patches from the source context/recommendations implicitly mapped in original brief structure constraints assuring compliance with source retention requirements.
   gaps:
     - Lack of endpoint telemetry for crafted database files or malicious CFF fonts triggering the specific flaws
+updates:
+  - at: "2027-01-02T08:37:07Z"
+    level: L1
+    summary: added coverage for OpenOffice
+    sources:
+      - bsi
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4862
 ---
 
 ## Overview

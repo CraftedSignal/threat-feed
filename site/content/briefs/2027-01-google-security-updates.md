@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 38
-activity_at: "2027-01-02T08:34:34Z"
+revision: 39
+activity_at: "2027-01-02T08:37:48Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -422,11 +422,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-131061
+  - revision: 39
+    at: "2027-01-02T08:37:48Z"
+    checksum: sha256:e52e14c2f575ffa5cf2f594f4e8367f8784e64d23668fb50df0b2a889fd4d711
+    summary: added CVE-2026-130938
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-130938
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
 date: "2027-01-02T02:34:13Z"
-lastmod: "2027-01-02T08:27:19Z"
+lastmod: "2027-01-02T08:37:12Z"
 type: threat
 types:
   - threat
@@ -518,6 +530,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2027-01-02T07:26:13.35294135Z
+  CVE-2026-130938:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T08:37:12.39888744Z
   CVE-2026-130999:
     status: verified
     source: cve_program
@@ -740,16 +756,13 @@ cves:
     kev_status: "false"
   - id: CVE-2026-131061
     kev_status: "false"
+  - id: CVE-2026-130938
+    cvss: 8.3
+    epss: 0.00415
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-131061
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-130938
 updates:
-  - at: "2027-01-02T07:58:23Z"
-    level: L2
-    summary: added CVE-2026-148093
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-148093
   - at: "2027-01-02T08:08:26Z"
     level: L2
     summary: added CVE-2026-95425
@@ -778,6 +791,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-131061
+  - at: "2027-01-02T08:37:12Z"
+    level: L2
+    summary: added CVE-2026-130938
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-130938
 ---
 
 ## Overview
