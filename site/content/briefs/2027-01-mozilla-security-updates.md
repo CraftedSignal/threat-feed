@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-mozilla-security-updates
 event_id: brief-2027-01-mozilla-security-updates
-revision: 10
-activity_at: "2027-01-02T06:22:13Z"
+revision: 11
+activity_at: "2027-01-02T06:26:34Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:43:30Z"
@@ -108,6 +108,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147139
+  - revision: 11
+    at: "2027-01-02T06:26:34Z"
+    checksum: sha256:8b47f87cc581f655193553aaad63926f5fd4b8428d00bd469b3f894169b0e32e
+    summary: added CVE-2026-147139
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147139
 title: Mozilla Security Updates - January 2027
@@ -261,7 +269,7 @@ updates:
 
 ## Overview
 
-This roundup covers 11 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.8. None are reported as actively exploited at the time of release. The issues affect Firefox.
+This roundup covers 12 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.8. None are reported as actively exploited at the time of release. The issues affect Firefox.
 
 ## Summary
 
@@ -278,6 +286,7 @@ This roundup covers 11 Mozilla security vulnerabilities. CVSS base scores range 
 | [CVE-2026-147136](#cve-2026-147136) | n/a | High | 8.1 | 0.55% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147136) (authoritative) |
 | [CVE-2026-147035](#cve-2026-147035) | n/a | High | 8.8 | 0.70% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147035) (authoritative) |
 | [CVE-2026-124951](#cve-2026-124951) | n/a | High | 8.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124951) (authoritative) |
+| [CVE-2026-147139](#cve-2026-147139) | n/a | High | 8.8 | 0.53% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147139) (authoritative) |
 
 
 ## Recommendation
@@ -356,3 +365,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147035
 A privilege escalation vulnerability exists in the Nimbus Desktop Client component affecting Mozilla Firefox and Thunderbird. The vulnerability allows attackers to elevate privileges and was addressed in Firefox 160, Firefox ESR 153.7, Thunderbird 160, and Thunderbird 153.7.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124951
+
+## CVE-2026-147139
+
+A privilege escalation vulnerability exists in the Machine Learning: General component of Mozilla Firefox ESR and Thunderbird prior to version 153.9, which could allow an attacker to elevate privileges.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147139
