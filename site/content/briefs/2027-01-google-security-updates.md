@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 20
-activity_at: "2027-01-02T06:56:13Z"
+revision: 21
+activity_at: "2027-01-02T07:02:12Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -217,6 +217,18 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-56916
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-56926
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58722
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58796
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-95405
+  - revision: 21
+    at: "2027-01-02T07:02:12Z"
+    checksum: sha256:9834658daa59ad339a0c477c9c94a1356a041c314a5d71aada38dcbba1145fbe
+    summary: added CVE-2026-56916 +4
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-56916
       - https://nvd.nist.gov/vuln/detail/CVE-2026-56926
@@ -447,7 +459,7 @@ updates:
 
 ## Overview
 
-This roundup covers 24 Google security vulnerabilities. CVSS base scores range from 7.3 to 9.6. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 25 Google security vulnerabilities. CVSS base scores range from 7.3 to 9.6. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -477,6 +489,7 @@ This roundup covers 24 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-58722](#cve-2026-58722) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58722) (authoritative) |
 | [CVE-2026-56926](#cve-2026-56926) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-56926) (authoritative) |
 | [CVE-2026-95405](#cve-2026-95405) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-95405) (authoritative) |
+| [CVE-2026-58796](#cve-2026-58796) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58796) (authoritative) |
 
 
 ## Recommendation
@@ -629,3 +642,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-56926
 A vulnerability in the acquireMemory function of bt_bqr_offload.cc allows local attackers to achieve privilege escalation via an out-of-bounds write caused by a buffer size underflow.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-95405
+
+## CVE-2026-58796
+
+A vulnerability in AndroidManifest.xml allows local attackers to trigger unauthorized firmware updates via exported broadcast receivers due to a missing permission check, leading to local escalation of privilege.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58796
