@@ -1,13 +1,27 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 1
-activity_at: "2027-01-02T02:34:13Z"
+revision: 2
+activity_at: "2027-01-02T02:51:16Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T02:51:16Z"
+    checksum: sha256:59bedb35f2e2850333d6cd3626455e2dacfd3c52ce3e02b6e87a4cf79db03f8e
+    summary: added CVE-2026-141708
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141708
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
 date: "2027-01-02T02:34:13Z"
-lastmod: "2027-01-02T02:34:13Z"
+lastmod: "2027-01-02T02:50:45Z"
 type: threat
 types:
   - threat
@@ -15,16 +29,33 @@ severities:
   - high
 exploitation_evidence:
   status: unknown
+cpes:
+  - cpe:2.3:a:google:chrome:*:*:*:*:*:*:*:*
 tags:
   - roundup
 vendors:
   - Google
+cve_verification:
+  CVE-2026-141708:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T02:50:45.421512718Z
+  CVE-2026-148060:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T02:50:45.765240143Z
 cves:
   - id: CVE-2026-148060
     product: Chrome (< 159.0.8154.58)
-    kev_status: unknown
+    cvss: 8.8
+    epss: 0.00747
+    kev_status: "false"
+  - id: CVE-2026-141708
+    cvss: 8.8
+    epss: 0.00734
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-148060
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-141708
 updates:
   - at: "2027-01-02T02:34:13Z"
     level: L1
@@ -33,6 +64,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-148060
+  - at: "2027-01-02T02:50:45Z"
+    level: L2
+    summary: added CVE-2026-141708
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141708
 ---
 
 ## Overview
