@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-29-ansible-galaxy-hack
 event_id: brief-2026-12-29-ansible-galaxy-hack
-revision: 2
+revision: 3
 activity_at: "2027-01-02T16:10:25Z"
 revision_history:
   - revision: 2
@@ -19,6 +19,16 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-146619
+  - revision: 3
+    at: "2027-01-02T18:44:04Z"
+    checksum: sha256:85e22f866fd283f2a12b5573226d9e5183a76c41d9b6076540f95f058642a87e
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Red Hat Ansible Galaxy: Zero-Day exploitation and credential exposure'
 slug: 2026-12-ansible-galaxy-hack
 description: Red Hat is investigating a security incident involving a zero-day vulnerability in Ansible Galaxy that allowed arbitrary code execution and the exposure of administrative and third-party credentials in public logs.
@@ -71,6 +81,7 @@ mitre_ttps:
     confidence_band: high
 cves:
   - id: CVE-2026-146619
+    epss: 0.01514
     kev_status: "false"
 references:
   - https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/

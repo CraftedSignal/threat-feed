@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2027-01-02-sglang-server-info-credential-disclosure-ghsa-r8xv-p3w3-58q4
 event_id: brief-2027-01-02-sglang-server-info-credential-disclosure-ghsa-r8xv-p3w3-58q4
-revision: 1
+revision: 2
 activity_at: "2027-01-02T16:05:16Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T18:44:04Z"
+    checksum: sha256:c01a6afd045c16a347fa88faf93c0cf74975604187d9ab7cedbbe64d1250aa60
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'SGLang: Information disclosure of configured API keys in server info endpoints (CVE-2026-15977)'
 slug: 2027-01-sglang-server-info-credential-disclosure-ghsa-r8xv-p3w3-58q4
 description: SGLang before version 1.0.0 contains an information disclosure vulnerability in the /server_info and /get_server_info endpoints that returns sensitive configuration values, including API keys and SSL key-file passwords.
@@ -37,7 +48,8 @@ product_versions:
     range: '>= 0.5.8, < 1.0.0'
 cves:
   - id: CVE-2026-105245
-    kev_status: unknown
+    epss: 0.00204
+    kev_status: "false"
   - id: CVE-2026-15977
     kev_status: "false"
 references:

@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2027-01-02-apache-activemq-multiple-vulnerabilities
 event_id: brief-2027-01-02-apache-activemq-multiple-vulnerabilities
-revision: 1
+revision: 2
 activity_at: "2027-01-02T17:07:12Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T18:44:04Z"
+    checksum: sha256:0b9c098ee3d92b5530e27670458de07264f3811509e1edd60b7fc034f760329b
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Apache ActiveMQ: Multiple Vulnerabilities (CVE-2026-111821, CVE-2026-142467, CVE-2026-147401, CVE-2026-148904, CVE-2026-148953, CVE-2026-148989, CVE-2026-149112, CVE-2026-149118, CVE-2026-149146, CVE-2026-151796, CVE-2026-151800, CVE-2026-151882, CVE-2026-153094, CVE-2026-154290, CVE-2026-154292, CVE-2026-154346, CVE-2026-155805, CVE-2026-158212)'
 slug: 2027-01-apache-activemq-multiple-vulnerabilities
 description: Seventeen vulnerabilities affecting Apache ActiveMQ Classic and related subprojects involve remote code execution, deserialization allowlist bypasses, authentication and authorization flaws, and denial-of-service vectors.
@@ -65,22 +76,29 @@ cves:
   - id: CVE-2026-111821
     kev_status: "false"
   - id: CVE-2026-142467
+    epss: 0.00693
     kev_status: "false"
   - id: CVE-2026-147401
+    epss: 0.00717
     kev_status: "false"
   - id: CVE-2026-148904
     kev_status: "false"
   - id: CVE-2026-148953
     kev_status: "false"
   - id: CVE-2026-148989
+    epss: 0.00536
     kev_status: "false"
   - id: CVE-2026-149112
+    epss: 0.00708
     kev_status: "false"
   - id: CVE-2026-149118
+    epss: 0.29311
     kev_status: "false"
   - id: CVE-2026-149146
+    epss: 0.00522
     kev_status: "false"
   - id: CVE-2026-151796
+    epss: 0.00757
     kev_status: "false"
   - id: CVE-2026-151800
     kev_status: "false"
@@ -89,8 +107,10 @@ cves:
   - id: CVE-2026-153094
     kev_status: "false"
   - id: CVE-2026-154290
+    epss: 0.00754
     kev_status: "false"
   - id: CVE-2026-154292
+    epss: 0.00428
     kev_status: "false"
   - id: CVE-2026-154346
     kev_status: "false"

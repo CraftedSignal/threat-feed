@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2027-01-02-vmware-security-advisory-av26-1279
 event_id: brief-2027-01-02-vmware-security-advisory-av26-1279
-revision: 1
+revision: 2
 activity_at: "2027-01-02T18:03:58Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T18:44:04Z"
+    checksum: sha256:24ed5948a4282dd6a095fc108142a3ba50717803accf874a6155eca92d7f1b8e
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'VMware: Multiple vulnerabilities in ESX, vSphere Foundation, Cloud Foundation, Workstation, Fusion, and Remote Console (CVE-2026-149556, CVE-2026-149557, CVE-2026-149558, CVE-2026-149559, CVE-2026-149560, CVE-2026-149561, CVE-2026-149562, CVE-2026-149563, CVE-2026-149564, CVE-2026-149565, CVE-2026-149566, CVE-2026-149567, CVE-2026-149568)'
 slug: 2027-01-vmware-security-advisory-av26-1279
 description: Multiple vulnerabilities affecting VMware products including ESX, vSphere Foundation, Cloud Foundation, Workstation, Fusion, and Remote Console have been addressed by Broadcom, with CVE-2026-149566 added to the CISA Known Exploited Vulnerabilities Catalog.
@@ -71,11 +82,13 @@ cves:
   - id: CVE-2026-149565
     kev_status: "false"
   - id: CVE-2026-149566
+    epss: 0.04528
     kev: true
     kev_status: "true"
   - id: CVE-2026-149567
     kev_status: "false"
   - id: CVE-2026-149568
+    epss: 0.01162
     kev_status: "false"
 references:
   - https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279
