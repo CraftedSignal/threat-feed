@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-05-04-moveit-auth-bypass
 event_id: brief-2026-05-04-moveit-auth-bypass
-revision: 3
+revision: 4
 activity_at: "2026-12-23T22:39:27Z"
 revision_history:
   - revision: 2
@@ -25,6 +25,16 @@ revision_history:
   - revision: 3
     at: "2026-12-23T22:43:35Z"
     checksum: sha256:cdf92728aacebf501995b139008bfc90ce2e86b79c8df703aa8adf16f1384595
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 4
+    at: "2027-01-02T13:52:03Z"
+    checksum: sha256:b735e43cd08c484ce13341e66d66f80a042f39c4647e96ed3fdb055d269dafb5
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -138,7 +148,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-6973
     cvss: 7.2
-    epss: 0.34963
+    epss: 0.36485
     kev: true
     kev_status: "true"
   - id: CVE-2026-0300

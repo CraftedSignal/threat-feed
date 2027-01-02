@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-12-31-meteor-vulnerabilities
 event_id: brief-2026-12-31-meteor-vulnerabilities
-revision: 1
+revision: 2
 activity_at: "2026-12-31T18:13:10Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T13:52:03Z"
+    checksum: sha256:2665bd37e24847b193813ff8dc3620b1758c674000322a9aed31ee23bca94041
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Multiple Vulnerabilities in Meteor
 slug: 2026-12-meteor-vulnerabilities
 description: Meteor contains prototype pollution and NoSQL injection vulnerabilities, potentially allowing account takeover by unauthenticated attackers.
@@ -27,6 +38,7 @@ products:
   - meteor
 cves:
   - id: CVE-2026-162163
+    epss: 0.01212
     kev_status: "false"
   - id: CVE-2026-162164
     cvss: 9.1

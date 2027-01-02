@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-08-papercut-vulnerabilities
 event_id: brief-2026-08-papercut-vulnerabilities
-revision: 3
+revision: 4
 activity_at: "2026-11-19T18:13:06Z"
 revision_history:
   - revision: 2
@@ -23,6 +23,16 @@ revision_history:
   - revision: 3
     at: "2026-12-27T00:02:03Z"
     checksum: sha256:96d35cc6faa8edf9a6952cf35248531079243a0ba703eafe0a8b7815c600c6d4
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 4
+    at: "2027-01-02T13:52:03Z"
+    checksum: sha256:ccdfad66715144f2067f4c9586eead0c8808245be5998235fd28cab803282616
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -81,12 +91,12 @@ mitre_ttps:
 cves:
   - id: CVE-2026-82078
     cvss: 9.1
-    epss: 0.61019
+    epss: 0.6317
     kev: true
     kev_status: "true"
   - id: CVE-2026-81578
     cvss: 9.8
-    epss: 0.84289
+    epss: 0.85411
     kev: true
     kev_status: "true"
 references:
