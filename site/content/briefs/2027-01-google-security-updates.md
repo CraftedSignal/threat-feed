@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 80
-activity_at: "2027-01-02T13:01:42Z"
+revision: 81
+activity_at: "2027-01-02T13:04:37Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -858,6 +858,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-130948
+  - revision: 81
+    at: "2027-01-02T13:04:37Z"
+    checksum: sha256:b9c5e73f53cb1648a7e0acb21d818a4d8646eff8dc76ab4b5d188712abcef14a
+    summary: added CVE-2026-130948
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-130948
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
@@ -1418,7 +1426,7 @@ updates:
 
 ## Overview
 
-This roundup covers 65 Google security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 66 Google security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -1489,6 +1497,7 @@ This roundup covers 65 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-130945](#cve-2026-130945) | n/a | High | 8.3 | 0.47% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130945) (authoritative) |
 | [CVE-2026-131101](#cve-2026-131101) | n/a | High | 8.8 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-131101) (authoritative) |
 | [CVE-2026-141841](#cve-2026-141841) | n/a | Critical | 9.6 | 0.48% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141841) (authoritative) |
+| [CVE-2026-130948](#cve-2026-130948) | n/a | High | 8.3 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130948) (authoritative) |
 
 
 ## Recommendation
@@ -1887,3 +1896,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-131101
 An out-of-bounds write vulnerability exists in the ANGLE component of Google Chrome on Android prior to version 159.0.8154.58. A remote attacker can exploit this flaw via a crafted HTML page to potentially execute arbitrary code outside the browser sandbox.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141841
+
+## CVE-2026-130948
+
+Google Chrome prior to version 158.0.8127.36 contains a use-after-free vulnerability in the Omnibox component, allowing a remote attacker who has compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130948
