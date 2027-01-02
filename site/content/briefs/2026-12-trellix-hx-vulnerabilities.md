@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-12-22-trellix-hx-vulnerabilities
 event_id: brief-2026-12-22-trellix-hx-vulnerabilities
-revision: 5
-activity_at: "2026-12-31T12:46:28Z"
+revision: 6
+activity_at: "2027-01-02T07:27:17Z"
 revision_history:
   - revision: 2
     at: "2026-12-23T07:02:32Z"
@@ -56,11 +56,29 @@ revision_history:
       - priority_score
       - priority_signals
     maintenance: true
+  - revision: 6
+    at: "2027-01-02T07:27:17Z"
+    checksum: sha256:b13a9f3dfc0a5db6f2d85916c3b35794b5fc299432274dbe1e814dd70d542a56
+    summary: new product
+    changed_fields:
+      - affected_products
+      - cpes
+      - cve_verification
+      - cves
+      - exploitation_evidence
+      - lastmod
+      - priority
+      - priority_score
+      - priority_signals
+      - references
+      - updates
+    source_urls:
+      - https://pwn.watch/i/trellix-hx-zero-day-cves-2026-13403-107105-107101
 title: 'Trellix HX Console: Multiple Critical Vulnerabilities'
 slug: 2026-12-trellix-hx-vulnerabilities
 description: Trellix HX Console versions 10.0.5 and all prior versions are affected by three critical, remotely exploitable vulnerabilities.
 date: "2026-12-22T16:23:06Z"
-lastmod: "2026-12-31T12:45:29Z"
+lastmod: "2027-01-02T07:26:08Z"
 type: threat
 types:
   - threat
@@ -69,8 +87,8 @@ severities:
 exploited: true
 exploitation_evidence:
   status: confirmed_active
-  source_url: https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/
-  observed_at: "2026-12-05T00:00:00Z"
+  source_url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  observed_at: "2026-12-22T16:23:06Z"
   confidence: high
 source_assessment:
   reliability: A
@@ -82,9 +100,11 @@ qa_status:
   validation_status: Information sourced directly from CCSS and Trellix.
 cpes:
   - cpe:2.3:a:trellix:hx_console:*:*:*:*:*:*:*:*
+  - cpe:2.3:o:trellix:endpoint_security_hx_server:*:*:*:*:*:*:*:*
 vendors:
   - Trellix
 products:
+  - HX-DMZ appliances
   - Trellix HX Console
   - Trellix HX Primary
   - Trellix HX-DMZ
@@ -99,25 +119,28 @@ cve_verification:
   CVE-2026-13403:
     status: verified
     source: nvd
-    checked_at: 2026-12-24T12:18:13.288764038Z
+    checked_at: 2027-01-02T07:26:08.859187128Z
   CVE-2026-107101:
     status: verified
     source: nvd
-    checked_at: 2026-12-24T12:18:12.374162442Z
+    checked_at: 2027-01-02T07:26:07.999391701Z
   CVE-2026-107105:
     status: verified
     source: nvd
-    checked_at: 2026-12-24T12:18:13.039377902Z
+    checked_at: 2027-01-02T07:26:08.564031843Z
 cves:
   - id: CVE-2026-107101
-    epss: 0.00699
+    cvss: 10
+    epss: 0.01346
     kev: true
     kev_status: "true"
   - id: CVE-2026-107105
-    epss: 0.00702
+    cvss: 9.1
+    epss: 0.01399
     kev: true
     kev_status: "true"
   - id: CVE-2026-13403
+    cvss: 9.8
     epss: 0.03171
     kev: true
     kev_status: "true"
@@ -136,6 +159,7 @@ references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-13403
   - https://nvd.nist.gov/vuln/detail/CVE-2026-107105
   - https://nvd.nist.gov/vuln/detail/CVE-2026-107101
+  - https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
 action_plan:
   priority: immediate_escalation
   owners:
@@ -175,6 +199,13 @@ updates:
       - cisa-kev
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - at: "2027-01-02T07:26:08Z"
+    level: L1
+    summary: new product
+    sources:
+      - pwn-watch
+    source_urls:
+      - https://pwn.watch/i/trellix-hx-zero-day-cves-2026-13403-107105-107101
 ---
 
 ## Overview

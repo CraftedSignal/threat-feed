@@ -1,12 +1,28 @@
 ---
 brief_id: brief-2026-11-25-adobe-aem-advisory
 event_id: brief-2026-11-25-adobe-aem-advisory
-revision: 1
-activity_at: "2026-11-25T23:21:37Z"
+revision: 2
+activity_at: "2027-01-02T07:27:17Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T07:27:17Z"
+    checksum: sha256:c6b16ef7605df58adaaf60c04d85fb7cf949bee132aeb0237be77fda43a540ce
+    summary: added CVE-2026-119579 +5
+    changed_fields:
+      - affected_products
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-119579
 title: Adobe Experience Manager vulnerabilities (APSB26-104)
 slug: 2026-11-adobe-aem-advisory
 description: Adobe has released a security advisory addressing multiple vulnerabilities affecting Adobe Experience Manager (AEM) Cloud Service, 6.5, and 6.5 LTS, requiring immediate administrator review and patching.
 date: "2026-11-25T23:21:37Z"
+lastmod: "2027-01-02T07:26:15Z"
 type: advisory
 types:
   - advisory
@@ -22,18 +38,76 @@ source_assessment:
 qa_status:
   verdict: pass
   validation_status: Manual verification against internal asset inventory required.
+cpes:
+  - cpe:2.3:a:adobe:experience_manager:*:*:*:*:-:*:*:*
+  - cpe:2.3:a:adobe:experience_manager:*:*:*:*:aem_cloud_service:*:*:*
+  - cpe:2.3:a:adobe:experience_manager:6.5:*:*:*:lts:*:*:*
+  - cpe:2.3:a:adobe:experience_manager:6.5:-:*:*:lts:*:*:*
+  - cpe:2.3:a:adobe:experience_manager:6.5:sp1:*:*:lts:*:*:*
+  - cpe:2.3:a:adobe:experience_manager:6.5:sp2:*:*:lts:*:*:*
+  - cpe:2.3:a:adobe:experience_manager:6.5:sp3:*:*:lts:*:*:*
 vendors:
   - Adobe
 products:
   - Adobe Experience Manager (AEM) 6.5 (<= Service Pack 26 / 25 / 24 - Cumulative Hotfix for GRANITE-76751)
   - Adobe Experience Manager (AEM) 6.5 LTS (<= Service Pack 3 / 2 / 1 - Cumulative Hotfix for GRANITE-76751)
   - Adobe Experience Manager (AEM) Cloud Service
+  - Experience Manager
 product_versions:
   - product: Adobe Experience Manager (AEM) Cloud Service
     range: <= 2026.11.29643
+cve_verification:
+  CVE-2026-119579:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T07:26:14.473777473Z
+  CVE-2026-121357:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T07:26:14.701939019Z
+  CVE-2026-123253:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T07:26:14.983892695Z
+  CVE-2026-123256:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T07:26:15.212901031Z
+  CVE-2026-123266:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T07:26:15.442065938Z
+  CVE-2026-132877:
+    status: verified
+    source: cve_program
+    checked_at: 2027-01-02T07:26:15.721260224Z
+cves:
+  - id: CVE-2026-123266
+    cvss: 9.9
+    epss: 0.02773
+    kev_status: "false"
+  - id: CVE-2026-132877
+    kev_status: "false"
+  - id: CVE-2026-123253
+    cvss: 8.7
+    epss: 0.01071
+    kev_status: "false"
+  - id: CVE-2026-121357
+    cvss: 8.7
+    epss: 0.00523
+    kev_status: "false"
+  - id: CVE-2026-119579
+    cvss: 8.7
+    epss: 0.00919
+    kev_status: "false"
+  - id: CVE-2026-123256
+    cvss: 7.1
+    epss: 0.00673
+    kev_status: "false"
 references:
   - https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1205
   - https://www.adobe.com/trust/security/products/experience-manager/apsb26-104.html
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-119579
 action_plan:
   priority: elevated
   owners:
@@ -54,6 +128,14 @@ action_plan:
       owner: IT Operations
       addresses: AEM 6.5 and 6.5 LTS cumulative hotfix requirement
       evidence: Advisory specifies cumulative hotfixes for GRANITE-76751 as the remediation path.
+updates:
+  - at: "2027-01-02T07:26:15Z"
+    level: L2
+    summary: added CVE-2026-119579 +5
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-119579
 ---
 
 ## Overview

@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-05-27-samba-cert-enrollment-vuln
 event_id: brief-2026-05-27-samba-cert-enrollment-vuln
-revision: 2
-activity_at: "2026-05-27T11:17:02Z"
+revision: 3
+activity_at: "2027-01-02T07:27:17Z"
 revision_history:
   - revision: 2
     at: "2026-12-21T22:53:12Z"
@@ -14,10 +14,29 @@ revision_history:
       - priority_score
       - priority_signals
     maintenance: true
+  - revision: 3
+    at: "2027-01-02T07:27:17Z"
+    checksum: sha256:9c7ee49a91de73e192b30aca581a18cdb2bbc09be6dc165fdf4458d392ec3cae
+    summary: poc_available
+    changed_fields:
+      - affected_products
+      - cpes
+      - cve_verification
+      - cves
+      - has_poc
+      - lastmod
+      - poc_references
+      - priority_signals
+      - references
+      - ttps
+      - updates
+    source_urls:
+      - https://sploitus.com/exploit?id=708FA19E-5E9C-5E5F-84C5-8B61891B7A51&utm_source=rss&utm_medium=rss
 title: Samba Certificate Auto-Enrollment Vulnerability (CVE-2026-3012)
 slug: 2026-05-samba-cert-enrollment-vuln
 description: CVE-2026-3012 describes a vulnerability in Samba's certificate auto-enrollment Group Policy handling, where retrieval of CA certificates over unencrypted HTTP connections without proper verification could allow attackers to supply malicious certificates, leading to interception or spoofing of trusted communications.
 date: "2026-05-27T11:17:02Z"
+lastmod: "2027-01-02T07:26:23Z"
 type: advisory
 types:
   - advisory
@@ -25,6 +44,11 @@ severities:
   - high
 exploitation_evidence:
   status: unknown
+cpes:
+  - cpe:2.3:a:samba:samba:*:*:*:*:*:*:*:*
+has_poc: true
+poc_references:
+  - https://sploitus.com/exploit?id=708FA19E-5E9C-5E5F-84C5-8B61891B7A51&utm_source=rss&utm_medium=rss
 tags:
   - samba
   - certificate-enrollment
@@ -32,18 +56,27 @@ tags:
   - cve-2026-3012
 vendors:
   - Samba
+products:
+  - Samba
 mitre_ttps:
   - tactic_id: TA0006
     tactic_name: Credential Access
     technique_id: T1556
     technique_name: Modify Authentication Process
+    subtechnique_id: T1556.006
+    subtechnique_name: Multi-Factor Authentication
+cve_verification:
+  CVE-2026-3012:
+    status: verified
+    source: cve_program
+    checked_at: 2027-01-02T07:26:23.457280526Z
 cves:
   - id: CVE-2026-3012
     cvss: 8
-    epss: 0.01552
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-3012
+  - https://sploitus.com/exploit?id=708FA19E-5E9C-5E5F-84C5-8B61891B7A51&utm_source=rss&utm_medium=rss
 rules:
   - title: Detect CVE-2026-3012 Exploitation — Unencrypted HTTP for CA Certificate Retrieval
     description: Detects CVE-2026-3012 — Monitors network connections for unencrypted HTTP traffic originating from Samba server, specifically targeting CA certificate retrieval.
@@ -69,6 +102,14 @@ rules:
       - process_creation
       - windows
 rules_count: 2
+updates:
+  - at: "2027-01-02T07:26:23Z"
+    level: L2
+    summary: poc_available
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=708FA19E-5E9C-5E5F-84C5-8B61891B7A51&utm_source=rss&utm_medium=rss
 ---
 
 ## Overview

@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-10-27-uefi-edk2-buffer-overflow
 event_id: brief-2026-10-27-uefi-edk2-buffer-overflow
-revision: 3
-activity_at: "2026-10-28T16:05:31Z"
+revision: 4
+activity_at: "2027-01-02T07:27:17Z"
 revision_history:
   - revision: 2
     at: "2026-10-28T03:18:17Z"
@@ -29,11 +29,25 @@ revision_history:
       - updates
     source_urls:
       - https://sploitus.com/exploit?id=81D18FB6-2F82-55C7-8F2E-F4A959DB0D12&utm_source=rss&utm_medium=rss
+  - revision: 4
+    at: "2027-01-02T07:27:17Z"
+    checksum: sha256:e9a0ccd3ec2df1f631b0e3b2606fe6c4c8a62a05713bd5392b84921d9aacba9a
+    summary: new product
+    changed_fields:
+      - affected_products
+      - cve_verification
+      - cves
+      - lastmod
+      - priority_score
+      - references
+      - updates
+    source_urls:
+      - https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html
 title: 'TianoCore EDK II: ICMP-based buffer overflow in PXE Base Code driver (CVE-2026-97631)'
 slug: 2026-10-uefi-edk2-buffer-overflow
 description: A critical 16-year-old memory corruption flaw (CVE-2026-97631) in the EDK II PXE-Base Code driver allows attackers on the local network to execute arbitrary code with Ring 0 privileges during the early boot sequence.
 date: "2026-10-27T20:59:50Z"
-lastmod: "2026-10-28T16:04:28Z"
+lastmod: "2027-01-02T07:26:22Z"
 type: advisory
 claim_state: verified
 types:
@@ -63,12 +77,18 @@ tags:
 vendors:
   - AMI
   - Insyde
-  - Phoenix
   - Microsoft
+  - Phoenix
 products:
-  - TianoCore EDK II (<= 2026-10-27)
-  - Project Mu (<= 2026-10-27)
+  - EDK II
   - EDK II (<= edk2-stable202608)
+  - Project Mu
+  - TianoCore EDK II
+product_versions:
+  - product: Project Mu
+    range: <= 2026-10-27
+  - product: TianoCore EDK II
+    range: <= 2026-10-27
 mitre_ttps:
   - tactic_id: TA0002
     tactic_name: Execution
@@ -84,6 +104,11 @@ mitre_ttps:
     subtechnique_name: System Firmware
     evidence: The code runs in ring 0, a CPU’s most privileged execution level. Because exploits bypass attestation processes... they present a key opportunity for elevating limited privileges.
     confidence_band: high
+cve_verification:
+  CVE-2026-97631:
+    status: verified
+    source: cve_program
+    checked_at: 2027-01-02T07:26:22.872895365Z
 cves:
   - id: CVE-2026-97631
     epss: 0.00432
@@ -97,6 +122,8 @@ references:
   - https://security-tracker.debian.org/tracker/CVE-2026-97631
   - https://access.redhat.com/security/cve/CVE-2026-97631
   - https://sploitus.com/exploit?id=81D18FB6-2F82-55C7-8F2E-F4A959DB0D12&utm_source=rss&utm_medium=rss
+  - https://status.hetzner.com/incident/54493dac-b3a2-44f0-8d8b-6de8b25d8f17
+  - https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html
 action_plan:
   priority: elevated
   owners:
@@ -143,7 +170,16 @@ updates:
       - sploitus
     source_urls:
       - https://sploitus.com/exploit?id=81D18FB6-2F82-55C7-8F2E-F4A959DB0D12&utm_source=rss&utm_medium=rss
+  - at: "2027-01-02T07:26:22Z"
+    level: L1
+    summary: new product
+    sources:
+      - the-hacker-news
+    source_urls:
+      - https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html
 ---
+
+## Overview
 
 CVE-2026-97631 is a memory-corruption vulnerability in the PXE-Base Code driver (NetworkPkg/UefiPxeBcDxe) of the open-source TianoCore EDK II reference implementation. The vulnerability stems from an incorrect bounds check in the ICMP error handling logic, where the driver fails to restrict the copy of ICMP error messages to a fixed 504-byte buffer. An attacker with local network access can send a malicious, oversized ICMP error packet during a PXE network boot sequence to overwrite adjacent memory, allowing execution of code in the UEFI environment (Ring 0). Exploitation can bypass Secure Boot and TPM attestation, as the code runs before these security mechanisms are initialized. 
 
