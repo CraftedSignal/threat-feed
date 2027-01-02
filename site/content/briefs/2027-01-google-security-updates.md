@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 44
-activity_at: "2027-01-02T09:06:37Z"
+revision: 45
+activity_at: "2027-01-02T09:29:08Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -482,11 +482,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58931
+  - revision: 45
+    at: "2027-01-02T09:29:08Z"
+    checksum: sha256:ade8e34c6a4d6fa4923544a7f481576ca3bdc0264b6f9fc20e472ee9123a7fcb
+    summary: added CVE-2026-147989
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147989
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
 date: "2027-01-02T02:34:13Z"
-lastmod: "2027-01-02T09:01:29Z"
+lastmod: "2027-01-02T09:28:16Z"
 type: threat
 types:
   - threat
@@ -642,6 +654,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2027-01-02T06:55:22.824169857Z
+  CVE-2026-147989:
+    status: verified
+    source: cve_program
+    checked_at: 2027-01-02T09:28:16.373212703Z
   CVE-2026-148060:
     status: verified
     source: cve_program
@@ -824,16 +840,11 @@ cves:
     cvss: 8.4
     epss: 0.00161
     kev_status: "false"
+  - id: CVE-2026-147989
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-58931
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-147989
 updates:
-  - at: "2027-01-02T08:18:25Z"
-    level: L2
-    summary: added CVE-2026-49916
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-49916
   - at: "2027-01-02T08:27:19Z"
     level: L2
     summary: added CVE-2026-131061
@@ -862,6 +873,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58931
+  - at: "2027-01-02T09:28:16Z"
+    level: L2
+    summary: added CVE-2026-147989
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147989
 ---
 
 ## Overview
