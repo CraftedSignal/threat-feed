@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-oracle-security-updates
 event_id: brief-2027-01-oracle-security-updates
-revision: 21
-activity_at: "2027-01-02T11:55:02Z"
+revision: 22
+activity_at: "2027-01-02T12:12:05Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T03:18:37Z"
@@ -208,11 +208,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101694
+  - revision: 22
+    at: "2027-01-02T12:12:05Z"
+    checksum: sha256:d98d62aa1355e2614a87c46aa01b6cd4159abf0ebdbece5022208911edd15caf
+    summary: added CVE-2026-101707
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101707
 title: Oracle Security Updates - January 2027
 slug: 2027-01-oracle-security-updates
 description: Roundup of Oracle security advisories published in January 2027.
 date: "2027-01-02T02:57:03Z"
-lastmod: "2027-01-02T11:51:22Z"
+lastmod: "2027-01-02T12:11:26Z"
 type: threat
 types:
   - threat
@@ -266,6 +278,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2027-01-02T11:51:21.42394911Z
+  CVE-2026-101707:
+    status: verified
+    source: cve_program
+    checked_at: 2027-01-02T12:11:26.413901919Z
   CVE-2026-127432:
     status: verified
     source: nvd
@@ -320,16 +336,11 @@ cves:
     cvss: 7.2
     epss: 0.0054
     kev_status: "false"
+  - id: CVE-2026-101707
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-101694
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-101707
 updates:
-  - at: "2027-01-02T09:34:10Z"
-    level: L2
-    summary: added CVE-2026-101646
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-101646
   - at: "2027-01-02T10:02:30Z"
     level: L2
     summary: added CVE-2026-101661
@@ -358,6 +369,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101694
+  - at: "2027-01-02T12:11:26Z"
+    level: L2
+    summary: added CVE-2026-101707
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101707
 ---
 
 ## Overview
