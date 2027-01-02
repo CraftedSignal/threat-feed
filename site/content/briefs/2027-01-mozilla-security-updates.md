@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-mozilla-security-updates
 event_id: brief-2027-01-mozilla-security-updates
-revision: 17
-activity_at: "2027-01-02T08:19:10Z"
+revision: 18
+activity_at: "2027-01-02T08:24:51Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:43:30Z"
@@ -188,6 +188,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-135515
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-135540
+  - revision: 18
+    at: "2027-01-02T08:24:51Z"
+    checksum: sha256:2ddee4091e4cf26c7a718046b6bb6f304fe2e5951894e83c1a5a031a6325342c
+    summary: added CVE-2026-135515, CVE-2026-135540
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-135515
       - https://nvd.nist.gov/vuln/detail/CVE-2026-135540
@@ -396,7 +405,7 @@ updates:
 
 ## Overview
 
-This roundup covers 19 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.8. None are reported as actively exploited at the time of release. The issues affect Firefox.
+This roundup covers 20 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.8. None are reported as actively exploited at the time of release. The issues affect Firefox.
 
 ## Summary
 
@@ -421,6 +430,7 @@ This roundup covers 19 Mozilla security vulnerabilities. CVSS base scores range 
 | [CVE-2026-147028](#cve-2026-147028) | n/a | Critical | 9.6 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147028) (authoritative) |
 | [CVE-2026-151049](#cve-2026-151049) | n/a | High | 8.8 | 0.50% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-151049) (authoritative) |
 | [CVE-2026-135515](#cve-2026-135515) | n/a | High | 8.8 | 0.52% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135515) (authoritative) |
+| [CVE-2026-135540](#cve-2026-135540) | n/a | High | 8.8 | 0.72% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135540) (authoritative) |
 
 
 ## Recommendation
@@ -547,3 +557,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-151049
 An incorrect boundary conditions vulnerability exists in the Networking: Cache component of Mozilla Firefox and Thunderbird, allowing an attacker to potentially compromise the application. This has been fixed in Firefox version 161, Firefox ESR versions 115.46 and 153.8, and Thunderbird versions 161 and 153.8.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-135515
+
+## CVE-2026-135540
+
+An incorrect boundary conditions vulnerability exists in the JavaScript Engine JIT component of Mozilla Firefox and Thunderbird, which was patched in Firefox 161, Firefox ESR 115.46, Firefox ESR 153.8, Thunderbird 161, and Thunderbird 153.8.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-135540

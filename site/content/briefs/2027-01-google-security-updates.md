@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 35
-activity_at: "2027-01-02T08:19:10Z"
+revision: 36
+activity_at: "2027-01-02T08:24:51Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -394,6 +394,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-49916
+  - revision: 36
+    at: "2027-01-02T08:24:51Z"
+    checksum: sha256:73502b8cff61352ed7b0fec476c80fe1fad1bec62f015a3e7b9ebba54f8f970d
+    summary: added CVE-2026-49916
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-49916
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
@@ -742,7 +750,7 @@ updates:
 
 ## Overview
 
-This roundup covers 38 Google security vulnerabilities. CVSS base scores range from 7.0 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 39 Google security vulnerabilities. CVSS base scores range from 7.0 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -786,6 +794,7 @@ This roundup covers 38 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-148093](#cve-2026-148093) | n/a | Critical | 9.6 | 0.81% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148093) (authoritative) |
 | [CVE-2026-95425](#cve-2026-95425) | n/a | Critical | 9.8 | 0.51% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-95425) (authoritative) |
 | [CVE-2026-28654](#cve-2026-28654) | n/a | High | 8.4 | 0.26% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28654) (authoritative) |
+| [CVE-2026-49916](#cve-2026-49916) | n/a | High | 8.4 | 0.23% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-49916) (authoritative) |
 
 
 ## Recommendation
@@ -1022,3 +1031,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-95425
 Multiple vulnerabilities, including permission bypasses, denial of service, and elevation of privilege issues, affect Android Automotive OS components. These vulnerabilities can be exploited locally without requiring user interaction or additional execution privileges, potentially leading to denial of service or privilege escalation.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-28654
+
+## CVE-2026-49916
+
+Multiple vulnerabilities affecting Android Automotive OS, including CVE-2026-49916 in CarPropertyService.java due to a confused deputy, can lead to local elevation of privilege without requiring user interaction or additional execution privileges.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-49916
