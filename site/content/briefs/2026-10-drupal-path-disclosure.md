@@ -1,13 +1,42 @@
 ---
+brief_id: brief-2026-10-drupal-path-disclosure
+event_id: brief-2026-10-drupal-path-disclosure
+revision: 2
+activity_at: "2027-01-02T03:08:45Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T03:08:45Z"
+    checksum: sha256:961198e49ec4d641626927fbdc2530e1f5e270e846cb69afa95273cc95ce1c03
+    summary: new product
+    changed_fields:
+      - affected_products
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - rules
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2024-45440
 title: Full Path Disclosure Vulnerability in Drupal 11.x-dev
 slug: 2026-10-drupal-path-disclosure
 description: CVE-2024-45440 is a full path disclosure vulnerability in Drupal 11.x-dev allowing unauthenticated attackers to leak server-side filesystem paths via the authorize.php endpoint.
 date: "2026-10-02T16:37:18Z"
+lastmod: "2027-01-02T03:07:14Z"
 type: advisory
 types:
   - advisory
 severities:
   - medium
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: B
+  credibility: "2"
+  rating: B2
+  likelihood: likely
+qa_status:
+  verdict: pass
 cpes:
   - cpe:2.3:a:drupal:drupal:2023-05-09:*:*:*:*:*:*:*
 tags:
@@ -17,7 +46,10 @@ tags:
 vendors:
   - Drupal
 products:
-  - Drupal (11.x-dev)
+  - Drupal
+product_versions:
+  - product: Drupal
+    range: 11.x-dev
 mitre_ttps:
   - tactic_id: TA0007
     tactic_name: Discovery
@@ -25,24 +57,19 @@ mitre_ttps:
     technique_name: Gather Victim Host Information
     evidence: The flaw enables full path disclosure, allowing attackers to leak the absolute path of the configuration file to an unauthenticated remote attacker.
     confidence_band: high
+cve_verification:
+  CVE-2024-45440:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T03:07:14.045941702Z
 cves:
   - id: CVE-2024-45440
     cvss: 5.3
     epss: 0.09269
+    kev_status: "false"
 references:
   - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-W0R1I0G1HT-CVE-2024-45440
-rules:
-  - title: Detects CVE-2024-45440 Exploitation - Path Disclosure via authorize.php
-    description: Detects exploitation attempts targeting the authorize.php endpoint in Drupal 11.x-dev by monitoring for the hash_salt parameter.
-    platform: sigma
-    severity: medium
-    tactics:
-      - reconnaissance
-    techniques:
-      - T1592
-    data_sources:
-      - webserver
-rules_count: 1
+  - https://nvd.nist.gov/vuln/detail/CVE-2024-45440
 action_plan:
   priority: elevated
   owners:
@@ -73,7 +100,17 @@ action_plan:
       owner: IT Operations
       addresses: CVE-2024-45440
       evidence: Vulnerability analysis
+updates:
+  - at: "2027-01-02T03:07:14Z"
+    level: L1
+    summary: new product
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2024-45440
 ---
+
+## Overview
 
 CVE-2024-45440 is a security vulnerability in Drupal 11.x-dev that enables an unauthenticated attacker to perform full path disclosure. The flaw resides within the `core/authorize.php` component. When the application attempts to process the `hash_salt` parameter, an improper execution of `file_get_contents` on a non-existent or misconfigured file can trigger an error response that reveals the absolute path of the Drupal installation on the underlying server. While the vulnerability is classified as medium severity (CVSS 5.3), the exposure of internal filesystem structures provides attackers with reconnaissance data that facilitates more complex, targeted attacks. Publicly available exploit scripts automate the discovery process, increasing the risk for organizations running development or pre-release versions of the Drupal core.
 
