@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 24
-activity_at: "2027-01-02T07:27:17Z"
+revision: 25
+activity_at: "2027-01-02T07:31:50Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -273,6 +273,16 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-126860
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153271
       - https://nvd.nist.gov/vuln/detail/CVE-2026-95465
+  - revision: 25
+    at: "2027-01-02T07:31:50Z"
+    checksum: sha256:4151c29aaf037465d6b0613d9a895c87bb208e982b45758054ac84c6c219c719
+    summary: added CVE-2026-126860, CVE-2026-153271, CVE-2026-95465
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-126860
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153271
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-95465
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
@@ -539,7 +549,7 @@ updates:
 
 ## Overview
 
-This roundup covers 29 Google security vulnerabilities. CVSS base scores range from 7.3 to 9.6. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 30 Google security vulnerabilities. CVSS base scores range from 7.3 to 9.6. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -574,6 +584,7 @@ This roundup covers 29 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-141804](#cve-2026-141804) | n/a | High | 8.3 | 0.60% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141804) (authoritative) |
 | [CVE-2026-126860](#cve-2026-126860) | n/a | High | 8.8 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-126860) (authoritative) |
 | [CVE-2026-153271](#cve-2026-153271) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153271) (authoritative) |
+| [CVE-2026-95465](#cve-2026-95465) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-95465) (authoritative) |
 
 
 ## Recommendation
@@ -756,3 +767,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-126860
 A use-after-free vulnerability exists in the Sessions component of Google Chrome prior to version 159.0.8154.107. A remote attacker can leverage this vulnerability via social engineering and a crafted Chrome extension to execute arbitrary code outside the browser sandbox.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153271
+
+## CVE-2026-95465
+
+A logic error vulnerability exists in the send_cmd_thread_fn function within drivers/edgetpu/edgetpu-ikv.c, which could allow a local attacker with user execution privileges to achieve privilege escalation without user interaction.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-95465

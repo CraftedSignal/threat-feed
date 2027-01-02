@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-microsoft-security-updates
 event_id: brief-2027-01-microsoft-security-updates
-revision: 2
-activity_at: "2027-01-02T07:27:17Z"
+revision: 3
+activity_at: "2027-01-02T07:31:50Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T07:27:17Z"
@@ -16,6 +16,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-70338
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-83797
+  - revision: 3
+    at: "2027-01-02T07:31:50Z"
+    checksum: sha256:8ae143163b5995bc1362dd4c60d553092574e412605d970df58e0ff3d2c0683b
+    summary: added CVE-2026-70338, CVE-2026-83797
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-70338
       - https://nvd.nist.gov/vuln/detail/CVE-2026-83797
@@ -100,7 +109,7 @@ updates:
 
 ## Overview
 
-This roundup covers 2 Microsoft security vulnerabilities. All have a CVSS base score of 7.8. None are reported as actively exploited at the time of release. The issues affect 365 Apps.
+This roundup covers 3 Microsoft security vulnerabilities. All have a CVSS base score of 7.8. None are reported as actively exploited at the time of release. The issues affect 365 Apps.
 
 ## Summary
 
@@ -108,6 +117,7 @@ This roundup covers 2 Microsoft security vulnerabilities. All have a CVSS base s
 |-----|---------|----------|------|------|-----|--------|
 | [CVE-2026-81956](#cve-2026-81956) | 365 Apps | High | 7.8 | 0.44% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-81956) (authoritative) |
 | [CVE-2026-70338](#cve-2026-70338) | n/a | High | 7.8 | 0.35% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-70338) (authoritative) |
+| [CVE-2026-83797](#cve-2026-83797) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-83797) (authoritative) |
 
 
 ## Recommendation
@@ -131,3 +141,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-81956
 An improper control of generation of code ('code injection') vulnerability in Microsoft PowerShell allows an unauthorized attacker to bypass a security feature locally.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-70338
+
+## CVE-2026-83797
+
+An out-of-bounds read vulnerability exists in the Windows Partition Management Driver affecting multiple versions of Windows 10, Windows 11, and Windows Server. An unauthorized attacker can leverage this flaw to elevate privileges over a network.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-83797
