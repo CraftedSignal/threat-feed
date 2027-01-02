@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-mozilla-security-updates
 event_id: brief-2027-01-mozilla-security-updates
-revision: 8
-activity_at: "2027-01-02T05:27:26Z"
+revision: 9
+activity_at: "2027-01-02T06:04:20Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:43:30Z"
@@ -88,6 +88,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-124951
+  - revision: 9
+    at: "2027-01-02T06:04:20Z"
+    checksum: sha256:d3abfb911280efde1faf3f79fef29bb6f8a783938fd59ab01d5ea8dcbfab04e7
+    summary: added CVE-2026-124951
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-124951
 title: Mozilla Security Updates - January 2027
@@ -227,13 +235,13 @@ updates:
 
 ## Overview
 
-This roundup covers 10 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.8. None are reported as actively exploited at the time of release. The issues affect Firefox.
+This roundup covers 11 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.8. None are reported as actively exploited at the time of release. The issues affect Firefox.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
-| [CVE-2026-147031](#cve-2026-147031) | Firefox (< 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147031) (authoritative) |
+| [CVE-2026-147031](#cve-2026-147031) | Firefox (< 162) | High | 8.8 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147031) (authoritative) |
 | [CVE-2026-147704](#cve-2026-147704) | n/a | High | 7.5 | 0.24% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147704) (authoritative) |
 | [CVE-2026-147705](#cve-2026-147705) | n/a | Critical | 9.1 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147705) (authoritative) |
 | [CVE-2026-147707](#cve-2026-147707) | n/a | Critical | 9.8 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147707) (authoritative) |
@@ -243,6 +251,7 @@ This roundup covers 10 Mozilla security vulnerabilities. CVSS base scores range 
 | [CVE-2026-147084](#cve-2026-147084) | n/a | High | 8.8 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147084) (authoritative) |
 | [CVE-2026-147136](#cve-2026-147136) | n/a | High | 8.1 | 0.55% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147136) (authoritative) |
 | [CVE-2026-147035](#cve-2026-147035) | n/a | High | 8.8 | 0.70% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147035) (authoritative) |
+| [CVE-2026-124951](#cve-2026-124951) | n/a | High | 8.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-124951) (authoritative) |
 
 
 ## Recommendation
@@ -315,3 +324,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147136
 A use-after-free vulnerability exists in the Layout: Block and Inline component of Mozilla Firefox and Thunderbird, which could potentially lead to arbitrary code execution.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147035
+
+## CVE-2026-124951
+
+A privilege escalation vulnerability exists in the Nimbus Desktop Client component affecting Mozilla Firefox and Thunderbird. The vulnerability allows attackers to elevate privileges and was addressed in Firefox 160, Firefox ESR 153.7, Thunderbird 160, and Thunderbird 153.7.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-124951

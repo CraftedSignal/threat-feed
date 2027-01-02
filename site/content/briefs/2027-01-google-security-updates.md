@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 11
-activity_at: "2027-01-02T05:27:26Z"
+revision: 12
+activity_at: "2027-01-02T06:04:20Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -113,6 +113,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-148066
+  - revision: 12
+    at: "2027-01-02T06:04:20Z"
+    checksum: sha256:e85ac6d478b7f1830b526594a9d62d774ceb6a46b74211ba14f43bbfc15dc95c
+    summary: added CVE-2026-148066
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-148066
 title: Google Security Updates - January 2027
@@ -257,7 +265,7 @@ updates:
 
 ## Overview
 
-This roundup covers 9 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 10 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -272,6 +280,7 @@ This roundup covers 9 Google security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-95466](#cve-2026-95466) | n/a | High | 8.8 | 0.25% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-95466) (authoritative) |
 | [CVE-2026-141778](#cve-2026-141778) | n/a | Critical | 9.6 | 0.80% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141778) (authoritative) |
 | [CVE-2026-58850](#cve-2026-58850) | n/a | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58850) (authoritative) |
+| [CVE-2026-148066](#cve-2026-148066) | n/a | High | 8.3 | 0.38% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148066) (authoritative) |
 
 
 ## Recommendation
@@ -334,3 +343,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141778
 An out-of-bounds write vulnerability exists in processCompletedInputFrame of HeicCompositeStream.cpp within Google Android, allowing a local attacker to achieve elevation of privilege without requiring additional execution privileges or user interaction.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58850
+
+## CVE-2026-148066
+
+A buffer overflow vulnerability exists in the ANGLE component of Google Chrome on Android prior to 159.0.8154.58. A remote attacker who has compromised the renderer process can execute arbitrary code outside the sandbox by enticing a user to visit a crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-148066

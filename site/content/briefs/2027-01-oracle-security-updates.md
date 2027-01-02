@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-oracle-security-updates
 event_id: brief-2027-01-oracle-security-updates
-revision: 4
-activity_at: "2027-01-02T05:27:26Z"
+revision: 5
+activity_at: "2027-01-02T06:04:20Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T03:18:37Z"
@@ -35,6 +35,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127432
+  - revision: 5
+    at: "2027-01-02T06:04:20Z"
+    checksum: sha256:32d74ef42370f9d27f51d3db3a2507911d9eecf4b06b63843838969c34a20902
+    summary: added CVE-2026-127432
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-127432
 title: Oracle Security Updates - January 2027
@@ -110,14 +118,15 @@ updates:
 
 ## Overview
 
-This roundup covers 2 Oracle security vulnerabilities. None are reported as actively exploited at the time of release. The issues affect Hospitality OPERA 5 Property Services.
+This roundup covers 3 Oracle security vulnerabilities. CVSS base scores range from 7.5 to 8.6. None are reported as actively exploited at the time of release. The issues affect Hospitality OPERA 5 Property Services.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
-| [CVE-2026-127580](#cve-2026-127580) | Hospitality OPERA 5 Property Services (5.6.27.0 - 5.6.27.9, 5.6.28.0 - 5.6.28.3) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127580) (authoritative) |
-| [CVE-2026-101645](#cve-2026-101645) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101645) (authoritative) |
+| [CVE-2026-127580](#cve-2026-127580) | Hospitality OPERA 5 Property Services (5.6.27.0 - 5.6.27.9, 5.6.28.0 - 5.6.28.3) | High | 8.1 | 0.24% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127580) (authoritative) |
+| [CVE-2026-101645](#cve-2026-101645) | n/a | High | 7.5 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101645) (authoritative) |
+| [CVE-2026-127432](#cve-2026-127432) | n/a | High | 8.6 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127432) (authoritative) |
 
 
 ## Recommendation
@@ -138,3 +147,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127580
 A vulnerability in the Oracle iSetup product of Oracle E-Business Suite (component: General Ledger Update Transform, Reports), specifically affecting versions 12.2.3 through 12.2.15, allows a low-privileged attacker with network access via HTTP to compromise the system and achieve a full takeover.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101645
+
+## CVE-2026-127432
+
+An easily exploitable vulnerability exists in the Messaging Enabler component of Oracle Fusion Middleware Service Delivery Platform versions 12.2.1.4.0 and 14.1.2.0.0. Unauthenticated attackers with network access via SOAP can leverage this flaw to compromise the platform and achieve unauthorized creation, deletion, or modification of critical data, resulting in a scope change impacting additional products.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127432
