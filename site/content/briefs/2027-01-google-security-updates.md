@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 43
-activity_at: "2027-01-02T09:02:42Z"
+revision: 44
+activity_at: "2027-01-02T09:06:37Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -474,6 +474,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58931
+  - revision: 44
+    at: "2027-01-02T09:06:37Z"
+    checksum: sha256:cee455a5ec019a7a231f3df90b3e1609998e72a3af01ec57a50c94ee89e9abfa
+    summary: added CVE-2026-58931
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58931
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
@@ -858,7 +866,7 @@ updates:
 
 ## Overview
 
-This roundup covers 42 Google security vulnerabilities. CVSS base scores range from 7.0 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 43 Google security vulnerabilities. CVSS base scores range from 7.0 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -906,6 +914,7 @@ This roundup covers 42 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-131061](#cve-2026-131061) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-131061) (authoritative) |
 | [CVE-2026-130938](#cve-2026-130938) | n/a | High | 8.3 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130938) (authoritative) |
 | [CVE-2026-147925](#cve-2026-147925) | n/a | High | 7.5 | 0.44% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147925) (authoritative) |
+| [CVE-2026-58931](#cve-2026-58931) | n/a | High | 8.4 | 0.16% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58931) (authoritative) |
 
 
 ## Recommendation
@@ -1166,3 +1175,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130938
 A race condition vulnerability in the Views component of Google Chrome prior to version 159.0.8154.58 allows a remote attacker to obtain sensitive information via a crafted HTML page.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147925
+
+## CVE-2026-58931
+
+A permission bypass vulnerability caused by a confused deputy exists in the updateInternal function of MmsProvider.java in Android, allowing local attackers to achieve elevation of privilege without requiring additional execution privileges or user interaction.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58931
