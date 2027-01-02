@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 13
-activity_at: "2027-01-02T06:09:52Z"
+revision: 14
+activity_at: "2027-01-02T06:12:36Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -135,11 +135,24 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-148098
+  - revision: 14
+    at: "2027-01-02T06:12:36Z"
+    checksum: sha256:c9bc957072cfb409fd1c82f77f7d9eb8ee66bffaf4b91094a91d363ee6f6eb5c
+    summary: added CVE-2026-131013
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-131013
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
 date: "2027-01-02T02:34:13Z"
-lastmod: "2027-01-02T06:09:22Z"
+lastmod: "2027-01-02T06:10:54Z"
 type: threat
 types:
   - threat
@@ -171,6 +184,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2027-01-02T04:55:05.422169659Z
+  CVE-2026-131013:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T06:10:53.864771119Z
   CVE-2026-141708:
     status: verified
     source: nvd
@@ -243,16 +260,13 @@ cves:
     cvss: 8.3
     epss: 0.00458
     kev_status: "false"
+  - id: CVE-2026-131013
+    cvss: 8.3
+    epss: 0.00414
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-148098
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-131013
 updates:
-  - at: "2027-01-02T03:44:51Z"
-    level: L2
-    summary: added CVE-2026-95466
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-95466
   - at: "2027-01-02T03:52:48Z"
     level: L2
     summary: added CVE-2026-141778
@@ -281,11 +295,18 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-148098
+  - at: "2027-01-02T06:10:54Z"
+    level: L2
+    summary: added CVE-2026-131013
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-131013
 ---
 
 ## Overview
 
-This roundup covers 10 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 11 Google security vulnerabilities. CVSS base scores range from 7.5 to 9.6. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -301,6 +322,7 @@ This roundup covers 10 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-141778](#cve-2026-141778) | n/a | Critical | 9.6 | 0.80% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141778) (authoritative) |
 | [CVE-2026-58850](#cve-2026-58850) | n/a | High | 8.4 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58850) (authoritative) |
 | [CVE-2026-148066](#cve-2026-148066) | n/a | High | 8.3 | 0.38% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148066) (authoritative) |
+| [CVE-2026-148098](#cve-2026-148098) | n/a | High | 8.3 | 0.46% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148098) (authoritative) |
 
 
 ## Recommendation
@@ -369,3 +391,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58850
 A buffer overflow vulnerability exists in the ANGLE component of Google Chrome on Android prior to 159.0.8154.58. A remote attacker who has compromised the renderer process can execute arbitrary code outside the sandbox by enticing a user to visit a crafted HTML page.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-148066
+
+## CVE-2026-148098
+
+A privilege escalation vulnerability in the Chromoting component of Google Chrome prior to version 159.0.8154.58 allows a remote attacker who has already compromised the renderer process to execute arbitrary code outside the sandbox via crafted network traffic.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-148098
