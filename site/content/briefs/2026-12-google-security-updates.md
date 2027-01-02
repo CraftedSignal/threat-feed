@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-google-security-updates
 event_id: brief-2026-12-google-security-updates
-revision: 196
+revision: 197
 activity_at: "2026-12-31T14:25:48Z"
 revision_history:
   - revision: 2
@@ -2193,6 +2193,16 @@ revision_history:
       - priority_score
       - priority_signals
     maintenance: true
+  - revision: 197
+    at: "2027-01-02T06:47:53Z"
+    checksum: sha256:9310131333f61581221f4a4dbb19db6d4f17df285ce162d424ed7a6d14794195
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Google Security Updates - December 2026
 slug: 2026-12-google-security-updates
 description: Roundup of Google security advisories published in December 2026.
@@ -3828,15 +3838,15 @@ cves:
     kev_status: "false"
   - id: CVE-2026-141836
     cvss: 8.8
-    epss: 0.00366
+    epss: 0.00417
     kev_status: "false"
   - id: CVE-2026-141839
     cvss: 8.8
-    epss: 0.00366
+    epss: 0.00417
     kev_status: "false"
   - id: CVE-2026-141858
     cvss: 9.6
-    epss: 0.00409
+    epss: 0.00466
     kev_status: "false"
   - id: CVE-2026-141869
     cvss: 9.6
@@ -3848,7 +3858,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-141877
     cvss: 9.6
-    epss: 0.00442
+    epss: 0.005
     kev_status: "false"
   - id: CVE-2026-147987
     product: Chrome (< 159.0.8154.58)
@@ -3883,7 +3893,7 @@ cves:
   - id: CVE-2026-141843
     product: Chrome (< 158.0.8127.107)
     cvss: 8.8
-    epss: 0.00338
+    epss: 0.00385
     kev_status: "false"
   - id: CVE-2026-59062
     product: Android (15, 16, 17, 17-qpr2)

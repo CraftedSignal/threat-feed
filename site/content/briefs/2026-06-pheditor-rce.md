@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2026-06-pheditor-rce
 event_id: brief-2026-06-pheditor-rce
-revision: 1
+revision: 2
 activity_at: "2026-06-14T13:32:29Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T06:47:53Z"
+    checksum: sha256:1d5c041173f36cb9ee54ccb4ee7bee082fe6ebb798ae6bee815d99a8a516c76d
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: Pheditor OS Command Injection (CVE-2026-48030) Leads to RCE
 slug: 2026-06-pheditor-rce
 description: An OS Command Injection vulnerability (CVE-2026-48030) in Pheditor's terminal action handler (pheditor.php) allows an authenticated user to inject shell metacharacters into the 'dir' POST parameter, bypassing the TERMINAL_COMMANDS whitelist and achieving full Remote Code Execution (RCE) with web server privileges, enabling deployment of persistent PHP webshells and complete server compromise.
@@ -64,6 +75,7 @@ cve_verification:
     checked_at: 2027-01-02T05:15:27.044220527Z
 cves:
   - id: CVE-2026-48030
+    epss: 0.06221
     kev_status: "false"
 references:
   - https://github.com/advisories/GHSA-jvc5-6g7q-c843

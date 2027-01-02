@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-16-oracle-fusion-middleware-vulnerabilities
 event_id: brief-2026-12-16-oracle-fusion-middleware-vulnerabilities
-revision: 2
+revision: 3
 activity_at: "2026-12-17T14:25:47Z"
 revision_history:
   - revision: 2
@@ -17,6 +17,16 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-127432
+  - revision: 3
+    at: "2027-01-02T06:47:53Z"
+    checksum: sha256:5405b1f675ba9eea80428b97eaa072c5c6dbd3a545acb16b5880b51cdba654b8
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Oracle Fusion Middleware: Multiple Vulnerabilities'
 slug: 2026-12-oracle-fusion-middleware-vulnerabilities
 description: The German Federal Office for Information Security (BSI) reports multiple vulnerabilities in Oracle Fusion Middleware that allow remote, anonymous, or authenticated attackers to compromise system confidentiality, integrity, and availability.
@@ -50,7 +60,7 @@ cve_verification:
 cves:
   - id: CVE-2026-127432
     cvss: 8.6
-    epss: 0.00259
+    epss: 0.00312
     kev_status: "false"
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5327

@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-microsoft-security-updates
 event_id: brief-2026-12-microsoft-security-updates
-revision: 221
+revision: 222
 activity_at: "2026-12-31T22:57:09Z"
 revision_history:
   - revision: 2
@@ -2981,6 +2981,16 @@ revision_history:
   - revision: 221
     at: "2027-01-02T04:33:27Z"
     checksum: sha256:64c7b4a69a2aafb990e53db50456f2864d81595275035cc2e8420aba25fbee69
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 222
+    at: "2027-01-02T06:47:53Z"
+    checksum: sha256:515095d2295bf53f5d1f2cf3fc137771fc4c2d4ee3298d9765596c9f90e6d453
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -9890,17 +9900,17 @@ cves:
   - id: CVE-2026-116709
     product: Windows Hyper-V
     cvss: 7.5
-    epss: 0.00349
+    epss: 0.00408
     kev_status: "false"
   - id: CVE-2026-116711
     product: Hyper-V
     cvss: 8.2
-    epss: 0.00356
+    epss: 0.00426
     kev_status: "false"
   - id: CVE-2026-116713
     product: Windows Hyper-V
     cvss: 7.2
-    epss: 0.00361
+    epss: 0.00395
     kev_status: "false"
   - id: CVE-2026-118121
     product: Hyper-V
@@ -13145,7 +13155,7 @@ cves:
   - id: CVE-2026-141671
     product: Windows
     cvss: 8.8
-    epss: 0.00951
+    epss: 0.0093
     kev_status: "false"
   - id: CVE-2026-141672
     product: Office

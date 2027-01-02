@@ -1,8 +1,19 @@
 ---
 brief_id: brief-2027-01-02-google-chrome-multiple-vulnerabilities
 event_id: brief-2027-01-02-google-chrome-multiple-vulnerabilities
-revision: 1
+revision: 2
 activity_at: "2027-01-02T03:52:44Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T06:47:53Z"
+    checksum: sha256:feda2eefba15e8d641fd719ea49fb001487404a76a47d0a29c4ae2bd000669ad
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Google Chrome: Multiple vulnerabilities'
 slug: 2027-01-google-chrome-multiple-vulnerabilities
 description: Multiple vulnerabilities have been discovered in Google Chrome Extended Stable versions prior to 156.0.8078.129 for Windows and Mac, potentially allowing an attacker to cause security issues.
@@ -88,6 +99,7 @@ cves:
   - id: CVE-2026-141694
     kev_status: "false"
   - id: CVE-2026-141695
+    epss: 0.00734
     kev_status: "false"
   - id: CVE-2026-141697
     kev_status: "false"
@@ -98,6 +110,7 @@ cves:
   - id: CVE-2026-141704
     kev_status: "false"
   - id: CVE-2026-141705
+    epss: 0.00734
     kev_status: "false"
   - id: CVE-2026-141706
     kev_status: "false"
@@ -120,8 +133,10 @@ cves:
   - id: CVE-2026-141714
     kev_status: "false"
   - id: CVE-2026-141716
+    epss: 0.0038
     kev_status: "false"
   - id: CVE-2026-141718
+    epss: 0.00433
     kev_status: "false"
   - id: CVE-2026-141719
     kev_status: "false"
@@ -130,6 +145,7 @@ cves:
   - id: CVE-2026-141721
     kev_status: "false"
   - id: CVE-2026-141722
+    epss: 0.0087
     kev_status: "false"
   - id: CVE-2026-141725
     kev_status: "false"
@@ -188,12 +204,15 @@ cves:
   - id: CVE-2026-141772
     kev_status: "false"
   - id: CVE-2026-141773
+    epss: 0.00705
     kev_status: "false"
   - id: CVE-2026-141774
+    epss: 0.00734
     kev_status: "false"
   - id: CVE-2026-141775
     kev_status: "false"
   - id: CVE-2026-141776
+    epss: 0.00455
     kev_status: "false"
   - id: CVE-2026-141779
     kev_status: "false"
@@ -204,6 +223,7 @@ cves:
   - id: CVE-2026-141782
     kev_status: "false"
   - id: CVE-2026-141783
+    epss: 0.00392
     kev_status: "false"
   - id: CVE-2026-141786
     kev_status: "false"
@@ -248,8 +268,10 @@ cves:
   - id: CVE-2026-141819
     kev_status: "false"
   - id: CVE-2026-141820
+    epss: 0.00904
     kev_status: "false"
   - id: CVE-2026-141823
+    epss: 0.0082
     kev_status: "false"
   - id: CVE-2026-141824
     kev_status: "false"
@@ -266,18 +288,22 @@ cves:
   - id: CVE-2026-141835
     kev_status: "false"
   - id: CVE-2026-141836
+    epss: 0.00417
     kev_status: "false"
   - id: CVE-2026-141838
     kev_status: "false"
   - id: CVE-2026-141839
+    epss: 0.00417
     kev_status: "false"
   - id: CVE-2026-141840
     cvss: 9.6
     epss: 0.00466
     kev_status: "false"
   - id: CVE-2026-141842
+    epss: 0.00758
     kev_status: "false"
   - id: CVE-2026-141843
+    epss: 0.00385
     kev_status: "false"
   - id: CVE-2026-141847
     kev_status: "false"
@@ -288,14 +314,17 @@ cves:
   - id: CVE-2026-141850
     kev_status: "false"
   - id: CVE-2026-141851
+    epss: 0.00266
     kev_status: "false"
   - id: CVE-2026-141854
     kev_status: "false"
   - id: CVE-2026-141856
+    epss: 0.00473
     kev_status: "false"
   - id: CVE-2026-141857
     kev_status: "false"
   - id: CVE-2026-141858
+    epss: 0.00466
     kev_status: "false"
   - id: CVE-2026-141859
     kev_status: "false"
@@ -308,6 +337,7 @@ cves:
   - id: CVE-2026-141864
     kev_status: "false"
   - id: CVE-2026-141866
+    epss: 0.00283
     kev_status: "false"
   - id: CVE-2026-141867
     kev_status: "false"
@@ -320,10 +350,13 @@ cves:
   - id: CVE-2026-141872
     kev_status: "false"
   - id: CVE-2026-141873
+    epss: 0.00734
     kev_status: "false"
   - id: CVE-2026-141874
+    epss: 0.00861
     kev_status: "false"
   - id: CVE-2026-141877
+    epss: 0.005
     kev_status: "false"
   - id: CVE-2026-141879
     kev_status: "false"

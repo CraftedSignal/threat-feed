@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-12-15-patch-tuesday
 event_id: brief-2026-12-15-patch-tuesday
-revision: 8
+revision: 9
 activity_at: "2026-12-15T20:55:47Z"
 revision_history:
   - revision: 2
@@ -67,6 +67,16 @@ revision_history:
   - revision: 8
     at: "2027-01-01T13:02:42Z"
     checksum: sha256:2cd8c7acef2311eceaeaf4f697d979cd630cc8c0e3fd8e9f74ec91ff320f2c88
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
+  - revision: 9
+    at: "2027-01-02T06:47:53Z"
+    checksum: sha256:5e471fc580114a648aba8e167f4a7211dec30643bcc56573c97220f7497a5f0c
     summary: Refreshed derived CVE risk data
     changed_fields:
       - cves
@@ -151,13 +161,13 @@ mitre_ttps:
     confidence_band: high
 cves:
   - id: CVE-2026-116709
-    epss: 0.00349
+    epss: 0.00408
     kev_status: "false"
   - id: CVE-2026-116711
-    epss: 0.00356
+    epss: 0.00426
     kev_status: "false"
   - id: CVE-2026-116713
-    epss: 0.00361
+    epss: 0.00395
     kev_status: "false"
   - id: CVE-2026-118158
     epss: 0.0554
@@ -179,7 +189,7 @@ cves:
     kev: true
     kev_status: "true"
   - id: CVE-2026-141671
-    epss: 0.00951
+    epss: 0.0093
     kev_status: "false"
   - id: CVE-2026-145693
     epss: 0.37377

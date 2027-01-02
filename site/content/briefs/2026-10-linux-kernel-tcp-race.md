@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-10-29-linux-kernel-tcp-race
 event_id: brief-2026-10-29-linux-kernel-tcp-race
-revision: 11
+revision: 12
 activity_at: "2026-11-07T06:22:47Z"
 revision_history:
   - revision: 2
@@ -117,6 +117,16 @@ revision_history:
       - priority_score
       - priority_signals
     maintenance: true
+  - revision: 12
+    at: "2027-01-02T06:47:53Z"
+    checksum: sha256:b0eedd67f54c12ac36b64edaf724934404eebfc2304f666d1a848380330111d3
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Linux Kernel: TCP IPv4 race condition memory corruption (CVE-2026-98432)'
 slug: 2026-10-linux-kernel-tcp-race
 description: A race condition in the Linux kernel IPv4 TCP handshake allows remote unauthenticated attackers to trigger a use-after-free, potentially leading to kernel memory corruption or root code execution.
@@ -211,7 +221,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-98432
     cvss: 9.8
-    epss: 0.85109
+    epss: 0.84795
     kev_status: "false"
 references:
   - https://thehackernews.com/2026/10/linux-kernel-tcp-flaw-with-98-cvss.html

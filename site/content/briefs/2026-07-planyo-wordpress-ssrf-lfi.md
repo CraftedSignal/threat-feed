@@ -1,7 +1,7 @@
 ---
 brief_id: brief-2026-07-planyo-wordpress-ssrf-lfi
 event_id: brief-2026-07-planyo-wordpress-ssrf-lfi
-revision: 2
+revision: 3
 activity_at: "2027-01-02T05:27:26Z"
 revision_history:
   - revision: 2
@@ -30,6 +30,16 @@ revision_history:
       - updates
     source_urls:
       - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-ANIRBALA98-CVE-2026-3576&utm_source=rss&utm_medium=rss
+  - revision: 3
+    at: "2027-01-02T06:47:53Z"
+    checksum: sha256:f68966e319360383605e76e186c0dbd82e1d53e2d2cf19172a2d1d5f5d30d2d7
+    summary: Refreshed derived CVE risk data
+    changed_fields:
+      - cves
+      - priority
+      - priority_score
+      - priority_signals
+    maintenance: true
 title: 'Planyo Online Reservation System: Arbitrary File Read via SSRF (CVE-2026-3576)'
 slug: 2026-07-planyo-wordpress-ssrf-lfi
 description: The Planyo Online Reservation System plugin for WordPress through version 3.0 contains an unauthenticated Server-Side Request Forgery vulnerability in the ulap.php AJAX proxy, allowing attackers to read arbitrary local files.
@@ -93,7 +103,7 @@ mitre_ttps:
 cves:
   - id: CVE-2026-3576
     cvss: 7.2
-    epss: 0.0039
+    epss: 0.17765
     kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-3576
