@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-10-drupal-path-disclosure
 event_id: brief-2026-10-drupal-path-disclosure
-revision: 5
-activity_at: "2027-01-02T12:04:59Z"
+revision: 6
+activity_at: "2027-01-02T12:50:39Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T03:08:45Z"
@@ -53,11 +53,22 @@ revision_history:
       - updates
     source_urls:
       - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5104
+  - revision: 6
+    at: "2027-01-02T12:50:39Z"
+    checksum: sha256:f794bc5a68b8a9e2f54ad44edff255a906cb33baa433815f1e7c253a767a6949
+    summary: added coverage for Drupal
+    changed_fields:
+      - action_plan
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5102
 title: Full Path Disclosure Vulnerability in Drupal 11.x-dev
 slug: 2026-10-drupal-path-disclosure
 description: CVE-2024-45440 is a full path disclosure vulnerability in Drupal 11.x-dev allowing unauthenticated attackers to leak server-side filesystem paths via the authorize.php endpoint.
 date: "2026-10-02T16:37:18Z"
-lastmod: "2027-01-02T12:04:21Z"
+lastmod: "2027-01-02T12:50:08Z"
 type: advisory
 types:
   - advisory
@@ -108,11 +119,14 @@ references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5171
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5107
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5104
+  - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5102
 action_plan:
   priority: elevated
   owners:
     - SOC
     - IT Operations
+    - Detection Engineering
+    - Application Security
   immediate_actions:
     - action: Patch or remove vulnerable Drupal 11.x-dev installations
       owner: IT Operations
@@ -125,11 +139,18 @@ action_plan:
       evidence: Source states multiple vulnerabilities exist in Drupal requiring mitigation.
     - action: Inventory all Drupal instances across the organization to prepare for upcoming vendor patches.
       evidence: Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Drupal ausnutzen, um Dateien zu manipulieren.
+    - action: Inventory Drupal installations across the enterprise and monitor official Drupal security channels for patch releases.
+      owner: Application Security
+      evidence: Source advisory identifies Drupal as affected by a cross-site scripting vulnerability.
   enrichment_needed:
     - item: Confirmation of patches released by the Drupal community
       owner: CTI
       reason: To ensure permanent remediation
       evidence: Vulnerability analysis
+    - item: Drupal Security Advisory details for WID-SEC-2026-5102
+      owner: Vulnerability Management
+      reason: Source notice lacks specific version numbers, fixed releases, and CVE identifiers.
+      evidence: The source advisory only states that a vulnerability allows cross-site scripting.
   hunt_leads:
     - lead: Search logs for unusual access to /core/authorize.php
       technique_id: T1592
@@ -156,6 +177,11 @@ action_plan:
     - priority: short_term
       action: Monitor Drupal advisory channels and apply security updates as soon as Drupal releases fixes for the file manipulation vulnerability.
       evidence: Ein entfernter, anonymer Angreifer kann eine Schwachstelle in Drupal ausnutzen, um Dateien zu manipulieren.
+    - priority: medium_term
+      action: Review user privileges and restrict content input permissions for untrusted users in Drupal.
+      owner: Application Security
+      addresses: Drupal instances
+      evidence: Vulnerability requires authentication to execute the cross-site scripting attack.
   gaps:
     - Source lacks specific CVE identifiers and fixed release version strings.
 updates:
@@ -187,6 +213,13 @@ updates:
       - bsi
     source_urls:
       - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5104
+  - at: "2027-01-02T12:50:08Z"
+    level: L1
+    summary: added coverage for Drupal
+    sources:
+      - bsi
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5102
 ---
 
 ## Overview
