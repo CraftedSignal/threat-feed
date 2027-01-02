@@ -1,13 +1,29 @@
 ---
 brief_id: brief-2027-01-mozilla-security-updates
 event_id: brief-2027-01-mozilla-security-updates
-revision: 1
-activity_at: "2027-01-02T02:29:34Z"
+revision: 2
+activity_at: "2027-01-02T02:43:30Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T02:43:30Z"
+    checksum: sha256:17d19141bac68dde52e5d77d1f582daf06fefcdbe1003334756723d6d57f2e08
+    summary: added CVE-2026-147704, CVE-2026-147705, CVE-2026-147707
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147704
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147705
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147707
 title: Mozilla Security Updates - January 2027
 slug: 2027-01-mozilla-security-updates
 description: Roundup of Mozilla security advisories published in January 2027.
 date: "2027-01-02T02:29:34Z"
-lastmod: "2027-01-02T02:29:34Z"
+lastmod: "2027-01-02T02:42:10Z"
 type: threat
 types:
   - threat
@@ -19,12 +35,41 @@ tags:
   - roundup
 vendors:
   - Mozilla
+cve_verification:
+  CVE-2026-147031:
+    status: verified
+    source: cve_program
+    checked_at: 2027-01-02T02:42:09.76226336Z
+  CVE-2026-147704:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T02:42:10.013586336Z
+  CVE-2026-147705:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T02:42:10.299218882Z
+  CVE-2026-147707:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T02:42:10.550546208Z
 cves:
   - id: CVE-2026-147031
     product: Firefox (< 162)
-    kev_status: unknown
+    kev_status: "false"
+  - id: CVE-2026-147704
+    cvss: 7.5
+    epss: 0.00238
+    kev_status: "false"
+  - id: CVE-2026-147705
+    cvss: 9.1
+    epss: 0.00413
+    kev_status: "false"
+  - id: CVE-2026-147707
+    cvss: 9.8
+    epss: 0.00566
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-147031
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-147707
 updates:
   - at: "2027-01-02T02:29:34Z"
     level: L1
@@ -33,17 +78,28 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147031
+  - at: "2027-01-02T02:42:10Z"
+    level: L2
+    summary: added CVE-2026-147704, CVE-2026-147705, CVE-2026-147707
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147704
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147705
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147707
 ---
 
 ## Overview
 
-This roundup covers 1 Mozilla security vulnerabilities. None are reported as actively exploited at the time of release. The issues affect Firefox.
+This roundup covers 3 Mozilla security vulnerabilities. CVSS base scores range from 7.5 to 9.1. None are reported as actively exploited at the time of release. The issues affect Firefox.
 
 ## Summary
 
 | CVE | Product | Severity | CVSS | EPSS | KEV | Source |
 |-----|---------|----------|------|------|-----|--------|
 | [CVE-2026-147031](#cve-2026-147031) | Firefox (< 162) |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147031) (authoritative) |
+| [CVE-2026-147704](#cve-2026-147704) | n/a | High | 7.5 | 0.24% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147704) (authoritative) |
+| [CVE-2026-147705](#cve-2026-147705) | n/a | Critical | 9.1 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147705) (authoritative) |
 
 
 ## Recommendation
@@ -62,3 +118,15 @@ Affected products:
 - Thunderbird (< 153.9)
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147031
+
+## CVE-2026-147704
+
+Mozilla Thunderbird incorrectly processed email addresses within S/MIME certificate parts not covered by name constraints, allowing the holder of a name-constrained intermediate certificate to spoof signed messages from outside permitted domains and potentially intercept encrypted messages.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147704
+
+## CVE-2026-147705
+
+A vulnerability in Mozilla Thunderbird prior to versions 162 and 153.9 involves improper handling of LF line endings when writing messages to local mbox folders, such as during folder compaction. A body line beginning with 'From ' could be stored without escaping, leading to incorrect reindexing where the remainder of the message is treated as a separate message with attacker-controlled headers and internal flags. This can be leveraged to spoof feed articles and bypass remote content blocking mechanisms.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147705
