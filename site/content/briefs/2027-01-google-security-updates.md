@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 3
-activity_at: "2027-01-02T02:55:33Z"
+revision: 4
+activity_at: "2027-01-02T03:18:37Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -25,11 +25,25 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141708
+  - revision: 4
+    at: "2027-01-02T03:18:37Z"
+    checksum: sha256:7c62c888f1b82b1067765558dfeb6404a4ffe31c8936c52083b0fafd0440ca04
+    summary: added CVE-2026-147975, CVE-2026-6305
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147975
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-6305
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
 date: "2027-01-02T02:34:13Z"
-lastmod: "2027-01-02T02:50:45Z"
+lastmod: "2027-01-02T03:17:32Z"
 type: threat
 types:
   - threat
@@ -44,10 +58,22 @@ tags:
 vendors:
   - Google
 cve_verification:
+  CVE-2026-6305:
+    status: verified
+    source: cve_program
+    checked_at: 2027-01-02T03:17:32.243578691Z
   CVE-2026-141708:
     status: verified
     source: nvd
     checked_at: 2027-01-02T02:50:45.421512718Z
+  CVE-2026-141840:
+    status: verified
+    source: cve_program
+    checked_at: 2027-01-02T03:16:58.363079798Z
+  CVE-2026-147975:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T03:17:16.375043023Z
   CVE-2026-148060:
     status: verified
     source: nvd
@@ -62,8 +88,16 @@ cves:
     cvss: 8.8
     epss: 0.00734
     kev_status: "false"
+  - id: CVE-2026-141840
+    kev_status: "false"
+  - id: CVE-2026-147975
+    cvss: 7.5
+    epss: 0.00399
+    kev_status: "false"
+  - id: CVE-2026-6305
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-141708
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-6305
 updates:
   - at: "2027-01-02T02:34:13Z"
     level: L1
@@ -79,11 +113,26 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141708
+  - at: "2027-01-02T03:16:58Z"
+    level: L2
+    summary: added CVE-2026-141840
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141840
+  - at: "2027-01-02T03:17:16Z"
+    level: L2
+    summary: added CVE-2026-147975, CVE-2026-6305
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147975
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-6305
 ---
 
 ## Overview
 
-This roundup covers 2 Google security vulnerabilities. All have a CVSS base score of 8.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 4 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -91,6 +140,8 @@ This roundup covers 2 Google security vulnerabilities. All have a CVSS base scor
 |-----|---------|----------|------|------|-----|--------|
 | [CVE-2026-148060](#cve-2026-148060) | Chrome (< 159.0.8154.58) | High | 8.8 | 0.75% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148060) (authoritative) |
 | [CVE-2026-141708](#cve-2026-141708) | n/a | High | 8.8 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141708) (authoritative) |
+| [CVE-2026-141840](#cve-2026-141840) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141840) (authoritative) |
+| [CVE-2026-147975](#cve-2026-147975) | n/a | High | 7.5 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147975) (authoritative) |
 
 
 ## Recommendation
@@ -111,3 +162,15 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-148060
 Google Chrome prior to version 158.0.8127.107 contains a use-after-free vulnerability in the Encrypted component. A remote attacker can exploit this flaw by tricking a user into opening a crafted HTML page, leading to arbitrary code execution inside the sandbox.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141708
+
+## CVE-2026-141840
+
+A use-after-free vulnerability exists in the Auth component of Google Chrome prior to version 158.0.8127.107, allowing a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141840
+
+## CVE-2026-147975
+
+A type confusion vulnerability exists in the Extensions component of Google Chrome prior to version 159.0.8154.58, which allows a remote attacker who has already compromised the renderer process to execute arbitrary code within the sandbox via a crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147975

@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-mozilla-security-updates
 event_id: brief-2027-01-mozilla-security-updates
-revision: 5
-activity_at: "2027-01-02T02:55:33Z"
+revision: 6
+activity_at: "2027-01-02T03:18:37Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:43:30Z"
@@ -58,11 +58,23 @@ revision_history:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147107
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147133
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147136
+  - revision: 6
+    at: "2027-01-02T03:18:37Z"
+    checksum: sha256:93c7a97afb949b150cbbb11641af4abd1c9f4a2f3f2c7413abeda5d84900083f
+    summary: added CVE-2026-147035
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147035
 title: Mozilla Security Updates - January 2027
 slug: 2027-01-mozilla-security-updates
 description: Roundup of Mozilla security advisories published in January 2027.
 date: "2027-01-02T02:29:34Z"
-lastmod: "2027-01-02T02:50:44Z"
+lastmod: "2027-01-02T03:17:18Z"
 type: threat
 types:
   - threat
@@ -79,6 +91,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2027-01-02T02:42:09.76226336Z
+  CVE-2026-147035:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T03:17:18.022254278Z
   CVE-2026-147084:
     status: verified
     source: nvd
@@ -147,20 +163,30 @@ cves:
     cvss: 8.1
     epss: 0.00554
     kev_status: "false"
+  - id: CVE-2026-147035
+    cvss: 8.8
+    epss: 0.00698
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-147136
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-147035
 updates:
   - at: "2027-01-02T02:50:40Z"
     level: L2
-    summary: added CVE-2026-147084 +4
+    summary: added CVE-2026-147084 +3
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147107
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147097
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147133
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147084
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147136
+  - at: "2027-01-02T03:17:18Z"
+    level: L2
+    summary: added CVE-2026-147035
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147035
 ---
 
 ## Overview
