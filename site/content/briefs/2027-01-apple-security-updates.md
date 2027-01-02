@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-apple-security-updates
 event_id: brief-2027-01-apple-security-updates
-revision: 35
-activity_at: "2027-01-02T07:54:08Z"
+revision: 36
+activity_at: "2027-01-02T09:34:42Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T01:43:13Z"
@@ -346,11 +346,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-65388
+  - revision: 36
+    at: "2027-01-02T09:34:42Z"
+    checksum: sha256:36b0680a91155047047d58f244b7534af92e55dc79843df65fe3bf1ea1b6c1aa
+    summary: added CVE-2026-112489
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112489
 title: Apple Security Updates - January 2027
 slug: 2027-01-apple-security-updates
 description: Roundup of Apple security advisories published in January 2027.
 date: "2027-01-01T00:15:04Z"
-lastmod: "2027-01-02T07:44:00Z"
+lastmod: "2027-01-02T09:34:01Z"
 type: threat
 types:
   - threat
@@ -376,6 +388,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2027-01-02T07:44:00.581285528Z
+  CVE-2026-112489:
+    status: verified
+    source: cve_program
+    checked_at: 2027-01-02T09:34:01.929108822Z
   CVE-2026-114023:
     status: verified
     source: cve_program
@@ -516,16 +532,11 @@ cves:
     kev_status: "false"
   - id: CVE-2026-65388
     kev_status: "false"
+  - id: CVE-2026-112489
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-65388
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-112489
 updates:
-  - at: "2027-01-01T11:41:55Z"
-    level: L2
-    summary: added CVE-2026-145406
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-145406
   - at: "2027-01-01T12:27:44Z"
     level: L2
     summary: added CVE-2026-145409
@@ -554,6 +565,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-65388
+  - at: "2027-01-02T09:34:01Z"
+    level: L2
+    summary: added CVE-2026-112489
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-112489
 ---
 
 ## Overview
