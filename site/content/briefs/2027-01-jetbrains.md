@@ -1,12 +1,25 @@
 ---
 brief_id: brief-2027-01-02-jetbrains
 event_id: brief-2027-01-02-jetbrains
-revision: 1
-activity_at: "2027-01-02T06:37:06Z"
+revision: 2
+activity_at: "2027-01-02T07:59:25Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T07:59:25Z"
+    checksum: sha256:7fb03810f7af516e79aac988725ff86f178d6273779eb8a61d90960dbcdf11cc
+    summary: new product
+    changed_fields:
+      - affected_products
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4964
 title: JetBrains TeamCity vulnerabilities addressed in recent security updates
 slug: 2027-01-jetbrains
 description: JetBrains has released security updates for TeamCity addressing multiple vulnerabilities affecting versions prior to 2026.2.1 and 2026.1.5.
 date: "2027-01-02T06:37:06Z"
+lastmod: "2027-01-02T07:58:23Z"
 type: advisory
 types:
   - advisory
@@ -39,6 +52,7 @@ references:
   - https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1181
   - https://www.jetbrains.com/privacy-security/issues-fixed/?product=TeamCity
   - https://blog.jetbrains.com/security/tag/security-bulletin/
+  - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4964
 action_plan:
   priority: elevated
   owners:
@@ -57,6 +71,14 @@ action_plan:
       evidence: JetBrains TeamCity prior to 2026.2.1 and 2026.1.5.
   gaps:
     - Absence of CVE identifiers and detailed technical impact in the advisory.
+updates:
+  - at: "2027-01-02T07:58:23Z"
+    level: L1
+    summary: new product
+    sources:
+      - bsi
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4964
 ---
 
 ## Overview

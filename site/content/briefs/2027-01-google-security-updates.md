@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 30
-activity_at: "2027-01-02T07:54:08Z"
+revision: 31
+activity_at: "2027-01-02T07:59:25Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -336,11 +336,26 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147914
+  - revision: 31
+    at: "2027-01-02T07:59:25Z"
+    checksum: sha256:f7881728e7418347605b613517d0e3800d5417f72d395d27416d62ce18f4056c
+    summary: added CVE-2026-148093, CVE-2026-153274, CVE-2026-95413
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-148093
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153274
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-95413
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
 date: "2027-01-02T02:34:13Z"
-lastmod: "2027-01-02T07:43:52Z"
+lastmod: "2027-01-02T07:58:23Z"
 type: threat
 types:
   - threat
@@ -388,6 +403,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2027-01-02T06:55:26.08272298Z
+  CVE-2026-95413:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T07:58:22.080234499Z
   CVE-2026-95449:
     status: verified
     source: nvd
@@ -472,6 +491,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2027-01-02T06:55:23.220378402Z
+  CVE-2026-148093:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T07:58:23.093902494Z
   CVE-2026-148098:
     status: verified
     source: cve_program
@@ -480,6 +503,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2027-01-02T07:26:22.267041235Z
+  CVE-2026-153274:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T07:58:22.607908951Z
   CVE-2026-153278:
     status: verified
     source: nvd
@@ -600,24 +627,21 @@ cves:
     kev_status: "false"
   - id: CVE-2026-147914
     kev_status: "false"
+  - id: CVE-2026-95413
+    cvss: 7
+    epss: 0.00152
+    kev_status: "false"
+  - id: CVE-2026-153274
+    cvss: 9.6
+    epss: 0.00727
+    kev_status: "false"
+  - id: CVE-2026-148093
+    cvss: 9.6
+    epss: 0.00807
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-147914
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-148093
 updates:
-  - at: "2027-01-02T07:26:22Z"
-    level: L2
-    summary: added CVE-2026-153271, CVE-2026-95465
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-153271
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-95465
-  - at: "2027-01-02T07:33:58Z"
-    level: L2
-    summary: added CVE-2026-153278
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-153278
   - at: "2027-01-02T07:36:04Z"
     level: L2
     summary: added CVE-2026-95449
@@ -632,11 +656,20 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147914
+  - at: "2027-01-02T07:58:22Z"
+    level: L2
+    summary: added CVE-2026-148093, CVE-2026-153274, CVE-2026-95413
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-95413
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-153274
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-148093
 ---
 
 ## Overview
 
-This roundup covers 33 Google security vulnerabilities. CVSS base scores range from 7.3 to 9.6. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 35 Google security vulnerabilities. CVSS base scores range from 7.0 to 9.6. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -675,6 +708,8 @@ This roundup covers 33 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-153278](#cve-2026-153278) | n/a | High | 8.8 | 0.82% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153278) (authoritative) |
 | [CVE-2026-95449](#cve-2026-95449) | n/a | High | 8.1 | 0.48% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-95449) (authoritative) |
 | [CVE-2026-147914](#cve-2026-147914) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147914) (authoritative) |
+| [CVE-2026-95413](#cve-2026-95413) | n/a | High | 7.0 | 0.15% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-95413) (authoritative) |
+| [CVE-2026-153274](#cve-2026-153274) | n/a | Critical | 9.6 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153274) (authoritative) |
 
 
 ## Recommendation
@@ -881,3 +916,15 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-95449
 A privilege elevation vulnerability in the Core component of Google Chrome on Mac prior to version 159.0.8154.58 allows a remote attacker who has already compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147914
+
+## CVE-2026-95413
+
+A use-after-free vulnerability due to a race condition in camera_manager_broker.cc (CameraManagerBroker::~CameraManagerBroker) affects Google Nest displays running firmware prior to F32.0.2. Exploitation could lead to local escalation of privilege requiring user execution privileges and user interaction.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-95413
+
+## CVE-2026-153274
+
+A use-after-free vulnerability exists in the Input component of Google Chrome prior to version 159.0.8154.107. A remote attacker can exploit this via a crafted HTML page combined with social engineering to execute arbitrary code outside the sandbox.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153274

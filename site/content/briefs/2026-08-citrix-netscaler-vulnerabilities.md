@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-08-19-citrix-netscaler-vulnerabilities
 event_id: brief-2026-08-19-citrix-netscaler-vulnerabilities
-revision: 2
-activity_at: "2026-11-19T18:13:06Z"
+revision: 3
+activity_at: "2027-01-02T07:59:25Z"
 revision_history:
   - revision: 2
     at: "2026-11-19T18:13:06Z"
@@ -19,11 +19,29 @@ revision_history:
       - updates
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - revision: 3
+    at: "2027-01-02T07:59:25Z"
+    checksum: sha256:98b0e489b0b474f9e9ab4e5d7e6ca57295a3c6df2fdd2daaa1d4f0157d102221
+    summary: netscaler adc version < 14.1-73.32; netscaler gateway version < 14.1-73.32
+    changed_fields:
+      - affected_products
+      - cpes
+      - cve_verification
+      - cves
+      - exploitation_evidence
+      - lastmod
+      - priority
+      - priority_score
+      - priority_signals
+      - references
+      - updates
+    source_urls:
+      - https://pwn.watch/i/citrix-netscaler-cve-2026-19490
 title: Critical Vulnerabilities in Citrix NetScaler ADC and Gateway
 slug: 2026-08-citrix-netscaler-vulnerabilities
 description: Citrix has released patches for critical vulnerabilities including CVE-2026-19490, an authentication bypass, and CVE-2026-19489, a memory overflow vulnerability affecting NetScaler ADC and Gateway appliances.
 date: "2026-08-19T16:34:49Z"
-lastmod: "2026-11-19T18:12:21Z"
+lastmod: "2027-01-02T07:58:23Z"
 type: threat
 types:
   - threat
@@ -33,7 +51,7 @@ exploited: true
 exploitation_evidence:
   status: confirmed_active
   source_url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
-  observed_at: "2026-09-09T00:00:00Z"
+  observed_at: "2026-08-19T16:34:49Z"
   confidence: high
 source_assessment:
   reliability: A
@@ -43,6 +61,11 @@ source_assessment:
 qa_status:
   verdict: pass
   validation_status: Source documentation sufficient
+cpes:
+  - cpe:2.3:a:citrix:netscaler_application_delivery_controller:*:*:*:*:-:*:*:*
+  - cpe:2.3:a:citrix:netscaler_application_delivery_controller:*:*:*:*:fips:*:*:*
+  - cpe:2.3:a:citrix:netscaler_application_delivery_controller:*:*:*:*:ndcpp:*:*:*
+  - cpe:2.3:a:citrix:netscaler_gateway:*:*:*:*:*:*:*:*
 has_poc: true
 poc_references:
   - https://sploitus.com/exploit?id=C7258768-3C7D-5799-A91E-232A4B91B9BD&utm_source=rss&utm_medium=rss
@@ -58,14 +81,29 @@ products:
 product_versions:
   - product: NetScaler ADC
     range: 13.1, 14.1
+  - product: NetScaler ADC
+    range: < 14.1-73.32
   - product: NetScaler Gateway
     range: 13.1, 14.1
+  - product: NetScaler Gateway
+    range: < 14.1-73.32
+cve_verification:
+  CVE-2026-19489:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T07:16:06.92402056Z
+  CVE-2026-19490:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T07:16:07.186902426Z
 cves:
   - id: CVE-2026-19489
-    epss: 0.00388
-    kev_status: unknown
+    cvss: 8.8
+    epss: 0.0332
+    kev_status: "false"
   - id: CVE-2026-19490
-    epss: 0.03372
+    cvss: 9.8
+    epss: 0.74238
     kev: true
     kev_status: "true"
 references:
@@ -77,6 +115,11 @@ references:
   - https://sploitus.com/exploit?id=C7258768-3C7D-5799-A91E-232A4B91B9BD&utm_source=rss&utm_medium=rss
   - https://www.cisa.gov/news-events/alerts/2026/09/09/cisa-adds-four-known-exploited-vulnerabilities-catalog
   - https://www.securityweek.com/critical-netscaler-vulnerability-exploited-in-attacks/
+  - https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/
+  - https://pwn.watch/i/citrix-netscaler-cve-2026-19490
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-19490
+  - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - https://blog.ostorlab.co/citrix-netscaler-auth-bypass-cve-2026-19490.html
 action_plan:
   priority: immediate_escalation
   owners:
@@ -115,6 +158,13 @@ updates:
       - cisa-kev
     source_urls:
       - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  - at: "2027-01-02T07:58:23Z"
+    level: L2
+    summary: netscaler adc version < 14.1-73.32; netscaler gateway version < 14.1-73.32
+    sources:
+      - pwn-watch
+    source_urls:
+      - https://pwn.watch/i/citrix-netscaler-cve-2026-19490
 ---
 
 ## Overview

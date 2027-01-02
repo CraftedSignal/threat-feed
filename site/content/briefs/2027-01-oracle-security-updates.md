@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-oracle-security-updates
 event_id: brief-2027-01-oracle-security-updates
-revision: 7
-activity_at: "2027-01-02T06:26:34Z"
+revision: 8
+activity_at: "2027-01-02T07:59:25Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T03:18:37Z"
@@ -65,11 +65,24 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101660
+  - revision: 8
+    at: "2027-01-02T07:59:25Z"
+    checksum: sha256:6576d0e8d59b21e997afa617cec691272440d45a78713d385d347aa01ae66d68
+    summary: added CVE-2026-101682
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101682
 title: Oracle Security Updates - January 2027
 slug: 2027-01-oracle-security-updates
 description: Roundup of Oracle security advisories published in January 2027.
 date: "2027-01-02T02:57:03Z"
-lastmod: "2027-01-02T06:19:53Z"
+lastmod: "2027-01-02T07:58:20Z"
 type: threat
 types:
   - threat
@@ -79,6 +92,7 @@ exploitation_evidence:
   status: unknown
 cpes:
   - cpe:2.3:a:oracle:isetup:*:*:*:*:*:*:*:*
+  - cpe:2.3:a:oracle:mobile_field_service:*:*:*:*:*:*:*:*
 tags:
   - roundup
 vendors:
@@ -86,20 +100,24 @@ vendors:
 cve_verification:
   CVE-2026-101645:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T04:56:49.016593696Z
+    source: cve_program
+    checked_at: 2027-01-02T07:58:02.041043954Z
   CVE-2026-101660:
     status: verified
+    source: nvd
+    checked_at: 2027-01-02T07:58:02.26544237Z
+  CVE-2026-101682:
+    status: verified
     source: cve_program
-    checked_at: 2027-01-02T06:19:53.458400985Z
+    checked_at: 2027-01-02T07:58:07.747853907Z
   CVE-2026-127432:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T04:56:49.275908042Z
+    source: cve_program
+    checked_at: 2027-01-02T07:58:13.792645685Z
   CVE-2026-127580:
     status: verified
-    source: nvd
-    checked_at: 2027-01-02T04:56:49.568021598Z
+    source: cve_program
+    checked_at: 2027-01-02T07:58:20.425140734Z
 cves:
   - id: CVE-2026-127580
     product: Hospitality OPERA 5 Property Services (5.6.27.0 - 5.6.27.9, 5.6.28.0 - 5.6.28.3)
@@ -115,9 +133,13 @@ cves:
     epss: 0.00312
     kev_status: "false"
   - id: CVE-2026-101660
+    cvss: 7.5
+    epss: 0.00461
+    kev_status: "false"
+  - id: CVE-2026-101682
     kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-101660
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-101682
 updates:
   - at: "2027-01-02T02:57:03Z"
     level: L1
@@ -147,6 +169,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101660
+  - at: "2027-01-02T07:58:20Z"
+    level: L2
+    summary: added CVE-2026-101682
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101682
 ---
 
 ## Overview
