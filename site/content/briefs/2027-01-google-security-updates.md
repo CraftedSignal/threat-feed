@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 60
-activity_at: "2027-01-02T10:48:18Z"
+revision: 61
+activity_at: "2027-01-02T10:50:25Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -653,11 +653,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-95443
+  - revision: 61
+    at: "2027-01-02T10:50:25Z"
+    checksum: sha256:97ef17b89b950d98f51953ac8f30f9b295576423f397e7cd7ed2104942048a1a
+    summary: added CVE-2026-131063
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-131063
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
 date: "2027-01-02T02:34:13Z"
-lastmod: "2027-01-02T10:44:39Z"
+lastmod: "2027-01-02T10:49:42Z"
 type: threat
 types:
   - threat
@@ -785,6 +797,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2027-01-02T08:27:19.81325613Z
+  CVE-2026-131063:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T10:49:41.662361968Z
   CVE-2026-131093:
     status: verified
     source: cve_program
@@ -1087,16 +1103,13 @@ cves:
     cvss: 7.8
     epss: 0.00158
     kev_status: "false"
+  - id: CVE-2026-131063
+    cvss: 8.3
+    epss: 0.00372
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-95443
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-131063
 updates:
-  - at: "2027-01-02T10:12:56Z"
-    level: L2
-    summary: added CVE-2026-153282
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-153282
   - at: "2027-01-02T10:15:04Z"
     level: L2
     summary: added CVE-2026-148103
@@ -1125,6 +1138,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-95443
+  - at: "2027-01-02T10:49:42Z"
+    level: L2
+    summary: added CVE-2026-131063
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-131063
 ---
 
 ## Overview
