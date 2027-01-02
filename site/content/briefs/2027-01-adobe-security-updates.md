@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-adobe-security-updates
 event_id: brief-2027-01-adobe-security-updates
-revision: 2
-activity_at: "2027-01-02T07:07:05Z"
+revision: 3
+activity_at: "2027-01-02T07:14:04Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T07:07:05Z"
@@ -15,6 +15,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-132886
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-133508
+  - revision: 3
+    at: "2027-01-02T07:14:04Z"
+    checksum: sha256:74df6adc56208a3a1cfccf90970e49a13258abf50077b155f2c42e24e1cd6857
+    summary: added CVE-2026-132886, CVE-2026-133508
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-132886
       - https://nvd.nist.gov/vuln/detail/CVE-2026-133508
@@ -107,7 +116,7 @@ updates:
 
 ## Overview
 
-This roundup covers 4 Adobe security vulnerabilities. All have a CVSS base score of 8.8. None are reported as actively exploited at the time of release. The issues affect Acrobat for Edge.
+This roundup covers 5 Adobe security vulnerabilities. All have a CVSS base score of 8.8. None are reported as actively exploited at the time of release. The issues affect Acrobat for Edge.
 
 ## Summary
 
@@ -117,6 +126,7 @@ This roundup covers 4 Adobe security vulnerabilities. All have a CVSS base score
 | [CVE-2026-121279](#cve-2026-121279) | n/a | High | 8.8 | 1.79% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-121279) (authoritative) |
 | [CVE-2026-133509](#cve-2026-133509) | n/a | High | 8.8 | 1.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133509) (authoritative) |
 | [CVE-2026-132886](#cve-2026-132886) | n/a | High | 8.8 | 1.79% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132886) (authoritative) |
+| [CVE-2026-133508](#cve-2026-133508) | n/a | High | 8.8 | 1.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-133508) (authoritative) |
 
 
 ## Recommendation
@@ -149,3 +159,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-133509
 Acrobat for Edge is affected by a use-after-free vulnerability that allows arbitrary code execution in the current user's context when a user opens a malicious file.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132886
+
+## CVE-2026-133508
+
+Adobe Acrobat for Edge is affected by an out-of-bounds write vulnerability (CVE-2026-133508) that can lead to arbitrary code execution in the context of the current user. Exploitation requires user interaction via opening a malicious file.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-133508

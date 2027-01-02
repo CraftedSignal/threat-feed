@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 22
-activity_at: "2027-01-02T07:07:05Z"
+revision: 23
+activity_at: "2027-01-02T07:14:04Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -246,6 +246,15 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141804
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-145571
+  - revision: 23
+    at: "2027-01-02T07:14:04Z"
+    checksum: sha256:8658380f956b59d906cf3b9854b645c5bb564e750081d7f82c96e625d3833077
+    summary: added CVE-2026-141804, CVE-2026-145571
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-141804
       - https://nvd.nist.gov/vuln/detail/CVE-2026-145571
@@ -495,7 +504,7 @@ updates:
 
 ## Overview
 
-This roundup covers 26 Google security vulnerabilities. CVSS base scores range from 7.3 to 9.6. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 27 Google security vulnerabilities. CVSS base scores range from 7.3 to 9.6. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -527,6 +536,7 @@ This roundup covers 26 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-95405](#cve-2026-95405) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-95405) (authoritative) |
 | [CVE-2026-58796](#cve-2026-58796) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58796) (authoritative) |
 | [CVE-2026-145571](#cve-2026-145571) | n/a | High | 7.4 | 0.95% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145571) (authoritative) |
+| [CVE-2026-141804](#cve-2026-141804) | n/a | High | 8.3 | 0.60% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-141804) (authoritative) |
 
 
 ## Recommendation
@@ -691,3 +701,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58796
 Mesop before 1.3.5 contains a class-level attribute pollution vulnerability in the _recursive_update_dataclass_from_json_obj() function. Unauthenticated attackers can send crafted state JSON via /__ui__ UserEvent state walking non-dunder keys into class-level objects to tamper with configuration or role data and break rendering across all sessions.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145571
+
+## CVE-2026-141804
+
+A use-after-free vulnerability exists in Google Chrome on iOS prior to version 158.0.8127.107, allowing a remote attacker who has compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-141804
