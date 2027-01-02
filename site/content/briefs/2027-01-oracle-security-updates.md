@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-oracle-security-updates
 event_id: brief-2027-01-oracle-security-updates
-revision: 22
-activity_at: "2027-01-02T12:12:05Z"
+revision: 23
+activity_at: "2027-01-02T12:15:02Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T03:18:37Z"
@@ -220,6 +220,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101707
+  - revision: 23
+    at: "2027-01-02T12:15:02Z"
+    checksum: sha256:6a5553f0893ea00afa9d51f9a5c8ee3422280254faa1f7dd419ac299e125757f
+    summary: added CVE-2026-101707
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101707
 title: Oracle Security Updates - January 2027
 slug: 2027-01-oracle-security-updates
 description: Roundup of Oracle security advisories published in January 2027.
@@ -380,7 +388,7 @@ updates:
 
 ## Overview
 
-This roundup covers 11 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Hospitality OPERA 5 Property Services.
+This roundup covers 12 Oracle security vulnerabilities. CVSS base scores range from 7.0 to 8.8. None are reported as actively exploited at the time of release. The issues affect Hospitality OPERA 5 Property Services.
 
 ## Summary
 
@@ -397,6 +405,7 @@ This roundup covers 11 Oracle security vulnerabilities. CVSS base scores range f
 | [CVE-2026-101683](#cve-2026-101683) | n/a | High | 7.0 | 0.15% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101683) (authoritative) |
 | [CVE-2026-101647](#cve-2026-101647) | n/a | High | 7.5 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101647) (authoritative) |
 | [CVE-2026-101694](#cve-2026-101694) | n/a | High | 7.2 | 0.54% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101694) (authoritative) |
+| [CVE-2026-101707](#cve-2026-101707) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101707) (authoritative) |
 
 
 ## Recommendation
@@ -471,3 +480,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101647
 An easily exploitable vulnerability exists in the Admin UI component of Oracle Mobile Field Service within Oracle E-Business Suite versions 12.2.3 through 12.2.15. A high-privileged attacker with network access via HTTPS can compromise the product and achieve full takeover.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101694
+
+## CVE-2026-101707
+
+A vulnerability in the Oracle Concurrent Processing component of Oracle E-Business Suite versions 12.2.3 through 12.2.15 allows unauthenticated attackers with network access via HTTP to compromise confidentiality and integrity.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101707

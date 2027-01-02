@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-apple-security-updates
 event_id: brief-2027-01-apple-security-updates
-revision: 42
-activity_at: "2027-01-02T12:12:05Z"
+revision: 43
+activity_at: "2027-01-02T12:15:02Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T01:43:13Z"
@@ -418,6 +418,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-113929
+  - revision: 43
+    at: "2027-01-02T12:15:02Z"
+    checksum: sha256:45a777d722722d0775a9be30e769a3232d2e98f7731f9956f74134c9974194f4
+    summary: added CVE-2026-113929
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-113929
 title: Apple Security Updates - January 2027
 slug: 2027-01-apple-security-updates
 description: Roundup of Apple security advisories published in January 2027.
@@ -658,7 +666,7 @@ updates:
 
 ## Overview
 
-This roundup covers 21 Apple security vulnerabilities. CVSS base scores range from 7.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
+This roundup covers 22 Apple security vulnerabilities. CVSS base scores range from 7.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
 
 ## Summary
 
@@ -685,6 +693,7 @@ This roundup covers 21 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-112489](#cve-2026-112489) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112489) (authoritative) |
 | [CVE-2026-145441](#cve-2026-145441) | n/a | High | 8.8 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145441) (authoritative) |
 | [CVE-2026-145403](#cve-2026-145403) | n/a | High | 7.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145403) (authoritative) |
+| [CVE-2026-113929](#cve-2026-113929) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113929) (authoritative) |
 
 
 ## Recommendation
@@ -825,3 +834,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145441
 CVE-2026-145403 is a use-after-free vulnerability affecting multiple Apple operating systems and HomeView Software, which could allow a malicious application to cause unexpected system termination or corrupt kernel memory.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145403
+
+## CVE-2026-113929
+
+A logic issue exists in Apple macOS related to App Store and privilege handling, allowing an application to potentially gain root privileges due to inadequate checks. This vulnerability is addressed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, and macOS Tahoe 26.7.4.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-113929
