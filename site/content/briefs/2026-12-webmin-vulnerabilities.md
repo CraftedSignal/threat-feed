@@ -1,12 +1,26 @@
 ---
 brief_id: brief-2026-12-31-webmin-vulnerabilities
 event_id: brief-2026-12-31-webmin-vulnerabilities
-revision: 1
-activity_at: "2026-12-31T19:01:33Z"
+revision: 2
+activity_at: "2027-01-02T03:45:25Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T03:45:25Z"
+    checksum: sha256:71189e5876d94e9aa8452f79cd23540a0ccce2c57972e21f63eaf91c172efb09
+    summary: added coverage for Webmin
+    changed_fields:
+      - action_plan
+      - lastmod
+      - references
+      - tags
+      - updates
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5487
 title: 'Webmin: Multiple security vulnerabilities'
 slug: 2026-12-webmin-vulnerabilities
 description: Webmin is affected by multiple vulnerabilities that can be leveraged for remote code execution, privilege escalation, cross-site scripting (XSS), and security constraint bypass.
 date: "2026-12-31T19:01:33Z"
+lastmod: "2027-01-02T03:44:52Z"
 type: advisory
 types:
   - advisory
@@ -21,18 +35,47 @@ source_assessment:
   likelihood: likely
 qa_status:
   verdict: pass
+tags:
+  - vulnerability
+  - webmin
+  - privilege-escalation
 vendors:
   - Webmin
 products:
   - Webmin
 references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5623
+  - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5487
 action_plan:
   priority: elevated
+  owners:
+    - Security Operations
+    - System Administration
+  immediate_actions:
+    - action: Inventory all internet-facing and internal Webmin instances to assess organizational exposure.
+      owner: System Administration
+      evidence: Advisory notes a remote, anonymous attacker can exploit a vulnerability in Webmin.
+    - action: Restrict network access to Webmin administration ports using firewalls or VPN requirements.
+      owner: Network Engineering
+      evidence: Advisory states the flaw is exploitable by a remote attacker.
   mitigation_plan:
     - priority: immediate
       action: Inventory and restrict network exposure of Webmin instances
       evidence: Webmin is affected by multiple vulnerabilities that can be leveraged for remote code execution, privilege escalation, cross-site scripting (XSS), and security constraint bypass.
+    - priority: immediate
+      action: Monitor vendor channels for official updates and apply patches to Webmin as soon as released.
+      addresses: Webmin vulnerability
+      evidence: Advisory identifies a security flaw allowing security bypass and privilege escalation.
+  gaps:
+    - Affected and fixed software versions are not yet disclosed by the source.
+updates:
+  - at: "2027-01-02T03:44:52Z"
+    level: L1
+    summary: added coverage for Webmin
+    sources:
+      - bsi
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5487
 ---
 
 ## Overview
