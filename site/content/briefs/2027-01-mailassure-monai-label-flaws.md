@@ -1,12 +1,25 @@
 ---
 brief_id: brief-2027-01-02-mailassure-monai-label-flaws
 event_id: brief-2027-01-02-mailassure-monai-label-flaws
-revision: 1
-activity_at: "2027-01-02T08:27:38Z"
+revision: 2
+activity_at: "2027-01-02T09:59:22Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T09:59:22Z"
+    checksum: sha256:a01b6c07991474af54008f698008f09366045de1d20832780dad881cedcfffa5
+    summary: KEV CVE-2025-3248
+    changed_fields:
+      - cves
+      - iocs
+      - lastmod
+      - updates
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 title: 'N-able MailAssure and MONAI Label: Critical Vulnerabilities Exploited in the Wild (CVE-2026-134624, CVE-2026-133968)'
 slug: 2027-01-mailassure-monai-label-flaws
 description: CISA added CVE-2026-134624 and CVE-2026-133968 to its Known Exploited Vulnerabilities catalog after observing active exploitation, including agentic AI framework attacks leveraging MONAI Label for remote code execution.
 date: "2027-01-02T08:27:38Z"
+lastmod: "2027-01-02T09:58:32Z"
 type: threat
 types:
   - threat
@@ -79,7 +92,8 @@ mitre_ttps:
     confidence_band: high
 cves:
   - id: CVE-2025-3248
-    kev_status: unknown
+    kev: true
+    kev_status: "true"
   - id: CVE-2026-133968
     cvss: 9.8
     epss: 0.7798
@@ -138,6 +152,14 @@ action_plan:
       owner: IT Operations
       addresses: CVE-2026-133968
       evidence: 'CVE-2026-133968 / MONAI Label: fixed release 0.8.6'
+updates:
+  - at: "2027-01-02T09:58:32Z"
+    level: L3
+    summary: KEV CVE-2025-3248
+    sources:
+      - cisa-kev
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 ---
 
 ## Overview
