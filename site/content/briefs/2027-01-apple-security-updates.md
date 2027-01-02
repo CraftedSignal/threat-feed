@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-apple-security-updates
 event_id: brief-2027-01-apple-security-updates
-revision: 46
-activity_at: "2027-01-02T15:27:42Z"
+revision: 47
+activity_at: "2027-01-02T15:29:25Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T01:43:13Z"
@@ -458,6 +458,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-145381
+  - revision: 47
+    at: "2027-01-02T15:29:25Z"
+    checksum: sha256:ce31d35a7c151279a7a0329a2a555fe039515f744ab11dff0df1617576741ff5
+    summary: added CVE-2026-145381
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-145381
 title: Apple Security Updates - January 2027
 slug: 2027-01-apple-security-updates
 description: Roundup of Apple security advisories published in January 2027.
@@ -716,7 +724,7 @@ updates:
 
 ## Overview
 
-This roundup covers 23 Apple security vulnerabilities. CVSS base scores range from 7.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
+This roundup covers 24 Apple security vulnerabilities. CVSS base scores range from 7.0 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
 
 ## Summary
 
@@ -740,11 +748,12 @@ This roundup covers 23 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-145439](#cve-2026-145439) | n/a | High | 7.5 | 0.64% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145439) (authoritative) |
 | [CVE-2026-114023](#cve-2026-114023) | n/a | High | 8.8 | 0.83% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-114023) (authoritative) |
 | [CVE-2026-65388](#cve-2026-65388) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-65388) (authoritative) |
-| [CVE-2026-112489](#cve-2026-112489) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112489) (authoritative) |
+| [CVE-2026-112489](#cve-2026-112489) | n/a | High | 7.0 | 0.13% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112489) (authoritative) |
 | [CVE-2026-145441](#cve-2026-145441) | n/a | High | 8.8 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145441) (authoritative) |
 | [CVE-2026-145403](#cve-2026-145403) | n/a | High | 7.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145403) (authoritative) |
 | [CVE-2026-113929](#cve-2026-113929) | n/a | High | 7.8 | 0.35% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-113929) (authoritative) |
 | [CVE-2026-132352](#cve-2026-132352) | n/a | High | 7.8 | 0.17% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132352) (authoritative) |
+| [CVE-2026-145381](#cve-2026-145381) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145381) (authoritative) |
 
 
 ## Recommendation
@@ -897,3 +906,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-113929
 A logic issue in the Apple Kernel on macOS allows a local attacker or application to elevate privileges or cause unexpected system termination due to a use-after-free vulnerability.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-132352
+
+## CVE-2026-145381
+
+An authentication issue in macOS related to state management allows an app to gain root privileges. This vulnerability is addressed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, and macOS Tahoe 26.7.4.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145381
