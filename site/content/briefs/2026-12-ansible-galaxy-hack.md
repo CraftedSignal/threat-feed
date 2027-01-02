@@ -1,12 +1,29 @@
 ---
 brief_id: brief-2026-12-29-ansible-galaxy-hack
 event_id: brief-2026-12-29-ansible-galaxy-hack
-revision: 1
-activity_at: "2026-12-29T14:04:17Z"
+revision: 2
+activity_at: "2027-01-02T16:10:25Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T16:10:25Z"
+    checksum: sha256:cb480f3da94e777d976225d6bc75d9998510ec7e21b95df293155ba9a4482d7a
+    summary: added coverage for Red Hat Ansible Automation Platform 2.4 for RHEL 8 +10 products
+    changed_fields:
+      - action_plan
+      - affected_products
+      - cves
+      - lastmod
+      - priority_signals
+      - references
+      - tags
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-146619
 title: 'Red Hat Ansible Galaxy: Zero-Day exploitation and credential exposure'
 slug: 2026-12-ansible-galaxy-hack
 description: Red Hat is investigating a security incident involving a zero-day vulnerability in Ansible Galaxy that allowed arbitrary code execution and the exposure of administrative and third-party credentials in public logs.
 date: "2026-12-29T14:04:17Z"
+lastmod: "2027-01-02T16:10:18Z"
 type: threat
 types:
   - threat
@@ -26,12 +43,25 @@ tags:
   - supply-chain
   - vulnerability
   - credential-exposure
+  - remote-code-execution
+  - ansible
 vendors:
   - Red Hat
 products:
   - Ansible Galaxy
   - Galaxy NG
   - Private Automation Hub
+  - Red Hat Ansible Automation Platform 2
+  - Red Hat Ansible Automation Platform 2.4
+  - Red Hat Ansible Automation Platform 2.4 for RHEL 8
+  - Red Hat Ansible Automation Platform 2.4 for RHEL 9
+  - Red Hat Ansible Automation Platform 2.5
+  - Red Hat Ansible Automation Platform 2.5 for RHEL 8
+  - Red Hat Ansible Automation Platform 2.5 for RHEL 9
+  - Red Hat Ansible Automation Platform 2.6
+  - Red Hat Ansible Automation Platform 2.6 for RHEL 9
+  - Red Hat Ansible Automation Platform 2.7
+  - Red Hat Ansible Automation Platform 2.7 for RHEL 9
 mitre_ttps:
   - tactic_id: TA0001
     tactic_name: Initial Access
@@ -39,8 +69,14 @@ mitre_ttps:
     technique_name: Exploit Public-Facing Application
     evidence: The intrusion, involving exploitation of a zero-day vulnerability, was discovered by security firm Lava, which traced it to a December 7 attack on Galaxy’s production systems.
     confidence_band: high
+cves:
+  - id: CVE-2026-146619
+    kev_status: "false"
 references:
   - https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-146619
+  - https://cveawg.mitre.org/api/cve/CVE-2026-146619
+  - https://access.redhat.com/kb/7152108
 action_plan:
   priority: immediate_escalation
   owners:
@@ -51,6 +87,8 @@ action_plan:
       owner: SOC
       due: 24h
       evidence: Lava found 31 Galaxy API tokens and 62 GitHub user tokens in the logs.
+    - action: Disable run_ansible_doc and run_ansible_lint on all Automation Hub nodes to prevent execution of collection code during import processing.
+      evidence: 'Disable the documentation and lint processing of uploaded and synchronized collections in galaxy-importer by setting both of the following on all Automation Hub nodes: run_ansible_doc = False and run_ansible_lint = False.'
   hunt_leads:
     - lead: Audit logs for unauthorized access or suspicious collection upload activity on internal Private Automation Hub or Galaxy NG instances.
       data_needed:
@@ -66,6 +104,18 @@ action_plan:
       owner: Infrastructure Engineering
       addresses: Supply chain integrity of automated workflows
       evidence: The attacker had obtained Galaxy administrator credentials which could be used to push a malicious update to any collection.
+    - priority: immediate
+      action: Restrict collection upload and import privileges to trusted users and rotate import worker credentials.
+      addresses: CVE-2026-146619
+      evidence: Restrict collection upload and import privileges to trusted users, and rotate any credentials available to the import worker if untrusted collections may have been processed.
+updates:
+  - at: "2027-01-02T16:10:18Z"
+    level: L2
+    summary: added coverage for Red Hat Ansible Automation Platform 2.4 for RHEL 8 +10 products
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-146619
 ---
 
 ## Overview
