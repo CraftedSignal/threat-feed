@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 61
-activity_at: "2027-01-02T10:50:25Z"
+revision: 62
+activity_at: "2027-01-02T10:53:32Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -665,6 +665,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-131063
+  - revision: 62
+    at: "2027-01-02T10:53:32Z"
+    checksum: sha256:390c34f6d90e0986cb51204f00a3e6eae235d0e3748d2d58ae20636fefbcb50c
+    summary: added CVE-2026-131063
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-131063
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
@@ -1149,7 +1157,7 @@ updates:
 
 ## Overview
 
-This roundup covers 55 Google security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 56 Google security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -1210,6 +1218,7 @@ This roundup covers 55 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-126890](#cve-2026-126890) | n/a | High | 8.8 | 0.38% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-126890) (authoritative) |
 | [CVE-2026-147933](#cve-2026-147933) | n/a | Critical | 9.6 | 0.54% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147933) (authoritative) |
 | [CVE-2026-95443](#cve-2026-95443) | n/a | High | 7.8 | 0.16% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-95443) (authoritative) |
+| [CVE-2026-131063](#cve-2026-131063) | n/a | High | 8.3 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-131063) (authoritative) |
 
 
 ## Recommendation
@@ -1548,3 +1557,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147933
 A use-after-free vulnerability exists in the ZxFdServer component of Google Nest connected home devices, specifically within zx_fd_grpc_ipc_builder.cc, due to a raw pointer to a server object that is not cleared when the server is destroyed. This vulnerability can lead to local escalation of privilege requiring user execution privileges.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-95443
+
+## CVE-2026-131063
+
+A use-after-free vulnerability in the CameraCapture component of Google Chrome on Windows prior to 158.0.8127.36 allows a remote attacker to achieve arbitrary code execution outside the sandbox via a crafted HTML page combined with social engineering.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-131063
