@@ -1,19 +1,36 @@
 ---
 brief_id: brief-2027-01-02-december-2026-patch-tuesday
 event_id: brief-2027-01-02-december-2026-patch-tuesday
-revision: 1
-activity_at: "2027-01-02T04:56:46Z"
+revision: 2
+activity_at: "2027-01-02T06:01:25Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T06:01:25Z"
+    checksum: sha256:db367a07798a9959a7e0287ded935a58f3439fa3cbcd3880e05ca63f7dca1e74
+    summary: exploited:true; KEV CVE-2026-139934; KEV CVE-2026-142748; KEV CVE-2026-145693
+    changed_fields:
+      - cves
+      - exploitation_evidence
+      - lastmod
+      - updates
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 title: 'Microsoft Security Updates: December 2026 Patch Tuesday Analysis'
 slug: 2027-01-december-2026-patch-tuesday
 description: Microsoft's December 2026 security updates address 1,314 vulnerabilities, including 105 critical issues and four zero-days, with active exploitation confirmed for Azure API Management (CVE-2026-139934) and Microsoft Exchange Server (CVE-2026-145693).
 date: "2027-01-02T04:56:46Z"
+lastmod: "2027-01-02T06:00:34Z"
 type: threat
 types:
   - threat
 severities:
   - critical
+exploited: true
 exploitation_evidence:
-  status: unknown
+  status: confirmed_active
+  source_url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  observed_at: "2026-12-04T00:00:00Z"
+  confidence: high
 source_assessment:
   reliability: A
   credibility: "1"
@@ -127,15 +144,18 @@ cves:
   - id: CVE-2026-132566
     kev_status: unknown
   - id: CVE-2026-139934
-    kev_status: unknown
+    kev: true
+    kev_status: "true"
   - id: CVE-2026-141671
     kev_status: unknown
   - id: CVE-2026-142748
-    kev_status: unknown
+    kev: true
+    kev_status: "true"
   - id: CVE-2026-144371
     kev_status: unknown
   - id: CVE-2026-145693
-    kev_status: unknown
+    kev: true
+    kev_status: "true"
   - id: CVE-2026-20961
     kev_status: unknown
 references:
@@ -182,6 +202,14 @@ action_plan:
       evidence: Microsoft addressed 1,314 vulnerabilities in its December 2026 security update release.
   gaps:
     - Missing downloadable patch details for server-side managed cloud services such as Azure API Management.
+updates:
+  - at: "2027-01-02T06:00:34Z"
+    level: L3
+    summary: exploited:true; KEV CVE-2026-139934; KEV CVE-2026-142748; KEV CVE-2026-145693
+    sources:
+      - cisa-kev
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 ---
 
 ## Overview
