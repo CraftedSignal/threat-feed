@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-oracle-security-updates
 event_id: brief-2027-01-oracle-security-updates
-revision: 8
-activity_at: "2027-01-02T07:59:25Z"
+revision: 9
+activity_at: "2027-01-02T08:03:39Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T03:18:37Z"
@@ -76,6 +76,14 @@ revision_history:
       - lastmod
       - references
       - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-101682
+  - revision: 9
+    at: "2027-01-02T08:03:39Z"
+    checksum: sha256:e7b6d73ef9bc1dc17220837c3b2ba708dd018e35d0fbbdee5c6e97d08b67a383
+    summary: added CVE-2026-101682
+    changed_fields:
+      - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101682
 title: Oracle Security Updates - January 2027
@@ -180,7 +188,7 @@ updates:
 
 ## Overview
 
-This roundup covers 4 Oracle security vulnerabilities. CVSS base scores range from 7.5 to 8.6. None are reported as actively exploited at the time of release. The issues affect Hospitality OPERA 5 Property Services.
+This roundup covers 5 Oracle security vulnerabilities. CVSS base scores range from 7.5 to 8.6. None are reported as actively exploited at the time of release. The issues affect Hospitality OPERA 5 Property Services.
 
 ## Summary
 
@@ -189,7 +197,8 @@ This roundup covers 4 Oracle security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-127580](#cve-2026-127580) | Hospitality OPERA 5 Property Services (5.6.27.0 - 5.6.27.9, 5.6.28.0 - 5.6.28.3) | High | 8.1 | 0.24% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127580) (authoritative) |
 | [CVE-2026-101645](#cve-2026-101645) | n/a | High | 7.5 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101645) (authoritative) |
 | [CVE-2026-127432](#cve-2026-127432) | n/a | High | 8.6 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-127432) (authoritative) |
-| [CVE-2026-101660](#cve-2026-101660) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101660) (authoritative) |
+| [CVE-2026-101660](#cve-2026-101660) | n/a | High | 7.5 | 0.46% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101660) (authoritative) |
+| [CVE-2026-101682](#cve-2026-101682) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-101682) (authoritative) |
 
 
 ## Recommendation
@@ -222,3 +231,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-127432
 An easily exploitable vulnerability exists in the Admin UI component of Oracle Mobile Field Service within Oracle E-Business Suite versions 12.2.3 through 12.2.15. Unauthenticated attackers can leverage network access via HTTP to gain unauthorized access to critical or all accessible data.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101660
+
+## CVE-2026-101682
+
+An easily exploitable vulnerability exists in the AD Utilities component of the Applications DBA product in Oracle E-Business Suite versions 12.2.3 through 12.2.15. The vulnerability allows an unauthenticated attacker with local logon access and requiring human interaction to compromise and take over Applications DBA, impacting confidentiality, integrity, and availability.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-101682
