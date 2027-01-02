@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 8
-activity_at: "2027-01-02T03:45:25Z"
+revision: 9
+activity_at: "2027-01-02T03:59:49Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -80,11 +80,24 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-95466
+  - revision: 9
+    at: "2027-01-02T03:59:49Z"
+    checksum: sha256:ab12c34ecf653f4101a69d9ecd4ba31016d4655d9a86f490df19af8555861d09
+    summary: added CVE-2026-141778
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141778
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
 date: "2027-01-02T02:34:13Z"
-lastmod: "2027-01-02T03:44:51Z"
+lastmod: "2027-01-02T03:52:48Z"
 type: threat
 types:
   - threat
@@ -115,6 +128,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2027-01-02T02:50:45.421512718Z
+  CVE-2026-141778:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T03:52:48.323168525Z
   CVE-2026-141840:
     status: verified
     source: cve_program
@@ -153,16 +170,13 @@ cves:
     cvss: 8.8
     epss: 0.00248
     kev_status: "false"
+  - id: CVE-2026-141778
+    cvss: 9.6
+    epss: 0.00798
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-95466
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-141778
 updates:
-  - at: "2027-01-02T03:16:58Z"
-    level: L2
-    summary: added CVE-2026-141840
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-141840
   - at: "2027-01-02T03:17:16Z"
     level: L2
     summary: added CVE-2026-147975, CVE-2026-6305
@@ -185,11 +199,18 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-95466
+  - at: "2027-01-02T03:52:48Z"
+    level: L2
+    summary: added CVE-2026-141778
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-141778
 ---
 
 ## Overview
 
-This roundup covers 6 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 7 Google security vulnerabilities. CVSS base scores range from 7.5 to 8.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -201,6 +222,7 @@ This roundup covers 6 Google security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-147975](#cve-2026-147975) | n/a | High | 7.5 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147975) (authoritative) |
 | [CVE-2026-6305](#cve-2026-6305) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-6305) (authoritative) |
 | [CVE-2026-130999](#cve-2026-130999) | n/a | High | 8.3 | 0.38% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-130999) (authoritative) |
+| [CVE-2026-95466](#cve-2026-95466) | n/a | High | 8.8 | 0.25% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-95466) (authoritative) |
 
 
 ## Recommendation
@@ -245,3 +267,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-6305
 A use-after-free vulnerability exists in the Downloads component of Google Chrome on Windows prior to version 158.0.8127.36. A remote attacker can leverage social engineering via a crafted HTML page to execute arbitrary code outside the sandbox.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-130999
+
+## CVE-2026-95466
+
+An authentication bypass vulnerability (CVE-2026-95466) exists in the OpenThread component (src/core/mac/mac.cpp) affecting Google Nest Wifi devices, caused by accepting an insecure default all-zero Key Encryption Key (KEK) for IEEE 802.15.4 KeyIdMode0 frames without verifying if commissioning is active or the KEK is set. An adjacent attacker can leverage this vulnerability to gain privilege escalation onto the Thread mesh without user interaction.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-95466

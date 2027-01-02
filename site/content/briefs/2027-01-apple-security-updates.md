@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-apple-security-updates
 event_id: brief-2027-01-apple-security-updates
-revision: 31
-activity_at: "2027-01-01T13:35:35Z"
+revision: 32
+activity_at: "2027-01-02T03:59:49Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T01:43:13Z"
@@ -306,11 +306,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-145439
+  - revision: 32
+    at: "2027-01-02T03:59:49Z"
+    checksum: sha256:593d7b60e148850485fae357e96b01379f66618b12267e647f797ecc67ee7c2c
+    summary: added CVE-2026-114023
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-114023
 title: Apple Security Updates - January 2027
 slug: 2027-01-apple-security-updates
 description: Roundup of Apple security advisories published in January 2027.
 date: "2027-01-01T00:15:04Z"
-lastmod: "2027-01-01T13:31:42Z"
+lastmod: "2027-01-02T03:58:51Z"
 type: threat
 types:
   - threat
@@ -332,75 +344,79 @@ tags:
 vendors:
   - Apple
 cve_verification:
+  CVE-2026-114023:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T03:58:47.496992402Z
   CVE-2026-132369:
     status: verified
     source: nvd
-    checked_at: 2027-01-01T01:42:11.683280973Z
+    checked_at: 2027-01-02T03:58:48.012994544Z
   CVE-2026-132409:
     status: verified
     source: nvd
-    checked_at: 2027-01-01T02:14:33.233299723Z
+    checked_at: 2027-01-02T03:58:48.23632302Z
   CVE-2026-132415:
     status: verified
     source: nvd
-    checked_at: 2027-01-01T04:10:26.272647622Z
+    checked_at: 2027-01-02T03:58:48.430175218Z
   CVE-2026-132512:
     status: verified
     source: nvd
-    checked_at: 2027-01-01T05:02:25.308075573Z
+    checked_at: 2027-01-02T03:58:48.627715275Z
   CVE-2026-132519:
     status: verified
     source: nvd
-    checked_at: 2027-01-01T06:01:54.427987373Z
+    checked_at: 2027-01-02T03:58:48.827889472Z
   CVE-2026-132520:
     status: verified
     source: nvd
-    checked_at: 2027-01-01T04:05:09.636608978Z
+    checked_at: 2027-01-02T03:58:49.060882599Z
   CVE-2026-132549:
     status: verified
     source: nvd
-    checked_at: 2027-01-01T06:48:05.757634301Z
+    checked_at: 2027-01-02T03:58:49.286192255Z
   CVE-2026-132555:
     status: verified
     source: nvd
-    checked_at: 2027-01-01T07:39:35.935076555Z
+    checked_at: 2027-01-02T03:58:49.484575902Z
   CVE-2026-145377:
     status: verified
     source: nvd
-    checked_at: 2027-01-01T08:25:47.236175789Z
+    checked_at: 2027-01-02T03:58:49.683056179Z
   CVE-2026-145397:
     status: verified
-    source: nvd
-    checked_at: 2027-01-01T09:17:38.001523841Z
+    source: cve_program
+    checked_at: 2027-01-02T03:58:49.945702786Z
   CVE-2026-145404:
     status: verified
-    source: nvd
-    checked_at: 2027-01-01T10:54:29.172462396Z
+    source: cve_program
+    checked_at: 2027-01-02T03:58:50.123615803Z
   CVE-2026-145406:
     status: verified
-    source: nvd
-    checked_at: 2027-01-01T11:41:55.139232463Z
+    source: cve_program
+    checked_at: 2027-01-02T03:58:50.30215418Z
   CVE-2026-145409:
     status: verified
-    source: nvd
-    checked_at: 2027-01-01T12:27:43.900857085Z
+    source: cve_program
+    checked_at: 2027-01-02T03:58:50.482898647Z
   CVE-2026-145427:
     status: verified
-    source: nvd
-    checked_at: 2027-01-01T01:42:12.315668132Z
+    source: cve_program
+    checked_at: 2027-01-02T03:58:50.660343725Z
   CVE-2026-145436:
     status: verified
-    source: nvd
-    checked_at: 2027-01-01T02:51:45.69622463Z
+    source: cve_program
+    checked_at: 2027-01-02T03:58:50.837444772Z
   CVE-2026-145439:
     status: verified
-    source: nvd
-    checked_at: 2027-01-01T13:31:42.520227946Z
+    source: cve_program
+    checked_at: 2027-01-02T03:58:51.01502686Z
 cves:
   - id: CVE-2026-132369
     product: HomeView Software (< 27.3)
     cvss: 7.8
-    epss: 0.00175
+    epss: 0.00183
     kev_status: "false"
   - id: CVE-2026-145427
     cvss: 8.8
@@ -408,7 +424,7 @@ cves:
     kev_status: "false"
   - id: CVE-2026-132409
     cvss: 7.8
-    epss: 0.00301
+    epss: 0.00318
     kev_status: "false"
   - id: CVE-2026-145436
     cvss: 9.8
@@ -428,11 +444,11 @@ cves:
     kev_status: "false"
   - id: CVE-2026-132519
     cvss: 8.8
-    epss: 0.00778
+    epss: 0.00834
     kev_status: "false"
   - id: CVE-2026-132549
     cvss: 7.1
-    epss: 0.00326
+    epss: 0.00351
     kev_status: "false"
   - id: CVE-2026-132555
     cvss: 9.8
@@ -462,16 +478,13 @@ cves:
     cvss: 7.5
     epss: 0.00643
     kev_status: "false"
+  - id: CVE-2026-114023
+    cvss: 8.8
+    epss: 0.0083
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-145439
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-114023
 updates:
-  - at: "2027-01-01T09:17:38Z"
-    level: L2
-    summary: added CVE-2026-145397
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-145397
   - at: "2027-01-01T10:54:29Z"
     level: L2
     summary: added CVE-2026-145404
@@ -500,6 +513,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-145439
+  - at: "2027-01-02T03:58:51Z"
+    level: L2
+    summary: added CVE-2026-114023
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-114023
 ---
 
 ## Overview
