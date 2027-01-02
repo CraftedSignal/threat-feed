@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 26
-activity_at: "2027-01-02T07:34:32Z"
+revision: 27
+activity_at: "2027-01-02T07:37:39Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -295,11 +295,24 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153278
+  - revision: 27
+    at: "2027-01-02T07:37:39Z"
+    checksum: sha256:0753c18530a55120fdb1043f9db36a210e3abd054666f8724d44c0a94d787db3
+    summary: added CVE-2026-95449
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-95449
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
 date: "2027-01-02T02:34:13Z"
-lastmod: "2027-01-02T07:33:58Z"
+lastmod: "2027-01-02T07:36:04Z"
 type: threat
 types:
   - threat
@@ -347,6 +360,10 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2027-01-02T06:55:26.08272298Z
+  CVE-2026-95449:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T07:36:04.510894412Z
   CVE-2026-95465:
     status: verified
     source: cve_program
@@ -545,16 +562,13 @@ cves:
     cvss: 8.8
     epss: 0.00823
     kev_status: "false"
+  - id: CVE-2026-95449
+    cvss: 8.1
+    epss: 0.00481
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-153278
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-95449
 updates:
-  - at: "2027-01-02T07:06:13Z"
-    level: L2
-    summary: added CVE-2026-141804
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-141804
   - at: "2027-01-02T07:26:13Z"
     level: L2
     summary: added CVE-2026-126860, CVE-2026-153271, CVE-2026-95465
@@ -571,11 +585,18 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153278
+  - at: "2027-01-02T07:36:04Z"
+    level: L2
+    summary: added CVE-2026-95449
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-95449
 ---
 
 ## Overview
 
-This roundup covers 30 Google security vulnerabilities. CVSS base scores range from 7.3 to 9.6. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 31 Google security vulnerabilities. CVSS base scores range from 7.3 to 9.6. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -611,6 +632,7 @@ This roundup covers 30 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-126860](#cve-2026-126860) | n/a | High | 8.8 | 0.32% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-126860) (authoritative) |
 | [CVE-2026-153271](#cve-2026-153271) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153271) (authoritative) |
 | [CVE-2026-95465](#cve-2026-95465) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-95465) (authoritative) |
+| [CVE-2026-153278](#cve-2026-153278) | n/a | High | 8.8 | 0.82% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153278) (authoritative) |
 
 
 ## Recommendation
@@ -799,3 +821,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153271
 A logic error vulnerability exists in the send_cmd_thread_fn function within drivers/edgetpu/edgetpu-ikv.c, which could allow a local attacker with user execution privileges to achieve privilege escalation without user interaction.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-95465
+
+## CVE-2026-153278
+
+A use-after-free vulnerability in the WebCodecs component of Google Chrome prior to version 159.0.8154.107 allows a remote attacker to execute arbitrary code within the sandbox via a crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-153278
