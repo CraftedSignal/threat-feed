@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-apple-security-updates
 event_id: brief-2027-01-apple-security-updates
-revision: 38
-activity_at: "2027-01-02T09:48:22Z"
+revision: 39
+activity_at: "2027-01-02T09:53:51Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T01:43:13Z"
@@ -378,6 +378,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-145441
+  - revision: 39
+    at: "2027-01-02T09:53:51Z"
+    checksum: sha256:c1635157194ae5bbe5808540a5cf6f0f6fb6f5f1aebb057fcc3c0061a242312e
+    summary: added CVE-2026-145441
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-145441
 title: Apple Security Updates - January 2027
 slug: 2027-01-apple-security-updates
 description: Roundup of Apple security advisories published in January 2027.
@@ -604,7 +612,7 @@ updates:
 
 ## Overview
 
-This roundup covers 19 Apple security vulnerabilities. CVSS base scores range from 7.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
+This roundup covers 20 Apple security vulnerabilities. CVSS base scores range from 7.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
 
 ## Summary
 
@@ -629,6 +637,7 @@ This roundup covers 19 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-114023](#cve-2026-114023) | n/a | High | 8.8 | 0.83% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-114023) (authoritative) |
 | [CVE-2026-65388](#cve-2026-65388) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-65388) (authoritative) |
 | [CVE-2026-112489](#cve-2026-112489) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112489) (authoritative) |
+| [CVE-2026-145441](#cve-2026-145441) | n/a | High | 8.8 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145441) (authoritative) |
 
 
 ## Recommendation
@@ -757,3 +766,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-65388
 A race condition vulnerability in Apple macOS allows an application to cause unexpected system termination or corrupt kernel memory. This issue is addressed with improved locking in macOS Golden Gate 27.2, macOS Sequoia 15.8.4, and macOS Tahoe 26.7.4.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112489
+
+## CVE-2026-145441
+
+An out-of-bounds write vulnerability in Apple products allows malicious web content processing to cause memory corruption, patched in version 27.3.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145441

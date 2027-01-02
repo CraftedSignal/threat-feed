@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 47
-activity_at: "2027-01-02T09:50:38Z"
+revision: 48
+activity_at: "2027-01-02T09:53:51Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -516,6 +516,15 @@ revision_history:
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-155758
       - https://nvd.nist.gov/vuln/detail/CVE-2026-58861
+  - revision: 48
+    at: "2027-01-02T09:53:51Z"
+    checksum: sha256:e0b08b476a634cc49dfda074c55d06ae2871e684661211d9e947682a8ea3694f
+    summary: added CVE-2026-155758, CVE-2026-58861
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-155758
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-58861
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
@@ -916,7 +925,7 @@ updates:
 
 ## Overview
 
-This roundup covers 45 Google security vulnerabilities. CVSS base scores range from 7.0 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 46 Google security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -967,6 +976,7 @@ This roundup covers 45 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-58931](#cve-2026-58931) | n/a | High | 8.4 | 0.16% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58931) (authoritative) |
 | [CVE-2026-147989](#cve-2026-147989) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147989) (authoritative) |
 | [CVE-2026-155758](#cve-2026-155758) | n/a | High | 7.6 | 0.40% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155758) (authoritative) |
+| [CVE-2026-58861](#cve-2026-58861) | n/a | Medium | 6.1 | 0.24% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-58861) (authoritative) |
 
 
 ## Recommendation
@@ -1245,3 +1255,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147989
 A cross-site scripting (XSS) vulnerability exists in AngularJS versions >=1.0.5 and <1.1.0, or >=1.1.3, where the 'href' attribute of '&lt;area>' elements is not properly sanitized when bound using attribute interpolation, 'ngHref', or 'ngAttrHref'. An attacker controlling the URL of an '&lt;area>' element can achieve arbitrary JavaScript execution within the application's origin when a user clicks the element.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-155758
+
+## CVE-2026-58861
+
+An elevation of privilege vulnerability (CVE-2026-58861) exists in acquireWifiLock of WifiServiceImpl.java on Android devices due to a confused deputy issue, enabling local privilege escalation without requiring special execution privileges or user interaction.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-58861
