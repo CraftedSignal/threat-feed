@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-11-25-adobe-aem-advisory
 event_id: brief-2026-11-25-adobe-aem-advisory
-revision: 2
-activity_at: "2027-01-02T07:27:17Z"
+revision: 3
+activity_at: "2027-01-02T08:19:10Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T07:27:17Z"
@@ -18,11 +18,22 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-119579
+  - revision: 3
+    at: "2027-01-02T08:19:10Z"
+    checksum: sha256:970d36c0739b4ecbd72aeaa64d6cbe62a78cb643d974c88841ae67c970bc2fb6
+    summary: experience manager version AEM
+    changed_fields:
+      - affected_products
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-123253
 title: Adobe Experience Manager vulnerabilities (APSB26-104)
 slug: 2026-11-adobe-aem-advisory
 description: Adobe has released a security advisory addressing multiple vulnerabilities affecting Adobe Experience Manager (AEM) Cloud Service, 6.5, and 6.5 LTS, requiring immediate administrator review and patching.
 date: "2026-11-25T23:21:37Z"
-lastmod: "2027-01-02T07:26:15Z"
+lastmod: "2027-01-02T08:18:10Z"
 type: advisory
 types:
   - advisory
@@ -53,6 +64,7 @@ products:
   - Adobe Experience Manager (AEM) 6.5 LTS (<= Service Pack 3 / 2 / 1 - Cumulative Hotfix for GRANITE-76751)
   - Adobe Experience Manager (AEM) Cloud Service
   - Experience Manager
+  - Experience Manager (AEM)
 product_versions:
   - product: Adobe Experience Manager (AEM) Cloud Service
     range: <= 2026.11.29643
@@ -108,6 +120,8 @@ references:
   - https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1205
   - https://www.adobe.com/trust/security/products/experience-manager/apsb26-104.html
   - https://nvd.nist.gov/vuln/detail/CVE-2026-119579
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-121357
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-123253
 action_plan:
   priority: elevated
   owners:
@@ -136,6 +150,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-119579
+  - at: "2027-01-02T08:18:10Z"
+    level: L2
+    summary: experience manager version AEM
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-123253
 ---
 
 ## Overview

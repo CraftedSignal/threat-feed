@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 34
-activity_at: "2027-01-02T08:14:50Z"
+revision: 35
+activity_at: "2027-01-02T08:19:10Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -381,11 +381,24 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-95425
+  - revision: 35
+    at: "2027-01-02T08:19:10Z"
+    checksum: sha256:0d43b555bb7b4fdcc5b8321f83f96c6ebe72cc4ed7add6675fc697a9ee2807a2
+    summary: added CVE-2026-49916
+    changed_fields:
+      - content
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-49916
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
 date: "2027-01-02T02:34:13Z"
-lastmod: "2027-01-02T08:08:26Z"
+lastmod: "2027-01-02T08:18:25Z"
 type: threat
 types:
   - threat
@@ -409,6 +422,14 @@ cve_verification:
     status: verified
     source: cve_program
     checked_at: 2027-01-02T06:55:24.01270733Z
+  CVE-2026-28654:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T08:17:35.916204918Z
+  CVE-2026-49916:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T08:18:25.108370845Z
   CVE-2026-56916:
     status: verified
     source: cve_program
@@ -677,23 +698,23 @@ cves:
     cvss: 9.8
     epss: 0.00507
     kev_status: "false"
+  - id: CVE-2026-28654
+    cvss: 8.4
+    epss: 0.00255
+    kev_status: "false"
+  - id: CVE-2026-49916
+    cvss: 8.4
+    epss: 0.00234
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-95425
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-49916
 updates:
-  - at: "2027-01-02T07:43:52Z"
-    level: L2
-    summary: added CVE-2026-147914
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147914
   - at: "2027-01-02T07:58:22Z"
     level: L2
-    summary: added CVE-2026-148093, CVE-2026-153274, CVE-2026-95413
+    summary: added CVE-2026-148093, CVE-2026-153274
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-95413
       - https://nvd.nist.gov/vuln/detail/CVE-2026-153274
       - https://nvd.nist.gov/vuln/detail/CVE-2026-148093
   - at: "2027-01-02T08:08:26Z"
@@ -703,11 +724,25 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-95425
+  - at: "2027-01-02T08:17:36Z"
+    level: L2
+    summary: added CVE-2026-28654
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-28654
+  - at: "2027-01-02T08:18:25Z"
+    level: L2
+    summary: added CVE-2026-49916
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-49916
 ---
 
 ## Overview
 
-This roundup covers 37 Google security vulnerabilities. CVSS base scores range from 7.0 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 38 Google security vulnerabilities. CVSS base scores range from 7.0 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -750,6 +785,7 @@ This roundup covers 37 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-153274](#cve-2026-153274) | n/a | Critical | 9.6 | 0.73% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-153274) (authoritative) |
 | [CVE-2026-148093](#cve-2026-148093) | n/a | Critical | 9.6 | 0.81% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148093) (authoritative) |
 | [CVE-2026-95425](#cve-2026-95425) | n/a | Critical | 9.8 | 0.51% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-95425) (authoritative) |
+| [CVE-2026-28654](#cve-2026-28654) | n/a | High | 8.4 | 0.26% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-28654) (authoritative) |
 
 
 ## Recommendation
@@ -980,3 +1016,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-148093
 A use-after-free vulnerability exists in remote_service.cc (StartDescriptorDiscovery) of Google Nest devices, caused by the service object being destroyed from within a synchronous callback during characteristic iteration. This can allow remote code execution without user interaction.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-95425
+
+## CVE-2026-28654
+
+Multiple vulnerabilities, including permission bypasses, denial of service, and elevation of privilege issues, affect Android Automotive OS components. These vulnerabilities can be exploited locally without requiring user interaction or additional execution privileges, potentially leading to denial of service or privilege escalation.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-28654
