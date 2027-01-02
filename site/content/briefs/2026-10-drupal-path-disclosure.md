@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2026-10-drupal-path-disclosure
 event_id: brief-2026-10-drupal-path-disclosure
-revision: 6
-activity_at: "2027-01-02T12:50:39Z"
+revision: 7
+activity_at: "2027-01-02T13:23:50Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T03:08:45Z"
@@ -64,11 +64,22 @@ revision_history:
       - updates
     source_urls:
       - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5102
+  - revision: 7
+    at: "2027-01-02T13:23:50Z"
+    checksum: sha256:c0a290e688408cb825e452e05c0c91ad8f43c6bd710f16ca522ba2133a01df94
+    summary: added coverage for Drupal
+    changed_fields:
+      - action_plan
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-1948
 title: Full Path Disclosure Vulnerability in Drupal 11.x-dev
 slug: 2026-10-drupal-path-disclosure
 description: CVE-2024-45440 is a full path disclosure vulnerability in Drupal 11.x-dev allowing unauthenticated attackers to leak server-side filesystem paths via the authorize.php endpoint.
 date: "2026-10-02T16:37:18Z"
-lastmod: "2027-01-02T12:50:08Z"
+lastmod: "2027-01-02T13:23:28Z"
 type: advisory
 types:
   - advisory
@@ -120,6 +131,7 @@ references:
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5107
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5104
   - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5102
+  - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-1948
 action_plan:
   priority: elevated
   owners:
@@ -142,6 +154,8 @@ action_plan:
     - action: Inventory Drupal installations across the enterprise and monitor official Drupal security channels for patch releases.
       owner: Application Security
       evidence: Source advisory identifies Drupal as affected by a cross-site scripting vulnerability.
+    - action: Inventory all Drupal installations within the organization and monitor official Drupal security channels for patched versions.
+      evidence: Remote, authenticated or anonymous attacker can exploit multiple vulnerabilities in Drupal.
   enrichment_needed:
     - item: Confirmation of patches released by the Drupal community
       owner: CTI
@@ -182,16 +196,14 @@ action_plan:
       owner: Application Security
       addresses: Drupal instances
       evidence: Vulnerability requires authentication to execute the cross-site scripting attack.
+    - priority: short_term
+      action: Apply security updates for Drupal as soon as official patch releases become available.
+      addresses: Multiple vulnerabilities in Drupal
+      evidence: Multiple vulnerabilities in Drupal allowing data manipulation, cross-site scripting, denial of service, and arbitrary code execution.
   gaps:
     - Source lacks specific CVE identifiers and fixed release version strings.
+    - Specific fixed version releases and individual CVE IDs are missing from the source notice.
 updates:
-  - at: "2027-01-02T03:07:14Z"
-    level: L1
-    summary: new product
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2024-45440
   - at: "2027-01-02T07:18:18Z"
     level: L2
     summary: added coverage for Drupal
@@ -220,6 +232,13 @@ updates:
       - bsi
     source_urls:
       - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5102
+  - at: "2027-01-02T13:23:28Z"
+    level: L1
+    summary: added coverage for Drupal
+    sources:
+      - bsi
+    source_urls:
+      - https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-1948
 ---
 
 ## Overview
