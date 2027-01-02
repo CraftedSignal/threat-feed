@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-oracle-security-updates
 event_id: brief-2027-01-oracle-security-updates
-revision: 9
-activity_at: "2027-01-02T08:03:39Z"
+revision: 10
+activity_at: "2027-01-02T08:28:44Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T03:18:37Z"
@@ -86,11 +86,24 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101682
+  - revision: 10
+    at: "2027-01-02T08:28:44Z"
+    checksum: sha256:33fafb5c4c32c70fc1016c8b4bd58ea82b53fc785ed687a6d74f443d9a8d18b2
+    summary: added CVE-2026-87162
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-87162
 title: Oracle Security Updates - January 2027
 slug: 2027-01-oracle-security-updates
 description: Roundup of Oracle security advisories published in January 2027.
 date: "2027-01-02T02:57:03Z"
-lastmod: "2027-01-02T07:58:20Z"
+lastmod: "2027-01-02T08:27:20Z"
 type: threat
 types:
   - threat
@@ -99,6 +112,7 @@ severities:
 exploitation_evidence:
   status: unknown
 cpes:
+  - cpe:2.3:a:oracle:contract_lifecycle_management_for_public_sector:*:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:isetup:*:*:*:*:*:*:*:*
   - cpe:2.3:a:oracle:mobile_field_service:*:*:*:*:*:*:*:*
 tags:
@@ -106,6 +120,10 @@ tags:
 vendors:
   - Oracle
 cve_verification:
+  CVE-2026-87162:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T08:27:20.322313743Z
   CVE-2026-101645:
     status: verified
     source: cve_program
@@ -146,16 +164,13 @@ cves:
     kev_status: "false"
   - id: CVE-2026-101682
     kev_status: "false"
+  - id: CVE-2026-87162
+    cvss: 8.8
+    epss: 0.00324
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-101682
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-87162
 updates:
-  - at: "2027-01-02T02:57:03Z"
-    level: L1
-    summary: posted roundup
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-127580
   - at: "2027-01-02T03:17:32Z"
     level: L2
     summary: added CVE-2026-101645
@@ -184,6 +199,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101682
+  - at: "2027-01-02T08:27:20Z"
+    level: L2
+    summary: added CVE-2026-87162
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-87162
 ---
 
 ## Overview
