@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2024-06-07-netscaler-session-mixup
 event_id: brief-2024-06-07-netscaler-session-mixup
-revision: 2
-activity_at: "2027-01-02T07:07:05Z"
+revision: 3
+activity_at: "2027-01-02T07:51:17Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T07:07:05Z"
@@ -32,18 +32,33 @@ revision_history:
       - updates
     source_urls:
       - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-WATCHTOWRLABS-WATCHTOWR-VS-NETSCALER-CVE-2026-8451&utm_source=rss&utm_medium=rss
+  - revision: 3
+    at: "2027-01-02T07:51:17Z"
+    checksum: sha256:656535920e6a34cb6536e472c25714d835a4a1e7f75496585d53c49960cb7e2b
+    summary: exploited:true; KEV CVE-2026-3055
+    changed_fields:
+      - cves
+      - exploitation_evidence
+      - lastmod
+      - updates
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 title: 'Citrix NetScaler ADC and Gateway: Insufficient input validation memory overread vulnerability (CVE-2026-8451)'
 slug: 2024-06-07-netscaler-session-mixup
 description: A publicly available proof-of-concept and detection artifact generator targets CVE-2026-8451, an insufficient input validation vulnerability leading to memory overread in Citrix NetScaler ADC and NetScaler Gateway when configured as a SAML IDP.
 date: "2024-06-07T10:00:00Z"
-lastmod: "2027-01-02T07:06:05Z"
-type: advisory
+lastmod: "2027-01-02T07:50:27Z"
+type: threat
 types:
-  - advisory
+  - threat
 severities:
   - high
+exploited: true
 exploitation_evidence:
-  status: unknown
+  status: confirmed_active
+  source_url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+  observed_at: "2026-03-30T00:00:00Z"
+  confidence: high
 source_assessment:
   reliability: B
   credibility: "2"
@@ -123,7 +138,8 @@ cves:
   - id: CVE-2026-3055
     cvss: 9.8
     epss: 0.83996
-    kev_status: unknown
+    kev: true
+    kev_status: "true"
   - id: CVE-2026-4368
     epss: 0.03618
     kev_status: unknown
@@ -214,11 +230,6 @@ action_plan:
   gaps:
     - Lack of specific network signature or logging telemetry for memory overread attempts.
 updates:
-  - at: "2026-07-01T04:44:16Z"
-    level: L2
-    summary: added CVE-2026-10816 +2
-    sources:
-      - the-hacker-news
   - at: "2026-07-02T15:09:05Z"
     level: L1
     summary: new IOCs
@@ -241,6 +252,13 @@ updates:
       - sploitus
     source_urls:
       - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-WATCHTOWRLABS-WATCHTOWR-VS-NETSCALER-CVE-2026-8451&utm_source=rss&utm_medium=rss
+  - at: "2027-01-02T07:50:27Z"
+    level: L3
+    summary: exploited:true; KEV CVE-2026-3055
+    sources:
+      - cisa-kev
+    source_urls:
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 ---
 
 ## Overview
