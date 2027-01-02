@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-mozilla-security-updates
 event_id: brief-2027-01-mozilla-security-updates
-revision: 7
-activity_at: "2027-01-02T03:23:11Z"
+revision: 8
+activity_at: "2027-01-02T05:27:26Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:43:30Z"
@@ -78,11 +78,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147035
+  - revision: 8
+    at: "2027-01-02T05:27:26Z"
+    checksum: sha256:64b6cbd69dcdbeb17e7f5f29b61eeb59b0457f930a2d34ca23258cc7bf08236c
+    summary: added CVE-2026-124951
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-124951
 title: Mozilla Security Updates - January 2027
 slug: 2027-01-mozilla-security-updates
 description: Roundup of Mozilla security advisories published in January 2027.
 date: "2027-01-02T02:29:34Z"
-lastmod: "2027-01-02T03:17:18Z"
+lastmod: "2027-01-02T05:15:24Z"
 type: threat
 types:
   - threat
@@ -95,49 +107,55 @@ tags:
 vendors:
   - Mozilla
 cve_verification:
+  CVE-2026-124951:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T05:15:04.803556809Z
   CVE-2026-147031:
     status: verified
-    source: cve_program
-    checked_at: 2027-01-02T02:42:09.76226336Z
+    source: nvd
+    checked_at: 2027-01-02T05:15:07.133343335Z
   CVE-2026-147035:
     status: verified
     source: nvd
-    checked_at: 2027-01-02T03:17:18.022254278Z
+    checked_at: 2027-01-02T05:15:08.945490547Z
   CVE-2026-147084:
     status: verified
     source: nvd
-    checked_at: 2027-01-02T02:50:43.924167321Z
+    checked_at: 2027-01-02T05:15:10.14075105Z
   CVE-2026-147097:
     status: verified
     source: nvd
-    checked_at: 2027-01-02T02:50:40.392605606Z
+    checked_at: 2027-01-02T05:15:13.013027047Z
   CVE-2026-147107:
     status: verified
     source: nvd
-    checked_at: 2027-01-02T02:50:40.053067701Z
+    checked_at: 2027-01-02T05:15:15.806942495Z
   CVE-2026-147133:
     status: verified
     source: nvd
-    checked_at: 2027-01-02T02:50:40.663824311Z
+    checked_at: 2027-01-02T05:15:16.070136011Z
   CVE-2026-147136:
     status: verified
     source: nvd
-    checked_at: 2027-01-02T02:50:44.296579675Z
+    checked_at: 2027-01-02T05:15:18.941703528Z
   CVE-2026-147704:
     status: verified
     source: nvd
-    checked_at: 2027-01-02T02:42:10.013586336Z
+    checked_at: 2027-01-02T05:15:21.569353219Z
   CVE-2026-147705:
     status: verified
     source: nvd
-    checked_at: 2027-01-02T02:42:10.299218882Z
+    checked_at: 2027-01-02T05:15:21.786280646Z
   CVE-2026-147707:
     status: verified
     source: nvd
-    checked_at: 2027-01-02T02:42:10.550546208Z
+    checked_at: 2027-01-02T05:15:24.18924549Z
 cves:
   - id: CVE-2026-147031
     product: Firefox (< 162)
+    cvss: 8.8
+    epss: 0.00408
     kev_status: "false"
   - id: CVE-2026-147704
     cvss: 7.5
@@ -175,16 +193,19 @@ cves:
     cvss: 8.8
     epss: 0.00698
     kev_status: "false"
+  - id: CVE-2026-124951
+    cvss: 8.8
+    epss: 0.00312
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-147035
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-124951
 updates:
   - at: "2027-01-02T02:50:40Z"
     level: L2
-    summary: added CVE-2026-147084 +3
+    summary: added CVE-2026-147084, CVE-2026-147133, CVE-2026-147136
     sources:
       - nvd
     source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-147097
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147133
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147084
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147136
@@ -195,6 +216,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147035
+  - at: "2027-01-02T05:15:24Z"
+    level: L2
+    summary: added CVE-2026-124951
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-124951
 ---
 
 ## Overview

@@ -1,17 +1,61 @@
 ---
-title: 'CVE-2026-3576: Planyo WordPress Plugin Vulnerable to SSRF and LFI'
+brief_id: brief-2026-07-planyo-wordpress-ssrf-lfi
+event_id: brief-2026-07-planyo-wordpress-ssrf-lfi
+revision: 2
+activity_at: "2027-01-02T05:27:26Z"
+revision_history:
+  - revision: 2
+    at: "2027-01-02T05:27:26Z"
+    checksum: sha256:ca41d50112b4c38feae0da3530b815116565c0a62c988c7bd07c162905ee419b
+    summary: 'added detection rule: CVE-2026-3576 Planyo Online Reservation System SSRF Arbitrary File Read'
+    changed_fields:
+      - action_plan
+      - affected_products
+      - affected_vendors
+      - content
+      - cpes
+      - cves
+      - exploitation_evidence
+      - lastmod
+      - poc_references
+      - priority_score
+      - priority_signals
+      - qa_status
+      - references
+      - rules
+      - source_assessment
+      - summary
+      - tags
+      - title
+      - updates
+    source_urls:
+      - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-ANIRBALA98-CVE-2026-3576&utm_source=rss&utm_medium=rss
+title: 'Planyo Online Reservation System: Arbitrary File Read via SSRF (CVE-2026-3576)'
 slug: 2026-07-planyo-wordpress-ssrf-lfi
-description: The Planyo Online Reservation System plugin for WordPress, in all versions up to and including 3.0, is vulnerable to Server-Side Request Forgery (SSRF) leading to Local File Inclusion (LFI), allowing an unauthenticated attacker to exploit the `ulap.php` file by supplying a `file://` URL that bypasses the host allowlist, reading arbitrary local files on the server and retrieving their contents in the HTTP response, potentially disclosing sensitive data.
+description: The Planyo Online Reservation System plugin for WordPress through version 3.0 contains an unauthenticated Server-Side Request Forgery vulnerability in the ulap.php AJAX proxy, allowing attackers to read arbitrary local files.
 date: "2026-07-11T05:20:30Z"
-lastmod: "2026-08-11T14:05:55Z"
+lastmod: "2027-01-02T05:26:39Z"
 type: advisory
 types:
   - advisory
 severities:
   - high
+exploitation_evidence:
+  status: unknown
+source_assessment:
+  reliability: B
+  credibility: "1"
+  rating: B1
+  likelihood: likely
+qa_status:
+  verdict: pass
+  validation_status: Verified against CVE record and exploit tool description.
+cpes:
+  - cpe:2.3:a:xtreeme:planyo_online_reservation_system:*:*:*:*:*:wordpress:*:*
 has_poc: true
 poc_references:
   - https://www.exploit-db.com/exploits/52636
+  - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-ANIRBALA98-CVE-2026-3576&utm_source=rss&utm_medium=rss
 tags:
   - wordpress
   - plugin
@@ -19,11 +63,18 @@ tags:
   - lfi
   - web-application
   - cve
+  - arbitrary-file-read
+  - cve-2026-3576
 vendors:
   - Planyo
   - WordPress
+  - xtreeme
 products:
+  - Planyo Online Reservation System
   - Planyo Online Reservation System plugin <= 3.0
+product_versions:
+  - product: Planyo Online Reservation System
+    range: <= 3.0
 affected_os:
   - Linux
 mitre_ttps:
@@ -43,22 +94,57 @@ cves:
   - id: CVE-2026-3576
     cvss: 7.2
     epss: 0.0039
+    kev_status: "false"
 references:
   - https://nvd.nist.gov/vuln/detail/CVE-2026-3576
   - https://www.exploit-db.com/exploits/52636
+  - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-ANIRBALA98-CVE-2026-3576&utm_source=rss&utm_medium=rss
+  - https://cveawg.mitre.org/api/cve/CVE-2026-3576
+  - https://www.planyo.com/wordpress-reservation-system/
+  - https://plugins.svn.wordpress.org/planyo-online-reservation-system/tags/2.9/
+  - https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/gather/wp_planyo_lfi_cve_2026-3576.rb
+  - https://anirbala98.medium.com/from-source-code-to-exploit-understanding-cve-2026-3576-3fa9754bd8d3
 rules:
-  - title: Detects CVE-2026-3576 Exploitation - Planyo WordPress Plugin SSRF/LFI
-    description: Detects CVE-2026-3576 exploitation by identifying HTTP POST requests to the Planyo WordPress plugin's ulap.php endpoint with a file://localhost/ URI in the query string, indicative of SSRF leading to LFI.
+  - title: CVE-2026-3576 Planyo Online Reservation System SSRF Arbitrary File Read
+    description: 'Detects exploitation of CVE-2026-3576: HTTP requests to the Planyo Online Reservation System WordPress plugin containing the ulap_url parameter with a file scheme or file reference, indicative of SSRF arbitrary file read attempts.'
     platform: sigma
     severity: high
     tactics:
-      - collection
+      - initial_access
     techniques:
-      - T1005
       - T1190
     data_sources:
       - webserver
 rules_count: 1
+action_plan:
+  priority: immediate_escalation
+  owners:
+    - SOC
+    - IT Operations
+    - Detection Engineering
+  immediate_actions:
+    - action: Upgrade Planyo Online Reservation System plugin to version 3.1 or later
+      owner: IT Operations
+      due: 24h
+      evidence: Обновите плагин до версии 3.1.
+  hunt_leads:
+    - lead: Hunt for HTTP requests targeting ulap.php within the Planyo Online Reservation System plugin path containing file:// URI patterns or parameters attempting local file traversal.
+      technique_id: T1190
+      data_needed:
+        - Web server access logs
+        - HTTP request parameters
+      priority: high
+      confidence: high
+      disposition: hunt_now
+      evidence: The ulap.php file acts as an AJAX proxy and is directly accessible without WordPress bootstrapping or any authentication... making it possible for unauthenticated attackers to supply a file:// URL.
+  mitigation_plan:
+    - priority: immediate
+      action: Upgrade Planyo Online Reservation System to version 3.1
+      owner: IT Operations
+      addresses: CVE-2026-3576
+      evidence: Обновите плагин до версии 3.1.
+  gaps:
+    - Host-specific web application firewall rule coverage for file:// protocol injection via AJAX proxy parameters.
 updates:
   - at: "2026-08-11T14:05:55Z"
     level: L2
@@ -67,27 +153,33 @@ updates:
       - exploit-db
     source_urls:
       - https://www.exploit-db.com/exploits/52636
+  - at: "2027-01-02T05:26:39Z"
+    level: L1
+    summary: 'added detection rule: CVE-2026-3576 Planyo Online Reservation System SSRF Arbitrary File Read'
+    sources:
+      - sploitus
+    source_urls:
+      - https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-ANIRBALA98-CVE-2026-3576&utm_source=rss&utm_medium=rss
 ---
 
-The Planyo Online Reservation System plugin for WordPress, in all versions up to and including 3.0, contains a critical Server-Side Request Forgery (SSRF) vulnerability, identified as CVE-2026-3576, which can be leveraged for Local File Inclusion (LFI). The `ulap.php` file, functioning as an AJAX proxy, is directly accessible without requiring WordPress bootstrapping or any authentication. This vulnerability arises because the `send_http_post()` function validates the host of a provided URL against an allowlist that includes 'localhost' but critically fails to validate the URL scheme or protocol. This oversight allows unauthenticated attackers to supply a `file://` URL, such as `file://localhost/etc/passwd`, which bypasses the host allowlist check because `parse_url()` correctly identifies 'localhost' as the host. The malicious URL is then processed by `curl_init()` or `fopen()`, both of which support the `file://` protocol, enabling the attacker to read arbitrary local files on the server and receive their contents in the HTTP response. This flaw can lead to the disclosure of highly sensitive information, including system configuration files like `/etc/passwd` and WordPress specific credentials in `wp-config.php`.
+## Overview
+
+The Planyo Online Reservation System plugin for WordPress is vulnerable to Server-Side Request Forgery leading to Local File Inclusion in all versions up to, and including, 3.0. The ulap.php file acts as an AJAX proxy and is directly accessible without WordPress bootstrapping or any authentication. The send_http_post() function validates the host of the provided URL against an allowlist that includes localhost, but critically fails to validate the URL scheme or protocol. This makes it possible for unauthenticated attackers to supply a file:// URL that bypasses the host allowlist check because parse_url() returns localhost as the host. The URL is then passed to curl_init() or fopen(), allowing the attacker to read arbitrary local files on the server and have their contents returned in the HTTP response, which can lead to the disclosure of sensitive files such as /etc/passwd and wp-config.php.
 
 ## Attack Chain
 
-1. An unauthenticated attacker crafts a malicious HTTP POST request targeting the `ulap.php` endpoint of a vulnerable Planyo WordPress plugin installation.
-2. The POST request includes a parameter containing a specially formatted `file://` URL, such as `file://localhost/etc/passwd` or `file://localhost/var/www/html/wp-config.php`.
-3. The `send_http_post()` function within `ulap.php` receives this URL and uses `parse_url()` to extract the host, which is 'localhost'.
-4. The extracted 'localhost' value successfully matches an entry in the plugin's internal host allowlist, allowing the request to proceed.
-5. Crucially, the plugin fails to validate or restrict the URL scheme, allowing the `file://` protocol to pass through the validation.
-6. The complete `file://` URL is then passed to either `curl_init()` or `fopen()` functions, which interpret it as a request to access a local file.
-7. The server-side function reads the content of the specified local file (e.g., `/etc/passwd` or `wp-config.php`).
-8. The contents of the arbitrary local file are returned in the HTTP response body to the attacker, achieving local file inclusion and data disclosure.
+- An unauthenticated attacker sends an HTTP request directly to the ulap.php file in the Planyo Online Reservation System plugin without requiring WordPress bootstrapping or authentication.
+- The attacker supplies a crafted file:// URL (such as file://localhost/etc/passwd) via the vulnerable parameter.
+- The application validates the host against an allowlist containing localhost, but fails to validate the URL protocol scheme.
+- The parse_url() function returns localhost as the host, allowing the request to pass the allowlist check.
+- The URL is passed to curl_init() or fopen() functions which support the file:// protocol.
+- The application reads the targeted local file and returns its contents in the HTTP response.
 
 ## Impact
 
-Successful exploitation of CVE-2026-3576 allows unauthenticated attackers to read arbitrary files on the compromised server. This can lead to the disclosure of highly sensitive system information like `/etc/passwd`, which contains user account details. More critically for WordPress installations, attackers can exfiltrate `wp-config.php`, exposing database credentials, authentication unique keys, and salts, granting them potential access to the WordPress database. This could escalate to full site compromise, data manipulation, or further attacks on other systems using the exposed credentials. The vulnerability affects all Planyo Online Reservation System plugin versions up to and including 3.0, potentially exposing a wide range of WordPress sites.
+Unauthenticated attackers can read arbitrary local files on the server hosting the WordPress installation, leading to potential exposure of sensitive system files like /etc/passwd and application configuration files like wp-config.php containing database credentials and authentication keys.
 
 ## Recommendation
 
-* Patch CVE-2026-3576 immediately by updating the Planyo Online Reservation System plugin for WordPress to a version greater than 3.0.
-* Deploy the Sigma rule "Detects CVE-2026-3576 Exploitation - Planyo WordPress Plugin SSRF/LFI" to your SIEM and configure your web server logs to capture `cs-uri-stem` and `cs-uri-query` for accurate detection.
-* Monitor web server access logs for HTTP POST requests to `/wp-content/plugins/planyo/ulap.php` containing `file://localhost/` within the query parameters.
+- Upgrade the Planyo Online Reservation System plugin for WordPress to version 3.1 or later immediately.
+- Restrict direct web access to the ulap.php script within the plugin directory via web server access controls if patching is delayed.

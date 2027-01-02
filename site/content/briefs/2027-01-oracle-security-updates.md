@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-oracle-security-updates
 event_id: brief-2027-01-oracle-security-updates
-revision: 3
-activity_at: "2027-01-02T03:23:11Z"
+revision: 4
+activity_at: "2027-01-02T05:27:26Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T03:18:37Z"
@@ -24,11 +24,24 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101645
+  - revision: 4
+    at: "2027-01-02T05:27:26Z"
+    checksum: sha256:e0dcc250514d6d517e06f3a1ff527a2e8206bbc37ba9b1d7733880f27e199b30
+    summary: added CVE-2026-127432
+    changed_fields:
+      - cpes
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127432
 title: Oracle Security Updates - January 2027
 slug: 2027-01-oracle-security-updates
 description: Roundup of Oracle security advisories published in January 2027.
 date: "2027-01-02T02:57:03Z"
-lastmod: "2027-01-02T03:17:32Z"
+lastmod: "2027-01-02T04:56:49Z"
 type: threat
 types:
   - threat
@@ -36,6 +49,8 @@ severities:
   - high
 exploitation_evidence:
   status: unknown
+cpes:
+  - cpe:2.3:a:oracle:isetup:*:*:*:*:*:*:*:*
 tags:
   - roundup
 vendors:
@@ -43,20 +58,32 @@ vendors:
 cve_verification:
   CVE-2026-101645:
     status: verified
-    source: cve_program
-    checked_at: 2027-01-02T03:17:32.468899218Z
+    source: nvd
+    checked_at: 2027-01-02T04:56:49.016593696Z
+  CVE-2026-127432:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T04:56:49.275908042Z
   CVE-2026-127580:
     status: verified
-    source: cve_program
-    checked_at: 2027-01-02T03:17:32.648071015Z
+    source: nvd
+    checked_at: 2027-01-02T04:56:49.568021598Z
 cves:
   - id: CVE-2026-127580
     product: Hospitality OPERA 5 Property Services (5.6.27.0 - 5.6.27.9, 5.6.28.0 - 5.6.28.3)
+    cvss: 8.1
+    epss: 0.00245
     kev_status: "false"
   - id: CVE-2026-101645
+    cvss: 7.5
+    epss: 0.00372
+    kev_status: "false"
+  - id: CVE-2026-127432
+    cvss: 8.6
+    epss: 0.00312
     kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-101645
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-127432
 updates:
   - at: "2027-01-02T02:57:03Z"
     level: L1
@@ -72,6 +99,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-101645
+  - at: "2027-01-02T04:56:49Z"
+    level: L2
+    summary: added CVE-2026-127432
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-127432
 ---
 
 ## Overview
