@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-apple-security-updates
 event_id: brief-2027-01-apple-security-updates
-revision: 40
-activity_at: "2027-01-02T10:35:13Z"
+revision: 41
+activity_at: "2027-01-02T10:38:08Z"
 revision_history:
   - revision: 2
     at: "2027-01-01T01:43:13Z"
@@ -398,6 +398,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-145403
+  - revision: 41
+    at: "2027-01-02T10:38:08Z"
+    checksum: sha256:e59924ec63684180276a2a331bc46daec980137d46e77b3b6616b3c270859000
+    summary: added CVE-2026-145403
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-145403
 title: Apple Security Updates - January 2027
 slug: 2027-01-apple-security-updates
 description: Roundup of Apple security advisories published in January 2027.
@@ -632,7 +640,7 @@ updates:
 
 ## Overview
 
-This roundup covers 20 Apple security vulnerabilities. CVSS base scores range from 7.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
+This roundup covers 21 Apple security vulnerabilities. CVSS base scores range from 7.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect HomeView Software.
 
 ## Summary
 
@@ -658,6 +666,7 @@ This roundup covers 20 Apple security vulnerabilities. CVSS base scores range fr
 | [CVE-2026-65388](#cve-2026-65388) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-65388) (authoritative) |
 | [CVE-2026-112489](#cve-2026-112489) | n/a |  |  |  | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-112489) (authoritative) |
 | [CVE-2026-145441](#cve-2026-145441) | n/a | High | 8.8 | 0.57% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145441) (authoritative) |
+| [CVE-2026-145403](#cve-2026-145403) | n/a | High | 7.8 | 0.31% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-145403) (authoritative) |
 
 
 ## Recommendation
@@ -792,3 +801,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-112489
 An out-of-bounds write vulnerability in Apple products allows malicious web content processing to cause memory corruption, patched in version 27.3.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145441
+
+## CVE-2026-145403
+
+CVE-2026-145403 is a use-after-free vulnerability affecting multiple Apple operating systems and HomeView Software, which could allow a malicious application to cause unexpected system termination or corrupt kernel memory.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-145403
