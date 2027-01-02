@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 59
-activity_at: "2027-01-02T10:45:11Z"
+revision: 60
+activity_at: "2027-01-02T10:48:18Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -645,6 +645,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-95443
+  - revision: 60
+    at: "2027-01-02T10:48:18Z"
+    checksum: sha256:3d582093d1ecc541c70eb89454ceca5d671ccbffd7c325c7d1c2019785f4636f
+    summary: added CVE-2026-95443
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-95443
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
@@ -1121,7 +1129,7 @@ updates:
 
 ## Overview
 
-This roundup covers 54 Google security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 55 Google security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -1181,6 +1189,7 @@ This roundup covers 54 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-148103](#cve-2026-148103) | n/a | High | 8.3 | 0.39% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-148103) (authoritative) |
 | [CVE-2026-126890](#cve-2026-126890) | n/a | High | 8.8 | 0.38% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-126890) (authoritative) |
 | [CVE-2026-147933](#cve-2026-147933) | n/a | Critical | 9.6 | 0.54% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147933) (authoritative) |
+| [CVE-2026-95443](#cve-2026-95443) | n/a | High | 7.8 | 0.16% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-95443) (authoritative) |
 
 
 ## Recommendation
@@ -1513,3 +1522,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-126890
 A buffer overflow vulnerability in the ANGLE component of Google Chrome on Android prior to version 159.0.8154.58 allows a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147933
+
+## CVE-2026-95443
+
+A use-after-free vulnerability exists in the ZxFdServer component of Google Nest connected home devices, specifically within zx_fd_grpc_ipc_builder.cc, due to a raw pointer to a server object that is not cleared when the server is destroyed. This vulnerability can lead to local escalation of privilege requiring user execution privileges.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-95443
