@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 63
-activity_at: "2027-01-02T11:08:29Z"
+revision: 64
+activity_at: "2027-01-02T11:11:27Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -685,6 +685,14 @@ revision_history:
       - updates
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-147996
+  - revision: 64
+    at: "2027-01-02T11:11:27Z"
+    checksum: sha256:52b64e832ea5204be2e9e8b871f6d00f5b6b1abf302fba1758292c94deacc705
+    summary: added CVE-2026-147996
+    changed_fields:
+      - content
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-147996
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
@@ -1177,7 +1185,7 @@ updates:
 
 ## Overview
 
-This roundup covers 56 Google security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
+This roundup covers 57 Google security vulnerabilities. CVSS base scores range from 6.1 to 9.8. None are reported as actively exploited at the time of release. The issues affect Chrome.
 
 ## Summary
 
@@ -1239,6 +1247,7 @@ This roundup covers 56 Google security vulnerabilities. CVSS base scores range f
 | [CVE-2026-147933](#cve-2026-147933) | n/a | Critical | 9.6 | 0.54% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147933) (authoritative) |
 | [CVE-2026-95443](#cve-2026-95443) | n/a | High | 7.8 | 0.16% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-95443) (authoritative) |
 | [CVE-2026-131063](#cve-2026-131063) | n/a | High | 8.3 | 0.37% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-131063) (authoritative) |
+| [CVE-2026-147996](#cve-2026-147996) | n/a | High | 8.3 | 0.41% | no | [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147996) (authoritative) |
 
 
 ## Recommendation
@@ -1583,3 +1592,9 @@ Source: https://nvd.nist.gov/vuln/detail/CVE-2026-95443
 A use-after-free vulnerability in the CameraCapture component of Google Chrome on Windows prior to 158.0.8127.36 allows a remote attacker to achieve arbitrary code execution outside the sandbox via a crafted HTML page combined with social engineering.
 
 Source: https://nvd.nist.gov/vuln/detail/CVE-2026-131063
+
+## CVE-2026-147996
+
+An out-of-bounds write vulnerability exists in the GPU component of Google Chrome on Android prior to version 159.0.8154.58. A remote attacker who has compromised the renderer process can potentially execute arbitrary code outside the sandbox via a crafted HTML page.
+
+Source: https://nvd.nist.gov/vuln/detail/CVE-2026-147996
