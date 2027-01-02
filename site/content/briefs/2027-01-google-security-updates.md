@@ -1,8 +1,8 @@
 ---
 brief_id: brief-2027-01-google-security-updates
 event_id: brief-2027-01-google-security-updates
-revision: 85
-activity_at: "2027-01-02T14:14:39Z"
+revision: 86
+activity_at: "2027-01-02T14:34:34Z"
 revision_history:
   - revision: 2
     at: "2027-01-02T02:51:16Z"
@@ -906,11 +906,23 @@ revision_history:
       - content
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-130957
+  - revision: 86
+    at: "2027-01-02T14:34:34Z"
+    checksum: sha256:30fbb4bb8e8db72760021cedf2d5c581cbd78dbbe078761382eaf66cc3518fb6
+    summary: added CVE-2026-130969
+    changed_fields:
+      - cve_verification
+      - cves
+      - lastmod
+      - references
+      - updates
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-130969
 title: Google Security Updates - January 2027
 slug: 2027-01-google-security-updates
 description: Roundup of Google security advisories published in January 2027.
 date: "2027-01-02T02:34:13Z"
-lastmod: "2027-01-02T14:12:50Z"
+lastmod: "2027-01-02T14:34:31Z"
 type: threat
 types:
   - threat
@@ -1038,6 +1050,10 @@ cve_verification:
     status: verified
     source: nvd
     checked_at: 2027-01-02T14:12:38.658924203Z
+  CVE-2026-130969:
+    status: verified
+    source: nvd
+    checked_at: 2027-01-02T14:34:30.708410207Z
   CVE-2026-130999:
     status: verified
     source: nvd
@@ -1440,16 +1456,13 @@ cves:
     cvss: 8.8
     epss: 0.00418
     kev_status: "false"
+  - id: CVE-2026-130969
+    cvss: 8.3
+    epss: 0.00359
+    kev_status: "false"
 references:
-  - https://nvd.nist.gov/vuln/detail/CVE-2026-130957
+  - https://nvd.nist.gov/vuln/detail/CVE-2026-130969
 updates:
-  - at: "2027-01-02T12:24:13Z"
-    level: L2
-    summary: added CVE-2026-131101
-    sources:
-      - nvd
-    source_urls:
-      - https://nvd.nist.gov/vuln/detail/CVE-2026-131101
   - at: "2027-01-02T12:25:50Z"
     level: L2
     summary: added CVE-2026-141841
@@ -1478,6 +1491,13 @@ updates:
       - nvd
     source_urls:
       - https://nvd.nist.gov/vuln/detail/CVE-2026-130957
+  - at: "2027-01-02T14:34:31Z"
+    level: L2
+    summary: added CVE-2026-130969
+    sources:
+      - nvd
+    source_urls:
+      - https://nvd.nist.gov/vuln/detail/CVE-2026-130969
 ---
 
 ## Overview
